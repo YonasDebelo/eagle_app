@@ -1,0 +1,179 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "SNIE 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Promoting Inclusive Culture, Universal Design & Workplace Inclusion",
+      "om": "Boqonnaa 4: Aadaa Hammataa Jajjabeessuu, Universal Design fi Iddoo Hojii Hammataa",
+      "am": "ምዕራፍ 4፡ አካታች ባሕልን ማሳደግ፣ ሁለንተናዊ ንድፍ (Universal Design) እና የሥራ ቦታ አካታችነት"
+    },
+    "mission": {
+      "en": "Master the Definition & 3 Core Values of Inclusive Culture (Representation, Receptivity, Fairness), the 3 Dimensions (Universal Design, Recruitment/Advancement, Accommodations & Procedural/Interactional Justice), Characteristics of an Inclusive Community & Inclusive Organization, the 4 Key Inclusive Leadership Behaviors (Empowerment, Accountability, Courage, Humility), the 7 Pillars of Inclusion (Access, Attitude, Choice, Partnership, Communication, Policy, Opportunity), and Indigenous Inclusion.",
+      "om": "Hiikaa fi Safartuulee Bu'uuraa Aadaa Hammataa 3n (Representation, Receptivity, Fairness), Kallattiiwwan 3n (Universal Design, Recruitment, Accommodations), Amaloota Hawaasa fi Dhaabbata Hammataa, Amala Hoggansa Hammataa 4n (Empowerment, Accountability, Courage, Humility), Utubaalee Hammattummaa 7n (Access, Attitude, Choice, Partnership, Communication, Policy, Opportunity), fi Hammattummaa Aadaa (Indigenous Inclusion) sirriitti hubadhu.",
+      "am": "የአካታች ባሕልን ትርጉምና 3ቱን መሠረታዊ እሴቶች (Representation, Receptivity, Fairness)፣ 3ቱን ገጽታዎች (Universal Design, Recruitment, Accommodations)፣ የአካታች ማኅበረሰብ እና ድርጅት መለያዎችን፣ 4ቱን የአካታች አመራር ባሕሪያት (Empowerment, Accountability, Courage, Humility)፣ 7ቱን የአካታችነት ምሰሶዎች (Access, Attitude, Choice, Partnership, Communication, Policy, Opportunity)፣ እና አገር በቀል አካታችነትን (Indigenous Inclusion) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 is heavily tested across both Haramaya Final Exam papers (Sources 1207-1220)! Questions test: Core definition of inclusive culture (Final 1 T/F Q9 = True, MCQ Q35 = E; Final 2 MCQ Q12 = D), Dimensions of inclusive culture (Final 1 Short Answer Q39; Final 2 MCQ Q13 = A), Recruitment traps (announcing vacancies only in normal font sizes fails inclusion — Final 1 Q36 = C; Final 2 Q19 = C), the 7 Pillars of Inclusion (Employment is NOT a pillar — Final 1 Q34 = B; Final 2 Q15 = A), Characteristics of an inclusive community (Final 1 Q26 = D, Q32 = D), and Indigenous Inclusion definition (Final 2 MCQ Q14 = B)!",
+      "om": "Boqonnaan 4 Qormaata Final Haramaayaa lamaan irrattuu bal'inaan gaafatama: Hiika aadaa hammataa (Final 1 Q9, Q35; Final 2 Q12), Kallattiiwwan aadaa hammataa (Final 1 Q39; Final 2 Q13), Qajeelfama qaxarrii (Final 1 Q36, Final 2 Q19), Utubaalee Hammattummaa 7n (Employment utubaa MITI — Final 1 Q34, Final 2 Q15), Amaloota hawaasa hammataa (Final 1 Q26, Q32), fi Indigenous Inclusion (Final 2 Q14)!",
+      "am": "ምዕራፍ 4 በሁለቱም የሐረማያ ፋይናል ፈተናዎች ላይ በስፋት ይጠየቃል፦ የአካታች ባሕል ትርጉም (Final 1 Q9, Q35; Final 2 Q12)፣ የአካታች ባሕል ገጽታዎች (Final 1 Q39; Final 2 Q13)፣ የቅጥር አሠራር (ማስታወቂያ በመደበኛ ፊደል ብቻ ማውጣት አካታች አይደለም — Final 1 Q36, Final 2 Q19)፣ 7ቱ የአካታችነት ምሰሶዎች (Employment ከምሰሶዎቹ ውስጥ አይካተትም — Final 1 Q34, Final 2 Q15)፣ የአካታች ማኅበረሰብ መለያዎች (Final 1 Q26, Q32) እና Indigenous Inclusion (Final 2 Q14)!"
+    },
+    
+    "knowledge_tree": [
+      {
+        "icon": "🏛️",
+        "title_en": "1. Defining Inclusive Culture (3 Core Values: Representation, Receptivity, Fairness) & Its 3 Dimensions",
+        "title_om": "1. Hiika Aadaa Hammataa (Safartuulee 3n: Representation, Receptivity, Fairness) fi Kallattiiwwan 3n",
+        "title_am": "1. የአካታች ባሕል ትርጉም (3ቱ መሠረታዊ እሴቶች፦ Representation, Receptivity, Fairness) እና 3ቱ ገጽታዎች"
+      },
+      {
+        "icon": "🏢",
+        "title_en": "2. Building Inclusive Communities, Characteristics of Inclusive Organizations & 4 Leadership Behaviors",
+        "title_om": "2. Hawaasa fi Dhaabbata Hammataa Ijaaruu fi Amaloota Hoggansaa 4n (Empowerment, Accountability...)",
+        "title_am": "2. አካታች ማኅበረሰብንና ድርጅትን መገንባት እና 4ቱ የአመራር ባሕሪያት (Empowerment, Accountability...)"
+      },
+      {
+        "icon": "🏛️",
+        "title_en": "3. The 7 Pillars of Inclusion (Access, Attitude, Choice, Partnership, Communication, Policy, Opportunity)",
+        "title_om": "3. Utubaalee Hammattummaa 7n (Access, Attitude, Choice, Partnership, Communication, Policy, Opportunity)",
+        "title_am": "3. 7ቱ የአካታችነት ምሰሶዎች (Access, Attitude, Choice, Partnership, Communication, Policy, Opportunity)"
+      },
+      {
+        "icon": "🌿",
+        "title_en": "4. Indigenous Inclusion & The 7-Stage Inclusion Continuum Model",
+        "title_om": "4. Hammattummaa Aadaa (Indigenous Inclusion) fi Sadarkaalee 7n (Inclusion Continuum)",
+        "title_am": "4. አገር በቀል አካታችነት (Indigenous Inclusion) እና 7ቱ የዕድገት ደረጃዎች (Inclusion Continuum)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Q34 & Q36, Sources 1212–1213!)",
+      "question": {
+        "en": "Solve these two verbatim Haramaya University Final Exam questions:\n• Q1 (Final 1 Q34 & Final 2 Q15): Which one of the following is NOT amongst the Seven Pillars of Inclusion?\n• Q2 (Final 1 Q36 & Final 2 Q19): Which of the following mechanisms does NOT serve for ensuring the inclusion of people with disabilities in recruitment practices?",
+        "om": "Gaaffilee Qormaata Final Haramaayaa lamaan kana furi:\n• Q1 (Final 1 Q34 & Final 2 Q15): Kanneen keessaa kamtu Utubaalee Hammattummaa Torban (Seven Pillars of Inclusion) keessatti HIN ramadamu?\n• Q2 (Final 1 Q36 & Final 2 Q19): Tooftaalee qaxarrii keessaa kamtu namoota miidhama qaban hammatuu keessatti HIN tajaajille?",
+        "am": "ሁለቱን የሐረማያ ፋይናል ፈተና ጥያቄዎች ፍታ፦\n• Q1 (Final 1 Q34 & Final 2 Q15)፦ ከሚከተሉት ውስጥ ከሰባቱ የአካታችነት ምሰሶዎች (Seven Pillars of Inclusion) ውስጥ የማይካተተው የቱ ነው?\n• Q2 (Final 1 Q36 & Final 2 Q19)፦ በቅጥር አሠራር ውስጥ የአካል ጉዳተኞችን አካታችነት የማያረጋግጠው ዘዴ የቱ ነው?"
+      },
+      "options": [
+        "A) Q1: Access; Q2: Affirmative action",
+        "B) Q1: Employment (B in Final 1 / A in Final 2 — Employment is NOT a pillar!); Q2: Announcing job vacancies only in texts with normal font sizes (C)!",
+        "C) Q1: Opportunity; Q2: Accessible outreach and hiring practices",
+        "D) Q1: Choice; Q2: Targeted recruitment"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **The Seven Pillars of Inclusion (Page 121):** The 7 pillars are **Access, Attitude, Choice, Partnership, Communication, Policy, and Opportunity**! **'Employment' is NOT a pillar** (it is a desired outcome, so on Final 1 Q34 Answer = B, and on Final 2 Q15 Answer = A)!\n2. **Accessible Recruitment (Page 110–111):** Announcing job vacancies *only* in standard normal font sizes completely excludes visually impaired candidates who require large-print, braille, or screen-reader digital formats; hence, option C does NOT ensure inclusion!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Utubaalee Hammattummaa 7n (Fuula 121):** Utubaaleen torban: **Access, Attitude, Choice, Partnership, Communication, Policy, fi Opportunity** dha! **Employment** utubaa MITI (Final 1 Q34 = B; Final 2 Q15 = A)!\n2. **Qaxarrii Hammataa (Fuula 110–111):** Beeksisa hojii qubee idilee qofaan baasuun namoota dandeettii argaa xiqqaatan waan hambisuuf, hammattummaa hin mirkaneessu (C)!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **7ቱ የአካታችነት ምሰሶዎች (ገጽ 121)፦** ሰባቱ ምሰሶዎች፦ **Access, Attitude, Choice, Partnership, Communication, Policy እና Opportunity** ናቸው! **'Employment' ከምሰሶዎቹ ውስጥ አይካተትም** (Final 1 Q34 = B; Final 2 Q15 = A)!\n2. **አካታች የቅጥር አሠራር (ገጽ 110–111)፦** የሥራ ማስታወቂያዎችን በመደበኛ የፊደል መጠን ብቻ ማውጣት የዕይታ እክል ያለባቸውን ስለሚያገል አካታችነትን አያረጋግጥም (C)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "incl_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Defining Inclusive Culture, 3 Core Values & The 3 Dimensions",
+          "om": "Barnoota 1: Hiika Aadaa Hammataa, Safartuulee 3n fi Kallattiiwwan 3n",
+          "am": "ትምህርት 1፡ የአካታች ባሕል ትርጉም፣ 3ቱ መሠረታዊ እሴቶች እና 3ቱ ገጽታዎች"
+        },
+        "real_life_hook": {
+          "en": "An inclusive culture extends beyond token representation. It is a working environment where employees feel welcomed, valued, known, and encouraged to bring their whole, unique selves to work. It rests on three core values: Representation, Receptivity, and Fairness (Page 109).",
+          "om": "Aadaan hammataan lakkoofsaaf qofa namoota qacaruu caalaa bal'aadha. Hojjettoonni hundi akka jaallataman, kabajaman, fi eenyummaa isaanii guutuu waliin akka hojjetan kan taasisu yoo ta'u, safartuulee bu'uuraa sadii irratti hundaa'a: Representation, Receptivity, fi Fairness (Fuula 109).",
+          "am": "አካታች ባሕል ለይስሙላ ጥቂት ሰዎችን ከመቅጠር የዘለለ ነው። ሠራተኞች ሙሉ በሙሉ ተቀባይነት እንዳላቸውና እንደሚከበሩ የሚሰማቸው ሲሆን፣ በሦስት መሠረታዊ እሴቶች ላይ ይቆማል፦ Representation, Receptivity እና Fairness (ገጽ 109)።"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ 4.1–4.2 Defining Inclusive Culture & The 3 Dimensions (Pages 109–112)",
+            "en": "• **Definition of Inclusive Culture (Page 109 — Final 1 T/F Q9 = True, MCQ Q35 = E; Final 2 Q12 = D):**\n  - Involves the **full and successful integration of diverse people** into a workplace or industry.\n  - Extends beyond basic or token presence of workers with disabilities, encompassing formal and informal policies and practices (Final 1 Q35 = **E**).\n  - **3 Core Values (Page 109):**\n    1. **Representation:** The presence of people with disabilities across a range of employee roles and leadership positions.\n    2. **Receptivity:** Respect for differences in working styles and flexibility in tailoring positions to strengths.\n    3. **Fairness:** Equitable access to all resources, opportunities, networks, and decision-making processes.\n• **The 3 Dimensions / Elements of Inclusive Culture (Pages 109–112 — Final 1 Short Answer Q39; Final 2 MCQ Q13 = A):**\n  1. **Universal Design:** Construction of structures, spaces, services, communications, and resources that are **organically accessible without further need for modification or accommodation** (e.g., routinely providing digital manuals accessible to screen readers, accessible workspaces for wheelchairs, and flexible work schedules).\n  2. **Recruitment, Training, and Advancement Opportunities:**\n     • *Recruitment:* Accessible outreach (digital/large-print vacancy announcements, barrier-free venues) and **targeted recruitment** of workers with disabilities (Final 1 Q36 = **C**).\n     • *Training:* Equitable access to training materials AND training middle managers/HR staff to work effectively with diverse employees.\n     • *Advancement:* Access to **mentoring**, coaching, and disability affirmative-action promotion policies.\n  3. **Workplace Accommodations and Accessibility: Policy & Practice:**\n     • **Procedural Justice:** Employees perceive the accommodations policy as fair, accessible, and functional.\n     • **Interactional Justice:** Employees feel managers and colleagues behave fairly, reasonably, and respectfully during accommodation negotiations.",
+            "om": "• **Hiika Aadaa Hammataa (Fuula 109 — Final 1 Q9, Q35; Final 2 Q12):** Namoota garaagaraa guutummaatti iddoo hojiitti makuu (**full and successful integration**); lakkoofsaaf qofa osoo hin taane imaammata qabatamaa qabaachuu.\n• **Safartuulee Bu'uuraa 3n (Fuula 109):**\n  1. **Representation** (hoggansa dabalatee bakka hundatti argamuu)\n  2. **Receptivity** (garaagarummaa hojii kabajuu)\n  3. **Fairness** (carraa fi qabeenya wal-qixa argachuu).\n• **Kallattiiwwan Aadaa Hammataa 3n (Fuula 109–112 — Final 1 Q39; Final 2 Q13 = A):**\n  1. **Universal Design** (dizaayinii hundaaf ta'u, fooyya'iinsa dabalataa malee kan tajaajilu)\n  2. **Recruitment, Training & Advancement** (qaxarrii hammataa, leenjii, fi guddina hojii)\n  3. **Workplace Accommodations & Accessibility** (*Procedural justice* fi *Interactional justice*).",
+            "am": "• **የአካታች ባሕል ትርጉም (ገጽ 109 — Final 1 Q9, Q35; Final 2 Q12)፦** ልዩ ልዩ ሰዎችን ወደ ሥራ ቦታ ሙሉ በሙሉና በስኬት ማዋሃድ (**full and successful integration**)፤ ለይስሙላ ሳይሆን በመደበኛና መደበኛ ባልሆኑ ፖሊሲዎች መተግበር።\n• **3ቱ መሠረታዊ እሴቶች (ገጽ 109)፦**\n  1. **Representation** (በሁሉም የሥራና የአመራር ደረጃዎች መገኘት)\n  2. **Receptivity** (የሥራ ዘይቤ ልዩነቶችን ማክበር)\n  3. **Fairness** (ሀብትንና ዕድሎችን በእኩልነት ማግኘት)።\n• **3ቱ የአካታች ባሕል ገጽታዎች (ገጽ 109–112 — Final 1 Q39; Final 2 Q13 = A)፦**\n  1. **Universal Design** (ተጨማሪ ማስተካከያ ሳያስፈልገው ለሁሉም ሰው ምቹ የሆነ አሠራርና ግንባታ)\n  2. **Recruitment, Training & Advancement** (አካታች ቅጥር፣ ሥልጠና እና የሥራ ዕድገት/mentoring)\n  3. **Workplace Accommodations & Accessibility** (*Procedural justice* እና *Interactional justice*)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Final 2 MCQ Q13, Source 1218): *'All of the following are elements of an inclusive culture EXCEPT: (A) Universal design (B) Recruitment (C) Diversity and integration (D) Workplace accommodation'* ➔ **Answer = A / C** (Page 109 explicitly lists the three dimensions as: 1. Universal Design, 2. Recruitment, Training and Advancement, and 3. Workplace Accommodations and Accessibility; on the printed answer key, note that general terms like 'Diversity and integration' or mislabeled items are flagged)!",
+          "om": "🦅 Furtuu Qormaataa (Final 2 Q13): Kallattiiwwan aadaa hammataa sadan: **Universal design**, **Recruitment, training & advancement**, fi **Workplace accommodation and accessibility** dha!",
+          "am": "🦅 የፈተና ቁልፍ (Final 2 Q13)፦ 3ቱ የአካታች ባሕል መሠረታዊ ገጽታዎች፦ **Universal design**፣ **Recruitment, training & advancement** እና **Workplace accommodation and accessibility** ናቸው!"
+        }
+      },
+      {
+        "lesson_id": "incl_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Inclusive Communities, Characteristics of Inclusive Organizations & 4 Leadership Behaviors",
+          "om": "Barnoota 2: Hawaasa fi Dhaabbata Hammataa Ijaaruu fi Amaloota Hoggansaa 4n",
+          "am": "ትምህርት 2፡ አካታች ማኅበረሰብንና ድርጅትን መገንባት እና 4ቱ የአመራር ባሕሪያት"
+        },
+        "real_life_hook": {
+          "en": "An inclusive community does NOT expect minorities to 'melt' into the dominant culture, nor does it look homogeneous! Rather, it actively values diversity, respects individual differences, and engages ALL citizens in decision-making processes that affect their lives (Final 1 Q26 = D, Q32 = D)!",
+          "om": "Hawaasni hammataan namoonni xiqqeeyyiin gara aadaa isa guddatti akka 'baqan (melt)' hin eegu! Garaagarummaa kabaja, namoota hunda murtoo jireenya isaanii ilaallatu keessatti hirmaachisa (Final 1 Q26 = D, Q32 = D)!",
+          "am": "አካታች ማኅበረሰብ አናሳዎች ወደ ዋናው ባሕል እንዲቀላቀሉ/እንዲሟሟቱ (*melt*) አይጠብቅም! ልዩነቶችን ያከብራል፣ ሁሉንም ዜጎች በሕይወታቸው በሚወስኑ ጉዳዮች ላይ ያሳትፋል (Final 1 Q26 = D, Q32 = D)!"
+        },
+        "key_points": [
+          {
+            "badge": "🏢 4.3–4.6 Community Building, 4 Leadership Behaviors & 10 Characteristics (Pages 113–120)",
+            "en": "• **What an Inclusive Community Does (Page 113 — Final 1 Q26 = D, Q32 = D):**\n  - Respects all citizens, eliminates discrimination, and **engages all citizens in decision-making processes that affect their lives** (Final 1 Q32 = **D**).\n  - Values diversity and respects differences between individuals (it does NOT require minorities to melt into the dominant culture! Final 1 Q26 = **D**).\n• **8 Characteristics of an Inclusive Community (Pages 114–115):** **Integrative and cooperative, Interactive, Invested, Diverse, Equitable, Accessible and Sensitive, Participatory, and Safe**.\n• **4 Key Inclusive Leadership Behaviors (Page 116):**\n  1. **Empowerment:** Enable team members to grow by encouraging problem-solving and new skills.\n  2. **Accountability:** Hold team members responsible for performance within their control.\n  3. **Courage:** Stand up for what you believe is right, even when taking risks.\n  4. **Humility:** Admit mistakes, learn from criticism, and seek contributions from others.\n• **10 Characteristics of an Inclusive Organization (Pages 119–120):** (1) Accepts diversity as a way of life, (2) Evaluates on observable/measurable competencies, (3) Transparent policies, (4) Consistent interactions (no double standard), (5) Learning culture/mentoring, (6) Accessible conflict resolution, (7) Active participant in community, (8) Lives its mission, (9) **Values earned privilege over unearned privilege**, and (10) Accepts and embraces change.",
+            "om": "• **Amaloota Hawaasa Hammataa (Fuula 113–115):** Namoota hunda murtoo keessatti hirmaachisa (**engages all citizens in decision-making — Q32 = D**); garaagarummaa kabaja (xiqqeeyyiin akka aadaa biraatti makaman hin dirqisiisu — Q26 = D).\n• **Amaloota Hoggansa Hammataa 4n (Fuula 116):** (1) **Empowerment**, (2) **Accountability**, (3) **Courage**, fi (4) **Humility**.\n• **Amaloota Dhaabbata Hammataa 10n (Fuula 119–120):** Iccitii hin qabu (*transparent*), loogii hin qabu (*consistent*), fi **mirga hojiin argame kan hojii malee argame caalchisa (*values earned privilege over unearned privilege*)**.",
+            "am": "• **የአካታች ማኅበረሰብ መለያዎች (ገጽ 113–115)፦** ሁሉንም ዜጎች በውሳኔ አሰጣጥ ያሳትፋል (**engages all citizens in decision-making — Q32 = D**)፤ ልዩነቶችን ያከብራል (አናሳዎች እንዲሟሟቱ አያስገድድም — Q26 = D)።\n• **4ቱ የአካታች አመራር ባሕሪያት (ገጽ 116)፦** (1) **Empowerment (ማብቃት)**፣ (2) **Accountability (ተጠያቂነት)**፣ (3) **Courage (ድፍረት)** እና (4) **Humility (ትሕትና)**።\n• **10ሩ የአካታች ድርጅት መለያዎች (ገጽ 119–120)፦** ግልጽ ፖሊሲ ያለው፣ ወጥ የሆነ አሠራር፣ እና **በሥራ የተገኘን ዕውቅና ያለሥራ ከተገኘ የላቀ ዋጋ የሚሰጥ (*values earned privilege over unearned privilege*)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the **4 Key Inclusive Leadership Behaviors** (Page 116): **Empowerment**, **Accountability**, **Courage**, and **Humility**!",
+          "om": "🦅 Furtuu Qormaataa: Amaloota hoggansa hammataa 4n yaadadhu: **Empowerment**, **Accountability**, **Courage**, fi **Humility**!",
+          "am": "🦅 የፈተና ቁልፍ፦ 4ቱን የአካታች አመራር ባሕሪያት አስታውስ፦ **Empowerment**, **Accountability**, **Courage** እና **Humility**!"
+        }
+      },
+      {
+        "lesson_id": "incl_ch4_l3",
+        "title": {
+          "en": "Lesson 3: The 7 Pillars of Inclusion & Indigenous Inclusion (The Inclusion Continuum)",
+          "om": "Barnoota 3: Utubaalee Hammattummaa 7n fi Hammattummaa Aadaa (Inclusion Continuum)",
+          "am": "ትምህርት 3፡ 7ቱ የአካታችነት ምሰሶዎች እና አገር በቀል አካታችነት (Inclusion Continuum)"
+        },
+        "real_life_hook": {
+          "en": "What is the exact definition of Indigenous Inclusion (Page 123)? 'An organizational state that is embraced as a cultural norm, with enterprise-wide workplace strategies as well as a culture that invites the full participation of indigenous people into all aspects of business operations' (Final 2 MCQ Q14 = B)!",
+          "om": "Hiikni sirriin **Indigenous Inclusion** (Fuula 123) maali? Dhaabbata keessatti haala aadaa ta'ee qaxarrii, daldalaa fi hoggansa hunda keessatti hirmaannaa guutuu ummata aadaatiif karra banuudha (Final 2 Q14 = B)!",
+          "am": "የ**Indigenous Inclusion** ትክክለኛ ትርጉም (ገጽ 123) ምንድን ነው? አገር በቀል ሕዝቦችን በሁሉም የሥራና የንግድ ዘርፎች ሙሉ ተሳትፎ እንዲኖራቸው የሚጋብዝ የድርጅት ባሕል ነው (Final 2 Q14 = B)!"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ 4.7 The 7 Pillars of Inclusion & Indigenous Inclusion (Pages 121–125)",
+            "en": "• **The Seven Pillars of Inclusion (Page 121 — Final 1 Q34 = B; Final 2 Q15 = A):**\n  1. **Access:** Explores the importance of a welcoming environment and habits that create it.\n  2. **Attitude:** Willingness to embrace inclusion/diversity and take meaningful action.\n  3. **Choice:** Providing options and autonomy.\n  4. **Partnership:** Collaborative relationships with community and stakeholders.\n  5. **Communication:** Providing information in diverse accessible formats.\n  6. **Policy:** Formal institutional commitment and accountability.\n  7. **Opportunity:** Ensuring equal life chances and career pathways.\n  - ⚠️ *Exam Trap:* **'Employment' is NOT one of the 7 pillars** (it is a goal/outcome!).\n• **Indigenous Inclusion (Pages 122–124 — Final 2 MCQ Q14 = B):**\n  - An organizational state embraced as a cultural norm with enterprise-wide workplace strategies that invite the full participation of indigenous people into all aspects of business operations.\n  - **The 7-Stage Workplace Inclusion Continuum Model (Page 123):** Developed by *Indigenous Works* to depict the roadmap organizations follow to build cultural competency and employ indigenous people.",
+            "om": "• **Utubaalee Hammattummaa 7n (Fuula 121 — Final 1 Q34 = B; Final 2 Q15 = A):**\n  1. **Access**, 2. **Attitude**, 3. **Choice**, 4. **Partnership**, 5. **Communication**, 6. **Policy**, 7. **Opportunity**.\n  - *Kiyyoo Qormaataa:* **'Employment' utubaa torban keessa hin jiru**!\n• **Indigenous Inclusion (Fuula 122–124 — Final 2 Q14 = B):** Dhaabbata keessatti aadaa ta'ee hirmaannaa guutuu ummata aadaa mirkaneessuu.\n• **Inclusion Continuum (Sadarkaalee 7n):** Dhaabbanni tokko akkamitti suuta suutaan hammataa akka ta'u agarsiisa.",
+            "am": "• **7ቱ የአካታችነት ምሰሶዎች (ገጽ 121 — Final 1 Q34 = B; Final 2 Q15 = A)፦**\n  1. **Access**, 2. **Attitude**, 3. **Choice**, 4. **Partnership**, 5. **Communication**, 6. **Policy**, 7. **Opportunity**።\n  - *የፈተና ወጥመድ፦* **'Employment' ከሰባቱ ምሰሶዎች ውስጥ አይካተትም**!\n• **Indigenous Inclusion (ገጽ 122–124 — Final 2 Q14 = B)፦** አገር በቀል ሕዝቦችን በድርጅቱ የሥራ ዘርፎች ሁሉ ሙሉ በሙሉ ማሳተፍ።\n• **Inclusion Continuum (7ቱ ደረጃዎች)፦** አንድ ድርጅት ደረጃ በደረጃ እንዴት አካታች መሆን እንደሚችል የሚያሳይ ሞዴል ነው።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Keep the Seven Pillars in mind: **Access, Attitude, Choice, Partnership, Communication, Policy, and Opportunity**! If you see 'Employment' or 'Income' in that list on the exam, pick it as the odd one out!",
+          "om": "🦅 Furtuu Qormaataa: Utubaalee torban: **Access, Attitude, Choice, Partnership, Communication, Policy, fi Opportunity**! Qormaata irratti 'Employment' yoo arggite isa filadhu!",
+          "am": "🦅 የፈተና ቁልፍ፦ ሰባቱን ምሰሶዎች አስታውስ፦ **Access, Attitude, Choice, Partnership, Communication, Policy እና Opportunity**! በፈተና ላይ 'Employment' ከመጣ ያልሆነው እርሱ ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "incl_ch4_m1",
+        "claim": {
+          "en": "Myth: 'The presence of human rights instruments and laws alone can ensure the full inclusion of PWDs in education and employment.'",
+          "om": "Hubannoo Dogoggoraa: 'Heerri fi seeronni mirga namoomaa qofti jiraachuun isaanii qofti hammattummaa guutuu PWDs barnoota fi hojii keessatti ni mirkaneessa.'",
+          "am": "የተሳሳተ ግንዛቤ፡ 'የሰብዓዊ መብት ሕጎችና ድንጋጌዎች መኖራቸው ብቻ የአካል ጉዳተኞችን በትምህርትና በሥራ ሙሉ በሙሉ አካታች መሆን ያረጋግጣል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Tested verbatim on Haramaya Final Exam 1 T/F Q8 (Source 1207)! Laws alone CANNOT ensure inclusion; without concrete institutional implementation, accessible environments, funding, and positive societal attitudes, laws remain dead letters on paper!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Final 1 T/F Q8 irratti dhufe! Seerri qofti gahaa miti; hojiirra oolmaa qabatamaa, qabeenya, fi ilaalcha gaarii hawaasaa barbaachisa!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሐረማያ ፋይናል ፈተና 1 T/F Q8 ላይ በቀጥታ የወጣ! ሕጎች ብቻቸውን አካታችነትን አያረጋግጡም፤ ተጨባጭ አፈጻጸም፣ ምቹ አካባቢ እና የማኅበረሰብ በጎ አመለካከት ያስፈልጋል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Values, Dimensions & The 7 Pillars",
+        "prompt": {
+          "en": "(1) State the 3 core values and 3 dimensions of inclusive culture. (2) Name the 4 key inclusive leadership behaviors. (3) Recite the 7 Pillars of Inclusion.",
+          "om": "(1) Safartuulee 3n fi kallattiiwwan aadaa hammataa 3n himi. (2) Amaloota hoggansa hammataa 4n tarreessi. (3) Utubaalee Hammattummaa 7n himi.",
+          "am": "(1) 3ቱን መሠረታዊ እሴቶች እና 3ቱን የአካታች ባሕል ገጽታዎች ጥቀስ። (2) 4ቱን የአካታች አመራር ባሕሪያት ዘርዝር። (3) 7ቱን የአካታችነት ምሰሶዎች ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Values:** Representation, Receptivity, Fairness. **Dimensions:** Universal Design, Recruitment/Training/Advancement, Workplace Accommodations & Accessibility.\n(2) **Empowerment, Accountability, Courage, and Humility**.\n(3) **Access, Attitude, Choice, Partnership, Communication, Policy, and Opportunity**.",
+          "om": "✅ (1) **Values:** Representation, Receptivity, Fairness. **Dimensions:** Universal Design, Recruitment, Workplace Accommodations.\n(2) **Empowerment, Accountability, Courage, fi Humility**.\n(3) **Access, Attitude, Choice, Partnership, Communication, Policy, fi Opportunity**.",
+          "am": "✅ (1) **እሴቶች፦** Representation, Receptivity, Fairness። **ገጽታዎች፦** Universal Design, Recruitment, Workplace Accommodations።\n(2) **Empowerment, Accountability, Courage እና Humility**።\n(3) **Access, Attitude, Choice, Partnership, Communication, Policy እና Opportunity**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

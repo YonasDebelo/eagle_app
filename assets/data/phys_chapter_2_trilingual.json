@@ -1,0 +1,224 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "PHYS 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 2: Kinematics and Dynamics of Particles",
+      "om": "Boqonnaa 2: Kaayinimaatiksii fi Daayinaamiksii Suudoowwanii (Kinematics & Dynamics)",
+      "am": "ምዕራፍ 2፡ የቅንጣቶች ካይነማቲክስ እና ዳይናሚክስ (Kinematics & Dynamics)"
+    },
+    "mission": {
+      "en": "Master 1D/2D Kinematics (Average Speed vs. Velocity, Constant Acceleration, Free Fall, Projectile Motion [h, R, t_tot]), Particle Dynamics (Newton's 3 Laws, Static vs. Kinetic Friction, Inclined Planes, Tension Equilibrium, Uniform Circular Motion a_c = v²/r), Universal Gravitation, Kepler's 3 Laws & Weightlessness, Work-Energy Theorem, Conservation of Mechanical Energy, Power (P = F⃗ · v⃗), Linear Momentum & Impulse, Elastic vs. Inelastic Collisions, and Center of Mass.",
+      "om": "1D/2D Kinematics (Average Speed vs. Velocity, Constant Acceleration, Free Fall, Projectile Motion [h, R, t_tot]), Particle Dynamics (Seerota Newton 3n, Friction, Inclined Planes, Tension, Uniform Circular Motion a_c = v²/r), Universal Gravitation, Seerota Kepler 3n, Work-Energy Theorem, Conservation of Mechanical Energy, Power (P = F⃗ · v⃗), Momentum, Collisions, fi Center of Mass sirriitti hubadhu.",
+      "am": "1D/2D ካይነማቲክስ (Average Speed vs. Velocity, Constant Acceleration, Free Fall, Projectile Motion [h, R, t_tot])፣ ዳይናሚክስ (የኒውተን 3 ሕጎች፣ ሰበቃ/Friction፣ ዘንባዳ ወለል፣ Tension፣ ክብ እንቅስቃሴ a_c = v²/r)፣ የجاذبية ሕግ፣ የኬፕለር 3 ሕጎች፣ Work-Energy Theorem፣ Power (P = F⃗ · v⃗)፣ ሞเมนተም፣ ግጭቶች (Collisions) እና Center of Mass በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 2 is the #1 largest chapter in General Physics (Pages 15–61) and accounts for 55% to 65% of the Haramaya University Physics Midterm Exam! Every HU Midterm tests the harmonic mean round-trip average speed trap (5 m/s there, 3 m/s back = 3.75 m/s!), projectile motion (especially R = 3h and complementary angles θ and 90° - θ!), the 300 N cement bag tension equilibrium, friction on an inclined plane, astronauts' weightlessness in orbit, the ramp work-energy problem with friction, elastic vs. perfectly inelastic collisions, and center of mass!",
+      "om": "Boqonnaan 2 koorsii General Physics keessatti boqonnaa isa guddaadha (Fuula 15–61) fi qormaata Mid Yuunivarsiitii Haramaayaa keessaa %55 hanga %65 qabata! Gaaffileen Average speed (5 m/s fi 3 m/s = 3.75 m/s!), Projectile (R = 3h), Tension kiisha simintoo 300 N, Inclined plane, Weightlessness, Work-Energy, Collisions, fi Center of Mass qormaata Mid hunda irratti dhufu!",
+      "am": "ምዕራፍ 2 በGeneral Physics ውስጥ ትልቁ ምዕራፍ ሲሆን (ገጽ 15–61)፣ በሐረማያ ዩኒቨርሲቲ የፊዚክስ ሚድ ፈተና ከ55% እስከ 65% የሚሆነውን ድርሻ ይይዛል! የAverage speed ወጥመድ (5 m/s እና 3 m/s = 3.75 m/s!)፣ ፕሮเจክታይል (R = 3h)፣ የ300 N የሲሚንቶ ከረጢት Tension፣ ዘንባዳ ወለል፣ Weightlessness፣ Work-Energy፣ ግጭቶችና Center of Mass በየዓመቱ የሚጠየቁ ናቸው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🚀",
+        "title_en": "1. 1D & 2D Kinematics: Average Speed/Velocity, Constant Acceleration, Free Fall & Projectiles",
+        "title_om": "1. 1D & 2D Kinematics: Average Speed/Velocity, Constant Acceleration, Free Fall fi Projectiles",
+        "title_am": "1. 1D እና 2D ካይነማቲክስ፦ Average Speed/Velocity፣ Constant Acceleration፣ Free Fall እና ፕሮጀክታይል"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "2. Particle Dynamics: Newton's 3 Laws, Friction (μ_s, μ_k), Inclined Planes & Tension Equilibrium",
+        "title_om": "2. Particle Dynamics: Seerota Newton 3n, Rigata (μ_s, μ_k), Inclined Planes fi Tension",
+        "title_am": "2. ዳይናሚክስ፦ የኒውተን 3 ሕጎች፣ ሰበቃ (μ_s, μ_k)፣ ዘንባዳ ወለል እና የTension ሚዛን"
+      },
+      {
+        "icon": "🪐",
+        "title_en": "3. Circular Motion (a_c = v²/r), Universal Gravitation, Kepler's 3 Laws & Weightlessness",
+        "title_om": "3. Circular Motion (a_c = v²/r), Gravitation, Seerota Kepler 3n fi Weightlessness",
+        "title_am": "3. ክብ እንቅስቃሴ (a_c = v²/r)፣ የስበት ሕግ፣ የኬፕለር 3 ሕጎች እና Weightlessness"
+      },
+      {
+        "icon": "💥",
+        "title_en": "4. Work, Energy, Power (P = F⃗ · v⃗), Impulse-Momentum, Collisions & Center of Mass",
+        "title_om": "4. Hojii, Anniisaa, Power (P = F⃗ · v⃗), Momentum, Walitti Bu'iinsa (Collisions) fi Center of Mass",
+        "title_am": "4. ሥራ፣ ጉልበት፣ Power (P = F⃗ · v⃗)፣ ሞመንተም፣ ግጭቶች (Collisions) እና Center of Mass"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Page 18 Example & Ch 2 Review Q2!)",
+      "question": {
+        "en": "Part 1 (Page 18): A person walks along a straight line from A to B at a constant speed of 5 m/s, and then back from B to A at a constant speed of 3 m/s. What are his average speed and average velocity over the entire round trip?\nPart 2 (Page 61 Q2): A projectile is fired so that its horizontal range R is equal to three times its maximum height (R = 3h). What is the angle of projection θ?",
+        "om": "Kutaa 1 (Fuula 18): Namni tokko A irraa gara B'tti saffisa 5 m/s tiin deemee, B irraa gara A'tti immoo 3 m/s tiin deebi'e. Average speed fi average velocity imala guutuu meeqa?\nKutaa 2 (Fuula 61 Q2): Projectile tokko fageenyi dalgee isaa (R) ol-ka'iinsa guddaa isaa dachaa sadii (R = 3h) akka ta'utti darbatame. Kofni darbachuu θ meeqa?",
+        "am": "ክፍል 1 (ገጽ 18)፦ አንድ ሰው ከA ወደ B በ5 m/s ሄዶ፣ ከB ወደ A ደግሞ በ3 m/s ተመለሰ። የሙሉ ጉዞው Average speed እና Average velocity ስንት ናቸው?\nክፍል 2 (ገጽ 61 Q2)፦ አንድ ፕሮጀክታይል አግድም ርቀቱ (R) ከከፍተኛ ከፍታው ሦስት እጥፍ (R = 3h) እንዲሆን ተወነጨፈ። የተወነጨፈበት አንግል θ ስንት ነው?"
+      },
+      "options": [
+        "A) Avg speed = 4.00 m/s, Avg velocity = 4.00 m/s; Angle θ = 45°",
+        "B) Avg speed = 3.75 m/s, Avg velocity = 0 m/s; Angle θ = tan⁻¹(4/3) = 53.13°",
+        "C) Avg speed = 3.75 m/s, Avg velocity = 3.75 m/s; Angle θ = 37°",
+        "D) Avg speed = 4.00 m/s, Avg velocity = 0 m/s; Angle θ = 60°"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Round-Trip Average Speed Trap (Page 18):** NEVER average 5 and 3 to get 4! For equal distances x, **v_av = 2v₁v₂ / (v₁ + v₂) = 2(5)(3) / (5 + 3) = 30 / 8 = 3.75 m/s**! And since he returns to his starting point (Δr⃗ = 0), **Average Velocity = 0 m/s**!\n2. **Projectile R = n·h Shortcut (Page 61 Q2):** Since R = (u² · 2 sin θ cos θ)/g and h = (u² sin²θ)/(2g), dividing R by h gives the universal golden identity:\n   👉 **R / h = 4 / tan θ  ⇔  tan θ = 4h / R**!\n   When **R = 3h**, **tan θ = 4h / (3h) = 4/3 ⇒ θ = tan⁻¹(4/3) ≈ 53.13° (53°)**!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Kiyyoo Average Speed (Fuula 18)**: 5 fi 3 walitti ida'anii 2'f hiruun (4 m/s) DOGOGGORA! Foormulaa imala deebii: **v_av = 2v₁v₂ / (v₁ + v₂) = 2(5)(3)/(5+3) = 30/8 = 3.75 m/s**! Bakka ka'umsaatti waan deebi'eef **Average Velocity = 0 m/s**!\n2. **Foormulaa Warqee Projectile (R fi h — Fuula 61 Q2)**: Yeroo hunda **tan θ = 4h / R**! Yoo **R = 3h** ta'e, **tan θ = 4h / (3h) = 4/3 ⇒ θ = 53.13° (53°)**!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **የAverage Speed ወጥመድ (ገጽ 18)**፦ 5 እና 3ን ደምሮ ለ2 ማካፈል (4 m/s) ስህተት ነው! ለደርሶ መልስ ጉዞ፦ **v_av = 2v₁v₂ / (v₁ + v₂) = 2(5)(3)/(5+3) = 30/8 = 3.75 m/s**! ወደ መነሻው ስለተመለሰ ደግሞ **Average Velocity = 0 m/s**!\n2. **የProjectile R እና h ወርቃማ ቀመር (ገጽ 61 Q2)**፦ ምንጊዜም **tan θ = 4h / R**! ስለዚህ **R = 3h** ሲሆን፣ **tan θ = 4h / (3h) = 4/3 ⇒ θ = 53.13° (53°)**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch2_l1",
+        "title": {
+          "en": "Lesson 1: 1D & 2D Kinematics, Constant Acceleration, Free Fall & Projectile Motion",
+          "om": "Barnoota 1: 1D & 2D Kinematics, Constant Acceleration, Free Fall fi Projectile Motion",
+          "am": "ትምህርት 1፡ 1D እና 2D ካይነማቲክስ፣ Constant Acceleration፣ Free Fall እና ፕሮጀክታይል"
+        },
+        "real_life_hook": {
+          "en": "🎯 Complementary Projectile Angles θ and (90° - θ) (Chapter 2 Review Q3, Page 61): If two projectiles are fired with the same initial speed u, one at angle **θ** (say 30°) and the other at **90° - θ** (60°):\n• **(a) Do they strike the ground at the same distance (Range R)?** **YES!** Because sin(2(90° - θ)) = sin(180° - 2θ) = sin(2θ), both have the **EXACT SAME RANGE R**!\n• **(b) Are they in the air for the same time interval (t_tot)?** **NO!** Because t_tot = (2u sin θ)/g and sin θ ≠ sin(90° - θ) (unless θ = 45°), the higher-angle projectile stays in the air longer!",
+          "om": "🎯 Kofoota Projectile θ fi (90° - θ) (Fuula 61 Q3): Projectiles lama saffisa jalqabaa walfakkaataa u tiin kofa **θ** (fkn 30°) fi **90° - θ** (60°) irratti yoo darbataman:\n• **(a) Fageenya dalgee (Range R) wal-qixa deemu?** **EEYYEE!** (sin(180° - 2θ) = sin 2θ waan ta'eef Range R isaanii wal-qixa!).\n• **(b) Yeroo wal-qixa qilleensa irra turuu (t_tot)?** **LAKKI!** Inni kofa guddaa qabu yeroo dheeraa qilleensa irra tura!",
+          "am": "🎯 ተሟሟይ የፕሮጀክታይል አንግሎች θ እና (90° - θ) (ገጽ 61 Q3)፦ ሁለት ፕሮጀክታይሎች በተመሳሳይ የመነሻ ፍጥነት u በአንግል **θ** (ለምሳሌ 30°) እና **90° - θ** (60°) ቢወነጨፉ፦\n• **(a) እኩል አግድም ርቀት (Range R) ይጓዛሉ?** **አዎ!** (sin(180° - 2θ) = sin 2θ ስለሆነ እኩል Range R አላቸው!)።\n• **(b) በአየር ላይ እኩል ጊዜ (t_tot) ይቆያሉ?** **አይቆዩም!** ትልቅ አንግል ያለው በአየር ላይ ብዙ ጊዜ ይቆያል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏎️ 2.1.1–2.1.3 Displacement, Velocity, Constant Acceleration & Free Fall",
+            "en": "• **Displacement (Δr⃗ = r⃗_f - r⃗_i — Vector) vs. Distance (S — Scalar path length):**\n  - **Average Velocity:** **v⃗_av = Δr⃗ / Δt** | **Instantaneous Velocity:** **v⃗ = lim_(Δt → 0) Δr⃗ / Δt = dr⃗ / dt**.\n  - **Average Speed:** **v_av = Total Distance (S) / Total Time (Δt)** | **Instantaneous Speed:** **v = |v⃗|** (magnitude of instantaneous velocity).\n  - **Average Acceleration:** **a⃗_av = Δv⃗ / Δt** | **Instantaneous Acceleration:** **a⃗ = lim_(Δt → 0) Δv⃗ / Δt = dv⃗ / dt**.\n• **The 4 Constant Acceleration Equations (Page 19):**\n  1. **v_f = v_i + a·t**\n  2. **v_av = (v_i + v_f) / 2**  and  **Δr = [(v_i + v_f) / 2] · t**\n  3. **Δr = v_i·t + ½a·t²**\n  4. **v_f² = v_i² + 2a·Δr**\n  - *2D Activity (Page 21):* At t = 0, r⃗_i = 0 and v⃗_i = (3î - 2ĵ) m/s; at t = 3 s, v⃗_f = (9î + 7ĵ) m/s:\n    • (a) **a⃗ = (v⃗_f - v⃗_i) / t = [(9-3)î + (7-(-2))ĵ] / 3 = (2î + 3ĵ) m/s²**!\n    • (b) **r⃗(3) = v⃗_i(3) + ½a⃗(3)² = (9î - 6ĵ) + (9î + 13.5ĵ) = (18î + 7.5ĵ) m** → Coordinates: **(18 m, 7.5 m)**!\n• **Free Fall Motion (Page 21):** Motion under gravity alone (neglecting air resistance) with constant downward acceleration **a_y = -g = -9.8 m/s²**. (Note: g is **greater at the poles than at the equator** and **greater at sea level than atop a mountain**!).",
+            "om": "• **Foormulaawwan Constant Acceleration 4n (Fuula 19)**:\n  1. **v_f = v_i + at** | 2. **Δr = [(v_i + v_f)/2]t** | 3. **Δr = v_i·t + ½at²** | 4. **v_f² = v_i² + 2aΔr**.\n• **Activity Fuula 21**: v⃗_i = (3î - 2ĵ) m/s, v⃗_f = (9î + 7ĵ) m/s, t = 3 s:\n  - (a) **a⃗ = (v⃗_f - v⃗_i)/3 = (2î + 3ĵ) m/s²**.\n  - (b) **r⃗ = v⃗_i·t + ½a⃗t² = (18î + 7.5ĵ) m**!\n• **Free Fall (Fuula 21)**: a_y = -g = -9.8 m/s² (g'n **bantii lafaa/poles** irratti mudhii lafaa/equator irra caala; akkasumas sadarkaa galaanaa irratti fiixee gaaraa irra caala!).",
+            "am": "• **4ቱ የConstant Acceleration ቀመሮች (ገጽ 19)**፦\n  1. **v_f = v_i + at** | 2. **Δr = [(v_i + v_f)/2]t** | 3. **Δr = v_i·t + ½at²** | 4. **v_f² = v_i² + 2aΔr**።\n• **የገጽ 21 ተግባር**፦ v⃗_i = (3î - 2ĵ) m/s, v⃗_f = (9î + 7ĵ) m/s, t = 3 s፦\n  - (a) **a⃗ = (v⃗_f - v⃗_i)/3 = (2î + 3ĵ) m/s²**።\n  - (b) **r⃗ = v⃗_i·t + ½a⃗t² = (18î + 7.5ĵ) m**!\n• **Free Fall (ገጽ 21)**፦ a_y = -g = -9.8 m/s² (g **በዋልታዎች/poles** ላይ ከምድር ወገብ ይበልጣል፤ እንዲሁም በባሕር ወለል ላይ ከተራራ ጫፍ ይበልጣል!)።"
+          },
+          
+          {
+            "badge": "🎯 2.1.4 Projectile Motion Master Equations (Pages 22–25)",
+            "en": "• **2 Basic Assumptions of Projectile Motion:** (1) Free-fall acceleration **g is constant and directed downward** (**a_x = 0, a_y = -g**); (2) **Air resistance is negligible**. Trajectory is a **downward parabola**.\n• **At the Peak (Maximum Height h — Activity 1, Page 25):**\n  - Vertical velocity is zero (**v_y = 0**), so the velocity at the top is purely horizontal: **v⃗_top = u_x î = (u cos θ)î** (e.g., for u⃗ = (10î + 15ĵ) m/s, at the top **v⃗ = 10î m/s**!).\n  - Acceleration at the top is STILL **a⃗ = -gĵ = -9.8ĵ m/s²** (NEVER zero!).\n• **Core Projectile Formulas:**\n  1. **Horizontal Position & Velocity:** **x(t) = (u cos θ)t**  and  **v_x = u cos θ = constant**.\n  2. **Vertical Position & Velocity:** **y(t) = (u sin θ)t - ½gt²**  and  **v_y = u sin θ - gt**.\n  3. **Time to Reach Maximum Height:** **t_peak = (u sin θ) / g** (Total flight time on level ground: **t_tot = 2t_peak = (2u sin θ) / g**).\n  4. **Maximum Height (h):** **h = (u² sin²θ) / (2g)**.\n  5. **Horizontal Range (R):** **R = (u² sin 2θ) / g** (Maximum range occurs at **θ = 45°**, where **R_max = u² / g**! E.g., Activity 2, Page 25: if R_max = 15 m and u = 3 m/s, then **g = u² / R_max = 9 / 15 = 0.6 m/s²**!).\n  6. **Golden Ratio Connecting R and h:** **tan θ = 4h / R**!",
+            "om": "• **Fiixee Projectile Irratti (Peak — Activity 1, Fuula 25)**:\n  - **v_y = 0**, garuu **v_x = u cos θ** hin jijjiiramu (fkn: u⃗ = 10î + 15ĵ yoo ta'e, fiixee irratti **v⃗ = 10î m/s**!).\n  - Fiixee irratti **a⃗ = -9.8ĵ m/s²** dha (TASUMA 0 miti!).\n• **Foormulaawwan Projectile**:\n  - **t_peak = (u sin θ)/g** | **t_tot = (2u sin θ)/g**\n  - **h = (u² sin²θ) / (2g)** | **R = (u² sin 2θ) / g** (**θ = 45°** irratti **R_max = u² / g**)\n  - **Hariiroo R fi h**: **tan θ = 4h / R**!",
+            "am": "• **በፕሮጀክታይል ከፍተኛ ጫፍ ላይ (Peak — Activity 1፣ ገጽ 25)**፦\n  - **v_y = 0** ሲሆን **v_x = u cos θ** ግን አይቀየርም (ለምሳሌ፦ ለu⃗ = 10î + 15ĵ፣ በከፍተኛው ጫፍ ላይ **v⃗ = 10î m/s** ነው!)።\n  - በከፍተኛው ጫፍ ላይ **a⃗ = -9.8ĵ m/s²** ነው (በፍጹም 0 አይሆንም!)።\n• **የፕሮጀክታይል ቀመሮች**፦\n  - **t_peak = (u sin θ)/g** | **t_tot = (2u sin θ)/g**\n  - **h = (u² sin²θ) / (2g)** | **R = (u² sin 2θ) / g** (በ**θ = 45°** ላይ **R_max = u² / g**)\n  - **የR እና h ግንኙነት**፦ **tan θ = 4h / R**!"
+          }
+
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Chapter 2 Review Q1, Page 61): A fish has r⃗_i = (10î - 4ĵ) m and v⃗_i = (4î + ĵ) m/s. After t = 20 s of constant acceleration, v⃗_f = (20î - 5ĵ) m/s:\n• (a) **a⃗ = (v⃗_f - v⃗_i)/20 = [(20-4)î + (-5-1)ĵ]/20 = (0.8î - 0.3ĵ) m/s²**!\n• (b) Position at **t = 25 s**: **r⃗(25) = r⃗_i + v⃗_i(25) + ½a⃗(25)² = (10î - 4ĵ) + (100î + 25ĵ) + (250î - 93.75ĵ) = (360î - 72.75ĵ) m**!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 2 Q1 (Fuula 61): (a) **a⃗ = (0.8î - 0.3ĵ) m/s²**; (b) Yeroo t = 25 s: **r⃗(25) = r⃗_i + v⃗_i(25) + ½a⃗(625) = (360î - 72.75ĵ) m**!",
+          "am": "🦅 የምዕራፍ 2 ክለሳ ጥያቄ 1 ቁልፍ (ገጽ 61)፦ (a) **a⃗ = (0.8î - 0.3ĵ) m/s²**፤ (b) በt = 25 s ላይ፦ **r⃗(25) = r⃗_i + v⃗_i(25) + ½a⃗(625) = (360î - 72.75ĵ) m**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch2_l2",
+        "title": {
+          "en": "Lesson 2: Newton's Laws, Friction, Circular Motion, Gravitation & Kepler's Laws",
+          "om": "Barnoota 2: Seerota Newton, Rigata, Circular Motion, Gravitation fi Seerota Kepler",
+          "am": "ትምህርት 2፡ የኒውተን ሕጎች፣ ሰበቃ፣ ክብ እንቅስቃሴ፣ ስበት እና የኬፕለር ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "🛰️ Why Do Astronauts Feel Weightless in an Orbiting Space Station? (Module Page 42–43 Self-Diagnostic Trap!): Look at the 4 options on Page 42: *'There is no gravity in space... Space is a vacuum...'* The module warns in bold capital letters: **(MIND YOU: NONE OF THEM ARE ANSWERS!)** Astronauts feel weightless because they and the space station are in a state of **perpetual free fall** where **all contact forces (normal force pushing against their body) are removed**—ONLY the non-contact force of gravity acts on them!",
+          "om": "🛰️ Astronauts Space Station Keessatti Maaliif Ulfaatina-Dhabeessa (Weightless) Ta'u? (Kiyyoo Fuula 42–43!): Sababa 'gravity'n hin jirreef' ykn 'vacuum ta'eef' kan jedhu **HUNDI SOBA**! Astronauts weightless kan ta'aniif **free fall wal-irraa hin cinne** keessa waan jiraniif **humnoonni tuqaa (contact forces / normal force) hundi waan irraa dhabamaniifi**!",
+          "am": "🛰️ በጠፈር ጣቢያ ውስጥ ያሉ ጠፈርተኞች ለምን ክብደት አልባ (Weightless) ይሆናሉ? (የገጽ 42–43 ወጥመድ!)፦ 'ስበት ስለሌለ' ወይም 'ቫክዩም ስለሆነ' የሚሉት ምርጫዎች **ሁሉም ሐሰት ናቸው**! ክብደት አልባ የሚሰማቸው በ**ነፃ ውድቀት (free fall)** ላይ ስለሆኑና በሰውነታቸው ላይ የሚገፋ **ምንም የንክኪ ኃይል (contact/normal force) ስለሌለ** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 2.2.1–2.2.3 The 4 Fundamental Interactions, Newton's 3 Laws, Friction & Inclined Planes",
+            "en": "• **4 Fundamental Interactions of Nature (Page 27 & 38):**\n  1. **Strong Nuclear Force** (strongest)\n  2. **Electromagnetic Force**\n  3. **Weak Nuclear Force**\n  4. **Gravitational Force** (**weakest** of the four basic forces!).\n• **Contact Forces** (muscular, frictional, normal, applied, tension, spring, air resistance) vs. **Non-Contact / Field Forces** (gravitational, magnetic, electrostatic).\n• **Newton's 3 Laws of Motion (1687 — Pages 29–32):**\n  1. **1st Law (Law of Inertia):** With no net force (**∑F⃗ = 0**), an object moves at constant velocity (**a⃗ = 0**).\n  2. **2nd Law:** **∑F⃗ = m·a⃗** (acceleration is in the direction of the net force).\n  3. **3rd Law (Action–Reaction):** **F⃗_BA = -F⃗_AB**. Action and reaction forces **always exist in pairs**, **never cancel each other** because they **act on DIFFERENT objects**!\n• **Static vs. Kinetic Friction (Page 32–34):**\n  - **Static Friction:** **f_s ≤ f_(s,max) = μ_s N** | **Kinetic Friction:** **f_k = μ_k N** (always **μ_k < μ_s**, and nearly independent of contact area!).\n• **Block Sliding Down an Incline of Angle θ (Example 2, Page 36):**\n  - Normal force: **N = mg cos θ**.\n  - **(a) Frictionless incline:** **a = g sin θ**.\n  - **(b) Incline with kinetic friction μ_k:** **a = g(sin θ - μ_k cos θ)**!\n• **300 N Cement Bag in Equilibrium (Example 1, Page 35):** For θ₁ = 53°, θ₂ = 37°, and W = 300 N: **T₃ = W = 300 N**, **T₁ = W cos 37° = 240 N**, and **T₂ = W cos 53° = 180 N**!",
+            "om": "• **Humnoota Bu'uuraa Uumamaa 4n**: Strong nuclear (isa cimaa), Electromagnetic, Weak nuclear, fi **Gravitational (isa BAAY'EE LAAFAA / weakest)**!\n• **Seerota Newton 3n**: (1) Law of Inertia (∑F⃗ = 0 ⇔ a⃗ = 0), (2) **∑F⃗ = ma⃗**, (3) **F⃗_BA = -F⃗_AB** (action fi reaction qaamolee ADDA ADDAA irratti hojjetu!).\n• **Inclined Plane (Fuula 36)**: **N = mg cos θ**; rigata malee **a = g sin θ**; rigata waliin **a = g(sin θ - μ_k cos θ)**!\n• **Kiisha Simintoo 300 N (Fuula 35)**: θ₁ = 53°, θ₂ = 37° ➔ **T₃ = 300 N**, **T₁ = 240 N**, **T₂ = 180 N**!",
+            "am": "• **4ቱ መሠረታዊ የተፈጥሮ ኃይሎች**፦ Strong nuclear (ጠንካራው)፣ Electromagnetic፣ Weak nuclear እና **Gravitational (ከአራቱ እጅግ ደካማው / weakest)**!\n• **የኒውተን 3 ሕጎች**፦ (1) የኢነርሺያ ሕግ (∑F⃗ = 0 ⇔ a⃗ = 0)፣ (2) **∑F⃗ = ma⃗**፣ (3) **F⃗_BA = -F⃗_AB** (ድርጊትና ግብረ-መልስ በተለያዩ አካላት ላይ ያርፋሉ!)።\n• **ዘንባዳ ወለል (Inclined Plane — ገጽ 36)**፦ **N = mg cos θ**፤ ያለ ሰበቃ **a = g sin θ**፤ ከሰበቃ ጋር **a = g(sin θ - μ_k cos θ)**!\n• **የ300 N የሲሚንቶ ከረጢት (ገጽ 35)**፦ θ₁ = 53°, θ₂ = 37° ➔ **T₃ = 300 N**, **T₁ = 240 N**, **T₂ = 180 N**!"
+          },
+          {
+            "badge": "🪐 2.2.4–2.2.6 Uniform Circular Motion, Universal Gravitation & Kepler's 3 Laws",
+            "en": "• **Uniform Circular Motion (Page 37–38):** Constant speed v in a circle of radius r, but **accelerating because the direction of velocity is continuously changing**!\n  - **Velocity (v⃗):** Always **tangent** to the circle (**v = 2πr / T**).\n  - **Centripetal Acceleration (a_c):** Always points **radially inward toward the center**:\n    **a_c = v² / r = 4π²r / T²**\n    *(Activity, Page 38: For r = 1.06 m and v = 20 m/s, **a_c = 20² / 1.06 = 377.4 m/s²**!).*\n• **Newton's Law of Universal Gravitation (Page 38–40):**\n  **F = G m₁m₂ / r²**  and  **g = GM_E / r²**\n  (where **G = 6.674 × 10⁻¹¹ N·m²/kg²**).\n• **Kepler's 3 Laws of Planetary Motion (Based on Tycho Brahe's data — Page 40–42):**\n  1. **First Law (Law of Orbits — 1609):** Every planet orbits the Sun in an **ellipse**, with the **Sun at one focus**.\n  2. **Second Law (Law of Areas — 1609):** The radius vector from the Sun to a planet **sweeps out equal areas in equal intervals of time**. Therefore, a planet moves **FASTEST when closest to the Sun (perihelion)** and **SLOWEST when farthest from the Sun (aphelion)**!\n  3. **Third Law (Law of Harmony — 1619):** The square of a planet's orbital period T is proportional to the cube of its average distance R from the Sun:\n     **T² / R³ = constant** (In Earth years and Astronomical Units [AU], **T² / R³ = 1.00 yr²/AU³** for every planet orbiting the Sun!).",
+            "om": "• **Uniform Circular Motion (Fuula 37–38)**: Saffisni (speed) dhaabbataa ta'us, **kallattiin velocity waan jijjiiramuuf** centripetal acceleration gara handhuuraatti qajeelu qaba: **a_c = v² / r** fi **T = 2πr / v**.\n• **Universal Gravitation**: **F = G m₁m₂ / r²** fi **g = GM / r²** (G = 6.674 × 10⁻¹¹ N·m²/kg²).\n• **Seerota Kepler 3n (Fuula 40–42)**:\n  1. **1st Law (Law of Orbits)**: Marmaarsi pilaaneetotaa **ellipse** dha (Aduun focus tokko irra jirti).\n  2. **2nd Law (Law of Areas)**: Yeroo wal-qixa keessatti bal'ina wal-qixa haxaa'a ➔ Pilaaneetiin yeroo **Aduutti dhiyaattu BAAY'EE ARIIFATTI (fastest)**, yeroo **fagaattu immoo SUUTA deemti (slowest)**!\n  3. **3rd Law (Law of Harmony)**: **T² / R³ = constant** (pilaaneetota hundaaf wal-qixa!).",
+            "am": "• **Uniform Circular Motion (ገጽ 37–38)**፦ ፍጥነቱ (speed) ቋሚ ቢሆንም **አቅጣጫው ስለሚቀያየር** ወደ ማዕከሉ የሚያመለክት Centripetal acceleration አለው፦ **a_c = v² / r** እና **T = 2πr / v**።\n• **Universal Gravitation**፦ **F = G m₁m₂ / r²** እና **g = GM / r²** (G = 6.674 × 10⁻¹¹ N·m²/kg²)።\n• **የኬፕለር 3 ሕጎች (ገጽ 40–42)**፦\n  1. **1ኛ ሕግ (Law of Orbits)**፦ የፕላኔቶች ምህዋር **ኤሊፕስ (ellipse)** ነው።\n  2. **2ኛ ሕግ (Law of Areas)**፦ በእኩል ጊዜ ውስጥ እኩል ስፋት ይጠርጋል ➔ ፕላኔቷ **ለፀሐይ ስትቀርብ በጣም ትፈጥናለች (fastest)**፣ **ስትርቅ ደግሞ ትዘገያለች (slowest)**!\n  3. **3ኛ ሕግ (Law of Harmony)**፦ **T² / R³ = constant** (ለሁሉም ፕላኔቶች እኩል ነው!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If a planet's average distance from the Sun is **R = 4 AU**, what is its orbital period T in Earth years? By Kepler's Third Law, T² = R³ = 4³ = 64 ⇒ **T = 8 Earth years**!",
+          "om": "🦅 Furtuu Qormaataa: Fageenyi pilaaneetii tokkoo R = 4 AU yoo ta'e, T² = R³ = 4³ = 64 ⇒ **T = waggaa 8**!",
+          "am": "🦅 የፈተና ቁልፍ፦ የአንዲት ፕላኔት ርቀት R = 4 AU ቢሆን፣ T² = R³ = 4³ = 64 ⇒ **T = 8 ዓመት**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch2_l3",
+        "title": {
+          "en": "Lesson 3: Work, Energy, Conservation of Mechanical Energy & Power",
+          "om": "Barnoota 3: Hojii (Work), Anniisaa, Conservation of Mechanical Energy fi Power",
+          "am": "ትምህርት 3፡ ሥራ (Work)፣ ጉልበት (Energy)፣ Conservation of Mechanical Energy እና Power"
+        },
+        "real_life_hook": {
+          "en": "🚗 The Older Car vs. Newer Car Power Ratio (Module Example, Page 50–51): An older car accelerates from rest to speed **v** in 10 seconds. A newer car of the same mass accelerates from rest to **2v** in the same 10 seconds. What is the ratio of the power of the newer car to that of the older car?\nSince W = ΔK = ½mv² and v_new = 2v, **K_new = ½m(2v)² = 4(½mv²) = 4 K_old**, so **P_new / P_old = 4**!",
+          "om": "🚗 Fakkeenya Moojulii Fuula 50–51: Konkolaataan durii boqonnaa irraa gara **v**'tti sekondii 10 keessatti ariifata; konkolaataan haaraan immoo yeroo walfakkaataa keessatti gara **2v**'tti ariifata. Hariiroon Power (P_new / P_old) meeqa?\nSababa W = ΔK = ½mv² ta'eef, saffisni dachaa 2 (2v) yeroo ta'u **Power dachaa 2² = 4** ta'a (**P_new / P_old = 4**)!",
+          "am": "🚗 የሞጁሉ ምሳሌ (ገጽ 50–51)፦ የድሮ መኪና በ10 ሰከንድ ከ0 ወደ **v** ሲፈጥን፣ አዲሱ መኪና ደግሞ በተመሳሳይ ጊዜ ከ0 ወደ **2v** ይፈጥናል። የአዲሱና የድሮው መኪና የPower ንጽጽር (P_new / P_old) ስንት ነው?\nW = ΔK = ½mv² ስለሆነ፣ ፍጥነቱ በ2 እጥፍ (2v) ሲጨምር **Power በ2² = 4 እጥፍ** ይጨምራል (**P_new / P_old = 4**)!"
+        },
+        "key_points": [
+          {
+            "badge": "⚡ 2.3.1–2.3.2 Work, Hooke's Law, Work-Energy Theorem, Mechanical Energy & Power",
+            "en": "• **Work Done by a Constant Force (Page 45):**\n  **W = F⃗ · Δr⃗ = |F⃗| |Δr⃗| cos θ** (SI unit: **Joule [J] = N·m**; scalar quantity).\n  - Work is **positive** when 0° ≤ θ < 90°; **zero** when θ = 90° (e.g., normal force or centripetal force does ZERO work!); and **negative** when 90° < θ ≤ 180° (e.g., friction).\n  - **Graphical Rule (Page 46):** Work done by a variable force F_x(x) is the **AREA under the F_x vs. x graph**!\n• **Spring Force (Hooke's Law — Page 45–46):**\n  - Restoring force: **F_s = -kx**.\n  - Work done by the spring from x_i to x_f: **W_s = ½kx_i² - ½kx_f²** (Work done by external applied force: **W_app = ½kx_f² - ½kx_i²**).\n• **Kinetic Energy & Work–Kinetic Energy Theorem (Page 46–48):**\n  - **KE = ½mv²**\n  - **Work–Energy Theorem:** **W_net = ΔKE = ½mv_f² - ½mv_i²**!\n• **Gravitational Potential Energy & Conservation of Mechanical Energy (Page 48–49):**\n  - **U_g = mgy**\n  - **Without friction (only conservative forces):** **K_f + U_f = K_i + U_i  ⇔  ½mv_f² + mgy_f = ½mv_i² + mgy_i**.\n  - **With kinetic friction f_k over distance d (Example, Page 49):**\n    **ΔK + ΔU = -f_k · d**\n    *(In the Page 49 ramp example: m = 3 kg, d = 1 m, θ = 30° [so h_i = d sin 30° = 0.5 m], f_k = 5 N ⇒ ½(3)v_f² - (3)(9.8)(0.5) = -5(1) ⇒ 1.5v_f² = 14.7 - 5 = 9.7 ⇒ **v_f = 2.54 m/s**!).*\n• **2.3.2 Power (Time Rate of Energy Transfer — Page 50):**\n  - **P_av = W / Δt = ΔE / Δt**  and  **Instantaneous Power: P = F⃗ · v⃗ = Fv cos θ**!\n  - **Units:** **1 Watt (W) = 1 J/s = 1 kg·m²/s³** | **1 horsepower (hp) = 746 W** | **1 kilowatt-hour (kWh) = 3.6 × 10⁶ J** (Note: **kWh is a unit of ENERGY/WORK**, NOT power!).",
+            "om": "• **Work (Hojii)**: **W = F Δr cos θ** (θ = 90° irratti W = 0!). Giraafii F_x vs. x jalatti **W = Bal'ina (Area)**!\n• **Hooke's Law**: **F_s = -kx**; **W_s = ½kx_i² - ½kx_f²**.\n• **Work–Energy Theorem**: **W_net = ΔK = ½mv_f² - ½mv_i²**.\n• **Conservation of Mechanical Energy**: Rigata malee **K_f + U_f = K_i + U_i**; rigata waliin **ΔK + ΔU = -f_k d**.\n• **Power (Fuula 50)**: **P = W / t = F⃗ · v⃗** (SI unit = **Watt [W] = J/s**; **1 hp = 746 W**; **1 kWh = 3.6 × 10⁶ J** [kWh yuunitii ANNIISAA ti malee Power miti!]).",
+            "am": "• **ሥራ (Work)**፦ **W = F Δr cos θ** (θ = 90° ሲሆን W = 0!)። በF_x vs. x ግራፍ ሥር ያለው **ስፋት (Area) = Work**!\n• **Hooke's Law**፦ **F_s = -kx**፤ **W_s = ½kx_i² - ½kx_f²**።\n• **Work–Energy Theorem**፦ **W_net = ΔK = ½mv_f² - ½mv_i²**።\n• **Conservation of Mechanical Energy**፦ ያለ ሰበቃ **K_f + U_f = K_i + U_i**፤ ከሰበቃ ጋር **ΔK + ΔU = -f_k d**።\n• **Power (ገጽ 50)**፦ **P = W / t = F⃗ · v⃗** (አሃዱ = **Watt [W] = J/s**፤ **1 hp = 746 W**፤ **1 kWh = 3.6 × 10⁶ J** [kWh የጉልበት/Energy አሃድ እንጂ የPower አሃድ አይደለም!])።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Activity, Page 51): A model train of mass m = 875 g = 0.875 kg accelerates from rest to v = 0.620 m/s in Δt = 21.0 ms = 0.021 s. Find the average power:\n**P_av = ΔK / Δt = [½(0.875)(0.620)²] / 0.021 = 0.168175 / 0.021 ≈ 8.01 W**!",
+          "om": "🦅 Furtuu Activity Fuula 51: m = 0.875 kg, v = 0.620 m/s, t = 0.021 s ➔ **P_av = (½mv²) / t = 0.1682 / 0.021 = 8.01 W**!",
+          "am": "🦅 የገጽ 51 ተግባር ቁልፍ፦ m = 0.875 kg, v = 0.620 m/s, t = 0.021 s ➔ **P_av = (½mv²) / t = 0.1682 / 0.021 = 8.01 W**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch2_l4",
+        "title": {
+          "en": "Lesson 4: Linear Momentum, Impulse, Collisions (3 Types) & Center of Mass",
+          "om": "Barnoota 4: Linear Momentum, Impulse, Walitti Bu'iinsa (Gosoota 3n) fi Center of Mass",
+          "am": "ትምህርት 4፡ ሞመንተም፣ Impulse፣ ግጭቶች (3ቱ ዓይነቶች) እና Center of Mass"
+        },
+        "real_life_hook": {
+          "en": "🏀 Rebounding Ball Impulse Trap (Activity 1, Page 53): A 0.150 kg ball is dropped from rest at height h₁ = 1.25 m and rebounds from the floor to height h₂ = 0.960 m. What impulse was given to the ball by the floor?\n• Speed hitting the floor (downward): v_i = -√(2gh₁) = -√(2 × 9.8 × 1.25) = **-4.95 m/s**.\n• Speed leaving the floor (upward): v_f = +√(2gh₂) = +√(2 × 9.8 × 0.960) = **+4.34 m/s**.\n• Watch the sign! Since velocity reversed direction, **I = Δp = m(v_f - v_i) = 0.150(4.34 - (-4.95)) = 0.150(9.29) = 1.39 N·s (kg·m/s) upward**!",
+          "om": "🏀 Kiyyoo Impulse Kubbaa Utaltuu (Activity 1, Fuula 53): Kubbaan 0.150 kg ol-ka'iinsa h₁ = 1.25 m irraa gadi dhiifamtee lafa rukuttee gara h₂ = 0.960 m ol-deebite:\n• Saffisa lafa rukutu (gadi): v_i = -√(2gh₁) = **-4.95 m/s**.\n• Saffisa ol-ka'u (oli): v_f = +√(2gh₂) = **+4.34 m/s**.\n• Mallattoo (-) hin irraanfatin! **I = Δp = m(v_f - v_i) = 0.150(4.34 - (-4.95)) = 1.39 N·s (gara oliitti)**!",
+          "am": "🏀 የሚነጥር ኳስ Impulse ወጥመድ (Activity 1፣ ገጽ 53)፦ የ0.150 kg ኳስ ከh₁ = 1.25 m ተለቆ መሬት በመምታት ወደ h₂ = 0.960 m ተመለሰ፦\n• መሬት ሲመታ ፍጥነቱ (ወደ ታች)፦ v_i = -√(2gh₁) = **-4.95 m/s**።\n• ሲነሳ ፍጥነቱ (ወደ ላይ)፦ v_f = +√(2gh₂) = **+4.34 m/s**።\n• ምልክቱን አትርሳ! **I = Δp = m(v_f - v_i) = 0.150(4.34 - (-4.95)) = 1.39 N·s (ወደ ላይ)**!"
+        },
+        "key_points": [
+          {
+            "badge": "💥 2.3.3–2.3.4 Linear Momentum, Impulse & The 3 Types of Collisions (Page 51–56)",
+            "en": "• **Linear Momentum (p⃗ = m·v⃗):** Vector in the direction of velocity; SI unit: **kg·m/s (or N·s)**. Newton's 2nd Law: **F⃗_net = Δp⃗ / Δt**.\n• **Impulse–Momentum Theorem:** **I⃗ = F⃗_net Δt = Δp⃗ = p⃗_f - p⃗_i**.\n• **Law of Conservation of Linear Momentum:** In any isolated system, **total momentum is ALWAYS conserved** (**m₁v⃗₁ᵢ + m₂v⃗₂ᵢ = m₁v⃗₁_f + m₂v⃗₂_f**), regardless of whether the collision is elastic or inelastic!\n• **The 3 Types of Collisions (Pages 53–56):**\n  1. **Elastic Collision:** **BOTH Total Momentum AND Total Kinetic Energy are conserved!**\n     - For a 1D head-on elastic collision, instead of squaring velocities, use the golden relative-velocity shortcut (Equation 2.3.16, Page 54):\n       👉 **v₁ᵢ + v₁_f = v₂ᵢ + v₂_f  ⇔  v₁ᵢ - v₂ᵢ = -(v₁_f - v₂_f)**!\n  2. **Inelastic Collision:** Total Momentum IS conserved, but **Total Kinetic Energy is NOT conserved** (some KE is lost to heat, sound, and deformation).\n  3. **Perfectly Inelastic Collision:** The colliding objects **STICK TOGETHER** after impact and move with a single common final velocity **v_f** (maximum KE loss, while momentum is still conserved):\n     👉 **v_f = (m₁v₁ᵢ + m₂v₂ᵢ) / (m₁ + m₂)**!\n     *(Activity, Page 56: A 10.0 g [0.01 kg] bullet sticks into a stationary 5.00 kg wood block and they move at v_f = 0.600 m/s ⇒ u_bullet = (0.01 + 5.00)(0.600) / 0.01 = **300.6 m/s**!).*",
+            "om": "• **Momentum & Impulse**: **p⃗ = mv⃗**; **I⃗ = F⃗Δt = Δp⃗ = mv⃗_f - mv⃗_i**.\n• **Gosoota Walitti Bu'iinsaa (Collisions) 3n (Fuula 53–56)**:\n  1. **Elastic Collision**: **Momentum FI Kinetic Energy LAMAANUU ni eegamu (conserved)!**\n     - Foormulaa Salphaa 1D Elastic: **v₁ᵢ + v₁_f = v₂ᵢ + v₂_f**!\n  2. **Inelastic Collision**: Momentum ni eegama, garuu **Kinetic Energy HIN eegamu**.\n  3. **Perfectly Inelastic Collision**: Qaamoleen lamaan **WALITTI MAXXANUUN (stick together)** saffisa tokko **v_f** tiin deemu:\n     👉 **v_f = (m₁v₁ᵢ + m₂v₂ᵢ) / (m₁ + m₂)**!",
+            "am": "• **Momentum እና Impulse**፦ **p⃗ = mv⃗**፤ **I⃗ = F⃗Δt = Δp⃗ = mv⃗_f - mv⃗_i**።\n• **3ቱ የግጭት (Collisions) ዓይነቶች (ገጽ 53–56)**፦\n  1. **Elastic Collision**፦ **ሞመንተምም (Momentum) ሆነ Kinetic Energy ሁለቱም ይጠበቃሉ (conserved)!**\n     - የ1D Elastic ፈጣን ቀመር፦ **v₁ᵢ + v₁_f = v₂ᵢ + v₂_f**!\n  2. **Inelastic Collision**፦ ሞመንተም ይጠበቃል፣ **Kinetic Energy ግን አይጠበቅም**።\n  3. **Perfectly Inelastic Collision**፦ ሁለቱ አካላት ከግጭቱ በኋላ **ተጣብቀው (stick together)** በአንድ የጋራ ፍጥነት **v_f** ይጓዛሉ፦\n     👉 **v_f = (m₁v₁ᵢ + m₂v₂ᵢ) / (m₁ + m₂)**!"
+          },
+          {
+            "badge": "⚖️ 2.3.5 Center of Mass (r⃗_CM and v⃗_CM — Page 56–58)",
+            "en": "• **Center of Mass Position:**\n  **x_CM = (∑ mᵢxᵢ) / M,   y_CM = (∑ mᵢyᵢ) / M,   z_CM = (∑ mᵢzᵢ) / M** (where **M = ∑ mᵢ** is total mass).\n• **Center of Mass Velocity (Constant Before & After Any Isolated Collision!):**\n  **v⃗_CM = P⃗_tot / M = (m₁v⃗₁ + m₂v⃗₂) / (m₁ + m₂)**!\n• **Worked Activity & Review Q5 (Pages 58 & 61):** Four objects along the y-axis: 2.00 kg at +3.00 m, 3.00 kg at +2.50 m, 2.50 kg at 0 m, and 4.00 kg at -0.500 m:\n  - Total mass M = 2.00 + 3.00 + 2.50 + 4.00 = **11.50 kg**.\n  - ∑ mᵢyᵢ = 2(3) + 3(2.5) + 2.5(0) + 4(-0.5) = 6 + 7.5 + 0 - 2 = **11.50 kg·m**.\n  - **y_CM = 11.50 / 11.50 = +1.00 m**!",
+            "om": "• **Center of Mass (Fuula 57–58)**: **x_CM = (∑ mᵢxᵢ) / M** fi **y_CM = (∑ mᵢyᵢ) / M**; saffisni **v⃗_CM = (m₁v⃗₁ + m₂v⃗₂)/(m₁ + m₂)** walitti bu'iinsa duraa fi booda HIN jijjiiramu!\n• **Furmaata Activity Fuula 58 & Review Q5**: M = 2 + 3 + 2.5 + 4 = 11.5 kg; ∑ mᵢyᵢ = 6 + 7.5 + 0 - 2 = 11.5 kg·m ⇒ **y_CM = 11.5 / 11.5 = +1.00 m**!",
+            "am": "• **Center of Mass (ገጽ 57–58)**፦ **x_CM = (∑ mᵢxᵢ) / M** እና **y_CM = (∑ mᵢyᵢ) / M**፤ ፍጥነቱ **v⃗_CM = (m₁v⃗₁ + m₂v⃗₂)/(m₁ + m₂)** ከግጭት በፊትና በኋላ አይቀየርም!\n• **የገጽ 58 Activity እና Review Q5 መፍትሔ**፦ M = 2 + 3 + 2.5 + 4 = 11.5 kg፤ ∑ mᵢyᵢ = 6 + 7.5 + 0 - 2 = 11.5 kg·m ⇒ **y_CM = 11.5 / 11.5 = +1.00 m**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Chapter 2 Review Q4b, Page 61): When the question asks for the **velocity of the center of mass BEFORE and AFTER** an elastic collision, calculate it ONCE before the collision using **v_CM = (m₁v₁ᵢ + m₂v₂ᵢ) / (m₁ + m₂)**—because with zero external force, **v_CM after the collision is 100% IDENTICAL to v_CM before the collision**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 61 Q4b): Walitti bu'iinsa keessatti humni alaa yoo hin jiraanne, **v_CM walitti bu'iinsa DURAA fi BOODA 100% WAL-QIXA**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 61 Q4b)፦ ውጫዊ ኃይል ከሌለ፣ **ከግጭት በፊትና ከግጭት በኋላ ያለው v_CM 100% እኩል ነው**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch2_m1",
+        "claim": {
+          "en": "Myth #1: 'At the highest point of a projectile's trajectory, both its velocity and its acceleration are equal to zero.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Fiixee ol-aanaa (maximum height) projectile irratti velocity fi acceleration lamaanuu zero (0) ta'u.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በፕሮጀክታይል ከፍተኛው ጫፍ (maximum height) ላይ ቬሎሲቲውም ሆነ አክሰለሬሽኑ ዜሮ (0) ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): At the peak, ONLY the vertical component of velocity is zero (**v_y = 0**)! The horizontal velocity is still **v_x = u cos θ**, and the acceleration is still **a⃗ = -gĵ = -9.8ĵ m/s² downward**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fiixee irratti kan zero ta'u **v_y = 0 QOFA**! **v_x = u cos θ** fi **a_y = -g = -9.8 m/s²** tasuma zero hin ta'an!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በከፍተኛው ጫፍ ላይ ዜሮ የሚሆነው **ቀጥተኛው ፍጥነት (v_y = 0) ብቻ** ነው! አግድም ፍጥነቱ **v_x = u cos θ** እና አክሰለሬሽኑ **a_y = -g = -9.8 m/s²** በፍጹም ዜሮ አይሆኑም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Round-Trip Speed, Projectile Range & Elastic Collision",
+        "prompt": {
+          "en": "(1) State the formula for average speed over a round trip of speed v₁ there and v₂ back. (2) At what angle θ is projectile range R maximized? (3) State the 1D elastic collision relative velocity equation.",
+          "om": "(1) Foormulaa average speed imala deebii (v₁ fi v₂) himi. (2) Kofa θ meeqa irratti Range R ol-aanaa (maximum) ta'a? (3) Himoota saffisa wal-bira qabiinsaa 1D elastic collision himi.",
+          "am": "(1) በፍጥነት v₁ ሄዶ በv₂ ለተመለሰ ሰው የAverage speed ቀመርን ጥቀስ። (2) Range R ከፍተኛ (maximum) የሚሆነው በስንት ዲግሪ አንግል θ ነው? (3) የ1D Elastic collision የፍጥነት እኩልታን ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **v_av = 2v₁v₂ / (v₁ + v₂)**.\n(2) **θ = 45°** (giving **R_max = u² / g**).\n(3) **v₁ᵢ + v₁_f = v₂ᵢ + v₂_f** (or **v₁ᵢ - v₂ᵢ = -(v₁_f - v₂_f)**).",
+          "om": "✅ (1) **v_av = 2v₁v₂ / (v₁ + v₂)**.\n(2) **θ = 45°** (**R_max = u² / g**).\n(3) **v₁ᵢ + v₁_f = v₂ᵢ + v₂_f**.",
+          "am": "✅ (1) **v_av = 2v₁v₂ / (v₁ + v₂)**።\n(2) **θ = 45°** (**R_max = u² / g**)።\n(3) **v₁ᵢ + v₁_f = v₂ᵢ + v₂_f**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

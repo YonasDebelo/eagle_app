@@ -1,0 +1,172 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "ANTH 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 6: Customary and Local Governance Systems & Peace Making",
+      "om": "Yuunitii 6: Sirna Bulchiinsa Aadaa fi Nagaa Buusuu",
+      "am": "ዩኒት 6፡ ባህላዊና አገር በቀል የአስተዳደር ሥርዓቶች እና የሰላም ግንባታ"
+    },
+    "mission": {
+      "en": "Master Indigenous Governance Systems (Gadaa, Gedeo Baalle, Gamo Dere Woga, Somali Shir), Dispute Resolution principles (restoring relationships over punishment), and Women's Peacemaking Institutions (Don Kachel, Siiqqee, Yakka).",
+      "om": "Sirna Bulchiinsa Aadaa (Gadaa, Baalle, Dere Woga), Qajeeltoowwan Wal-dhabdee Furuu (adabbii caalaa hariiroo haaressuu), fi Dhaabbilee Dubartootaa Nagaa Buusan (Don Kachel, Siiqqee, Yakka) sirriitti hubadhu.",
+      "am": "አገር በቀል የአስተዳደር ሥርዓቶችን (ገዳ፣ የጌዴኦ ባሌ፣ የጋሞ ዴሬ ወጋ)፣ የግጭት አፈታት መርሆዎችን (ከቅጣት ይልቅ ማኅበራዊ ግንኙነትን መመለስ)፣ እና የሴቶች የሰላም ተቋማትን (ዶን ካቼል፣ ሲቄ፣ ያካ) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "The Haramaya Final Exam heavily tests the hierarchical matching of these indigenous systems! You must know that Gamo uses 'Dere Cima' (council of elders) and 'Dere Woga' (customary law), Gedeo uses 'Songo Hayyicha' and 'Seera', and women's peacemaking includes Don Kachel (Anywaa), Abbogereb (Raya), and Yakka (Gurage)!",
+      "om": "Qormaanni Final Haramaayaa matching sirnoota kanaa cimsee gaafata! Gamo 'Dere Cima' fi 'Dere Woga' akka fayyadamu, Gedeo 'Songo Hayyicha' fi 'Seera' akka fayyadamu, fi nagaa buusuu dubartootaa keessaa Don Kachel fi Yakka akka jiran beekuu qabda!",
+      "am": "የሐረማያ ፋይናል ፈተና የእነዚህን አገር በቀል ሥርዓቶች ማዛመድ በጥብቅ ይጠይቃል! ጋሞ 'ዴሬ ጪማ' እና 'ዴሬ ወጋ' እንደሚጠቀም፣ ጌዴኦ 'ሶንጎ ሀይቻ' እና 'ሴራ' እንደሚጠቀም፣ እንዲሁም የሴቶች የሰላም ተቋማት ዶን ካቼልንና ያካን እንደሚያካትቱ ማወቅ አለብህ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏛️",
+        "title_en": "1. Indigenous Governance: Oromo Gadaa, Gedeo Baalle & Gamo Dere Woga",
+        "title_om": "1. Bulchiinsa Aadaa: Gadaa Oromoo, Baalle Gedeo fi Dere Woga Gamo",
+        "title_am": "1. አገር በቀል አስተዳደር፦ የኦሮሞ ገዳ፣ የጌዴኦ ባሌ እና የጋሞ ዴሬ ወጋ"
+      },
+      {
+        "icon": "🕊️",
+        "title_en": "2. Conflict Resolution & Women's Peacemaking Institutions",
+        "title_om": "2. Wal-dhabdee Furuu fi Dhaabbilee Nagaa Dubartootaa",
+        "title_am": "2. ግጭት አፈታት እና የሴቶች የሰላም ተቋማት"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test",
+      "question": {
+        "en": "Part 1: Which of the following indigenous systems of governance is correctly matched with its elders' council?\nPart 2: Women's peace-making institutions include all EXCEPT:",
+        "om": "Kutaa 1: Sirna bulchiinsa aadaa armaan gadii keessaa kamtu gumii maanguddootaa isaa waliin sirriitti wal-qabate?\nKutaa 2: Dhaabbileen nagaa dubartootaa kanneen hunda of keessatti qabatu, TOKKO IRRAAN KAN HAFE:",
+        "am": "ክፍል 1፦ ከሚከተሉት አገር በቀል የአስተዳደር ሥርዓቶች ውስጥ ከሽማግሌዎች ምክር ቤት ጋር በትክክል የተዛመደው የቱ ነው?\nክፍል 2፦ የሴቶች የሰላም ተቋማት ከሚከተሉት አንዱ ሲቀር ሌሎቹን ያካትታሉ፦"
+      },
+      "options": [
+        "A) Part 1: Gadaa - Guurti; Part 2: Don Kachel",
+        "B) Part 1: Baalle - Songo Hayyicha; Part 2: Abbogereb",
+        "C) Part 1: Dere Woga - Dere Cima (C); Part 2: Deberte (B)!",
+        "D) Part 1: Dere Woga - Hulla Hayyicha; Part 2: Yakka"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! In the Gamo system, the customary law is **Dere Woga** and the council of elders is **Dere Cima** (Source 1746 Q17 = C). Women's peace-making includes **Don Kachel** (Anywaa), **Abbogereb** (Raya), and **Yakka** (Gurage). *Deberte* is not one of them (Source 1751 Q13 = B)!",
+        "om": "✅ Deebii Sirrii: C! Sirna Gamo keessatti seera aadaa **Dere Woga** jedhama, gumiin maanguddootaa immoo **Dere Cima** dha. Dhaabbilee nagaa dubartootaa keessaa *Deberte* hin jiru!",
+        "am": "✅ ትክክለኛ መልስ፡ C! በጋሞ ሥርዓት ባህላዊ ሕጉ **ዴሬ ወጋ** ሲሆን፣ የሽማግሌዎች ምክር ቤት ደግሞ **ዴሬ ጪማ** ነው። የሴቶች የሰላም ተቋማት ውስጥ *Deberte* አይካተትም!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "anth_ch6_l1",
+        "title": {
+          "en": "Lesson 1: Customary Governance and Peace Making",
+          "om": "Barnoota 1: Sirna Bulchiinsa Aadaa fi Nagaa Buusuu",
+          "am": "ትምህርት 1፡ ባህላዊ አስተዳደር እና የሰላም ግንባታ"
+        },
+        "real_life_hook": {
+          "en": "Before modern state courts existed, indigenous institutions resolved conflicts. Unlike modern courts that focus on punishment, customary institutions focus on restoring harmony, social relationships, and reintegrating offenders.",
+          "om": "Mana murtii ammayyaa dura, dhaabbilee aadaatu wal-dhabdee fura ture. Mana murtii ammayyaa adabbii irratti xiyyeeffatu irraa adda ta'uun, sirni aadaa hariiroo haaressuu fi nagaa fiduu irratti xiyyeeffata.",
+          "am": "ዘመናዊ ፍርድ ቤቶች ከመኖራቸው በፊት፣ አገር በቀል ተቋማት ግጭቶችን ይፈቱ ነበር። በቅጣት ላይ ከሚያተኩሩት ዘመናዊ ፍርድ ቤቶች በተለየ፣ ባህላዊ ተቋማት ማኅበራዊ ግንኙነትን በመመለስና ሰላም በማውረድ ላይ ያተኩራሉ።"
+        },
+        "key_points": [
+          {
+            "badge": "🕊️ 6.1-6.4 Local Governance & Conflict Resolution",
+            "en": "• **Gedeo Baalle System:** Administrative hierarchy in ascending order: **Songo Hayyicha** (village level) -> **Hulla Hayyicha** -> **Roga** -> **Abbaa Gadaa** (Source 1743 Q1 = D). The customary law is called **Seera**.\n• **Gamo Dere Woga:** The customary law is **Dere Woga**, the council of elders is **Dere Cima**, and assemblies are held at **Dubusha**. Minor conflicts are resolved at the **Sub-Dere dubusha** level first.\n• **Oromo Gadaa:** A decentralized, egalitarian, democratic system. **Gumi Gaayo** is the law-making assembly of the Borena Oromo. **Jaarsa Biyyaa** refers to the institution of elders for conflict resolution.\n• **Conflict Resolution:** Indigenous practices focus on restoring social relationships and harmony rather than punishment (Source 1745 Q14 = C).\n• **Women's Peace-making:** Includes **Don Kachel** (Anywaa), **Yakka** (Gurage), **Siiqqee** (Oromo), and **Abbogereb** (Raya).",
+            "om": "• **Gedeo Baalle:** Tartiiba bulchiinsaa: Songo Hayyicha -> Hulla Hayyicha -> Roga -> Abbaa Gadaa. Seerri aadaa **Seera** jedhama.\n• **Gamo Dere Woga:** Seerri aadaa Dere Woga, gumiin maanguddootaa Dere Cima, walga'iin Dubusha jedhama.\n• **Oromo Gadaa:** Sirna dimokraatawaa fi wal-qixxummaati. Gumi Gaayo caffee seera tumu dha. Jaarsa Biyyaa nagaa buusa.\n• **Nagaa Buusuu Dubartootaa:** Don Kachel (Anywaa), Yakka (Gurage), Siiqqee (Oromo), Abbogereb (Raya).",
+            "am": "• **የጌዴኦ ባሌ ሥርዓት፦** የአስተዳደር ቅደም ተከተል፦ ሶንጎ ሀይቻ -> ሁላ ሀይቻ -> ሮጋ -> አባ ገዳ። ባህላዊ ሕጉ **ሴራ (Seera)** ይባላል።\n• **የጋሞ ዴሬ ወጋ፦** ባህላዊ ሕጉ ዴሬ ወጋ፣ የሽማግሌዎች ምክር ቤት ዴሬ ጪማ፣ ስብሰባዎች ዱቡሻ ይባላሉ።\n• **የኦሮሞ ገዳ፦** ዲሞክራሲያዊና እኩልነት ያለበት ሥርዓት። ጉሚ ጋዮ የቦረና ሕግ አውጪ ጉባኤ ነው። ጃርሳ ቢየ የሽማግሌዎች የዕርቅ ተቋም ነው።\n• **የሴቶች የሰላም ተቋማት፦** ዶን ካቼል (አኝዋ)፣ ያካ (ጉራጌ)፣ ሲቄ (ኦሮሞ)፣ አቦገረብ (ራያ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "Elders in most Ethiopian customary governance systems have high involvement at different stages of conflict resolution (they don't 'merely have the power to hear issues').",
+          "om": "Maanguddoonni sirna aadaa Itoophiyaa keessatti sadarkaa adda addaatti nagaa buusuu keessatti hirmaannaa guddaa qabu.",
+          "am": "በአብዛኞቹ የኢትዮጵያ ባህላዊ የአስተዳደር ሥርዓቶች፣ ሽማግሌዎች በግጭት አፈታት የተለያዩ ደረጃዎች ላይ ከፍተኛ ተሳትፎ አላቸው።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Customary Councils & Laws)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) Name the Gedeo administrative hierarchy from village to apex council. (2) Identify the customary law and elder council of the Gamo.",
+          "om": "(1) Caaseffama bulchiinsa Baallee Gedeo gandarraa kaasee hanga gubbaatti eerii. (2) Seera aadaa fi gumii jaarsolii Gamo himi.",
+          "am": "(1) የጌዴኦን የባሌ ሥርዓት የአስተዳደር እርከን ከመንደር ጀምሮ ዘርዝር። (2) የጋሞን ባህላዊ ሕግና የሽማግሌዎች ምክር ቤት ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Gedeo Baalle hierarchy: **Songo Hayyicha** (village level) -> **Hulla Hayyicha** -> **Roga** -> **Abbaa Gadaa** (apex).\n(2) Gamo customary law: **Dere Woga**; Council of elders: **Dere Cima**; Meeting place: **Dubusha**.",
+          "om": "✅ (1) Gedeo: **Songo Hayyicha** -> **Hulla Hayyicha** -> **Roga** -> **Abbaa Gadaa**.\n(2) Gamo: Seera = **Dere Woga**, Jaarsolii = **Dere Cima**, Iddoo walga'ii = **Dubusha**.",
+          "am": "✅ (1) የጌዴኦ ባሌ እርከን፦ **ሶንጎ ሃይቻ** -> **ሁላ ሃይቻ** -> **ሮጋ** -> **አባ ገዳ**።\n(2) የጋሞ ባህላዊ ሕግ፦ **ደሬ ዎጋ**፤ የሽማግሌዎች ምክር ቤት፦ **ደሬ ጭማ**፤ የመሰብሰቢያ ቦታ፦ **ዱቡሻ**።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Women's Peace Institutions)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Describe 3 indigenous women's peacemaking institutions in Ethiopia and explain how women intervene during violent clashes.",
+          "om": "Sirnoota nagaa buusuu dubartoota Itoophiyaa 3 eeruun, yeroo lolaatti dubartoonni akkamitti akka araara buusan ibsi.",
+          "am": "3ቱን የኢትዮጵያ ሴቶች አገር በቀል የሰላም ተቋማት በመጥቀስ በግጭት ወቅት ሴቶች እንዴት ጣልቃ ገብተው ሰላም እንደሚያወርዱ አስረዳ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Institutions include **Siiqqee** (Oromo women carrying ritual sticks), **Don Kachel** (Anywaa), and **Yakka** (Gurage). When war or bloodshed erupts, women step between fighting factions carrying sacred symbols—warriors immediately cease fighting out of moral reverence.",
+          "om": "✅ **Siiqqee** (Oromoo), **Don Kachel** (Anywaa), fi **Yakka** (Guraagee). Yeroo waraanaa dubartoonni siiqqee qabatanii gidduu seenu; loltoonnis safeeffachuun battalatti lola dhaabu.",
+          "am": "✅ **ሲቄ** (በኦሮሞ)፣ **ዶን ካቼል** (በአኝዋክ) እና **ያካ** (በጉራጌ)። ጦርነት ሲነሳ ሴቶች የባህል ምልክቶቻቸውን ይዘው ወደ ጦር ሜዳ በመግባት በወገኖች መካከል ይቆማሉ፤ ተዋጊዎችም ባህላዊ ክብር በመስጠት ውጊያ ያቆማሉ።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Restorative Justice in Inter-communal Dispute)",
+        "can_skip": true,
+        "prompt": {
+          "en": "A deadly brawl occurs between two neighboring pastoral communities. Why might local elders prefer Jaarsa Biyyaa over government court litigation?",
+          "om": "Wal-dhabdeen lubbuu galaafate uummata ollaa lama gidduutti yoo uumame, maaliif jaarsoliin mana murtii mootummaa mannaa Jaarsa Biyyaa filatu?",
+          "am": "በሁለት አርብቶ አደር ማኅበረሰቦች መካከል የሰው ሕይወት የጠፋበት ግጭት ቢከሰት፣ የሀገር ሽማግሌዎች ከመደበኛ ፍርድ ቤት ይልቅ ጃርሳ ቢያን (የሽማግሌ ዕርቅን) ለምን ይመርጣሉ?"
+        },
+        "ideal_answer": {
+          "en": "✅ State courts imprison the offender without resolving collective clan enmity, leaving underlying grudges intact. Customary dispute resolution settles blood compensation (*Guma*), restores communal brotherhood, and prevents generational cycle of vendetta.",
+          "om": "✅ Manni murtii mootummaa nama balleesse qofa hidha malee haaloo gosaa hin baasu. Sirni aadaa garuu gumaa kaffalchiisee araara buusuun haaloo dhalootaa dhabamsiisa.",
+          "am": "✅ መደበኛ ፍርድ ቤት ወንጀለኛውን አስሮ ይተዋል እንጂ የጎሳዎችን ቂም አያክምም። አገር በቀል ዕርቅ ግን የደም ካሳ (ጉማ) በማስከፈልና በማስታረቅ የዘመናት የበቀል ዑደትን ያስቆማል።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "anth_ch6_m1",
+        "claim": {
+          "en": "Myth #1: Indigenous Ethiopian conflict resolution systems focus primarily on retributive punishment, imprisonment, and physical retaliation.",
+          "om": "Hubannoo Dogoggoraa #1: Sirnoonni araara aadaa Itoophiyaa adabbii, hidhaa fi haaloo ba'uu irratti xiyyeeffatu.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ የአገር በቀል የዕርቅና የግጭት አፈታት ሥርዓቶች በዋናነት የሚያተኩሩት በበቀል፣ በእስራትና በአካላዊ ቅጣት ላይ ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Unlike state courts that focus on retributive punishment and guilt, indigenous conflict resolution focuses on RESTORATIVE JUSTICE—rebuilding social harmony, healing communal fractures, and restoring peace between families!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Manneen murtii seeraa adabbii irratti yoo xiyyeeffatan, sirnoonni aadaa garuu araara buusuu, nagaa fi hariiroo hawaasaa suphuu (restorative justice) irratti xiyyeeffatu!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ መደበኛ ፍርድ ቤቶች ጥፋተኛን በመቅጣት (retributive) ላይ ሲያተኩሩ፣ አገር በቀል የግጭት አፈታት ሥርዓቶች ግን ግንኙነትን በማከም፣ ማኅበራዊ እርቅ በማውረድና ሰላምን በመመለስ (restorative justice) ላይ ያተኩራሉ!"
+        }
+      },
+      {
+        "id": "anth_ch6_m2",
+        "claim": {
+          "en": "Myth #2: Women in traditional Ethiopian cultures have no institutional mechanisms or power to intervene in conflict resolution or peace-making.",
+          "om": "Hubannoo Dogoggoraa #2: Dubartoonni aadaa Itoophiyaa keessatti nagaa buusuu fi araara keessatti aangoo fi sirna aadaa hin qaban.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ በኢትዮጵያ ባህሎች ውስጥ ሴቶች በግጭት አፈታትና በሰላም ግንባታ ውስጥ ምንም ዓይነት ተቋማዊ ሚናም ሆነ ተሳትፎ የላቸውም።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Module Unit 6 documents powerful indigenous female peacemaking institutions across Ethiopia: Siiqqee (Oromo), Don Kachel (Anywaa), Yakka (Gurage), and Abbogereb (Raya)—women actively arbitrate and halt armed warfare!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Dubartoonni sirna nagaa buusuu aadaa ciccimoo qabu: Siiqqee (Oromoo), Don Kachel (Anywaa), Yakka (Guraagee), fi Abbogereb (Raayyaa)—dubartoonni waraana illee dhaabsisuu danda'u!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በኢትዮጵያ ውስጥ ሴቶች ኃያል የሰላም ተቋማት አሏቸው፦ ሲቄ (በኦሮሞ)፣ ዶን ካቼል (በአኝዋክ)፣ ያካ (በጉራጌ)፣ እና አቦገረብ (በራያ) ሴቶች ጦርነትን እንኳን የማስቆም ባህላዊ ሥልጣን አላቸው!"
+        }
+      },
+      {
+        "id": "anth_ch6_m3",
+        "claim": {
+          "en": "Myth #3: Customary dispute elders only have the authority to listen to grievances and cannot establish binding compensation.",
+          "om": "Hubannoo Dogoggoraa #3: Jaarsoliin biyyaa dhimma dhaga'uu qofa malee gumaa ykn murtii dirqisiisaa dabarsuu hin danda'an.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ የባህል ሽማግሌዎች አቤቱታን የመስማት ሥልጣን ብቻ እንጂ አስገዳጅ ካሳዎችን የመወሰን ሥልጣን የላቸውም።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Elders in Gadaa (Jaarsa Biyyaa), Gamo (Dere Cima), and Gedeo (Songo Hayyicha) conduct thorough investigations and enforce socially binding compensation (*Guma*), backed by social sanctions and spiritual ostracism!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Jaarsoliin Gadaa (Jaarsa Biyyaa) fi Gamo (Dere Cima) qorannoo bal'aa gaggeessuun gumaa fi murtii dirqisiisaa hawaasni kabaju dabarsu!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሀገር ሽማግሌዎች (የኦሮሞ ጃርሳ ቢያ፣ የጋሞ ደሬ ጭማ) ጥልቅ ምርመራ በማድረግ በማኅበራዊ ተቀባይነት የታገዘ አስገዳጅ የካሳ (የደም/ጉማ) ውሳኔዎችን ያስተላልፋሉ!"
+        }
+      }
+    ]
+  }
+}

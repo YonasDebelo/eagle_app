@@ -1,0 +1,292 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "PHIL 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 6: Categorical Propositions",
+      "om": "Boqonnaa 6: Himoota Ramaddii (Categorical Propositions)",
+      "am": "ምዕራፍ 6፡ ምድባዊ ዓረፍተ ነገሮች (Categorical Propositions)"
+    },
+    "mission": {
+      "en": "Master the final chapter of Freshman Logic: the 4 Standard-Form Categorical Propositions (A, E, I, O), Quality, Quantity, Distribution, Venn Diagrams, the Modern & Traditional Squares of Opposition, and the 3 Logical Operations (Conversion, Obversion, Contraposition).",
+      "om": "Boqonnaa dhumaa Loojikii Freshman kana guutummaatti hubadhu: Himoota Categorical 4n (A, E, I, O), Quality, Quantity, Distribution, Fakkii Venn (Venn Diagrams), Modern fi Traditional Square of Opposition, fi Hojiiwwan Loojikii 3n (Conversion, Obversion, Contraposition).",
+      "am": "የፍሬሽማን ሎጂክ የመጨረሻውን ምዕራፍ ይቆጣጠሩ፦ 4ቱን መደበኛ ምድባዊ ዓረፍተ ነገሮች (A, E, I, O)፣ ኳሊቲ፣ ኳንቲቲ፣ ዲስትሪবিውሽን፣ የቬን ዲያግራም (Venn Diagrams)፣ የSquare of Opposition ሕጎች እና 3ቱን ሎጂካዊ ስሌቶች (Conversion, Obversion, Contraposition)።"
+    },
+    "root_foundation": {
+      "en": "Why does Freshman Logic end with Categorical Propositions? Because in deductive logic, everyday sentences are messy. To test whether a syllogism is 100% valid or invalid with mathematical precision, Aristotle and George Boole showed that we must first translate statements into 4 strict building blocks—labeled A, E, I, and O—that show whether a class S is wholly or partially included in or excluded from class P. Once you know the rules of A, E, I, and O, you can solve any Final Exam Venn Diagram or Square of Opposition question in 15 seconds.",
+      "om": "Loojikiin Freshman maaliif Categorical Propositions'dhaan xumurama? Falmii deductive keessatti himoonni jireenya guyyuu bitaacha'oodha. Falmiin tokko 100% valid ykn invalid ta'uu isaa akka herregaatti mirkaneessuuf, Aristootil fi George Boole himoota gara bifa standard 4tti (A, E, I, fi O) jijjiiruu akka qabnu agarsiisan. Seerota A, E, I, fi O erga bartee booda gaaffii Venn Diagram fi Square of Opposition kamiyyuu sekondii 15 keessatti hojjetta!",
+      "am": "የፍሬሽማን ሎጂክ ለምን በምድባዊ ዓረፍተ ነገሮች (Categorical Propositions) ይጠናቀቃል? በዲዳክቲቭ ሎጂክ ውስጥ የዕለት ተዕለት ዓረፍተ ነገሮችን ትክክለኛነት እንደ ሒሳብ ለመፈተሽ አริስቶትል እና ጆርጅ ቡል ዓረፍተ ነገሮችን ወደ 4 መደበኛ ቅርጾች (A, E, I እና O) መቀየር እንዳለብን አሳይተዋል። የA, E, I እና O ሕጎችን ካወቅክ ማንኛውንም የፋይናል ፈተና ጥያቄ በ15 ሰከንድ ውስጥ ትሠራለህ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🧱",
+        "title_en": "1. Standard-Forms (A, E, I, O) & 4 Components (Quantifier, Subject, Copula, Predicate)",
+        "title_om": "1. Bifa Standard (A, E, I, O) fi Kutaalee 4n (Quantifier, Subject, Copula, Predicate)",
+        "title_am": "1. መደበኛ ቅርጾች (A, E, I, O) እና 4ቱ ክፍሎች (Quantifier, Subject, Copula, Predicate)"
+      },
+      {
+        "icon": "📊",
+        "title_en": "2. Attributes: Quality, Quantity & Distribution (The S-B-N-P Rule)",
+        "title_om": "2. Amaloota: Quality, Quantity fi Distribution (Seera S-B-N-P)",
+        "title_am": "2. ባህሪያት፦ ኳሊቲ፣ ኳንቲቲ እና ዲስትሪবিውሽን (የS-B-N-P ሕግ)"
+      },
+      {
+        "icon": "⭕",
+        "title_en": "3. Venn Diagrams & Boolean vs. Aristotelian Standpoint (Existential Fallacy)",
+        "title_om": "3. Venn Diagrams fi Ilaalcha Boolean vs. Aristotelian (Existential Fallacy)",
+        "title_am": "3. የቬን ዲያግራም እና የቡሊያንና አริስቶትeliaን አመለካከት (Existential Fallacy)"
+      },
+      {
+        "icon": "🔲",
+        "title_en": "4. Modern vs. Traditional Square of Opposition (Contradictory, Contrary, Subcontrary, Subalternation)",
+        "title_om": "4. Modern vs. Traditional Square of Opposition",
+        "title_am": "4. ዘመናዊ እና ባህላዊ Square of Opposition"
+      },
+      {
+        "icon": "🔄",
+        "title_en": "5. Immediate Inferences: Conversion, Obversion & Contraposition",
+        "title_om": "5. Immediate Inferences: Conversion, Obversion fi Contraposition",
+        "title_am": "5. ቀጥተኛ መסקሪያዎች፦ Conversion, Obversion እና Contraposition"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Haramaya Final Exam Classic)",
+      "question": {
+        "en": "In the categorical proposition 'Some Haramaya University students are not athletes' (an O-proposition), which terms are DISTRIBUTED?",
+        "om": "Hima 'Barattoonni Yuunivarsiitii Haramaayaa tokko tokko atileetota miti' ('Some S are not P' — Hima O) jedhu keessatti jechoota (terms) kamtu DISTRIBUTED ta'e?",
+        "am": "'አንዳንድ የሐረማያ ዩኒቨርሲቲ ተማሪዎች አትሌቶች አይደሉም' ('Some S are not P' — የO ዓረፍተ ነገር) ውስጥ የትኛው ቃል (term) DISTRIBUTED ነው?"
+      },
+      "options": [
+        "A) Neither Subject (S) nor Predicate (P) is distributed.",
+        "B) Only the Subject term (S) is distributed.",
+        "C) Only the Predicate term (P) is distributed.",
+        "D) Both Subject (S) and Predicate (P) are distributed."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (Only the Predicate term P is distributed)! Many students guess 'Neither' because the sentence starts with 'Some'! But in 'Some S are not P', we know that at least one S is excluded from the ENTIRE class of P (every single athlete). Memorize the Eagle Code S-B-N-P for A-E-I-O distribution: A = Subject only (S), E = Both (B), I = Neither (N), O = Predicate only (P)!",
+        "om": "✅ Deebii Sirrii: C (Predicate term [P] qofatu distributed ta'e)! Barattoonni hedduun jecha 'Some' waan arganiif 'Lamaanuu miti' jedhanii dogoggoru! Garuu 'Some S are not P' keessatti S tokko guutummaa garee P keessaa ala ta'uu isaa hima. Koodii Risaa S-B-N-P sammuutti qabadhu: A = Subject qofa (S), E = Lamaanuu/Both (B), I = Homaa/Neither (N), O = Predicate qofa (P)!",
+        "am": "✅ ትክክለኛ መልስ፡ C (Predicate term [P] ብቻ Distributed ነው)! ብዙ ተማሪዎች 'Some' የሚለውን ሲያዩ 'ሁለቱም አይደሉም' ብለው ይሳሳታሉ! ነገር ግን በ'Some S are not P' ውስጥ ቢያንስ አንድ S ከጠቅላላው የP ክፍል ውጭ መሆኑን ስለምናውቅ P distributed ነው። የS-B-N-P ኮድን ያዝ፦ A = Subject ብቻ (S)፣ E = ሁለቱም/Both (B)፣ I = ምንም/Neither (N)፣ O = Predicate ብቻ (P)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "ch6_l1",
+        "title": {
+          "en": "Lesson 1: Standard-Forms (A, E, I, O) & The 4 Components",
+          "om": "Barnoota 1: Bifa Standard (A, E, I, O) fi Kutaalee 4n",
+          "am": "ትምህርት 1፡ መደበኛ ቅርጾች (A, E, I, O) እና 4ቱ ክፍሎች"
+        },
+        "real_life_hook": {
+          "en": "🔍 The 'All... are not' Trap: In everyday speech, someone might say 'All politicians are not liars.' Is that a Standard-Form Categorical Proposition? NO! In Logic, a standard-form proposition MUST begin with exact quantifiers ('All', 'No', or 'Some') and use a positive copula ('are' or 'are not') in 4 strict templates!",
+          "om": "🔍 Kiyyoo 'All... are not': Jireenya guyyuu keessatti namni tokko 'All politicians are not liars' jechuu danda'a. Kun bifa Standard-Form qabaa? LAKKI! Loojikii keessatti himni standard ta'e tokko jechoota 'All', 'No', ykn 'Some' qofaan jalqabee bifa 4n kaa'amuu qaba!",
+          "am": "🔍 የ'All... are not' ወጥመድ፦ በዕለት ተዕለት ንግግር 'All politicians are not liars' ሊባል ይችላል። ይህ መደበኛ ቅርጽ (Standard-Form) ነው? አይደለም! በሎጂክ መደበኛ ምድባዊ ዓረፍተ ነገር በ'All'፣ 'No' ወይም 'Some' ብቻ መጀመር አለበት!"
+        },
+        "key_points": [
+          {
+            "badge": "🧱 What is a Categorical Proposition & Its 4 Standard Forms?",
+            "en": "• Categorical Proposition: A proposition that relates two classes, or categories (Subject class S and Predicate class P), asserting that either all or part of class S is included in or excluded from class P.\n• The 4 Standard Forms (A, E, I, O):\n  1. A-Proposition (Universal Affirmative): 'All S are P' (Wholly included).\n  2. E-Proposition (Universal Negative): 'No S are P' (Wholly excluded).\n  3. I-Proposition (Particular Affirmative): 'Some S are P' (Partially included).\n  4. O-Proposition (Particular Negative): 'Some S are not P' (Partially excluded).\n• ⚠️ Warning: 'All S are not P' is NOT standard form! Depending on context, it must be rewritten as either 'No S are P' (E) or 'Some S are not P' (O).",
+            "om": "• Categorical Proposition: Hima garee lama (Subject term S fi Predicate term P) walittiagarsiisu—gareen S guutummaatti ykn gartokkeen garee P keessatti hammatamuu ykn ala ta'uu ibsa.\n• Bifa Standard 4n (A, E, I, O):\n  1. Hima A (Universal Affirmative): 'All S are P' (Guutummaatti keessa jira).\n  2. Hima E (Universal Negative): 'No S are P' (Guutummaatti ala jira).\n  3. Hima I (Particular Affirmative): 'Some S are P' (Gartokkeen keessa jira).\n  4. Hima O (Particular Negative): 'Some S are not P' (Gartokkeen ala jira).",
+            "am": "• Categorical Proposition፦ ሁለት ምድቦችን (Subject S እና Predicate P) የሚያዛምድ ዓረፍተ ነገር ነው።\n• 4ቱ መደበኛ ቅርጾች (A, E, I, O)፦\n  1. A (Universal Affirmative)፦ 'All S are P' (ሙሉ በሙሉ ይካተታል)።\n  2. E (Universal Negative)፦ 'No S are P' (ሙሉ በሙሉ ውጭ ነው)።\n  3. I (Particular Affirmative)፦ 'Some S are P' (በከፊል ይካተታል)።\n  4. O (Particular Negative)፦ 'Some S are not P' (በከፊል ውጭ ነው)።"
+          },
+          {
+            "badge": "🧩 The 4 Components of a Standard-Form Categorical Proposition",
+            "en": "Every standard-form categorical proposition has exactly 4 components in this strict order:\n[1. Quantifier] + [2. Subject Term] + [3. Copula] + [4. Predicate Term]\n• 1. Quantifier: Specifies how much of the subject class is included/excluded. ONLY three words are allowed: 'All', 'No', or 'Some'. (In logic, 'Some' means 'at least one'!).\n• 2. Subject Term (S): The noun or noun phrase naming the first class.\n• 3. Copula: Links the subject term to the predicate term. ONLY forms of the verb 'to be' ('are' or 'are not') are allowed.\n• 4. Predicate Term (P): The noun or noun phrase naming the second class (if a sentence ends with an adjective like 'All roses are red', convert the predicate into a class noun: 'All roses are red flowers').",
+            "om": "Himni Categorical bifa standard qabu kamiyyuu kutaalee 4 tartiiba kanaan qaba:\n[1. Quantifier] + [2. Subject Term] + [3. Copula] + [4. Predicate Term]\n• 1. Quantifier: Hanga garee matimaa ibsa ('All', 'No', ykn 'Some' qofa! Loojikii keessatti 'Some' jechuun 'yoo xiqqaate tokko / at least one' jechuudha!).\n• 2. Subject Term (S): Maqaa garee jalqabaa.\n• 3. Copula: Gochima wal-qabsiistuu ('are' ykn 'are not' qofa).\n• 4. Predicate Term (P): Maqaa garee lammaffaa.",
+            "am": "ማንኛውም መደበኛ ምድባዊ ዓረፍተ ነገር በቅደም ተከተል 4 ክፍሎች አሉት፦\n[1. Quantifier] + [2. Subject Term] + [3. Copula] + [4. Predicate Term]\n• 1. Quantifier (መጠን ጠቋሚ)፦ 'All'፣ 'No' ወይም 'Some' ብቻ! (በሎጂክ 'Some' ማለት 'ቢያንስ አንድ / at least one' ማለት ነው!)።\n• 2. Subject Term (S)፦ የመጀመሪያው ምድብ ስም።\n• 3. Copula (አያያዥ ግስ)፦ 'are' ወይም 'are not' ብቻ።\n• 4. Predicate Term (P)፦ የሁለተኛው ምድብ ስም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Rule: In Logic, 'Some' NEVER implies 'not all'! 'Some S are P' simply means 'At least one S is P' (even if all S are P, 'Some S are P' can still be true under the Modern Boolean standpoint as long as one S exists!).",
+          "om": "🦅 Seera Qormaataa Risaa: Loojikii keessatti 'Some' jechuun 'Yoo xiqqaate tokko (At least one)' jechuudha!",
+          "am": "🦅 የፈተና ሕግ፦ በሎጂክ 'Some' ማለት ምንጊዜም 'ቢያንስ አንድ (At least one)' ማለት ነው!"
+        }
+      },
+      {
+        "lesson_id": "ch6_l2",
+        "title": {
+          "en": "Lesson 2: Attributes — Quality, Quantity & Distribution",
+          "om": "Barnoota 2: Amaloota — Quality, Quantity fi Distribution",
+          "am": "ትምህርት 2፡ ባህሪያት — ኳሊቲ፣ ኳንቲቲ እና ዲስትሪবিውሽን"
+        },
+        "real_life_hook": {
+          "en": "🔑 The 5-Second Code 'S-B-N-P': Every single Haramaya Final Exam has 2 to 3 questions asking about Quality, Quantity, and Distribution. Instead of panicking, just write A-E-I-O on your scratch paper and write S-B-N-P underneath it!",
+          "om": "🔑 Koodii Sekondii 5 'S-B-N-P': Qormaanni Final Haramaayaa hundi gaaffii 2–3 Quality, Quantity fi Distribution irraa baasa. Waraqaa qormaataa cinaatti A-E-I-O jedhii jalatti immoo S-B-N-P barreessi!",
+          "am": "🔑 የ5 ሰከንድ ኮድ 'S-B-N-P'፦ በሐረማያ ፋይናል ፈተና ላይ ሁሌም ከQuality፣ Quantity እና Distribution 2–3 ጥያቄዎች ይወጣሉ። በፈተና ወረቀትህ ጥግ ላይ A-E-I-O ብለህ ከሥሩ S-B-N-P ብለህ ጻፍ!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ Quality vs. Quantity & The Latin Origin of A-E-I-O",
+            "en": "• Quality (Affirmative or Negative): Determined by whether the proposition affirms or denies class inclusion:\n  - Affirmative (Affirmo = 'I affirm'): A ('All S are P') and I ('Some S are P').\n  - Negative (Nego = 'I deny'): E ('No S are P') and O ('Some S are not P').\n• Quantity (Universal or Particular): Determined by the quantifier:\n  - Universal (asserts about the WHOLE subject class): A ('All') and E ('No').\n  - Particular (asserts about PART of the subject class — at least one member): I ('Some') and O ('Some... not').",
+            "om": "• Quality (Affirmative ykn Negative):\n  - Affirmative (Jecha Laatinii 'Affirmo' irraa): A fi I.\n  - Negative (Jecha Laatinii 'Nego' irraa): E fi O.\n• Quantity (Universal ykn Particular):\n  - Universal (Guutummaa S irratti dubbata): A ('All') fi E ('No').\n  - Particular (Muraasa/at least one S irratti dubbata): I ('Some') fi O ('Some... not').",
+            "am": "• Quality (Affirmative ወይም Negative)፦\n  - Affirmative (አዎንታዊ - ከ'Affirmo')፦ A እና I።\n  - Negative (አሉታዊ - ከ'Nego')፦ E እና O።\n• Quantity (Universal ወይም Particular)፦\n  - Universal (አጠቃላይ)፦ A ('All') እና E ('No')።\n  - Particular (ከፊል)፦ I ('Some') እና O ('Some... not')።"
+          },
+          {
+            "badge": "📊 Distribution (The 'S-B-N-P' & 'U-S / N-P' Master Rules)",
+            "en": "• What is Distribution? A term is DISTRIBUTED if the proposition makes an assertion about EVERY member of the class denoted by that term; otherwise, it is UNDISTRIBUTED.\n• Master Distribution Table (Code: S-B-N-P):\n  1. A ('All S are P'): SUBJECT (S) only is distributed (Predicate P is undistributed).\n  2. E ('No S are P'): BOTH Subject (S) and Predicate (P) are distributed!\n  3. I ('Some S are P'): NEITHER Subject (S) nor Predicate (P) is distributed!\n  4. O ('Some S are not P'): PREDICATE (P) only is distributed (Subject S is undistributed).\n• Two Golden Shortcut Laws:\n  - Law 1: UNIVERSAL propositions (A and E) distribute their SUBJECT terms!\n  - Law 2: NEGATIVE propositions (E and O) distribute their PREDICATE terms!",
+            "om": "• Distribution Jechuun Maali? Jechi (term) tokko DISTRIBUTED kan jedhamu himichi waa'ee miseensota garee sanaa HUNDAA irratti yoo dubbate qofa.\n• Gabatee Distribution (Koodii: S-B-N-P):\n  1. A ('All S are P'): SUBJECT (S) qofa!\n  2. E ('No S are P'): LAMAANUU / BOTH (S fi P)!\n  3. I ('Some S are P'): HOMAA / NEITHER (S fi P lamaanuu undistributed dha)!\n  4. O ('Some S are not P'): PREDICATE (P) qofa!\n• Seera Warqee Lamaan:\n  - Seera 1: Himoonni UNIVERSAL (A fi E) SUBJECT distribute godhu!\n  - Seera 2: Himoonni NEGATIVE (E fi O) PREDICATE distribute godhu!",
+            "am": "• Distribution ማለት ምንድን ነው? አንድ ቃል (term) DISTRIBUTED የሚባለው ዓረፍተ ነገሩ ስለዚያ ምድብ አባላት ሁሉ የሚናገር ከሆነ ብቻ ነው።\n• የዲስትሪবিውሽን ሰንጠረዥ (ኮድ፦ S-B-N-P)፦\n  1. A ('All S are P')፦ SUBJECT (S) ብቻ!\n  2. E ('No S are P')፦ ሁለቱም / BOTH (S እና P)!\n  3. I ('Some S are P')፦ ምንም / NEITHER (ሁለቱም አይደሉም)!\n  4. O ('Some S are not P')፦ PREDICATE (P) ብቻ!\n• ሁለቱ ወርቃማ ሕጎች፦\n  - ሕግ 1፦ UNIVERSAL ዓረፍተ ነገሮች (A እና E) SUBJECTን distribute ያደርጋሉ!\n  - ሕግ 2፦ NEGATIVE ዓረፍተ ነገሮች (E እና O) PREDICATEን distribute ያደርጋሉ!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trick: Remember 'UnE-O-P': Universal (A, E) distributes Subject; Negative (E, O) distributes Predicate! Since I is Particular Affirmative, it distributes NOTHING!",
+          "om": "🦅 Mala Qormaataa Risaa: Universal (A, E) = Subject; Negative (E, O) = Predicate! Himni I Particular Affirmative waan ta'eef homaa distribute hin godhu!",
+          "am": "🦅 የፈተና ዘዴ፦ Universal (A, E) = Subject፤ Negative (E, O) = Predicate! የI ዓረፍተ ነገር Particular Affirmative ስለሆነ ምንም distribute አያደርግም!"
+        }
+      },
+      {
+        "lesson_id": "ch6_l3",
+        "title": {
+          "en": "Lesson 3: Venn Diagrams, Existential Import & Squares of Opposition",
+          "om": "Barnoota 3: Venn Diagrams, Existential Import fi Squares of Opposition",
+          "am": "ትምህርት 3፡ የቬን ዲያግራም እና የSquare of Opposition ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "🦄 Do Unicorns Exist in 'All Unicorns are Animals'? To Aristotle, 'All S are P' implies that S actually exists. To George Boole (Modern Logic), 'All S are P' just says IF any S exists, none of it is outside P! Understanding that clash between Aristotle and Boole unlocks the Modern vs. Traditional Square of Opposition!",
+          "om": "🦄 Hima 'All Unicorns are Animals' jedhu keessatti Unicorn ni jiraa? Akka Aristootilitti 'All S are P' jechuun S dhugumaan ni jira jechuudha. Akka George Boole (Modern Logic)tti garuu 'Yoo S jiraate, P'n ala hin jiru' jechuu qofadha! Garaagarummaan kun Modern fi Traditional Square of Opposition addaan baasa!",
+          "am": "🦄 'ሁሉም ዩኒኮርኖች እንስሳት ናቸው' ሲባል ዩኒኮርን አለ ማለት ነው? እንደ አริስቶትል 'All S are P' የSን መኖር ያረጋግጣል። እንደ ጆርጅ ቡል (ዘመናዊ ሎጂክ) ግን 'S ካለ ከP ውጭ አይደለም' ማለት ብቻ ነው! ይህ ልዩነት Modern እና Traditional Square of Oppositionን ይወስናል!"
+        },
+        "key_points": [
+          {
+            "badge": "⭕ Aristotelian vs. Boolean Standpoint & Venn Diagrams",
+            "en": "• Aristotelian (Traditional) Standpoint: Universal propositions (A and E) about existing things HAVE 'existential import' (they imply that members of S actually exist).\n• Boolean (Modern) Standpoint: Universal propositions (A and E) have NO existential import (they are conditional: 'If anything is S, it is P'). However, Particular propositions (I and O) DO have existential import ('Some' asserts at least one S exists!).\n• Venn Diagram Representation (2 Overlapping Circles S and P):\n  - Shading an area = That area is EMPTY (contains 0 members). Used for Universal propositions:\n    • A ('All S are P'): Shade the part of S that is outside P (S non-P = empty).\n    • E ('No S are P'): Shade the overlapping middle lens where S and P intersect (S∩P = empty).\n  - Placing an 'X' = At least one member EXISTS in that area. Used for Particular propositions:\n    • I ('Some S are P'): Place an 'X' in the overlapping middle lens (S∩P).\n    • O ('Some S are not P'): Place an 'X' in the left crescent of S outside P (S non-P).",
+            "om": "• Ilaalcha Aristootil (Traditional): Himoonni Universal (A fi E) 'existential import' QABU (miseensi S akka jiru agarsiisu).\n• Ilaalcha Boole (Modern): Himoonni Universal (A fi E) 'existential import' HIN qaban! Himoonni Particular (I fi O) garuu 'existential import' QABU ('X' kaa'uun agarsiifamu).\n• Seera Venn Diagram:\n  - Gurraachessuu (Shading) = Kutaan sun DUWWAADHA (miseensa hin qabu). A (kutaa S kan P'n alaa gurraachessi) fi E (walakkaa S fi P wal-qaxxaamuru gurraachessi).\n  - Mallattoo 'X' kaa'uu = Yoo xiqqaate miseensi tokko achi keessa JIRA. I (walakkaa S fi P keessa 'X' kaa'i) fi O (kutaa S kan P'n alaa keessa 'X' kaa'i).",
+            "am": "• የአริስቶትል (ባህላዊ) አመለካከት፦ Universal ዓረፍተ ነገሮች (A እና E) 'existential import' አላቸው (የS አባላት መኖራቸውን ያመለክታሉ)።\n• የቡሊያን (ዘመናዊ) አመለካከት፦ Universal ዓረፍተ ነገሮች (A እና E) 'existential import' የላቸውም! Particular ዓረፍተ ነገሮች (I እና O) ግን አላቸው።\n• የቬን ዲያግራም ሕጎች፦\n  - መቀባት/ማጥቆር (Shading) = ቦታው ባዶ ነው (ለA እና E ይውላል)።\n  - 'X' ማስቀመጥ = ቢያንስ አንድ አባል አለ (ለI እና O ይውላል)።"
+          },
+          {
+            "badge": "🔲 Modern vs. Traditional Square of Opposition & Existential Fallacy",
+            "en": "1. The Modern Square of Opposition (Boolean Standpoint):\n  • ONLY the diagonal CONTRADICTORY relation holds! (A ↔ O are contradictories; E ↔ I are contradictories). Contradictories ALWAYS have opposite truth values (if A is True, O is False; if E is False, I is True).\n  • All other relations (A↔E, I↔O, A→I, E→O) are LOGICALLY UNDETERMINED on the Modern Square!\n  • ⚠️ The Existential Fallacy: On the Modern Square, inferring a Particular proposition (I or O, which has existential import) from a Universal proposition (A or E, which has NO existential import) commits the formal EXISTENTIAL FALLACY!\n2. The Traditional Square of Opposition (Aristotelian Standpoint — assumes S exists):\n  • Contradictories (Diagonals A↔O and E↔I): Cannot both be true and cannot both be false (opposite truth values).\n  • Contraries (Top A↔E): Cannot both be TRUE (if one is True, the other is False; if one is False, the other is Undetermined).\n  • Subcontraries (Bottom I↔O): Cannot both be FALSE (if one is False, the other is True; if one is True, the other is Undetermined).\n  • Subalternation (Verticals A↓I and E↓O): Truth flows DOWNWARD (if A is True -> I is True; if E is True -> O is True), and Falsity flows UPWARD (if I is False -> A is False; if O is False -> E is False)!",
+            "om": "1. Modern Square of Opposition (Boolean):\n  • Hariiroo CONTRADICTORY (qaxxaamura A↔O fi E↔I) QOFATU hojjeta! Contradictories yeroo hunda gatii dhugaa faallaa qabu (A'n True taanaan O'n False dha).\n  • Modern Square irratti Universal (A ykn E) irraa gara Particular (I ykn O)tti ce'uun EXISTENTIAL FALLACY jedhama!\n2. Traditional Square of Opposition (Aristotelian):\n  • Contradictories (A↔O, E↔I): Altokkotti dhugaa ykn soba ta'uu hin danda'an.\n  • Contraries (Gubbaa A↔E): Altokkotti DHUGAA (True) ta'uu hin danda'an!\n  • Subcontraries (Jala I↔O): Altokkotti SOBA (False) ta'uu hin danda'an!\n  • Subalternation (A↓I fi E↓O): Dhugaan (Truth) gubbaa gara JALAATTI yaa'a; Sobni (Falsity) jalaa gara OLII yaa'a!",
+            "am": "1. ዘመናዊው (Modern) Square of Opposition፦\n  • የሚሠራው ሰ선ጣቂው CONTRADICTORY (A↔O እና E↔I) ብቻ ነው! (ሁሌም ተቃራኒ የእውነት ዋጋ አላቸው)።\n  • በዘመናዊው Square ከUniversal (A ወይም E) ወደ Particular (I ወይም O) መሸጋገር EXISTENTIAL FALLACY ይባላል!\n2. ባህላዊው (Traditional) Square of Opposition፦\n  • Contradictories (A↔O, E↔I)፦ ሁሌም ተቃራኒ ናቸው።\n  • Contraries (ከላይ A↔E)፦ ሁለቱም በአንድ ጊዜ እውነት (True) መሆን አይችሉም!\n  • Subcontraries (ከታች I↔O)፦ ሁለቱም በአንድ ጊዜ ሐሰት (False) መሆን አይችሉም!\n  • Subalternation (A↓I እና E↓O)፦ እውነት (Truth) ከላይ ወደ ታች ይወርዳል፤ ሐሰት (Falsity) ከታች ወደ ላይ ይወጣል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Memory Hook for Traditional Square:\n• CONTRARIES (Top A-E) = Cannot both be TRUE.\n• SUBCONTRARIES (Bottom I-O) = Cannot both be FALSE.\n• SUBALTERNATION = Truth goes DOWN, Falsity goes UP!",
+          "om": "🦅 Yaadannoo Traditional Square:\n• CONTRARIES (A-E) = Altokkotti TRUE hin ta'an.\n• SUBCONTRARIES (I-O) = Altokkotti FALSE hin ta'an.\n• SUBALTERNATION = Dhugaan GADI bu'a, Sobni OL ba'a!",
+          "am": "🦅 የTraditional Square ማስታወሻ፦\n• CONTRARIES (A-E) = ሁለቱም እውነት (TRUE) አይሆኑም።\n• SUBCONTRARIES (I-O) = ሁለቱም ሐሰት (FALSE) አይሆኑም።\n• SUBALTERNATION = እውነት ወደ ታች ይወርዳል፣ ሐሰት ወደ ላይ ይወጣል!"
+        }
+      },
+      {
+        "lesson_id": "ch6_l4",
+        "title": {
+          "en": "Lesson 4: Logical Operations — Conversion, Obversion & Contraposition",
+          "om": "Barnoota 4: Hojiiwwan Loojikii — Conversion, Obversion fi Contraposition",
+          "am": "ትምህርት 4፡ ሎጂካዊ ስሌቶች — Conversion, Obversion እና Contraposition"
+        },
+        "real_life_hook": {
+          "en": "🔄 'All Dogs are Animals' -> 'All Animals are Dogs'? Obviously FALSE! Switching the Subject and Predicate (Conversion) works for E and I, but fails miserably for A and O! Mastering the 3 Logical Operations guarantees you won't fall for Illicit Conversion or Illicit Contraposition on the Final Exam!",
+          "om": "🔄 'Saroonni hundi bineeldota' -> 'Bineeldonni hundi saroota'? Soba! Matimaa fi aantima wal-jijjiiruun (Conversion) E fi I irratti ni hojjeta, A fi O irratti garuu INVALID dha! Hojiiwwan 3n kana barachuun qabxii Final Exam siif mirkaneessa!",
+          "am": "🔄 'ሁሉም ውሾች እንስሳት ናቸው' -> 'ሁሉም እንስሳት ውሾች ናቸው'? ሐሰት! ባለቤትና ተሳቢን ማቀያየር (Conversion) ለE እና I ይሠራል፣ ለA እና O ግን INVALID ነው! 3ቱን ስሌቶች ማወቅ በፋይናል ፈተና ነጥብ ያስገኛል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔄 1. Conversion (Switch S and P)",
+            "en": "• How to Perform Conversion: Simply switch the Subject term (S) and the Predicate term (P). Keep the quality and quantity unchanged!\n  - A ('All S are P') ➔ Converse: 'All P are S' (❌ INVALID — commits Illicit Conversion! Note: Conversion by limitation 'Some P are S' is valid only under the Traditional Aristotelian standpoint).\n  - E ('No S are P') ➔ Converse: 'No P are S' (✅ VALID — logically equivalent!).\n  - I ('Some S are P') ➔ Converse: 'Some P are S' (✅ VALID — logically equivalent!).\n  - O ('Some S are not P') ➔ Converse: 'Some P are not S' (❌ INVALID — commits Illicit Conversion!).",
+            "om": "• Conversion Akkamiin Hojjetama? Quality fi Quantity osoo hin jijjiirin Subject (S) fi Predicate (P) bakka wal-jijjiirsiisi!\n  - E ('No S are P' ➔ 'No P are S') fi I ('Some S are P' ➔ 'Some P are S') irratti ✅ VALID dha!\n  - A fi O irratti garuu ❌ INVALID dha (Illicit Conversion jedhama)!",
+            "am": "• Conversion እንዴት ይሠራል? Quality እና Quantity ሳይቀየሩ Subject (S) እና Predicate (P) ቦታ ይቀያየራሉ!\n  - ለE ('No P are S') እና ለI ('Some P are S') ✅ VALID (ተመጣጣኝ) ነው!\n  - ለA እና ለO ግን ❌ INVALID ነው (Illicit Conversion ይባላል)!"
+          },
+          {
+            "badge": "⚡ 2. Obversion (Change Quality + Negate Predicate to non-P)",
+            "en": "• How to Perform Obversion (2 Steps):\n  Step 1: Change the QUALITY (Affirmative ↔ Negative) without changing the quantity.\n  Step 2: Replace the Predicate term (P) with its class complement ('non-P').\n• Validity of Obversion: ✅ VALID FOR ALL FOUR TYPES (A, E, I, and O)!\n  - A ('All S are P') ➔ Obverse: 'No S are non-P' (✅ VALID)\n  - E ('No S are P') ➔ Obverse: 'All S are non-P' (✅ VALID)\n  - I ('Some S are P') ➔ Obverse: 'Some S are not non-P' (✅ VALID)\n  - O ('Some S are not P') ➔ Obverse: 'Some S are non-P' (✅ VALID)",
+            "om": "• Obversion Akkamiin Hojjetama (Tarkaanfii 2):\n  1. Quality jijjiiri (Affirmative ↔ Negative; A↔E, I↔O).\n  2. Predicate (P) gara faallaa isaatti ('non-P') jijjiiri.\n• Sirrummaa Obversion: ✅ GOSOOTA AFURANUU (A, E, I, fi O) IRRATTI 100% VALID DHA!\n  - A ('All S are P') ➔ 'No S are non-P'\n  - E ('No S are P') ➔ 'All S are non-P'\n  - I ('Some S are P') ➔ 'Some S are not non-P'\n  - O ('Some S are not P') ➔ 'Some S are non-P'",
+            "am": "• Obversion እንዴት ይሠራል (2 ደረጃዎች)፦\n  1. Qualityን ቀይር (Affirmative ↔ Negative፤ A↔E, I↔O)።\n  2. Predicate (P)ን ወደ ተቃራኒው ('non-P') ቀይር።\n• የObversion ተገቢነት፦ ✅ ለአራቱም ዓይነቶች (A, E, I እና O) 100% VALID ነው!\n  - A ('All S are P') ➔ 'No S are non-P'\n  - E ('No S are P') ➔ 'All S are non-P'\n  - I ('Some S are P') ➔ 'Some S are not non-P'\n  - O ('Some S are not P') ➔ 'Some S are non-P'"
+          },
+          {
+            "badge": "🔀 3. Contraposition (Switch S and P + Negate BOTH to non-P and non-S)",
+            "en": "• How to Perform Contraposition: Switch the Subject and Predicate terms AND replace BOTH with their class complements ('non-P' and 'non-S'). Keep quality and quantity the same!\n  - A ('All S are P') ➔ Contrapositive: 'All non-P are non-S' (✅ VALID — logically equivalent!).\n  - E ('No S are P') ➔ Contrapositive: 'No non-P are non-S' (❌ INVALID — commits Illicit Contraposition!).\n  - I ('Some S are P') ➔ Contrapositive: 'Some non-P are non-S' (❌ INVALID — commits Illicit Contraposition!).\n  - O ('Some S are not P') ➔ Contrapositive: 'Some non-P are not non-S' (✅ VALID — logically equivalent!).",
+            "om": "• Contraposition Akkamiin Hojjetama? S fi P bakka wal-jijjiirsiisi, akkasumas LAMAANUU gara 'non-P' fi 'non-S'tti jijjiiri!\n  - A ('All non-P are non-S') fi O ('Some non-P are not non-S') irratti ✅ VALID dha!\n  - E fi I irratti garuu ❌ INVALID dha (Illicit Contraposition jedhama)!",
+            "am": "• Contraposition እንዴት ይሠራል? S እና Pን ቦታ አቀያይር፣ እንዲሁም ሁለቱንም ወደ 'non-P' እና 'non-S' ቀይር!\n  - ለA ('All non-P are non-S') እና ለO ('Some non-P are not non-S') ✅ VALID ነው!\n  - ለE እና ለI ግን ❌ INVALID ነው (Illicit Contraposition ይባላል)!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle 3-Second Exam Cheat-Code:\n• CONVERSION is valid for E & I.\n• CONTRAPOSITION is valid for A & O.\n• OBVERSION is valid for ALL FOUR (A, E, I, O)!",
+          "om": "🦅 Koodii Qormaataa Sekondii 3:\n• CONVERSION = E fi I qofaaf Valid dha.\n• CONTRAPOSITION = A fi O qofaaf Valid dha.\n• OBVERSION = AFURANUU (A, E, I, O) irratti Valid dha!",
+          "am": "🦅 የ3 ሰከንድ የፈተና ኮድ፦\n• CONVERSION = ለE እና I ብቻ Valid ነው።\n• CONTRAPOSITION = ለA እና O ብቻ Valid ነው።\n• OBVERSION = ለአራቱም (A, E, I, O) Valid ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "ch6_m1",
+        "claim": {
+          "en": "Myth #1: 'In the proposition \"Some students are not lazy\" (O-proposition), neither term is distributed because it is a particular statement.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Hima \"Barattoonni tokko tokko dhibaa'oo miti\" (Hima O) keessatti particular waan ta'eef jechi distributed ta'e hin jiru.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ '\"አንዳንድ ተማሪዎች ሰነፎች አይደሉም\" (የO ዓረፍተ ነገር) ከፊል (particular) ስለሆነ ምንም distributed የሆነ ቃል የለውም።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Remember that NEGATIVE propositions (E and O) ALWAYS distribute their PREDICATE terms! In 'Some students are not lazy', those specific students are excluded from the ENTIRE class of lazy people—so the predicate term ('lazy people') IS distributed!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Himoonni NEGATIVE (E fi O) yeroo hunda PREDICATE isaanii distribute godhu! Hima O keessatti Predicate term (P) distributed dha (Koodii: S-B-N-P)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ አሉታዊ (NEGATIVE) ዓረፍተ ነገሮች (E እና O) ምንጊዜም PREDICATEቸውን distribute ያደርጋሉ! በO ዓረፍተ ነገር ውስጥ Predicate (P) distributed ነው (ኮድ፦ S-B-N-P)!"
+        }
+      },
+      {
+        "id": "ch6_m2",
+        "claim": {
+          "en": "Myth #2: 'On the Modern Square of Opposition, if \"All S are P\" (A) is True, then \"Some S are P\" (I) must also be True.'",
+          "om": "Hubannoo Dogoggoraa #2: 'Modern Square of Opposition irratti, \"All S are P\" (A) dhugaa yoo ta'e, \"Some S are P\" (I) dirqama dhugaa ta'a.'",
+          "am": "የተሳሳተ ግንዛቤ #2፡ 'በዘመናዊው (Modern) Square of Opposition ላይ \"All S are P\" (A) እውነት ከሆነ \"Some S are P\" (I) የግድ እውነት ይሆናል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): That only holds on the TRADITIONAL (Aristotelian) Square via Subalternation! On the MODERN (Boolean) Square, 'All S are P' has NO existential import (S might be empty, like unicorns!), so 'Some S are P' is UNDETERMINED, and inferring I from A commits the EXISTENTIAL FALLACY!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Kun TRADITIONAL Square irratti qofa hojjeta! MODERN (Boolean) Square irratti 'All S are P' existential import waan hin qabneef, A irraa gara Itti ce'uun EXISTENTIAL FALLACY jedhama!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ይህ የሚሠራው በባህላዊው (Traditional) Square ላይ ብቻ ነው! በዘመናዊው (Modern/Boolean) Square ላይ ግን A existential import ስለሌለው ከA ወደ I መሸጋገር EXISTENTIAL FALLACY ይባላል!"
+        }
+      },
+      {
+        "id": "ch6_m3",
+        "claim": {
+          "en": "Myth #3: 'The converse of \"All Ethiopians are Africans\" is \"All Africans are Ethiopians\", and it is logically equivalent.'",
+          "om": "Hubannoo Dogoggoraa #3: 'Converse hima \"Itoophiyaanonni hundi Afrikaanota\" jedhuu \"Afrikaanonni hundi Itoophiyaanota\" kan jedhuu fi loojikiidhaan walqixa.'",
+          "am": "የተሳሳተ ግንዛቤ #3፡ 'የ\"ሁሉም ኢትዮጵያውያን አፍሪካውያን ናቸው\" Converse \"ሁሉም አፍሪካውያን ኢትዮጵያውያን ናቸው\" ሲሆን ሎጂካዊ ተመጣጣኝ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): While 'All Africans are Ethiopians' is the converse, Conversion is INVALID for A-propositions (Illicit Conversion)! Conversion is only logically equivalent for E and I propositions! (For A and O, it is CONTRAPOSITION that is valid: 'All non-Africans are non-Ethiopians').",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Conversion hima A fi O irratti INVALID dha (Illicit Conversion)! Conversion kan hojjetu E fi I irratti qofa! Hima A fi O irratti kan hojjetu CONTRAPOSITION dha ('All non-Africans are non-Ethiopians').",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Conversion ለA እና O ዓረፍተ ነገሮች INVALID ነው (Illicit Conversion)! Conversion የሚሠራው ለE እና I ብቻ ነው! ለA እና O የሚሠራው CONTRAPOSITION ነው።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: The S-B-N-P Distribution Code",
+        "prompt": {
+          "en": "State the Quality, Quantity, and Distributed terms for each of the 4 standard-form propositions: A, E, I, and O.",
+          "om": "Himoota A, E, I, fi O افuranuu Quality, Quantity fi Jechoota Distributed ta'an himi.",
+          "am": "ለA, E, I እና O ዓረፍተ ነገሮች Quality፣ Quantity እና Distributed የሆኑትን ቃላት ተናገር።"
+        },
+        "ideal_answer": {
+          "en": "✅ • A ('All S are P'): Universal Affirmative — Distributes Subject (S) only.\n• E ('No S are P'): Universal Negative — Distributes BOTH (S and P).\n• I ('Some S are P'): Particular Affirmative — Distributes NEITHER.\n• O ('Some S are not P'): Particular Negative — Distributes Predicate (P) only.",
+          "om": "✅ • A: Universal Affirmative — Subject (S) qofa.\n• E: Universal Negative — Lamaanuu (Both S & P).\n• I: Particular Affirmative — Homaa (Neither).\n• O: Particular Negative — Predicate (P) qofa.",
+          "am": "✅ • A፦ Universal Affirmative — Subject (S) ብቻ።\n• E፦ Universal Negative — ሁለቱም (Both S & P)።\n• I፦ Particular Affirmative — ምንም (Neither)።\n• O፦ Particular Negative — Predicate (P) ብቻ።"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: Conversion, Obversion & Contraposition",
+        "prompt": {
+          "en": "Given the statement 'All engineers are mathematicians' (A), write its (1) Converse, (2) Obverse, and (3) Contrapositive, and state which ones are logically equivalent (valid).",
+          "om": "Hima 'All engineers are mathematicians' (A) jedhuuf: (1) Converse, (2) Obverse, fi (3) Contrapositive isaa barreessiitii kamtu Valid akka ta'e ibsi.",
+          "am": "'All engineers are mathematicians' (A) ለሚለው ዓረፍተ ነገር፦ (1) Converse፣ (2) Obverse እና (3) Contrapositive ጻፍና የትኞቹ Valid እንደሆኑ ግለጽ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Converse: 'All mathematicians are engineers' (❌ Invalid — Illicit Conversion).\n(2) Obverse: 'No engineers are non-mathematicians' (✅ Valid!).\n(3) Contrapositive: 'All non-mathematicians are non-engineers' (✅ Valid!).",
+          "om": "✅ (1) Converse: 'All mathematicians are engineers' (❌ Invalid).\n(2) Obverse: 'No engineers are non-mathematicians' (✅ Valid!).\n(3) Contrapositive: 'All non-mathematicians are non-engineers' (✅ Valid!).",
+          "am": "✅ (1) Converse፦ 'All mathematicians are engineers' (❌ Invalid)።\n(2) Obverse፦ 'No engineers are non-mathematicians' (✅ Valid!)።\n(3) Contrapositive፦ 'All non-mathematicians are non-engineers' (✅ Valid!)።"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #3: Traditional Square of Opposition",
+        "prompt": {
+          "en": "Under the Traditional Square of Opposition, if 'All S are P' (A) is TRUE, what are the truth values of E, I, and O?",
+          "om": "Traditional Square of Opposition jalatti, 'All S are P' (A) DHUGAA (True) yoo ta'e, gatiin dhugaa E, I, fi O maali?",
+          "am": "በባህላዊው (Traditional) Square of Opposition መሠረት 'All S are P' (A) እውነት (True) ከሆነ፣ የE, I እና O የእውነት ዋጋ ምንድን ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ If A is TRUE:\n• O is FALSE (Contradictory — opposite truth value).\n• E is FALSE (Contrary — A and E cannot both be true).\n• I is TRUE (Subalternation — truth flows downward from A to I).",
+          "om": "✅ A'n TRUE yoo ta'e:\n• O = FALSE (Contradictory).\n• E = FALSE (Contrary — lamaan altokkotti True hin ta'an).\n• I = TRUE (Subalternation — dhugaan gubbaa gara jalaatti bu'a).",
+          "am": "✅ A እውነት (TRUE) ከሆነ፦\n• O = FALSE (Contradictory)።\n• E = FALSE (Contrary)።\n• I = TRUE (Subalternation — እውነት ወደ ታች ይወርዳል)።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

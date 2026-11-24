@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "FLEN 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 3: Mastering English Tenses in Contrast (Present, Past, Perfect & Future)",
+      "om": "Yuunitii 3: Seerluga Tenses Wal-bira Qabuun Hubachuu (Present, Past, Perfect & Future)",
+      "am": "ዩኒት 3፡ የእንግሊዝኛ ቴንሶች (Tenses) ንጽጽርና አጠቃቀም (Present, Past, Perfect & Future)"
+    },
+    "mission": {
+      "en": "Master the 4 Core Module Tenses in Contrast (Present Simple, Past Simple, Present Perfect, and Past Perfect 'Past-Before-Past' had + V3), plus Progressive and Future Tenses (Present/Past Continuous, Future Simple, Future Continuous, Future Perfect 'will have + V3', and Future Perfect Continuous 'will have been + V-ing'), Non-Continuous (State) Verbs, Grammar Learning Strategies, and Academic Vocabulary from 'The Awramba Community'.",
+      "om": "Tenses Ijoo 4n Wal-bira Qabuun (Present Simple, Past Simple, Present Perfect, fi Past Perfect 'had + V3'), dabalataanis Continuous fi Future Tenses (Future Perfect 'will have + V3' fi Future Perfect Continuous), State Verbs, fi Jechoota Awramba Community sirriitti hubadhu.",
+      "am": "4ቱን ዋና ቴንሶች በንጽጽር (Present Simple, Past Simple, Present Perfect እና Past Perfect 'had + V3')፣ እንዲሁም Continuous እና Future ቴንሶችን (Future Perfect 'will have + V3' እና Future Perfect Continuous)፣ State Verbs እና የAwramba Community ቃላትን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Every Haramaya University FLEn 1011 Final Exam has a dedicated Tenses section (worth 5% to 10%)! On the Sep 2021 Exam (Part Three, Q30–34, Source 1228–1229), March 2021 Exam (Part Four, Q36–45, Source 1315), and Feb 2020 Exam (Part Four, Q32–39, Source 1335), professors test Past Perfect ('American soldiers had withdrawn from Kabul before Taliban militants retook it a month ago'), Present Simple habits ('Hikma always goes to bed at 12 p.m. and gets up at 7 a.m.'), Past Continuous interrupted by Simple Past, State Verbs ('need, want, think, like, know'), and Future Perfect ('I will have completed this course by next year')!",
+      "om": "Qormaanni Final FLEn 1011 Yuunivarsiitii Haramaayaa hundi kutaa Tenses (%5–%10) qaba! Qormaata Sep 2021 (Q30–34), March 2021 (Q36–45), fi Feb 2020 (Q32–39) irratti Past Perfect ('American soldiers had withdrawn... before Taliban retook it'), Present Simple ('Hikma always goes... and gets up...'), Past Continuous, State Verbs, fi Future Perfect ('will have completed... by next year') kallattiin gaafatamaniiru!",
+      "am": "ሁሉም የሐረማያ ዩኒቨርሲቲ የFLEn 1011 ፋይናል ፈተናዎች ራሱን የቻለ የTenses ክፍል (5%–10%) አላቸው! በSep 2021 (Q30–34)፣ March 2021 (Q36–45) እና Feb 2020 (Q32–39) ፈተናዎች ላይ Past Perfect ('American soldiers had withdrawn... before Taliban retook it')፣ Present Simple ('Hikma always goes... and gets up...')፣ Past Continuous፣ State Verbs እና Future Perfect ('will have completed... by next year') በቀጥታ ተጠይቀዋል!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "⏰",
+        "title_en": "1. Present Simple vs. Present Continuous: Habits, Facts, Timetables & Non-Continuous (State) Verbs",
+        "title_om": "1. Present Simple vs. Present Continuous: Amala, Dhugaa Waliigalaa, Sagantaa fi State Verbs",
+        "title_am": "1. Present Simple እና Present Continuous፦ ልማድ፣ አጠቃላይ እውነታ፣ መርሐ-ግብር እና State Verbs"
+      },
+      {
+        "icon": "⏪",
+        "title_en": "2. Past Simple vs. Past Perfect ('had + V3' Earlier Past) & Past Continuous ('was/were + V-ing')",
+        "title_om": "2. Past Simple vs. Past Perfect ('had + V3' Gocha Duraa) fi Past Continuous ('was/were + V-ing')",
+        "title_am": "2. Past Simple እና Past Perfect ('had + V3' ቀድሞ የተፈጸመ) እና Past Continuous ('was/were + V-ing')"
+      },
+      {
+        "icon": "⏩",
+        "title_en": "3. Future Tenses: Will vs. Going to, Future Continuous & Future Perfect ('will have + V3' with 'by')",
+        "title_om": "3. Future Tenses: Will vs. Going to, Future Continuous fi Future Perfect ('will have + V3')",
+        "title_am": "3. የወደፊት ቴንሶች፦ Will vs. Going to, Future Continuous እና Future Perfect ('will have + V3')"
+      },
+      {
+        "icon": "📚",
+        "title_en": "4. Module Tense Drills (Activity 3.2.2) & High-Yield Vocabulary ('The Awramba Community')",
+        "title_om": "4. Shaakala Tenses Moojulii (Activity 3.2.2) fi Jechoota Ijoo ('The Awramba Community')",
+        "title_am": "4. የሞጁሉ የTenses ልምምዶች (Activity 3.2.2) እና የ'Awramba Community' ቁልፍ ቃላት"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Q32, Q33 & Q34, Sep 2021!)",
+      "question": {
+        "en": "Solve Questions 32, 33, and 34 from the September 13, 2021 Haramaya University FLEn 1011 Final Exam (Source 1229):\n• Q32: 'Hikma always ______ to bed at 12 p.m. and ______ at 7 a.m. She never misses the shuttle.'\n• Q33: 'Father: I will buy you the latest laptop if you stand first out of your class. Son: Wow! I'll be working hard. I hope you ______ your promise!'\n• Q34: 'American soldiers ______ from Kabul, Afghanistan's capital, before Taliban militants retook it a month ago.'",
+        "om": "Gaaffilee Q32, Q33, fi Q34 Qormaata Final FLEn 1011 Yuunivarsiitii Haramaayaa (Sep 13, 2021 — Source 1229) furi:\n• Q32: 'Hikma always ______ to bed at 12 p.m. and ______ at 7 a.m. She never misses the shuttle.'\n• Q33: 'Father: I will buy you the latest laptop... Son: Wow! I'll be working hard. I hope you ______ your promise!'\n• Q34: 'American soldiers ______ from Kabul, Afghanistan's capital, before Taliban militants retook it a month ago.'",
+        "am": "ከመስከረም 13, 2021 የሐረማያ ዩኒቨርሲቲ የFLEn 1011 ፋይናል ፈተና (Source 1229) ጥያቄዎች 32, 33 እና 34ን ፍታ፦\n• Q32: 'Hikma always ______ to bed at 12 p.m. and ______ at 7 a.m. She never misses the shuttle.'\n• Q33: 'Father: I will buy you the latest laptop... Son: Wow! I'll be working hard. I hope you ______ your promise!'\n• Q34: 'American soldiers ______ from Kabul, Afghanistan's capital, before Taliban militants retook it a month ago.'"
+      },
+      "options": [
+        "A) Q32: go / will get up | Q33: kept | Q34: have withdrawn",
+        "B) Q32: goes / gets up (C) | Q33: will keep (D) | Q34: had withdrawn (B)!",
+        "C) Q32: went / gets up | Q33: will be kept | Q34: to withdraw",
+        "D) Q32: goes / to get up | Q33: keeps | Q34: withdrew"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Q32 (`goes / gets up` — Answer = C):** Signal words **`always`** and **`never misses`** show a habitual present action; for 3rd-person singular (*Hikma = she*), both parallel verbs take `-s/-es` (**`goes`** and **`gets up`**)!\n2. **Q33 (`will keep` — Answer = D):** After ***'I hope (that)...'*** referring to a future promise, English uses **`will + V1` (`will keep`)** (or Present Simple *you keep*; since the subject is *you*, *keeps* is ungrammatical and *will be kept* is passive, so **`will keep`** is the only grammatical choice — notice on Source 1231 the student picked B `will be kept` and got marked `X`!).\n3. **Q34 (`had withdrawn` — Answer = B):** Two past actions occurred: (1st action) American soldiers withdrew; (2nd action) Taliban militants **retook** (`V2`) it a month ago. The **earlier past action** before another past action takes **Past Perfect (`had + V3` = `had withdrawn`)**!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Q32 (`goes / gets up` — C):** Jechi **`always`** gocha amalaa (*habitual action*) agarsiisa; *Hikma (she)* ramaddii 3ffaa qeenxee waan taateef **`goes`** fi **`gets up`** fudhata!\n2. **Q33 (`will keep` — D):** Waadaa gara fuulduraa eeguuf *'I hope you **`will keep`** your promise!'* jedhama (barataan Source 1231 irratti B `will be kept` filatee `X` itti godhame!).\n3. **Q34 (`had withdrawn` — B):** Gocha darbe lama keessaa inni **DURA raawwatame** (*before Taliban militants retook it*) **Past Perfect (`had + V3` = `had withdrawn`)** fudhata!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **Q32 (`goes / gets up` — C)፦** **`always`** የዘወትር ልማድን ያሳያል፤ *Hikma (she)* 3ኛ መደብ ነጠላ ስለሆነች **`goes`** እና **`gets up`** ይወስዳል!\n2. **Q33 (`will keep` — D)፦** የወደፊት ቃል ኪዳንን ለመግለጽ *'I hope you **`will keep`** your promise!'* ይባላል (በSource 1231 ላይ ተማሪው B `will be kept` መርጦ `X` ተደርጎበታል!)።\n3. **Q34 (`had withdrawn` — B)፦** በአดีต ከተፈጸሙ ሁለት ድርጊቶች መካከል **ቀድሞ የተፈጸመው (1st action)** (*before Taliban militants retook it*) **Past Perfect (`had + V3` = `had withdrawn`)** ይወስዳል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "engl_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Present Simple, Present Continuous & Non-Continuous (State) Verbs",
+          "om": "Barnoota 1: Present Simple, Present Continuous fi Gochimoota Haalaa (State Verbs)",
+          "am": "ትምህርት 1፡ Present Simple, Present Continuous እና ሁኔታን ገላጭ ግሶች (State Verbs)"
+        },
+        "real_life_hook": {
+          "en": "🚫 Why Do We Say *'I understand now'* and *'I need help'* Instead of *'I am understanding'* or *'I am needing'*? (HU Slide 1457 & Feb 2020 HU Final Exam Q33, Q37, Q39, Source 1335):\nLook at the Feb 2020 HU Final Exam answer key on Source 1335: Q33 = **`need`**, Q37 = **`want`**, Q39 = **`think`**! Why? Because **State Verbs (Non-Continuous Verbs)**—verbs of mental state, emotion, possession, and sense (*know, understand, believe, think [= believe], want, need, like, love, hate, prefer, own, belong, seem*)—**do NOT take the `-ing` progressive form**, even when happening right now!",
+          "om": "🚫 Maaliif *'I am understanding'* ykn *'I am needing'* Jechuun Dogoggora Ta'e? (Slide 1457 & Qormaata Final HU Feb 2020 Q33, Q37, Q39 — Source 1335):\nGochimoonni haala sammuu, fedhii fi miiraa ibsan (**State / Non-Continuous Verbs**: *know, understand, believe, think, want, need, like, love, hate, own, belong, seem*) yeroo ammaa kanatti ta'aa jiraatanillee **`-ing` (continuous form) HIN fudhatan**—yeroo hunda **Present Simple** fudhatu!",
+          "am": "🚫 ለምን *'I am understanding'* ወይም *'I am needing'* ማለት ስህተት ሆነ? (Slide 1457 & የFeb 2020 ሐረማያ ፋይናል ፈተና Q33, Q37, Q39 — Source 1335)፦\nየአእምሮ ሁኔታን፣ ፍላጎትንና ስሜትን የሚገልጹ ግሶች (**State / Non-Continuous Verbs**፦ *know, understand, believe, think, want, need, like, love, hate, own, belong, seem*) አሁን እየተከናወኑ ቢሆንም እንኳ **`-ing` (continuous form) አይወስዱም**—ምንጊዜም **Present Simple** ይወስዳሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "⏰ 3.2 Present Simple vs. Present Continuous (Page 38–39 & Slides 1453–1460)",
+            "en": "• **1. Present Simple (`V1` / `V-s` or `V-es`; Negative/Question with `do / does + V1`):**\n  - **Uses (Activity 3.2.2, Page 38 & Slides 1453–1457):**\n    • (c) Habitual / repeated actions (*every day, always, usually, often, sometimes, seldom, never*).\n    • (f) A fact that is true for a long time (*'He works in a bank'*, *'Ronaldo comes from Portugal'*).\n    • (i) Universal/scientific truths (*'The sun rises in the east'*, *'Heat dissolves ice'*).\n    • Future meaning in **fixed timetables/schedules** (*'We leave tomorrow'*) and **after time/conditional conjunctions** (*when, until, before, after, if, unless*).\n    • With **State (Non-Continuous) Verbs** (*love, like, want, need, know, understand, believe, seem*).\n  - **Spelling Rule for 3rd-Person Singular (Slide 1458):** Verbs ending in **`-ss`, `-sh`, `-ch`, `-x`, and `-o`** take **`-es`** (*kisses, rushes, watches, fixes, goes, does*).\n• **2. Present Continuous / Progressive (`am / is / are + V-ing`):**\n  - **Uses:** (1) Action happening **at the exact moment of speaking** (*now, right now, at the moment, Look!, Listen!*); (2) Temporary action happening around now (*'I am studying very interestingly now'* — March 2021 HU Exam Q39, Source 1317!); (3) Fixed personal arrangement for the near future.",
+            "om": "• **1. Present Simple (`V1 / V-s`; Gaaffii fi Negative: `do/does + V1` — Fuula 38 & Slides 1453–1460)**:\n  - Gocha irra-deddeebi'amu / amala (*always, usually, every day, never*)\n  - Dhugaa yeroo dheeraaf turu (*'He works in a bank'*) fi dhugaa saayinsii (*'The sun rises in the east'*)\n  - Sagantaa dhaabbataa (*timetables*) fi jechoota *when, until, before, after, if, unless* booda\n  - **State Verbs** (*like, love, want, need, know, understand*) waliin.\n  - Gochimoonni **`-ss, -sh, -ch, -x, -o`** dhaan xumuraman *he/she/it* irratti **`-es`** fudhatu (*goes, does, watches*).\n• **2. Present Continuous (`am/is/are + V-ing`):** Gocha **yeroo dubbatamaa jirutti** ta'aa jiru (*now, right now, at the moment, Look!, Listen!*).",
+            "am": "• **1. Present Simple (`V1 / V-s`፤ ጥያቄና አሉታዊ፦ `do/does + V1` — ገጽ 38 & Slides 1453–1460)**፦\n  - ተደጋጋሚ ድርጊት / ልማድ (*always, usually, every day, never*)\n  - ለረጅም ጊዜ እውነት የሆነ ሁኔታ (*'He works in a bank'*) እና አጠቃላይ እውነታ (*'The sun rises in the east'*)\n  - በቋሚ መርሐ-ግብር (*timetables*) እና ከ*when, until, before, after, if, unless* በኋላ\n  - ከ**State Verbs** (*like, love, want, need, know, understand*) ጋር።\n  - በ**`-ss, -sh, -ch, -x, -o`** የሚጨርሱ ግሶች ለ*he/she/it* **`-es`** ይወስዳሉ (*goes, does, watches*)።\n• **2. Present Continuous (`am/is/are + V-ing`)፦** **በንግግር ወቅት** እየተከናወነ ያለ ድርጊት (*now, right now, at the moment, Look!, Listen!*)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Remember that after **`do / does / did`** in questions and negatives, the main verb ALWAYS returns to the **base form `V1`** (without `-s` or `-ed`): *'Does she **play** volleyball?'* / *'She didn't **write** a letter'* (NEVER *'Did she wrote?'*)!",
+          "om": "🦅 Furtuu Qormaataa: Gaaffii fi negative keessatti **`do / does / did`** booda gochimni yeroo hunda **`V1` (base form)** ta'a (*'Did she **write**?'* malee *'Did she wrote?'* hin jedhamu)!",
+          "am": "🦅 የፈተና ቁልፍ፦ በጥያቄና በአሉታዊ ዓረፍተ ነገር ውስጥ ከ**`do / does / did`** በኋላ ዋናው ግስ ምንጊዜም **`V1` (base form)** ይሆናል (*'Did she **write**?'* እንጂ *'Did she wrote?'* አይባልም)!"
+        }
+      },
+      {
+        "lesson_id": "engl_ch3_l2",
+        "title": {
+          "en": "Lesson 2: Past Simple, Past Continuous & Past Perfect ('Past-Before-Past') in Contrast",
+          "om": "Barnoota 2: Past Simple, Past Continuous fi Past Perfect ('Gocha Darbe Duraa') Wal-bira Qabuun",
+          "am": "ትምህርት 2፡ Past Simple, Past Continuous እና Past Perfect ('ቀድሞ የተፈጸመ አดีต') በንጽጽር"
+        },
+        "real_life_hook": {
+          "en": "⏪ Solving All 12 Sentences in Module Activity 3.2.2 Question 3 (Page 39 — Direct Exam Source!):\nLook at how every sentence in Activity 3.2.2 Q3 works:\n• **a.** I work for a company that **`makes`** printers. (Present Simple fact)\n• **b.** This photo of her **`was taken`** on holiday last year. (*'last year'* + Passive = Simple Past Passive!)\n• **c.** I **`have not seen` (`haven't seen`)** her since 2008. (*'since 2008'* = Present Perfect)\n• **d.** I **`read`** the newspaper every morning. (*'every morning'* = Present Simple)\n• **e.** When I visited her, she **`had been`** bed-ridden for six months. (Action that started 6 months **before** my past visit = **Past Perfect `had been`**!)\n• **f.** Janet **`has gone`** (or **`went`**) home.\n• **g.** She **`has won`** (or **`won`**) many awards for her contribution to classical music.\n• **h.** The boys were playing games when it **`started`** raining. (Long ongoing action in Past Continuous *'were playing'* interrupted by a short action in **Simple Past `started`**!)\n• **i.** How long **`have`** you **`been`** a social activist? (*'How long'* up to now = Present Perfect)\n• **j.** We **`have known`** each other for a long time. (*'for a long time'* + state verb *know* = Present Perfect)\n• **k.** Since 2011 they **`have visited`** their son every year. (*'Since 2011'* = Present Perfect)\n• **l.** After Larry **`had seen`** (or **`saw`**) the film on TV, he decided to buy the book. (1st past action = **Past Perfect `had seen`**, 2nd past action = Simple Past *decided*!)",
+          "om": "⏪ Deebii Guutuu Activity 3.2.2 Q3 Moojulii (Fuula 39 — Madda Qormaata HU!):\n• **a.** `makes` | **b.** `was taken` (*last year* + passive) | **c.** `haven't seen` (*since 2008*) | **d.** `read` (*every morning*) | **e.** **`had been`** (*When I visited her, she had been bed-ridden for six months* — Past Perfect!) | **f.** `has gone / went` | **g.** `has won / won` | **h.** **`started`** (*were playing when it started raining*) | **i.** `have ... been` | **j.** `have known` (*for a long time*) | **k.** `have visited` (*Since 2011*) | **l.** **`had seen`** (ykn `saw` — *After Larry had seen..., he decided...*)!",
+          "am": "⏪ የሞጁሉ Activity 3.2.2 Q3 ሙሉ መልሶች (ገጽ 39 — የሐረማያ ፈተና ምንጭ!)፦\n• **a.** `makes` | **b.** `was taken` (*last year* + passive) | **c.** `haven't seen` (*since 2008*) | **d.** `read` (*every morning*) | **e.** **`had been`** (*When I visited her, she had been bed-ridden for six months* — Past Perfect!) | **f.** `has gone / went` | **g.** `has won / won` | **h.** **`started`** (*were playing when it started raining*) | **i.** `have ... been` | **j.** `have known` (*for a long time*) | **k.** `have visited` (*Since 2011*) | **l.** **`had seen`** (ወይም `saw` — *After Larry had seen..., he decided...*)!"
+        },
+        "key_points": [
+          {
+            "badge": "⏪ 3.2 Past Simple, Past Continuous & Past Perfect Rules (Page 38–39 & Slides 1461–1471)",
+            "en": "• **1. Past Simple (`V2`; Negative/Question: `did / didn't + V1`):**\n  - **Uses:** (d) Finished action at a definite time in the past (*yesterday, last week, two years ago, in 1990*); (h) Past situation or habit (*'When I was a child, we lived in a small house by the sea. Every day I walked for miles...'*); (3) Conditional Type II `if`-clause.\n• **2. Past Continuous (`was / were + V-ing`):**\n  - **Uses:**\n    • Action in progress at a specific moment in the past, or **interrupted by a shorter action in the Simple Past**: *'The boys **were playing** games when it **started** raining.'*\n    • **Two parallel actions happening simultaneously in the past:** *'When I **took** up English, my brother **was learning** intensively too'* (March 2021 HU Exam Q41, Source 1315 & 1317!).\n• **3. Past Perfect (`had + V3` — The 'Earlier Past' / 'Past-Before-Past' Tense, Slides 1467–1471):**\n  - **Use (b in Activity 3.2.2):** Makes clear that **one action in the past happened BEFORE another action in the past**!\n    • **1st (Earlier) Action** ➔ **Past Perfect (`had + V3`)**\n    • **2nd (Later) Action** ➔ **Simple Past (`V2`)**\n  - *Classic Examples:*\n    • *'I **did not go** (2nd) to the cinema because I **had seen** (1st) the film before.'* (Page 39)\n    • *'When we **got** (2nd) home last night, we **found** (2nd) that somebody **had broken** (1st) into the flat.'* (Slide 1470)\n    • *'The patient **had died** (1st) before the doctor **came** (2nd).'* (Slide 1518)\n    • *'My friend **told** (2nd) me that he **had tried** (1st) lots of different methods...'* (March 2021 HU Exam Q43, Source 1315!)\n  - **Past Perfect Continuous (`had been + V-ing`):** Emphasizes the **duration** (`for / since`) of an action in progress before another past action: *'When I **came** to him, he **had been reading** an English book for about an hour'* (March 2021 HU Exam Q44, Source 1315!).",
+            "om": "• **1. Past Simple (`V2`)**: Gocha darbe kan xumurame (*yesterday, ago, last week*) ykn amala darbe (*past habit*).\n• **2. Past Continuous (`was/were + V-ing`)**: Gocha darbe keessatti adeemsarra osoo jiruu gocha gabaabaa **Simple Past (`V2`)** tiin addaan cite (*'The boys **were playing** when it **started** raining'*).\n• **3. Past Perfect (`had + V3` — Gocha Darbe Lama Keessaa Isa DURAA, Slides 1467–1471)**:\n  - **Gocha 1ffaa (Isa Dura Raawwatame)** ➔ **Past Perfect (`had + V3`)**\n  - **Gocha 2ffaa (Isa Booda Raawwatame)** ➔ **Simple Past (`V2`)**\n  - Fakkeenya: *'The patient **had died** (1ffaa) before the doctor **came** (2ffaa).'*",
+            "am": "• **1. Past Simple (`V2`)**፦ በአดีต የተጠናቀቀ ድርጊት (*yesterday, ago, last week*) ወይም ያለፈ ልማድ (*past habit*)።\n• **2. Past Continuous (`was/were + V-ing`)**፦ በአดีต በሂደት ላይ እያለ በአጭር የ**Simple Past (`V2`)** ድርጊት የተቋረጠ (*'The boys **were playing** when it **started** raining'*)።\n• **3. Past Perfect (`had + V3` — ከሁለት ያለፉ ድርጊቶች ቀድሞ የተፈጸመው፣ Slides 1467–1471)**፦\n  - **1ኛው ድርጊት (ቀድሞ የተፈጸመው)** ➔ **Past Perfect (`had + V3`)**\n  - **2ኛው ድርጊት (በኋላ የተፈጸመው)** ➔ **Simple Past (`V2`)**\n  - ምሳሌ፦ *'The patient **had died** (1ኛ) before the doctor **came** (2ኛ).'*!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Slide 1471 Note): When the time sequence is already 100% clear from the conjunction **`after`** or **`before`**, English allows EITHER **Past Perfect (`had + V3`)** OR **Simple Past (`V2`)** for the earlier action (e.g., *'After Larry **had seen / saw** the film, he decided to buy the book'* or *'I went to bed after I **had eaten / ate** dinner'*). However, on multiple-choice exams like Sep 2021 Q34 (*'...before Taliban militants retook it'*), **ALWAYS pick Past Perfect (`had withdrawn`)** when both options appear!",
+          "om": "🦅 Furtuu Qormaataa: Qormaata filannoo (MCQ) irratti gocha lamaan keessaa isa duraatiif yeroo hunda **Past Perfect (`had + V3`)** filadhu (fkn: Sep 2021 Q34 = **`had withdrawn`**)!",
+          "am": "🦅 የፈተና ቁልፍ፦ በምርጫ (MCQ) ፈተናዎች ላይ ከሁለት ያለፉ ድርጊቶች ቀድሞ ለተፈጸመው ምንጊዜም **Past Perfect (`had + V3`)** ምረጥ (ለምሳሌ፦ Sep 2021 Q34 = **`had withdrawn`**)!"
+        }
+      },
+      {
+        "lesson_id": "engl_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Future Tenses & The March 2021 HU Final Exam 10-Blank Tense Paragraph",
+          "om": "Barnoota 3: Future Tenses fi Keewwata Qormaata Final HU March 2021 (Q36–45)",
+          "am": "ትምህርት 3፡ የወደፊት ቴንሶች (Future Tenses) እና የMarch 2021 ሐረማያ ፋይናል ፈተና አንቀጽ (Q36–45)"
+        },
+        "real_life_hook": {
+          "en": "🎯 Solving Every Blank (Q36–45) of the March 15, 2021 Haramaya Final Exam Tenses Paragraph (Sources 1315 & 1317):\nRead this exact 10-blank paragraph from the March 2021 HU Final Exam:\n*'I really **(36) `like`** (like — State verb, Present Simple!) learning English. I **(37) `started`** (start — 'two years ago' = Simple Past!) it two years ago. I hope I **(38) `will have`** (have — 'hope + next year' = Simple Future!) strong advanced level next year. I **(39) `am studying` / `study`** (study — 'now' = Present Continuous!) very interestingly now. In other words, I **(40) `have been learning` / `have learned` / `learned`** (learn — 'for two years') English for two years. When I **(41) `took`** (take — Simple Past parallel with 'my brother was learning'!) up English, my brother was learning intensively too. Have you ever **(42) `tried`** (try — 'Have you ever + V3' = Present Perfect!) to learn English very intensively? I will be waiting for your answer. My friend **(43) `told`** (tell — Simple Past main verb before 'that he had tried'!) me that he had tried lots of different methods but without success. When I came to him, he **(44) `had been reading` / `was reading` / `read`** (read — 'for about an hour' before 'When I came') an English book for about an hour. I **(45) `will have completed`** (complete — 'by next year' = Future Perfect `will have + V3`!) this course by next year. To be more exact, I will have been doing this course for five months by next year.'*",
+          "om": "🎯 Furmaata Guutuu Kutaa 4ffaa (Tenses Q36–45) Qormaata Final HU March 15, 2021 (Sources 1315 & 1317):\n• **(36) `like`** (state verb) | **(37) `started`** (*two years ago*) | **(38) `will have`** (*I hope ... next year*) | **(39) `am studying / study`** (*now*) | **(40) `have learned / have been learning / learned`** (*for two years*) | **(41) `took`** (*When I took up English, my brother was learning...*) | **(42) `tried`** (*Have you ever + V3*) | **(43) `told`** (*told me that he had tried*) | **(44) `had been reading / was reading / read`** (*When I came... for about an hour*) | **(45) `will have completed`** (*by next year* = **Future Perfect `will have + V3`**)!",
+          "am": "🎯 የመጋቢት 15, 2021 የሐረማያ ፋይናል ፈተና ክፍል 4 (Tenses Q36–45) ሙሉ መፍትሔ (Sources 1315 & 1317)፦\n• **(36) `like`** (state verb) | **(37) `started`** (*two years ago*) | **(38) `will have`** (*I hope ... next year*) | **(39) `am studying / study`** (*now*) | **(40) `have learned / have been learning / learned`** (*for two years*) | **(41) `took`** (*When I took up English, my brother was learning...*) | **(42) `tried`** (*Have you ever + V3*) | **(43) `told`** (*told me that he had tried*) | **(44) `had been reading / was reading / read`** (*When I came... for about an hour*) | **(45) `will have completed`** (*by next year* = **Future Perfect `will have + V3`**)!"
+        },
+        "key_points": [
+          {
+            "badge": "⏩ The 4 Future Tenses & High-Yield Vocabulary from 'The Awramba Community' (Page 41–45 & Slides 1520–1523)",
+            "en": "• **The 4 Future Tenses (Slides 1520–1523 & 1540–1541):**\n  1. **Simple Future (`will + V1` vs. `am/is/are going to + V1`):**\n     • **`will + V1`:** Spontaneous decisions made at the moment of speaking, promises, predictions/assumptions (*I think, I hope, probably, perhaps*), and Type I main clauses.\n     • **`be going to + V1`:** Prior plans/intentions already decided before speaking, or predictions based on present evidence.\n  2. **Future Continuous (`will be + V-ing`):** Action that will be **in progress at a specific time in the future** (*'This time tomorrow, I **will be enjoying** the match'* / *'I **will be waiting** for your answer'*).\n  3. **Future Perfect (`will have + V3`):** Action that will **already be completed BEFORE or BY a certain time in the future** (Signal words: **`by Monday`, `by next year`, `by Sunday morning`, `in a week`**): *'I **will have completed** this course **by next year**'* (March 2021 HU Exam Q45!).\n  4. **Future Perfect Continuous (`will have been + V-ing`):** Emphasizes the **duration (`for ...`)** of an activity up to a specific future point (*'I **will have been doing** this course **for five months by next year**'*).\n• **10 High-Yield Vocabulary Words from 'The Awramba Community' (Activity 3.4.2 Q3, Page 44–45):**\n  1. *Behaviors accepted within a particular group* (para 1) ➔ **`norms`**\n  2. *Based on the belief that everyone is equal* (para 1) ➔ **`egalitarianism`**\n  3. *To make something less bad / reduce* (para 2) ➔ **`alleviate`**\n  4. *Praised* (para 2 — also tested on the June 2020 HU Exam Q17!) ➔ **`lauded`**\n  5. *Offensive / morally repugnant* (para 3) ➔ **`obscene`**\n  6. *Showing effort and care in one's work / hard-working* (para 3) ➔ **`diligent`**\n  7. *Existed in large numbers / overrun with pests or disease* (para 4) ➔ **`infested`** (*malaria-infested*)\n  8. *Not allowed to be a member of a social group / excluded* (para 4) ➔ **`ostracized`**\n  9. *A new plan or action to solve a problem* (para 6) ➔ **`initiative`**\n  10. *Attempt / earnest effort* (para 6) ➔ **`endeavor`**!",
+            "om": "• **Future Tenses 4n (Slides 1520–1523)**:\n  1. **Simple Future:** **`will + V1`** (murtoo battalaa, waadaa, *I hope/think*) vs. **`be going to + V1`** (karoora dura qophaa'e).\n  2. **Future Continuous (`will be + V-ing`):** Yeroo gara fuulduraa murtaa'aa irratti adeemsarra kan jiru.\n  3. **Future Perfect (`will have + V3`):** Yeroo gara fuulduraa murtaa'aa DURA kan xumuramu (Signal words: **`by + future time`**, fkn: *'by next year'* ➔ **`will have completed`**).\n  4. **Future Perfect Continuous (`will have been + V-ing`):** **`for + duration ... by + future time`**.\n• **Jechoota Ijoo 'The Awramba Community' 10n (Fuula 44–45)**:\n  1. Accepted behaviors = **`norms`** | 2. Belief that everyone is equal = **`egalitarianism`** | 3. Make less bad = **`alleviate`** | 4. Praised = **`lauded`** (Qormaata June 2020 Q17!) | 5. Offensive = **`obscene`** | 6. Hard-working = **`diligent`** | 7. Existed in large numbers = **`infested`** | 8. Excluded from social group = **`ostracized`** | 9. New plan = **`initiative`** | 10. Attempt = **`endeavor`**!",
+            "am": "• **4ቱ የወደፊት ቴንሶች (Slides 1520–1523)**፦\n  1. **Simple Future፦** **`will + V1`** (የቅጽበት ውሳኔ፣ ቃል ኪዳን፣ *I hope/think*) እና **`be going to + V1`** (አስቀድሞ የታቀደ)።\n  2. **Future Continuous (`will be + V-ing`)፦** ወደፊት በተወሰነ ሰዓት በሂደት ላይ የሚሆን።\n  3. **Future Perfect (`will have + V3`)፦** ወደፊት ከተወሰነ ጊዜ በፊት ተጠናቅቆ የሚገኝ (ጠቋሚ ቃል፦ **`by + future time`**፣ ለምሳሌ፦ *'by next year'* ➔ **`will have completed`**)።\n  4. **Future Perfect Continuous (`will have been + V-ing`)፦** **`for + duration ... by + future time`**።\n• **10ሩ የ'The Awramba Community' ቁልፍ ቃላት (ገጽ 44–45)**፦\n  1. ተቀባይነት ያላቸው ልማዶች = **`norms`** | 2. የሰዎች እኩልነት እምነት = **`egalitarianism`** | 3. ማቃለል/መቀነስ = **`alleviate`** | 4. የተወደሰ (Praised) = **`lauded`** (የJune 2020 ፈተና Q17!) | 5. አጸያፊ (Offensive) = **`obscene`** | 6. ታታሪ (Hard-working) = **`diligent`** | 7. በብዛት የተወረረ = **`infested`** | 8. ከማኅበረሰብ የተገለለ = **`ostracized`** | 9. አዲስ ተነሳሽነት/ዕቅድ = **`initiative`** | 10. ጥረት (Attempt) = **`endeavor`**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice how the word **`lauded`** (*praised*) from Paragraph 2 of *The Awramba Community* (Page 42 & 44) appeared verbatim as Question 17 on the June 2020 Haramaya University Final Exam (Source 1324: *'17. \"lauded\" (line 21): A) strongly stressed B) condemned C) **praised** D) lowered'*)! Studying the module's vocabulary lists directly unlocks points on unseen exam passages!",
+          "om": "🦅 Furtuu Qormaataa: Jechi **`lauded`** (*praised*) jedhu kan dubbisa *Awramba Community* (Fuula 42 & 44) keessa jiru kallattiin Qormaata Final HU June 2020 Q17 irratti gaafatameera!",
+          "am": "🦅 የፈተና ቁልፍ፦ በ*Awramba Community* ምንባብ (ገጽ 42 & 44) ውስጥ ያለው **`lauded`** (*praised / የተወደሰ*) የሚለው ቃል በJune 2020 የሐረማያ ፋይናል ፈተና Q17 ላይ በቀጥታ ተጠይቋል!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "engl_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'When two actions happened in the past at different times, the second (later) action takes the Past Perfect (had + V3) and the first (earlier) action takes the Simple Past (V2).'",
+          "om": "Hubannoo Dogoggoraa #1: 'Yeroo gochoonni lama yeroo darbe keessatti wal-duraa duubaan raawwataman, gochi 2ffaan (inni boodaa) Past Perfect (had + V3) fudhata, gochi 1ffaan (inni duraa) immoo Simple Past (V2) fudhata.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ሁለት ድርጊቶች በአดีต በተለያየ ጊዜ ሲፈጸሙ፣ 2ኛው (የኋለኛው) ድርጊት Past Perfect (had + V3) ሲወስድ 1ኛው (የመጀመሪያው) ድርጊት ደግሞ Simple Past (V2) ይወስዳል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (EXACT OPPOSITE!): As HU Slides 1468–1470 emphasize, the **1st (EARLIER) action** takes the **Past Perfect (`had + V3`)**, and the **2nd (LATER) action** takes the **Simple Past (`V2`)**: *'When I **arrived** (2nd — Simple Past) at home, my father **had already gone** (1st — Past Perfect)!'*",
+          "om": "🔥 KIYYOON DIIGAMEERA (FAALLAA ISAATI!): Akkuma Slides 1468–1470 ibsanitti, **gochi 1ffaan (inni DURA raawwatame)** **Past Perfect (`had + V3`)** fudhata; **gochi 2ffaan (inni BOODA raawwatame)** immoo **Simple Past (`V2`)** fudhata!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ተቃራኒው ነው!)፦ በSlides 1468–1470 እንደተገለጸው፣ **1ኛው (ቀድሞ የተፈጸመው) ድርጊት** **Past Perfect (`had + V3`)** ይወስዳል፤ **2ኛው (በኋላ የተፈጸመው) ድርጊት** ደግሞ **Simple Past (`V2`)** ይወስዳል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Tenses Contrast & Awramba Vocabulary",
+        "prompt": {
+          "en": "(1) Which tense describes an action completed before another past action vs. an action completed before a future time? (2) Why is 'I am knowing the answer' incorrect? (3) Define egalitarianism, alleviate, lauded, diligent, and ostracized.",
+          "om": "(1) Gocha darbe biraa dura kan raawwatame vs. yeroo gara fuulduraa dura kan xumuramu tense kamiin ibsama? (2) 'I am knowing the answer' maaliif dogoggora? (3) Hiika egalitarianism, alleviate, lauded, diligent, fi ostracized himi.",
+          "am": "(1) ከሌላ ያለፈ ድርጊት በፊት የተፈጸመን እና ወደፊት ከተወሰነ ጊዜ በፊት የሚጠናቀቅን ድርጊት የሚገልጹት ቴንሶች እነማን ናቸው? (2) 'I am knowing the answer' ለምን ስህተት ሆነ? (3) የegalitarianism, alleviate, lauded, diligent እና ostracized ትርጉም ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Past Perfect (`had + V3`)** vs. **Future Perfect (`will have + V3`)**.\n(2) Because **`know`** is a **state (non-continuous) verb** and cannot be used in the progressive `-ing` form (**'I know the answer'**).\n(3) **Egalitarianism** = belief in human equality; **Alleviate** = make less severe/reduce; **Lauded** = praised; **Diligent** = hard-working/attentive; **Ostracized** = excluded from a social group.",
+          "om": "✅ (1) **Past Perfect (`had + V3`)** vs. **Future Perfect (`will have + V3`)**.\n(2) Sababiin isaas **`know`** *state verb* waan ta'eef `-ing` hin fudhatu (**'I know the answer'**).\n(3) **Egalitarianism** = wal-qixxummaa; **Alleviate** = salphisuu; **Lauded** = faarfame (praised); **Diligent** = cimaa hojjetu; **Ostracized** = hawaasa keessaa baafame.",
+          "am": "✅ (1) **Past Perfect (`had + V3`)** እና **Future Perfect (`will have + V3`)**።\n(2) ምክንያቱም **`know`** *state verb* ስለሆነ `-ing` አይወስድም (**'I know the answer'**)።\n(3) **Egalitarianism** = የእኩልነት እምነት፤ **Alleviate** = ማቃለል፤ **Lauded** = የተወደሰ (praised)፤ **Diligent** = ታታሪ፤ **Ostracized** = የተገለለ።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

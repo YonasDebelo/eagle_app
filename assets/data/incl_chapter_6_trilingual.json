@@ -1,0 +1,146 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "SNIE 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 6: International & National Legal Frameworks Regarding Inclusion",
+      "om": "Boqonnaa 6: Seerota Idil-Addunyaa fi Biyyaalessaa Hammattummaa Ilaallatan",
+      "am": "ምዕራፍ 6፡ ዓለም አቀፍ እና ሀገራዊ የአካታችነት ሕጋዊ ማዕቀፎች"
+    },
+    "mission": {
+      "en": "Master the International Legal Frameworks (UDHR 1948 Art. 26, UN CRC 1989 Arts. 23/28/29, Jomtien 1990 Art. 3, Standard Rules 1993 Rule 6, Salamanca Statement 1994, Dakar Framework 2000, UN CRPD 2006 Art. 28) and the Ethiopian National Frameworks (1995 FDRE Constitution Arts. 41 & 9, Higher Education Proclamation, and the fact that Ethiopia has NOT yet formulated a standalone National Disability Policy).",
+      "om": "Seerota Idil-Addunyaa (UDHR 1948, UN CRC 1989, Jomtien 1990, Standard Rules 1993, Salamanca 1994, Dakar 2000, CRPD 2006) fi Seerota Itoophiyaa (Heera FDRE 1995 Kew. 41 & 9, Labsii Barnoota Olaanoo) sirriitti hubadhu.",
+      "am": "ዓለም አቀፍ የሕግ ማዕቀፎችን (UDHR 1948, UN CRC 1989, Jomtien 1990, Standard Rules 1993, Salamanca 1994, Dakar 2000, CRPD 2006) እና የኢትዮጵያን ሕጎች (የኢፌዲሪ ሕገ-መንግሥት አንቀጽ 41 እና 9፣ የከፍተኛ ትምህርት አዋጅ) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Look at Part II of BOTH Haramaya Final Exam papers (Sources 1207–1208 & 1215): The entire 5-point Matching Section comes 100% verbatim from this chapter! Dakar 2000 = Renewed commitment to EFA (D); UDHR 1948 = Born free and equal / Art. 26 compulsory basic education (A/B); Standard Rules 1993 = Rules governing all aspects of rights of PWDs (E); UN CRC 1989 = Arts. 28 & 29 development of child's personality (C); Salamanca 1994 = Key document on principles and practice of inclusive education (B/C)! And on Ethiopian policy: Ethiopia has disability-related laws before 1971, signed international treaties, BUT HAS NOT YET DEVELOPED A STANDALONE NATIONAL DISABILITY POLICY (Final 1 Q33 & Final 2 Q11)!",
+      "om": "Kutaa II Qormaata Final Haramaayaa lamaanuu (Sources 1207-1208 & 1215) ilaali: Gaaffileen Matching 5n guutummaatti boqonnaa kana keessaa ba'an! Dakar 2000 (D), UDHR 1948 (A), Standard Rules 1993 (E), UN CRC 1989 (C), Salamanca 1994 (B)! Akkasumas Itoophiyaan imaammata miidhamaa qofa irratti xiyyeeffate (**National Disability Policy**) amma dura hin qopheessine (Final 1 Q33 & Final 2 Q11)!",
+      "am": "የሁለቱንም የሐረማያ ፋይናል ፈተናዎች ክፍል II (Sources 1207-1208 & 1215) ተመልከት፦ ሙሉው ባለ 5 ነጥብ የማዛመድ ጥያቄ ከዚህ ምዕራፍ የወጣ ነው! Dakar 2000 (D)፣ UDHR 1948 (A)፣ Standard Rules 1993 (E)፣ UN CRC 1989 (C)፣ Salamanca 1994 (B)! በተጨማሪም ኢትዮጵያ ራሱን የቻለ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ (**National Disability Policy**) እስካሁን አላወጣችም (Final 1 Q33 & Final 2 Q11)!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📜",
+        "title_en": "1. Key International Human Rights Instruments (UDHR 1948, CRC 1989 & Jomtien 1990)",
+        "title_om": "1. Sanadoota Mirga Namoomaa Idil-Addunyaa (UDHR 1948, CRC 1989 fi Jomtien 1990)",
+        "title_am": "1. ዋና ዋና ዓለም አቀፍ የሰብዓዊ መብት ድንጋጌዎች (UDHR 1948, CRC 1989 እና Jomtien 1990)"
+      },
+      {
+        "icon": "🏛️",
+        "title_en": "2. Standard Rules (1993), Salamanca Statement (1994), Dakar (2000) & UN CRPD (2006)",
+        "title_om": "2. Standard Rules (1993), Salamanca (1994), Dakar (2000) fi UN CRPD (2006)",
+        "title_am": "2. Standard Rules (1993), Salamanca (1994), Dakar (2000) እና UN CRPD (2006)"
+      },
+      {
+        "icon": "🇪🇹",
+        "title_en": "3. Ethiopian Legal Frameworks: 1995 Constitution, Higher Education Proclamation & Missing Policies",
+        "title_om": "3. Seerota Itoophiyaa: Heera 1995, Labsii Barnootaa fi Imaammata Hanqate",
+        "title_am": "3. የኢትዮጵያ ሕጎች፦ የ1995 ሕገ-መንግሥት፣ የከፍተኛ ትምህርት አዋጅ እና ያልወጡ ፖሊሲዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Matching Q11–16!)",
+      "question": {
+        "en": "Match the international legal frameworks from the Haramaya Final Exam (Sources 1207 & 1215):\n• 1. The World Education Forum (Dakar 2000)\n• 2. The Universal Declaration of Human Rights (1948)\n• 3. The Standard Rules on Equalization of Opportunities (1993)\n• 4. The UN Convention on the Rights of the Child (1989)\n• 5. The Salamanca Statement and Framework for Action (1994)",
+        "om": "Sanadoota seeraa idil-addunyaa qormaata Final Haramaayaa irraa wal-qabsiisi:\n• 1. Dakar 2000\n• 2. UDHR 1948\n• 3. Standard Rules 1993\n• 4. UN CRC 1989\n• 5. Salamanca 1994",
+        "am": "ከሐረማያ ፋይናል ፈተና የተወሰዱትን ዓለም አቀፍ የሕግ ማዕቀፎች አዛምድ፦\n• 1. Dakar 2000\n• 2. UDHR 1948\n• 3. Standard Rules 1993\n• 4. UN CRC 1989\n• 5. Salamanca 1994"
+      },
+      "options": [
+        "A) 1-A, 2-B, 3-C, 4-D, 5-E",
+        "B) 1-D (Renewed commitment to EFA), 2-A (Born free and equal / Art. 26), 3-E (Rules governing all aspects of rights of PWDs), 4-C (Holistic development of the child), 5-B (Key international document on inclusive education)!",
+        "C) 1-B, 2-C, 3-D, 4-E, 5-A",
+        "D) 1-E, 2-D, 3-C, 4-B, 5-A"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Directly from the official Haramaya University exam answer key (Source 1215 & 1220):\n• 1. Dakar 2000 ➔ **D** (Renewed the commitment to the achievement of Education for All).\n• 2. UDHR 1948 ➔ **A** (All human beings are born free and equal in dignity and rights / Article 26 free basic education).\n• 3. Standard Rules 1993 ➔ **E** (Consists of rules governing all aspects of the rights of persons with disabilities).\n• 4. UN CRC 1989 ➔ **C** (Focuses on the holistic and fullest development of the child in personality, talents, and mental/physical abilities).\n• 5. Salamanca Statement 1994 ➔ **B** (A key international document on the principles and practice of inclusive education)!",
+        "om": "✅ Deebii Sirrii: B! Waraqaa deebii qormaata Haramaayaa irraa:\n• 1. Dakar 2000 ➔ **D** | 2. UDHR 1948 ➔ **A** | 3. Standard Rules 1993 ➔ **E** | 4. UN CRC 1989 ➔ **C** | 5. Salamanca 1994 ➔ **B**!",
+        "am": "✅ ትክክለኛ መልስ፡ B! በቀጥታ ከሐረማያ ፈተና መልስ ወረቀት የተወሰደ፦\n• 1. Dakar 2000 ➔ **D** | 2. UDHR 1948 ➔ **A** | 3. Standard Rules 1993 ➔ **E** | 4. UN CRC 1989 ➔ **C** | 5. Salamanca 1994 ➔ **B**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "incl_ch6_l1",
+        "title": {
+          "en": "Lesson 1: International Human Rights Frameworks on Inclusion (UDHR to CRPD)",
+          "om": "Barnoota 1: Sanadoota Mirga Namoomaa Idil-Addunyaa (UDHR hanga CRPD)",
+          "am": "ትምህርት 1፡ ዓለም አቀፍ የአካታችነት የሰብዓዊ መብት ድንጋጌዎች (ከUDHR እስከ CRPD)"
+        },
+        "real_life_hook": {
+          "en": "Why are soft laws (declarations, resolutions) adopted even if they lack binding legal force? Because they raise global awareness, influence national legislation, and build moral consensus—leading to binding conventions like the 2006 UN CRPD!",
+          "om": "Sanadoonni seeraa laafaa (*soft laws* — declarations, recommendations) dirqisiisoo osoo hin ta'in maaliif ba'u? Hubannoo uumuuf, seerota biyyaalessaa bocuuf, fi waliigaltee akka CRPD 2006 tiif karaa banuuf!",
+          "am": "አስገዳጅ ያልሆኑ የሕግ ሰነዶች (*soft laws* — declarations) ለምን ይወጣሉ? ግንዛቤን ለማሳደግ፣ የሀገር ውስጥ ሕጎችን ለመቅረጽ እና እንደ 2006ቱ CRPD ላሉ አስገዳጅ ውሎች መንገድ ለመጥረግ ይጠቅማሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "📜 6.1 Key International Legal Frameworks (Pages 148–154)",
+            "en": "• **UDHR (1948) — Article 26:** All human beings are born free and equal in dignity and rights; education is a basic right and elementary education shall be compulsory and free.\n• **UN Convention on the Rights of the Child (1989):**\n  - **Article 23:** First international treaty to explicitly recognize that a mentally or physically disabled child should enjoy a full and decent life.\n  - **Articles 28 & 29:** Right to education directed at developing the child's personality, talents, and mental/physical abilities to their fullest potential.\n• **Jomtien World Declaration on Education for All (1990) — Article 3:** Catalyzed a move towards flexible systems; explicitly mandated that the learning needs of disabled persons demand special attention as an integral part of the education system.\n• **The Standard Rules on Equalization of Opportunities (1993) — Rule 6:** Established that States should take responsibility for the education of PWDs in the general school system.\n• **The Salamanca Statement and Framework for Action (1994):** The **#1 landmark international document on inclusive education**, declaring that regular schools with an inclusive orientation are the most effective means of combating discrimination and achieving Education for All!\n• **Dakar World Education Forum (2000):** Renewed global commitment to achieve Education for All (EFA) goals by 2015.\n• **UN Convention on the Rights of Persons with Disabilities (CRPD, 2006):** Landmark binding treaty; **Article 28** recognizes the right to adequate standard of living and social protection without discrimination.",
+            "om": "• **UDHR (1948):** Namni hundi wal-qixa; barnoonni sadarkaa 1ffaa bilisaa fi dirqama.\n• **UN CRC (1989):** Kewwanni 23 daa'imman miidhama qaban mirga jireenya guutuu qabaachuu mirkaneessa.\n• **Jomtien (1990):** Barnoota hundaaf (EFA); fedhiin barattoota miidhama qabanii xiyyeeffannoo addaa barbaada.\n• **Standard Rules (1993):** Seera 6 — Mootummaan itti gaafatamummaa barnoota PWDs fudhachuu qaba.\n• **Salamanca Statement (1994):** Sanada seena-qabeessa barnoota hammataa isa guddaa!\n• **Dakar (2000):** Waadaa EFA haaresse.\n• **CRPD (2006):** Waliigaltee dirqisiisaa mirga namoota miidhama qabanii.",
+            "am": "• **UDHR (1948)፦** ሁሉም ሰው እኩል ሆኖ ይወለዳል፤ መሠረታዊ ትምህርት ነፃና ግዴታ መሆን አለበት።\n• **UN CRC (1989)፦** አንቀጽ 23 የአካል ጉዳተኛ ሕፃናት ሙሉ ሕይወት የመኖር መብት እንዳላቸው በግልጽ ደነገገ።\n• **Jomtien (1990)፦** ትምህርት ለሁሉም (EFA)፤ የአካል ጉዳተኞች ፍላጎት ልዩ ትኩረት ይሻል።\n• **Standard Rules (1993)፦** ደንብ 6 — መንግሥት ለአካል ጉዳተኞች ትምህርት ኃላፊነት መውሰድ አለበት።\n• **Salamanca Statement (1994)፦** ታላቁና ቁልፉ የዓለም አቀፍ የአካታች ትምህርት ሰነድ!\n• **Dakar (2000)፦** የEFA ግቦችን ቁርጠኝነት አደሰ።\n• **CRPD (2006)፦** አስገዳጅ ዓለም አቀፍ የአካል ጉዳተኞች መብት ስምምነት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: When the exam asks for the **'key international document on the principles and practice of inclusive education'**, the answer is always the **Salamanca Statement (1994)**!",
+          "om": "🦅 Furtuu Qormaataa: 'Key international document on inclusive education' yoo jedhe deebiin yeroo hunda **Salamanca Statement (1994)** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ 'ቁልፉ የአካታች ትምህርት መርሆዎችና አሠራር ሰነድ' ከተባለ መልሱ ምንጊዜም **Salamanca Statement (1994)** ነው!"
+        }
+      },
+      {
+        "lesson_id": "incl_ch6_l2",
+        "title": {
+          "en": "Lesson 2: Ethiopian Policy and Legal Frameworks on Inclusiveness",
+          "om": "Barnoota 2: Seerota fi Imaammata Itoophiyaa Hammattummaa Ilaallatan",
+          "am": "ትምህርት 2፡ የኢትዮጵያ የአካታችነት ፖሊሲዎች እና ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "Look at Question 33 on Haramaya Final Exam 1 and Question 11 & 18 on Final Exam 2: Has Ethiopia enacted a standalone National Disability Policy? NO! While Ethiopia has signed most international conventions, has disability provisions in the 1995 Constitution (Art. 41), Building Proclamation (No. 624/2009), and Higher Education Proclamation (No. 650/2009), it HAS NOT formulated a standalone National Disability Policy!",
+          "om": "Qormaata Final 1 Q33 fi Final 2 Q11 & Q18 ilaali: Itoophiyaan imaammata miidhamaa qofa irratti xiyyeeffate (**National Disability Policy**) qabdii? **LAKKI!** Heera 1995 (Kew. 41) fi Labsii Barnoota Olaanoo qabaattus, National Disability Policy of danda'e hin qabdu!",
+          "am": "የሐረማያ ፋይናል ፈተና 1 Q33 እና ፈተና 2 Q11 እና Q18ን ተመልከት፦ ኢትዮጵያ ራሱን የቻለ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ አላት? **የላትም!** በ1995ቱ ሕገ-መንግሥት (አንቀጽ 41) እና በከፍተኛ ትምህርት አዋጅ ውስጥ ድንጋጌዎች ቢኖሩም፣ ራሱን የቻለ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ አልወጣም!"
+        },
+        "key_points": [
+          {
+            "badge": "🇪🇹 6.2 Ethiopian Policy Reality (Final 1 Q33; Final 2 Q11, Q18)",
+            "en": "• **Historical Precedents:** Ethiopia had disability-related legal frameworks **even before the 1970s** (e.g., Order No. 70/1971 establishing the Rehabilitation Agency) (Final 2 T/F Q11 = **True**!).\n• **1995 FDRE Constitution:** **Article 41(5)** commits the state to allocate resources for the rehabilitation and assistance of the physically and mentally disabled; **Article 9(4)** makes all ratified international treaties an integral part of the law of the land.\n• **Major Missing Policy (Final 1 Q33 = C; Final 2 Q18 = D):** Ethiopia **has NOT developed a standalone National Disability Policy yet**, making this an urgent policy gap to be formulated!\n• **Higher Education Proclamation (No. 650/2009):** Mandates universities to provide accessible building infrastructure, special learning materials, and appropriate support for students with disabilities.",
+            "om": "• **Seenaa Duraanii:** Itoophiyaan bara 1970 dura iyyuu seerota miidhamaa qabdi ture (Order No. 70/1971 — Final 2 T/F Q11 = **True**!).\n• **Heera FDRE 1995:** **Kewwata 41(5)** deeggarsa PWDs mirkaneessa; **Kewwata 9(4)** waliigalteewwan idil-addunyaa seera biyyaa taasisa.\n• **Imaammata Hanqate (Final 1 Q33 = C; Final 2 Q18 = D):** Itoophiyaan amma dura **National Disability Policy** of danda'e hin qopheessine!\n• **Labsii Barnoota Olaanoo (650/2009):** Yuunivarsiitiiwwan barattoota miidhama qabaniif bu'uuraalee misoomaa mijatoo akka dhiyeessan dirqisiisa.",
+            "am": "• **የቀድሞ ታሪክ፦** ኢትዮጵያ ከ1970ዎቹ በፊትም የአካል ጉዳተኞች ሕጎች ነበሯት (አዋጅ ቁጥር 70/1963 ዓ.ም — Final 2 T/F Q11 = **True**!)።\n• **የኢፌዲሪ ሕገ-መንግሥት (1995)፦** **አንቀጽ 41(5)** ለአካልና አእምሮ ጉዳተኞች ተሐድሶ ሀብት እንደሚመደብ ይደነግጋል፤ **አንቀጽ 9(4)** ዓለም አቀፍ ስምምነቶች የሀገሪቱ ሕግ አካል እንደሆኑ ያረጋግጣል።\n• **ያልወጣው ፖሊሲ (Final 1 Q33 = C; Final 2 Q18 = D)፦** ኢትዮጵያ እስካሁን ድረስ ራሱን የቻለ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ (**National Disability Policy**) አላወጣችም!\n• **የከፍተኛ ትምህርት አዋጅ (ቁጥር 650/2001)፦** ዩኒቨርሲቲዎች ለአካል ጉዳተኛ ተማሪዎች ምቹ መሠረተ-ልማትና የመማሪያ መሣሪያዎችን እንዲያቀርቡ ያስገድዳል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If a question asks *'Which policy or legal document addressing inclusion should be formulated in Ethiopia because it is missing?'* ➔ The answer is **National Disability Policy** (Final 1 Q33 = C & Final 2 Q18)!",
+          "om": "🦅 Furtuu Qormaataa: Seera/imaammata kamtu Itoophiyaa keessatti waan hin qophoofneef qophaa'uu qaba? ➔ **National Disability Policy**!",
+          "am": "🦅 የፈተና ቁልፍ፦ በኢትዮጵያ ያልወጣና መዘጋጀት ያለበት ፖሊሲ የትኛው ነው? ➔ **ብሔራዊ የአካል ጉዳተኞች ፖሊሲ (National Disability Policy)**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "incl_ch6_m1",
+        "claim": {
+          "en": "Myth: 'Disability laws and policies in Ethiopia only emerged after 1991, and Ethiopia has already formulated a comprehensive National Disability Policy.'",
+          "om": "Hubannoo Dogoggoraa: 'Seeronni miidhamaa Itoophiyaa keessatti bara 1991 booda qofa dhalatan; akkasumas Itoophiyaan National Disability Policy qopheessitee xumurteerti.'",
+          "am": "የተሳሳተ ግንዛቤ፡ 'በኢትዮጵያ የአካል ጉዳተኞች ሕጎች የወጡት ከ1991 በኋላ ብቻ ነው፤ እንዲሁም ኢትዮጵያ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ አዘጋጅታ ጨርሳለች።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Tested on Final 1 Q33 and Final 2 Q11! (1) Ethiopia had disability instruments dating back to Order No. 70 of 1971 (before 1971!). (2) Ethiopia has NOT yet formulated a standalone National Disability Policy!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Itoophiyaan bara 1971 dura iyyuu seerota miidhamaa qabdi ture (Order No. 70/1971)! (2) Itoophiyaan amma iyyuu National Disability Policy hin qopheessine!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) ኢትዮጵያ ከ1963 ዓ.ም (1971 እ.ኤ.አ) በፊትም የአካል ጉዳተኞች ሕጎች ነበሯት! (2) ኢትዮጵያ እስካሁን ራሱን የቻለ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ አላወጣችም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: International Legal Frameworks",
+        "prompt": {
+          "en": "(1) State the significance of the 1994 Salamanca Statement. (2) Match Jomtien 1990, Standard Rules 1993, and UN CRPD 2006 to their key principles. (3) What major disability policy is currently missing in Ethiopia?",
+          "om": "(1) Barbaachisummaa Salamanca Statement (1994) himi. (2) Jomtien 1990, Standard Rules 1993, fi CRPD 2006 qajeeltoowwan isaaniin wal-qabsiisi. (3) Imaammata miidhamaa kamtu Itoophiyaa keessatti hin ba'in jira?",
+          "am": "(1) የ1994ቱን የሳላማንካ ድንጋጌ (Salamanca Statement) ፋይዳ ግለጽ። (2) Jomtien 1990, Standard Rules 1993 እና CRPD 2006ን ከመሠረታዊ መርሆዎቻቸው ጋር አዛምድ። (3) በኢትዮጵያ እስካሁን ያልወጣው ዋና ፖሊሲ የቱ ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Salamanca (1994):** The #1 landmark international document establishing inclusive education principles in regular schools.\n(2) **Jomtien (1990):** Basic education for all & special attention to learning needs of PWDs; **Standard Rules (1993):** Rule 6 states the State must take responsibility for PWD education in the general school system; **UN CRPD (2006):** Article 28 recognizes the right to adequate standard of living and social protection.\n(3) **National Disability Policy**.",
+          "om": "✅ (1) **Salamanca (1994):** Sanada seena-qabeessa barnoota hammataa isa guddaa.\n(2) **Jomtien (1990):** Barnoota hundaaf; **Standard Rules (1993):** Seera 6 — itti gaafatamummaa mootummaa; **CRPD (2006):** Kewwata 28 — mirga eegumsa hawaasummaa.\n(3) **National Disability Policy**.",
+          "am": "✅ (1) **Salamanca (1994)፦** በመደበኛ ት/ቤቶች ውስጥ አካታች ትምህርትን ያረጋገጠ ቁልፉ የዓለም አቀፍ ሰነድ።\n(2) **Jomtien (1990)፦** መሠረታዊ ትምህርት ለሁሉም፤ **Standard Rules (1993)፦** ደንብ 6 — መንግሥት ለአካል ጉዳተኞች ትምህርት ኃላፊነት መውሰድ እንዳለበት፤ **CRPD (2006)፦** አንቀጽ 28 — የማኅበራዊ ከለላ መብት።\n(3) **ብሔራዊ የአካል ጉዳተኞች ፖሊሲ (National Disability Policy)**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

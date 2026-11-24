@@ -1,0 +1,228 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Drainage Systems and Water Resources of Ethiopia and the Horn",
+      "om": "Boqonnaa 4: Sirna Yaa'iinsa Bishaanii fi Qabeenya Bishaanii Itoophiyaa (Drainage Systems)",
+      "am": "ምዕራፍ 4፡ የኢትዮጵያና የአፍሪካ ቀንድ የውኃ ተፋሰስ ሥርዓቶች እና የውኃ ሀብት"
+    },
+    "mission": {
+      "en": "Master Global & Ethiopian Water Facts (124.4 BCM surface water, 0.7% water cover), the 3 Major Drainage Systems (Western [40% area, 60% flow], Southeastern [25% flow], and Rift Valley), Key River Champions (Wabishebelle = largest catchment & longest; Abay = largest volume in Western; Awash = most utilized), Ethiopian Lakes (Tana = largest; Shala = deepest [266m]; Ziway = shallowest [8.95m]), and HEP (45,000 MW), Irrigation (5.3M ha), Navigation (Baro only), and Fishery potentials.",
+      "om": "Odeeffannoo Bishaan Addunyaa fi Itoophiyaa (124.4 BCM, 0.7%), Sirna Yaa'iinsa Gurguddoo 3n (Western [40% area, 60% flow], Southeastern [25% flow], fi Rift Valley), Laggeen Ijoo (Wabishebelle = catchment fi dheerinaan 1ffaa; Abay = bishaan guddaa; Awash = isa baay'ee fayyatamu), Haroowwan (Tana = isa bal'aa; Shala = isa gadi-fagoo [266m]; Ziway = isa gabaabaa [8.95m]), fi Humna Elektirikii (45,000 MW), Jallisii (5.3M ha), fi Doonii (Laga Baro qofa) sirriitti hubadhu.",
+      "am": "የዓለምና የኢትዮጵያ የውኃ ሀብት መረጃዎችን (124.4 BCM፣ 0.7%)፣ 3ቱን ዋና የውኃ ተፋሰስ ሥርዓቶች (ምዕራባዊ [40% ስፋት፣ 60% ፍሰት]፣ ደቡብ ምሥራቃዊ [25% ፍሰት] እና ስምጥ ሸለቆ)፣ የወንዞችን መረጃ (ዋቢ ሸበሌ = በተፋሰስ ስፋትና በርዝመት 1ኛ፤ ዓባይ = በውኃ መጠን 1ኛ፤ አዋሽ = በብዛት ጥቅም ላይ የዋለ)፣ የሐይቆችን መረጃ (ጣና = ትልቁ፤ ሻላ = ጥልቁ [266m]፤ ዝዋይ = ጥልቀት የሌለው [8.95m]) እና የኤሌክትሪክ (45,000 MW)፣ የመስኖና የትራንስፖርት አቅምን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 kicks off the Haramaya University Final Exam scope (Chapters 4–8) and is a favorite on the HU Natural Science COC Entrance Exam! Students constantly get trapped between Wabishebelle (largest catchment area [202,697 km²] and longest river in Ethiopia, but fails to reach the Indian Ocean!) vs. Abay (largest volumetric discharge in the Western system) vs. Ghenale (fewer tributaries than Wabishebelle, but carries MORE water and reaches the Indian Ocean as the Juba River!).",
+      "om": "Boqonnaan 4 jalqaba qormaata Final Ji'ograafii Yuunivarsiitii Haramaayaa (Boqonnaa 4–8) fi madda gaaffilee COC ti! Barattoonni yeroo baay'ee Wabishebelle (catchment area guddaa [202,697 km²] fi laga dheeraa Itoophiyaa, garuu Garba Hindii hin ga'u!), Abay (volumetric discharge guddaa), fi Ghenale (galoo muraasa qabaatus Wabishebelle caalaa bishaan baatee Garba Hindii seena!) walitti maku!",
+      "am": "ምዕራፍ 4 የሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ፋይናል ፈተና (ምዕራፍ 4–8) መጀመሪያና የCOC ፈተና ዋነኛ ምንጭ ነው! ተማሪዎች ብዙውን ጊዜ በዋቢ ሸበሌ (በተፋሰስ ስፋት [202,697 ካሬ ኪ.ሜ] እና በርዝመት 1ኛ የሆነ ግን ሕንድ ውቅያኖስ የማይደርስ!)፣ በዓባይ እና በገናሌ (ከዋቢ ሸበሌ ያነሱ ገባሮች ቢኖሩትም ብዙ ውኃ ይዞ ሕንድ ውቅያኖስ የሚገባ!) መካከል ይምታታሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "💧",
+        "title_en": "1. Global Freshwater Breakdown & Ethiopia's Surface Water Potential (124.4 BCM)",
+        "title_om": "1. Qoodama Bishaan Qulqulluu Addunyaa fi Dandeettii Bishaan Itoophiyaa (124.4 BCM)",
+        "title_am": "1. የዓለም ንጹሕ ውኃ ክፍፍል እና የኢትዮጵያ የገጸ-ምድር ውኃ አቅም (124.4 BCM)"
+      },
+      {
+        "icon": "🌊",
+        "title_en": "2. The 3 Major Drainage Systems: Western (60% Flow), Southeastern (25%) & Rift Valley",
+        "title_om": "2. Sirna Yaa'iinsa 3n: Western (60%), Southeastern (25%) fi Rift Valley",
+        "title_am": "2. 3ቱ ዋና የተፋሰስ ሥርዓቶች፦ ምዕራባዊ (60%)፣ ደቡብ ምሥራቃዊ (25%) እና ስምጥ ሸለቆ"
+      },
+      {
+        "icon": "🏞️",
+        "title_en": "3. River Champions, 7 River Characteristics, Ethiopian Lakes (Tana/Abaya/Shala/Ziway) & Groundwater",
+        "title_om": "3. Amaloota Laggeen Itoophiyaa 7n, Haroowwan (Tana/Abaya/Shala/Ziway) fi Bishaan Lafajalaa",
+        "title_am": "3. የኢትዮጵያ ወንዞች 7 ባህሪያት፣ ሐይቆች (ጣና/አባያ/ሻላ/ዝዋይ) እና የከርሰ-ምድር ውኃ"
+      },
+      {
+        "icon": "⚡",
+        "title_en": "4. Water Resource Potentials: HEP (45,000 MW), Irrigation (5.3M ha), Navigation & Fishing",
+        "title_om": "4. Faayidaa Bishaanii: HEP (45,000 MW), Jallisii (5.3M ha), Doonii fi Qurxummii",
+        "title_am": "4. የውኃ ሀብት አቅም፦ ኤሌክትሪክ (45,000 MW)፣ መስኖ (5.3M ha)፣ ትራንስፖርትና ዓሣ"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final & COC Classic Trap!)",
+      "question": {
+        "en": "Compare the Wabishebelle River and the Ghenale River in the Southeastern Drainage System of Ethiopia. Which of the following statements is TRUE?",
+        "om": "Sirna yaa'iinsa Kibba-Bahaa (Southeastern Drainage System) keessatti Laga Wabishebelle fi Laga Ghenale walbira qabi. Himoota armaan gadii keessaa kamtu DHUGAADHA?",
+        "am": "በደቡብ ምሥራቅ ተፋሰስ ውስጥ የሚገኙትን የዋቢ ሸበሌ እና የገናሌ ወንዞችን አነጻጽር። ከሚከተሉት ውስጥ እውነት የሆነው የቱ ነው?"
+      },
+      "options": [
+        "A) Wabishebelle carries more water than Ghenale and successfully reaches the Indian Ocean.",
+        "B) Ghenale has the largest catchment area in Ethiopia, but disappears in the sands of Somalia.",
+        "C) Wabishebelle is the longest river with the largest catchment area (202,697 km²) in Ethiopia, but fails to reach the Indian Ocean; whereas Ghenale has fewer tributaries, carries MORE water, and reaches the Indian Ocean (as the Juba River).",
+        "D) Both Wabishebelle and Ghenale flow westward to join the Nile River in Sudan."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! Look at Module Page 43–44: **Wabishebelle** has the largest catchment area (**202,697 km²**) and is the **longest river in Ethiopia**, yet its water disappears in the sands of Somalia just before reaching the Indian Ocean! **Ghenale** (171,042 km²) has fewer tributaries, but carries **more water** (5.8–6 BMC) and reaches the Indian Ocean (named the **Juba River** in Somalia)!",
+        "om": "✅ Deebii Sirrii: C! Fuula 43–44 moojulii ilaali: **Wabishebelle** bal'ina sululaa (catchment area **202,697 km²**) fi dheerinaan Itoophiyaa keessaa **1ffaa** dha, garuu cirracha Somaaliyaa keessatti bada (Garba Hindii hin ga'u)! **Ghenale** immoo galoo muraasa qabaatus bishaan caalu baatee maqaa **Laga Juubaa (Juba River)** jedhuun Garba Hindii seena!",
+        "am": "✅ ትክክለኛ መልስ፡ C! በሞጁሉ ገጽ 43–44 መሠረት **ዋቢ ሸበሌ** በተፋሰስ ስፋት (**202,697 ካሬ ኪ.ሜ**) እና በርዝመት ከኢትዮጵያ **1ኛ** ቢሆንም፣ ሕንድ ውቅያኖስ ሳይደርስ በሶማሊያ አሸዋ ውስጥ ይሰወራል! **ገናሌ** ግን ጥቂት ገባሮች ቢኖሩትም ከዋቢ ሸበሌ የበለጠ ውኃ ይዞ በሶማሊያ **ጁባ ወንዝ (Juba River)** ተብሎ ሕንድ ውቅያኖስ ይገባል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Global Freshwater Breakdown, Drainage Concepts & The Western Drainage System",
+          "om": "Barnoota 1: Bishaan Addunyaa, Yaad-rimee Drainage fi Sirna Yaa'iinsa Dhihaa (Western)",
+          "am": "ትምህርት 1፡ የዓለም የውኃ ክፍፍል፣ የተፋሰስ ጽንሰ-ሐሳቦች እና የምዕራብ ተፋሰስ ሥርዓት"
+        },
+        "real_life_hook": {
+          "en": "🌊 The Ghibe/Omo Direction Trap (Module Page 42): The **Western Drainage System** consists of 4 major river basins (**Tekeze, Abay, Baro-Akobo, and Ghibe/Omo**). While Abay, Tekeze, and Baro all flow **westward** to join the Nile and end at the Mediterranean Sea, which one is the exception that flows **SOUTHWARD** into an inland lake (Lake Turkana)? **The Ghibe (Omo) River**!",
+          "om": "🌊 Kiyyoo Kallattii Laga Ghibe/Omo (Fuula 42): Sirni Yaa'iinsa Dhihaa (Western Drainage System) sulula laggeen 4 qaba (**Tekeze, Abay, Baro-Akobo, fi Ghibe/Omo**). Abay, Tekeze fi Baro gara **dhihaatti (westward)** yaa'uun Laga Naayilitti makamu; **Ghibe (Omo)** garuu kophaa isaa gara **KIBBAATTI (southward)** yaa'uun Haroo Turkana (inland drainage) seena!",
+          "am": "🌊 የጊቤ/ኦሞ ወንዝ አቅጣጫ ወጥመድ (ገጽ 42)፦ የምዕራብ ተፋሰስ ሥርዓት 4 ዋና ተፋሰሶች አሉት (**ተከዜ፣ ዓባይ፣ ባሮ-አኮቦ እና ጊቤ/ኦሞ**)። ዓባይ፣ ተከዜና ባሮ ወደ **ምዕራብ (westward)** በመፍሰስ ከናይል ጋር ሲቀላቀሉ፣ **ጊቤ (ኦሞ)** ግን በተለየ ሁኔታ ወደ **ደቡብ (southward)** በመፍሰስ ወደ ቱርካና ሐይቅ ይገባል!"
+        },
+        "key_points": [
+          {
+            "badge": "💧 4.1 Global Water Distribution & Ethiopia's Surface Water Potential",
+            "en": "• Global Water Breakdown (Page 41 — High-Yield Numbers!):\n  - **71%** of Earth's surface is covered by water:\n    • **97.5%** is alkaline (salt water) in seas and oceans.\n    • Only **2.5%** is fresh water! Of that 2.5% fresh water:\n      - **68.7%** is locked in glaciers.\n      - **30.1%** is groundwater.\n      - **0.8%** is in permafrost.\n      - **0.4%** is in surface waters (lakes, rivers, atmosphere, soils, wetlands).\n• Ethiopia's Water Endowment ('Water Tower of Eastern Africa'):\n  - Water bodies cover **0.7%** of Ethiopia's landmass.\n  - Total estimated surface water potential = **124.4 Billion Cubic Meters (BCM)**!\n• 4.2 Core Drainage Terms:\n  - **Drainage:** Flow of water through a well-defined channel.\n  - **Drainage System:** A principal river and all its tributaries (begins at the **source/headwater** and ends at the **mouth**).\n  - **Drainage Basin (Catchment Area):** Topographic region from which a river and its tributaries collect surface runoff and subsurface flow, separated from other basins by a **water divide (topographic divide)**.",
+            "om": "• Qoodama Bishaan Addunyaa (Fuula 41):\n  - Fuula lafaa **71%** bishaaniin uwwifame: **97.5%** bishaan соogiddaa (alkaline/oceans) yoo ta'u, **2.5%** qofti bishaan qulqulluu (fresh water) dha!\n  - Bishaan qulqulluu (2.5%) keessaa: **68.7%** cabbii (glaciers), **30.1%** bishaan lafajalaa (ground water), **0.8%** permafrost, fi **0.4%** bishaan fuula lafaa (surface waters).\n• Dandeettii Bishaan Itoophiyaa: Uwwisa lafaa **0.7%**; dandeettii bishaan fuula lafaa = **124.4 Billion Cubic Meters (BCM)**!\n• Jechoota Ijoo: Jalqabni lagaa = **Source/Headwater**; dhumni lagaa = **Mouth**; lafti bishaan walitti qabu = **Drainage Basin**; lafti sulula lama addaan baasu = **Water Divide**.",
+            "am": "• የዓለም የውኃ ክፍፍል (ገጽ 41)፦\n  - የምድር ገጽ **71%** በውኃ የተሸፈነ ነው፦ **97.5%** ጨዋማ የባሕርና ውቅያኖስ ውኃ ሲሆን፣ **2.5%** ብቻ ንጹሕ ውኃ (fresh water) ነው!\n  - ከንጹሕ ውኃው (2.5%) ውስጥ፦ **68.7%** በበረዶ (glaciers)፣ **30.1%** በከርሰ-ምድር (ground water)፣ **0.8%** በpermafrost እና **0.4%** በገጸ-ምድር (surface waters) ይገኛል።\n• የኢትዮጵያ የውኃ ሀብት፦ የውኃ አካላት ሽፋን = **0.7%**፤ አጠቃላይ የገጸ-ምድር ውኃ አቅም = **124.4 ቢሊዮን ኪዩቢክ ሜትር (124.4 BCM)**!\n• መሠረታዊ ቃላት፦ የወንዝ መነሻ = **Source/Headwater**፤ መድረሻው = **Mouth**፤ ተፋሰሶችን የሚለየው ከፍታ = **Water Divide**።"
+          },
+          {
+            "badge": "🌊 4.2.1 The Western Drainage System (Largest: 40% of Area, 60% of Annual Water Flow!)",
+            "en": "• Overall Share: Largest drainage system in Ethiopia—drains **40% of the total area** of the country and carries **60% of the annual water flow**!\n• Comprises 4 Major River Basins:\n  1. **Abay River Basin (Largest in Volume & Coverage in the Western System!):**\n     - Catchment area = **199,812 km²**; carries **65%** of the region's annual water flow.\n     - Rises from Lake Tana (or Sekela, Choke Mountain), flows **1,450 km**, makes a **180° bend**, and joins the White Nile in **Khartoum, Sudan** to form the Nile.\n     - Fed by >60 streams (largest tributary into Lake Tana = **Gilgel Abay**; major tributaries = **Dabus, Didessa, Fincha, Guder, Muger, Jema, Beshilo** — mostly left-bank tributaries).\n  2. **Tekeze River Basin:**\n     - Carries **12%** of the region's flow (**8.2 BMC**); area = 82,350 km² (87,733 km² in Table 4.1).\n     - Two main tributaries: **Angereb and Goang**. Named the **Atbara River in Sudan** (tributary of the Nile).\n  3. **Baro-Akobo River Basin:**\n     - Drains the wettest SW highlands; carries **17%** of the region's flow (**23.6 BMC** [23.23 BMC in Table 4.1]); area = **75,912 km²**.\n     - Baro + Akobo join to form the **Sobat River in South Sudan** (flowing to the White Nile / Mediterranean).\n  4. **Ghibe (Omo) River Basin (The Southward-Flowing Exception!):**\n     - Carries **6%** of the region's flow (**16.6 BMC**); area = **79,000 km²**; major tributary = **Gojeb**.\n     - Unlike Abay, Tekeze, and Baro (which flow westward to the Mediterranean), Ghibe/Omo flows **SOUTHWARD** and empties into **Lake Turkana** (forming an inland drainage!).",
+            "om": "• **Western Drainage System (Isa Guddaa)**: Lafa Itoophiyaa **40%** fi yaa'iinsa bishaan waggaa **60%** qabata! Sulula 4 qaba:\n  1. **Abay** (199,812 km²; bishaan naannichaa **65%** baata; dheerinni **1,450 km**; Kaartuum, Sudaanitti White Nile waliin walitti makama; galoo: Gilgel Abay, Dabus, Didessa, Fincha, Guder, Muger, Jema, Beshilo).\n  2. **Tekeze** (8.2 BMC; **12%** bishaan naannichaa; galoo: **Angereb fi Goang**; Sudaan keessatti **Laga Atbara** jedhama!).\n  3. **Baro-Akobo** (75,912 km²; **23.6 BMC** [17%]; Sudaan Kibbaa keessatti **Laga Sobat** uuma!).\n  4. **Ghibe / Omo** (79,000 km²; **16.6 BMC** [6%]; galoo: **Gojeb**; gara **KIBBAATTI** yaa'uun **Haroo Turkana** seena!).",
+            "am": "• **የምዕራብ ተፋሰስ ሥርዓት (ትልቁ)**፦ የአገሪቱን **40% ስፋት** እና የዓመታዊ የውኃ ፍሰቱን **60%** ይይዛል! 4 ተፋሰሶች አሉት፦\n  1. **ዓባይ** (199,812 ካሬ ኪ.ሜ፤ የክልሉን **65%** ውኃ ይይዛል፤ ርዝመቱ **1,450 ኪ.ሜ**፤ በካርቱም ሱዳን ከነጭ ዓባይ ጋር ይቀላቀላል፤ ገባሮቹ፦ ግልገል ዓባይ፣ ዳቡስ፣ ዲዴሳ፣ Fincha፣ ጉደር፣ ሙገር፣ ጀማ፣ በሽሎ)።\n  2. **ተከዜ** (8.2 BMC [12%]፤ ገባሮቹ፦ **አንገረብ እና ጓንግ**፤ በሱዳን **አትባራ ወንዝ [Atbara]** ይባላል!)።\n  3. **ባሮ-አኮቦ** (75,912 ካሬ ኪ.ሜ፤ **23.6 BMC** [17%]፤ በደቡብ ሱዳን **ሶባት ወንዝ [Sobat River]** ይፈጥራል!)።\n  4. **ጊቤ / ኦሞ** (79,000 ካሬ ኪ.ሜ፤ **16.6 BMC** [6%]፤ ገባሩ፦ **ጎጀብ**፤ ወደ **ደቡብ** በመፍሰስ **ቱርካና ሐይቅ** ይገባል!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Cross-Border River Names Key:\n• **Tekeze** in Sudan = **Atbara River**.\n• **Baro + Akobo** in South Sudan = **Sobat River**.\n• **Ghenale** in Somalia = **Juba River**!",
+          "om": "🦅 Maqaa Laggeen Daangaa Ce'anii:\n• **Tekeze** Sudaanitti = **Atbara**.\n• **Baro + Akobo** Sudaan Kibbaatti = **Sobat**.\n• **Ghenale** Somaaliyaatti = **Juba**!",
+          "am": "🦅 ወንዞቹ ድንበር ሲሻገሩ የሚሰጣቸው ስም፦\n• **ተከዜ** በሱዳን = **አትባራ (Atbara)**።\n• **ባሮ + አኮቦ** በደቡብ ሱዳን = **ሶባት (Sobat)**።\n• **ገናሌ** በሶማሊያ = **ጁባ (Juba)**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Southeastern (25% Flow) & Rift Valley Drainage Systems + 7 River Characteristics",
+          "om": "Barnoota 2: Sirna Yaa'iinsa Kibba-Bahaa (25%), Rift Valley fi Amaloota Laggeenii 7n",
+          "am": "ትምህርት 2፡ የደቡብ ምሥራቅ (25%) እና የስምጥ ሸለቆ ተፋሰሶች + 7ቱ የወንዞች ባህሪያት"
+        },
+        "real_life_hook": {
+          "en": "🏞️ Why Does Lake Ziway Drain Into Lake Abijata? (Module Page 45): In the Southern Rift Valley (Lakes Region), several lakes are interconnected by small streams! **Meki and Katar Rivers** flow into **Lake Ziway**; **Bilate River** flows into **Lake Abaya**; **Segen River** flows into **Chew Bahir**; and **Lakes Ziway and Langano** drain into **Lake Abijata** via the **Bulbula and Horocolo** streams respectively!",
+          "om": "🏞️ Walitti Hidhamiinsa Haroowwan Rift Valley (Fuula 45): Laggeen **Meki fi Katar** gara **Haroo Ziway**tti yaa'u; **Laga Bilate** gara **Haroo Abaya**tti yaa'a; **Laga Segen** gara **Chew Bahir**tti yaa'a; Haroowwan **Ziway fi Langano** immoo laggeen xixiqqoo **Bulbula fi Horocolo** jedhamaniin gara **Haroo Abijata**tti yaa'u!",
+          "am": "🏞️ የስምጥ ሸለቆ ሐይቆችና ወንዞች ትስስር (ገጽ 45)፦ **መቂ እና ከተር** ወንዞች ወደ **ዝዋይ ሐይቅ** ይገባሉ፤ **ቢλαቴ ወንዝ** ወደ **አባያ ሐይቅ** ይገባል፤ **ሰገን ወንዝ** ወደ **ጨው ባሕር** ይገባል፤ **ዝዋይ እና ላንጋኖ** ሐይቆች ደግሞ በ**ቡልቡላ እና ሆሮኮሎ** ጅረቶች አማካኝነት ወደ **አبيጃታ ሐይቅ** ይፈሳሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "🏜️ 4.2.2 The Southeastern Drainage System (25% of Annual Water Flow)",
+            "en": "• Drains the Arsi, Bale, Sidama, and Hararghe plateaus southeastward across Somalia, carrying **25% of Ethiopia's annual water flow**.\n• Two Major River Basins:\n  1. **Wabishebelle River Basin (LARGEST Catchment Area & LONGEST River in Ethiopia!):**\n     - Catchment area = **202,697 km²** (#1 largest in Ethiopia!); annual volume = **3.4 BMC**.\n     - Major tributaries (mainly left-bank and intermittent): **Ramis, Erer, Daketa, Fafan**.\n     - ⚠️ Terminus Trap: Despite being the longest river with the largest catchment area, Wabishebelle **FAILS to reach the Indian Ocean**—it flows parallel to the coast in Somalia and disappears in the sands near the Juba River!\n  2. **Ghenale-Dawa River Basin:**\n     - Catchment area = **171,042 km²**; annual volume = **5.8 BMC** (6 BMC in Table 4.1).\n     - Major tributaries: **Dawa, Weyb, Welmel, Mena**.\n     - Has fewer tributaries than Wabishebelle, but carries **MORE water** and successfully **reaches the Indian Ocean** (named the **Juba River** in Somalia!).",
+            "om": "• **Southeastern Drainage System**: Bishaan waggaa Itoophiyaa keessaa **25%** baata. Sulula 2 qaba:\n  1. **Wabishebelle**: Bal'ina sululaa (**202,697 km²**) fi dheerinaan Itoophiyaa keessaa **1ffaa** dha! Galoo: **Ramis, Erer, Daketa, Fafan**. Garuu **Garba Hindii HIN ga'u** (cirracha Somaaliyaa keessatti bada)!\n  2. **Ghenale-Dawa**: (171,042 km²; **5.8–6 BMC**). Galoo: **Dawa, Weyb, Welmel, Mena**. Wabishebelle caalaa bishaan baata; Somaaliyaatti **Juba River** jedhamuun **Garba Hindii ni seena**!",
+            "am": "• **የደቡብ ምሥራቅ ተፋሰስ ሥርዓት**፦ የኢትዮጵያን ዓመታዊ የውኃ ፍሰት **25%** ይይዛል። 2 ዋና ተፋሰሶች አሉት፦\n  1. **ዋቢ ሸበሌ**፦ በተፋሰስ ስፋት (**202,697 ካሬ ኪ.ሜ**) እና በርዝመት ከኢትዮጵያ **1ኛ** ነው! ገባሮቹ፦ **ራሚስ፣ ኤረር፣ ዳከታ፣ ፋፈን**። ነገር ግን **ሕንድ ውቅያኖስ አይደርስም** (በሶማሊያ አሸዋ ውስጥ ይሰወራል)!\n  2. **ገናሌ-ዳዋ**፦ (171,042 ካሬ ኪ.ሜ፤ **5.8–6 BMC**)። ገባሮቹ፦ **ዳዋ፣ ወይብ፣ ወልመል፣ መና**። ከዋቢ ሸበሌ የበለጠ ውኃ ይይዛል፤ በሶማሊያ **ጁባ ወንዝ** ተብሎ **ሕንድ ውቅያኖስ ይገባል**!"
+          },
+          {
+            "badge": "🌋 4.2.3 The Rift Valley Drainage System & 4.3.1 Characteristics of Ethiopian Rivers",
+            "en": "• The Rift Valley Drainage System (Inland Drainage — Smallest Catchment, Low Rain, High Evaporation):\n  - **Awash River Basin (The ONLY Major River Basin in the Rift Valley & MOST UTILIZED River in Ethiopia!):**\n    • Originates from the **Shewan Plateau**, flows **1,250 km** northeastward, catchment = **114,123 km²**, discharge = **4.9 BMC**.\n    • Major tributaries: **Akaki, Kesem, Borkena, Mile**.\n    • Terminus: Ends in an inland maze of lakes/marshes, the largest of which is **Lake Abe** on the Ethio-Djibouti border!\n  - **Afar Sub-basin:** Practically no stream flow; **Lakes Afrera and Asale** occupy tectonic depressions.\n  - **Southern Rift Valley (Lakes Region) Stream Connections:**\n    • **Meki & Katar** ➔ flow into **Lake Ziway**.\n    • **Bilate** ➔ flows into **Lake Abaya**.\n    • **Segen & Woito** ➔ flow into **Chew Bahir**.\n    • **Lake Ziway (via Bulbula)** & **Lake Langano (via Horocolo)** ➔ drain into **Lake Abijata**!\n• 4.3.1 General Characteristics of Ethiopian Rivers (12 Major Watersheds — 7 Key Features, Page 46):\n  1. Originate from highlands (>1,500m).\n  2. Majority are **trans-boundary** (cross international borders).\n  3. Extreme **seasonal fluctuation** (bursting banks in wet season, trickles/dry in dry season).\n  4. Have rapids and waterfalls due to surface ruggedness.\n  5. Flow through steep-sided valleys and deep gorges.\n  6. Flow on steep slopes with steep profiles.\n  7. Serve as **international and domestic administrative boundaries**.",
+            "om": "• **Rift Valley Drainage System (Inland Drainage)**:\n  - **Laga Awash** (Laga guddaa tokkicha Rift Valley keessaa fi Itoophiyaa keessatti **isa baay'ee hojiirra oole [most utilized]**!): Shewa Plateau irraa ka'ee **1,250 km** gara Kaaba-Bahaatti yaa'uun **Haroo Abee (Lake Abe)** daangaa Itoophiyaa-Jibuutii irratti xumurama! Galoo: **Akaki, Kesem, Borkena, Mile**.\n• **Amaloota Waliigalaa Laggeen Itoophiyaa 7n** (Watersheds 12): Gaarreen (>1,500m) irraa maddisu, daangaa ce'u (**trans-boundary**), jijjiirama waqtii guddaa qabu (seasonal fluctuation), fincaa'aa (waterfalls) fi sulula gadi-fagoo qabu, akkasumas daangaa biyyaa fi naannolee ta'anii tajaajilu.",
+            "am": "• **የስምጥ ሸለቆ ተፋሰስ (የውስጥ ተፋሰስ / Inland Drainage)**፦\n  - **አዋሽ ወንዝ** (በስምጥ ሸለቆ ብቸኛው ታላቅ ወንዝና በኢትዮጵያ **ከሁሉም በላይ ጥቅም ላይ የዋለ [most utilized]** ወንዝ!)፦ ከሸዋ ፕላቶ ተነስቶ **1,250 ኪ.ሜ** ወደ ሰሜን ምሥራቅ በመፍሰስ በኢትዮ-ጅቡቲ ድንበር ላይ በሚገኘው **አቤ ሐይቅ (Lake Abe)** ያበቃል! ገባሮቹ፦ **አቃቂ፣ ከሰም፣ ቦርከና፣ ሚሌ**።\n• **7ቱ የኢትዮጵያ ወንዞች ባህሪያት** (12 ተፋሰሶች)፦ ከከፍተኛ ቦታዎች (>1,500m) ይነሳሉ፣ አብዛኞቹ **ድንበር ተሻጋሪ (trans-boundary)** ናቸው፣ ከፍተኛ ወቅታዊ የውኃ መጠን መዋዥቅ አላቸው፣ ፏፏቴዎችና ጥልቅ ሸለቆዎች አሏቸው፣ እንዲሁም እንደ ድንበር ያገለግላሉ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key — The 3 River Champions of Ethiopia:\n1. **Largest Catchment Area (202,697 km²) & Longest River** = **Wabishebelle**.\n2. **Largest Volumetric Discharge in Western System** = **Abay** (overall highest BMC in Table 4.1 = **Baro-Akobo [23.23–23.6 BMC]**).\n3. **Most Utilized & Largest Inland River** = **Awash** (ends at **Lake Abe**)!",
+          "om": "🦅 Shaampiyoonota Laggeen Itoophiyaa 3n:\n1. **Catchment Bal'aa (202,697 km²) & Isa Dheeraa** = **Wabishebelle**.\n2. **Bishaan Guddaa (Western)** = **Abay** (Gabatee 4.1 irratti BMC olaanaa = **Baro-Akobo [23.6 BMC]**).\n3. **Isa Baay'ee Hojiirra Oole (Most Utilized)** = **Awash (Lake Abe)**!",
+          "am": "🦅 የኢትዮጵያ ወንዞች 3 ሻምፒዮናዎች፦\n1. **ሰፊ ተፋሰስ (202,697 ካሬ ኪ.ሜ) እና ረጅሙ ወንዝ** = **ዋቢ ሸበሌ**።\n2. **በምዕራብ ተፋሰስ ከፍተኛ የውኃ መጠን** = **ዓባይ** (በሰንጠረዥ 4.1 ከፍተኛው BMC = **ባሮ-አኮቦ [23.6 BMC]**)።\n3. **ከሁሉም በላይ ጥቅም ላይ የዋለው (Most Utilized)** = **አዋሽ (አቤ ሐይቅ)**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Ethiopian Lakes (Tectonic, Crater, Man-Made) & Groundwater Resources",
+          "om": "Barnoota 3: Haroowwan Itoophiyaa (Tectonic, Crater, Man-Made) fi Bishaan Lafajalaa",
+          "am": "ትምህርት 3፡ የኢትዮጵያ ሐይቆች (Tectonic, Crater, Man-Made) እና የከርሰ-ምድር ውኃ"
+        },
+        "real_life_hook": {
+          "en": "🌊 Deepest vs. Shallowest vs. Largest Lakes (Module Table 4.2, Page 48): Every Haramaya Final Exam tests this exact lake trio:\n• **Largest Lake in Ethiopia (Overall):** **Lake Tana** (3,600 km², max depth = 9m).\n• **Largest Lake in the Main Ethiopian Rift Valley:** **Lake Abaya** (1,162 km², depth = 13.1m).\n• **DEEPEST Lake in Ethiopia:** **Lake Shala** (**266 meters deep**!).\n• **SHALLOWEST Lake in the Central Ethiopian Rift:** **Lake Ziway** (**8.95 meters deep**!).",
+          "om": "🌊 Haroo Guddaa, Gadi-Fagoo fi Gabaabaa (Gabatee 4.2, Fuula 48):\n• **Haroo Guddaa Itoophiyaa (1ffaa)**: **Haroo Xaanaa (Lake Tana — 3,600 km²)**.\n• **Haroo Guddaa Rift Valley Keessaa**: **Haroo Abaya (1,162 km²)**.\n• **Haroo BAAY'EE GADI-FAGOO (Deepest)**: **Haroo Shaallaa (Lake Shala — 266m!)**.\n• **Haroo GADI-FAGEENYA XIQQAA QABU (Shallowest in Central Rift)**: **Haroo Ziway (8.95m!)**.",
+          "am": "🌊 ትልቁ፣ ጥልቁ እና ጥልቀት የሌለው ሐይቅ (ሰንጠረዥ 4.2፣ ገጽ 48)፦\n• **ከኢትዮጵያ ትልቁ ሐይቅ**፦ **ጣና ሐይቅ (3,600 ካሬ ኪ.ሜ)**።\n• **ከስምጥ ሸለቆ ትልቁ ሐይቅ**፦ **አባያ ሐይቅ (1,162 ካሬ ኪ.ሜ)**።\n• **ከኢትዮጵያ እጅግ ጥልቁ ሐይቅ (Deepest)**፦ **ሻላ ሐይቅ (266 ሜትር ጥልቀት!)**።\n• **በመካከለኛው ስምጥ ሸለቆ ጥልቀት የሌለው (Shallowest)**፦ **ዝዋይ ሐይቅ (8.95 ሜትር!)**።"
+        },
+        "key_points": [
+          {
+            "badge": "🏞️ 4.3.2 Classification & Key Data of Ethiopian Lakes (Table 4.2)",
+            "en": "• Origin: Almost all Ethiopian lakes are the result of **tectonic processes** during the **Quaternary period of the Cenozoic Era**, clustered linearly along the Rift Valley.\n• 1. Highland Lakes (Tectonic / Volcanic):\n  - **Lake Tana:** **Largest lake in Ethiopia** (**3,600 km²**, max depth **9m**). Occupies a shallow depression formed by slow sinking and lava damming between Gojjam and Gonder massifs.\n  - **Crater Lakes:** Lakes at and around **Bishoftu**, **Wonchi** (near Ambo), **Hayk** (near Dessie — 5 km², 23m deep), and the Crater Lake on top of **Mount Zikwala**.\n  - **Lake Ashenge (Tigray):** Formed on a **tectonic basin** (20 km², 25m deep)!\n• 2. Main Ethiopian Rift Valley Lakes:\n  - **Lake Abaya:** **Largest lake in the Rift Valley system** (**1,162 km²**, 13.1m deep).\n  - **Lake Chamo:** **551 km²**, 13m deep.\n  - **Lake Ziway:** **442 km²**, **8.95m deep (SHALLOWEST in Central Rift!)**.\n  - **Lake Shala:** **409 km²**, **266m deep (DEEPEST lake in Ethiopia!)**.\n  - **Lake Abijata:** **205 km²**, 14m deep.\n  - **Lake Hawassa (Awassa):** **129 km²**, 10m deep.\n  - **Lake Beseka:** **48.5 km²**, 11m deep.\n• 3. Man-Made (Artificial Reservoir) Lakes: **Lakes Koka (205 km², 9m deep), Fincha, and Melka Wakena** (dammed for hydroelectric power).",
+            "om": "• Gosoota Haroowwan Itoophiyaa:\n  1. **Lake Tana**: **3,600 km²** (Itoophiyaa keessaa isa bal'aa 1ffaa!).\n  2. **Crater Lakes**: **Bishoftu, Wonchi (Ambo), Hayk (Dessie), fi Fiixee Gaara Zikwala**.\n  3. **Lake Ashenge (Tigray)**: **Tectonic basin** irratti uumame (25m deep)!\n  4. **Main Ethiopian Rift Lakes**: **Abaya** (1,162 km² — Rift Valley keessaa 1ffaa), **Chamo** (551 km²), **Ziway** (442 km², **8.95m — Shallowest!**), **Shala** (409 km², **266m — Deepest!**), **Abijata** (205 km²), **Hawassa** (129 km²), **Beseka** (48.5 km²).\n  5. **Man-Made Lakes (Nam-tolchee)**: **Koka, Fincha, fi Melka Wakena**.",
+            "am": "• የኢትዮጵያ ሐይቆች ምድብ፦\n  1. **ጣና ሐይቅ**፦ **3,600 ካሬ ኪ.ሜ** (ከኢትዮጵያ ትልቁ!)።\n  2. **የእሳተ ገሞራ ገሞራ አፍ ሐይቆች (Crater Lakes)**፦ **ቢሾፍቱ፣ ወንጪ (አምቦ)፣ ሐይቅ (ደሴ) እና ዝቋላ ተራራ**።\n  3. **አሸንጌ ሐይቅ (ትግራይ)**፦ በ**Tectonic basin** ላይ የተፈጠረ (25m ጥልቀት)!\n  4. **የስምጥ ሸለቆ ሐይቆች**፦ **አባያ** (1,162 ካሬ ኪ.ሜ — ከስምጥ ሸለቆ ትልቁ)፣ **ጫሞ** (551 ካሬ ኪ.ሜ)፣ **ዝዋይ** (442 ካሬ ኪ.ሜ፣ **8.95m — ጥልቀት የሌለው!**)፣ **ሻላ** (409 ካሬ ኪ.ሜ፣ **266m — ጥልቁ!**)፣ **አቢጃታ** (205 ካሬ ኪ.ሜ)፣ **ሐዋሳ** (129 ካሬ ኪ.ሜ)፣ **በሰቃ** (48.5 ካሬ ኪ.ሜ)።\n  5. **ሰው ሠራሽ ሐይቆች (Man-Made)**፦ **ቆቃ፣ ፊንጫ እና መልካ ዋከና**።"
+          },
+          {
+            "badge": "🚰 4.3.3 Subsurface (Ground) Water Resource of Ethiopia",
+            "en": "• Compared to surface water (124.4 BMC), Ethiopia has lower groundwater potential.\n• Preliminary/scanty estimate = **2.6 to 6.5 BMC**, but recent separate studies estimate Ethiopia's true exploitable groundwater potential to range between **12 and 30 BMC**.",
+            "om": "• **Bishaan Lafajalaa (Groundwater)**: Tilmaamni durii **2.6 – 6.5 BMC** yoo ta'u, qorannoon haaraan garuu **12 – 30 BMC** akka ga'u agarsiisa.",
+            "am": "• **የከርሰ-ምድር ውኃ (Groundwater)**፦ የቀድሞው ግምት **2.6 – 6.5 BMC** ሲሆን፣ አዳዲስ ጥናቶች ግን ከ**12 – 30 BMC** እንደሚደርስ ያሳያሉ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Watch Out for the Module's Typo on Page 48: The text says *'Shala and Ziway are the shallowest and the deepest lakes'*, while Table 4.2 right below it proves **Shala = 266m (DEEPEST)** and **Ziway = 8.95m (SHALLOWEST)**! Always remember: **Shala = 266m Deepest | Ziway = 8.95m Shallowest**!",
+          "om": "🦅 Furtuu Qormaataa: Gabatee 4.2 irratti **Shala = 266m (Deepest / Isa Gadi-Fagoo)** yoo ta'u, **Ziway = 8.95m (Shallowest)** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ በሰንጠረዥ 4.2 መሠረት **ሻላ = 266 ሜትር (ጥልቁ / Deepest)** ሲሆን **ዝዋይ = 8.95 ሜትር (ጥልቀት የሌለው / Shallowest)** ነው!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch4_l4",
+        "title": {
+          "en": "Lesson 4: Water Resource Potentials & Development (HEP, Irrigation, Navigation, Fishing)",
+          "om": "Barnoota 4: Misoomaa fi Faayidaa Qabeenya Bishaanii Itoophiyaa",
+          "am": "ትምህርት 4፡ የኢትዮጵያ የውኃ ሀብት ልማትና አቅም (ኤሌክትሪክ፣ መስኖ፣ ትራንስፖርትና ዓሣ)"
+        },
+        "real_life_hook": {
+          "en": "🚢 Why Is the Baro River Famous? (Module Page 49): Because of steep slopes, waterfalls, rapids, and deep gorges, almost all Ethiopian rivers are unsuitable for boat transportation. **The Baro River at its lower course is the ONLY navigable river in Ethiopia!**",
+          "om": "🚢 Laggeen Itoophiyaa Keessaa Dooniidhaan Kan Tajaajilu Kam Qofa? (Fuula 49): **Laga Baaroo (Baro River — kutaa isaa gadii irratti)** QOFA! Haroowwan keessaa immoo **Tana fi Abaya** geejjibaaf caalaatti tajaajilu.",
+          "am": "🚢 ከኢትዮጵያ ወንዞች ለጀልባ ትራንስፖርት የሚያገለግለው የቱ ብቻ ነው? (ገጽ 49)፦ **ባሮ ወንዝ (በታችኛው ተፋሰሱ)** ብቻ ነው! ከሐይቆች ደግሞ **ጣና እና አባያ** ለትራንስፖርት በስፋት ያገለግላሉ።"
+        },
+        "key_points": [
+          {
+            "badge": "⚡ 4.4a Hydroelectric Power (HEP) & 4.4b Irrigation and Transportation",
+            "en": "• a) Hydro-Electric Power (HEP) Potential:\n  - Exploitable HEP potential of Ethiopia = **45,000 Megawatts (MW)**!\n  - **First HEP plant in Ethiopia:** Installed on the **Akaki River (Aba Samuel) in 1932**.\n  - **Largest dam:** **Grand Ethiopian Renaissance Dam (GERD)** aiming to generate **6,400 MW**; **Gilgel Gibe III** generates **1,870 MW**.\n  - Major HEP Problems: Seasonal flow fluctuations, climate change/drought, and severe highland erosion causing **sedimentation (siltation) in reservoirs**.\n• b) Irrigation & Transportation:\n  - Total irrigation potential of Ethiopia = **5.3 million hectares**.\n  - Largest irrigation potential basins: **Baro-Akobo and Ghenale-Dawa** river systems.\n  - Most irrigated basin currently: **More than 60% of the area currently under irrigation is located in the Rift Valley Drainage System (Awash)**!\n  - Navigation: **The Baro at its lower course is the ONLY navigable river in Ethiopia**; among lakes, **Lake Tana and Lake Abaya** are the most used for transportation.",
+            "om": "• a) **Hydro-Electric Power (HEP)**:\n  - Dandeettii HEP Itoophiyaa = **45,000 MW**!\n  - Buufata HEP jalqabaa Itoophiyaa = **Aba Samuel (Laga Akaki irratti, bara 1932)**.\n  - Hidha guddaa = **GERD (6,400 MW)**; **Gilgel Gibe III (1,870 MW)**.\n  - Rakkoo HEP = Jijjiirama yaa'iinsa bishaanii waqtii fi biyyee haramee kuufamuu (**sedimentation**).\n• b) **Jallisii (Irrigation) fi Geejjiba (Transportation)**:\n  - Dandeettii jallisii Itoophiyaa = **Heektaara miliyoona 5.3 (5.3 million ha)**.\n  - Dandeettii jallisii guddaa kan qaban = **Baro-Akobo fi Ghenale-Dawa**; amma garuu lafti jallisiidhaan misoomaa jiru **>60% Rift Valley (Awash)** keessatti argama!\n  - Geejjiba bishaanii: Laga dooniif mijatu tokkicha = **Baro (lower course)**; haroowwan = **Tana fi Abaya**.",
+            "am": "• a) **የውኃ ኤሌክትሪክ ኃይል (HEP)**፦\n  - የኢትዮጵያ የHEP አቅም = **45,000 ሜጋ ዋት (MW)**!\n  - የመጀመሪያው የHEP ጣቢያ = **አባ ሳሙኤል (በአቃቂ ወንዝ ላይ፣ በ1932 ዓ.ም. [እ.ኤ.አ.])**።\n  - ትልቁ ግድብ = **ታላቁ የኢትዮጵያ ህዳሴ ግድብ (GERD — 6,400 MW)**፤ **ግልገል ጊቤ III (1,870 MW)**።\n  - ዋና ችግሮች = ወቅታዊ የውኃ መጠን መዋዥቅና የደለል መሞላት (**sedimentation**)።\n• b) **መስኖ (Irrigation) እና ትራንስፖርት**፦\n  - የመስኖ አቅም = **5.3 ሚሊዮን ሄክታር**።\n  - ከፍተኛ የመስኖ አቅም ያላቸው ተፋሰሶች = **ባሮ-አኮቦ እና ገናሌ-ዳዋ**፤ ነገር ግን በአሁኑ ሰዓት ከሚለማው የመስኖ መሬት **ከ60% በላይ የሚገኘው በስምጥ ሸለቆ (አዋሽ)** ውስጥ ነው!\n  - የውኃ ትራንስፖርት፦ ለጀልባ የሚሆን ብቸኛው ወንዝ = **ባሮ (በታችኛው ተፋሰሱ)**፤ ከሐይቆች = **ጣና እና አባያ**።"
+          },
+          {
+            "badge": "🐟 4.4c Fishing & Recreation Potential",
+            "en": "• Annual Fish Production (Chapter 4 figure): Estimated at **31.5 thousand tons/year**.\n• Leading Lakes:\n  - **Lake Tana** leads in exploitable potential (**8,000–10,000 tons/year**).\n  - **Lake Chamo** produces ~**4,500 tons/year**.\n  - **More than 60% of fish supplies** come from the **Ethiopian Main Rift Valley lakes**!\n• Major Threats to Ethiopian Lakes: Sedimentation, **invasive species (water hyacinth / *Emboch*)**, over-exploitation, and unregulated investment expansion around lakes.",
+            "om": "• **Qurxummii (Fishing)**:\n  - Dandeettii olaanaa haroo tokkoon = **Lake Tana (toonii 8,000–10,000/waggaatti)**; **Lake Chamo (toonii 4,500)**.\n  - Dhiyeessiin qurxummii Itoophiyaa **>60%** kan dhufu **Haroowwan Main Rift Valley** irraayi!\n  - Balaa haroowwan mudachaa jiru: Kuufama biyyee (sedimentation) fi aramaa bishaanii (**invasive species / water hyacinth [Bocore/Emboch]**).",
+            "am": "• **የዓሣ ሀብት (Fishing)**፦\n  - በከፍተኛ አቅም 1ኛው ሐይቅ = **ጣና ሐይቅ (8,000–10,000 ቶን በዓመት)**፤ **ጫሞ ሐይቅ (4,500 ቶን)**።\n  - ከአገሪቱ የዓሣ ምርት **ከ60% በላይ** የሚገኘው ከ**ዋናው ስምጥ ሸለቆ ሐይቆች** ነው!\n  - የሐይቆች ዋና ሥጋቶች፦ የደለል መሞላት (sedimentation) እና መጤ አረም (**water hyacinth / እምቦጭ**)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key — Memorize the 'More than 60%' Twins in Chapter 4:\n1. **60% of annual water flow** = **Western Drainage System** (and **65%** of that is **Abay**).\n2. **>60% of area currently under irrigation** = **Rift Valley Drainage System (Awash)**.\n3. **>60% of fish supplies** = **Main Ethiopian Rift Valley Lakes**!",
+          "om": "🦅 Lakkoofsa '60%' Sadii Boqonnaa 4 Keessatti:\n1. **60% yaa'iinsa bishaan waggaa** = **Western Drainage System**.\n2. **>60% lafa amma jallisiidhaan misoomaa jiruu** = **Rift Valley System (Awash)**.\n3. **>60% dhiyeessii qurxummii** = **Main Rift Valley Lakes**!",
+          "am": "🦅 በምዕራፍ 4 ውስጥ የሚገኙትን ሦስቱን የ'60%' መረጃዎች አስታውስ፦\n1. **60% ዓመታዊ የውኃ ፍሰት** = **የምዕራብ ተፋሰስ ሥርዓት**።\n2. **>60% በአሁኑ ሰዓት በመስኖ የሚለማ መሬት** = **የስምጥ ሸለቆ ተፋሰስ (አዋሽ)**።\n3. **>60% የዓሣ አቅርቦት** = **የዋናው ስምጥ ሸለቆ ሐይቆች**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'Because the Abay River carries the largest volume of water in the Western Drainage System, it also has the largest catchment area and is the longest river in Ethiopia.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Lagi Abbayyaa bishaan guddaa waan baatuuf, bal'ina sululaa (catchment area) fi dheerinaanis Itoophiyaa keessatti 1ffaa dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ዓባይ ወንዝ ከፍተኛ የውኃ መጠን ስለሚይዝ፣ በተፋሰስ ስፋትና በርዝመትም ከኢትዮጵያ አንደኛ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Look at Table 4.1 (Page 46): **Wabishebelle** has a larger catchment area (**202,697 km²**) than Abay (199,812 km²) and is the **longest river in Ethiopia**, even though Abay carries far more water!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Gabatee 4.1 (Fuula 46) ilaali: Bal'ina sululaa (**202,697 km²**) fi dheerinaan Itoophiyaa keessaa 1ffaan **Laga Wabishebelle** dha (Abay = 199,812 km²)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሰንጠረዥ 4.1 (ገጽ 46) መሠረት በተፋሰስ ስፋት (**202,697 ካሬ ኪ.ሜ**) እና በርዝመት ከኢትዮጵያ አንደኛው **ዋቢ ሸበሌ ወንዝ** ነው (የዓባይ ስፋት = 199,812 ካሬ ኪ.ሜ)!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: First HEP Plant, Only Navigable River & Deepest Lake",
+        "prompt": {
+          "en": "(1) Where and when was Ethiopia's first hydroelectric power plant built? (2) Which is the only navigable river in Ethiopia? (3) Which is the deepest lake in Ethiopia?",
+          "om": "(1) Buufanni HEP jalqabaa Itoophiyaa eessatti fi yoom ijaarame? (2) Lagi Itoophiyaa dooniif mijatu tokkichi kami? (3) Haroon Itoophiyaa inni gadi-fagoon kami?",
+          "am": "(1) የኢትዮጵያ የመጀመሪያው የውኃ ኤሌክትሪክ ማመንጫ የትና መቼ ተገነባ? (2) ለጀልባ ትራንስፖርት የሚሆነው ብቸኛው ወንዝ የቱ ነው? (3) ከኢትዮጵያ ጥልቁ ሐይቅ የቱ ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Aba Samuel on the Akaki River in 1932**.\n(2) **The Baro River** (at its lower course).\n(3) **Lake Shala** (266 meters deep).",
+          "om": "✅ (1) **Aba Samuel (Laga Akaki irratti, bara 1932)**.\n(2) **Laga Baaroo (Baro River — lower course)**.\n(3) **Haroo Shaallaa (Lake Shala — 266m)**.",
+          "am": "✅ (1) **አባ ሳሙኤል (በአቃቂ ወንዝ ላይ፣ በ1932 ዓ.ም. [እ.ኤ.አ.])**።\n(2) **ባሮ ወንዝ (በታችኛው ተፋሰሱ)**።\n(3) **ሻላ ሐይቅ (266 ሜትር ጥልቀት)**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

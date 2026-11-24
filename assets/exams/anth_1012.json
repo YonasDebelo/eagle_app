@@ -1,0 +1,835 @@
+{
+  "course_code": "ANTH 1012",
+  "chapters": {
+    "1": [
+      {
+        "id": "anth_ch1_hu_q1_etymology_emergence",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1694 Q5 & 1717 T/F Q1)",
+        "q": "What is the etymological origin of the term \"anthropology\", and during which historical epoch did it emerge as a distinct academic discipline?",
+        "options": [
+          "A. Derived from Greek \"anthropos\" (human being/mankind) and \"logos\" (study/science); emerged as a distinct academic discipline in the mid-19th century out of Enlightenment rationalism, Darwinian evolutionary theory, and Western colonial expansion",
+          "B. Derived from Latin \"anthropos\" (society) and \"logos\" (law); emerged in the mid-20th century following the Second World War",
+          "C. Derived from Greek \"anthropos\" (ancient ruins) and \"logos\" (excavation); emerged during the Renaissance in the 14th century",
+          "D. Derived from French \"anthro\" (primate) and \"logie\" (custom); emerged in the early 20th century to document European urban folklore"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Etymology & Historical Emergence of Anthropology (HU Midterm Sources 1694 & 1717): The term anthropology is compounded from two Greek roots: \"anthropos\" (human being / mankind) and \"logos\" (reason / study / science). Crucially, anthropology emerged as an independent academic discipline in the mid-19th century (NOT the 20th century!) spurred by the European Enlightenment, Darwinian evolutionary theory (1859), and European colonial expansion into the Americas, Africa, and Asia.",
+        "exp_om": "Deebii Sirrii: A! Mada fi Hundeeffama Antirooppooloojii (HU Midterm Q5 & T/F Q1): Jechi \"antirooppooloojii\" jedhu afaan Giriikii \"anthropos\" (ilma namaa) fi \"logos\" (qo'annoo/saayinsii) irraa dhufe. Saayinsii dhuunfaa ta'ee kan mul'ate walakkaa jaarraa 19ffaa (mid-19th century) keessa ture; kunis yaada iftiinsaa (Enlightenment), tiyoorii jijjiirama tirannaa Daarwiin (1859), fi babal'ina koloneeffattoota Dhihaatiin dhufe.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአንትሮፖሎጂ ቃላዊ አመጣጥና ታሪካዊ ጅማሮ (HU Midterm Q5 & T/F Q1)፦ \"አንትሮፖሎጂ\" የሚለው ቃል የመጣው \"anthropos\" (የሰው ልጅ) እና \"logos\" (ጥናት/ሳይንስ) ከሚሉት ሁለት የግሪክ ቃላት ነው። እንደ ራሱን የቻለ የትምህርት ዘርፍ ብቅ ያለው በ19ኛው መቶ ክፍለ-ዘመን አጋማሽ (mid-19th century) ሲሆን፤ መነሻውም የብርሃናዊው ዘመን (Enlightenment)፣ የዳርዊን የዝግመተ-ለውጥ ንድፈ-ሐሳብ (1859) እና የአውሮፓ ቅኝ-ግዛት መስፋፋት ነው።"
+      },
+      {
+        "id": "anth_ch1_hu_q2_physical_anth_specialties",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1690 Matching Q3, 1718 Q1, 1728 T/F Q2)",
+        "q": "A physical/biological anthropologist who analyzes fossilized hominid remains such as \"Lucy\" (Dinkinesh) to reconstruct human evolutionary ancestry is specializing in which sub-discipline?",
+        "options": [
+          "A. Primatology",
+          "B. Paleoanthropology",
+          "C. Anthropometry",
+          "D. Forensic Entomology"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Physical Anthropology Specialties (HU Midterm Sources 1690, 1718, 1728): Physical/Biological anthropology studies human biological diversity and evolution. Paleoanthropology specifically excavates and analyzes fossilized skeletal remains of early hominids (e.g., Australopithecus afarensis / \"Lucy\" and Ardipithecus ramidus / \"Ardi\" discovered in Ethiopia's Afar depression). In contrast, Primatology investigates the anatomy, genetics, and social behavior of non-human primates (chimpanzees, gorillas).",
+        "exp_om": "Deebii Sirrii: B! Dameewwan Antirooppooloojii Baayooloojikaalaa (HU Midterm): Paaliyoo-antirooppooloojii (Paleoanthropology)! Dameen kun lafee foonii fi qolli (fossils) ilma namaa durii kanneen akka Luusii (Dinqinash) fi Aardii qorachuun hidda dhalata ilma namaa mirkaneessa. Piraayimooloojiin (Primatology) immoo amala fi qaama hoosistoota nama hin taane (chimpanzee, gorilla) qorata.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአካላዊ አንትሮፖሎጂ ቅርንጫፎች (HU Midterm)፦ ፓሊዮአንትሮፖሎጂ (Paleoanthropology)! ይህ ዘርፍ የሰው ልጅ ቅሪተ-አካላትን (እንደ ሉሲ/ድንቅነሽ እና አርዲ ያሉ የጥንት ቅሪቶችን) በመመርመር የሰው ዘር የዘር-ሐረግ አመጣጥን ያጠናል። ፕራይማቶሎጂ (Primatology) ደግሞ ሰው ያልሆኑ ፕራይሜቶችን (እንደ ቺምፓንዚና ጎሪላ) ያጠናል።"
+      },
+      {
+        "id": "anth_ch1_hu_q3_biological_variation_sources",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1729 Q4 & 1735 Part IV Q4)",
+        "q": "According to physical and biological anthropology, biological and phenotypic variations among human populations across the globe result from all of the following evolutionary and environmental forces, EXCEPT:",
+        "options": [
+          "A. Natural selection in varying ecological zones",
+          "B. Geographical isolation of human populations over millennia",
+          "C. Hereditary genetic mutations and gene flow",
+          "D. The cultural practices and modern artistic styles of contemporary civilizations"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Sources of Human Biological Variation (HU Midterm Sources 1729 & 1735): Biological anthropologists establish that physical/biological variations among human populations stem from three interrelated forces: (1) Natural Selection, (2) Geographical Isolation, and (3) Hereditary Genetic Mutations (alongside gene drift and gene flow). Contemporary cultural or artistic preferences do NOT create biological or phenotypic genetic variations!",
+        "exp_om": "Deebii Sirrii: D! Madda Garaagarummaa Baayooloojii Namaa (HU Midterm Sources 1729 & 1735): Garaagarummaan qaamaa fi dhiigaa ilma namaa kan uumamu: (1) Filannoo Uumamaa (Natural selection), (2) Adda Bahuu Teessuma Lafaa (Geographical isolation), fi (3) Jijjiirama Jiinii Dhaabbataa (Genetic mutations) irraayi malee aadaa fi aartii hawaasa ammayyaatiin miti!",
+        "exp_am": "ትክክለኛ መልስ፡ D! የሰው ልጅ ባዮሎጂካዊ ልዩነት ምንጮች (HU Midterm Sources 1729 & 1735)፦ የሰው ልጆች ባዮሎጂካዊና ውጫዊ የሰውነት ልዩነት የሚመነጨው ከተፈጥሮ ምርጫ (Natural selection)፣ ከጂኦግራፊያዊ መነጠል (Geographical isolation) እና ከዘረ-መል ሚውቴሽን (Genetic mutations) እንጂ በዘመናዊ ማኅበረሰቦች የባህልና የጥበብ አኗኗር አይደለም!"
+      },
+      {
+        "id": "anth_ch1_hu_q4_artifacts_vs_features_vs_ecofacts",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Sources 1689 Q11, 1701 Q3, 1718 Q2, 1733 T/F Q3)",
+        "q": "During an archaeological excavation at an ancient Aksumite settlement site, which of the following excavated remains is classified as a \"Feature\" rather than an \"Artifact\"?",
+        "options": [
+          "A. Postholes and stone building foundations",
+          "B. Obsidian scrapers and flaked handaxes",
+          "C. Decorated pottery vessels and ceramic shards",
+          "D. Ancient bronze coins and silver ornaments"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Archaeological Remains: Artifacts vs. Features vs. Eco-facts (HU Midterm Sources 1689, 1701, 1718, 1733): Artifacts are portable, movable objects fashioned or used by past humans that can be removed intact to a laboratory (pottery, coins, ornaments, projectile tools). Features are non-portable, immovable human-made structures that cannot be removed without destruction (postholes, storage pits, house foundations, walls, steles — making \"Postholes\" the classic odd-one-out on HU exams!). Eco-facts are unmodified natural organic remains (animal bones, fossil seeds, pollen).",
+        "exp_om": "Deebii Sirrii: A! Meeshaalee Arkiyooloojii: Artifacts, Features fi Eco-facts (HU Midterm): Boolla dhaaba utubaa (Postholes) fi hundee gamoo! Meeshaaleen aadaa (Artifacts) wantoota sochoofamanii gara laabraatooriitti geeffamuu danda'an (suphee, saantii, qarabaa) dha. Features wantoota harka namaatiin tolfamanii iddoo sanaa socho'uu hin dandeenye (hundee gamoo, boolla utubaa/postholes) dha. Eco-facts immoo haftee uumamaa hin jijjiiramne (lafee, sanyii) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአርኪኦሎጂ ቅሪቶች፡ አርቲፋክትስ፣ ፊቸርስ እና ኢኮፋክትስ (HU Midterm)፦ የዓምድ መትከያ ጉድጓዶች (Postholes) እና የሕንፃ መሠረቶች! አርቲፋክትስ (Artifacts) ሰዎች ሠርተው የተጠቀሙባቸው ተንቀሳቃሽ ዕቃዎች (ሳንቲሞች፣ የሸክላ ዕቃዎች፣ የድንጋይ መሣሪያዎች) ናቸው። ፊቸርስ (Features) ግን በቦታው የተገነቡና ወደ ላቦራቶሪ የማይወሰዱ ቋሚ መዋቅሮች (የቤት መሠረቶች፣ ሐውልቶች፣ የዓምድ መትከያ ጉድጓዶች/Postholes) ናቸው።"
+      },
+      {
+        "id": "anth_ch1_hu_q5_archaeology_exception_historical",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1719 Q8, 1725 Q15, 1732 Fill-in Q1)",
+        "q": "Archaeological field excavations systematically recover and analyze all of the following material remains of past human societies, EXCEPT:",
+        "options": [
+          "A. Portable artifacts (tools, weapons, and pottery)",
+          "B. Immovable features (hearths, walls, and postholes)",
+          "C. Organic eco-facts (animal bones, plant seeds, and pollen)",
+          "D. Human interpersonal social relations and emotional bonds"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Archaeological Investigation Scope & Exceptions (HU Midterm Sources 1719 Q8 & 1725 Q15): Archaeological excavation recovers physical material traces: artifacts, architectural features, and ecological remains (eco-facts). Non-material human relations, kinship emotions, and social dynamics cannot be directly excavated, but only inferred. Historical archaeology reconstructs the past of literate societies using written records alongside material culture.",
+        "exp_om": "Deebii Sirrii: D! Qorannoo Arkiyooloojii fi Wantoota Hin Qotamne (HU Midterm): Hariiroo hawaasummaa fi miira ilma namaa (Human interpersonal relations)! Arkiyooloojiin meeshaalee qabatamaa (artifacts, features, eco-facts) qofa qota malee hariiroo hawaasummaa fi jaalala/jibba kallattiin qotee hin baasu. Historical archaeology immoo seenaa hawaasa barreeffama qabuu qorata.",
+        "exp_am": "ትክክለኛ መልስ፡ D! የአርኪኦሎጂ ጥናት ወሰንና የማይካተቱ ጉዳዮች (HU Midterm)፦ የሰው ልጆች ማኅበራዊ ግንኙነትና ስሜት (Human interpersonal relations)! አርኪኦሎጂ የሚያተኩረው ቁሳዊ ቅሪቶች (አርቲፋክትስ፣ ፊቸርስ፣ ኢኮፋክትስ) ላይ ነው። ረቂቅ የሆነው ማኅበራዊ ግንኙነት በቀጥታ አይቆፈርም። ታሪካዊ አርኪኦሎጂ የጽሑፍ መዛግብት ያላቸውን ማኅበረሰቦች ከቁሳዊ ቅሪቶች ጋር በማጣመር ያጠናል።"
+      },
+      {
+        "id": "anth_ch1_hu_q6_linguistic_anth_branches",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1688 Q10 & 1733 Matching Q1-4)",
+        "q": "Which branch of linguistic anthropology investigates the historical relationships between languages, reconstructing ancestral tongues and classifying language families as they diverge over time?",
+        "options": [
+          "A. Descriptive / Structural Linguistics",
+          "B. Historical Linguistics",
+          "C. Ethnolinguistics (Cultural Linguistics)",
+          "D. Sociolinguistics"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The 4 Branches of Linguistic Anthropology (HU Midterm Sources 1688 & 1733): (1) Historical Linguistics compares and classifies languages over time, tracing linguistic divergence from proto-languages; (2) Descriptive/Structural Linguistics examines the mechanics of speech sounds (phonology) and grammatical rules; (3) Ethnolinguistics investigates how language shapes and reflects worldview and culture; (4) Sociolinguistics analyzes speech variation across social classes, genders, and dialects.",
+        "exp_om": "Deebii Sirrii: B! Dameewwan 4n Antirooppooloojii Afaanii (HU Midterm): Xiin-qooqa Seenaa (Historical Linguistics)! Dameen kun afaanonni yeroo dheeraa keessatti akkamitti akka walirraa baqatanii fi firummaa afaanotaa qorata. Descriptive linguistics caasaa sagalee fi seera afaanii qorata; Ethnolinguistics aadaa fi afaan walbira qaba; Sociolinguistics immoo garaagarummaa afaanii hawaasa keessaa qorata.",
+        "exp_am": "ትክክለኛ መልስ፡ B! 4ቱ የቋንቋ አንትሮፖሎጂ ቅርንጫፎች (HU Midterm)፦ ታሪካዊ የቋንቋ ጥናት (Historical Linguistics)! ይህ ዘርፍ ቋንቋዎች በዘመናት ውስጥ እንዴት እንደተለያዩና የዘር-ሐረጋቸውን ያጠናል። ገላጭ (Descriptive) የድምፅና ሰዋሰው ሥርዓትን ያጠናል፤ ኤትኖሊንግዊስቲክስ በቋንቋና በባህል አስተሳሰብ መካከል ያለውን ግንኙነት ያጠናል፤ ሶሺዮሊንግዊስቲክስ ደግሞ በማኅበራዊ መደቦችና አውዶች መካከል ያለውን ልዩነት ያጠናል።"
+      },
+      {
+        "id": "anth_ch1_hu_q7_ethnography_vs_ethnology",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1689 Q12, 1718 Q3, 1724 Q9, 1725 Q13, 1733 Matching Q5-6, 1734 Q5)",
+        "q": "Which of the following statements correctly differentiates Ethnography from Ethnology?",
+        "options": [
+          "A. Ethnography is an in-depth descriptive account of a single community based on extended firsthand fieldwork, whereas Ethnology is synthetic, cross-cultural, and comparative",
+          "B. Ethnography is purely statistical and macro-level, whereas Ethnology is restricted to linguistic sound translation",
+          "C. Ethnography studies living non-human primates, whereas Ethnology translates ancient Egyptian papyri",
+          "D. Ethnography is conducted entirely in laboratories, whereas Ethnology requires living in rural villages"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ethnography vs. Ethnology (HU Midterm Sources 1689, 1718, 1724, 1725, 1733, 1734): Ethnography is descriptive, particularistic, and based on prolonged firsthand immersive fieldwork in a single specific society or culture. Ethnology is comparative, theoretical, and synthetic, drawing upon ethnographic accounts compiled by multiple researchers to formulate general hypotheses and universal theories about human culture.",
+        "exp_om": "Deebii Sirrii: A! Garaagarummaa Eetnoogiraafii fi Eetnooloojii (HU Midterm): Eetnoogiraafiin (Ethnography) hawaasa murtaa'aa tokko keessa yeroo dheeraaf jiraachuun qorannoo ibsaa bal'aa gaggeessuu dha; Eetnooloojiin (Ethnology) garuu ragaalee qorattoota hedduu walitti qabee walbira qabuun (cross-cultural) tiyoorii waliigalaa baasa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢትኖግራፊ እና ኢትኖሎጂ ልዩነት (HU Midterm)፦ ኢትኖግራፊ (Ethnography) በአንድ የተወሰነ ማኅበረሰብ ውስጥ ለረጅም ጊዜ በመኖር የሚዘጋጅ ዝርዝር ገላጭ ጥናት ሲሆን፤ ኢትኖሎጂ (Ethnology) ደግሞ የብዙ ማኅበረሰቦችን መረጃዎች በማነጻጸርና በማዋሃድ (cross-cultural) አጠቃላይ ንድፈ-ሐሳቦችን የሚያመነጭ ነው።"
+      },
+      {
+        "id": "anth_ch1_hu_q8_broad_scope_holism",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm Exam (Sources 1724 Q8 & 1733 T/F Q1, Q5)",
+        "q": "The principle that \"no dimension of human life—from genetic inheritance to artistic expressions—is outside anthropology's attention, and all parts of a society are interrelated\" best demonstrates:",
+        "options": [
+          "A. Ethnocentrism and Cultural Reductionism",
+          "B. Broad Scope and Holism",
+          "C. Biological Determinism and Racial Typology",
+          "D. Armchair Speculation and Historical Positivism"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Unique Features of Anthropology: Broad Scope & Holism (HU Midterm Sources 1724 & 1733): Anthropology is distinguished by its Broad Scope (encompassing all human experiences across all geographic regions and prehistoric/historical eras; stating its scope is narrow or limited by space and time is FALSE!) and Holism (viewing human beings across all dimensions and treating institutions—family, religion, economy, politics—as an integrated, interconnected whole).",
+        "exp_om": "Deebii Sirrii: B! Bal'ina Qorannoo fi Waliigalummaa (Broad Scope & Holism) (HU Midterm): Antirooppooloojiin jireenya namaa hunda—jiiniitii hanga aadaa fi aartiitti—waan qoratuuf Bal'ina (Broad Scope) qaba. Holism jechuun immoo qooda jireenya namaa hunda (diinagdee, amantii, siyaasa) akka qaama tokkootti walitti qabee ilaaluu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሰፊ ሽፋን እና ሁለንተናዊነት (Broad Scope & Holism) (HU Midterm)፦ አንትሮፖሎጂ የሰውን ልጅ ከተፈጥሮ ዘረ-መል እስከ ጥበብና ሃይማኖት ድረስ በሁሉም ዘመናትና ቦታዎች አጠቃሎ ማጥናቱ ሰፊ ሽፋኑን (Broad Scope) ያሳያል። ሁለንተናዊነት (Holism) ማለት ደግሞ የሰውን ልጅ ኢኮኖሚ፣ ፖለቲካና እምነት እንደ አንድ የተሳሰረ አካል አድርጎ መመርመር ነው።"
+      },
+      {
+        "id": "anth_ch1_hu_q9_emic_vs_etic",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1688 Q7, 1690 Matching Q2, 1734 Q3)",
+        "q": "When an anthropologist in the field investigates cultural practices and rituals from the native insider's perspective—discovering how local people themselves perceive, explain, and categorize the world—the researcher is utilizing the:",
+        "options": [
+          "A. Etic perspective",
+          "B. Emic perspective",
+          "C. Ethnocentric perspective",
+          "D. Structuralist perspective"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Emic vs. Etic Perspectives (HU Midterm Sources 1688, 1690, 1734): The Emic perspective is the insider's native viewpoint, capturing how local actors themselves perceive, describe, categorize, and assign subjective meaning to their cultural traditions. In contrast, the Etic perspective is the outsider's analytical viewpoint, employing cross-cultural categories, objective scientific language, and external theoretical frameworks.",
+        "exp_om": "Deebii Sirrii: B! Ilaalcha Emic fi Etic (HU Midterm): Ilaalchi Emic ilaalcha keessaa (insider's view) kan namoonni aadaa sanaa ofii isaaniitiif akkamitti akka aadaa isaanii hiikan qoratu dha. Ilaalchi Etic immoo ilaalcha qorataa alaa (outsider/scientific view) kan tiyoorii fi ulaagaa saayintawaatiin ibsu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኤሚክ እና ኤቲክ እይታዎች (HU Midterm)፦ ኤሚክ (Emic) የባለቤቱ/የማኅበረሰቡ የውስጥ አመለካከት ሲሆን (አካባቢው ሰዎች ራሳቸው ለባህላቸው የሚሰጡት ትርጉምና ምልከታ)፤ ኤቲክ (Etic) ደግሞ የውጭ ተመራማሪው ሳይንሳዊ፣ ንጽጽራዊና ተጨባጭ ምልከታ ነው።"
+      },
+      {
+        "id": "anth_ch1_hu_q10_qualitative_micro_focus",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1687 T/F Q2, 1718 Q4, 1724 Q3, 1737 Q9)",
+        "q": "Which of the following research characteristics is NOT a methodological hallmark of social anthropology?",
+        "options": [
+          "A. Extended firsthand fieldwork and participant observation",
+          "B. Micro-level focus on local communities and everyday lived experiences",
+          "C. Qualitative inquiry utilizing key informants and focus group discussions",
+          "D. Heavy reliance on macro-level national quantitative surveys, statistical polling, and detached laboratory experimentation"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Qualitative Research & Micro-Focus Traps (HU Midterm Sources 1687, 1718, 1724, 1737): Social anthropology is uniquely defined by qualitative fieldwork (participant observation, key informant interviews, genealogical mapping, and FGDs) with an intensive micro-level focus on localized community life. Detached macro-level quantitative surveys and laboratory experiments are hallmarks of economics and quantitative sociology, NOT social anthropology!",
+        "exp_om": "Deebii Sirrii: D! Amala Qorannoo Antirooppooloojii Kan Hin Taane (HU Midterm): Qorannoo lakkoofsa gurguddaa (macro-level quantitative survey) fi laabraatoorii! Antirooppooloojiin qorannoo qulqullinaa (qualitative fieldwork: keessa jiraatanii hordofuu, af-gaaffii gadi fageenyaa) fi hawaasa xixiqqoo (micro-focus) irratti xiyyeeffata malee lakkoofsa bal'aa miti.",
+        "exp_am": "ትክክለኛ መልስ፡ D! የአንትሮፖሎጂ ጥናት መገለጫ ያልሆነው (HU Midterm)፦ በማክሮ ደረጃ የቁጥር ጥናት (quantitative survey) እና በላቦራቶሪ ሙከራዎች ላይ መደገፍ! የአንትሮፖሎጂ ዋነኛ መገለጫ በጥራት ላይ የተመሠረተ የመስክ ጥናት (ተሳታፊ ምልከታ፣ የጥልቅ ቃለ-መጠይቅ) እና አነስተኛ ማኅበረሰቦችን በጥልቀት ማጥናት (micro-focus) እንጂ የቁጥር ስታቲስቲክስ አይደለም።"
+      },
+      {
+        "id": "anth_ch1_hu_q11_four_misconceptions",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm Exam (Sources 1687 T/F Q5, 1694 Q6, 1728 T/F Q5, 1735 Part IV Q1)",
+        "q": "Which of the following represents a widespread misconception regarding the nature and academic scope of modern social anthropology?",
+        "options": [
+          "A. Anthropology only studies \"primitive\" non-Western societies and seeks to preserve obsolete customs in living museums",
+          "B. Anthropology investigates both the biological evolution and cultural dimensions of humanity",
+          "C. Contemporary anthropologists conduct research in modern corporations, hospitals, and urban settings",
+          "D. Anthropology utilizes cultural relativism as a methodological principle to mitigate ethnocentric bias"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 4 Major Misconceptions About Anthropology (HU Midterm Sources 1687, 1694, 1728, 1735): Popular misconceptions falsely claim that anthropology: (1) only studies \"primitive\" or non-literate societies, (2) only investigates remote rural areas, (3) is obsessed purely with fossil bones, or (4) seeks to preserve obsolete customs in living human museums. Today, anthropologists conduct research across urban hospitals, transnational migration networks, and modern tech organizations.",
+        "exp_om": "Deebii Sirrii: A! Dogoggoroota Gurguddoo 4n Antirooppooloojii Ilaalchisee (HU Midterm): Antirooppooloojiin hawaasa boodatti hafaa qofa qorata jedhanii yaaduun dogoggora! Dogoggoroonni 4n: (1) Hawaasa qarooma hin qabne qofa qorata; (2) Baadiyyaa fagoo qofa qorata; (3) Lafee durii qofa qota; (4) Aadaa boodatti hafaa akka muuziyeemiitti tursiisuuf yaala kan jedhani dha. Antirooppooloojiin ammayyaa magaalaafi dhaabbilee ammayyaas ni qorata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ስለ አንትሮፖሎጂ ያሉ 4ቱ የተሳሳቱ አመለካከቶች (HU Midterm)፦ አንትሮፖሎጂ ኋላ-ቀር ማኅበረሰቦችን ብቻ ያጠናል እንዲሁም ኋላ-ቀር ልማዶችን በሙዚየም ጠብቆ ማቆየት ይፈልጋል የሚለው የተሳሳተ አመለካከት ነው! 4ቱ ዋነኛ የተሳሳቱ አመለካከቶች፡ (1) ጥንታዊ/ያልሰለጠኑ ማኅበረሰቦችን ብቻ ያጠናል፣ (2) ገጠርን ብቻ ያጠናል፣ (3) አሮጌ አጥንት መቆፈር ብቻ ነው፣ (4) ጎጂ ልማዶችን ለማቆየት ይጥራል የሚሉት ናቸው።"
+      },
+      {
+        "id": "anth_ch1_hu_q12_classical_anthropologists_exception",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1734 Q4)",
+        "q": "All of the following scholars are recognized foundational pioneers in the development of classical social and cultural anthropology, EXCEPT:",
+        "options": [
+          "A. Edward B. Tylor",
+          "B. Bronislaw Malinowski",
+          "C. Charles Darwin",
+          "D. E.E. Evans-Pritchard"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Classical Anthropologists Exception (HU Midterm Source 1734 Q4): Charles Darwin (1809–1882) was an English naturalist and evolutionary biologist who formulated the theory of biological evolution by natural selection; he was NOT a classical social anthropologist. Edward B. Tylor (founding father of cultural anthropology), Bronislaw Malinowski (functionalism and immersion in the Trobriand Islands), and E.E. Evans-Pritchard (African political and kinship systems) are classical pioneers of anthropology.",
+        "exp_om": "Deebii Sirrii: C! Hayyoota Antirooppooloojii Klassiikaa (HU Midterm Source 1734 Q4): Chaarlis Daarwiin hayyuu uumamaa fi baayoloojii ture malee antirooppooloojistii aadaa miti. Edward B. Tylor (abbaa antirooppooloojii aadaa), Bronislaw Malinowski (tiyoorii faankishiinaalizimii), fi E.E. Evans-Pritchard (hawaasa Nuer qorate) garuu hayyoota gurguddoo antirooppooloojii ti.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአንትሮፖሎጂ ፈር-ቀዳጅ ምሁራን (HU Midterm Source 1734 Q4)፦ ቻርለስ ዳርዊን የተፈጥሮና የባዮሎጂ ሳይንቲስት እንጂ የማኅበራዊ አንትሮፖሎጂ ባለሙያ አልነበረም። ኢ.ቢ. ታይለር (የባህል አንትሮፖሎጂ አባት)፣ ብሮኒስላው ማሊኖውስኪ (የተግባራዊነት ንድፈ-ሐሳብ) እና ኢቫንስ ፕሪትቻርድ የአንትሮፖሎጂ ጥናት መሥራቾች ናቸው።"
+      }
+    ],
+    "2": [
+      {
+        "id": "anth_ch2_hu_q1_culture_definition_tylor",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1689 Q14, 1723 Q1, 1734 Q7)",
+        "q": "According to Sir Edward Burnett Tylor's foundational 1871 definition and anthropological principles, which of the following statements is FALSE regarding the nature of culture?",
+        "options": [
+          "A. Culture is acquired by humans as members of society through social enculturation",
+          "B. Culture is transmitted genetically through biological DNA and remains completely static over time",
+          "C. Culture is symbolic, integrated, and all-encompassing",
+          "D. Culture includes knowledge, belief, art, morals, law, custom, and habits"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Tylor's Definition & Characteristics of Culture (HU Midterm Sources 1689, 1723, 1734): Tylor defined culture as \"that complex whole which includes knowledge, belief, art, morals, law, custom, and any other capabilities and habits acquired by man as a member of society\". Culture is learned (via enculturation, NEVER transmitted genetically), shared, symbolic, integrated, adaptive/maladaptive, and dynamic (ever-changing, NEVER static or a haphazard collection of customs!).",
+        "exp_om": "Deebii Sirrii: B! Hiika fi Amala Aadaa (HU Midterm Sources 1689, 1723, 1734): Aadaan dhaala dhiigaa/jiiniitiin dhalootatti darba jedhu soba! E.B. Tylor aadaa yeroo ibsu \"guutummaa walxaxaa beekumsa, amantii, aartii, naamusa, seera, duudhaa fi dandeettii namaan baratamuu\" jedhe. Aadaan barama malee jiiniitiin hin darbu; yeroo hunda ni jijjiirama malee dhaabbataa miti.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የታይለር የባህል ትርጓሜና መገለጫዎች (HU Midterm Sources 1689, 1723, 1734)፦ ባህል በዘረ-መል (DNA) ይወረሳል እንዲሁም አይለወጥም የሚለው ሐሰት ነው! ታይለር ባህልን ሲተረጉም \"ዕውቀትን፣ እምነትን፣ ሥነ-ጥበብን፣ ሥነ-ምግባርን፣ ሕግን፣ ልማድን እና የሰው ልጅ የማኅበረሰብ አባል በመሆን የሚቀስመውን ልምድ ያካተተ ውስብስብ ድምር ነው\" ብሏል። ባህል በማኅበረሰብ ውስጥ የሚማሩት እንጂ በደምና በዘር የሚወረስ አይደለም።"
+      },
+      {
+        "id": "anth_ch2_hu_q2_adaptive_maladaptive",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1719 Q6)",
+        "q": "The development and widespread use of motor vehicles allows humans to travel swiftly across long distances (facilitating trade and mobility), yet vehicular chemical emissions cause severe urban air pollution, ozone depletion, and global climate change. This paradox demonstrates that culture is:",
+        "options": [
+          "A. Purely biological and genetically determined",
+          "B. Static and impervious to environmental feedback",
+          "C. Both Adaptive and Maladaptive",
+          "D. Confined strictly to non-material values"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Adaptive & Maladaptive Feature of Culture (HU Midterm Source 1719 Q6 verbatim): Cultural traits allow human populations to adapt to their environments and prosper (adaptive), but those very same technologies or behaviors may generate severe unintended environmental degradation and long-term societal hazards (maladaptive).",
+        "exp_om": "Deebii Sirrii: C! Aadaan Madaqsaa (Adaptive) fi Kan Miidhaa Geessisu (Maladaptive) dha (HU Midterm Source 1719 Q6): Konkolaataan fageenya dortereessa (adaptive), garuu aaraan qilleensa mancaasee hoo'a addunyaa dabala (maladaptive). Kun aadaan akkaataa jireenyaa madaqsuufi yeroo tokko tokko immoo kan balaa uumu ta'uu mul'isa.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ባህል አላማጅ (Adaptive) እና ጉዳት አምጪ (Maladaptive) ባህሪ አለው (HU Midterm Source 1719 Q6)፦ የመኪና መፈጠር ጉዞን በማቅለል ኑሮን ያሻሽላል (adaptive)፤ ነገር ግን ጭሱ ከባቢ አየርን በመበከል ለዓለም ሙቀት መጨመር ምክንያት ይሆናል (maladaptive)። ይህም ባህል ሁለቱንም ገጽታዎች በአንድ ጊዜ እንደሚይዝ ያረጋግጣል።"
+      },
+      {
+        "id": "anth_ch2_hu_q3_material_nonmaterial_mores",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Sources 1690 Matching Q1, 1719 Q7, 1721 Matching Q1, 1722 Fill-in Q1-3, 1725 Q10, 1731 Matching Q1)",
+        "q": "Societal norms that are considered vital to the core moral survival and basic welfare of a community, and whose violation carries severe formal legal or sacred religious punishments, are termed:",
+        "options": [
+          "A. Folkways",
+          "B. Mores",
+          "C. Material artifacts",
+          "D. Fashion trends"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Material vs. Non-Material Culture: Values, Beliefs, Folkways & Mores (HU Midterm Sources 1690, 1719, 1721, 1722, 1725, 1731): Material culture consists of physical man-made tools and infrastructure. Non-material culture comprises: Values (broad standards of good/bad), Beliefs (assertions held true), Folkways (customary etiquette where violation yields mild disapproval), and Mores (vital moral rules carrying severe social ostracism, incarceration, or religious damnation).",
+        "exp_om": "Deebii Sirrii: B! Duudhaalee Cimaa (Mores) (HU Midterm): Aadaan qabatamaa hin taane bakka afuritti qoodama: Values (safuu fi gatii gaarummaa), Beliefs (amantee dhugaa), Folkways (aadaa guyyaa guyyaa kan cabuun isaa adabbii cimaa hin hordofsiisne), fi Mores (seera bu'uura amalaa kan yoo cabe adabbii cimaa ykn hawaasa keessaa baafamuu hordofsiisu) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሞሬስ (Mores) (HU Midterm)፦ ረቂቅ ባህል በአራት ይከፈላል፡ Values (እሴቶች - የጥሩና መጥፎ መለኪያዎች)፣ Beliefs (እምነቶች)፣ Folkways (ቀለል ያሉ የዕለት ተዕለት ልማዶች)፣ እና Mores (መሠረታዊ የሞራል ሕጎች ሲሆኑ መጣሳቸው ከባድ ቅጣት ወይም ከማኅበረሰብ መገለልን ያስከትላል)።"
+      },
+      {
+        "id": "anth_ch2_hu_q4_universals_generalities_particularities",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1688 Q9, 1719 Q10, 1724 Q5-7, 1726 Matching Q4, 1739 Q10)",
+        "q": "Which of the following cultural phenomena is classified by anthropologists as a \"Cultural Universal\" found in every known human society throughout history?",
+        "options": [
+          "A. The Incest Taboo and the social institution of family",
+          "B. Intensive ox-drawn plough cereal agriculture",
+          "C. Fraternal polyandry marriage systems",
+          "D. Formal written constitutions and municipal court systems"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Universality, Generality & Particularity (HU Midterm Sources 1688, 1719, 1724, 1726, 1739): Universals exist across all cultures (the concept of family, marriage rules, incest taboo, exogamous rules, language, ethnocentrism). Generalities occur in many societies but not all (nuclear family structure, farming, formal education, monotheism). Particularities are unique to specific localized societies (polyandry, localized cuisines like Gurage kitfo).",
+        "exp_om": "Deebii Sirrii: A! Lagannaa Firummaa Dhihoo (Incest Taboo) fi Dhaabbata Maatii (HU Midterm): Wantoota aadaa hunda keessatti argaman (Universals) keessaa maatii fi lagannaa fira dhihoo fuudhuu (incest taboo) ti. Generality jechuun kanneen hawaasa hedduu keessatti argaman (qonna qotiyyoo, barnoota ammayyaa); Particularity immoo kan aadaa tokko qofatti murtaa'e dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቅርብ ሥጋ ዘመድ ጋብቻ ክልከላ (Incest Taboo) እና የቤተሰብ ሥርዓት (HU Midterm)፦ ዓለም አቀፋዊ የባህል ሁለንተናዊነት (Cultural Universals) በሁሉም የሰው ልጆች ማኅበረሰብ ውስጥ የሚገኙ ናቸው (እንደ ቤተሰብ፣ ጋብቻ፣ የቅርብ ዘመድ ጋብቻ ክልከላ/Incest taboo)። ጀነራሊቲ በብዙዎች ዘንድ የሚታዩ (እንደ በሬ እርሻ) ሲሆኑ፤ ፓርቲኩላሪቲ ደግሞ ለአንድ የተወሰነ ባህል ብቻ የተለዩ ናቸው።"
+      },
+      {
+        "id": "anth_ch2_hu_q5_ethnocentrism_relativism",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm Exam (Sources 1717 T/F Q4, 1719 Q11, 1723 T/F Q4-5, 1725 Q14, 1728 Q2, 1730 Q9)",
+        "q": "When an individual evaluates the customs, marriage rituals, and food preferences of another community strictly through the standards of their own culture, concluding that the other group is backward and uncivilized, they are exhibiting:",
+        "options": [
+          "A. Cultural Relativism",
+          "B. Ethnocentrism",
+          "C. Acculturation",
+          "D. Participant Observation"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Ethnocentrism vs. Cultural Relativism (HU Midterm Sources 1717, 1719, 1723, 1725, 1728, 1730): Ethnocentrism judges other cultures by the standards of one's own, viewing one's own traditions as superior and standard. Cultural relativism asserts that behaviors and customs must be analyzed within their own unique context. While methodological relativism is critical for objective science, extreme moral relativism is challenged by Universal Human Rights.",
+        "exp_om": "Deebii Sirrii: B! Eetnoosentiiriizimii (Ethnocentrism) (HU Midterm): Eetnoosentiiriizimiin aadaa ofii akka isa hunda caaluutti ilaaluun, aadaa nama biraa akka boodatti hafaatti madaaluu dha. Cultural Relativism immoo aadaa tokko haala qabatamaa isaa keessatti hubachuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ኢትኖሴንትሪዝም (Ethnocentrism) (HU Midterm)፦ የራስን ባህል የበላይ አድርጎ በመቁጠር የሌሎችን ባህል፣ እምነት ወይም አመጋገብ እንደ ኋላ-ቀርና አሳፋሪ አድርጎ መፈረጅ ኢትኖሴንትሪዝም ይባላል። ባህላዊ አንፃራዊነት (Cultural Relativism) ደግሞ ማንኛውንም ባህል በራሱ ማኅበራዊ አውድ መረዳት እንደሆነ ያስተምራል።"
+      },
+      {
+        "id": "anth_ch2_hu_q6_enculturation_diffusion_acculturation",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1687 T/F Q1, 1718 Q5, 1720 Q14, 1722 Fill-in Q5, 1728 T/F Q3, 1731 Q15, 1734 Q2)",
+        "q": "Which of the following is an internal process of acquiring one's own culture from birth, rather than a cross-cultural mechanism of borrowing and exchange between two different societies?",
+        "options": [
+          "A. Direct Diffusion",
+          "B. Acculturation",
+          "C. Enculturation",
+          "D. Forced Diffusion"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Enculturation vs. Diffusion vs. Acculturation (HU Midterm Sources 1687, 1718, 1720, 1722, 1728, 1731, 1734): Enculturation is the developmental process whereby an individual learns their own native culture after birth; it is an internal transmission process, NOT a mechanism of inter-cultural change! Mechanisms of cultural change between societies are Diffusion (borrowing of cultural traits: direct, forced, indirect) and Acculturation (profound exchange of cultural features resulting from continuous firsthand contact).",
+        "exp_om": "Deebii Sirrii: C! Enkaltireeshinii (Enculturation) (HU Midterm): Enkaltireeshiniin daa'imummaa irraa kaasee aadaa ofii barachuufi dhalootaa dhalootatti dabarsuu dha malee jijjiirama aadaalee gidduutti uumamu miti. Jijjiiramni aadaa Diiffiyuushinii (Diffusion - aadaa walirraa ergifachuu) fi Akaltireeshinii (Acculturation - walitti dhufeenya yeroo dheeraatiin aadaa jijjiirrachuu) irraa dhufa.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ኢንካልቸሬሽን (Enculturation) (HU Midterm)፦ ኢንካልቸሬሽን አንድ ሰው ከተወለደ ጀምሮ የራሱን ማኅበረሰብ ባህል የሚማርበት ውስጣዊ ሂደት እንጂ በባህሎች መካከል የሚፈጠር የለውጥ ዘዴ አይደለም። በባህሎች መካከል ለውጥ የሚያመጡት ዲፊዩዥን (Diffusion - የባህል ልውውጥ) እና አካልቸሬሽን (Acculturation - በቀጣይነት በሚደረግ የገጽ ለገጽ ግንኙነት ባህልን መጋራት) ናቸው።"
+      },
+      {
+        "id": "anth_ch2_hu_q7_incest_taboo_exogamy",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1689 Q15, 1725 Q12, 1726 Matching Q3, 1738 Q6, 1739 Q9)",
+        "q": "The cultural marital rule that strictly mandates an individual to marry exclusively OUTSIDE their own defined kinship group, clan, or lineage—thereby extending social alliances outward—is called:",
+        "options": [
+          "A. Endogamy",
+          "B. Exogamy",
+          "C. Levirate",
+          "D. Polyandry"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Incest Taboo, Exogamy vs. Endogamy (HU Midterm Sources 1689, 1725, 1726, 1738, 1739): Exogamy requires individuals to marry outside their kin group or clan, establishing vital alliances and economic ties across groups. Endogamy requires marrying within one's group or caste. The Incest Taboo universally prohibits mating within immediate nuclear family lines.",
+        "exp_om": "Deebii Sirrii: B! Egzogaamii (Exogamy) (HU Midterm): Egzogaamiin seera gaa'elaa kan fira ofii ykn gosa ofiitii ala fuudhuu dirqisiisu dha; kunis hariiroo fi tumsa gosa biraa waliin jiru cimsuf gargaara. Endoogaamiin (Endogamy) immoo gosa ykn garee ofii keessaa qofa fuudhuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ኤክሶጋሚ (Exogamy) (HU Midterm)፦ ኤክሶጋሚ ከአንድ የዘር ወይም የጎሳ ሐረግ ውጭ ብቻ እንዲያገቡ የሚያዝ የጋብቻ ሕግ ሲሆን፤ ይህም ከሌሎች ጎሳዎች ጋር ማኅበራዊና ፖለቲካዊ ትብብርን ለመፍጠር ያገለግላል። ኤንዶጋሚ (Endogamy) ደግሞ ከራስ ጎሳ ወይም ማኅበረሰብ ውስጥ ብቻ ማግባትን ያዛል።"
+      },
+      {
+        "id": "anth_ch2_hu_q8_cross_vs_parallel_cousins",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Sources 1711 Q7 & 1738 Q5)",
+        "q": "In anthropological kinship analysis, the children of your mother's brothers and the children of your father's sisters are classified as:",
+        "options": [
+          "A. Parallel Cousins",
+          "B. Cross Cousins",
+          "C. Affinal In-laws",
+          "D. Uterine Siblings"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Cross Cousins vs. Parallel Cousins (HU Midterm Sources 1711 & 1738): Cross cousins are the children of siblings of the opposite sex (Mother's Brother's children and Father's Sister's children). They represent the most common preferential cousin marriage partner worldwide. Parallel cousins are the children of siblings of the same sex (Mother's Sister's children and Father's Brother's children).",
+        "exp_om": "Deebii Sirrii: B! Ilmaan obbolaa saala faallaa (Cross Cousins) (HU Midterm): Cross cousins jechuun ijoollee eessumaa (obboleessa haadhaa) fi ijoollee adaadaa (obboleettii abbaa) ti. Parallel cousins immoo ijoollee obbolaa saala walfakkaataa (ijoollee haboo/obboleettii haadhaa fi ijoollee wasiilaa/obboleessa abbaa) ti.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ክሮስ ካዝንስ (Cross Cousins) (HU Midterm)፦ ክሮስ ካዝንስ የሚባሉት የተቃራኒ ጾታ ወንድምና እህት ልጆች ናቸው (የእናት ወንድም ልጆች እና የአባት እህት ልጆች)። ፓራላል ካዝንስ (Parallel Cousins) ደግሞ የአንድ ዓይነት ጾታ ወንድምና እህት ልጆች ናቸው (የእናት እህት ልጆች እና የአባት ወንድም ልጆች)።"
+      },
+      {
+        "id": "anth_ch2_hu_q9_levirate_sororate_polygamy",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1687 Q3, 1688 Q6, 1721 Matching Q2 & Q4, 1723 Q2, 1724 Q4, 1727 Fill-in Q2, 1739 Q12)",
+        "q": "Customary marital tradition whereby a widow is expected to marry the brother of her deceased husband to maintain clan alliances and care for the children is known as:",
+        "options": [
+          "A. Sororate",
+          "B. Levirate",
+          "C. Dowry",
+          "D. Polyandry"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Levirate vs. Sororate & Polygamy Types (HU Midterm Sources 1687, 1688, 1721, 1723, 1724, 1727, 1739): Levirate is the custom where a widow marries her deceased husband's brother. Sororate is where a widower marries his deceased wife's sister. Polygyny is 1 man with multiple wives (Sororal polygyny = co-wives are sisters); Polyandry is 1 woman with multiple husbands.",
+        "exp_om": "Deebii Sirrii: B! Dhaala Niitii Obboleessaa (Levirate) (HU Midterm): Levirate aadaa haati warraa erga abbaan warraa du'ee booda obboleessa abbaa warraa du'ee sana heerumtu dha. Sororate immoo abbaan manaa niitiin jalaa duute obboleettii ishee fuudhuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሌቪሬት (Levirate) (HU Midterm)፦ ሌቪሬት ባል የሞተባት ሴት የሟች ባሏን ወንድም እንድታገባ የሚደረግ ባሕላዊ ሥርዓት ነው። ሶሮሬት (Sororate) ደግሞ ሚስቱ የሞተችበት ባል የሟች ሚስቱን እህት እንዲያገባ የሚደረግ ሥርዓት ነው። ፖሊጂኒ የአንድ ወንድና የብዙ ሴቶች ጋብቻ ሲሆን፣ ፖሊአንድሪ ደግሞ የአንዲት ሴትና የብዙ ወንዶች ጋብቻ ነው።"
+      },
+      {
+        "id": "anth_ch2_hu_q10_bride_price_service_dowry",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1687 Q1, 1728 Q3, 1731 Matching Q5, 1735 Q10)",
+        "q": "In many African pastoralist and agrarian societies, the institutionalized transfer of livestock, money, or goods from the groom's family to the bride's lineage to legitimize the marriage and child rights is termed:",
+        "options": [
+          "A. Bride Price (Bridewealth)",
+          "B. Dowry",
+          "C. Bride Service",
+          "D. Inheritance Tax"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Economic Transactions of Marriage: Bride Price vs. Bride Service vs. Dowry (HU Midterm Sources 1687, 1728, 1731, 1735): Bride price (bridewealth) transfers wealth from the groom's family to the bride's family, stabilizing marriage by reducing divorce and establishing legal custody over children. Bride service requires the groom to provide labor for the bride's parents. Dowry is a transfer of wealth from the bride's family to the groom's household.",
+        "exp_om": "Deebii Sirrii: A! Gabbara/Geego (Bride Price) (HU Midterm): Gabbarri (Bridewealth) horii ykn qabeenya warri gurbaa warra intalaatiif kennan yoo ta'u, seera qabeessummaa gaa'elaa fi mirga ijoollee dhalatanii mirkaneessa. Bride service immoo gurguraan warra intalaatiif tajaajila humnaa kennuu dha. Dowry immoo qabeenya warri intalaa warra gurbaatiif kennani dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ጥሎሽ/የሙሽሪት ዋጋ (Bride Price/Bridewealth) (HU Midterm)፦ ብራይድ ፕራይስ በሙሽራው ቤተሰቦች በኩል ለሙሽሪት ቤተሰቦች የሚሰጥ ከብት ወይም ገንዘብ ሲሆን የጋብቻውን ሕጋዊነትና የልጆችን የዘር-ሐረግ ባለቤትነት ያረጋግጣል። ብራይድ ሰርቪስ ሙሽራው በጉልበቱ ለሙሽሪት ቤተሰቦች የሚያገለግለው ሲሆን፤ ዳውሪ (Dowry) ደግሞ ከሙሽሪት ቤተሰብ ለሙሽራው የሚሰጥ ሀብት ነው።"
+      },
+      {
+        "id": "anth_ch2_hu_q11_postmarital_residence_rules",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1688 Q5, 1690 Short Answer Q1, 1719 Q9, 1720 Q15, 1730 Q10-12, 1735 Q9)",
+        "q": "When a newly married couple establishes an independent household geographically separate from the relatives of both the husband and wife (typical of Nuclear Families), this residential pattern is known as:",
+        "options": [
+          "A. Patrilocal residence",
+          "B. Matrilocal residence",
+          "C. Avunculocal residence",
+          "D. Neolocal residence"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! The 5 Post-Marital Residence Rules (HU Midterm Sources 1688, 1690, 1719, 1720, 1730, 1735): (1) Patrilocal (virilocal) = lives with husband's father's kin (~70% globally); (2) Matrilocal (uxorilocal) = lives with wife's kin; (3) Avunculocal = lives with husband's mother's brother; (4) Ambilocal/Bilocal = choice of either side; (5) Neolocal = independent home, typical of nuclear families in industrialized cities.",
+        "exp_om": "Deebii Sirrii: D! Niyoolokaal (Neolocal residence) (HU Midterm): Seeronni jireenya gaa'elaa boodaa shanan: Patrilocal (warra abbaa gurbaa bira jiraachuu), Matrilocal (warra haadha intalaa bira jiraachuu), Avunculocal (eessuma gurbaa bira), Ambilocal (filannoo isaanii), fi Neolocal (lamaan isaaniirraayyuu adda bahanii mana haaraa kireeffatanii jiraachuu) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ D! ኒዮሎካል (Neolocal residence) (HU Midterm)፦ 5ቱ የድህረ-ጋብቻ መኖሪያ ደንቦች፡ (1) ፓትሪሎካል (ከባል አባት ቤተሰቦች ጋር መኖር)፣ (2) ማትሪሎካል (ከሚስት ወላጆች ጋር መኖር)፣ (3) አቫንኩሎካል (ከባል እናት ወንድም/አጎት ጋር መኖር)፣ (4) አምቢሎካል (በአንደኛው ወገን መምረጥ)፣ እና (5) ኒዮሎካል (ከሁለቱም ወገን ተለይቶ አዲስ ራሱን የቻለ ቤት መሥርቶ መኖር) ናቸው።"
+      },
+      {
+        "id": "anth_ch2_hu_q12_kinship_rules_of_descent",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm Exam (Sources 1687 Q4, 1721 Matching Q3 & Q5, 1728 T/F Q4, 1731 Matching Q2-4)",
+        "q": "A unilineal descent system in which clan affiliation, social identity, and property rights are traced exclusively through the male ancestral line is called:",
+        "options": [
+          "A. Matrilineal descent",
+          "B. Patrilineal descent",
+          "C. Bilateral descent",
+          "D. Cognatic descent"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Kinship & Rules of Descent (HU Midterm Sources 1687, 1721, 1728, 1731): Kinship encompasses blood (consanguineous) and marital (affinal) ties. Patrilineal (agnatic) descent traces links strictly through males from a common male ancestor. Matrilineal (uterine) descent traces links strictly through females. Cognatic descent allows tracing links through either men or women without a fixed gender rule.",
+        "exp_om": "Deebii Sirrii: B! Hidda Abbaa (Patrilineal descent) (HU Midterm): Hidda dhalataa abbaa qofaan lakkaa'uun (Patrilineal) qabeenyaa fi gosa abbaarraa gara ijoolleetti dabarsa. Hidda haadhaa (Matrilineal) immoo karaa haadhaatiin lakkaa'ama. Cognatic immoo gama lachuu walqixa hordofa.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአባት የዘር-ሐረግ (Patrilineal descent) (HU Midterm)፦ ፓትሪሊኒያል ማለት የዘር-ሐረግና የውርስ መብት በአባት መስመር ብቻ የሚተላለፍበት ሥርዓት ነው። ማትሪሊኒያል (Matrilineal) በእናት መስመር ብቻ የሚቆጠር ሲሆን፤ ኮግናቲክ (Cognatic) ደግሞ በሁለቱም ወገን ያለ ጾታ ገደብ የዘር-ሐረግን መቁጠር ነው።"
+      }
+    ],
+    "3": [
+      {
+        "id": "anth_ch3_hu_q1_key_concepts_origins_diversity",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Test (Source 1744 Q5)",
+        "q": "Which two core anthropological concepts and approaches systematically account for humanity's distant evolutionary emergence, adaptive radiation, and extensive diversity across the globe?",
+        "options": [
+          "A. Ethnocentrism and Social Stratification",
+          "B. Evolution and the Comparative Approach (Cultural Relativism)",
+          "C. Biological Determinism and Racial Typology",
+          "D. Primordialism and Direct Diffusion"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Key Concepts Addressing Human Origin & Diversity (HU Exam Source 1744 Q5 verbatim): Evolution and the Comparative approach (grounded in cultural relativism) are the two key anthropological pillars addressing humanity's distant origins, physical adaptation, and immense contemporary cultural and biological diversity.",
+        "exp_om": "Deebii Sirrii: B! Tiyooriifi Mala Bu'uuraa (HU Exam Source 1744 Q5): Tirannaafi Mala Walbira Qabuu (Evolution and the Comparative Approach)! Qorannoo antirooppooloojii keessatti uumamaa fi garaagarummaa ilma namaa hubachuuf Evolution (jijjiirama tirannaa) fi Comparative approach (mala walbira qabuu fi aadaa of danda'aa) meeshaalee bu'uuraati.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የዝግመተ-ለውጥ እና የንጽጽር አካሄድ (HU Exam Source 1744 Q5)፦ ዝግመተ-ለውጥ (Evolution) እና የንጽጽር አካሄድ (Comparative Approach)! በአንትሮፖሎጂ ጥናት የሰውን ልጅ አመጣጥና ልዩነት ለመረዳት ዝግመተ-ለውጥ (Evolution) የሰው ልጅ እንዴት እንደተሻሻለ ሲያብራራ፣ የንጽጽር አካሄድ ደግሞ ሁሉንም የሰው ዘር በእኩልነትና በአካባቢያዊ አውዳቸው ለማየት ያስችላል።"
+      },
+      {
+        "id": "anth_ch3_hu_q2_biocultural_animal",
+        "filter": "TF",
+        "source": "🏛️ HU Exam (Sources 1705 Fill-in Q2, 1736 T/F Q2, 1745 Q10, 1748 Fill-in Q5, 1749 Q2)",
+        "q": "Anthropologists designate human beings as \"Biocultural Animals\" primarily because:",
+        "options": [
+          "A. Humans evolved solely through genetic mutations with zero cultural intervention",
+          "B. Human survival and evolutionary adaptations result from the continuous interplay between biological capacities and cultural innovations",
+          "C. Humans are incapable of surviving outside tropical equatorial climates without natural fur",
+          "D. Cultural habits are directly hardwired into biological DNA codons"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Biocultural Animal (HU Exam Sources 1705, 1736, 1745, 1748, 1749): Unlike non-human animals that rely strictly on biological instinct and anatomy, humans evolve through both biological and cultural factors. Humans adapt to hostile environments (such as Arctic sub-zero cold) not by growing fur, but by inventing thermal insulated clothing, fire, and shelters—making our biology and culture inextricably linked.",
+        "exp_om": "Deebii Sirrii: B! Ilmi Namaa Bineensa Baayooloojikaalaa fi Aadaati (Biocultural Animal) (HU Exam): Bineensonni uumama isaaniitiin yeroo jiraatan, ilmi namaa garuu baayooloojii isaa cinaatti aadaa fi meeshaa (uffata ho'aa, ibidda, mana) uumuun qorra cimaa fi dachee rakkisaa keessa jiraachuu danda'a.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሰው ልጅ ባዮ-ባህላዊ እንስሳ (Biocultural Animal) በመሆኑ (HU Exam)፦ እንስሳት በደመ-ነፍሳዊ ባዮሎጂ ብቻ ሲኖሩ፣ የሰው ልጅ ግን ከአካላዊ አወቃቀሩ በተጨማሪ ባህልን፣ መሣሪያዎችንና ቴክኖሎጂን (እንደ አልባሳት፣ እሳት፣ መጠለያ) በመጠቀም በማንኛውም አስቸጋሪ የአየር ንብረት ውስጥ መላመድና መኖር ይችላል።"
+      },
+      {
+        "id": "anth_ch3_hu_q3_humanity_cultural_vs_anatomical",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam (Sources 1744 Q6, 1747 Matching Q4, 1753 Q19, 1754 Fill-in Q2)",
+        "q": "Homo sapiens sapiens possesses both anatomical and behavioral traits. Which of the following is classified as a fundamental CULTURAL characteristic rather than an anatomical trait?",
+        "options": [
+          "A. Habitual upright bipedal locomotion",
+          "B. High encephalization and expanded cerebral cortex",
+          "C. Utilizing complex symbolic language systems to communicate and store collective knowledge",
+          "D. Reduced canine teeth and parabolic dental arcade"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Characteristics of Humanity: Anatomical vs. Cultural (HU Exam Sources 1744, 1747, 1753, 1754): Humanity refers to Homo sapiens sapiens. Bipedalism, expanded cranial capacity, reduced dentition, and dexterous hands with opposable thumbs are biological/anatomical traits. Using symbolic language to communicate and store knowledge (C) and relying on cultural artifacts to survive are cultural characteristics.",
+        "exp_om": "Deebii Sirrii: C! Amala Aadaa vs Amala Qaamaa (HU Exam): Afaan mallattooleen guutameen fayyadamuun beekumsa dabarsuu! Amalli qaama namaa (anatomical) luka lamaan miilaan deemuu (bipedalism) fi sammuu bal'aa ta'uu dha. Amalli aadaa (cultural) immoo afaaniin walqunnamuu, aadaa uumuu, fi meeshaatti dhimma bahuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የሰው ልጅ ባህላዊና አካላዊ መገለጫዎች (HU Exam)፦ በምልክቶችና በረቂቅ ቋንቋ በመጠቀም ዕውቀትን ለቀጣዩ ትውልድ ማስተላለፍ! እንደ ቀጥ ብሎ በሁለት እግር መራመድ (bipedalism)፣ ትልቅ አንጎል እና ጥቃቅን ጥርሶች አካላዊ መገለጫዎች ሲሆኑ፤ ቋንቋን መጠቀምና ባህልን ማዳበር ግን የሰው ልጅ ባህላዊ መገለጫዎች ናቸው።"
+      },
+      {
+        "id": "anth_ch3_hu_q4_cosmological_vs_evolutionary",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam (Sources 1749 T/F Q9, 1753 Q20, 1755 Essay Q2)",
+        "q": "Belief systems that account for the origin of human beings and the cosmos through divine creation and supernatural agency transmitted ritually across generations (such as Archbishop Ussher's 4004 BC biblical chronology) represent:",
+        "options": [
+          "A. Cosmological explanations",
+          "B. Paleoanthropological theories",
+          "C. Clinal genetics",
+          "D. Radiometric dating paradigms"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cosmological vs. Evolutionary Views on Human Origin (HU Exam Sources 1749, 1753, 1755): Cosmologies explain how supernatural forces formed human beings and the universe, transmitted through sacred oral traditions and rituals (e.g., Genesis / Bishop Ussher's 4004 BC, Taoist Yin/Yang, Navajo emergence myths). In contrast, paleoanthropology relies on empirical fossil records and Darwinian biological evolution.",
+        "exp_om": "Deebii Sirrii: A! Ibsa Kooromooloojii/Amantii (Cosmological explanations) (HU Exam): Koomooloojiin uumamuu namaafi addunyaa humna dandeettii uumamaa olii (supernatural/divine) fi seenaa amantiitiin ibsa (fkn: Bishop Ussher bara 4004 K.D.). Saayinsiin tirannaa garuu qorannoo qabatamaa lafee foonii (fossils) fi jiiniitiiksii irratti hundaa'a.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ኮስሞሎጂካዊ/ሃይማኖታዊ ማብራሪያዎች (Cosmological explanations) (HU Exam)፦ ኮስሞሎጂ የሰውን ልጅና የዓለምን አፈጣጠር ከተፈጥሮ በላይ በሆነ መለኮታዊ ኃይል የሚያስረዱ የተቀደሱ ትረካዎች ናቸው (እንደ ሊቀ-ጳጳስ ጀምስ አሸር የ4004 ዓ.ዓ. ስሌት)። የዝግመተ-ለውጥ ሳይንስ ግን በተጨባጭ ቅሪተ-አካላትና በዘረ-መል ጥናት ላይ የተመሠረተ ነው።"
+      },
+      {
+        "id": "anth_ch3_hu_q5_three_facts_of_evolution",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Exam (Sources 1747 Matching Q2-3, 1751 Q8, 1755 Essay Q3)",
+        "q": "In Darwinian evolutionary science, which observable process refers to the fact that offspring are never exact identical duplicates of their parents and siblings, displaying morphological and genetic differences?",
+        "options": [
+          "A. Replication",
+          "B. Variation",
+          "C. Selection",
+          "D. Speciation"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The 3 Independent Facts of Evolution (HU Exam Sources 1747, 1751, 1755): Darwinian evolution is grounded in 3 observable facts: (1) Replication: living organisms reproduce and produce offspring; (2) Variation: offspring are to some extent dissimilar from their parents and siblings; (3) Selection: environmental pressures eliminate unfit variants while favoring individuals whose traits confer differential reproductive success.",
+        "exp_om": "Deebii Sirrii: B! Dhugaa Sadii Tirannaa (HU Exam): Garaagarummaa (Variation)! Tiranni dhugaa sadii irratti hundaa'a: (1) Replication (ilmi namaa wal horuu); (2) Variation (ilmaan dhalatan warra isaaniirraa xiqqoo adda ta'uu); (3) Selection (warri qilleensaafi naannotti madaqan lubbuun hafanii kaan baduu).",
+        "exp_am": "ትክክለኛ መልስ፡ B! 3ቱ የዝግመተ-ለውጥ እውነታዎች (HU Exam)፦ ልዩነት (Variation)! የዝግመተ-ለውጥ ንድፈ-ሐሳብ በ3 እውነታዎች ላይ የተመሠረተ ነው፡ (1) ሬፕሊኬሽን (መባዛትና ልጆችን መውለድ)፣ (2) ቫሪዬሽን (ልጆች ከወላጆቻቸውና ከእህት ወንድሞቻቸው በተወሰነ መልኩ የተለዩ መሆናቸው)፣ (3) ሴሌክሽን/ምርጫ (ከአካባቢው ጋር የተጣጣሙት በሕይወት መትረፋቸው)።"
+      },
+      {
+        "id": "anth_ch3_hu_q6_adaptation_vs_acclimatization",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam (Sources 1705 Fill-in Q3, 1708 T/F Q5, 1750 Q5)",
+        "q": "When a lowland resident ascends to high-altitude Ethiopian plateaus and their body temporarily increases red blood cell production to adapt to lower oxygen levels—a physiological adjustment that reverses upon returning home—this process illustrates:",
+        "options": [
+          "A. Genetic Adaptation",
+          "B. Acclimatization",
+          "C. Habituation",
+          "D. Speciation"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Adaptation vs. Acclimatization/Habituation (HU Exam Sources 1705, 1708, 1750): Adaptation is a long-term genetic/biological process occurring across generations via natural selection. Acclimatization is a rapid, reversible physiological adjustment made by an individual during their lifetime to environmental stress (e.g., temporary hematocrit elevation at high altitude). Habituation is reduced neurological sensitivity to repeated stimuli.",
+        "exp_om": "Deebii Sirrii: B! Akilaayimaataayizeeshinii (Acclimatization) (HU Exam): Akilaayimaataayizeeshiniin jijjiirama qaamaa yeroo gabaabaa kan namni tokko naannoo haaraa (fkn: gaara dheeraa yeroo ba'u dhiigni diimaan dabaluu) madaquuf godhu yoo ta'u, yeroo gadi deebi'u gara duraatti deebi'a. Adaapteeshiiniin (Adaptation) garuu dhalootaa dhalootatti kan darbu dhaabbataadha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! አክላይማታይዜሽን (Acclimatization) (HU Exam)፦ አክላይማታይዜሽን አንድ ግለሰብ በሕይወት ዘመኑ ውስጥ ለአካባቢ ጫና የሚሰጠው ጊዜያዊና ተመላሽ የሆነ የፊዚዮሎጂ ማስተካከያ ነው (ለምሳሌ ደጋ ቦታ ሲወጡ የቀይ የደም ሴሎች ቁጥር መጨመር)። አዳፕቴሽን (Adaptation) ግን በትውልዶች ሂደት በዘረ-መል የሚተላለፍ ቋሚ የተፈጥሮ ለውጥ ነው።"
+      },
+      {
+        "id": "anth_ch3_hu_q7_skin_color_adaptation",
+        "filter": "MID_2018",
+        "source": "🏛️ MoSHE Module Page 58 & HU Exam",
+        "q": "What primary evolutionary advantage favored the natural selection of light skin pigmentation among human ancestral populations living in high-latitude northern regions?",
+        "options": [
+          "A. Maximizing protection against tropical ultraviolet radiation and skin cancer",
+          "B. Facilitating ultraviolet-B penetration to synthesize Vitamin D and prevent rickets",
+          "C. Preventing thermal heat loss in sub-zero winter blizzards",
+          "D. Enhancing physical stamina for persistence hunting"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Skin Color Adaptation: Melanin & Vitamin D (Module Page 58): Dark skin in equatorial tropics is an evolutionary adaptation where abundant melanin shields folic acid and protects against skin cancer from intense UV radiation. In cloudy northern Europe, low UV radiation selected for light skin (low melanin) to allow sufficient UV-B penetration for Vitamin D synthesis, preventing debilitating bone rickets.",
+        "exp_om": "Deebii Sirrii: B! Madaqinsa Rifeensaa fi Gogaa (Module Page 58): Dandeettii Vaayitaaminii D oomishuu! Naannoo oowwaatti gogaan gurraachi ifa aduu cimaa irraa qaama eeguuf gargaara. Naannoo qorraatti immoo gogaan adii ta'uun ifti aduu xiqqoon qaama keessa lixee Vaayitaaminii D akka oomishuufi dhukkuba lafee (rickets) akka ittisuuf gargaara.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የቆዳ ቀለም መላመድ፡ ሜላኒን እና ቫይታሚን ዲ (Module Page 58)፦ ቫይታሚን ዲን የማመንጨት አቅም! በሞቃታማ አካባቢዎች ከፍተኛ ሜላኒን (ጠቆር ያለ ቆዳ) ከፀሐይ ጨረርና ከቆዳ ካንሰር ለመከላከል ያገለግላል። በብርዳማ የሰሜኑ ክፍል ደግሞ የፀሐይ ብርሃን አነስተኛ በመሆኑ፣ ነጣ ያለ ቆዳ የፀሐይ ጨረር ወደ ውስጥ እንዲገባ በማድረግ በቂ ቫይታሚን ዲ እንዲመነጭና የአጥንት መሳሳት (ሪኬትስ) እንዳይከሰት ይረዳል።"
+      },
+      {
+        "id": "anth_ch3_hu_q8_bergmanns_rule",
+        "filter": "TF",
+        "source": "🏛️ HU Exam (Source 1707 T/F Q3 & Module Page 58-59)",
+        "q": "According to Bergmann's ecological rule, warm-blooded human populations indigenous to extremely cold geographic zones tend to possess:",
+        "options": [
+          "A. Tall, slender bodies with elongated limbs to maximize surface heat dissipation",
+          "B. Shorter, stockier bodies with greater body mass to minimize surface area-to-volume ratio and conserve heat",
+          "C. Narrow nasal passages and reduced cranial capacity",
+          "D. Low melanin concentration regardless of solar radiation"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Bergmann's Rule on Body Stature (HU Exam Source 1707 T/F Q3 & Module Page 58-59): Bergmann's Rule states that warm-blooded populations in cold climates have shorter, stockier bodies with greater body mass (like the Arctic Inuit) to minimize body surface area and retain core body heat. Conversely, populations in hot climates (like East African Maasai and Nilotes) have tall, slender bodies with longer extremities (Allen's Rule) to release heat.",
+        "exp_om": "Deebii Sirrii: B! Seera Bergmann (HU Exam Source 1707 T/F Q3): Qaama gabaabaa fi furdaa hoo'a qaamaa keessatti qabatu! Seerri Bergmann akka ibsutti, uummanni naannoo qorra cimaa jiraatan qaama gabaabaa fi furdaa qabaatu; kunis hoo'i qaamaa akka hin baaneef gargaara. Uummanni naannoo ho'aa immoo qaama dheeraa fi qalla'aa qabaatu.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የበርግማን ሕግ (HU Exam Source 1707 T/F Q3)፦ ሙቀትን ለመጠበቅ አጭርና ወፈር ያለ የሰውነት ቅርጽ! የበርግማን ሕግ (Bergmann's Rule) እንደሚያስረዳው በብርዳማ አካባቢ የሚኖሩ ሰዎች የሰውነት ሙቀታቸው እንዳይባክን አጭር፣ ወፈር ያለና ክብደታቸው ከፍ ያለ የሰውነት ቅርጽ አላቸው (እንደ አርክቲክ ኢንዩቶች)። በሞቃታማ አካባቢ ያሉ ሰዎች ደግሞ ሙቀትን በፍጥነት ለማስወጣት ረጅምና ቀጠን ያሉ ናቸው።"
+      },
+      {
+        "id": "anth_ch3_hu_q9_cephalic_index_biological_determinism",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam (Source 1708 T/F Q4 & Module Page 61)",
+        "q": "The discredited 19th-century pseudoscientific doctrine claiming that human intelligence, moral virtues, and social abilities are genetically determined by biological race and head shape (cephalic index) is called:",
+        "options": [
+          "A. Cultural Relativism",
+          "B. Biological Determinism",
+          "C. Historical Particularism",
+          "D. Functionalism"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! History of Racial Typing: Cephalic Index & Biological Determinism (HU Exam Source 1708 & Module Page 61): The cephalic index was a discredited ratio of head breadth to length. Biological determinism falsely claimed that cultural achievements, morals, and intelligence are genetically fixed by race. Modern anthropology has completely demolished this myth, proving that human achievements are cultural and learned.",
+        "exp_om": "Deebii Sirrii: B! Baayooloojikaal Ditarmingiizimii (Biological Determinism) (HU Exam Source 1708): Yaada sobaa jaarraa 19ffaa kan dandeettii sammuu, naamusa, fi guddinni namaa hidda dhalata dhiigaa/sanyiitiin murtaa'a jedhu dha. Antirooppooloojiin ammayyaa yaada kana guutummaatti kuffiseera.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ባዮሎጂካል ዲተርሚኒዝም (Biological Determinism) (HU Exam Source 1708)፦ የሰው ልጅ የማሰብ ችሎታ፣ ሥነ-ምግባር እና ማኅበራዊ ደረጃ በዘርና በደሙ ይወሰናል የሚለው የ19ኛው ክፍለ ዘመን የተሳሳተ አስተሳሰብ ባዮሎጂካል ዲተርሚኒዝም ይባላል። ዘመናዊ አንትሮፖሎጂ ይህንን ኋላ-ቀር አመለካከት ሙሉ በሙሉ ውድቅ አድርጎታል።"
+      },
+      {
+        "id": "anth_ch3_hu_q10_social_darwinism_eugenics",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam (Sources 1704 Q9 & 1737 Q10)",
+        "q": "The distorted 19th-century ideology that misapplied Charles Darwin's evolutionary concepts to claim that wealthy imperial nations were naturally superior and had a right to conquer other societies under \"survival of the fittest\" is called:",
+        "options": [
+          "A. Social Darwinism",
+          "B. Structural Functionalism",
+          "C. Linguistic Relativity",
+          "D. Diffusionism"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Social Darwinism & Eugenics (HU Exam Sources 1704 & 1737): Social Darwinism misapplied biological \"survival of the fittest\" to human societies, falsely justifying European colonial conquest and social inequality. Eugenics advocated selective breeding and forced sterilization—a suicidal ideology because genetic diversity is essential for population survival.",
+        "exp_om": "Deebii Sirrii: A! Sooshaal Daarwiiniizimii (Social Darwinism) (HU Exam Sources 1704 & 1737): Sooshaal Daarwiiniizimiin yaada Daarwiin kan \"warra jabaatetu hafata\" jedhu jijjiiruun cunqursaa koloneeffattootaa fi saaminsa diinagdee sababeeffachuuf kan oole dha. Kunis booda gara Yuujeniiksiitti (Eugenics) jijjiiramee balaa guddaa geessise.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሶሻል ዳርዊኒዝም (Social Darwinism) (HU Exam Sources 1704 & 1737)፦ የዳርዊንን የተፈጥሮ ምርጫ ንድፈ-ሐሳብ በማዛባት ኃያላን መንግሥታት ደካሞችን በቅኝ-ግዛት መግዛታቸው \"ብርቱዎች በሕይወት የመትረፍ\" (survival of the fittest) ተፈጥሯዊ ሕግ ነው በማለት ያመነጨው አስተሳሰብ ሶሻል ዳርዊኒዝም ይባላል።"
+      },
+      {
+        "id": "anth_ch3_hu_q11_race_social_construct",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Exam (Sources 1702 Q5, 1706 Short Answer Q2, 1736 T/F Q5, 1742 T/F Q3-4, Q7, 1743 Q4)",
+        "q": "Why do modern anthropologists and geneticists characterize the traditional concept of biological race as a \"grand illusion\" and a social construct?",
+        "options": [
+          "A. Human physical traits vary continuously (clinally) across geographic gradients, and over 85% of total genetic diversity exists within any local population rather than between \"races\"",
+          "B. All human populations possess identical physical phenotypes across continents",
+          "C. Genetic mutations ceased occurring when Homo sapiens migrated out of Africa",
+          "D. Physical differences between human groups only emerged in the 21st century"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Why Race is a \"Grand Illusion\" / Social Construct (HU Exam Sources 1702, 1706, 1736, 1742, 1743): Race is a social construct, NOT a biological reality! Geneticist Richard Lewontin (1972) proved that racial classification has no genetic or taxonomic validity: ~85–90% of all genetic variation exists WITHIN any given local population, and physical traits vary along clines without discrete racial boundaries.",
+        "exp_om": "Deebii Sirrii: A! Sanyiin Yaada Sammuuti Malee Baayooloojii Miti (HU Exam): Sanyiin baayoloojiin kan hin jirre ta'uun isaa mirkanaa'eera! Qorannoon jiiniitiiksii akka mirkaneessetti, garaagarummaan jiinii ilma namaa dhibbeentaa 85 ol uummata tokko keessatti argama malee sanyii adda addaa gidduutti miti. Kanaafuu sanyiin (race) wanta hawaasni sammuu isaatiin uume malee baayoloojii miti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዘር ባዮሎጂካዊ ሳይሆን ማኅበራዊ ፈጠራ (Social Construct) በመሆኑ (HU Exam)፦ የጄነቲክስ ጥናቶች እንዳረጋገጡት ከ85% በላይ የሚሆነው የሰው ልጅ የዘረ-መል ልዩነት የሚገኘው በአንድ ማኅበረሰብ ውስጥ እንጂ በዘሮች መካከል አይደለም። የቆዳ ቀለምና የሰውነት ቅርጽ በመልክዓ-ምድር ቀጣይነት ባለው መንገድ የሚለዋወጥ እንጂ የተለየ የዘር ድንበር የለውም።"
+      },
+      {
+        "id": "anth_ch3_hu_q12_culture_areas_ethiopia",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam (Sources 1745 Q11, 1747 Matching Q6, 1751 Q9, 1754 Fill-in Q4)",
+        "q": "In Alfred Kroeber's \"Culture Area\" model, which cultural zone of Ethiopia encompasses the arid and semi-arid lowlands of the Afar, Somali, and Borana Oromo, characterized by livestock transhumance and high spatial mobility?",
+        "options": [
+          "A. The Plough Culture Area",
+          "B. The Enset Culture Area",
+          "C. The Pastoral Culture Area",
+          "D. The Urban Industrial Area"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Culture Areas of Ethiopia: Plough, Enset & Pastoral (HU Exam Sources 1745, 1747, 1751, 1754): A \"culture area\" (Alfred Kroeber) is a cluster of related cultures sharing geographic and subsistence adaptations. Ethiopia has 3 major culture areas: (1) Plough Culture Area (highland grain farming), (2) Enset Culture Area (southern Ethiopia: Gurage, Sidama, Gedeo, cultivating false banana), and (3) Pastoral Culture Area (Afar, Somali, Borana — characterized by high mobility of people and livestock herds in arid lowlands).",
+        "exp_om": "Deebii Sirrii: C! Naannoolee Aadaa Itoophiyaa (HU Exam Sources 1745, 1747, 1751, 1754): Naannoo Aadaa Horsiisee Bulaa (Pastoral Culture Area)! Itoophiyaa keessatti naannoolee aadaa gurguddoo sadiitu jira: (1) Naannoo Aadaa Qonna Qotiyyoo (Plough Culture); (2) Naannoo Aadaa Qotiisa Warqee/Inseet (Enset Culture); (3) Naannoo Aadaa Horsiisee Bulaa (Pastoral Culture - kanneen akka Afaar, Somaalee, fi Oromoo Booranaa loon horsiisanii bakkaa bakkatti socho'an).",
+        "exp_am": "ትክክለኛ መልስ፡ C! የኢትዮጵያ የባህል ቀጠናዎች (HU Exam Sources 1745, 1747, 1751, 1754)፦ የአርብቶ አደር የባህል ቀጠና (Pastoral Culture Area)! ኢትዮጵያ ውስጥ 3 ዋነኛ የባህል ቀጠናዎች አሉ፡ (1) የበሬ እርሻ የባህል ቀጠና (Plough culture - በሰሜኑና መካከለኛው ደጋ)፣ (2) የእንሰት የባህል ቀጠና (Enset culture - ጉራጌ፣ ሲዳማ፣ ጌዴኦ)፣ (3) የአርብቶ አደር የባህል ቀጠና (Pastoral culture - አፋር፣ ሶማሌ፣ ቦረና) በእንስሳት እርባታና በከፍተኛ ተንቀሳቃሽነት የሚታወቅ ነው።"
+      }
+    ],
+    "4": [
+      {
+        "id": "anth_ch4_hu_q1_spatial_vs_economic_marginalization",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Sources 1744 Q16, 1748 Q1, 1758 Q11)",
+        "q": "In the anthropological study of occupational craft groups (tanners, potters, blacksmiths) in Ethiopia, which of the following is an example of SPATIAL marginalization rather than economic marginalization?",
+        "options": [
+          "A. Being forced to reside on the peripheral outskirts of villages, sell craft goods at the market fringes, and give way on footpaths when meeting dominant group members",
+          "B. Absolute exclusion from customary agricultural land ownership and restricted inheritance rights",
+          "C. Total denial of access to local formal credit, livestock loans, and communal farming oxen",
+          "D. Systemic barriers preventing entry into lucrative commercial crop trade and retail businesses"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Spatial vs. Economic Marginalization (HU Exam Sources 1744, 1748, 1758): Spatial marginalization manifests through physical and geographical segregation—such as living on the outskirts of settlements, being relegated to sell pottery or ironware at the remote peripheral borders of open markets, and having to step off the path to yield right-of-way to dominant groups. In contrast, economic marginalization involves exclusion from productive resources, land ownership, and financial capital.",
+        "exp_om": "Deebii Sirrii: A! Loogii Bakkaa (Spatial) vs Diinagdee (Economic) (HU Exam Sources 1744, 1748, 1758): Loogiin bakkaa (spatial marginalization) ogeeyyii harkaatiif (tumtuu, suphee tolchitoota, faaqiilee) naannoo jireenyaa qarqara magaalaatti kennuu, gabaa keessatti bakka qarqaraa qofa akka gurguratan gochuu, fi karaarratti nama gosa olaanaaf dursa kennuu of keessatti qabata. Loogiin diinagdee garuu mirga abbaa qabiyyee lafaa dhowwachuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቦታ/አካባቢያዊ (Spatial) እና የኢኮኖሚ መገለል (HU Exam Sources 1744, 1748, 1758)፦ የቦታ መገለል የሚባለው ባህላዊ የእጅ-ጥበብ ባለሙያዎች (ሸክላ ሠሪዎች፣ ቆዳ ፋቂዎች፣ አንጥረኞች) በመንደርና ከተማ ዳርቻ እንዲኖሩ መገደድ፣ በገበያ ቦታ ዳር ላይ ብቻ እንዲሸጡ መደረግ፣ እና በመንገድ ላይ ለበላይ ጎሳዎች ቅድሚያ ሰጥተው ከመንገድ እንዲወጡ መገደድ ነው። የኢኮኖሚ መገለል ግን የመሬት ባለቤትነት መብትንና ሀብትን መከልከል ነው።"
+      },
+      {
+        "id": "anth_ch4_hu_q2_life_of_paradoxes_craftworkers",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam (Source 1741 Q31)",
+        "q": "Anthropologists describe the socio-economic status of traditional craft workers and artisans across Ethiopian societies as a \"life of paradoxes\" primarily because:",
+        "options": [
+          "A. They earn higher financial incomes than farmers but refuse to adopt modern clothing",
+          "B. Their manufactured products and tools are universally indispensable to everyone, yet the producers themselves are socially ostracized and despised",
+          "C. They possess hereditary ritual kingships but choose to live in remote mountain caves",
+          "D. They strictly practice vegetarianism while working exclusively as leather tanners"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Life of Paradoxes (HU Exam Source 1741 Q31 verbatim): Traditional craft workers (potters, blacksmiths, tanners, weavers) lead a \"life of paradoxes\". On the one hand, their products—such as iron ploughshares, knives, cooking pots, and tanned leather—are indispensable for the daily survival of the entire community. On the other hand, the artisans themselves are culturally stigmatized as \"impure\" (polluting), socially excluded, and strictly banned from intermarriage and commensality (eating together).",
+        "exp_om": "Deebii Sirrii: B! Jireenya Walfaallessaa Ogeeyyii Harkaa (Life of Paradoxes) (HU Exam Source 1741 Q31): Ogeessonni harkaa (tumtuu, suphee tolchituu, faaqii) jireenya walfaallessaa jiraatu. Gama tokkoon, meeshaaleen isaan hojjetan (qotiyyoo, bishaa, meeshaa nyaataa) hawaasa hundaaf murteessaadha; gama biraatiin garuu, ogeeyyiin kunneen hawaasa keessaa loogamu, tuffatamu, fi wal fuudhuun irraa dhowwama.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የእጅ-ጥበብ ባለሙያዎች አያዎአዊ/ተቃራኒ ኑሮ (Life of Paradoxes) (HU Exam Source 1741 Q31)፦ ባህላዊ የእጅ ጥበብ ባለሙያዎች (አንጥረኞች፣ ሸክላ ሠሪዎች፣ ቆዳ ፋቂዎች) \"አያዎአዊ\" ሕይወት ይኖራሉ። በአንድ በኩል የሚሠሯቸው መሣሪያዎች (የማረሻ ብረት፣ ማብሰያ ድስቶች፣ የቆዳ ውጤቶች) ለማኅበረሰቡ ዕለታዊ ሕልውና እጅግ አስፈላጊ ናቸው፤ በሌላ በኩል ግን ሠሪዎቹ በማኅበረሰቡ ዘንድ ይገለላሉ፣ ይናቃሉ፣ እንዲሁም ጋብቻና አብሮ መብላት ይከለከላሉ።"
+      },
+      {
+        "id": "anth_ch4_hu_q3_gender_marginalization_early_marriage",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam (Sources 1723 Q1, 1741 Q29, 1753 Q18, 1759 Q20)",
+        "q": "Which of the following statements is TRUE regarding gender-based marginalization and harmful traditional practices such as early/child marriage in social anthropology?",
+        "options": [
+          "A. It is deeply rooted in socio-cultural norms, constitutes a direct violation of universal human rights, and represents a widespread global issue",
+          "B. It is entirely biological and genetic rather than rooted in socio-cultural socialization",
+          "C. It only affects individuals in rural pastoralist communities and does not exist in urban centers",
+          "D. It is protected under international law as an unchallengeable cultural particularity"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Gender-Based Marginalization & Early Marriage (HU Exam Sources 1723, 1741, 1753, 1759): Gender-based marginalization stems from patriarchal socio-cultural norms, socialization, and systemic stereotypes. Harmful traditional practices like early/child marriage rob girls of education, physical health, and autonomy, directly violating universal human rights. Anthropologists emphasize that gender disparity is a global phenomenon that transcends specific ethnic, national, or geographic boundaries.",
+        "exp_om": "Deebii Sirrii: A! Loogii Saalaa fi Gaa'ela Umrii Malee (HU Exam Sources 1723, 1741, 1753, 1759): Loogiin saalaarratti hundaa'ee fi gochoonni miidhaa geessisan kanneen akka gaa'ela ijoollummaa duudhaa hawaasummaa keessatti kan hundaa'e, mirga namoomaa addunyaa kan sarbu, fi rakkoo addunyaa guutuu ti malee kan saba tokkoo qofa miti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! በጾታ ላይ የተመሠረተ መገለልና ያለዕድሜ ጋብቻ (HU Exam Sources 1723, 1741, 1753, 1759)፦ በጾታ ላይ የተመሠረተ መገለል ከማኅበራዊና ባህላዊ አመለካከቶች የሚመነጭ፣ ዓለም አቀፍ የሰብዓዊ መብቶችን የሚጥስ፣ እና በአንድ አካባቢ ብቻ ሳይሆን በዓለም አቀፍ ደረጃ የሚታይ አሳሳቢ ችግር ነው።"
+      },
+      {
+        "id": "anth_ch4_hu_q4_ageism_vulnerability_definition",
+        "filter": "TF",
+        "source": "🏛️ HU Exam (Sources 1740 Fill-in Q41, 1756 T/F Q6 & Q7, 1760 Matching)",
+        "q": "In social anthropology and vulnerability analysis, \"Ageism\" and \"Vulnerability\" are accurately defined as:",
+        "options": [
+          "A. Ageism is stereotyping and prejudice based on age; Vulnerability is the condition of being exposed to the possibility of harm or attack",
+          "B. Ageism is the study of ancient fossils; Vulnerability means being completely free and immune from attack",
+          "C. Ageism is mandatory retirement at age 40; Vulnerability is having superior genetic fitness",
+          "D. Ageism is respecting tribal elders; Vulnerability is economic self-sufficiency"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ageism & Vulnerability (HU Exam Sources 1740, 1756, 1760): Ageism is the stereotyping, prejudice, and systemic discrimination against people on the basis of their chronological age (marginalizing both youth and the elderly). Vulnerability is defined as being exposed to the possibility of being attacked or harmed, either physically, socially, or economically (stating on HU T/F exams that vulnerable groups are \"free from attack\" is unequivocally FALSE!).",
+        "exp_om": "Deebii Sirrii: A! Eejiyizimii (Ageism) fi Miidhamummaa (Vulnerability) (HU Exam): Ageism jechuun umriirratti hundaa'uun nama qooduu fi tuffachuu dha; Vulnerability (miidhamummaa) jechuun immoo balaa fi miidhaa qaamaa, diinagdee, ykn sammuutiif saaxilamuu dha (warri miidhamoon balaa irraa bilisa jechuun soba!).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ኤጂዝም (Ageism) እና ተጋላጭነት (Vulnerability) (HU Exam)፦ ኤጂዝም በእድሜ ላይ ተመሥርቶ ሰዎችን ማግለልና መድሎ መፈጸም ሲሆን፤ ተጋላጭነት ማለት ደግሞ ለአካላዊ፣ ኢኮኖሚያዊ ወይም ማኅበራዊ ጥቃትና ጉዳት የተጋለጡ መሆን ነው (ተጋላጭ ክፍሎች ከጥቃት ነፃ ናቸው የሚለው ፈጽሞ ሐሰት ነው!)።"
+      }
+    ],
+    "5": [
+      {
+        "id": "anth_ch5_hu_q1_primordialism_theory",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Sources 1742 T/F Q8, 1743 Q3, 1753 Q17, 1757 Q9, 1758 Q13)",
+        "q": "Which core assumption characterizes the \"Primordialist\" theoretical approach to ethnicity and ethnic identity?",
+        "options": [
+          "A. Ethnicity is an innate, birth-ascribed identity rooted in common ancestry and deep psychological ties, with fixed boundaries that cannot be easily altered",
+          "B. Ethnicity is an opportunistic mask created purely for financial profit in multinational stock markets",
+          "C. Ethnicity only emerges when people learn to read and write in secondary schools",
+          "D. Ethnicity is completely wiped out and replaced by class consciousness every decade"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Primordialism (HU Exam Sources 1742, 1743, 1753, 1757, 1758): Primordialism (Clifford Geertz, Edward Shils) posits that ethnicity is an innate, primordial \"given\" of human existence. It is birth-ascribed and rooted in deep-seated assumptions of biological blood, shared language, culture, and ancestral roots. Because these ties are perceived as natural and sacred, ethnic boundaries are seen as fixed and immutable (an individual cannot easily change their ethnic identity).",
+        "exp_om": "Deebii Sirrii: A! Tiyoorii Piraayimordiyaalizimii (Primordialism) (HU Exam): Piraayimordiyaalizimiin sabummaan uumamaan kan dhalootaan namaa kennamu, dhiigaa fi hidda dhalataatiin kan murtaa'u, fi salphaatti kan hin jijjiiramne akka ta'etti amana. Daangaan sabummaa dhaabbataadha jedhee yaada.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ፕራይሞርዲያሊዝም (Primordialism) (HU Exam)፦ ፕራይሞርዲያሊዝም ብሔር/ብሔረሰብ በተፈጥሮ በትውልድ የሚገኝ፣ ከደም ሐረግ፣ ከጋራ ቋንቋና ታሪክ ጋር በጥብቅ የተሳሰረ፣ እና በቀላሉ የማይለወጥ የማይናወጥ ማኅበራዊ ማንነት ነው ብሎ ያምናል።"
+      },
+      {
+        "id": "anth_ch5_hu_q2_instrumentalism_theory",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Sources 1744 Q7, 1757 Q6, 1760 Matching Q7)",
+        "q": "According to the \"Instrumentalist\" perspective in anthropological theory, ethnicity is best understood as:",
+        "options": [
+          "A. A biological reflex hardwired into neurological brain synapses",
+          "B. A rational calculation of advantage and a strategic tool politically mobilized by elites to compete for state power and economic resources",
+          "C. An unchangeable religious covenant determined exclusively by supernatural spirits",
+          "D. A static museum artifact that remains identical regardless of political competition"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Instrumentalism (HU Exam Sources 1744, 1757, 1760): The Instrumentalist approach (Abner Cohen, Paul Brass) conceptualizes ethnicity as a dynamic, rational instrument used to achieve practical sociopolitical ends. Rather than being an ancient psychological attachment, ethnicity is an elite-architected weapon mobilized strategically by political actors to compete for scarce state resources, political office, and economic power.",
+        "exp_om": "Deebii Sirrii: B! Tiyoorii Inistiriumentaalizimii (Instrumentalism) (HU Exam): Inistiriumentaalizimiin sabummaan meeshaa siyaasaa fi faayidaa diinagdee argachuuf qophaa'e dha jedha. Hayyoonni fi hoggantoonni siyaasaa qabeenyaa fi taayitaa biyyaa dhuunfachuuf sabummaa akka meeshaatti fayyadamu.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ኢንስትሩመንታሊዝም (Instrumentalism) (HU Exam)፦ ኢንስትሩመንታሊዝም ብሔርተኝነትን የፖለቲካና የኢኮኖሚ ጥቅም ለማስጠበቅ ሆን ተብሎ የሚሠራ መሣሪያ እንደሆነ ይቆጥረዋል። ፖለቲከኞችና ልሂቃን የመንግሥት ሥልጣንና ሀብት ለመካፈል ብሔርን እንደ ስልታዊ መሣሪያ ይጠቀሙበታል።"
+      },
+      {
+        "id": "anth_ch5_hu_q3_social_constructivism_ethnicity",
+        "filter": "TF",
+        "source": "🏛️ HU Final Exam (Source 1742 T/F Q5)",
+        "q": "Which statement accurately expresses the \"Social Constructivist\" theory of ethnic identity?",
+        "options": [
+          "A. Ethnicity is biologically determined by skull dimensions and DNA alleles",
+          "B. Ethnicity is a socially constructed, subjective, and fluid identity that is negotiated and defined in everyday social interactions and boundary maintenance",
+          "C. Ethnicity is an absolute illusion that ceased to exist with the rise of modern industrial cities",
+          "D. Ethnicity is strictly determined by geographical soil composition and climate"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Social Constructivism (HU Exam Source 1742 T/F Q5): Social Constructivism (Fredrik Barth) demonstrates that ethnicity is neither a fixed biological inheritance (primordialism) nor simply a manipulative scam (instrumentalism). Instead, ethnicity is socially constructed, contextual, and negotiated in everyday human interaction. Ethnic boundaries are maintained and shifted through subjective social categorization and boundary-defining rituals.",
+        "exp_om": "Deebii Sirrii: B! Tiyoorii Sooshaal Konistiraaktiiviizimii (Social Constructivism) (HU Exam): Tiyooriin kun sabummaan uumama baayoloojii miti, meeshaa sobaa qofas miti; garuu wanta hawaasni guyyaa guyyaatti walqunnamtii isaatiin uumu, kan haala qabatamaa wajjin jijjiiramu fi walitti dhufeenyaan ijaaramu dha jedha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሶሻል ኮንስትራክቲቪዝም (Social Constructivism) (HU Exam)፦ ይህ ንድፈ-ሐሳብ ብሔርተኝነት የተፈጥሮ/ባዮሎጂ ውጤት ሳይሆን፤ በዕለት ተዕለት ማኅበራዊ ግንኙነት ውስጥ በማኅበረሰቡ የሚገነባ፣ ተለዋዋጭና እንደየሁኔታው ትርጉም የሚሰጠው ማኅበራዊ ፈጠራ ነው ብሎ ያስተምራል።"
+      },
+      {
+        "id": "anth_ch5_hu_q4_internal_vs_external_ethnic_aspects",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Sources 1746 Q19, 1750 Q3, 1758 Q15)",
+        "q": "In anthropological analyses of ethnic identity, which of the following correctly pairs an \"Internal Aspect\" with an \"External Aspect\" of ethnicity?",
+        "options": [
+          "A. Internal: Subjective attitudes, values, and emotional feelings of belonging; External: Speaking the ethnic language and practicing cultural traditions/rituals",
+          "B. Internal: Wearing traditional ethnic costume; External: Silent genetic chromosomes",
+          "C. Internal: Formal written national constitution; External: Private subconscious dreams",
+          "D. Internal: Eating raw meat cuisine; External: Heartbeat frequency"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Internal vs. External Aspects of Ethnic Identity (HU Exam Sources 1746, 1750, 1758): Ethnic identity incorporates both internal and external dimensions. Internal aspects encompass psychological and subjective states: attitudes, feelings of belonging, shared historical memories, and moral commitments. External aspects comprise observable behavioral and cultural expressions: speaking the native tongue, participating in traditional rituals, wearing specific clothing, and observing dietary codes.",
+        "exp_om": "Deebii Sirrii: A! Qaama Keessoo fi Alaa Eenyummaa Sabummaa (HU Exam Sources 1746, 1750, 1758): Qaamni keessoo (Internal) ilaalcha sammuu, miira eenyummaa, fi jaalala saba ofii qabaachuu dha; Qaamni alaa (External) immoo afaan sabichaa dubbachuu, uffata aadaa uffachuu, fi duudhaalee aadaa raawwachuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የብሔር ማንነት ውስጣዊና ውጫዊ መገለጫዎች (HU Exam Sources 1746, 1750, 1758)፦ ውስጣዊ መገለጫዎች (Internal) ረቂቅ የሆኑት ሥነ-ልቦናዊ አመለካከቶች፣ የባለቤትነትና የውዴታ ስሜቶች ሲሆኑ፤ ውጫዊ መገለጫዎች (External) ደግሞ በግልጽ የሚታዩት ቋንቋውን መናገር፣ የባህል አልባሳትን መልበስና ባሕላዊ ሥርዓቶችን መፈጸም ናቸው።"
+      }
+    ],
+    "6": [
+      {
+        "id": "anth_ch6_hu_q1_gedeo_baalle_system",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Sources 1743 Q1 & 1754 Matching 1)",
+        "q": "In the indigenous governance of the Gedeo people (the Baalle system), what is the traditional body of customary law called, and what is the proper ascending order of administrative leadership hierarchy?",
+        "options": [
+          "A. Customary law is Seera; Administrative hierarchy ascends: Songo Hayyicha -> Hulla Hayyicha -> Roga -> Abbaa Gadaa",
+          "B. Customary law is Dere Woga; Administrative hierarchy ascends: Dubusha -> Dere Cima -> Malka -> King",
+          "C. Customary law is Fetha Nagast; Administrative hierarchy ascends: Chiqa Shum -> Mesafint -> Emperor",
+          "D. Customary law is K'aloo; Administrative hierarchy ascends: Murra -> Makaban -> Ras"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Gedeo Baalle System (HU Exam Sources 1743 Q1 & 1754 Matching 1 verbatim): The customary governance of the Gedeo is called the Baalle system, guided by the moral legal code known as \"Seera\". The administrative hierarchy ascends from local village elders to the top: (1) Songo Hayyicha (village level council leader), (2) Hulla Hayyicha (sub-district level leader), (3) Roga (clan level leader), culminating in (4) the Abbaa Gadaa (the supreme ritual and political leader of all Gedeo).",
+        "exp_om": "Deebii Sirrii: A! Sirna Baallee Gedeo (HU Exam Sources 1743 & 1754): Seerri aadaa uummata Gedeo \"Seera\" jedhama. Sadarkaan bulchiinsa aadaa isaanii gadii gara oliitti: Songo Hayyicha (ganda) -> Hulla Hayyicha (aanaa) -> Roga (gosa) -> Abbaa Gadaa (hoggansa olaanaa uummata Gedeo hunda) ti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጌዴኦ ባሌ ሥርዓት (HU Exam Sources 1743 & 1754)፦ የጌዴኦ ሕዝብ ባህላዊ የሕግ ሥርዓት \"ሴራ\" (Seera) ይባላል። የአስተዳደር እርከኑም ከመንደር ወደ ላይ፡ ሶንጎ ሀዪቻ (መንደር) -> ሁላ ሀዪቻ (ወረዳ) -> ሮጋ (ጎሳ) -> አባ ገዳ (የጌዴኦ ሕዝብ የበላይ መሪ) ሆኖ ይዋቀራል።"
+      },
+      {
+        "id": "anth_ch6_hu_q2_gamo_dere_woga_dubusha",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Sources 1744 Q9, 1746 Q17, 1750 Q6, 1754 Matching 3)",
+        "q": "In the customary governance system of the Gamo people, which term designates the council of elders, the public assembly ground, and the localized village-level dispute forum?",
+        "options": [
+          "A. Council of elders is Dere Cima; Public assembly ground is Dubusha; Local village dispute forum is Sub-Dere dubusha (guided by Dere Woga)",
+          "B. Council of elders is Luba; Public assembly ground is Caffee; Local village dispute forum is Shengo",
+          "C. Council of elders is Gadaa; Public assembly ground is Gumii; Local village dispute forum is Bayto",
+          "D. Council of elders is Hayyicha; Public assembly ground is Songo; Local village dispute forum is Luwa"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Gamo Dere Woga, Dere Cima & Dubusha (HU Exam Sources 1744, 1746, 1750, 1754): Among the Gamo, customary law is \"Dere Woga\". The respected council of community elders is called \"Dere Cima\". Public meetings and judicial hearings are held on communal open-air sacred grounds called \"Dubusha\". Minor conflicts at the neighborhood or village level are adjudicated at the \"Sub-Dere dubusha\" assembly.",
+        "exp_om": "Deebii Sirrii: A! Sirna Dere Wogaa Gaamoo (HU Exam Sources 1744, 1746, 1750, 1754): Uummata Gaamoo biratti seerri aadaa \"Dere Woga\" jedhama. Jaarsoliin aadaa \"Dere Cima\" yoo jedhaman, iddoon walga'ii fi murtee aadaa \"Dubusha\" jedhama. Walitti bu'iinsa gandaa furuuf \"Sub-Dere dubusha\" tti dhimma bahu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጋሞ ደሬ ዎጋ፣ ደሬ ጪማ እና ዱቡሻ (HU Exam Sources 1744, 1746, 1750, 1754)፦ በጋሞ ባህላዊ አስተዳደር ሥርዓት ውስጥ ሕጉ \"ደሬ ዎጋ\" ይባላል። የሽማግሌዎች ምክር ቤት \"ደሬ ጪማ\" (Dere Cima) ሲባል፣ የሕዝብ መሰብሰቢያና የፍርድ አደባባዩ \"ዱቡሻ\" (Dubusha) ይባላል። የመንደር ደረጃ ጥቃቅን አለመግባባቶች ደግሞ በ\"ሰብ-ደሬ ዱቡሻ\" ይፈታሉ።"
+      },
+      {
+        "id": "anth_ch6_hu_q3_oromo_gadaa_gumi_gaayo",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Sources 1746 Q18, 1751 Q12, 1754 Matching 5)",
+        "q": "In the egalitarian and democratic Oromo Gadaa system, which sovereign organ serves as the supreme law-making, constitutional revision, and dispute-resolving general assembly?",
+        "options": [
+          "A. Gumi Gaayo (Assembly of the Multitude)",
+          "B. Dere Cima Council",
+          "C. Hulla Hayyicha",
+          "D. Luwa Initiation"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Oromo Gadaa System & Gumi Gaayo (HU Exam Sources 1746, 1751, 1754): The Gadaa system is a democratic, egalitarian age-grade system in which leadership rotates every 8 years. The supreme legislative and law-making body of the system is the general pan-assembly known as the \"Gumi Gaayo\" (Assembly of the Multitude among the Borana / Caffee across other branches), which has the absolute power to amend customary laws, evaluate leaders, and resolve major inter-clan disputes.",
+        "exp_om": "Deebii Sirrii: A! Sirna Gadaa Oromoo fi Gumii Gaayoo (HU Exam Sources 1746, 1751, 1754): Sirna Gadaa keessatti qaamni seera tumuu fi heera haaromsuu isa olaanaa \"Gumii Gaayoo\" (Yaa'ii Boranaatiin) ykn Caffee ti. Gumii Gaayoo taayitaa seera fooyyessuu, abbaa gadaa madaaluu, fi walitti bu'iinsa gurguddaa furuu qaba.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኦሮሞ ገዳ ሥርዓትና ጉሚ ጋዮ (HU Exam Sources 1746, 1751, 1754)፦ የገዳ ሥርዓት ዲሞክራሲያዊና እኩልነትን መሠረት ያደረገ በየ8 ዓመቱ ሥልጣን የሚተላለፍበት ሥርዓት ነው። የበላይ የሕግ አውጪ፣ ሕገ-መንግሥትን የሚያሻሽለውና ከፍተኛ ውሳኔ ሰጪው ጉባኤ \"ጉሚ ጋዮ\" (Gumi Gaayo) ወይም ጨፌ ይባላል።"
+      },
+      {
+        "id": "anth_ch6_hu_q4_womens_peacemaking_institutions",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Source 1751 Q13)",
+        "q": "All of the following are recognized indigenous dispute resolution and peacemaking institutions in Ethiopian societies, EXCEPT:",
+        "options": [
+          "A. Don Kachel of the Anywaa",
+          "B. Yakka of the Gurage",
+          "C. Abbogereb of the Raya and Afar border",
+          "D. Deberte"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Women's Peacemaking Institutions & Exceptions (HU Exam Source 1751 Q13 verbatim): Ethiopian societies boast renowned indigenous conflict resolution and peacemaking institutions, including women-led assemblies such as Don Kachel among the Anywaa, Yakka among the Gurage, and the inter-ethnic border peacemaking council of Abbogereb between Tigray and Afar. \"Deberte\" is the classic odd-one-out and exception on HU exams.",
+        "exp_om": "Deebii Sirrii: D! Dhaabbilee Araara Dubartootaa fi Kan Hin Taane (HU Exam Source 1751 Q13): Dhaabbileen araara aadaa Itoophiyaa keessatti beekaman: Don Kachel (Anywaa), Yakka (Guraagee), fi Abbogereb (daangaa Raayyaa fi Afaar) ti. \"Deberte\" garuu dhaabbata araaraa miti.",
+        "exp_am": "ትክክለኛ መልስ፡ D! የሴቶች ባሕላዊ የዕርቅ ተቋማትና የማይካተተው (HU Exam Source 1751 Q13)፦ በኢትዮጵያ ማኅበረሰቦች ዘንድ የሚታወቁት የሴቶችና የባህል ዕርቅ ተቋማት፡ ዶን ካቸል (በአኝዋክ)፣ ያካ (በጉራጌ)፣ እና አቦገረብ (በራያና አፋር ወሰን) ናቸው። \"ደበርቴ\" (Deberte) ግን በዚህ ውስጥ የማይካተት የተሳሳተ አማራጭ ነው።"
+      }
+    ],
+    "7": [
+      {
+        "id": "anth_ch7_hu_q1_characteristics_of_ik",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Source 1759 Q17)",
+        "q": "According to social anthropology, which of the following is a fundamental characteristic of Indigenous Knowledge Systems (IKS)?",
+        "options": [
+          "A. It is deeply rooted in local cultural traditions and is primarily transmitted intergenerationally through personal demonstration, observation, and practical imitation",
+          "B. It is generated exclusively in academic university laboratories using computerized simulations",
+          "C. It is universally identical across all geographic continents with no local ecological variation",
+          "D. It is published exclusively in peer-reviewed Western medical encyclopedias"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Characteristics of Indigenous Knowledge (HU Exam Source 1759 Q17 verbatim): Indigenous Knowledge (IK) is locally generated, culturally grounded, and context-specific. It evolves dynamically through centuries of community adaptation to local ecosystems. Crucially, it is preserved orally and transferred across generations through direct demonstration, participatory observation, and hands-on imitation.",
+        "exp_om": "Deebii Sirrii: A! Amala Beekumsa Dhalootaa (Indigenous Knowledge) (HU Exam Source 1759 Q17): Beekumsi dhalootaa aadaa fi naannoo keessatti kan hundaa'e, dhalootaa dhalootatti immoo afaaniin, gochaan agarsiisuun (demonstration), fi laalanii shaakaluun (imitation) kan darbu dha malee barreeffama laabraatoorii miti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሀገር-በቀል ዕውቀት መገለጫዎች (HU Exam Source 1759 Q17)፦ የሀገር-በቀል ዕውቀት በአካባቢው ባህልና ተጨባጭ ሁኔታ ውስጥ የበቀለ ሲሆን፤ ከትውልድ ወደ ትውልድ የሚተላለፈውም በቃል፣ በተግባር በማሳየት (demonstration)፣ በማየትና በመኮረጅ (imitation) እንጂ በላቦራቶሪ ጽሑፍ አይደለም።"
+      },
+      {
+        "id": "anth_ch7_hu_q2_role_of_iks_in_development",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Source 1759 Q18)",
+        "q": "How does Indigenous Knowledge (IK) directly contribute to modern sustainable development, food security, and poverty reduction strategies?",
+        "options": [
+          "A. By replacing all mechanical farming with foreign imported synthetic pesticides",
+          "B. By providing cost-effective, culturally acceptable, and ecologically sustainable local mechanisms and adaptive techniques for poverty reduction",
+          "C. By requiring governments to abolish all traditional soil conservation practices",
+          "D. By banning the cultivation of indigenous drought-resistant crops like Enset and Sorghum"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Role of IKS in Development (HU Exam Source 1759 Q18 verbatim): Indigenous Knowledge Systems provide invaluable tools for participatory development. Because IK is finely tuned to local micro-climates, soils, and social organizations, it offers low-cost, ecologically sustainable, and culturally appropriate mechanisms for soil conservation (e.g., Konso stone terracing), drought resilience (e.g., Enset and Borana rangelands), and grassroots poverty alleviation.",
+        "exp_om": "Deebii Sirrii: B! Gahee Beekumsa Dhalootaa Misooma Keessatti (HU Exam Source 1759 Q18): Beekumsi dhalootaa baasii xiqqaadhaan, hawaasaan kan jaalatamu, fi eegumsa naannoof kan mijatu ta'ee hiyyummaa hir'isuu fi wabii nyaataa mirkaneessuuf tooftaa madaqaa ta'ee tajaajila.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሀገር-በቀል ዕውቀት በልማት ውስጥ ያለው ሚና (HU Exam Source 1759 Q18)፦ የሀገር-በቀል ዕውቀት ዝቅተኛ ወጪ የሚጠይቅ፣ በማኅበረሰቡ ዘንድ ተቀባይነት ያለውና ለአካባቢ ጥበቃ ተስማሚ የሆኑ የአመራረት ዘዴዎችን በማቅረብ ድህነትን ለመቀነስና የምግብ ዋስትናን ለማረጋገጥ ጉልህ ሚና ይጫወታል።"
+      },
+      {
+        "id": "anth_ch7_hu_q3_erosion_of_iks",
+        "filter": "TF",
+        "source": "🏛️ HU Final Exam (Source 1756 T/F Q2)",
+        "q": "Which historical and socio-economic transformation currently poses the greatest systemic threat to the preservation and intergenerational transmission of Indigenous Knowledge Systems?",
+        "options": [
+          "A. The rapid spread of modernization, industrialization, and urban cultural homogenization, which disrupts oral transmission chains",
+          "B. Increased preservation of sacred groves and historical forests by village elders",
+          "C. The promotion of indigenous botanical herbs by local healers",
+          "D. Customary stone terracing in the mountains of southern Ethiopia"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Erosion of IKS (HU Exam Source 1756 T/F Q2): Despite its proven resilience, Indigenous Knowledge is suffering severe erosion worldwide. The rapid penetration of modernization, industrialization, consumerist homogenization, and Western-biased formal education systems causes the youth to abandon traditional skills and oral heritage, disrupting the delicate transmission chain between elders and the new generation.",
+        "exp_om": "Deebii Sirrii: A! Baduu fi Qormaata Beekumsa Dhalootaa (HU Exam Source 1756 T/F Q2): Babal'inni ammayyummaa, induustirii, fi aadaan dhihaa beekumsi dhalootaa akka dagatamuufi dhaloota haaraatti osoo hin darbin akka badu taasisaa jira. Kun qormaata guddaa beekumsa dhalootaati.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሀገር-በቀል ዕውቀት መሸርሸርና አደጋዎች (HU Exam Source 1756 T/F Q2)፦ የዘመናዊነት መስፋፋት፣ የኢንዱስትሪ ልማትና ከተሜነት የቃል ማስተላለፍ ሰንሰለቱን በማቋረጥ ወጣቶች ባህላዊ ዕውቀቶችን እንዲጥሉ በማድረግ ለሀገር-በቀል ዕውቀት መጥፋት ዋነኛ ሥጋት ሆነዋል።"
+      }
+    ]
+  }
+}

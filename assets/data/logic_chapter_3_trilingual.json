@@ -1,0 +1,336 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "PHIL 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: Logic and Language",
+      "om": "Boqonnaa 3: Loojikii fi Afaan (Logic and Language)",
+      "am": "ምዕራፍ 3፡ ሎጂክ እና ቋንቋ (Logic and Language)"
+    },
+    "mission": {
+      "en": "Dominate the #1 highest-weighted chapter on Haramaya University Logic Midterms (~50% of the exam!): master Cognitive vs. Emotive meaning, Vagueness vs. Ambiguity, Verbal vs. Factual disputes, Intension vs. Extension ordering, the 5 Types of Definitions, the 7 Definitional Techniques, and the 8 Rules for Lexical Definitions.",
+      "om": "Boqonnaa qormaata Mid Yuunivarsiitii Haramaayaa irratti qabxii guddaa (~50%) qabatu injifadhu: Hiika Cognitive fi Emotive, Vagueness fi Ambiguity, Wal-dhabdee Verbal fi Factual, tartiiba Intension fi Extension, Gosoota Hiikaa 5n, Maloota Hiikaa 7n fi Seerota Lexical Definition 8n.",
+      "am": "በሐረማያ ዩኒቨርሲቲ የሎጂክ ሚድ ፈተናዎች ላይ ከፍተኛውን ድርሻ (~50%) የሚይዘውን ምዕራፍ ይቆጣጠሩ፦ ኮግኒቲቭ እና ኢሞቲቭ ትርጉም፣ ብዥታ (Vagueness) እና ድርብ ትርጉም (Ambiguity)፣ የቃላት እና የተጨባጭ እውነታ ክርክሮች፣ ኢንቴንሽን እና ኤክስቴንሽን፣ 5ቱ የትርጉም ዓይነቶች፣ 7ቱ የትርጉም ዘዴዎች እና 8ቱ የሌክሲካል ትርጉም ሕጎች።"
+    },
+    "root_foundation": {
+      "en": "Why does Logic care so deeply about Language? Because arguments are built from statements, and statements are built from words! Many errors in logic stem from a careless or imprecise use of language. If a word in an argument is blurry (vague), has a hidden double meaning (ambiguous), or uses emotional manipulation (emotive language) to disguise an unproven value claim, the entire logical argument collapses. Chapter 3 gives you the surgical tools to strip away emotional spin, order terms by their attributes (intension) and class members (extension), and define every concept with crystal precision.",
+      "om": "Loojikiin maaliif afaan xiyyeeffannoon qorata? Sababiin isaas falmiin himoota irraa ijaarama, himoonni immoo jechoota irraa ijaaramu! Dogoggorri loojikii hedduun itti fayyadama afaanii of-eggannoo hin qabne irraa madda. Jechi tokko daangaan isaa yoo hin beekamne (vague), hiika lama kan qabu yoo ta'e (ambiguous), ykn miira namaa kan sossobu (emotive) yoo ta'e falmiin sun ni diigama. Boqonnaan 3 meeshaalee jechoota qulqulleessanii hiikan si gonfachiisa.",
+      "am": "ሎጂክ ለምን ለቋንቋ ከፍተኛ ትኩረት ይሰጣል? ምክንያቱም ሙግቶች የሚገነቡት ከዓረፍተ ነገሮች ሲሆን ዓረፍተ ነገሮች ደግሞ ከቃላት ይሠራሉ! ብዙ የሎጂክ ስህተቶች የሚመነጩት ከግድየለሽ ወይም ግልጽ ካልሆነ የቋንቋ አጠቃቀም ነው። አንድ ቃል ድንበሩ ያልለየ (vague)፣ ድርብ ትርጉም ያለው (ambiguous) ወይም በስሜት የሚነዳ (emotive) ከሆነ ሙግቱ ይፈርሳል። ምዕራፍ 3 ቃላትን በትክክል የምንተነትንበትንና የምንተረጉምበትን መሣሪያ ይሰጠናል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌐",
+        "title_en": "1. Philosophy of Language & 6 Approaches to Meaning",
+        "title_om": "1. Falaasama Afaanii fi Ti'ooriiwwan Hiikaa 6n",
+        "title_am": "1. የቋንቋ ፍልስፍና እና 6ቱ የትርጉም ንድፈ-ሐሳቦች"
+      },
+      {
+        "icon": "🗣️",
+        "title_en": "2. Cognitive vs. Emotive Meaning, Vagueness, Ambiguity & Disputes",
+        "title_om": "2. Hiika Cognitive fi Emotive, Vagueness, Ambiguity fi Wal-dhabdee",
+        "title_am": "2. ኮግኒቲቭ እና ኢሞቲቭ ትርጉም፣ ብዥታ፣ ድርብ ትርጉም እና ክርክሮች"
+      },
+      {
+        "icon": "📐",
+        "title_en": "3. Intension (Connotation) vs. Extension (Denotation) of Terms",
+        "title_om": "3. Hiika Intensional (Amala) fi Extensional (Miseensota)",
+        "title_am": "3. የቃላት ኢንቴንሽን (ባህሪያት) እና ኤክስቴንሽን (አባላት)"
+      },
+      {
+        "icon": "🎯",
+        "title_en": "4. Meaning & 5 Types of Definitions (S-L-P-T-P)",
+        "title_om": "4. Maalummaa fi Gosoota Hiikaa 5n (S-L-P-T-P)",
+        "title_am": "4. የትርጉም ምንነት እና 5ቱ የትርጉም ዓይነቶች (S-L-P-T-P)"
+      },
+      {
+        "icon": "🗂️",
+        "title_en": "5. Definitional Techniques (3 Extensional & 4 Intensional) & 8 Lexical Rules",
+        "title_om": "5. Maloota Hiikaa 7n fi Seerota Lexical Definition 8n",
+        "title_am": "5. 7ቱ የትርጉም ዘዴዎች እና 8ቱ የሌክሲካል ትርጉም ሕጎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2016 Midterm Trap)",
+      "question": {
+        "en": "Look at this series of terms from Question 22 of the 2016 E.C. Haramaya Midterm: 'African Students, Sub-Sahara African students, Ethiopian students, Haramaya town students.' In what order are these terms arranged?",
+        "om": "Jechoota qormaata Mid HU 2016 Gaaffii 22 irraa fudhataman kana ilaali: 'African Students, Sub-Sahara African students, Ethiopian students, Haramaya town students.' Tartiiba kamiin kaa'aman?",
+        "am": "በ2016 ዓ.ም የሐረማያ ሚድ ፈተና ጥያቄ 22 ላይ የወጣውን ይህን የቃላት ቅደም ተከተል ይመልከቱ፦ 'African Students, Sub-Sahara African students, Ethiopian students, Haramaya town students.' በምን ዓይነት ቅደም ተከተል ተቀምጠዋል?"
+      },
+      "options": [
+        "A) Increasing extension (because the terms get longer)",
+        "B) Decreasing extension & Increasing intension (group size gets smaller, attributes get more specific)",
+        "C) Decreasing intension (attributes get less specific)",
+        "D) Empty extension"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Welcome to one of Haramaya's favorite midterm traps! Extension means the number of members in the class. There are millions of African students, fewer Sub-Saharan students, fewer Ethiopian students, and only thousands of Haramaya town students. Because the class size shrinks at every step, it is DECREASING EXTENSION (and because each step adds more specific requirements, it is INCREASING INTENSION)!",
+        "om": "✅ Deebii Sirrii: B! Kiyyoo qormaata Mid Haramaayaa isa beekamaa baga barte! Extension jechuun baay'ina miseensota garee sanaati. Baay'inni barattootaa Afrikaa irraa gara magaalaa Haramaayaatti yeroo deemu XINNAA deema; kanaafuu DECREASING EXTENSION dha (amalli addaa dabalaa waan deemuuf immoo INCREASING INTENSION dha)!",
+        "am": "✅ ትክክለኛ መልስ፡ B! እንኳን ወደ ሐረማያ ሚድ ፈተና ዋና ወጥመድ በደህና መጡ! Extension ማለት የቡድኑ አባላት ብዛት ነው። ከአፍሪካ ተማሪዎች ወደ ሐረማያ ከተማ ተማሪዎች ስንሄድ የቡድኑ አባላት ቁጥር እየቀነሰ ይሄዳል፤ ስለዚህ DECREASING EXTENSION (እና ባህሪያቱ እየጠበቡ ስለሚሄዱ INCREASING INTENSION) ነው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "ch3_l1",
+        "title": {
+          "en": "Lesson 1: Philosophy of Language & Approaches to Meaning",
+          "om": "Barnoota 1: Falaasama Afaanii fi Ti'ooriiwwan Hiikaa",
+          "am": "ትምህርት 1፡ የቋንቋ ፍልስፍና እና የትርጉም ንድፈ-ሐሳቦች"
+        },
+        "real_life_hook": {
+          "en": "📱 Campus Library Scenario: Two students sit in the Haramaya library. One studies how Afaan Oromoo, Amharic, and English arrange verbs and grammar rules (Linguistics). The other asks how a sound wave or ink mark can magically represent real objects and truth in the universe (Philosophy of Language).",
+          "om": "📱 Fakkeenya Mana Kitaabaa: Barattoonni lama mana kitaabaa Haramaayaa keessa taa'u. Inni tokko caasluga Afaan Oromoo, Amaariffaa fi Ingiliffaa qorata (Linguistics); inni kaan immoo sagaleen ykn mallattoon waraqaa irraa akkamiin dhugaa addunyaa bakka bu'uu danda'a jedhee qorata (Philosophy of Language).",
+          "am": "📱 የቤተ-መጽሐፍት ምሳሌ፦ በሐረማያ ቤተ-መጽሐፍት ውስጥ ያሉ ሁለት ተማሪዎችን አስብ። አንደኛው የኦሮምኛ፣ የአማርኛ እና የእንግሊዝኛ ሰዋስውን ያጠናል (Linguistics)፤ ሁለተኛው ደግሞ ቃላት እንዴት በዓለም ላይ ያለውን እውነታ ሊወክሉ ይችላሉ ብሎ ይጠይቃል (Philosophy of Language)።"
+        },
+        "key_points": [
+          {
+            "badge": "🌐 Philosophy of Language vs. Linguistics",
+            "en": "• Philosophy of Language: The reasoned inquiry into the origins of language, the nature of meaning, the usage and cognition of language, and the relationship between language and reality.\n• Semiotics: The study of sign processes in communication and how symbols draw attention to signified content.\n• Linguistics (Noam Chomsky): Focuses on grammar and syntax (rules governing sentence structure). Chomsky proposed 'Universal Grammar' (innate linguistic principles shared by all humans), distinguishing 'I-languages' (internal mental rules) from 'E-languages' (external usage within a speech community).\n• Semantic Holism: Holds that meaning is not associated with a single isolated word or sentence, but can only be attributed to a whole language.",
+            "om": "• Philosophy of Language: Madda afaanii, maalummaa hiikaa (meaning), hubannoo afaanii fi hariiroo afaanii fi dhugaa (reality) gidduu jiru sababaan qorata.\n• Semiotics: Qorannoo mallattoolee (symbols) fi akkamiin hiikni akka ijaaramuu fi hubatamu qoratudha.\n• Linguistics (Noam Chomsky): Caasluga (grammar & syntax) qorata. Chomsky 'Universal Grammar' (dandeettii afaanii uumamaan namni qabu), 'I-languages' (seera keessoo sammuu) fi 'E-languages' (itti fayyadama hawaasa keessaa) addaan baase.\n• Semantic Holism: Hiikni jecha tokko qofaan osoo hin taane guutummaa afaanichaatiin murtaa'a jedha.",
+            "am": "• Philosophy of Language፦ የቋንቋን አመጣጥ፣ የትርጉምን ምንነት፣ የቋንቋ አጠቃቀምን እና በቋንቋና በእውነታ መካከል ያለውን ግንኙነት ያጠናል።\n• Semiotics፦ በተግባቦት ውስጥ የምልክቶችን (symbols) ሂደትና ትርጉም እንዴት እንደሚገነባ የሚያጠና ዘርፍ ነው።\n• Linguistics (Noam Chomsky)፦ በሰዋስው (grammar & syntax) ላይ ያተኩራል። ቾምስኪ 'Universal Grammar' (ተፈጥሯዊ የቋንቋ ችሎታ)፣ 'I-languages' (ውስጣዊ የአእምሮ ሕጎች) እና 'E-languages' (ማኅበራዊ አጠቃቀም) የሚሉ ጽንሰ-ሐሳቦችን አቅርቧል።\n• Semantic Holism፦ ትርጉም ለአንድ ነጠላ ቃል ብቻ ሳይሆን ለአጠቃላይ ቋንቋው የሚሰጥ ነው ይላል።"
+          },
+          {
+            "badge": "🏛️ History & 6 Philosophical Approaches to Meaning",
+            "en": "• Ancient & Medieval Roots: Plato argued names are determined by nature (phonemes). Aristotle proposed Nominalism (predicates abstracted from similarities) and moderate Realism. The Stoics distinguished 5 parts of speech and the 'lektón' (proposition). Medieval Scholastics studied vagueness, ambiguity, and categorematic vs. syncategorematic words.\n• Conceptual vs. Associative Meaning: Conceptual meaning refers to the definitions of words themselves; Associative meaning refers to individual mental understandings.\n• 6 Philosophical Theories of Meaning:\n  1. Idea Theories (Locke, Berkeley, Hume): Meanings are purely mental contents provoked by signs (semantic internalism).\n  2. Truth-Conditional Theories (Frege): Meaning is the conditions under which an expression may be true or false.\n  3. Use Theories (Wittgenstein): Meaning involves speech acts and social utterances.\n  4. Reference Theories (Burge, Kripke): Meaning equals the real-world objects connected to signs (semantic externalism).\n  5. Verificationist Theories (Logical Positivists): Meaning of a sentence is its method of verification or falsification.\n  6. Pragmatist Theories: Meaning is determined by the practical consequences of its application.",
+            "om": "• Seenaa: Pilaatoon maqaan uumamaan murtaa'a jedhe; Aristootil Nominalism fi moderate Realism dhiyeesse; Stoics kutaa dubbii 5 fi 'lektón' (proposition) addaan baasan.\n• Ti'ooriiwwan Hiikaa 6n:\n  1. Idea Theories (Locke, Berkeley, Hume): Hiikni yaada sammuu keessatti mallattoon uumamudha.\n  2. Truth-Conditional (Frege): Haala himni tokko dhugaa ykn soba itti ta'udha.\n  3. Use Theories (Wittgenstein): Hiikni itti fayyadama hawaasa keessaa (speech acts) irraa argama.\n  4. Reference Theories (Kripke, Burge): Wantoota qabatamaa addunyaa keessaa mallattoo sanaan walqabatan.\n  5. Verificationist (Logical Positivists): Mala himni tokko dhugaa ykn soba ta'uun itti mirkanaa'u.\n  6. Pragmatist: Bu'aa qabatamaa hojiirra oolmaa himichaa.",
+            "am": "• ታሪካዊ ዳራ፦ ፕላቶ ስሞች በተፈጥሮ ይወሰናሉ አለ፤ አริስቶትል Nominalism እና moderate Realism አቀረበ፤ ስቶይኮች 5 የንግግር ክፍሎችንና 'lektón' (proposition) ለዩ።\n• 6ቱ የትርጉም ንድፈ-ሐሳቦች፦\n  1. Idea Theories (Locke, Berkeley, Hume)፦ ትርጉም በአእምሮ ውስጥ የሚፈጠር ሐሳብ ነው።\n  2. Truth-Conditional (Frege)፦ አንድ ዓረፍተ ነገር እውነት ወይም ሐሰት የሚሆንበት ሁኔታ ነው።\n  3. Use Theories (Wittgenstein)፦ ትርጉም የሚገኘው ከማኅበራዊ አጠቃቀሙ ነው።\n  4. Reference Theories (Burge, Kripke)፦ ቃሉ በዓለም ላይ የሚወክለው ተጨባጭ ነገር ነው።\n  5. Verificationist (Logical Positivists)፦ የሚረጋገጥበት የሙከራ ዘዴ ነው።\n  6. Pragmatist፦ በተግባር የሚያስገኘው ውጤት ነው።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Shortcut: For Analytic Philosophers, Philosophy of Language deals with 4 central problems: nature of meaning, language use, language cognition, and the link between language, logic, and reality.",
+          "om": "🦅 Mala Qormaataa Risaa: Falaasama Xiinxalaa (Analytic Philosophy) keessatti Falaasamni Afaanii dhimmoota 4 irratti xiyyeeffata: maalummaa hiikaa, itti fayyadama afaanii, hubannoo afaanii, fi hariiroo afaan, loojikii fi dhugaa gidduu jiru.",
+          "am": "🦅 የፈተና አቋራጭ፦ ለአናಲಿቲክ ፈላስፎች የቋንቋ ፍልስፍና በ4 ነጥቦች ላይ ያተኩራል፦ የትርጉም ምንነት፣ የቋንቋ አጠቃቀም፣ የቋንቋ ግንዛቤ፣ እና በቋንቋ፣ ሎጂክና እውነታ መካከል ያለው ግንኙነት።"
+        }
+      },
+      {
+        "lesson_id": "ch3_l2",
+        "title": {
+          "en": "Lesson 2: Cognitive vs. Emotive Meaning, Vagueness, Ambiguity & Disputes",
+          "om": "Barnoota 2: Hiika Cognitive fi Emotive, Vagueness, Ambiguity fi Wal-dhabdee",
+          "am": "ትምህርት 2፡ ኮግኒቲቭ እና ኢሞቲቭ ትርጉም፣ ብዥታ፣ ድርብ ትርጉም እና ክርክሮች"
+        },
+        "real_life_hook": {
+          "en": "🔍 The Museum Trap (HU 2016 Midterm Q3): 'I phoned the museum and the curator said that picture taking is permitted. So, when I visit the museum today, I should be allowed to take some of George's pictures home with me.' Spotting that 'picture taking' is AMBIGUOUS (photographing vs. carrying paintings home) is an instant exam point!",
+          "om": "🔍 Kiyyoo Muuziyamii (Qormaata Mid HU 2016 Q3): 'Hooggantichi muuziyamii picture taking ni eeyyamama jedhe; kanaafuu har'a fakkiiwwan George fudhadheen manatti gala.' Gaaleen 'picture taking' jedhu AMBIGUOUS (kaameraan suuraa kaafachuu vs. fakkii keenyan irraa fudhachuu) ta'uu beekuun qabxii qormaataa siif mirkaneessa!",
+          "am": "🔍 የሙዚየሙ ወጥመድ (የ2016 ሚድ ፈተና Q3)፦ 'የሙዚየሙ ኃላፊ picture taking ይፈቀዳል አለ፤ ስለዚህ የጆርጅን ሥዕሎች ወደ ቤቴ መውሰድ ይፈቀድልኛል።' እዚህ ላይ 'picture taking' (ፎቶ ማንሳት ወይስ ሥዕል ነቅሎ መውሰድ?) AMBIGUOUS (ድርብ ትርጉም ያለው) መሆኑን መለየት ነጥብ ያስገኛል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧠 Cognitive vs. 🔥 Emotive Meaning & Value Claims (HU 2014 Q10)",
+            "en": "• Cognitive Meaning: Terminology that conveys objective facts and information (e.g., 'legal', 'thirty-six states', 'humans' — 2014 Q10). Logic is concerned chiefly with cognitive meaning!\n• Emotive Meaning: Terminology that expresses or evokes feelings (e.g., 'cruel', 'inhuman', 'slaughtered', 'horror', 'shocking cruelty', 'grinding poverty', 'starvation').\n• Value Claims: A claim that something is good, bad, right, wrong, better, or worse. People use emotive language as 'clothing' to hide value claims so listeners swallow them without evidence (a 'steamroller' quality). Logicians must disengage the value claim and rewrite it in neutral cognitive language!",
+            "om": "• Cognitive Meaning: Jechoota odeeffannoo qabatamaa dabarsan (fkn: 'legal', 'humans' — 2014 Q10). Loojikiin irra caalaa Cognitive meaning irratti xiyyeeffata!\n• Emotive Meaning: Jechoota miira ibsan ykn kakaasan (fkn: 'cruel', 'horror', 'shocking cruelty', 'starvation').\n• Value Claims: Wanti tokko gaarii, badaa, sirrii ykn dogoggora jechuun madaaluu. Namoonni ragaa dhiyeessuu baqachuuf jechoota emotive uffisanii dhiyeessu.",
+            "am": "• Cognitive Meaning፦ ተጨባጭ መረጃን የሚያስተላልፉ ቃላት (ምሳሌ፦ 'legal', 'humans' — 2014 Q10)። ሎጂክ በዋናነት በኮግኒቲቭ ትርጉም ላይ ያተኩራል!\n• Emotive Meaning፦ ስሜትን የሚገልጹ ወይም የሚቀሰቅሱ ቃላት (ምሳሌ፦ 'cruel', 'horror', 'grinding poverty', 'starvation')።\n• Value Claims፦ አንድ ነገር ጥሩ ወይም መጥፎ ነው የሚል ግምገማ።"
+          },
+          {
+            "badge": "🌫️ Vagueness vs. 🔀 Ambiguity (HU 2014 Q4, Q28 & 2016 Q2, Q3)",
+            "en": "• Vague Expression: Meaning is hazy, obscure, and imprecise, allowing a continuous range of interpretations with borderline cases where it is impossible to tell if the term applies (e.g., 'love', 'happiness', 'peace', 'fresh', 'rich', 'poor', 'normal', 'tall', 'elderly').\n• Ambiguous Expression: Can be interpreted as having two or more clearly distinct meanings in a given context (a mix-up of otherwise clear meanings). Examples: 'light', 'mad', 'bank', 'sound', 'critical', 'pride' (2016 Q2), 'picture taking' (2016 Q3), 'crazy' (2014 Q4).\n• Context Shift: Words like 'slow', 'light', 'fast', and 'rich' can be ambiguous in one context and vague in another!",
+            "om": "• Vague (Daangaa Hin Qabne): Hiikni isaa laafaa fi daangaa ifaa kan hin qabnedha (borderline cases). Fkn: 'fresh', 'rich', 'poor', 'tall', 'elderly'.\n• Ambiguous (Hiika Adda Addaa 2+): Galumsa tokko keessatti hiika ifaa lamaa fi isaa ol kan qabudha. Fakkeenya Qormaata HU: 'pride' (kabaja hojii vs. cubbuu — 2016 Q2), 'picture taking' (2016 Q3), 'crazy' (nama bashannansiisaa vs. dhukkubsataa sammuu — 2014 Q4).",
+            "am": "• Vague (ብዥታ)፦ ድንበሩ ያልለየና የት ላይ እንደሚጀምር ወይም እንደሚያበቃ የማይታወቅ (borderline cases)። ምሳሌ፦ 'fresh', 'rich', 'poor', 'tall', 'elderly'።\n• Ambiguous (ድርብ ትርጉም)፦ ከሁለትና ከዚያ በላይ የተለያዩ ግልጽ ትርጉሞች ያሉት ቃል። የሐረማያ ፈተና ምሳሌዎች፦ 'pride' (2016 Q2)፣ 'picture taking' (2016 Q3)፣ 'crazy' (2014 Q4)።"
+          },
+          {
+            "badge": "⚔️ Verbal Disputes vs. Factual Disputes (HU 2014 Q29)",
+            "en": "• Verbal Dispute: A conflict that arises over the meaning of language—either due to vagueness (e.g., Kassa & Jemal arguing whether spanking is 'abuse' or 'discipline') or ambiguity (e.g., Mullu & Worku arguing whether Dagim is 'guilty' in the moral vs. legal sense). Resolved by supplying a clear definition!\n• Factual Dispute: A genuine disagreement over the truth or falsity of factual claims (e.g., Debebe & Maru arguing whether Fisseha actually stole the computer).",
+            "om": "• Verbal Dispute: Wal-dhabdee hiika jechootaa (vagueness ykn ambiguity) irraa ka'u (fkn: 'abuse' vs. 'discipline', ykn 'guilty' naamusa vs. seera). Hiika jechichaa kennuun furama!\n• Factual Dispute: Wal-dhabdee dhugaa qabatamaa (facts) irratti ka'u (fkn: Fissehaan kompiitara hateera moo hin hanne?).",
+            "am": "• Verbal Dispute፦ በቃላት ትርጉም (በvagueness ወይም በambiguity) ምክንያት የሚፈጠር አለመግባባት (ለምሳሌ፦ 'abuse' እና 'discipline' ወይም 'guilty')።\n• Factual Dispute፦ በተጨባጭ እውነታዎች (facts) መኖርና አለመኖር ላይ የሚነሳ ክርክር።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Rule: When a fallacy or argument plays tricks using a double meaning ('pride', 'crazy', 'picture taking'), ALWAYS pick AMBIGUOUS! When a policy or law needs an exact cutoff ('elderly', 'poor', 'fresh'), the problem is VAGUENESS!",
+          "om": "🦅 Seera Qormaataa Risaa: Falmiin tokko jecha hiika lama qabu ('pride', 'crazy', 'picture taking') yoo fayyadame YEROO HUNDA AMBIGUOUS filadhu! Daangaan jecha tokkoo yoo wallaalame ('elderly', 'poor') immoo VAGUENESS dha!",
+          "am": "🦅 የንስር የፈተና ሕግ፦ አንድ ሙግት ድርብ ትርጉም ያለው ቃል ('pride', 'crazy', 'picture taking') ሲጠቀም ሁሌም AMBIGUOUS ምረጥ! ድንበሩ ያልለየ ቃል ('elderly', 'poor') ሲሆን ደግሞ VAGUENESS ነው!"
+        }
+      },
+      {
+        "lesson_id": "ch3_l3",
+        "title": {
+          "en": "Lesson 3: The Intension and Extension of Terms",
+          "om": "Barnoota 3: Intension (Amala) fi Extension (Miseensota) Jechootaa",
+          "am": "ትምህርት 3፡ የቃላት ኢንቴንሽን እና ኤክስቴንሽን"
+        },
+        "real_life_hook": {
+          "en": "🦄 The Unicorn Proof: How do you know that 'Unicorn' has zero living members on Earth? Because you first know its attributes (four-legged horse-like animal with a single forehead horn)! That proves the #1 law of Lesson 3: INTENSION (attributes) determines EXTENSION (class members)!",
+          "om": "🦄 Ragaa Unicorn: 'Unicorn' addunyaa irra akka hin jirre (miseensa 0 akka qabu) akkamiin beekta? Dura amala isaa (farda gaanfa tokko adda irraa qabu) waan beektuufi! Kun seera #1ffaa mirkaneessa: INTENSION (amalli) EXTENSION (miseensota) murteessa!",
+          "am": "🦄 የዩኒኮርን ማረጋገጫ፦ 'Unicorn' በምድር ላይ አንድም አባል እንደሌለው እንዴት አወቅህ? አስቀድመህ ባህሪያቱን (አንድ ቀንድ ያለው ፈረስ መሰል እንስሳ) ስለምታውቅ ነው! ይህም ወርቃማውን ሕግ ያረጋግጣል፦ INTENSION (ባህሪያት) የEXTENSIONን (አባላት) ምንነት ይወስናል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏷️ Terms vs. Non-Terms & Use vs. Mention",
+            "en": "• Term: Any word or arrangement of words that may serve as the SUBJECT of a statement. Consists of:\n  1. Proper Names ('Abebe', 'South Ethiopia', 'The Ethiopian Parliament', 'Girmaa Gamachuu')\n  2. Common Names ('Animal', 'Activity', 'Person', 'House')\n  3. Descriptive Phrases ('First Prime Minister of Ethiopia', 'Author of Oromay', 'Those who study hard')\n• Non-Terms: Verbs ('craves'), non-substantive adjectives ('dictatorial'), adverbs ('runs quickly'), prepositions ('above and beyond'), conjunctions ('moreover').\n• Use vs. Mention: In \"'Wherever' is an eight-letter word\", the quoted word is MENTIONED (not used).",
+            "om": "• Term: Jecha ykn gaalee hima keessatti MATIMA (Subject) ta'uu danda'u. Isaanis: Proper Names ('Abebe', 'Girmaa Gamachuu'), Common Names ('Animal', 'House'), fi Descriptive Phrases ('Author of Oromay', 'Those who study hard').\n• Non-Terms: Verbs ('craves'), adjectives ('dictatorial'), adverbs ('runs quickly'), prepositions, fi conjunctions.",
+            "am": "• Term፦ በዓረፍተ ነገር ውስጥ ባለቤት (Subject) መሆን የሚችል ቃል ወይም ሐረግ (Proper Names, Common Names, Descriptive Phrases)።\n• Non-Terms፦ ግሶች፣ ተውሳከ ግሶች፣ መስተዋድዶችና አያያዦች Term አይደሉም።"
+          },
+          {
+            "badge": "🧬 Intension vs. Extension & Empty Extension (HU 2016 Q21 & 2014 Q27)",
+            "en": "• Intensional Meaning (Intension / Connotation / Sense): The qualities or attributes that the term connotes. Logicians use 'Conventional Connotation' (objective public attributes) so meaning stays constant from person to person.\n• Extensional Meaning (Extension / Denotation / Reference): The members of the class that the term denotes. Can fluctuate over time!\n• Empty (Null) Extension: Terms that denote the empty ('null') class with NO existing members (e.g., 'unicorn', 'currently living dodo bird', 'current King of France'). They have empty extension, but NOT empty intension! (⚠️ HU 2016 Q21 Trap: 'Red Fox' is NOT empty extension!).\n• Golden Rule (HU 2014 Q27): INTENSION DETERMINES EXTENSION (even for proper names via shorthand descriptions or Kripke's causal chain of events).",
+            "om": "• Intension (Connotation): Amaloota jechi sun ibsu (Conventional Connotation).\n• Extension (Denotation): Miseensota garee jechi sun bakka bu'u.\n• Empty Extension: Jechoota yeroo ammaa miseensa hin qabne ('unicorn', 'currently living dodo bird', 'current King of France'). ⚠️ Kiyyoo HU 2016 Q21: 'Red Fox' empty extension MITI!\n• Seera Warqee (HU 2014 Q27): INTENSION'tu EXTENSION murteessa!",
+            "am": "• Intension (Connotation)፦ ቃሉ የሚገልጻቸው ባህሪያት (Conventional Connotation)።\n• Extension (Denotation)፦ የወገኑ አባላት።\n• Empty Extension፦ በአሁኑ ጊዜ አባላት የሌላቸው ቃላት ('unicorn', 'dodo bird', 'current King of France'፤ ⚠️ የ2016 Q21 ወጥመድ፦ 'Red Fox' ዛሬም ስላለ Empty extension አይደለም!)።\n• ወርቃማው ሕግ (2014 Q27)፦ Intension የExtensionን ምንነት ይወስናል!"
+          },
+          {
+            "badge": "📐 Ordering Terms: Increasing vs. Decreasing (HU 2016 Q22 & Q25)",
+            "en": "• Increasing Intension (= Decreasing Extension): Each term connotes MORE attributes (gets more specific) and denotes FEWER members (class size gets smaller).\n  - Module Example: animal ➔ mammal ➔ feline ➔ tiger.\n  - HU 2016 Q22 Example: African Students ➔ Sub-Sahara African students ➔ Ethiopian students ➔ Haramaya town students.\n• Increasing Extension (= Decreasing Intension): Class size gets LARGER, attributes get LESS specific (tiger ➔ feline ➔ mammal ➔ animal).\n• Two Exceptions to Inverse Relation: (1) Empty extension series ('unicorn ➔ unicorn with blue eyes...') where intension increases but extension stays 0; (2) Unchanging extension series ('living human being ➔ living human being with a genetic code and a brain...').",
+            "om": "• Increasing Intension (= Decreasing Extension): Amalli dabalaa deema (caalaatti adda ba'a), baay'inni miseensotaa XINNAA deema.\n  - Fkn Moojulii: animal ➔ mammal ➔ feline ➔ tiger.\n  - Fkn Qormaata HU 2016 Q22: African Students ➔ Sub-Sahara African students ➔ Ethiopian students ➔ Haramaya town students.\n• Increasing Extension (= Decreasing Intension): Miseensonni DABALAA deemu (tiger ➔ feline ➔ mammal ➔ animal).",
+            "am": "• Increasing Intension (= Decreasing Extension)፦ ባህሪያቱ እየጨመሩ (እየጠበቡ)፣ የአባላቱ ብዛት ደግሞ እየቀነሰ ይሄዳል።\n  - የሞጁሉ ምሳሌ፦ animal ➔ mammal ➔ feline ➔ tiger።\n  - የ2016 Q22 ምሳሌ፦ African Students ➔ Sub-Sahara African students ➔ Ethiopian students ➔ Haramaya town students።\n• Increasing Extension (= Decreasing Intension)፦ የአባላቱ ቁጥር እየጨመረ ይሄዳል (tiger ➔ feline ➔ mammal ➔ animal)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Memory Trick: Think of EXTENSION as 'EX-ternal Crowd Size'. If the crowd of people/animals is getting smaller from left to right (Africa -> Ethiopia -> Haramaya), Extension is DECREASING!",
+          "om": "🦅 Mala Yaadannoo Risaa: EXTENSION jechuun 'Baay'ina Jamaa (Crowd Size)' jedhii yaadi. Jamaan sun bitaa gara mirgaatti yoo xiqqaachaa deeme (Afrikaa -> Itoophiyaa -> Haramaayaa), Extension DECREASING dha!",
+          "am": "🦅 የንስር ማስታወሻ፦ EXTENSION ማለት 'የሕዝቡ/የአባላቱ ብዛት' ብለህ አስብ። ከግራ ወደ ቀኝ ቁጥሩ እየቀነሰ ከሄደ (አፍሪካ -> ኢትዮጵያ -> ሐረማያ)፣ Extension DECREASING ነው!"
+        }
+      },
+      {
+        "lesson_id": "ch3_l4",
+        "title": {
+          "en": "Lesson 4: Meaning, Types & Purposes of Definitions (S-L-P-T-P)",
+          "om": "Barnoota 4: Maalummaa fi Gosoota Hiikaa 5n (S-L-P-T-P)",
+          "am": "ትምህርት 4፡ የትርጉም ምንነት እና 5ቱ የትርጉም ዓይነቶች (S-L-P-T-P)"
+        },
+        "real_life_hook": {
+          "en": "🏆 5 Guaranteed Points on the HU Midterm: Look at Part Three of the 2016 E.C. Haramaya Midterm (Questions 26 to 30)—every single question in the Matching section is the 5 Types of Definitions (Stipulative, Lexical, Précising, Theoretical, Persuasive)!",
+          "om": "🏆 Qabxii Mirkanaa'aa 5 Qormaata Mid HU Irratti: Qormaata Mid HU 2016 Kutaa 3ffaa (Gaaffii 26–30) ilaali—gaaffileen walitti firoomsuu 5n hundinuu Gosoota Hiikaa 5n (Stipulative, Lexical, Précising, Theoretical, Persuasive) irraa bahan!",
+          "am": "🏆 በሐረማያ ሚድ ፈተና የተረጋገጠ 5 ነጥብ፦ የ2016 ዓ.ም የሐረማያ ሚድ ፈተና ክፍል 3 (ጥያቄ 26–30) ሙሉ በሙሉ የወጣው ከ5ቱ የትርጉም ዓይነቶች (Stipulative, Lexical, Précising, Theoretical, Persuasive) ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🧩 Definiendum vs. Definiens",
+            "en": "• Definiendum: The word or group of words that is supposed to be defined (e.g., 'Tiger').\n• Definiens: The word or group of words that does the defining (everything after the word 'means').",
+            "om": "• Definiendum: Jecha hiikamuu barbaadame (fkn: 'Tiger').\n• Definiens: Jechoota hiika kennan (wanta jecha 'means' jedhu booda dhufu).",
+            "am": "• Definiendum፦ የሚተረጎመው ቃል (ምሳሌ፦ 'Tiger')።\n• Definiens፦ ትርጉሙን የሚሰጡት ቃላት (ከ'means' በኋላ ያለው ክፍል)።"
+          },
+          {
+            "badge": "🎯 The 5 Types of Definitions (Memorize: S-L-P-T-P)",
+            "en": "1. Stipulative Definition: Assigns a meaning to a word for the FIRST time (coining a new word or secret code). Purely arbitrary—neither true nor false! Examples: 'Tigon', 'Liger', 'Tora, Tora, Tora', 'Operation Desert Storm', and HU 2016 Q26: \"Let us use the word 'grellow' to mean the color of things that are either green or yellow.\"\n2. Lexical Definition: Reports the meaning a word ALREADY has in a language (dictionary definition). Can be true or false; its main purpose is to eliminate AMBIGUITY! Example (HU 2014 Q2 & 2016 Q27): \"'Immanent' means existing or remaining within, that is, inherent.\"\n3. Précising Definition: Reduces the VAGUENESS of a word so we can decide if it applies in legal, medical, scientific, or policy contexts (NOT arbitrary!). Examples: 'Poor' (<$4,000 income), 'Moment of death' (brain stops), HU 2014 Q3: \"'The elderly' means citizens over 92 years of age\", and HU 2016 Q28: \"'Velocity' means rate of motion in a particular direction.\"\n4. Theoretical Definition: Assigns a meaning by suggesting a scientific or philosophical theory that entails deductive consequences and experiments (proposals, neither true nor false). Examples: 'Heat' (random motion of molecules), Leibniz's 'substance/monads', Mill's 'good', and HU 2016 Q29: \"'Gravity' means a force that results from the universal attraction that every particle of matter has...\"\n5. Persuasive Definition: Assigns an emotionally charged or value-laden meaning to engender a favorable or unfavorable attitude (used in political speeches). Examples: 'Abortion', 'Taxation', and HU 2016 Q30: \"'Liberal' means a genuine humanitarian committed to the goals of adequate housing...\"",
+            "om": "1. Stipulative Definition: Jecha haaraaf yeroo JALQABAATIIF hiika kennuu (dhugaa ykn soba hin jedhamu). Fkn: 'Tigon', 'Liger', fi Qormaata HU 2016 Q26: 'Grellow' (green or yellow).\n2. Lexical Definition: Hiika jechi tokko duraan afaan keessatti qabu (dictionary) ibsa; dhugaa ykn soba ta'uu danda'a; AMBIGUITY balleessa! Fkn (HU 2014 Q2 & 2016 Q27): \"'Immanent' means existing or remaining within, that is, inherent.\"\n3. Précising Definition: VAGUENESS (daangaa dhabuu) jecha tokkoo seeraaf, yaalaaf ykn saayinsiif jecha murteessuu. Fkn: 'Poor' (<$4,000), HU 2014 Q3 ('The elderly' = >92 years), fi HU 2016 Q28 ('Velocity' = rate of motion in a particular direction).\n4. Theoretical Definition: Ti'oorii saayinsii ykn falaasamaa irratti hundaa'uun hiikuu. Fkn: 'Heat', fi HU 2016 Q29 ('Gravity' = universal attraction of particles).\n5. Persuasive Definition: Jechoota miira kakaasaniin ilaalcha gaarii ykn badaa uumuu. Fkn: 'Abortion', 'Taxation', fi HU 2016 Q30 ('Liberal' = genuine humanitarian...).",
+            "am": "1. Stipulative Definition፦ ለአዲስ ቃል ለመጀመሪያ ጊዜ ትርጉም መስጠት (እውነት ወይም ሐሰት አይባልም)። ምሳሌ፦ 'Tigon', 'Liger' እና የ2016 Q26፦ 'Grellow' (green or yellow)።\n2. Lexical Definition፦ ቃሉ በቋንቋው ውስጥ ቀድሞ ያለውን የመዝገበ-ቃላት ትርጉም ይገልጻል፤ Ambiguityን ያስወግዳል! ምሳሌ (2014 Q2 & 2016 Q27)፦ \"'Immanent' means existing or remaining within, that is, inherent.\"\n3. Précising Definition፦ የቃላትን ብዥታ (Vagueness) ለሕግ፣ ለሕክምና ወይም ለሳይንስ በትክክል መወሰን። ምሳሌ፦ 'Poor' (<$4,000)፣ የ2014 Q3 ('The elderly' = >92 years) እና የ2016 Q28 ('Velocity')።\n4. Theoretical Definition፦ በሳይንሳዊ ወይም ፍልስፍናዊ ንድፈ-ሐሳብ መተርጎም። ምሳሌ፦ 'Heat' እና የ2016 Q29 ('Gravity')።\n5. Persuasive Definition፦ በስሜት ቀስቃሽ ቃላት አዎንታዊ ወይም አሉታዊ አመለካከት መፍጠር። ምሳሌ፦ 'Abortion', 'Taxation' እና የ2016 Q30 ('Liberal' = genuine humanitarian)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Lexical eliminates AMBIGUITY; Précising reduces VAGUENESS! Stipulative and Theoretical definitions are NEITHER true nor false!",
+          "om": "🦅 Furtuu Qormaataa Risaa: Lexical'n AMBIGUITY balleessa; Précising'n VAGUENESS hir'isa! Stipulative fi Theoretical dhugaa ykn soba HIN jedhaman!",
+          "am": "🦅 የፈተና ቁልፍ፦ Lexical ድርብ ትርጉምን (Ambiguity) ያስወግዳል፤ Précising ብዥታን (Vagueness) ይቀንሳል! Stipulative እና Theoretical እውነት ወይም ሐሰት አይባሉም!"
+        }
+      },
+      {
+        "lesson_id": "ch3_l5",
+        "title": {
+          "en": "Lesson 5: Definitional Techniques (Extensional & Intensional) & 8 Lexical Rules",
+          "om": "Barnoota 5: Maloota Hiikaa 7n fi Seerota Lexical Definition 8n",
+          "am": "ትምህርት 5፡ 7ቱ የትርጉም ዘዴዎች እና 8ቱ የሌክሲካል ትርጉም ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "🪤 The #1 Haramaya Exam Trap (Enumerative vs. Subclass): Why did HU Mid 2016 mark 'Planet means Mercury, Venus, Earth' as ENUMERATIVE (Q12), while marking 'Professional means engineers, doctors, teachers' (Q8) and 'Feline means tigers, panthers, lions, leopards' (Q20) as SUBCLASS? Because Mercury and Earth are single INDIVIDUALS, whereas doctors and tigers are whole SUB-GROUPS!",
+          "om": "🪤 Kiyyoo Qormaata Haramaayaa #1ffaa (Enumerative vs. Subclass): Qormaata Mid 2016 irratti 'Planet = Mercury, Venus, Earth' maaliif ENUMERATIVE (Q12) jedhamee, 'Professional = engineers, doctors, teachers' (Q8) fi 'Feline = tigers, lions' (Q20) immoo SUBCLASS jedhame? Sababiin isaas Mercury fi Earth maqaa DHUUNFAA (individual members) yoo ta'an, doctors fi tigers garuu GAREEWWAN (subclasses) waan ta'aniifi!",
+          "am": "🪤 የሐረማያ ፈተና ቁጥር 1 ወጥመድ (Enumerative vs. Subclass)፦ በ2016 ሚድ ፈተና ላይ 'Planet = Mercury, Venus, Earth' ለምን ENUMERATIVE (Q12) ተብሎ፣ 'Professional = engineers, doctors, teachers' (Q8) እና 'Feline = tigers, lions' (Q20) ደግሞ SUBCLASS ተባሉ? ምክንያቱም ሜርኩሪና መሬት ነጠላ የግል ስሞች ሲሆኑ፣ ዶክተሮችና ነብሮች ግን ንዑስ ቡድኖች (subclasses) ስለሆኑ ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "📦 3 Extensional (Denotative) Techniques (D-E-S)",
+            "en": "Assign meaning by indicating the members of the class:\n1. Demonstrative (Ostensive) Definition: Pointing physically to members ('Chair means this and this'). Most primitive and limited (objects must be available to point at).\n2. Enumerative Definition: Naming INDIVIDUAL members of the class ('Actor means Abebe Balicha, Samsom Taddesse, Mahder Assefa'; 'Planet means Mercury, Venus, Earth' — 2016 Q12; 'Regional state means Afar, Harari, Oromia' — 2014 Q24; 2022 COC Q28).\n3. Definition by Subclass: Naming SUBCLASSES (groups) of the class ('Tree means oak, pine, elm...'; 'Fictional work means poem, play, novel, short story'; 'Feline means tigers, panthers, lions, leopards...' — 2014 Q1 & 2016 Q20; 'Professional means engineers, doctors, teachers...' — 2016 Q8; 'Living thing means plants and animals' — 2014 Q22).\n⚠️ Crucial Rule: Because Intension determines Extension (not vice versa), extensional definitions can NEVER serve as Précising definitions!",
+            "om": "Miseensota garee sanaa agarsiisuun hiika kennu:\n1. Demonstrative (Ostensive): Qubaan akeekuu ('Chair means this').\n2. Enumerative: Miseensota DHUUNFAA maqaa dhahuun tarreessuu ('Actor = Abebe Balicha...'; 'Planet = Mercury, Venus, Earth' — 2016 Q12; 'Regional state = Afar, Harari, Oromia' — 2014 Q24; 2022 COC Q28).\n3. Definition by Subclass: GAREEWWAN xixiqqoo (subclasses) maqaa dhahuu ('Feline = tigers, lions...' — 2014 Q1 & 2016 Q20; 'Professional = engineers, doctors...' — 2016 Q8; 'Living thing = plants and animals' — 2014 Q22).",
+            "am": "የወገኑን አባላት በማመልከት ትርጉም ይሰጣሉ፦\n1. Demonstrative (Ostensive)፦ በጣት እያሳዩ መተርጎም።\n2. Enumerative፦ ግለሰባዊ አባላትን በስም መዘርዘር ('Planet = Mercury, Venus, Earth' — 2016 Q12፤ 'Regional state = Afar, Harari, Oromia' — 2014 Q24፤ 2022 COC Q28)።\n3. Definition by Subclass፦ ንዑስ ቡድኖችን መጥቀስ ('Feline = tigers, lions...' — 2014 Q1 & 2016 Q20፤ 'Professional = engineers, doctors...' — 2016 Q8፤ 'Living thing = plants and animals' — 2014 Q22)።"
+          },
+          {
+            "badge": "🧬 4 Intensional (Connotative) Techniques (S-E-O-G)",
+            "en": "Assign meaning by indicating the qualities/attributes a word connotes:\n1. Synonymous Definition: Definiens is a SINGLE word synonym ('Physician' means doctor; 'Observe' means see; 'Demolish' means destroy — 2014 Q21). Can ONLY produce Lexical definitions!\n2. Etymological Definition: Discloses the word's ancestry/root in its own and other languages ('License' < Latin licere; 'Principle' < Latin principium; 'Polygon' < Greek poly + ganos; 'Angel' < Greek angelos — 2014 Q25; 'Tale' < Old English talu — 2021 COC Q13).\n3. Operational Definition: Specifies an experimental procedure using 'if and only if' ('Harder than' = scratches when rubbed; 'Acid' = litmus paper turns red; 'Translucent' = if and only if when held up to a strong light some light comes through — 2014 Q23).\n4. Definition by Genus and Difference: Combines a Specific Difference (attribute) + Genus (larger class) to identify a Species. Most effective technique—can produce ALL 5 types of definitions! Examples:\n  - 'Ice' (Species) = frozen (Difference) + water (Genus)\n  - 'Daughter' (Species) = female (Difference) + offspring (Genus)\n  - 'Husband' (Species) = married (Difference) + man (Genus)\n  - 'Puppy' (Species) = young (Difference) + dog (Genus) — HU 2016 Q19!",
+            "om": "Amaloota jechichaa ibsuun hiika kennu:\n1. Synonymous: Jecha tokko qofaan hiika walfakkaataa kennuu ('Physician = doctor', 'Demolish = destroy' — 2014 Q21). Lexical definition QOFAAF hojjeta!\n2. Etymological: Hidda/madda jechaa seenaa keessatti ibsuu ('Angel < Greek angelos' — 2014 Q25; 'Tale < Old English talu' — 2021 COC Q13).\n3. Operational: Adeemsa yaalii qabatamaa 'if and only if' jedhuun ibsuu ('Acid', 'Translucent' — 2014 Q23).\n4. Genus and Difference: Species = Specific Difference + Genus ('Ice = frozen + water'; 'Puppy = young + dog' — 2016 Q19). Gosoota hiikaa 5n hundumaaf ni hojjeta!",
+            "am": "የቃሉን ባህሪያት በመግለጽ ትርጉም ይሰጣሉ፦\n1. Synonymous፦ በአንድ ተመሳሳይ ቃል መተርጎም ('Demolish = destroy' — 2014 Q21)።\n2. Etymological፦ የቃሉን ሥርወ-ቃል/ታሪካዊ ምንጭ መጥቀስ ('Angel < angelos' — 2014 Q25፤ 'Tale < talu' — 2021 COC Q13)።\n3. Operational፦ 'If and only if' በሚል ተግባራዊ የሙከራ ሂደት መተርጎም ('Translucent' — 2014 Q23)።\n4. Genus and Difference፦ ልዩ ባህሪ (Difference) + ትልቁን ወገን (Genus) ማጣመር ('Ice = frozen + water'፤ 'Puppy = young + dog' — 2016 Q19)።"
+          },
+          {
+            "badge": "📏 The 8 Rules for Lexical Definitions (HU 2016 Q9)",
+            "en": "1. Conform to Standards of Proper Grammar (avoid 'Vacation is when...' or 'Furious means if...').\n2. Convey the Essential Meaning ('Human = featherless biped' fails this).\n3. Be Neither Too Broad nor Too Narrow ('Bird = warm-blooded animal with wings' is too broad because it includes bats; 'feathered animal that can fly' is too narrow because it excludes ostriches).\n4. Avoid Circularity ('Silence means the state of being silent'; 'Time means whatever is measured by a clock').\n5. Not Be Negative When It Can Be Affirmative ('Concord = harmony', not 'absence of discord'—unless intrinsically negative like 'bald' or 'darkness').\n6. Avoid Figurative ('Camel = ship of the desert'), Obscure ('Bunny = Leporidae...'), Vague, or Ambiguous Language.\n7. Avoid Affective Terminology (emotionally biased language).\n8. Indicate the Context to Which the Definiens Pertains (e.g., 'Strike' in baseball vs. bowling vs. fishing — directly tested on HU 2016 Midterm Q9!).",
+            "om": "1. Caasluga sirrii hordofuu ('is when / means if' irraa fagaachuu).\n2. Hiika ijoo (essential meaning) dabarsuu.\n3. Baay'ee bal'aa (too broad) ykn baay'ee dhiphoo (too narrow) ta'uu dhiisuu.\n4. Naanna'aa (circular) ta'uu dhiisuu.\n5. Yoo jechichi uumamaan negative ta'e ('bald', 'darkness') malee hiika negative fayyadamuu dhiisuu.\n6. Jechoota fakkeenyaa (figurative), dhokatoo (obscure), vague ykn ambiguous irraa fagaachuu.\n7. Jechoota miira kakaasan (affective) irraa fagaachuu.\n8. Galumsa (CONTEXT) jechichaa ibsuu (Qormaata HU 2016 Q9 irratti kan ba'e!).",
+            "am": "1. ትክክለኛ ሰዋስው መከተል።\n2. ዋናውን ትርጉም (essential meaning) ማስተላለፍ።\n3. ከመጠን በላይ ሰፊ (too broad) ወይም ጠባብ (too narrow) አለመሆን።\n4. ሽክርክሪት (circularity) ማስወገድ።\n5. በአዎንታዊ መገለጽ እየተቻለ አሉታዊ አለመሆን።\n6. ዘይቤያዊ (figurative)፣ የተወሳሰበ (obscure)፣ ብዥታ ወይም ድርብ ትርጉም ያለው ቋንቋን ማስወገድ።\n7. ስሜት ቀስቃሽ (affective) ቃላትን ማስወገድ።\n8. ቃሉ የሚውልበትን ዐውድ (CONTEXT) መጥቀስ (በ2016 Q9 የተጠየቀ!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Master Rule: Synonymous definitions can ONLY produce Lexical definitions. Extensional definitions can NEVER produce Précising definitions. Genus and Difference can produce ALL 5 types of definitions!",
+          "om": "🦅 Seera Gooroo Risaa: Synonymous definition Lexical QOFA uuma. Extensional definition gonkumaa Précising hin uumu. Genus & Difference garuu gosoota 5n hundumaa ni uuma!",
+          "am": "🦅 የንስር ዋና ሕግ፦ Synonymous ትርጉም Lexical ብቻ ይፈጥራል። Extensional ትርጉሞች ፈጽሞ Précising መፍጠር አይችሉም። Genus & Difference ግን አምስቱንም የትርጉም ዓይነቶች መፍጠር ይችላል!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "ch3_m1",
+        "claim": {
+          "en": "Myth #1 (HU 2014 Q28 T/F): 'A term is said to be VAGUE if it has more than one meaning in clearly distinct contexts.'",
+          "om": "Hubannoo Dogoggoraa #1 (Qormaata HU 2014 Q28): 'Jechi tokko galumsa adda addaa keessatti hiika lamaa fi isaa ol yoo qabaate VAGUE jedhama.'",
+          "am": "የተሳሳተ ግንዛቤ #1 (የ2014 ፈተና Q28)፡ 'አንድ ቃል ከአንድ በላይ የተለያዩ ትርጉሞች ካሉት VAGUE ይባላል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Having two or more clearly distinct meanings ('pride', 'bank', 'crazy', 'picture taking') is AMBIGUITY! VAGUENESS is when a single meaning is blurry and has borderline cases ('rich', 'poor', 'fresh', 'elderly').",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Hiika ifaa lamaa fi isaa ol qabaachuun AMBIGUITY dha! VAGUENESS jechuun hiikni tokko daangaan isaa yoo hin beekamne (borderline cases) jechuudha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ከአንድ በላይ የተለያዩ ትርጉሞች መኖር AMBIGUITY ነው! VAGUENESS ማለት ግን የቃሉ ትርጉም ድንበሩ ያልለየና ብዥታ ያለው ሲሆን ነው።"
+        }
+      },
+      {
+        "id": "ch3_m2",
+        "claim": {
+          "en": "Myth #2 (HU 2014 Q27 T/F): 'Intensional meaning is determined by extensional meaning.'",
+          "om": "Hubannoo Dogoggoraa #2 (Qormaata HU 2014 Q27): 'Hiikni Intensional hiika Extensional'tiin murtaa'a.'",
+          "am": "የተሳሳተ ግንዛቤ #2 (የ2014 ፈተና Q27)፡ 'ኢንቴንሽናል ትርጉም በኤክስቴንሽናል ትርጉም ይወሰናል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): It is the exact opposite: INTENSION DETERMINES EXTENSION! You must know the attributes of a 'unicorn' or a 'cat' (intension) first in order to know what belongs to its class (extension).",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Faallaa isaati: INTENSION'tu EXTENSION murteessa! Miseensota garee tokkoo (extension) beekuuf dura amala isaa (intension) beekuu qabda.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ተገልብጦ ነው የቀረበው፤ INTENSION የEXTENSIONን ምንነት ይወስናል እንጂ ኤክስቴንሽን ኢንቴንሽንን አይወስንም!"
+        }
+      },
+      {
+        "id": "ch3_m3",
+        "claim": {
+          "en": "Myth #3 (HU 2016 Q8 & Q20): '\"Professional means engineers, doctors, teachers\" is an Enumerative definition.'",
+          "om": "Hubannoo Dogoggoraa #3 (Qormaata HU 2016 Q8 & Q20): '\"Professional jechuun engineers, doctors, teachers\" jechuun Enumerative definition dha.'",
+          "am": "የተሳሳተ ግንዛቤ #3 (የ2016 ፈተና Q8 & Q20)፡ '\"Professional ማለት መሐንዲሶች፣ ዶክተሮች፣ መምህራን\" ማለት Enumerative ትርጉም ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Engineers, doctors, and teachers (or tigers, lions, and leopards) are plural GROUPS/CATEGORIES, which makes it a Definition by SUBCLASS! An Enumerative definition must list INDIVIDUAL proper names (like 'Mercury, Venus, Earth' or 'Afar, Harari, Oromia').",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Engineers, doctors fi teachers (ykn tigers, lions) maqaa GAREEWWANII (subclasses) waan ta'aniif Definition by SUBCLASS dha! Enumerative ta'uuf maqaa miseensota DHUUNFAA ('Mercury, Venus, Earth' ykn 'Afar, Harari, Oromia') tarreessuu qaba.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ መሐንዲሶች፣ ዶክተሮችና መምህራን (ወይም ነብሮችና አንበሶች) የቡድን ስሞች ስለሆኑ Definition by SUBCLASS ናቸው! Enumerative የሚሆነው ነጠላ የግል ስሞችን ('Mercury, Venus, Earth' ወይም 'Afar, Harari, Oromia') ሲዘረዝር ብቻ ነው።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Enumerative vs. Subclass",
+        "prompt": {
+          "en": "Why is 'Planet means Mercury, Venus, Earth' an ENUMERATIVE definition (2016 Q12), while 'Feline means tigers, panthers, lions, leopards' is a SUBCLASS definition (2014 Q1 & 2016 Q20)?",
+          "om": "'Planet means Mercury, Venus, Earth' maaliif ENUMERATIVE ta'e (2016 Q12), 'Feline means tigers, panthers, lions, leopards' immoo maaliif SUBCLASS definition ta'e (2014 Q1 & 2016 Q20)?",
+          "am": "'Planet means Mercury, Venus, Earth' ለምን ENUMERATIVE ሆነ (2016 Q12)፣ 'Feline means tigers, panthers, lions, leopards' ደግሞ ለምን SUBCLASS ትርጉም ሆነ (2014 Q1 & 2016 Q20)?"
+        },
+        "ideal_answer": {
+          "en": "✅ Because Mercury, Venus, and Earth are single, individual objects (Enumerative), whereas tigers, panthers, lions, and leopards are whole biological subclasses/species groups within the family Feline (Subclass).",
+          "om": "✅ Sababiin isaas Mercury, Venus fi Earth maqaa miseensota dhuunfaa (individual members) waan ta'aniif Enumerative dha; tigers, panthers fi lions garuu gareewwan (subclasses) Feline jala jiran waan ta'aniif Subclass definition dha.",
+          "am": "✅ ምክንያቱም ሜርኩሪ፣ ቬነስና መሬት ነጠላ የግል አባላት (Enumerative) ሲሆኑ፣ ነብሮችና አንበሶች ግን በFeline ሥር የሚገኙ ንዑስ ቡድኖች (Subclass) ስለሆኑ ነው።"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: The 5 Types of Definitions (2016 Matching Q26–30)",
+        "prompt": {
+          "en": "Match each exam keyword to one of the 5 Types of Definitions: (1) Coining 'grellow', (2) Dictionary meaning of 'immanent', (3) Setting 'elderly = over 92 years', (4) Defining 'gravity' via physics theory, (5) Emotionally praising 'liberal'.",
+          "om": "Fakkeenya qormaataa kana Gosoota Hiikaa 5n waliin walitti firoomsi: (1) Jecha haaraa 'grellow', (2) Hiika dictionary 'immanent', (3) 'Elderly = waggaa 92 ol', (4) 'Gravity' ti'oorii fiiziksiin hiikuu, (5) 'Liberal' jecha miiraatiin faarsuu.",
+          "am": "እነዚህን የፈተና ምሳሌዎች ከ5ቱ የትርጉም ዓይነቶች ጋር አዛምድ፦ (1) 'grellow' የሚል አዲስ ቃል፣ (2) የ'immanent' መዝገበ-ቃላት ትርጉም፣ (3) 'elderly = ከ92 ዓመት በላይ'፣ (4) 'gravity'ን በፊዚክስ ንድፈ-ሐሳብ መተርጎም፣ (5) 'liberal'ን በስሜታዊ ቃላት ማሞገስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Stipulative, (2) Lexical, (3) Précising, (4) Theoretical, (5) Persuasive!",
+          "om": "✅ (1) Stipulative, (2) Lexical, (3) Précising, (4) Theoretical, (5) Persuasive!",
+          "am": "✅ (1) Stipulative, (2) Lexical, (3) Précising, (4) Theoretical, (5) Persuasive!"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #3: Operational vs. Genus and Difference",
+        "prompt": {
+          "en": "How do you distinguish an Operational definition (2014 Q23) from a Genus and Difference definition (2016 Q19)?",
+          "om": "Operational definition (2014 Q23) fi Genus and Difference definition (2016 Q19) akkamiin addaan baasta?",
+          "am": "Operational ትርጉምን (2014 Q23) ከGenus and Difference ትርጉም (2016 Q19) እንዴት ትለያለህ?"
+        },
+        "ideal_answer": {
+          "en": "✅ Operational definitions prescribe a physical test/experiment using 'if and only if' (e.g., holding a substance to light to test if it is 'translucent'). Genus and Difference combines a Specific Difference + a larger Genus noun (e.g., 'Puppy' = 'young' [Difference] + 'dog' [Genus]).",
+          "om": "✅ Operational definition gaalee 'if and only if' jedhuun yaalii qabatamaa (experiment) ajaja. Genus and Difference immoo amala addaa (Difference) + garee bal'aa (Genus) walitti qindeessa ('Puppy = young + dog').",
+          "am": "✅ Operational ትርጉም 'if and only if' በሚል ተግባራዊ የሙከራ ሂደት ይገለጻል። Genus and Difference ደግሞ ልዩ ባህሪ (Difference) + ትልቁን ወገን (Genus) ያጣምራል ('Puppy = young + dog')።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

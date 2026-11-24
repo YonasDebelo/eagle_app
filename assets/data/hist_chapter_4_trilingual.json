@@ -1,0 +1,152 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "HIST 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 4: Politics, Economy & Socio-Cultural Processes (Late 13th to Early 16th C.)",
+      "om": "Kutaa 4: Siyaasa, Dinagdee fi Hawaasummaa (Dhuma Jaarraa 13ffaa hanga Jalqaba Jaarraa 16ffaa)",
+      "am": "ክፍል 4፡ ፖለቲካዊ፣ ኢኮኖሚያዊ እና ማኅበራዊ ሂደቶች (ከ13ኛው ክ/ዘ መጨረሻ እስከ 16ኛው ክ/ዘ መጀመሪያ)"
+    },
+    "mission": {
+      "en": "Master the 'Restoration' of the 'Solomonic' Dynasty (Yekuno-Amlak, 1270 & Kebra Nagast), the Royal Prison at Amba-Gishen (Widim-Ra'ad, c. 1300), Amde-Tsion's Territorial Expansion (1314-1344), Evangelization & Religious Movements (Ewostatewos Sabbath Movement, Estifanosites, and Emperor Zara-Yaqob's Reforms), the Rise of Muslim Sultanates (Ifat under Umar Walasma & Adal at Dakar), and External Relations with Mamluk Egypt and Christian Europe (Queen Elleni).",
+      "om": "'Deebisanii Dhaabbachuu' Hidda 'Solomonic' (Yekuno-Amlak, 1270 fi Kebra Nagast), Mana Hidhaa Moototaa Amba-Gishen (Widim-Ra'ad, 1300), Babal'ina Lafaa Amde-Tsion (1314-1344), Sochiiwwan Amantii (Ewostatewos, Estifanosites fi Haaromsa Zara-Yaqob), Sultanates Muslimaa (Ifat fi Adal), fi Quunnamtii Alaa (Mamluk Egypt fi Awurooppaa) sirriitti hubadhu.",
+      "am": "የ'ሰለሞናዊ' ሥርወ-መንግሥት 'መመለስ' (ይኩኖ አምላክ፣ 1270 እና ክብረ ነገሥት)፣ የአምባ ግሸን ነገሥታት እስር ቤት (ውድም ረዓድ፣ 1300)፣ የዐምደ ጽዮን የግዛት መስፋፋት (1314-1344)፣ የሃይማኖት እንቅስቃሴዎች (ኤዎስጣቴዎስ፣ እስጢፋኖሳውያን እና የዘርዓ ያዕቆብ ተሐድሶ)፣ የሙስሊም ሡልጣኔቶች (ኢፋት እና አዳል)፣ እና የውጭ ግንኙነቶችን (ከግብፅና ከአውሮፓ ጋር) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Unit 4 is a goldmine on Haramaya History exams (Sources 1504-1513): Examiners test the royal prison at Amba-Gishen (Q12 = D), the Ewostatewos Saturday Sabbath movement (T/F Q9 = True), the Estifanosites movement (Q8 = B), trade via Zeila as the core factor for both the rise of Muslim Sultanates and their rivalry with the Christian Kingdom (T/F Q2 = False, Q3 = True), and Queen Elleni's diplomacy (Matching Q1 = F)!",
+      "om": "Kutaan 4 qormaata Seenaa Haramaayaa irratti baay'inaan dhufa: Mana hidhaa moototaa Amba-Gishen (Q12 = D), sochii Sanbataa Ewostatewos (T/F Q9 = True), sochii Estifanosites (Q8 = B), daldala Zeila akka sababa guddaa walitti bu'iinsa Mootummaa Kiristaanaa fi Sultanates Muslimaa (T/F Q2 = False, Q3 = True), fi dippiloomaasii Mootittii Elleni (Matching Q1 = F)!",
+      "am": "ክፍል 4 በሐረማያ የታሪክ ፈተናዎች ላይ በስፋት ይጠየቃል፦ የአምባ ግሸን ነገሥታት እስር ቤት (Q12 = D)፣ የኤዎስጣቴዎስ የቅዳሜ ሰንበት እንቅስቃሴ (T/F Q9 = True)፣ የእስጢፋኖሳውያን እንቅስቃሴ (Q8 = B)፣ የዘይላ የንግድ መስመር እንደ ዋና የግጭትና የትብብር ምክንያት (T/F Q2 = False, Q3 = True)፣ እና የንግሥት እሌኒ ዲፕሎማሲ (Matching Q1 = F)!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "👑",
+        "title_en": "1. 'Restoration' of the 'Solomonic' Dynasty (1270), Amba-Gishen & Amde-Tsion's Expansion",
+        "title_om": "1. 'Deebisanii Dhaabbachuu' Hidda 'Solomonic' (1270), Amba-Gishen fi Babal'ina Amde-Tsion",
+        "title_am": "1. የ'ሰለሞናዊ' ሥርወ-መንግሥት መመለስ (1270)፣ አምባ ግሸን እና የዐምደ ጽዮን መስፋፋት"
+      },
+      {
+        "icon": "⛪",
+        "title_en": "2. Evangelization & Religious Movements: Ewostatewos, Estifanosites & Zara-Yaqob",
+        "title_om": "2. Babal'ina Amantii fi Sochiiwwan: Ewostatewos, Estifanosites fi Zara-Yaqob",
+        "title_am": "2. ስብከተ ወንጌል እና የሃይማኖት እንቅስቃሴዎች፦ ኤዎስጣቴዎስ፣ እስጢፋኖሳውያን እና ዘርዓ ያዕቆብ"
+      },
+      {
+        "icon": "🕌",
+        "title_en": "3. Muslim Sultanates (Ifat & Adal), Zeila Trade Route & Christian-Muslim Rivalry",
+        "title_om": "3. Sultanates Muslimaa (Ifat fi Adal), Daandii Daldalaa Zeila fi Wal-morkii",
+        "title_am": "3. የሙስሊም ሡልጣኔቶች (ኢፋት እና አዳል)፣ የዘይላ ንግድ መስመር እና ፉክክር"
+      },
+      {
+        "icon": "🌍",
+        "title_en": "4. External Relations with Mamluk Egypt & Christian Europe (Prester John & Queen Elleni)",
+        "title_om": "4. Quunnamtii Alaa Ijipt (Mamluk) fi Awurooppaa Waliin (Prester John fi Elleni)",
+        "title_am": "4. ከማምሉክ ግብፅ እና ከክርስቲያን አውሮፓ ጋር የነበረ ግንኙነት (ፕሬስተር ጆን እና ንግሥት እሌኒ)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Exam Q8 & Q12, Sources 1504 & 1508!)",
+      "question": {
+        "en": "Part 1 (HU Exam Q8): Which religious movement emphasized poverty, absolute self-subsistence, equality, and independence from secular authorities?\nPart 2 (HU Exam Q12): The medieval royal prison to resolve succession struggles was established at:",
+        "om": "Kutaa 1 (Qormaata HU Q8): Sochii amantii kamtu hiyyummaa, of-danda'uu, wal-qixxummaa, fi abbootii taayitaa irraa bilisa ta'uu irratti xiyyeeffate?\nKutaa 2 (Qormaata HU Q12): Manni hidhaa moototaa wal-dhabdee aangoo furuuf jaarraa giddu-galeessaa keessa eessatti hundeeffame?",
+        "am": "ክፍል 1 (የሐረማያ ፈተና Q8)፦ ድህነትን፣ ራስን መቻልን፣ እኩልነትን፣ እና ከዓለማዊ ባለሥልጣናት ነፃ መሆንን ያተኮረው የትኛው የሃይማኖት እንቅስቃሴ ነው?\nክፍል 2 (የሐረማያ ፈተና Q12)፦ የሥልጣን ሽኩቻን ለመፍታት የተቋቋመው የመካከለኛው ዘመን የነገሥታት እስር ቤት የት ነበር?"
+      },
+      "options": [
+        "A) Q8: The Ewostatewos Movement; Q12: Menagesha",
+        "B) Q8: The Estifanosites Movement (B); Q12: Amba Gishen (D)!",
+        "C) Q8: The Evangelization Movement; Q12: Zeqwala",
+        "D) Q8: The Catholicism Movement; Q12: Entotto"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Q8 (Estifanosites vs. Ewostatewos):** The **Estifanosites Movement** (founded by Abba Estifanos) emphasized poverty, absolute self-subsistence, equality, and independence from secular authorities (refusing to bow to the king), whereas the **Ewostatewos Movement** centered on the strict observance of the Saturday Sabbath!\n2. **Q12 (Amba Gishen):** Around 1300, during the reign of **Widim-Ra'ad (r. 1299-1314)**, the royal prison was established at **Amba-Gishen** to detain male descendants of Yekuno-Amlak and prevent succession civil wars until it was destroyed by Imam Ahmad in 1540!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Q8:** Sochiin **Estifanosites** (Abba Estifanos) hiyyummaa, of-danda'uu, wal-qixxummaa fi moototaaf sagaduu diduu irratti xiyyeeffate; sochiin **Ewostatewos** immoo Sanbata Duraa (Saturday Sabbath) kabajuu irratti xiyyeeffate!\n2. **Q12:** Bara **Widim-Ra'ad (1300)** manni hidhaa ilmaan moototaa **Amba-Gishen** irratti hundeeffame!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **Q8፦** **የእስጢፋኖሳውያን እንቅስቃሴ** (አባ እስጢፋኖስ) ድህነትን፣ ራስን መቻልን፣ እኩልነትንና ለንጉሥ አለመስገድን ሲያስተምር፤ **የኤዎስጣቴዎስ እንቅስቃሴ** ደግሞ የቅዳሜ ሰንበትን በጥብቅ ማክበር ላይ ያተኮረ ነበር!\n2. **Q12፦** በ**ውድም ረዓድ ዘመን (1300)** የነገሥታት እስር ቤት በ**አምባ ግሸን (Amba Gishen)** ተቋቋመ!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "hist_ch4_l1",
+        "title": {
+          "en": "Lesson 1: 'Restoration' of the 'Solomonic' Dynasty, Amba-Gishen & Amde-Tsion",
+          "om": "Barnoota 1: 'Deebisanii Dhaabbachuu' Hidda 'Solomonic', Amba-Gishen fi Amde-Tsion",
+          "am": "ትምህርት 1፡ የ'ሰለሞናዊ' ሥርወ-መንግሥት መመለስ፣ አምባ ግሸን እና ዐምደ ጽዮን"
+        },
+        "real_life_hook": {
+          "en": "In 1270, Yekuno-Amlak defeated the last Zagwe king Yetbarek and claimed to 'restore' the Solomonic line using the Kebra Nagast (Glory of Kings). From 1270 until Gondar was founded in 1636, medieval monarchs ruled from mobile courts (roving capitals) and used Amba-Gishen as a royal prison to stop succession wars.",
+          "om": "Bara 1270 Yekuno-Amlak mootii Zagwe isa dhumaa Yetbarek mo'achuun kitaaba Kebra Nagast fayyadamee hidda Solomonic 'deebise'. Bara 1270 hanga 1636tti mootonni magaalaa dhaabbataa osoo hin taane teessoo socho'aa (mobile court) fayyadaman; wal-dhabdee aangoo hambisuufis Amba-Gishen mana hidhaa moototaa godhatan.",
+          "am": "በ1270 ይኩኖ አምላክ የመጨረሻውን የዛግዌ ንጉሥ ይትባረክን በማሸነፍ በክብረ ነገሥት አማካኝነት ሰለሞናዊውን ሥርወ-መንግሥት 'እንደመለሰ' አወጀ። ከ1270 እስከ 1636 ጎንደር እስከተቆረቆረችበት ጊዜ ነገሥታቱ ተንቀሳቃሽ ቤተ-መንግሥት (roving capital) ይጠቀሙ ነበር፤ የሥልጣን ሽኩቻንም ለማስቀረት አምባ ግሸንን የነገሥታት እስር ቤት አደረጉ።"
+        },
+        "key_points": [
+          {
+            "badge": "👑 4.1–4.2 Solomonic Restoration, Amba-Gishen & Amde-Tsion (Pages 67–71)",
+            "en": "• **Solomonic 'Restoration' (1270):** Yekuno-Amlak (r. 1270-1285) overthrew Yetbarek. Ideological legitimacy rested on the **Kebra Nagast**, claiming descent from Menelik I (son of King Solomon and Queen Makeda of Sheba).\n• **Royal Prison at Amba-Gishen (c. 1300):** Following succession wars among Yegba-Tsion's five sons (1294-1299), **Widim-Ra'ad (r. 1299-1314)** established the royal prison at **Amba-Gishen** where all male descendants of Yekuno-Amlak (except the reigning king's sons) were detained until Imam Ahmad destroyed it in 1540.\n• **Emperor Amde-Tsion (r. 1314-1344):** The first Solomonic ruler to embark on rapid, wide-scale territorial expansion for **economic and political motives (to control trade routes and territories)**. Annexed Gojjam (1323/24), Bizamo and Damot (1316/17), subdued Bete-Israel (1332) and Muslim sultanates (Ifat, Fatagar, Dawaro, Hadiya), and marched to the Red Sea coast at Massawa (appointing the *Ma'ikele-Bahir / Bahire-Negash*).",
+            "om": "• **'Solomonic Restoration' (1270):** Yekuno-Amlak (1270-1285) Yetbarek mo'ate; **Kebra Nagast** madda fudhatama aangoo ture.\n• **Mana Hidhaa Moototaa Amba-Gishen (1300):** **Widim-Ra'ad** wal-waraansa ilmaan Yegba-Tsion booda Amba-Gishen hundeesse (bara 1540 Imam Ahmad diige).\n• **Atse Amde-Tsion (1314-1344):** Mootii jalqabaa babal'ina lafaa guddaa gaggeesse (kaayyoon isaa **dinagdee fi siyaasa — daandiiwwan daldalaa to'achuu** ture).",
+            "am": "• **የሰለሞናዊ ሥርወ-መንግሥት 'መመለስ' (1270)፦** ይኩኖ አምላክ (1270-1285) ይትባረክን አሸነፈ፤ **ክብረ ነገሥት** የሕጋዊነት መሠረት ነበር።\n• **የአምባ ግሸን ነገሥታት እስር ቤት (1300)፦** ከይግባ ጽዮን 5 ልጆች የሥልጣን ሽኩቻ በኋላ በ**ውድም ረዓድ** ተቋቋመ (በ1540 በአህመድ ግራኝ እስኪፈርስ ድረስ ቆየ)።\n• **አፄ ዐምደ ጽዮን (1314-1344)፦** ለ**ኢኮኖሚያዊና ፖለቲካዊ ዓላማ (የንግድ መስመሮችን ለመቆጣጠር)** ሰፊ የግዛት መስፋፋት ያካሄደ የመጀመሪያው ሰለሞናዊ ንጉሥ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What were the two medieval market centers/entrepots in the hinterland of Massawa? **Dabarwa** (seat of the *Bahre-Negash*) and **Asmara** (HU Exam Q13 = B, Source 1508 & Module Page 85)!",
+          "om": "🦅 Furtuu Qormaataa: Wiirtuuleen gabaa jaarraa giddu-galeessaa naannoo Massawa lamaan **Dabarwa** (teessoo *Bahre-Negash*) fi **Asmara** dha (Q13 = B)!",
+          "am": "🦅 የፈተና ቁልፍ፦ በምጽዋ አካባቢ የነበሩት ሁለቱ የመካከለኛው ዘመን የገበያ ማዕከላት **ደባርዋ (Dabarwa)** እና **አሥመራ (Asmara)** ነበሩ (Q13 = B)!"
+        }
+      },
+      {
+        "lesson_id": "hist_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Evangelization, Religious Movements & Muslim Sultanates",
+          "om": "Barnoota 2: Babal'ina Amantii, Sochiiwwan Amantii fi Sultanates Muslimaa",
+          "am": "ትምህርት 2፡ ስብከተ ወንጌል፣ የሃይማኖት እንቅስቃሴዎች እና የሙስሊም ሡልጣኔቶች"
+        },
+        "real_life_hook": {
+          "en": "While Iyesus-Mo'a (at Lake Haiq) and Abune Tekle-Haymanot (at Debre Libanos) expanded Orthodox monasticism, internal movements like the Ewostatians and Estifanosites challenged the royal court. Meanwhile, along the lucrative Zeila trade route, the Walasma dynasty shifted from Ifat to found the powerful Sultanate of Adal in 1367.",
+          "om": "Iyesus-Mo'a (Haroo Hayiq) fi Abune Tekle-Haymanot (Debre Libanos) amantii Kiristaanaa babal'isan; sochiiwwan Ewostatewos fi Estifanosites immoo falmii kaasan. Gama biraatiin, daandii daldalaa Zeila irratti hiddi Walasma Ifat irraa gara Adal (1367) tti ce'an.",
+          "am": "ኢየሱስ ሞዓ (ሐይቅ እስጢፋኖስ) እና አቡነ ተክለ ሃይማኖት (ደብረ ሊባኖስ) ገዳማትን ሲያስፋፉ፣ የኤዎስጣቴዎስና የእስጢፋኖሳውያን እንቅስቃሴዎች ተነሱ። በዘይላ የንግድ መስመር ደግሞ የወላስማ ሥርወ-መንግሥት ከኢፋት ወደ አዳል (1367) ተሸጋገረ።"
+        },
+        "key_points": [
+          {
+            "badge": "⛪ 4.2.3–4.5 Religious Movements, Rise of Adal & External Relations (Pages 71–81)",
+            "en": "• **Ewostatewos Movement:** Founded by Abba Ewostatewos in Sara'e (c. 1337); demanded strict observance of the **Saturday Sabbath** (alongside Sunday). Opposed by the Egyptian Abun and Aqabe-Se'at Sereqe-Birhan of Hayq; followers founded **Debre-Bizan**. Legalized by King Dawit in 1404 and officially adopted by **Emperor Zara-Yaqob (r. 1434-1468)** at the Council of Debre-Mitmaq (1450).\n• **Estifanosites Movement (Abba Estifanos):** Emphasized **poverty, absolute self-subsistence, equality, and independence from secular authorities** (refused to bow before Emperor Zara-Yaqob and rejected royal interference in church affairs).\n• **Reforms of Emperor Zara-Yaqob (r. 1434-1468):** Reconciled the Ewostatians, established church libraries, authored *Metsafe-Birhan*, *Metsafe-Me'lad*, and *Metsafe-Sillasie*, and defeated Sultan Ahmad Badlay of Adal at the **Battle of Yeguba (1445)**.\n• **Ifat (1285-1415) & Adal (1367/1415-1577):** Founded by the **Walasma dynasty** (Umar Walasma annexed Shawa c. 1285). In 1367, a branch of Walasma exiles (Haqaddin II and Sa'adaddin II) moved southeast to **Dakar** (near Harar) and founded **Adal** to continue resisting the Christian Kingdom. **Control over the Zeila long-distance trade route** (NOT religion!) was the fundamental cause of Christian-Muslim conflicts.\n• **External Relations:** (1) With **Mamluk Egypt**: centered on **Religion** (consecration of the Coptic Abun and protection of Egyptian Copts vs. Ethiopian threats to divert the Nile); (2) With **Christian Europe**: driven by the **Legend of Prester John** and Ethiopian monarchs' desire for **European artisans and military technical aid** (NOT European colonial interest in the 15th C. — HU Exam Q14 = D!). In 1512, **Queen Elleni** (ex-Muslim Hadiya princess, wife of Zara-Yaqob and regent of Lebne-Dengel) sent the Armenian envoy **Mathew** to Portugal, leading to the 1520 Portuguese embassy under **Rodrigo di Lima** (chronicled by **Francisco Alvarez**).",
+            "om": "• **Sochii Ewostatewos:** Kabaja **Sanbata Duraa (Saturday Sabbath)** barsiise.\n• **Sochii Estifanosites:** Hiyyummaa, of-danda'uu, wal-qixxummaa fi mootii (Zara-Yaqob) duraatti sagaduu diduu.\n• **Atse Zara-Yaqob (1434-1468):** Kitaabota *Metsafe-Birhan* fi *Metsafe-Me'lad* barreesse; **Waraana Yeguba (1445)** irratti Sultan Ahmad Badlay mo'ate.\n• **Ifat fi Adal (Walasma):** Sababni bu'uuraa walitti bu'iinsa Mootummaa Kiristaanaa fi Sultanates Muslimaa **to'annoo daandii daldalaa Zeila** ture (amantii miti!).\n• **Mootittii Elleni:** Bara 1512 ergamaa **Mathew** jedhamu gara Portugal ergite; bara 1520 ergamni Portugal **Rodrigo di Lima** fi **Francisco Alvarez** dhufan.",
+            "am": "• **የኤዎስጣቴዎስ እንቅስቃሴ፦** የ**ቅዳሜ ሰንበትን** ማክበር አስተማረ።\n• **የእስጢፋኖሳውያን እንቅስቃሴ፦** ድህነትን፣ ራስን መቻልን፣ እኩልነትንና ለንጉሥ (ዘርዓ ያዕቆብ) አለመስገድን አስተማረ።\n• **አፄ ዘርዓ ያዕቆብ (1434-1468)፦** *መጽሐፈ ብርሃን* እና *መጽሐፈ ምዕላድ*ን ጻፈ፤ በ**የጉባ ጦርነት (1445)** የአዳሉን ሱልጣን አህመድ በድላይን አሸነፈ።\n• **ኢፋት እና አዳል (ወላስማ)፦** የክርስቲያንና የሙስሊም ሡልጣኔቶች ግጭት መሠረታዊ ምክንያት **የዘይላ የንግድ መስመርን መቆጣጠር** ነበር (ሃይማኖት አልነበረም!)።\n• **ንግሥት እሌኒ፦** በ1512 **ማቴዎስ** የተባለ መልእክተኛ ወደ ፖርቹጋል ላከች፤ በ1520 በ**ሮድሪጎ ዲ ሊማ** የተመራው የፖርቹጋል ልዑክ (ከ**ፍራንሲስኮ አልቫሬዝ** ጋር) መጣ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Exam T/F Q2 & Q3, Source 1505): Was religion the fundamental cause of the conflict between Solomonic rulers and Muslim sultanates (13th-16th C.)? **FALSE**! **Economic rivalry to control the lucrative Zeila trade route** was the fundamental cause; religion only provided ideological justification!",
+          "om": "🦅 Furtuu Qormaataa (Source 1505 T/F Q2 & Q3): Sababni bu'uuraa walitti bu'iinsa Mootummaa Kiristaanaa fi Sultanates Muslimaa amantii turee? **SOBA (FALSE)**! Sababni bu'uuraa **dorgommii dinagdee daandii daldalaa Zeila to'achuu** ture!",
+          "am": "🦅 የፈተና ቁልፍ (Source 1505 T/F Q2 & Q3)፦ በክርስቲያኑ መንግሥትና በሙስሊም ሡልጣኔቶች መካከል ለነበረው ግጭት መሠረታዊው ምክንያት ሃይማኖት ነበር? **ሐሰት (FALSE)**! መሠረታዊው ምክንያት **የዘይላን የንግድ መስመር የመቆጣጠር የኢኮኖሚ ፉክክር** ነበር!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "hist_ch4_m1",
+        "claim": {
+          "en": "Myth: 'In the 15th century, Ethio-European relations were driven by European colonial interest in Ethiopia.'",
+          "om": "Hubannoo Dogoggoraa: 'Jaarraa 15ffaa keessa quunnamtiin Itoophiyaa fi Awurooppaa fedhii koloneeffannaa Awurooppaa irratti hundaa'e.'",
+          "am": "የተሳሳተ ግንዛቤ፡ 'በ15ኛው ክፍለ ዘመን የኢትዮ-አውሮፓ ግንኙነት በአውሮፓውያን የቅኝ ግዛት ፍላጎት ላይ የተመሠረተ ነበር።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED: Tested directly on HU Exam Q14 (Source 1508)! In the 15th century, Europeans sought a Christian ally ('Prester John') against Muslim powers in the East, and Ethiopian monarchs requested European artisans and technical/military experts. European colonial interest only emerged in the 19th century!",
+          "om": "🔥 KIYYOON DIIGAMEERA (Q14 = D): Jaarraa 15ffaa keessa Awurooppaanonni michuu Kiristaanaa ('Prester John') barbaacha dhufan, mootonni Itoophiyaa immoo ogeeyyii harkaa (artisans) gaafatan malee fedhiin koloneeffannaa hin turre!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (Q14 = D)፦ በ15ኛው ክ/ዘመን አውሮፓውያን የክርስቲያን አጋር ('ፕሬስተር ጆን') ፍለጋ፣ የኢትዮጵያ ነገሥታት ደግሞ የእጅ ጥበብ ባለሙያዎችን ለማግኘት ግንኙነት አደረጉ እንጂ የቅኝ ግዛት ፍላጎት አልነበረም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Amba-Gishen, Ewostatewos & Adal",
+        "prompt": {
+          "en": "(1) Who established the royal prison at Amba-Gishen and why? (2) Contrast the Ewostatewos movement with the Estifanosites movement. (3) Name the three capitals of the Walasma dynasty in chronological order.",
+          "om": "(1) Mana hidhaa Amba-Gishen eenyutu hundeesse? Maaliif? (2) Sochii Ewostatewos fi Estifanosites adda baasi. (3) Magaalota gurguddoo hidda Walasma 3n tartiibaan himi.",
+          "am": "(1) የአምባ ግሸንን እስር ቤት ማን እና ለምን አቋቋመው? (2) የኤዎስጣቴዎስንና የእስጢፋኖሳውያንን እንቅስቃሴዎች አነጻጽር። (3) የወላስማ ሥርወ-መንግሥትን 3 ዋና ከተሞች በቅደም ተከተል ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Widim-Ra'ad (c. 1300)** to prevent succession wars among male descendants of Yekuno-Amlak.\n(2) **Ewostatewos:** Strict observance of the Saturday Sabbath; **Estifanosites:** Poverty, self-subsistence, equality, and independence from secular authorities.\n(3) **Ifat** (1285) ➔ **Dakar** (1367) ➔ **Harar** (1520) ➔ **Awsa** (1577).",
+          "om": "✅ (1) **Widim-Ra'ad (1300)** wal-waraansa aangoo hambisuuf.\n(2) **Ewostatewos:** Sanbata Duraa kabajuu; **Estifanosites:** Hiyyummaa, wal-qixxummaa fi mootii duraatti sagaduu diduu.\n(3) **Ifat** (1285) ➔ **Dakar** (1367) ➔ **Harar** (1520) ➔ **Awsa** (1577).",
+          "am": "✅ (1) **ውድም ረዓድ (1300)** የሥልጣን ሽኩቻን ለማስቀረት።\n(2) **ኤዎስጣቴዎስ፦** የቅዳሜ ሰንበትን ማክበር፤ **እስጢፋኖሳውያን፦** ድህነት፣ እኩልነትና ለንጉሥ አለመስገድ።\n(3) **ኢፋት** (1285) ➔ **ደከር** (1367) ➔ **ሐረር** (1520) ➔ **አውሳ** (1577)።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

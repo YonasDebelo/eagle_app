@@ -1,0 +1,228 @@
+{
+  "chapter": {
+    "chapter_number": 7,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 7: Population of Ethiopia and the Horn",
+      "om": "Boqonnaa 7: Uummata Itoophiyaa fi Gaafa Afrikaa (Population)",
+      "am": "ምዕራፍ 7፡ የኢትዮጵያና የአፍሪካ ቀንድ ሕዝብ (Population)"
+    },
+    "mission": {
+      "en": "Master the 3 Sources of Population Data (Census [De jure vs. De facto], Sample Survey, Vital Registration), Ethiopia's 3 Censuses (1984, 1994, 2007), the 8 Demographic Formulas (CBR, GFR, TFR, CDR, IMR, MMR, Life Expectancy, NRI), Internal & International Migration, Age/Sex Structure (ADR & OAI formulas), the 3 Density Measures (Crude, Physiological, Agricultural), the 2 Language Super-Families (Afro-Asiatic & Nilo-Saharan), and Rural/Urban Settlements (4 Urban Criteria & 3 Town Growth Categories).",
+      "om": "Maddoota Odeeffannoo Uummataa 3n (Census [De jure vs. De facto], Sample Survey, Vital Registration), Lakkoofsa Uummataa 3n (1984, 1994, 2007), Foormulaawwan Dimograafii 8n, Godaansa, Caasaa Umurii fi Saalaa (ADR & OAI), Safartuulee Tuucha'iinsa Uummataa 3n (Crude, Physiological, Agricultural), Maatiiwwan Afaanii 2n (Afro-Asiatic fi Nilo-Saharan), fi Qubsuma Baadiyyaa/Magaalaa (Ulaagaalee Magaalaa 4n) sirriitti hubadhu.",
+      "am": "3ቱን የሕዝብ መረጃ ምንጮች (Census [De jure vs. De facto]፣ Sample Survey፣ Vital Registration)፣ የኢትዮጵያን 3 የሕዝብ ቆጠራዎች (1984፣ 1994፣ 2007)፣ 8ቱን የዲሞግራፊ ቀመሮች፣ ስደትን፣ የዕድሜና የፆታ መዋቅርን (ADR & OAI)፣ 3ቱን የሕዝብ ጥግግት መለኪያዎች (Crude, Physiological, Agricultural)፣ 2ቱን የቋንቋ ልዕለ-ቤተሰቦች እና የገጠርና የከተማ አሰፋፈርን (4ቱ የከተማ መስፈርቶች) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 7 is a calculation and concept powerhouse on the Haramaya University Geography Final Exam! Professors love testing De jure vs. De facto census counting, the difference between Crude, Physiological, and Agricultural density (especially why Somali, Afar, and Gambella have the HIGHEST agricultural density!), the 8 demographic formulas (CBR, GFR, TFR, IMR, MMR, NRI, ADR, Sex Ratio), and why rural out-migration was low during the Derg regime.",
+      "om": "Boqonnaan 7 qormaata Final Ji'ograafii Yuunivarsiitii Haramaayaa irratti herregaa fi yaad-rimeewwan ciccimoo of keessaa qaba! Garaagarummaa De jure fi De facto, Crude vs. Physiological vs. Agricultural density (maaliif Somali, Afar fi Gambella keessatti Agricultural density olaanaa akka ta'e!), fi foormulaawwan dimograafii of-eeggannoon qo'adhu!",
+      "am": "ምዕራፍ 7 በሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ፋይናል ፈተና ላይ በስሌትና በጽንሰ-ሐሳብ ጥያቄዎች የተሞላ ወሳኝ ምዕራፍ ነው! በDe jure እና De facto መካከል ያለውን ልዩነት፣ 3ቱን የጥግግት ዓይነቶች (በተለይ ለምን በሶማሌ፣ አፋርና ጋምቤላ Agricultural density ከፍተኛ እንደሆነ!) እና የዲሞግራፊ ቀመሮችን በሚገባ ያዝ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📊",
+        "title_en": "1. Population Data Sources (Census: De jure vs. De facto, Survey, Vital Reg.) & 3 Censuses",
+        "title_om": "1. Maddoota Odeeffannoo Uummataa 3n (De jure vs. De facto) fi Lakkoofsa Uummataa 3n",
+        "title_am": "1. 3ቱ የሕዝብ መረጃ ምንጮች (De jure vs. De facto) እና 3ቱ የሕዝብ ቆጠራዎች"
+      },
+      {
+        "icon": "🧮",
+        "title_en": "2. Demographic Formulas (CBR, GFR, TFR, CDR, IMR, MMR, NRI) & Migration (Derg vs. Current)",
+        "title_om": "2. Foormulaawwan Dimograafii 8n fi Godaansa (Bara Dargii fi Ammaa)",
+        "title_am": "2. 8ቱ የዲሞግራፊ ቀመሮች እና ስደት (በደርግና በአሁኑ ዘመን)"
+      },
+      {
+        "icon": "📐",
+        "title_en": "3. Age/Sex Structure (ADR, OAI, Sex Ratio) & 3 Densities (Crude, Physiological, Agricultural)",
+        "title_om": "3. Caasaa Umurii/Saalaa (ADR, OAI, Sex Ratio) fi Densities 3n (Crude, Physiological, Agricultural)",
+        "title_am": "3. የዕድሜና የፆታ መዋቅር (ADR, OAI, Sex Ratio) እና 3ቱ የሕዝብ ጥግግት መለኪያዎች"
+      },
+      {
+        "icon": "🏙️",
+        "title_en": "4. Languages (Afro-Asiatic vs. Nilo-Saharan), Settlements & Urbanization (4 Criteria)",
+        "title_om": "4. Maatiiwwan Afaanii 2n, Qubsumaa fi Babal'ina Magaalaa (Ulaagaalee 4n)",
+        "title_am": "4. የቋንቋ ቤተሰቦች፣ አሰፋፈር እና የከተማ እድገት (4ቱ መስፈርቶች)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final Exam Trap!)",
+      "question": {
+        "en": "Compare Crude Density and Agricultural (Rural) Density across Ethiopian administrative regions (Module Pages 104–106). Why do lowland regions like Somali, Afar, and Gambella have the LOWEST Crude Density, yet the HIGHEST Agricultural Density in Ethiopia?",
+        "om": "Crude Density fi Agricultural (Rural) Density naannolee Itoophiyaa keessatti walbira qabi (Fuula 104–106). Naannoleen akka Somali, Afar fi Gambella maaliif Crude Density BAAY'EE XIQQAA qabaatanii, garuu Agricultural Density BAAY'EE OLAANAA qabaatu?",
+        "am": "በኢትዮጵያ ክልሎች መካከል Crude Density እና Agricultural (Rural) Densityን አነጻጽር (ገጽ 104–106)። እንደ ሶማሌ፣ አፋርና ጋምቤላ ያሉ ቆላማ ክልሎች በCrude Density ዝቅተኛ ሆነው ሳለ፣ በAgricultural Density ግን ከኢትዮጵያ ከፍተኛ የሆኑት ለምንድን ነው?"
+      },
+      "options": [
+        "A) Because Somali, Afar, and Gambella have the largest total population in Ethiopia.",
+        "B) Because Agricultural Density divides rural population by CULTIVATED land—and these regions have a very small proportion of cultivated cropland relative to their landmass!",
+        "C) Because Crude Density divides urban population by water bodies.",
+        "D) Because 100% of the land in Afar and Somali is intensively cultivated."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Look at Module Page 106: **Agricultural Density = Agricultural (Rural) Population ÷ Cultivated Land**. Even though Somali, Afar, and Gambella have small populations and huge total land areas (giving them low **Crude Density**, e.g., Gambella = 13.7 people/km²), only a tiny fraction of their land is cultivated cropland—making their denominator tiny and their **Agricultural Density the HIGHEST in Ethiopia**!",
+        "om": "✅ Deebii Sirrii: B! Fuula 106 moojulii ilaali: **Agricultural Density = Uummata Qonnaa (Rural Population) ÷ Lafa Qotame (Cultivated Land)**! Naannoleen Somali, Afar fi Gambella lafa bal'aa fi uummata xiqqaa waan qabaniif **Crude Density** isaanii gadi-aanaadha; garuu lafti qonnaaf oole (cultivated land) baay'ee xiqqaa waan ta'eef **Agricultural Density** isaanii Itoophiyaa keessaa **ISA OLAANAA** dha!",
+        "am": "✅ ትክክለኛ መልስ፡ B! በሞጁሉ ገጽ 106 መሠረት **Agricultural Density = የገጠር/የግብርና ሕዝብ ÷ የታረሰ መሬት (Cultivated Land)** ነው! በሶማሌ፣ አፋርና ጋምቤላ የታረሰው መሬት (denominator) እጅግ አነስተኛ ስለሆነ፣ **Agricultural Density** በእነዚህ ክልሎች ከኢትዮጵያ **ከፍተኛው** ሆኗል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch7_l1",
+        "title": {
+          "en": "Lesson 1: Sources of Population Data (Census, Survey, Vital Reg.) & Ethiopia's 3 Censuses",
+          "om": "Barnoota 1: Maddoota Odeeffannoo Uummataa 3n fi Lakkoofsa Uummataa Itoophiyaa 3n",
+          "am": "ትምህርት 1፡ 3ቱ የሕዝብ መረጃ ምንጮች እና የኢትዮጵያ 3ቱ የሕዝብ ቆጠራዎች"
+        },
+        "real_life_hook": {
+          "en": "🏨 Counting Tourists at a Holiday Resort (Module Page 89): If a census enumerator counts people according to where they *usually live* (permanent residence), that is the **De jure approach** (best for planning schools and hospitals). If the enumerator counts each person wherever they happen to be physically present on census night, that is the **De facto approach** (which artificially inflates population totals in holiday resorts)!",
+          "om": "🏨 De jure vs. De facto Approach (Fuula 89): Namoota iddoo jireenya dhaabbataa isaaniitti lakkaa'uun **De jure approach** jedhama (karoora misoomaatiif mijataadha). Namoota halkan lakkoofsaa bakka isaan argamanitti lakkaa'uun immoo **De facto approach** jedhama (iddoo bashannanaa/holiday resorts keessatti lakkoofsa sobaan guddisa)!",
+          "am": "🏨 De jure እና De facto አካሄዶች (ገጽ 89)፦ ሰዎችን በቋሚ መኖሪያ ቦታቸው መቁጠር **De jure approach** ይባላል (ለልማት ዕቅድ ተመራጭ ነው)። በቆጠራው ዕለት በተገኙበት ቦታ መቁጠር ደግሞ **De facto approach** ይባላል (በመዝናኛ ቦታዎች/holiday resorts የሕዝብ ቁጥርን ከልክ በላይ ያሳድጋል)!"
+        },
+        "key_points": [
+          {
+            "badge": "📊 7.2 The 3 Conventional Sources of Population Data (Page 88–90)",
+            "en": "1. **Census:** Total process of collecting, compiling, and publishing demographic, economic, and social data pertaining at a specified time to ALL persons in a defined territory.\n   • **4 Major Characteristics of a Census:**\n     - **Universality:** Inclusion of ALL persons in a given area.\n     - **Periodicity:** Undertaken at regular time intervals (usually every **10 or 5 years**).\n     - **Simultaneity:** Conducted within a very limited time duration (**census day/night**).\n     - **Government Sponsorship & Publication:** Expensive endeavor funded by government.\n   • **2 Census Procedures:**\n     - **De jure approach:** Counts people according to their **usual/permanent place of residence** (best for planning and administration).\n     - **De facto approach:** Records each person where they were **physically found at the time of the census** (gives enlarged totals to holiday resorts).\n2. **Sample Survey:** Selects a representative sample to represent the entire population. Advantages: much lower cost, simpler, faster, and provides detailed supplementary data. Weakness: sampling errors and inadequate coverage.\n3. **Vital Registration:** Continuous, permanent, compulsory, and legal recording of vital events (**births, deaths, marriages, divorces, adoptions**). Tends to be **more precise** than census/surveys and provides continuous **time-series data**.",
+            "om": "• **Maddoota Odeeffannoo Uummataa 3n (Fuula 88–90)**:\n  1. **Census (Lakkoofsa Uummataa)**: Amaloota 4 qaba: **Universality** (nama hunda dabalachuu), **Periodicity** (waggaa 10 ykn 5n gaggeeffamuu), **Simultaneity** (guyyaa/halkan murtaa'e keessatti altokkotti gaggeeffamuu), fi **Government Sponsorship**.\n     - Mala 2: **De jure** (iddoo jireenya dhaabbataa) vs. **De facto** (iddoo halkan lakkoofsaa argaman).\n  2. **Sample Survey**: Iddattoo filachuun qorachuu (baasii xiqqaa fi ariifataa; hanqinni = sampling error).\n  3. **Vital Registration**: Galmee wal-irraa hin cinne kan dhalootaa, du'aa, gaa'elaa, hiikkaa fi guddisaa (census caalaa sirriidha; time-series data kenna).",
+            "am": "• **3ቱ የሕዝብ መረጃ ምንጮች (ገጽ 88–90)**፦\n  1. **Census (የሕዝብና ቤት ቆጠራ)**፦ 4 ባህሪያት አሉት፦ **Universality** (ሁሉንም ሰው ማካተት)፣ **Periodicity** (በየ10 ወይም 5 ዓመቱ መካሄድ)፣ **Simultaneity** (በተወሰነ የቆጠራ ቀን/ሌሊት በአንድ ጊዜ መካሄድ) እና **Government Sponsorship**።\n     - 2 ዘዴዎች፦ **De jure** (በቋሚ መኖሪያ ቦታ) እና **De facto** (በቆጠራው ዕለት በተገኙበት ቦታ)።\n  2. **Sample Survey (የናሙና ጥናት)**፦ ወጪ ቆጣቢና ፈጣን ነው፤ ድክመቱ የናሙና ስህተት (sampling error) ነው።\n  3. **Vital Registration (የወሳኝ ኩነቶች ምዝገባ)**፦ ልደትን፣ ሞትን፣ ጋብቻንና ፍቺን በቋሚነትና በሕግ መመዝገብ (ከቆጠራ የበለጠ ትክክለኛና ተከታታይ መረጃ ይሰጣል)።"
+          },
+          {
+            "badge": "📈 7.3 Ethiopia's 3 Censuses & Population Growth Facts (Page 90–91)",
+            "en": "• Ethiopia ranks **2nd in Africa** (after Nigeria) and **12th in the World**.\n• Ethiopia's 3 Official Censuses:\n  1. **1st Census (1984):** Population = **42.2 million** (growth rate = **2.9%**).\n  2. **2nd Census (1994):** Population = **53.5 million**.\n  3. **3rd Census (2007):** Population = **73.8 million**.\n  - **2019 CSA Projection:** **112 million** (growth rate = **2.6%**; **80% rural**; **65% below 24 years of age**).\n• Causes of Data Inaccuracy: Poorly financed methods, poorly trained enumerators, false reporting of **age and income**, administrative boundary changes, omission of inaccessible areas.",
+            "om": "• Itoophiyaan baay'ina uummataatiin Afrikaa keessaa **2ffaa** (Naayijeeriyaatti aansee), Addunyaa irraa **12ffaa** dha.\n• **Lakkoofsa Uummataa Itoophiyaa 3n**:\n  1. **1984 (1ffaa)** = **Miliyoona 42.2** (guddina 2.9%).\n  2. **1994 (2ffaa)** = **Miliyoona 53.5**.\n  3. **2007 (3ffaa)** = **Miliyoona 73.8** (Tilmaama 2019 = **Miliyoona 112**, guddina **2.6%**; **80% baadiyyaa**; **65% umurii <24**).",
+            "am": "• ኢትዮጵያ በሕዝብ ብዛት ከአፍሪካ **2ኛ** (ከናይጄሪያ ቀጥሎ)፣ ከዓለም ደግሞ **12ኛ** ናት።\n• **3ቱ የኢትዮጵያ የሕዝብ ቆጠራዎች**፦\n  1. **1984 (1ኛው)** = **42.2 ሚሊዮን** (2.9% ዕድገት)።\n  2. **1994 (2ኛው)** = **53.5 ሚሊዮን**።\n  3. **2007 (3ኛው)** = **73.8 ሚሊዮን** (የ2019 ግምት = **112 ሚሊዮን**፣ 2.6% ዕድገት፤ **80% ገጠር**፤ **65% ከ24 ዓመት በታች**)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Which source of population data is continuous, compulsory, legal, and more precise than censuses for births, deaths, marriages, and divorces? **Vital Registration**!",
+          "om": "🦅 Furtuu Qormaataa: Maddi odeeffannoo uummataa wal-irraa hin cinne, dirqama seeraa qabuu fi sirrii ta'e kami? **Vital Registration**!",
+          "am": "🦅 የፈተና ቁልፍ፦ ልደትን፣ ሞትን፣ ጋብቻንና ፍቺን በቋሚነትና በሕግ የሚመዘግበው ትክክለኛ የመረጃ ምንጭ የቱ ነው? **Vital Registration**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch7_l2",
+        "title": {
+          "en": "Lesson 2: The 8 Demographic Measurements & Migration in Ethiopia",
+          "om": "Barnoota 2: Safartuulee Dimograafii 8n fi Godaansa Itoophiyaa Keessatti",
+          "am": "ትምህርት 2፡ 8ቱ የዲሞግራፊ መለኪያዎች እና ስደት በኢትዮጵያ"
+        },
+        "real_life_hook": {
+          "en": "🧮 Per 1,000 vs. Per 100,000 Multiplier Trap (Module Pages 91–92): In demographic formulas, **CBR, GFR, CDR, and IMR** are all multiplied by **1,000**, whereas **Maternal Mortality Rate (MMR)** is multiplied by **100,000** live births, and **Natural Rate of Increase (NRI)** is expressed as a **percentage (%)**!",
+          "om": "🧮 Kiyyoo Baay'istuu Foormulaa (1,000 vs. 100,000 — Fuula 91–92): Foormulaawwan **CBR, GFR, CDR, fi IMR** hundi **1,000**'n baay'ifamu; **Maternal Mortality Rate (MMR)** garuu **100,000**'n baay'ifama! **NRI** immoo dhibbeentaadhaan (**%**) kaa'ama!",
+          "am": "🧮 የቀመር ማባዣ ወጥመድ (1,000 እና 100,000 — ገጽ 91–92)፦ **CBR, GFR, CDR እና IMR** ሁሉም በ**1,000** ሲባዙ፣ **የእናቶች ሞት ምጣኔ (MMR)** ግን በ**100,000** ይባዛል! **NRI** ደግሞ በመቶኛ (**%**) ይገለጻል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧮 7.3.1–7.3.2 The 8 Basic Demographic Measurements & Regional Trends (Page 91–94)",
+            "en": "• Principal Determinants in Ethiopia: **Fertility and Mortality** (international migration is insignificant for overall growth).\n• The 8 Demographic Formulas:\n  1. **Crude Birth Rate (CBR):** $\\frac{\\text{Total Live Births}}{\\text{Total Mid-year Population}} \\times 1,000$.\n  2. **General Fertility Rate (GFR):** $\\frac{\\text{Total Live Births}}{\\text{Women of Reproductive Age (15–49)}} \\times 1,000$.\n  3. **Total Fertility Rate (TFR):** Average number of children a woman would have at the end of her reproductive period ($5 \\times \\sum \\frac{B_i}{W_i}$ for the 7 five-year age groups 15–49).\n  4. **Crude Death Rate (CDR):** $\\frac{\\text{Total Deaths}}{\\text{Total Mid-year Population}} \\times 1,000$.\n  5. **Infant Mortality Rate (IMR):** $\\frac{\\text{Deaths of Infants (<1 yr)}}{\\text{Total Live Births}} \\times 1,000$ (dropped from 97 in 2000 to **48–54** in 2016).\n  6. **Maternal Mortality Rate (MMR):** $\\frac{\\text{Maternal Deaths from Pregnancy/Birth}}{\\text{Total Live Births}} \\times 100,000$.\n  7. **Life Expectancy at Birth:** Average years a newborn is expected to live (rose from 36.7 yrs in 1960s to **62.6 yrs** in 2016: Females = **65.4 yrs**, Males = **61.2 yrs**).\n  8. **Natural Rate of Increase (NRI):** $\\text{NRI} = \\text{CBR} - \\text{CDR}$ (expressed in percentage; divide per-1,000 difference by 10!).\n• Regional TFR & Life Expectancy Extremes (Page 92–94):\n  - **TFR:** Rural = **5.2** vs. Urban = **2.3** (National = **4.6**). **Lowest TFR = Addis Ababa (1.8)**; **Highest TFR = Somali (7.2)**, Afar (5.5), Oromia (5.4).\n  - **IMR & Life Expectancy:** Best in **Addis Ababa** (highest life expectancy, lowest IMR); worst in **Benishangul-Gumuz** (lowest life expectancy = **47 yrs**, highest IMR) followed by SNNPR (49 yrs).\n  - **Horn of Africa Comparison (Table 7.1):** Only war-torn **Somalia** has a higher death rate/IMR and lower life expectancy (52.8 yrs) than Ethiopia among neighbors.",
+            "om": "• **Foormulaawwan Dimograafii 8n (Fuula 91–92)**:\n  1. **CBR** = $(\\text{Live Births} / \\text{Total Pop}) \\times 1,000$.\n  2. **GFR** = $(\\text{Live Births} / \\text{Women 15–49}) \\times 1,000$.\n  3. **TFR** = Giddu-galeessa daa'imman dubartiin tokko umurii dahumsaa (15–49) keessatti deessu (Itoophiyaa = **4.6**: Baadiyyaa = **5.2**, Magaalaa = **2.3**; **Gadi-aanaan = Finfinnee [1.8]**, **Ol-aanaan = Somaalee [7.2]**).\n  4. **CDR** = $(\\text{Deaths} / \\text{Total Pop}) \\times 1,000$.\n  5. **IMR** = $(\\text{Infant Deaths <1 yr} / \\text{Live Births}) \\times 1,000$.\n  6. **MMR** = $(\\text{Maternal Deaths} / \\text{Live Births}) \\times 100,000$.\n  7. **Life Expectancy** = **Waggaa 62.6** (Dubartoota = **65.4**, Dhiira = **61.2**; **Gadi-aanaan = Benishangul-Gumuz [waggaa 47]**).\n  8. **NRI** = $\\text{CBR} - \\text{CDR}$ (%).",
+            "am": "• **8ቱ የዲሞግራፊ ቀመሮች (ገጽ 91–92)**፦\n  1. **CBR** = $(\\text{Live Births} / \\text{Total Pop}) \\times 1,000$።\n  2. **GFR** = $(\\text{Live Births} / \\text{Women 15–49}) \\times 1,000$።\n  3. **TFR** = አንዲት ሴት በመውለጃ ዕድሜዋ (15–49) የምትወልደው አማካይ የልጆች ቁጥር (አገር አቀፍ = **4.6**፦ ገጠር = **5.2**፣ ከተማ = **2.3**፤ **ዝቅተኛው = አዲስ አበባ [1.8]**፣ **ከፍተኛው = ሶማሌ [7.2]**)።\n  4. **CDR** = $(\\text{Deaths} / \\text{Total Pop}) \\times 1,000$።\n  5. **IMR** = $(\\text{Infant Deaths <1 yr} / \\text{Live Births}) \\times 1,000$።\n  6. **MMR** = $(\\text{Maternal Deaths} / \\text{Live Births}) \\times 100,000$።\n  7. **Life Expectancy** = **62.6 ዓመት** (ሴቶች = **65.4**፣ ወንዶች = **61.2**፤ **ዝቅተኛው = ቤኒሻንጉል ጉሙዝ [47 ዓመት]**)።\n  8. **NRI** = $\\text{CBR} - \\text{CDR}$ (%)።"
+          },
+          {
+            "badge": "🚶 7.3.3 Internal (Derg vs. Current) & International Migration (Page 95–99)",
+            "en": "• **5 Reasons Voluntary Rural Out-Migration Was LOW During the Derg Regime (Page 96–97 — Exam Favorite!):**\n  1. The 1976/77 **'Land to the Tiller'** reform granted land to rural landless farmers.\n  2. Establishment of **Urban Dwellers Associations (Kebeles) and Rural Peasant Associations (PAs)** restricting movement.\n  3. The **1975 urban land & extra-house nationalization** caused a chronic urban housing shortage.\n  4. High urban unemployment and declining real incomes.\n  5. Military conscription in cities (taking youth to the warfront).\n• **Internal Migration Today:** 16.6% of the population was migrant in the 2007 Census (driven by rural youth landlessness, drought, and land degradation, though slowed by regional administrative barriers and land residence rules).\n• **International Migration:**\n  - Ethiopian diaspora = ~**4 million**; Ethiopia also hosts **~1 million refugees** (2nd largest refugee host in Africa!).\n  - **3 Major Irregular Land Routes:** (1) Northern/Western route via **Sudan, Chad, Egypt & Libya to the Mediterranean/Europe**; (2) Eastern route via **Somalia & Djibouti across the Gulf of Aden/Red Sea to Yemen & the Middle East** (60–70% irregular); (3) Southern route via **Kenya & Tanzania to South Africa** (plus Bole Airport air hub).\n  - **4 Major ILO Emigration Source Hotspots (Page 98–99):** (a) **Dessie** (N/S Wollo: Kemise, Bati, Kombolcha, Haiq, Woldia), (b) **Shashemene** (W. Arsi & Bale: Kofele, Kore, Assassa), (c) **Jimma** (Agaro, Dedo, Mana, Kaffa, Wellega, Illuababora), and (d) **Mekelle/Tigray** (Alamata, Kobo, Raya, Edagahamus).",
+            "om": "• **Sababoota 5n Bara Dargii Godaansi Baadiyyaa-gara-Magaalaa Xiqqaa Ta'eef (Fuula 96–97)**:\n  1. Labsii **'Lafa Qotee-Bulaaf' (1976/77)**.\n  2. Hundeeffama **Waldaa Jiraattota Magaalaa (Kebele) fi Waldaa Qotee-Bulaa (PA)**.\n  3. Dhaalamuu lafa magaalaa fi manni kireeffamu dhibuu (1975).\n  4. Hoji-dhabdummaa magaalaa.\n  5. Dargaggoota magaalaa keessaa gara adda waraanaatti guuruu.\n• **Daandiiwwan Godaansa Alaa 3n**: (1) Karaa Sudaan/Liibiyaa gara Awurooppaa, (2) Karaa Jibuutii/Somaaliyaa fi Yaman gara Baha Giddu-galeessaa, (3) Karaa Keeniyaa/Taanzaaniyaa gara Afrikaa Kibbaa.\n• **Iddoowwan Madda Godaansaa Ijoo 4n (ILO 2016)**: **Dessie (Wollo), Shashemene (Arsi/Bale), Jimma, fi Mekelle/Tigray**.",
+            "am": "• **በደርግ ዘመን ከገጠር ወደ ከተማ የሚደረግ ፈቃደኛ ስደት ዝቅተኛ የነበረባቸው 5 ምክንያቶች (ገጽ 96–97)**፦\n  1. የ1976/77 **'መሬት ለአራሹ'** አዋጅ።\n  2. የከተማ ቀበሌዎችና የገበሬ ማኅበራት (PA) አደረጃጀት።\n  3. የ1975 የከተማ ቦታና ትርፍ ቤት አዋጅ ያስከተለው የቤት እጥረት።\n  4. የከተማ ሥራ አጥነትና ድህነት።\n  5. በከተሞች ይካሄድ የነበረው የውትድርና ምልመላ።\n• **3ቱ የውጭ ስደት መስመሮች**፦ (1) በሱዳን/ሊቢያ ወደ አውሮፓ፣ (2) በጅቡቲ/ሶማሊያና የመን ወደ መካከለኛው ምሥራቅ፣ (3) በኬንያ/ታንዛኒያ ወደ ደቡብ አፍሪካ።\n• **4ቱ ዋና የስደት መነሻ አካባቢዎች (ILO 2016)**፦ **ደሴ (ወሎ)፣ ሻሸመኔ (አርሲ/ባሌ)፣ ጅማ እና መቐለ/ትግራይ**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If CBR = 36.5 per 1,000 and CDR = 7 per 1,000 (Table 7.1), what is Ethiopia's **Natural Rate of Increase (NRI)** in percentage? $(36.5 - 7) / 10 = \\mathbf{2.95\\%}$!",
+          "om": "🦅 Furtuu Herregaa: CBR = 36.5/1,000 fi CDR = 7/1,000 yoo ta'e, **NRI (%)** = $(36.5 - 7) / 10 = \\mathbf{2.95\\%}$!",
+          "am": "🦅 የስሌት ቁልፍ፦ CBR = 36.5/1,000 እና CDR = 7/1,000 ቢሆን፣ **NRI (%)** = $(36.5 - 7) / 10 = \\mathbf{2.95\\%}$!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch7_l3",
+        "title": {
+          "en": "Lesson 3: Age/Sex Structure (ADR, OAI, Sex Ratio) & The 3 Population Densities",
+          "om": "Barnoota 3: Caasaa Umurii/Saalaa (ADR, OAI, Sex Ratio) fi Safartuulee Density 3n",
+          "am": "ትምህርት 3፡ የዕድሜና የፆታ መዋቅር (ADR, OAI, Sex Ratio) እና 3ቱ የጥግግት መለኪያዎች"
+        },
+        "real_life_hook": {
+          "en": "📐 The 3 Density Formulas (Module Pages 104–106):\n1. **Crude Density** = $\\frac{\\text{Total Population}}{\\text{Total Area}}$ (Highest region excluding cities = **SNNPR [173.3/km²]**, lowest = **Gambella [13.7/km²]**).\n2. **Physiological Density** = $\\frac{\\text{Total Population}}{\\text{Arable Land Area}}$.\n3. **Agricultural (Rural) Density** = $\\frac{\\text{Agricultural (Rural) Population}}{\\text{Cultivated Land Area}}$ (Highest in **Somali, Afar, and Gambella**; lowest in **Benishangul-Gumuz [3.8]**)!",
+          "om": "📐 Foormulaawwan Density 3n (Fuula 104–106):\n1. **Crude Density** = $\\text{Total Pop} / \\text{Total Area}$ (Naannoo 1ffaa = **SNNPR [173.3]**, isa xiqqaa = **Gambella [13.7]**).\n2. **Physiological Density** = $\\text{Total Pop} / \\text{Arable Land}$.\n3. **Agricultural Density** = $\\text{Agricultural Pop} / \\text{Cultivated Land}$ (Olaanaan = **Somali, Afar, Gambella**; gadi-aanaan = **Benishangul [3.8]**)!",
+          "am": "📐 3ቱ የሕዝብ ጥግግት ቀመሮች (ገጽ 104–106)፦\n1. **Crude Density** = $\\text{ጠቅላላ ሕዝብ} / \\text{ጠቅላላ ስፋት}$ (ከከተሞች ውጭ 1ኛ = **ደቡብ ክልል/SNNPR [173.3]**፣ ዝቅተኛው = **ጋምቤላ [13.7]**)።\n2. **Physiological Density** = $\\text{ጠቅላላ ሕዝብ} / \\text{ሊታረስ የሚችል መሬት (Arable Land)}$።\n3. **Agricultural Density** = $\\text{የግብርና ሕዝብ} / \\text{የታረሰ መሬት (Cultivated Land)}$ (ከፍተኛው = **ሶማሌ፣ አፋርና ጋምቤላ**፤ ዝቅተኛው = **ቤኒሻንጉል [3.8]**)!"
+        },
+        "key_points": [
+          {
+            "badge": "👶 7.4 Age & Sex Structure Formulas (ADR, OAI, Sex Ratio — Page 99–103)",
+            "en": "• Broad Age Groups: Young (**0–14** = ~45%), Working (**15–64** = ~51.9%), Old (**65+** = ~3.2%). Median age of Ethiopia = **~17 years** (broad-based population pyramid).\n• **1. Age Dependency Ratio (ADR):**\n  $$\\text{ADR} = \\frac{P_{(0-14)} + P_{(65+)}}{P_{(15-64)}} \\times 100$$\n  (In 2007 = **92.8**; declined to **82.1** in 2015).\n• **2. Old Age Index (OAI):**\n  $$\\text{OAI} = \\frac{P_{(65+)}}{P_{(15-64)}} \\times 100$$\n  (In 2007 = **6.1**).\n• **3. Sex Ratio:**\n  $$\\text{Sex Ratio} = \\frac{\\text{Male Population}}{\\text{Female Population}} \\times 100$$\n  - **Urban vs. Rural Rule (Page 102):** Sex ratios are **LOWER in urban areas** (more females than males, e.g., Addis Ababa) and **HIGHER in rural areas** (and in Afar, Somali, and Gambella) primarily due to **larger female in-migration to urban areas**!\n  - **Age Rule (Page 103):** Sex ratios are **high at birth/young ages** (more male births), but **decline with age** (falling below 100 in 20s and 30s) because male mortality is higher.",
+            "om": "• **Foormulaawwan Umurii fi Saalaa 3n (Fuula 100–102)**:\n  1. **Age Dependency Ratio (ADR)** = $[(P_{0-14} + P_{65+}) / P_{15-64}] \\times 100$.\n  2. **Old Age Index (OAI)** = $(P_{65+} / P_{15-64}) \\times 100$.\n  3. **Sex Ratio** = $(\\text{Males} / \\text{Females}) \\times 100$.\n• **Seera Sex Ratio**: Sababa dubartoonni baay'inaan gara magaalaatti godaananiif, Sex Ratio **magaalaa keessatti GADI-AANAA** dha (dubartootatu baay'ata); **baadiyyaa** (fi Afar, Somali, Gambella) keessatti immoo **OL-AANAA** dha!",
+            "am": "• **3ቱ የዕድሜና የፆታ ቀመሮች (ገጽ 100–102)**፦\n  1. **Age Dependency Ratio (ADR)** = $[(P_{0-14} + P_{65+}) / P_{15-64}] \\times 100$።\n  2. **Old Age Index (OAI)** = $(P_{65+} / P_{15-64}) \\times 100$።\n  3. **Sex Ratio (የፆታ ምጣኔ)** = $(\\text{ወንዶች} / \\text{ሴቶች}) \\times 100$።\n• **የSex Ratio ሕግ**፦ ብዙ ሴቶች ወደ ከተማ ስለሚፈልሱ፣ የፆታ ምጣኔ **በከተሞች ዝቅተኛ** (ሴቶች ይበዛሉ) ሲሆን **በገጠር** (እና በአፋር፣ ሶማሌና ጋምቤላ) ግን **ከፍተኛ** ነው!"
+          },
+          {
+            "badge": "🗺️ 7.5 Population Distribution: Altitude (77.5% >1,800m; 89% >1,400m) & Human Factors",
+            "en": "• General Rule of Density Variation (Page 106): *'The lower the administrative unit considered (Region ➔ Zone ➔ Woreda), the GREATER the variations in population density!'* (e.g., Gedeo, Sidama, Kambata, Guraghe, Wolayta, Hadiya zones exceed 300 people/km², and woredas like Wanago/Damot Gale exceed 500/km², while Guba/Dolo Bay have <10/km²).\n• Population–Altitude Table (Table 7.4, Page 107 — High-Yield!):\n  - **1,800 – 2,600m:** Covers **31.8%** of area, but supports **67.1% of the population**!\n  - **>1,800m combined:** Covers **37.6%** of area, supporting **77.5% of the population**!\n  - **>1,400m combined:** Covers **65.7%** of area, supporting **89.0% of the population**!\n  - **<1,000m (Lowlands):** Covers **21.5%** of area, supporting only **2.8% of the population**!\n• Human Factors Affecting Distribution (Page 108–109):\n  1. **Historical Population Movements:** Southward movement of Tigre, Amhara, Agew, and Guraghe from the 7th century (after Axum's decline) + northward movement of the Oromo in the 16th–17th centuries concentrated population in the central highlands.\n  2. **Economic Activities:** Pastoral herding = extremely low density; Cereal (grain-plough) farming in N/Central highlands = moderate density; **Enset and coffee (horticulture-hoe) farming** in South-Central zones = **HIGHEST carrying capacity and highest rural population density**!",
+            "om": "• **Hariiroo Uummataa fi Ol-ka'iinsa Lafaa (Gabatee 7.4, Fuula 107)**:\n  - **1,800 – 2,600m**: Uummata Itoophiyaa keessaa **67.1%** qabata!\n  - **>1,800m**: Uummata **77.5%** qabata!\n  - **>1,400m**: Uummata **89.0%** qabata!\n  - **<1,000m**: Uummata **2.8% QOFA** qabata!\n• ** Sababoota Namoomaa (Human Factors)**: (1) Sochii uummataa seenaa (jaarraa 7ffaa gara kibbaatti + jaarraa 16ffaa–17ffaa sochii Oromoo gara kaabaatti), (2) Gosa hojii diinagdee (**qonni warqee/enset fi bunaa** baay'ina uummataa guddaa baata!).",
+            "am": "• **የሕዝብ ስርጭትና የከፍታ ግንኙነት (ሰንጠረዥ 7.4፣ ገጽ 107)**፦\n  - **ከ1,800 – 2,600m**፦ የአገሪቱን ሕዝብ **67.1%** ይይዛል!\n  - **ከ1,800m በላይ**፦ **77.5%** ሕዝብ ይኖርበታል!\n  - **ከ1,400m በላይ**፦ **89.0%** ሕዝብ ይኖርበታል!\n  - **ከ1,000m በታች (ቆላ)**፦ **2.8% ብቻ** ይኖርበታል!\n• **ሰብአዊ ምክንያቶች**፦ (1) ታሪካዊ የሕዝብ እንቅስቃሴዎች (በ7ኛው ክ/ዘመን ወደ ደቡብ እና በ16ኛው–17ኛው ክ/ዘመን የኦሮሞ ሕዝብ ወደ ሰሜን ያደረገው እንቅስቃሴ)፣ (2) የኢኮኖሚ እንቅስቃሴ (**የእንሰትና የቡና አብቃይ አካባቢዎች** ከፍተኛ የመሸከም አቅምና ከፍተኛ የሕዝብ ጥግግት አላቸው!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Why do South-Central zones (Gedeo, Sidama, Wolayta, Kambata, Guraghe, Hadiya) have the highest rural population densities in Ethiopia? Because **Enset and coffee cultivation** has a much higher yield per unit area (carrying capacity) than cereal farming!",
+          "om": "🦅 Furtuu Qormaataa: Godinaaleen Kibba-Giddugaleessaa (Gedeo, Sidama, Wolayta, Guraghe) maaliif tuucha'iinsa uummataa olaanaa qabaatan? Sababiin isaas **oomishni Warqee (Enset) fi Bunaa** lafa xiqqaa irraa callaa guddaa waan kennuuf (high carrying capacity)!",
+          "am": "🦅 የፈተና ቁልፍ፦ የደቡብ-መካከለኛ ዞኖች (ጌዲዮ፣ ሲዳማ፣ ወላይታ፣ ጉራጌ) ከፍተኛ የገጠር ሕዝብ ጥግግት ያላቸው ለምንድን ነው? ምክንያቱም **የእንሰትና የቡና እርሻ** በአንድ ዩኒት መሬት ላይ ከፍተኛ ምርት (high carrying capacity) ስለሚሰጥ ነው!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch7_l4",
+        "title": {
+          "en": "Lesson 4: Education, Health, Language Super-Families & Rural/Urban Settlements",
+          "om": "Barnoota 4: Barnoota, Fayyaa, Maatiiwwan Afaanii 2n fi Qubsuma Baadiyyaa/Magaalaa",
+          "am": "ትምህርት 4፡ ትምህርት፣ ጤና፣ የቋንቋ ልዕለ-ቤተሰቦች እና የገጠርና የከተማ አሰፋፈር"
+        },
+        "real_life_hook": {
+          "en": "🗣️ Afro-Asiatic vs. Nilo-Saharan & The 4 Urban Criteria (Module Pages 112–115):\n1. **Languages:** **Cushitic** has the **largest number of speakers and widest spatial coverage** in Ethiopia (Afaan Oromoo = 33.8% in 2007 Census), while **Semitic** includes Amharic (29.3%), Tigrigna, Guragigna, Siltigna, Harari (Aderigna), and Argobigna!\n2. **What Makes a Town 'Urban' in Ethiopia?** All **4 criteria** must be met: (i) Minimum of **2,000 people**, (ii) **2/3 (66.7%)** engaged in non-agricultural activities, (iii) **Chartered municipality**, and (iv) Presence of **social services and amenities**!",
+          "om": "🗣️ Maatiiwwan Afaanii fi Ulaagaalee Magaalaa 4n (Fuula 112–115):\n1. **Afaan**: **Cushitic** Itoophiyaa keessatti dubbattoota BAAY'EE fi uwwisa lafaa BAL'AA qaba (Afaan Oromoo = 33.8%); **Semitic** immoo Amarigna (29.3%), Tigrigna, Guragigna, Siltigna, Aderigna, fi Argobigna of keessaa qaba!\n2. **Ulaagaalee Magaalaa (Urban Criteria) 4n**: (i) Uummata **≥2,000**, (ii) **2/3 (66.7%)** hojii qonnaan-alaa irratti kan bobba'e, (iii) **Bulchiinsa magaalaa (Chartered municipality)**, fi (iv) Tajaajila hawaasummaa (**social services & amenities**)!",
+          "am": "🗣️ የቋንቋ ቤተሰቦች እና 4ቱ የከተማ መስፈርቶች (ገጽ 112–115)፦\n1. **ቋንቋ**፦ **ኩሺቲክ (Cushitic)** በኢትዮጵያ ከፍተኛ የተናጋሪ ቁጥርና ሰፊ የቦታ ሽፋን አለው (አፋን ኦሮሞ = 33.8%)፤ **ሴሚቲክ (Semitic)** ደግሞ አማርኛ (29.3%)፣ ትግርኛ፣ ጉራጊኛ፣ ስልጢኛ፣ ሐረሪ (አደሪኛ) እና አርጎብኛን ያካትታል!\n2. **4ቱ የከተማነት መስፈርቶች**፦ (i) ቢያንስ **2,000 ሕዝብ**፣ (ii) **2/3ኛው (66.7%)** ከግብርና ውጭ በሆነ ሥራ የተሰማራ፣ (iii) **ሕጋዊ ማዘጋጃ ቤት (Chartered municipality)** እና (iv) **ማኅበራዊ አገልግሎቶች (social services)** መኖር!"
+        },
+        "key_points": [
+          {
+            "badge": "🗣️ 7.6 Education, Health & The 2 Language Super-Families of Ethiopia (Page 109–113)",
+            "en": "• Education & Health Highlights:\n  - Primary GER (Grades 1–8) = **108.7%** (exceeds 100% because children <7 and >14 enroll); highest in Gambella & Addis Ababa (>140%), lowest in Afar (66%) and Dire Dawa (70%).\n  - Root Causes of Poor Health: (1) Lack of clean water, (2) Malnutrition (~50% of under-5 children stunted/wasted), (3) Harmful traditional practices (circumcision, early marriage), (4) Low health service coverage (<50%, urban-biased). Health Extension Program (HEP) launched to bridge workforce gaps.\n• Ethiopia's ~80 Languages Belong to **2 Super-Families** (Page 112–113):\n  1. **Afro-Asiatic Super-Family (Majority of Ethiopians — 3 Families):**\n     - **Cushitic (Largest number of speakers & widest spatial coverage!):** Spoken in central, southern, eastern, and NE Ethiopia (Oromigna [33.8%], Somaligna [6.2%], Sidamigna [4.0%], Afarigna [1.7%], Kembatigna, Hadiyigna, Alabigna, Gedeogna).\n     - **Semitic:** Spoken in northern, central, and eastern Ethiopia (Amarigna [29.3%], Tigrigna [5.9%], Guragigna [2%], Siltigna, Aderigna/Harari, Argobigna).\n     - **Omotic:** Spoken in south-central and SW Ethiopia between the southern Rift Valley lakes and Omo River (Wolaitigna [2.2%], Gamogna [1.5%], Kullogna, Kefigna, Kontigna).\n  2. **Nilo-Saharan Super-Family (<500,000 speakers):**\n     - Spoken in the **western lowlands** along the Sudan border (**Gambella and Benishangul-Gumuz**): **Kunamigna, Bejigna, Gumuzigna, Maogna, Kewamigna, Nuerigna, Annukigna**.",
+            "om": "• **Maatiiwwan Afaanii Gurguddoo (Super-Families) 2n (Fuula 112–113)**:\n  1. **Afro-Asiatic Super-Family (Maatii 3 qaba)**:\n     - **Cushitic** (Dubbattoota BAAY'EE fi uwwisa BAL'AA qaba: Afaan Oromoo [33.8%], Somaligna [6.2%], Sidamigna [4.0%], Afarigna, Kembatigna, Hadiyigna, Gedeogna).\n     - **Semitic** (Amarigna [29.3%], Tigrigna [5.9%], Guragigna, Siltigna, Aderigna, Argobigna).\n     - **Omotic** (Haroowwan Rift Valley kibbaa fi Laga Omo gidduutti: Wolaitigna, Gamogna, Kullogna, Kefigna, Kontigna).\n  2. **Nilo-Saharan Super-Family** (Gammoojjii dhihaa **Gambella fi Benishangul-Gumuz**: Kunamigna, Bejigna, Gumuzigna, Maogna, Kewamigna, Nuerigna, Annukigna).",
+            "am": "• **2ቱ የኢትዮጵያ የቋንቋ ልዕለ-ቤተሰቦች (Super-Families — ገጽ 112–113)**፦\n  1. **አፍሮ-เอเชียቲክ (Afro-Asiatic — 3 ቤተሰቦች አሉት)**፦\n     - **ኩሺቲክ (Cushitic)** (ከፍተኛ የተናጋሪ ቁጥርና ሰፊ ስርጭት ያለው፦ ኦሮምኛ [33.8%]፣ ሶማልኛ [6.2%]፣ ሲዳምኛ [4.0%]፣ አፋርኛ፣ ከምባትኛ፣ ሀዲይኛ፣ ጌዲዮኛ)።\n     - **ሴሚቲክ (Semitic)** (አማርኛ [29.3%]፣ ትግርኛ [5.9%]፣ ጉራጊኛ፣ ስልጢኛ፣ አደሪኛ/ሐረሪ፣ አርጎብኛ)።\n     - **ኦሞቲክ (Omotic)** (በደቡብ ስምጥ ሸለቆ ሐይቆችና በኦሞ ወንዝ መካከል፦ ወላይትኛ፣ ጋሞኛ፣ ኩሎኛ፣ ከፊኛ፣ ኮንትኛ)።\n  2. **ናይሎ-ሳሃራን (Nilo-Saharan)** (በምዕራብ ቆላዎች በ**ጋምቤላና ቤኒሻንጉል ጉሙዝ**፦ ኩናምኛ፣ በጅኛ፣ ጉሙዝኛ፣ ማኦኛ፣ ኑዌርኛ፣ አኝዋክኛ)።"
+          },
+          {
+            "badge": "🏙️ 7.7 Rural vs. Urban Settlements, 4 Urban Criteria & 3 Town Growth Categories",
+            "en": "• **Rural Settlements (80% of population):**\n  - **Temporary / Mobile:** Pastoral lowlands (Rift Valley & peripheries) searching for water/pasture; difficult to provide fixed social services (schools, clinics, water).\n  - **Permanent:** Crop-cultivating highlands. Divided into **Scattered (Dispersed/Diffused)** (homesteads separated by long distances near private farm plots) and **Grouped (Clustered/Nucleated)** (concentrated for defense or social services, e.g., Derg **villagization** program).\n• **Urban Settlements (~20% of population; growing at ~5% per year):**\n  - **4 Criteria to Classify a Settlement as Urban in Ethiopia (Page 115):**\n    1. Minimum of **2,000 people**.\n    2. **Two-thirds (2/3)** of the population engaged in non-agricultural activities.\n    3. **Chartered municipality**.\n    4. Presence of **social services and amenities**.\n  - **Permanency of Addis Ababa (Late 19th Century by Emperor Menelik II):** Guaranteed by introduction of fast-growing **Australian eucalyptus tree** (firewood), wells/reservoirs, schools/hospitals, radiating roads, and the **1917 Franco-Ethiopian railway**. Addis Ababa is a **primate city** (~29% of Ethiopia's urban population).\n  - **Why Ethiopia Was Called a 'Vast Urban Desert' (Low Urbanization Causes):** Self-sufficient peasant agriculture, low industrialization, rugged morphology hindering transport, centuries of continual warfare and roving royal camps.\n  - **3 Categories of Ethiopian Towns by Growth Rate (Page 119):**\n    1. **Declining Towns** (net out-migration > natural increase): **Axum, Goba, Maichew**.\n    2. **Slow-Growing Towns** (growth rate < natural rate of increase): **Holeta, Harar, Gore**.\n    3. **Fast-Growing Towns** (growth rate > natural rate of increase; pull migrants via industry, services, or regional/zonal capital status).",
+            "om": "• **Qubsuma Baadiyyaa (Rural)**: **Temporary/Mobile** (horsiisee-bulaa) vs. **Permanent** (**Scattered/Dispersed** vs. **Grouped/Nucleated** — fkn: sagantaa *villagization* bara Dargii).\n• **Ulaagaalee Magaalaa (Urban Criteria) 4n (Fuula 115)**: (1) Uummata **≥2,000**, (2) **2/3** hojii qonnaan-alaa, (3) **Chartered municipality**, (4) **Social services & amenities**.\n• **Sababa Dhaabbataa Ta'uu Finfinnee**: Muka **Bargamoo Awustiraaliyaa (Australian eucalyptus tree — qoraaniif)**, baabura **Franco-Ethiopian (1917)**, fi daandiiwwan.\n• **Gosoota Guddina Magaalota Itoophiyaa 3n (Fuula 119)**:\n  1. **Declining Towns** (Uummanni hir'achaa deemu): **Axum, Goba, Maichew**.\n  2. **Slow-Growing Towns** (< natural increase): **Holeta, Harar, Gore**.\n  3. **Fast-Growing Towns** (> natural increase).",
+            "am": "• **የገጠር አሰፋፈር (Rural)**፦ **ጊዜያዊ/ተንቀሳቃሽ** (በቆላ አርብቶ አደሮች) እና **ቋሚ** (** የተበታተነ/Scattered** እና **የተሰባሰበ/Grouped/Nucleated** — ለምሳሌ፦ የደርግ የመንደር ምሥረታ/villagization)።\n• **4ቱ የከተማነት መስፈርቶች (ገጽ 115)**፦ (1) ቢያንስ **2,000 ሕዝብ**፣ (2) **2/3ኛው** ከግብርና ውጭ የተሰማራ፣ (3) **Chartered municipality**፣ (4) **ማኅበራዊ አገልግሎቶች**።\n• **የአዲስ አበባ ቋሚነት ምክንያቶች**፦ የ**አውስትራሊያ ባሕር ዛፍ (Eucalyptus)** መግባት (ለማገዶ)፣ የ**1917ቱ የኢትዮ-ጅቡቲ ምድር ባቡር** እና መንገዶች።\n• **በዕድገት ምጣኔ የኢትዮጵያ ከተሞች 3 ምድቦች (ገጽ 119)**፦\n  1. **Declining Towns** (ሕዝባቸው የሚቀንስ)፦ **አክሱም፣ ጎባ፣ ማይጨው**።\n  2. **Slow-Growing Towns** (ከተፈጥሮ ዕድገት በታች የሚያድጉ)፦ **ሆለታ፣ ሐረር፣ ጎሬ**።\n  3. **Fast-Growing Towns** (ከተፈጥሮ ዕድገት በላይ በፍጥነት የሚያድጉ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the exact city examples on Page 119:\n• **Declining Towns** = **Axum, Goba, Maichew**.\n• **Slow-Growing Towns** = **Holeta, Harar, Gore**!\nAnd what tree solved Addis Ababa's firewood crisis to make it a permanent capital? **The fast-growing Australian Eucalyptus tree**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 119):\n• **Declining Towns** = **Axum, Goba, Maichew**.\n• **Slow-Growing Towns** = **Holeta, Harar, Gore**!\n• Muka Finfinneen akka magaalaa dhaabbataa taatu gargaare = **Australian Eucalyptus tree (Bargamoo)**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 119)፦\n• **Declining Towns** = **አክሱም፣ ጎባ፣ ማይጨው**።\n• **Slow-Growing Towns** = **ሆለታ፣ ሐረር፣ ጎሬ**!\n• አዲስ አበባ ቋሚ ዋና ከተማ እንድትሆን የማገዶ ችግርን የፈታው ዛፍ = **የአውስትራሊያ ባሕር ዛፍ (Eucalyptus)**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch7_m1",
+        "claim": {
+          "en": "Myth #1: 'In Ethiopia, sex ratios are higher in urban areas like Addis Ababa than in rural areas.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Itoophiyaa keessatti Sex Ratio (lakkoofsi dhiiraa dubartoota irratti qabu) baadiyyaa caalaa magaalaa akka Finfinnee keessatti olaanaadha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በኢትዮጵያ ውስጥ የፆታ ምጣኔ (Sex Ratio) ከገጠር ይልቅ እንደ አዲስ አበባ ባሉ ከተሞች ከፍተኛ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 102 explicitly states: 'Sex ratios are generally **LOWER for urban areas**, and **HIGHER for rural areas** primarily due to larger female in-migration to urban areas.' In Addis Ababa, females outnumber males!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 102 ifatti: Sababa dubartoonni baay'inaan gara magaalaatti godaananiif, Sex Ratio **magaalaa keessatti GADI-AANAA** (dubartootatu baay'ata) yoo ta'u, **baadiyyaa keessatti immoo OL-AANAA** dha jedha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በገጽ 102 መሠረት ብዙ ሴቶች ወደ ከተማ ስለሚፈልሱ፣ የፆታ ምጣኔ **በከተሞች ዝቅተኛ** (ሴቶች ይበዛሉ) ሲሆን **በገጠር ግን ከፍተኛ** ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: ADR Formula & Urban Criteria",
+        "prompt": {
+          "en": "(1) If a country has 45 million young people (0–14), 50 million working-age people (15–64), and 5 million elderly (65+), what is its Age Dependency Ratio (ADR)? (2) State the 4 criteria for an urban settlement in Ethiopia.",
+          "om": "(1) Biyyi tokko ijoollee (0–14) miliyoona 45, warra hojii (15–64) miliyoona 50, fi manguddoota (65+) miliyoona 5 yoo qabaatte, ADR meeqa? (2) Ulaagaalee magaalaa 4n himi.",
+          "am": "(1) አንድ አገር 45 ሚሊዮን ሕፃናት (0–14)፣ 50 ሚሊዮን የሥራ ዕድሜ ሕዝብ (15–64) እና 5 ሚሊዮን አረጋውያን (65+) ቢኖሯት ADR ስንት ነው? (2) 4ቱን የከተማ መስፈርቶች ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) $\\text{ADR} = \\frac{45 + 5}{50} \\times 100 = \\frac{50}{50} \\times 100 = \\mathbf{100}$ (100 dependents per 100 working-age people).\n(2) **≥2,000 people**, **2/3 in non-agricultural activities**, **chartered municipality**, and **presence of social services/amenities**.",
+          "om": "✅ (1) $\\text{ADR} = [(45 + 5) / 50] \\times 100 = \\mathbf{100}$.\n(2) **Uummata ≥2,000**, **2/3 hojii qonnaan-alaa**, **Chartered municipality**, fi **Social services & amenities**.",
+          "am": "✅ (1) $\\text{ADR} = [(45 + 5) / 50] \\times 100 = \\mathbf{100}$።\n(2) **≥2,000 ሕዝብ**፣ **2/3ኛው ከግብርና ውጭ የተሰማራ**፣ **ሕጋዊ ማዘጋጃ ቤት** እና **ማኅበራዊ አገልግሎቶች መኖር**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

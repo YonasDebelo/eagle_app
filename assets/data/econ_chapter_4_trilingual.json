@@ -1,0 +1,204 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "ECON 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: The Theory of Production and Cost",
+      "om": "Boqonnaa 4: Ti'oorii Oomishaa fi Baasii (Theory of Production and Cost)",
+      "am": "ምዕራፍ 4፡ የምርት እና የወጪ ንድፈ-ሐሳብ (Theory of Production and Cost)"
+    },
+    "mission": {
+      "en": "Master Short-Run Production (Fixed vs. Variable Inputs, TP, MP_L = dTP/dL, AP_L = TP/L, Law of Variable Proportions / Diminishing Returns, and the 3 Stages of Production [Stage II is efficient!]), Explicit vs. Implicit Costs (Accounting Profit vs. Economic Profit), Short-Run Cost Functions (TFC, TVC, TC = TFC + TVC, AFC = AC - AVC, AVC, AC, MC = dTC/dQ), and the Mirror-Image Duality between Production and Cost Curves (MC = w / MP_L and AVC = w / AP_L).",
+      "om": "Oomisha Yeroo Gabaabaa (Fixed vs. Variable Inputs, TP, MP_L, AP_L, Law of Variable Proportions, fi Sadarkaalee Oomishaa 3n [Stage II = efficient!]), Explicit vs. Implicit Costs (Accounting vs. Economic Profit), Baasii Yeroo Gabaabaa (TFC, TVC, TC, AFC = AC - AVC, AVC, AC, MC), fi Hariiroo Faallaa Oomishaa fi Baasii (MC = w / MP_L fi AVC = w / AP_L) sirriitti hubadhu.",
+      "am": "የአጭር ጊዜ ምርትን (Fixed vs. Variable Inputs, TP, MP_L, AP_L, Law of Variable Proportions እና 3ቱ የምርት ደረጃዎች [Stage II = ውጤታማ!])፣ Explicit እና Implicit ወጪዎችን (Accounting vs. Economic Profit)፣ የአጭር ጊዜ የወጪ ቀመሮችን (TFC, TVC, TC, AFC = AC - AVC, AVC, AC, MC)፣ እና በምርትና በወጪ መካከል ያለውን ተቃራኒ ግንኙነት (MC = w / MP_L እና AVC = w / AP_L) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Look at the two stamped Haramaya University Final Exam papers in your PDF (Sources 1100–1109): 14 questions come directly from Chapter 4! Every HU Final Exam tests Explicit vs. Implicit costs (Exam 1 Q1, Matching Q1, Exam 2 T/F Q2), TP/MP/AP relations (Exam 1 Q2, Q12, Exam 2 T/F Q4, Q10, Q17, Q18), the 3 Stages of Production (Exam 1 Q3, Exam 2 Workout Q27), the vertical distance between ATC and AVC (AFC — Exam 1 Q6!), finding MC, ATC, and AFC from TC = 3Q² + 7Q + 12 (Exam 1 Q23–24), and proving the inverse duality MC = w/MP_L and AVC = w/AP_L (Exam 1 Part III Q1 & Exam 2 Q27–28)!",
+      "om": "Waraqaa Qormaata Final Yuunivarsiitii Haramaayaa lamaan PDF kee keessa jiran (Sources 1100–1109) ilaali: gaaffileen 14 kallattiin Boqonnaa 4 irraa dhufan! Explicit vs. Implicit costs, hariiroo TP/MP/AP, Sadarkaalee Oomishaa 3n (Stage I, II, III), fageenya dhaabbataa ATC fi AVC gidduu jiru (AFC — Exam 1 Q6!), herrega TC = 3Q² + 7Q + 12 (Exam 1 Q23–24), fi mirkaneessa MC = w/MP_L fi AVC = w/AP_L (Exam 2 Q27–28) sirriitti qabadhu!",
+      "am": "በPDFህ ውስጥ ያሉትን ሁለቱን የሐረማያ ዩኒቨርሲቲ የፋይናል ፈተና ወረቀቶች (Sources 1100–1109) ተመልከት፦ 14 ጥያቄዎች በቀጥታ ከምዕራፍ 4 የወጡ ናቸው! Explicit እና Implicit ወጪዎች፣ የTP/MP/AP ግንኙነት፣ 3ቱ የምርት ደረጃዎች (Stage I, II, III)፣ በATC እና AVC መካከል ያለው ቀጥተኛ ርቀት (AFC — Exam 1 Q6!)፣ የTC = 3Q² + 7Q + 12 ስሌት (Exam 1 Q23–24) እና የMC = w/MP_L እና AVC = w/AP_L ማረጋገጫዎች (Exam 2 Q27–28) ሁልጊዜ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏭",
+        "title_en": "1. Short-Run Production: Fixed vs. Variable Inputs, TP, MP_L, AP_L & Cut-Flower Workout",
+        "title_om": "1. Oomisha Yeroo Gabaabaa: Fixed vs. Variable Inputs, TP, MP_L, AP_L fi Herrega Cut-Flower",
+        "title_am": "1. የአጭር ጊዜ ምርት፦ Fixed vs. Variable Inputs, TP, MP_L, AP_L እና የCut-Flower ስሌት"
+      },
+      {
+        "icon": "🪜",
+        "title_en": "2. Law of Variable Proportions (Diminishing Returns) & The 3 Stages of Production (Stage II = Efficient)",
+        "title_om": "2. Seera Variable Proportions (Diminishing Returns) fi Sadarkaalee Oomishaa 3n (Stage II)",
+        "title_am": "2. የLaw of Variable Proportions ሕግ እና 3ቱ የምርት ደረጃዎች (Stage II = ውጤታማ)"
+      },
+      {
+        "icon": "💰",
+        "title_en": "3. Costs in the Short Run: Explicit vs. Implicit, Accounting vs. Economic Profit & TFC, TVC, TC, AFC, AVC, AC, MC",
+        "title_om": "3. Baasii Yeroo Gabaabaa: Explicit vs. Implicit, Accounting vs. Economic Profit fi AFC, AVC, AC, MC",
+        "title_am": "3. የአጭር ጊዜ ወጪዎች፦ Explicit vs. Implicit, Accounting vs. Economic Profit እና AFC, AVC, AC, MC"
+      },
+      {
+        "icon": "🪞",
+        "title_en": "4. Mirror-Image Duality of Production & Cost Curves: MC = w / MP_L and AVC = w / AP_L",
+        "title_om": "4. Hariiroo Faallaa (Mirror-Image Duality) Oomishaa fi Baasii: MC = w / MP_L fi AVC = w / AP_L",
+        "title_am": "4. የምርትና የወጪ መስመሮች ተቃራኒ ግንኙነት (Mirror-Image)፦ MC = w / MP_L እና AVC = w / AP_L"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Stamped HU Final Exam 1 Q2 & Exam 2 Workout Q27!)",
+      "question": {
+        "en": "Part 1 (HU Final Exam 1 Q2, Source 1100): Which of the following is INCORRECT regarding short-run production relations?\nPart 2 (HU Final Exam 2 Workout Q27, Source 1109): Given Labor L = 8, Wage rate w = 80, AP_L = 10, and MP_L = 8 (where labor is the only variable input): (i) Which one is greater, MC or AVC? (ii) In which stage of production is the firm operating, and why?",
+        "om": "Kutaa 1 (Qormaata Final HU 1 Q2, Source 1100): Waa'ee hariiroo oomisha yeroo gabaabaa keessaa kamtu DOGOGGORA?\nKutaa 2 (Qormaata Final HU 2 Q27, Source 1109): Yoo L = 8, Wage w = 80, AP_L = 10, fi MP_L = 8 ta'e: (i) MC fi AVC keessaa kamtu caala? (ii) Dhaabbatichi sadarkaa oomishaa (stage of production) kam keessa jira?",
+        "am": "ክፍል 1 (የሐረማያ ፋይናል ፈተና 1 Q2፣ Source 1100)፦ ስለ አጭር ጊዜ የምርት ግንኙነቶች ስህተት የሆነው የቱ ነው?\nክፍል 2 (የሐረማያ ፋይናል ፈተና 2 Q27፣ Source 1109)፦ L = 8, የደመወዝ መጠን w = 80, AP_L = 10 እና MP_L = 8 ቢሰጡ፦ (i) ከMC እና AVC የቱ ይበልጣል? (ii) ድርጅቱ በየትኛው የምርት ደረጃ (stage of production) ላይ ይገኛል?"
+      },
+      "options": [
+        "A) 'When total product reaches its maximum, MP will be negative' is INCORRECT (when TP is maximum, MP = 0!); and for Q27: MC = 10 > AVC = 8, and the firm is in Stage II.",
+        "B) 'When MP < AP, both MP and AP are decreasing' is incorrect; and AVC > MC in Stage I.",
+        "C) 'When MP goes below zero, TP decreases' is incorrect; and MC = AVC in Stage III.",
+        "D) All statements are correct; and the firm is in Stage I."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A! Both questions come verbatim from the Haramaya University Final Exams:\n1. **HU Final Exam 1 Q2 (Source 1100):** Statement C (*'When total product reaches its maximum, MP will be negative'*) is **INCORRECT**! When Total Product (TP) reaches its maximum, **MP = 0** (MP only becomes negative when TP is *falling* in Stage III)!\n2. **HU Final Exam 2 Workout Q27 (Source 1109):**\n   • **(i) Compare MC and AVC:** Using the duality formulas (Page 70–71), **MC = w / MP_L = 80 / 8 = 10 Birr**, and **AVC = w / AP_L = 80 / 10 = 8 Birr**! Therefore, **MC (10) is GREATER than AVC (8)**!\n   • **(ii) Stage of Production:** Since **0 < MP_L (8) < AP_L (10)** (MP is positive but less than AP, so AP is declining), the firm is operating in **Stage II (the efficient stage of production)**!",
+        "om": "✅ Deebii Sirrii: A! Gaaffileen lamaanuu Qormaata Final Yuunivarsiitii Haramaayaa irraa fudhataman:\n1. **Qormaata Final HU 1 Q2 (Source 1100):** Filannoon C (*'Yeroo TP maximum gahu MP negative ta'a'*) **DOGOGGORA**! Yeroo TP'n maximum ta'u **MP = 0** dha (MP'n negative kan ta'u yeroo TP'n gadi bu'u Stage III keessatti)!\n2. **Qormaata Final HU 2 Workout Q27 (Source 1109):**\n   • **(i) MC vs. AVC:** **MC = w / MP_L = 80 / 8 = 10 Birr**, fi **AVC = w / AP_L = 80 / 10 = 8 Birr** ⇒ **MC (10) > AVC (8)**!\n   • **(ii) Stage of Production:** Sababa **0 < MP_L (8) < AP_L (10)** ta'eef (MP'n poozatiivii ta'ee AP gadi waan jiruuf), dhaabbatichi **Stage II (sadarkaa oomishaa gahumsa qabu / efficient stage)** keessa jira!",
+        "am": "✅ ትክክለኛ መልስ፡ A! ሁለቱም ጥያቄዎች ከሐረማያ ዩኒቨርሲቲ የፋይናል ፈተናዎች በቀጥታ የተወሰዱ ናቸው፦\n1. **የሐረማያ ፋይናል ፈተና 1 Q2 (Source 1100)፦** ምርጫ C (*'TP ከፍተኛ ደረጃ ላይ ሲደርስ MP ኔጌቲቭ ይሆናል'*) **ስህተት** ነው! TP ከፍተኛ (maximum) ሲሆን **MP = 0** ነው (MP ኔጌቲቭ የሚሆነው TP በStage III ሲቀንስ ነው)!\n2. **የሐረማያ ፋይናል ፈተና 2 Workout Q27 (Source 1109)፦**\n   • **(i) MC እና AVC ማነጻጸር፦** **MC = w / MP_L = 80 / 8 = 10 ብር**፣ እና **AVC = w / AP_L = 80 / 10 = 8 ብር** ⇒ **MC (10) > AVC (8)**!\n   • **(ii) የምርት ደረጃ (Stage of Production)፦** **0 < MP_L (8) < AP_L (10)** ስለሆነ (MP ፖዘቲቭ ሆኖ ከAP ስለሚያንስ)፣ ድርጅቱ በ**Stage II (ውጤታማው የምርት ደረጃ)** ላይ ይገኛል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "econ_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Short-Run Production (Fixed vs. Variable Inputs, TP, MP_L & AP_L)",
+          "om": "Barnoota 1: Oomisha Yeroo Gabaabaa (Fixed vs. Variable Inputs, TP, MP_L fi AP_L)",
+          "am": "ትምህርት 1፡ የአጭር ጊዜ ምርት (Fixed vs. Variable Inputs, TP, MP_L እና AP_L)"
+        },
+        "real_life_hook": {
+          "en": "🌹 Solving the Cut-Flower Firm Workout (Module Example, Page 63–64) & Review Workout Q2 (Page 73):\n1. **Cut-Flower Firm (Page 63–64):** Given **Q = 4KL - 0.6K² - 0.1L²** with fixed capital **K = 5**:\n   • Substitute K = 5: **Q = 20L - 15 - 0.1L²**.\n   • **(a) AP_L function:** **AP_L = Q / L = 20 - (15 / L) - 0.1L**.\n   • **(b) Labour L that maximizes total output Q:** Set **MP_L = dQ / dL = 20 - 0.2L = 0 ⇒ L = 20 / 0.2 = 100 workers**!\n   • **(c) Maximum output Q_max:** Plug L = 100 and K = 5 into Q: **Q_max = 20(100) - 15 - 0.1(100)² = 2000 - 15 - 1000 = 985 units**!\n2. **Review Workout Q2 (Page 73):** Given **Q = 6L² - 0.4L³**:\n   • **(a) L that maximizes Total Output (MP_L = 0):** MP_L = dQ/dL = 12L - 1.2L² = 0 ⇒ 1.2L(10 - L) = 0 ⇒ **L = 10**!\n   • **(b) L that maximizes Marginal Product (dMP_L/dL = 0):** d(12L - 1.2L²)/dL = 12 - 2.4L = 0 ⇒ **L = 5**!\n   • **(c) L that maximizes Average Product (dAP_L/dL = 0 or MP_L = AP_L):** AP_L = Q/L = 6L - 0.4L². Set dAP_L/dL = 6 - 0.8L = 0 ⇒ **L = 6 / 0.8 = 7.5**!",
+          "om": "🌹 Furmaata Fakkeenya Cut-Flower (Fuula 63–64) fi Workout Q2 (Fuula 73):\n1. **Cut-Flower (Fuula 63–64):** **Q = 4KL - 0.6K² - 0.1L²** (K = 5 ➔ **Q = 20L - 15 - 0.1L²**):\n   • **(a) AP_L = Q / L = 20 - 15/L - 0.1L**.\n   • **(b) Maximum Q (MP_L = 0):** MP_L = 20 - 0.2L = 0 ⇒ **L = 100 workers**!\n   • **(c) Q_max:** 20(100) - 15 - 0.1(10,000) = **985 units**!\n2. **Workout Q2 (Fuula 73 — Q = 6L² - 0.4L³):**\n   • **(a) Max TP (MP_L = 12L - 1.2L² = 0):** **L = 10**.\n   • **(b) Max MP_L (dMP_L/dL = 12 - 2.4L = 0):** **L = 5**.\n   • **(c) Max AP_L (AP_L = 6L - 0.4L², dAP_L/dL = 6 - 0.8L = 0):** **L = 7.5**!",
+          "am": "🌹 የCut-Flower ምሳሌ (ገጽ 63–64) እና የWorkout Q2 (ገጽ 73) መፍትሔ፦\n1. **Cut-Flower (ገጽ 63–64)፦** **Q = 4KL - 0.6K² - 0.1L²** (K = 5 ➔ **Q = 20L - 15 - 0.1L²**)፦\n   • **(a) AP_L = Q / L = 20 - 15/L - 0.1L**።\n   • **(b) ከፍተኛ ምርት Q (MP_L = 0)፦** MP_L = 20 - 0.2L = 0 ⇒ **L = 100 ሠራተኞች**!\n   • **(c) Q_max፦** 20(100) - 15 - 0.1(10,000) = **985 አሃዶች**!\n2. **Workout Q2 (ገጽ 73 — Q = 6L² - 0.4L³)፦**\n   • **(a) Max TP (MP_L = 12L - 1.2L² = 0)፦** **L = 10**።\n   • **(b) Max MP_L (dMP_L/dL = 12 - 2.4L = 0)፦** **L = 5**።\n   • **(c) Max AP_L (AP_L = 6L - 0.4L², dAP_L/dL = 6 - 0.8L = 0)፦** **L = 7.5**!"
+        },
+        "key_points": [
+          {
+            "badge": "🏭 4.1.1–4.1.3 Production, Short Run vs. Long Run, TP, MP_L & AP_L (Page 60–63)",
+            "en": "• **Production:** The process of transforming inputs into tangible goods or intangible services (creating value or utility).\n• **Fixed Inputs vs. Variable Inputs (Page 61):**\n  - **Fixed Inputs:** Quantity **cannot readily be changed** when immediate output adjustment is required (e.g., buildings, land, heavy machinery).\n  - **Variable Inputs:** Quantity **can be altered almost instantaneously** in response to desired output changes (e.g., **unskilled labour**, raw materials).\n• **Short Run vs. Long Run (HU Final Exam 1 Q11, Source 1101!):**\n  - **Short Run:** Time period in which **at least one input remains FIXED** (not sufficient time to change all inputs).\n  - **Long Run:** Time period of sufficient length that **ALL inputs are variable** (no fixed inputs!).\n• **Total Product (TP), Marginal Product (MP_L) & Average Product (AP_L) (Page 62–63):**\n  1. **Total Product (TP = Q = f(L)):** Total output produced by combining variable input L with fixed capital K. In the short run, TP first **increases at an increasing rate** (while MP_L ↑), then **increases at a decreasing rate** (while MP_L ↓ but > 0), reaches a **maximum** (when **MP_L = 0**), and finally **falls** (when **MP_L < 0** — **HU Final Exam 2 Q17 = C**!).\n  2. **Marginal Product (MP_L = ΔTP / ΔL = dTP / dL):** Slope of the TP curve.\n  3. **Average Product (AP_L = TP / L):** Slope of a ray from the origin to the TP curve.\n• **3 Golden Relationships Between MP_L and AP_L (Figure 4.1, Page 63 & HU Final Exam 1 Q12, Source 1101!):**\n  1. When **AP_L is increasing** (slope of AP_L > 0) ➔ **MP_L > AP_L**.\n  2. When **AP_L is at its MAXIMUM** (slope of AP_L = 0) ➔ **MP_L = AP_L**!\n  3. When **AP_L is decreasing** (slope of AP_L < 0) ➔ **MP_L < AP_L** (**HU Final Exam 1 Q12 = A**!)!",
+            "om": "• **Fixed Inputs** (gamoo, lafa, maashinii) vs. **Variable Inputs** (**unskilled labour**, meeshaa dheedhii).\n• **Short Run vs. Long Run (Qormaata Final HU 1 Q11, Source 1101!):**\n  - **Short Run:** Yeroo galteen yoo xiqqaate tokko **FIXED (dhaabbataa)** ta'u.\n  - **Long Run:** Yeroo galteewwan HUNDI jijjiiramoo (*all inputs variable*) ta'an.\n• **Hariiroo TP, MP_L fi AP_L (Fuula 62–63 & Qormaata Final HU 1 Q2, Q12, Exam 2 Q17, Q18):**\n  - Yeroo **MP_L dabalu**, TP'n *increasing rate* dhaan dabala.\n  - Yeroo **MP_L > 0 ta'ee hir'atu**, TP'n *decreasing rate* dhaan dabala.\n  - Yeroo **MP_L = 0** ta'u, **TP'n MAXIMUM** irra gaha!\n  - Yeroo **MP_L < 0 (negative)** ta'u QOFA, **TP'n ni hir'ata** (**Exam 2 Q17 = C**!).\n  - Yeroo **MP_L > AP_L** ➔ AP_L ni dabala; yeroo **MP_L = AP_L** ➔ **AP_L MAXIMUM** dha; yeroo **MP_L < AP_L** ➔ **AP_L ni hir'ata (slope of AP_L is negative — Exam 1 Q12 = A!)**.",
+            "am": "• **Fixed Inputs** (ሕንፃ፣ መሬት፣ ማሽን) እና **Variable Inputs** (**unskilled labour**፣ ጥሬ ዕቃ)።\n• **Short Run እና Long Run (የሐረማያ ፋይናል ፈተና 1 Q11፣ Source 1101!)፦**\n  - **Short Run፦** ቢያንስ አንድ ግብዓት **ቋሚ (FIXED)** የሚሆንበት ጊዜ።\n  - **Long Run፦** ሁሉም ግብዓቶች ተለዋዋጭ (*all inputs variable*) የሚሆኑበት ጊዜ።\n• **የTP, MP_L እና AP_L ግንኙነቶች (ገጽ 62–63 & የሐረማያ ፋይናል ፈተና 1 Q2, Q12, Exam 2 Q17, Q18)፦**\n  - **MP_L ሲጨምር** TP በ*increasing rate* ይጨምራል።\n  - **MP_L > 0 ሆኖ ሲቀንስ** TP በ*decreasing rate* ይጨምራል።\n  - **MP_L = 0** ሲሆን **TP ከፍተኛ (MAXIMUM)** ደረጃ ላይ ይደርሳል!\n  - **MP_L < 0 (ኔጌቲቭ)** ሲሆን ብቻ **TP ይቀንሳል** (**Exam 2 Q17 = C**!)።\n  - **MP_L > AP_L** ሲሆን ➔ AP_L ይጨምራል፤ **MP_L = AP_L** ሲሆን ➔ **AP_L MAXIMUM** ነው፤ **MP_L < AP_L** ሲሆን ➔ **AP_L ይቀንሳል (የAP_L ስሎፕ ኔጌቲቭ ነው — Exam 1 Q12 = A!)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Workout Q1, Page 73): Given the Cobb-Douglas production function **Q(L, K) = L^(3/4) K^(1/4)** with capital K fixed:\n• **AP_L = Q / L = L^(-1/4) K^(1/4) = (K / L)^(1/4)**!\n• **MP_L = ∂Q / ∂L = (3/4) L^(-1/4) K^(1/4) = (3/4) AP_L**!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 4 Q1 (Fuula 73): **Q = L^(3/4) K^(1/4)** ➔ **AP_L = Q/L = L^(-1/4) K^(1/4)** fi **MP_L = dQ/dL = (3/4) L^(-1/4) K^(1/4)**!",
+          "am": "🦅 የምዕራፍ 4 ክለሳ ጥያቄ 1 ቁልፍ (ገጽ 73)፦ ለ**Q = L^(3/4) K^(1/4)** ➔ **AP_L = Q/L = L^(-1/4) K^(1/4)** እና **MP_L = dQ/dL = (3/4) L^(-1/4) K^(1/4)**!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Law of Variable Proportions & The 3 Stages of Short-Run Production",
+          "om": "Barnoota 2: Seera Variable Proportions fi Sadarkaalee Oomishaa 3n (Stages I, II, III)",
+          "am": "ትምህርት 2፡ የLaw of Variable Proportions ሕግ እና 3ቱ የምርት ደረጃዎች (Stages I, II, III)"
+        },
+        "real_life_hook": {
+          "en": "🎯 Two Guaranteed Traps on the 3 Stages of Production From Your Stamped HU Final Exams:\n1. **HU Final Exam 2 T/F Q4 (Source 1106):** *'The stage of production in which all TP, AP, and MP of labor increase is called Stage One.'* ➔ **FALSE!** Why? Because Stage I goes from the origin up to **maximum AP_L** (L₂ in Figure 4.1), whereas **MP_L reaches its maximum earlier at L₁** and **DECLINES from L₁ to L₂** inside Stage I!\n2. **HU Final Exam 1 MCQ Q3 (Source 1100):**\n   • **(A) In Stage II, MP of inputs is positive** (and declining: 0 ≤ MP_L ≤ AP_L).\n   • **(B) Stage I runs up to the point where AP reaches its maximum** (where MP_L = AP_L).\n   • **(C) Stage III runs from the point where MP is zero onwards** (where MP_L < 0).\n   • Therefore, **D ('All of the above') is TRUE**!",
+          "om": "🎯 Kiyyoo Qormaata Final HU 2 (Sources 1100 & 1106) Sadarkaalee Oomishaa 3n Irratti:\n1. **Qormaata Final HU 2 T/F Q4 (Source 1106):** *'Stage I keessatti TP, AP fi MP sadeenuu walumaan dabalu'* kan jedhu **SOBA (FALSE)**! Sababiin isaas Stage I keessatti **MP_L L₁ irratti maximum gahee L₁ hanga L₂'tti NI HIR'ATA**!\n2. **Qormaata Final HU 1 MCQ Q3 (Source 1100):**\n   • **Stage I:** 0 hanga **max AP_L (MP_L = AP_L)**.\n   • **Stage II (Efficient Stage!):** **Max AP_L hanga MP_L = 0 (max TP)** — as keessatti **MP_L poozatiivii dha garuu ni hir'ata**!\n   • **Stage III:** **MP_L = 0 irraa eegalee** (bakka **MP_L < 0** ta'ee fi TP'n gadi bu'u)!",
+          "am": "🎯 በሐረማያ ፋይናል ፈተናዎች (Sources 1100 & 1106) ላይ የወጡ 2 የምርት ደረጃዎች ወጥመዶች፦\n1. **የሐረማያ ፋይናል ፈተና 2 T/F Q4 (Source 1106)፦** *'በStage I ውስጥ TP, AP እና MP ሦስቱም ያድጋሉ'* የሚለው **ሐሰት (FALSE)** ነው! ምክንያቱም በStage I ውስጥ **MP_L በL₁ ላይ ከፍተኛ ደረጃ ደርሶ ከL₁ እስከ L₂ ይቀንሳል**!\n2. **የሐረማያ ፋይናል ፈተና 1 MCQ Q3 (Source 1100)፦**\n   • **Stage I፦** ከ0 እስከ **max AP_L (MP_L = AP_L)**።\n   • **Stage II (ውጤታማው ደረጃ!)፦** **ከMax AP_L እስከ MP_L = 0 (max TP)** — እዚህ **MP_L ፖዘቲቭ ነው ነገር ግን ይቀንሳል**!\n   • **Stage III፦** **ከMP_L = 0 ጀምሮ** (**MP_L < 0** የሚሆንበትና TP የሚቀንስበት)!"
+        },
+        "key_points": [
+          {
+            "badge": "🪜 4.1.4–4.1.5 Law of Variable Proportions & The 3 Stages of Production (Page 64–65)",
+            "en": "• **Law of Variable Proportions (Law of Diminishing Marginal Returns — Page 64 & HU Final Exam 1 Matching Q5):**\n  - States that as successive units of a variable input (labour) are added to a fixed input (capital/land), **beyond some point (after L₁ where MP_L is maximum)**, the marginal product attributable to each additional unit of the variable input will **decline**.\n  - *Assumptions:* (1) Technology is fixed; (2) All units of labour are of **equal quality** (MP diminishes NOT because new workers are less skilled, but because fixed capital becomes crowded relative to labour!).\n• **Comparison of the 3 Stages of Short-Run Production (Figure 4.1, Page 63–65):**\n  1. **Stage I (Origin 0 to L₂ where AP_L is maximum and MP_L = AP_L):**\n     - AP_L increases throughout; MP_L rises to its peak at L₁ then declines to intersect AP_L at L₂.\n     - **NOT efficient** because the variable input (labour) is too small relative to the fixed input—**fixed input (capital) is under-utilized**.\n  2. **Stage II (From L₂ [max AP_L] to L₃ [where MP_L = 0 and TP is maximum] — Stage of Diminishing Marginal Returns):**\n     - Both AP_L and MP_L are declining, **but MP_L is positive (0 ≤ MP_L ≤ AP_L)**, so TP continues to increase at a decreasing rate.\n     - **THE EFFICIENT STAGE OF PRODUCTION!** Every rational firm operates in **Stage II** because both fixed and variable inputs are optimally utilized.\n  3. **Stage III (Beyond L₃ where MP_L < 0 — Stage of Negative Marginal Returns):**\n     - Variable input is excessive relative to fixed capital (**fixed input is over-utilized**); **MP_L is negative** and **TP is falling**. No rational firm ever operates in Stage III!",
+            "om": "• **Law of Variable Proportions (Law of Diminishing Returns — Fuula 64)**: Galteen dhaabbataan (fixed input) osoo hin jijjiiramin galteen jijjiiramaan (labour) walitti aansee yeroo dabalamu, tuqaa L₁ (max MP_L) booda **MP_L ni hir'ata** (sababa teeknooloojiin dhaabbataa ta'ee fi hojjettoonni hundi dandeettii wal-qixa qabaniif!).\n• **Sadarkaalee Oomishaa 3n (Fuula 64–65)**:\n  - **Stage I (0 → L₂ [max AP_L]):** Fixed input *under-utilized* dha (inefficient).\n  - **Stage II (L₂ → L₃ [MP_L = 0]):** *Stage of diminishing marginal returns* — **EFFICIENT STAGE** (MP_L > 0 garuu ni hir'ata)!\n  - **Stage III (L₃ ol [MP_L < 0]):** *Stage of negative marginal returns* — fixed input *over-utilized* dha, TP'n ni hir'ata!",
+            "am": "• **Law of Variable Proportions (Law of Diminishing Returns — ገጽ 64)**፦ ከቋሚ ግብዓት ጋር ተለዋዋጭ ግብዓት (ሠራተኛ) በተከታታይ ሲጨመር፣ ከL₁ (max MP_L) በኋላ **MP_L ይቀንሳል** (ቴክኖሎጂ ቋሚና ሁሉም ሠራተኞች እኩል ብቃት እንዳላቸው ይታሰባል!)።\n• **3ቱ የምርት ደረጃዎች (ገጽ 64–65)**፦\n  - **Stage I (ከ0 → L₂ [max AP_L])፦** ቋሚ ግብዓቱ በአግባቡ ጥቅም ላይ አልዋለም (*under-utilized* / inefficient)።\n  - **Stage II (ከL₂ → L₃ [MP_L = 0])፦** *Stage of diminishing marginal returns* — **ውጤታማው ደረጃ (EFFICIENT STAGE)** (MP_L > 0 ሆኖ ይቀንሳል)!\n  - **Stage III (ከL₃ በላይ [MP_L < 0])፦** *Stage of negative marginal returns* — ቋሚ ግብዓቱ ከመጠን በላይ ተጨናንቋል (*over-utilized*)፣ TP ይቀንሳል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Final Exam 2 Q18, Source 1108): *'When the short-run average product (AP_L) is at its maximum, all of the following occur EXCEPT:'*\nAt max AP_L: (A) Total product is increasing (True), (B) Marginal product is positive (True), (C) AP_L is equal to MP_L (True). What is FALSE? **(D) 'Average total cost (AC) is minimum'**—because at max AP_L, it is **Average VARIABLE Cost (AVC)** that is at its minimum, NOT Average Total Cost (AC reaches its minimum at a higher output level Q₂ > Q₁)! Answer = **D**!",
+          "om": "🦅 Furtuu Qormaata Final HU 2 Q18 (Source 1108): Yeroo **AP_L maximum** ta'u kan minimum ta'u **AVC** dha malee **AC (ATC)** miti! Kanaafuu filannoon **D ('Average cost is minimum')** jedhu SOBA!",
+          "am": "🦅 የሐረማያ ፋይናል ፈተና 2 Q18 ቁልፍ (Source 1108)፦ **AP_L ከፍተኛ (maximum)** ሲሆን ዝቅተኛ (minimum) የሚሆነው **AVC** እንጂ **AC (ATC)** አይደለም! ስለዚህ ምርጫ **D ('Average cost is minimum')** የሚለው ሐሰት ነው!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Short-Run Costs (Explicit vs. Implicit, Profit & TFC, TVC, TC, AFC, AVC, AC, MC)",
+          "om": "Barnoota 3: Baasii Yeroo Gabaabaa (Explicit vs. Implicit, Profit fi AFC, AVC, AC, MC)",
+          "am": "ትምህርት 3፡ የአጭር ጊዜ ወጪዎች (Explicit vs. Implicit, Profit እና AFC, AVC, AC, MC)"
+        },
+        "real_life_hook": {
+          "en": "🧮 Solving Both Stamped HU Final Exam Cost Questions (Exam 1 Q1, Q6, Q23–24, Sources 1100–1102 & Module Page 69–70):\n1. **HU Final Exam 1 Q1 & Matching Q1 (Sources 1100 & 1103):** *'Explicit costs are the opportunity costs associated with a firm's use of resources it owns.'* ➔ **INCORRECT (Answer = B)!** Costs of **self-owned (non-purchased)** resources are **IMPLICIT costs**! **Explicit costs** are out-of-pocket payments for **purchased** inputs! And when implicit costs exist, **Accounting Profit is LARGER than Economic Profit** (Exam 2 T/F Q2 = **True**!)!\n2. **HU Final Exam 1 Q6 (Source 1100):** *'The vertical distance between ATC (AC) and AVC measures:'* Since AC = AVC + AFC, **AC - AVC = AFC (Average Fixed Cost — Answer = D)**!\n3. **HU Final Exam 1 Q23 & Q24 (Source 1102):** Given **TC = 3Q² + 7Q + 12**:\n   • Here **TFC = 12** and **TVC = 3Q² + 7Q**.\n   • **Q23:** Find **MC when Q = 5**: **MC = dTC/dQ = 6Q + 7**. At Q = 5, **MC = 6(5) + 7 = 37** (**Answer = A**)!\n   • **Q24:** Find **ATC and AFC when Q = 3**: At Q = 3, TC = 3(9) + 7(3) + 12 = 27 + 21 + 12 = **60**. Thus **ATC = TC / Q = 60 / 3 = 20**, and **AFC = TFC / Q = 12 / 3 = 4** (**Answer = C: 20 & 4**)!",
+          "om": "🧮 Furmaata Gaaffilee Qormaata Final HU 1 Q1, Q6, Q23–24 (Sources 1100–1102):\n1. **Exam 1 Q1 & Matching Q1:** Baasiin qabeenya dhaabbatichi **ofii isaatii qabu (self-owned)** **IMPLICIT cost** jedhama (**Explicit cost** miti — Deebiin Q1 = **B**!). Yoo implicit cost jiraate, **Accounting profit > Economic profit** (**Exam 2 T/F Q2 = True**!).\n2. **Exam 1 Q6:** Fageenyi dhaabbataan (vertical distance) ATC fi AVC gidduu jiru: **ATC - AVC = AFC (Average Fixed Cost — Deebiin = D)**!\n3. **Exam 1 Q23 & Q24 (Source 1102):** **TC = 3Q² + 7Q + 12** (TFC = 12, TVC = 3Q² + 7Q):\n   • **Q23 (MC yeroo Q = 5):** **MC = dTC/dQ = 6Q + 7** ➔ 6(5) + 7 = **37 (A)**!\n   • **Q24 (ATC fi AFC yeroo Q = 3):** TC(3) = 27 + 21 + 12 = 60 ➔ **ATC = 60/3 = 20** fi **AFC = 12/3 = 4 (C: 20 & 4)**!",
+          "am": "🧮 የሐረማያ ፋይናል ፈተና 1 ጥያቄዎች Q1, Q6, Q23–24 መፍትሔ (Sources 1100–1102)፦\n1. **Exam 1 Q1 & Matching Q1፦** ድርጅቱ **የራሱ የሆኑ ግብዓቶችን (self-owned)** ሲጠቀም የሚያسከትለው አማራጭ ወጪ **IMPLICIT cost** እንጂ Explicit cost አይደለም (የQ1 መልስ = **B**!)። Implicit cost ሲኖር **Accounting profit > Economic profit** ይሆናል (**Exam 2 T/F Q2 = True**!)።\n2. **Exam 1 Q6፦** በATC እና AVC መካከል ያለው ቀጥተኛ ርቀት፦ **ATC - AVC = AFC (Average Fixed Cost — መልስ = D)**!\n3. **Exam 1 Q23 & Q24 (Source 1102)፦** **TC = 3Q² + 7Q + 12** (TFC = 12, TVC = 3Q² + 7Q)፦\n   • **Q23 (በQ = 5 ላይ MC)፦** **MC = dTC/dQ = 6Q + 7** ➔ 6(5) + 7 = **37 (A)**!\n   • **Q24 (በQ = 3 ላይ ATC እና AFC)፦** TC(3) = 27 + 21 + 12 = 60 ➔ **ATC = 60/3 = 20** እና **AFC = 12/3 = 4 (C: 20 & 4)**!"
+        },
+        "key_points": [
+          {
+            "badge": "💰 4.2.1–4.2.2 Explicit vs. Implicit Costs, Profit & Short-Run Cost Curves (Page 65–70)",
+            "en": "• **Accounting Cost vs. Economic Cost (Page 65–66):**\n  - **Explicit Cost (Accounting Cost):** Out-of-pocket monetary payments for **purchased inputs** (wages, raw materials, rent, electricity, interest on loans).\n  - **Implicit Cost:** Estimated monetary opportunity cost of **non-purchased, self-owned inputs** (e.g., forgone salary of Birr 10,000/month when an entrepreneur quits a job to run their own firm).\n  - **Economic Cost = Explicit Cost + Implicit Cost** *(Note: Accounting cost can NEVER be greater than economic cost — Review Q6, Page 73!).*\n  - **Accounting Profit = Total Revenue (TR) - Explicit Cost**\n  - **Economic Profit = Total Revenue (TR) - Economic Cost (Explicit + Implicit Cost)**\n  *(Whenever implicit costs > 0, **Accounting Profit > Economic Profit** by the exact amount of implicit cost!).*\n• **Short-Run Total Costs (Figure 4.2, Page 66–67):**\n  1. **Total Fixed Cost (TFC):** Constant at all output levels (horizontal line parallel to output axis; unavoidable unless the firm shuts down completely).\n  2. **Total Variable Cost (TVC):** Zero when Q = 0; has an **inverse S-shape** due to the Law of Variable Proportions.\n  3. **Total Cost (TC = TFC + TVC):** Has the same **inverse S-shape** as TVC, shifted vertically upward by TFC (**at Q = 0, TVC = 0 and TC = TFC**).\n• **Short-Run Per-Unit & Marginal Costs (Figure 4.3, Page 68–69):**\n  1. **Average Fixed Cost (AFC = TFC / Q = AC - AVC):** Declines continuously as Q increases (rectangular hyperbola approaching both axes asymptotically).\n  2. **Average Variable Cost (AVC = TVC / Q):** **U-shaped** due to the Law of Variable Proportions.\n  3. **Average Total Cost (AC = ATC = TC / Q = AVC + AFC):** **U-shaped**; reaches its minimum at a **higher output Q₂** than the minimum of AVC (Q₁).\n  4. **Marginal Cost (MC = dTC / dQ = dTVC / dQ):** Slope of both TC and TVC (since dTFC/dQ = 0). **U-shaped** and **always intersects BOTH the AVC curve and the AC curve at their respective MINIMUM points**!",
+            "om": "• **Accounting vs. Economic Cost & Profit (Fuula 65–66)**:\n  - **Explicit Cost (Accounting Cost):** Baasii galteewwan **bitamaniif** kaffalamu.\n  - **Implicit Cost:** Opportunity cost galteewwan **ofii (self-owned)**.\n  - **Economic Cost = Explicit Cost + Implicit Cost**.\n  - **Accounting Profit = TR - Explicit Cost** | **Economic Profit = TR - (Explicit + Implicit Cost)**.\n• **Total & Per-Unit Costs (Fuula 66–69)**:\n  - **TC = TFC + TVC** (Yeroo Q = 0, **TVC = 0** fi **TC = TFC**; TVC fi TC boca **inverse S-shape** qabu).\n  - **AFC = TFC / Q = AC - AVC** (yeroo Q dabalu walitti fufiinsaan gadi bu'a).\n  - **AVC = TVC / Q**, **AC = TC / Q = AVC + AFC**, fi **MC = dTC / dQ = dTVC / dQ**: Sadeenuu sababa *Law of Variable Proportions* tiif boca **U-shape** qabu! **MC'n yeroo hunda AVC fi AC tuqaa MINIMUM isaanii irratti qaxxaamura**!",
+            "am": "• **Accounting እና Economic Cost & Profit (ገጽ 65–66)**፦\n  - **Explicit Cost (Accounting Cost)፦** **ለተገዙ** ግብዓቶች በቀጥታ የሚከፈል ወጪ።\n  - **Implicit Cost፦** **የራስ የሆኑ (self-owned)** ግብዓቶች አማራጭ ወጪ።\n  - **Economic Cost = Explicit Cost + Implicit Cost**።\n  - **Accounting Profit = TR - Explicit Cost** | **Economic Profit = TR - (Explicit + Implicit Cost)**።\n• **Total እና Per-Unit ወጪዎች (ገጽ 66–69)**፦\n  - **TC = TFC + TVC** (Q = 0 ሲሆን **TVC = 0** እና **TC = TFC**፤ TVC እና TC **inverse S-shape** አላቸው)።\n  - **AFC = TFC / Q = AC - AVC** (Q ሲጨምር ያለማቋረጥ ይቀንሳል)።\n  - **AVC = TVC / Q**, **AC = TC / Q = AVC + AFC** እና **MC = dTC / dQ = dTVC / dQ**፦ ሦስቱም በ*Law of Variable Proportions* ምክንያት **U-shape** አላቸው! **MC ምንጊዜም AVCን እና ACን በዝቅተኛ (MINIMUM) ነጥባቸው ላይ ያቋርጣቸዋል**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Workout Q3, Page 73 & Stamped HU Exam 2 Q25, Source 1109):\n1. **Module Page 73 Workout Q3:** Given **TC = (1/3)Q³ - 10Q² + 60Q + 100** (note the `-10Q²` in the cubic term): TVC = (1/3)Q³ - 10Q² + 60Q.\n   • **AVC = (1/3)Q² - 10Q + 60** ⇒ Set dAVC/dQ = (2/3)Q - 10 = 0 ⇒ **Q = 15**, where **min AVC = (1/3)(225) - 150 + 60 = -15** (or if TC = (1/3)Q³ - 2Q² + 60Q + 100 as printed on Page 73: **AVC = (1/3)Q² - 2Q + 60** ⇒ dAVC/dQ = (2/3)Q - 2 = 0 ⇒ **Q = 3**, giving **min AVC = 3 - 6 + 60 = 57**; and **MC = Q² - 4Q + 60** ⇒ dMC/dQ = 2Q - 4 = 0 ⇒ **Q = 2**, giving **min MC = 4 - 8 + 60 = 56**!).\n2. **Stamped HU Exam 2 Workout Q25 (Source 1109):** Given **TC = (1/3)Q³ - 5Q² + 41Q + 100**:\n   • **AVC = (1/3)Q² - 5Q + 41** ⇒ dAVC/dQ = (2/3)Q - 5 = 0 ⇒ **Q = 7.5**, giving **min AVC (Shutdown Price!) = (1/3)(56.25) - 37.5 + 41 = 22.25 Birr**!\n   • **MC = Q² - 10Q + 41** ⇒ dMC/dQ = 2Q - 10 = 0 ⇒ **Q = 5**, giving **min MC = 25 - 50 + 41 = 16 Birr**!",
+          "om": "🦅 Furtuu Workout Qormaata Final HU 2 Q25 (Source 1109): **TC = (1/3)Q³ - 5Q² + 41Q + 100**:\n• **MC = Q² - 10Q + 41** ➔ dMC/dQ = 2Q - 10 = 0 ⇒ **Q = 5** irratti **min MC = 25 - 50 + 41 = 16 Birr**!\n• **AVC = (1/3)Q² - 5Q + 41** ➔ dAVC/dQ = (2/3)Q - 5 = 0 ⇒ **Q = 7.5** irratti **min AVC (Shutdown Price) = 22.25 Birr**!",
+          "am": "🦅 የሐረማያ ፋይናል ፈተና 2 Workout Q25 ቁልፍ (Source 1109)፦ **TC = (1/3)Q³ - 5Q² + 41Q + 100**፦\n• **MC = Q² - 10Q + 41** ➔ dMC/dQ = 2Q - 10 = 0 ⇒ በ**Q = 5** ላይ **min MC = 25 - 50 + 41 = 16 ብር**!\n• **AVC = (1/3)Q² - 5Q + 41** ➔ dAVC/dQ = (2/3)Q - 5 = 0 ⇒ በ**Q = 7.5** ላይ **min AVC (Shutdown Price) = 22.25 ብር**!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch4_l4",
+        "title": {
+          "en": "Lesson 4: The Mirror-Image Relationship Between Production and Cost Curves",
+          "om": "Barnoota 4: Hariiroo Faallaa (Mirror-Image) Oomishaa fi Baasii Yeroo Gabaabaa",
+          "am": "ትምህርት 4፡ በአጭር ጊዜ የምርትና የወጪ መስመሮች መካከል ያለው ተቃራኒ (Mirror-Image) ግንኙነት"
+        },
+        "real_life_hook": {
+          "en": "🪞 Writing the 100% Full-Marks Proof for HU Final Exam 1 Part III Q1 & Exam 2 Q28 (Sources 1103 & 1109):\nBoth Haramaya University Final Exams asked you to **show mathematically and graphically the inverse relationship between MP_L & MC and between AP_L & AVC**! Here is the exact 4-line proof from Page 70–71 of the module:\n1. Let labour L be the only variable input with constant wage rate **w**, so **TVC = w · L**.\n2. **MC and MP_L:** **MC = ΔTVC / ΔQ = Δ(w·L) / ΔQ = w · (ΔL / ΔQ) = w / (ΔQ / ΔL) = w / MP_L**!\n3. **AVC and AP_L:** **AVC = TVC / Q = (w·L) / Q = w · (L / Q) = w / (Q / L) = w / AP_L**!\n4. **Conclusion:** **MC is the mirror image of MP_L**, and **AVC is the mirror image of AP_L**!",
+          "om": "🪞 Mirkaneessa Qabxii Guutuu Qormaata Final HU 1 Kutaa III Q1 fi Exam 2 Q28 (Sources 1103 & 1109 — Fuula 70–71):\n1. Mindaan hojjetaa tokkoo **w** dhaabbataa yoo ta'e, **TVC = w · L**.\n2. **MC fi MP_L:** **MC = ΔTVC / ΔQ = w(ΔL / ΔQ) = w / MP_L**!\n3. **AVC fi AP_L:** **AVC = TVC / Q = w(L / Q) = w / AP_L**!\n4. **Goolaba:** **MC'n fakkii daawwitii (mirror image) MP_L** ti; **AVC'n immoo fakkii daawwitii AP_L** ti!",
+          "am": "🪞 የሐረማያ ፋይናል ፈተና 1 ክፍል III Q1 እና Exam 2 Q28 (Sources 1103 & 1109 — ገጽ 70–71) ሙሉ ማረጋገጫ፦\n1. የአንድ ሠራተኛ ደመወዝ **w** ቋሚ ቢሆን፣ **TVC = w · L**።\n2. **MC እና MP_L፦** **MC = ΔTVC / ΔQ = w(ΔL / ΔQ) = w / MP_L**!\n3. **AVC እና AP_L፦** **AVC = TVC / Q = w(L / Q) = w / AP_L**!\n4. **ድምዳሜ፦** **MC የMP_L የመስታወት ነጸብራቅ (mirror image)** ሲሆን፣ **AVC ደግሞ የAP_L የመስታወት ነጸብራቅ** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🪞 4.2.3 Summary of the Inverse Production–Cost Duality (Figure 4.4, Page 70–71)",
+            "en": "• **1. Marginal Product (MP_L) ↔ Marginal Cost (MC = w / MP_L):**\n  - When **MP_L rises**, **MC falls**.\n  - When **MP_L is at its MAXIMUM**, **MC is at its MINIMUM**!\n  - When **MP_L falls**, **MC rises**.\n• **2. Average Product (AP_L) ↔ Average Variable Cost (AVC = w / AP_L):**\n  - When **AP_L rises**, **AVC falls**.\n  - When **AP_L is at its MAXIMUM** (where MP_L = AP_L), **AVC is at its MINIMUM** (where MC = AVC)!\n  - When **AP_L falls**, **AVC rises**.",
+            "om": "• **Hariiroo Faallaa (Inverse Duality — Fakkii 4.4, Fuula 70–71)**:\n  1. **MC = w / MP_L:** Yeroo MP_L dabalu MC'n ni hir'ata; yeroo **MP_L MAXIMUM** ta'u **MC'n MINIMUM** ta'a; yeroo MP_L hir'atu MC'n ni dabala!\n  2. **AVC = w / AP_L:** Yeroo AP_L dabalu AVC'n ni hir'ata; yeroo **AP_L MAXIMUM** ta'u **AVC'n MINIMUM** ta'a; yeroo AP_L hir'atu AVC'n ni dabala!",
+            "am": "• **ተቃራኒ ግንኙነት (Inverse Duality — ምስል 4.4፣ ገጽ 70–71)**፦\n  1. **MC = w / MP_L፦** MP_L ሲጨምር MC ይቀንሳል፤ **MP_L ከፍተኛ (MAXIMUM)** ሲሆን **MC ዝቅተኛ (MINIMUM)** ይሆናል፤ MP_L ሲቀንስ MC ይጨምራል!\n  2. **AVC = w / AP_L፦** AP_L ሲጨምር AVC ይቀንሳል፤ **AP_L ከፍተኛ (MAXIMUM)** ሲሆን **AVC ዝቅተኛ (MINIMUM)** ይሆናል፤ AP_L ሲቀንስ AVC ይጨምራል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice how this duality instantly answers **HU Final Exam 2 Q27(i)**: whenever a firm is in **Stage II** (where **MP_L < AP_L**), dividing w by a smaller number gives a larger number, so **MC = w/MP_L is ALWAYS greater than AVC = w/AP_L** in Stage II!",
+          "om": "🦅 Furtuu Qormaataa: **Stage II** keessatti yeroo hunda **MP_L < AP_L** waan ta'eef, **MC > AVC** ta'a!",
+          "am": "🦅 የፈተና ቁልፍ፦ በ**Stage II** ውስጥ ምንጊዜም **MP_L < AP_L** ስለሆነ፣ **MC > AVC** ይሆናል!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "econ_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'When a firm produces zero output (Q = 0) in the short run, its total cost (TC) is zero, and as output increases, the vertical distance between the AC and AVC curves remains constant.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Yeroo gabaabaa keessatti dhaabbanni tokko oomisha zeeroo (Q = 0) yoo oomishe Total Cost (TC) isaa zeeroo dha; akkasumas fageenyi dhaabbataan AC fi AVC gidduu jiru dhaabbataadha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በአጭር ጊዜ ውስጥ አንድ ድርጅት ምንም ምርት ካላመረተ (Q = 0) ጠቅላላ ወጪው (TC) ዜሮ ነው፤ እንዲሁም በAC እና AVC መካከል ያለው ቀጥተኛ ርቀት ቋሚ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) At Q = 0, **Total Variable Cost (TVC) is zero**, but **Total Cost equals Total Fixed Cost (TC = TFC > 0)**! (2) The vertical distance between TC and TVC is constant (equal to TFC), **but the vertical distance between AC and AVC is AFC = TFC / Q**, which **decreases continuously** as Q increases (Figure 4.3, Page 69)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Yeroo Q = 0 ta'u kan zeeroo ta'u **TVC = 0** qofa; **TC = TFC > 0**! (2) Fageenyi dhaabbataan AC fi AVC gidduu jiru **AFC = TFC / Q** waan ta'eef, Q'n yeroo dabalu **walitti fufiinsaan HIR'ATA** (Fuula 69)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) Q = 0 ሲሆን ዜሮ የሚሆነው **TVC = 0** ብቻ ነው፤ **TC = TFC > 0**! (2) በAC እና AVC መካከል ያለው ቀጥተኛ ርቀት **AFC = TFC / Q** ስለሆነ፣ Q ሲጨምር **ያለማቋረጥ ይቀንሳል** (ገጽ 69)!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Stages of Production, Cost Formulas & Duality",
+        "prompt": {
+          "en": "(1) Define the boundaries of Stage I, Stage II, and Stage III of short-run production. (2) For TC = 3Q² + 7Q + 12, find TFC, TVC, MC at Q = 5, and ATC & AFC at Q = 3. (3) State the equations linking MC to MP_L and AVC to AP_L.",
+          "om": "(1) Daangaa Stage I, Stage II fi Stage III himi. (2) TC = 3Q² + 7Q + 12 keessatti TFC, TVC, MC (Q=5 irratti), fi ATC & AFC (Q=3 irratti) barbaadi. (3) Foormulaa MC fi MP_L akkasumas AVC fi AP_L wal-qabsiisu himi.",
+          "am": "(1) የStage I, Stage II እና Stage III ወሰኖችን ጥቀስ። (2) ለTC = 3Q² + 7Q + 12፣ TFC, TVC, MC (በQ=5) እና ATC & AFC (በQ=3) ፈልግ። (3) MCን ከMP_L እና AVCን ከAP_L የሚያገናኙትን ቀመሮች ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Stage I:** Origin to max AP_L (MP_L = AP_L); **Stage II (Efficient):** Max AP_L to MP_L = 0 (max TP); **Stage III:** MP_L < 0 (falling TP).\n(2) **TFC = 12**, **TVC = 3Q² + 7Q**, **MC(5) = 6(5)+7 = 37**, **ATC(3) = 60/3 = 20**, **AFC(3) = 12/3 = 4**.\n(3) **MC = w / MP_L** and **AVC = w / AP_L**!",
+          "om": "✅ (1) **Stage I:** 0 → max AP_L; **Stage II (Efficient):** max AP_L → MP_L = 0; **Stage III:** MP_L < 0.\n(2) **TFC = 12**, **TVC = 3Q² + 7Q**, **MC(5) = 37**, **ATC(3) = 20**, **AFC(3) = 4**.\n(3) **MC = w / MP_L** fi **AVC = w / AP_L**!",
+          "am": "✅ (1) **Stage I፦** 0 → max AP_L፤ **Stage II (ውጤታማ)፦** max AP_L → MP_L = 0፤ **Stage III፦** MP_L < 0።\n(2) **TFC = 12**, **TVC = 3Q² + 7Q**, **MC(5) = 37**, **ATC(3) = 20**, **AFC(3) = 4**።\n(3) **MC = w / MP_L** እና **AVC = w / AP_L**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

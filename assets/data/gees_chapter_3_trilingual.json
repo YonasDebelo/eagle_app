@@ -1,0 +1,228 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: The Topography of Ethiopia and the Horn",
+      "om": "Boqonnaa 3: Teessuma Lafaa Itoophiyaa fi Gaafa Afrikaa (Topography)",
+      "am": "ምዕራፍ 3፡ የኢትዮጵያና የአፍሪካ ቀንድ መልክዓ ምድር (Topography)"
+    },
+    "mission": {
+      "en": "Master the general characteristics of Ethiopian physiography ('Roof & Water Tower of East Africa', 1,000m contour demarcation: 56% Highlands vs. 44% Lowlands), the 3 Major Physiographic Divisions (Western Highlands & Lowlands, Southeastern Highlands & Lowlands, and the Rift Valley's 3 subregions), and the 8 Impacts of Relief on biophysical and socioeconomic conditions.",
+      "om": "Amaloota waliigalaa teessuma lafa Itoophiyaa ('Roof & Water Tower of East Africa', daangaa 1,000m: Gaarreen 56% vs. Gammoojjii 44%), Qoqqoodama Teessuma Lafaa Gurguddoo 3n (Western, Southeastern, fi Rift Valley), fi Dhiibbaa Teessumni Lafaa (Relief) qabu 8n sirriitti hubadhu.",
+      "am": "የኢትዮጵያን መልክዓ ምድር አጠቃላይ ባህሪያት ('የምሥራቅ አፍሪካ ጣሪያና የውኃ ማማ'፣ የ1,000 ሜትር ወሰን፦ 56% ደጋማና 44% ቆላማ)፣ 3ቱን ዋና ዋና የመልክዓ ምድር ክፍሎች እና የመሬት አቀማመጥ (Relief) የሚያሳድራቸውን 8 ተጽዕኖዎች በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 3 completes the Haramaya University Geography Midterm Exam scope (Chapters 1–3)! On your uploaded HU Midterm paper, 8 questions came directly from Chapter 3: Q8 ('Roof of East Africa'), Q11 (Central/Shewan Highlands), Q12 (Afar Triangle economic importance), Q19 (Western Highlands from largest to smallest), T/F Q6 (Chew Bahir Rift), Fill-in Q4 (Main Ethiopian Rift), and Short Answer Q1 (the 4 Western Lowlands in order from north to south)!",
+      "om": "Boqonnaan 3 xumura qormaata Mid Ji'ograafii Yuunivarsiitii Haramaayaati (Boqonnaa 1–3)! Waraqaa qormaata Mid HU ati ergite irratti gaaffileen 8 kallattiin Boqonnaa 3 keessaa ba'an: Q8, Q11, Q12, Q19, T/F Q6, Fill-in Q4, fi Short Answer Q1!",
+      "am": "ምዕራፍ 3 የሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ሚድ ፈተናን (ምዕራፍ 1–3) ያጠቃልላል! በላክኸው የሚድ ፈተና ወረቀት ላይ 8 ጥያቄዎች በቀጥታ ከምዕራፍ 3 የወጡ ናቸው (Q8, Q11, Q12, Q19, T/F Q6, Fill-in Q4 እና Short Answer Q1)!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏔️",
+        "title_en": "1. General Physiography: 'Roof & Water Tower of East Africa' & 1,000m Demarcation (56% vs. 44%)",
+        "title_om": "1. Amaloota Waliigalaa: 'Roof & Water Tower' fi Daangaa 1,000m (56% vs. 44%)",
+        "title_am": "1. አጠቃላይ ገጽታ፦ 'የምሥራቅ አፍሪካ ጣሪያና የውኃ ማማ' እና የ1,000 ሜትር ወሰን (56% እና 44%)"
+      },
+      {
+        "icon": "⛰️",
+        "title_en": "2. Western Highlands (4 Subdivisions by Size!) & Western Lowlands (4 North-to-South!)",
+        "title_om": "2. Gaarreen Dhihaa (4n Guddinaan!) fi Gammoojjii Dhihaa (4n Kaabaa gara Kibbaatti!)",
+        "title_am": "2. የምዕራብ ደጋማ ቦታዎች (4ቱ በስፋት ቅደም ተከተል!) እና 4ቱ የምዕራብ ቆላማ ቦታዎች"
+      },
+      {
+        "icon": "🏜️",
+        "title_en": "3. Southeastern Highlands (Arsi-Bale-Sidama, Hararghe) & Lowlands (Wabishebelle, Ghenale)",
+        "title_om": "3. Gaarreen Kibba-Bahaa (Arsi-Bale-Sidama, Hararghe) fi Gammoojjii Kibba-Bahaa",
+        "title_am": "3. የደቡብ ምሥራቅ ደጋማ (አርሲ-ባሌ-ሲዳማ፣ ሐረርጌ) እና ቆላማ ቦታዎች"
+      },
+      {
+        "icon": "🌋",
+        "title_en": "4. The Rift Valley (Afar, Main Ethiopian Rift, Chew Bahir) & 8 Impacts of Relief",
+        "title_om": "4. Sulula Qiinxamaa (Afar, Main Rift, Chew Bahir) fi Dhiibbaa Relief 8n",
+        "title_am": "4. ስምጥ ሸለቆ (አፋር፣ ዋናው ስምጥ ሸለቆ፣ ጨው ባሕር) እና 8ቱ የRelief ተጽዕኖዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Midterm Exam Q19)",
+      "question": {
+        "en": "On the Haramaya University Geography Midterm Exam, Question 19 asked: 'In terms of areal size, which one is correct for the Western Highlands from the LARGEST to the SMALLEST?'",
+        "om": "Qormaata Mid Ji'ograafii Yuunivarsiitii Haramaayaa Gaaffii 19 irratti: 'Bal'ina lafaatiin (areal size), gaarreen dhihaa (Western Highlands) isa GUDDAA irraa gara XIQQAATTI tartiibni sirriin kami?' jedhamee gaafatame.",
+        "am": "በሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ሚድ ፈተና ጥያቄ 19 ላይ፦ 'በቆዳ ስፋት (areal size) የምዕራብ ደጋማ ቦታዎች ከትልቁ ወደ ትንሹ ትክክለኛው ቅደም ተከተል የቱ ነው?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) Tigray Plateau ➔ Southwestern Highlands ➔ Shewa Plateau ➔ North Central Massifs",
+        "B) North Central Massifs ➔ Southwestern Highlands ➔ Tigray Plateau ➔ Shewa Plateau",
+        "C) North Central Massifs ➔ Tigray Plateau ➔ Southwestern Highlands ➔ Shewa Plateau",
+        "D) Southwestern Highlands ➔ North Central Massifs ➔ Tigray Plateau ➔ Shewa Plateau"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B (Official HU Answer Key = B)! Memorize the exact area percentages of the 4 Western Highlands:\n1. **North Central Massifs** = Largest (~30% of the region)\n2. **Southwestern Highlands** = 2nd Largest (**22.7%**)\n3. **Tigray Plateau** = 3rd (**13%**)\n4. **Shewa Plateau (Central Highlands)** = Smallest (**11%**, though it has the highest proportion of elevated ground >2,000m)!",
+        "om": "✅ Deebii Sirrii: B! Tartiiba guddina Gaarreen Dhihaa 4n (Guddaa irraa gara Xiqqaatti):\n1. **North Central Massifs** (1ffaa — isa guddaa)\n2. **Southwestern Highlands** (2ffaa — **22.7%**)\n3. **Tigray Plateau** (3ffaa — **13%**)\n4. **Shewa Plateau** (4ffaa — isa xiqqaa **11%**, garuu lafa ol-ka'aa >2,000m baay'ee qaba)!",
+        "am": "✅ ትክክለኛ መልስ፡ B! የ4ቱ የምዕራብ ደጋማ ቦታዎች የስፋት ቅደም ተከተል (ከትልቁ ወደ ትንሹ)፦\n1. **North Central Massifs** (1ኛ — ትልቁ)\n2. **Southwestern Highlands** (2ኛ — **22.7%**)\n3. **Tigray Plateau** (3ኛ — **13%**)\n4. **Shewa Plateau** (4ኛ — ትንሹ **11%**፣ ነገር ግን ከ2,000 ሜትር በላይ ከፍታ ያለው ሰፊ መሬት አለው)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch3_l1",
+        "title": {
+          "en": "Lesson 1: General Characteristics of Ethiopian Physiography (Highlands vs. Lowlands)",
+          "om": "Barnoota 1: Amaloota Waliigalaa Teessuma Lafaa Itoophiyaa (Gaarreen vs. Gammoojjii)",
+          "am": "ትምህርት 1፡ የኢትዮጵያ መልክዓ ምድር አጠቃላይ ባህሪያት (ደጋማ እና ቆላማ ቦታዎች)"
+        },
+        "real_life_hook": {
+          "en": "🏔️ Why Is Ethiopia Called the 'Roof of East Africa' vs. the 'Water Tower of East Africa'? (HU Midterm 1 Q8): On Midterm 1 Q8, Haramaya asked: *'Ethiopia is usually described as the Roof of East Africa. This means:'* ➔ **A. Ethiopia has relatively the largest elevated landmass in Africa!** Meanwhile, it is called the **'Water Tower of East Africa'** because its high plateaus and mountains are the source of many major trans-boundary rivers and streams!",
+          "om": "🏔️ 'Roof of East Africa' vs. 'Water Tower of East Africa' (Qormaata Mid HU 1 Q8): Itoophiyaan **'Roof of East Africa'** kan jedhamtuuf Afrikaa keessaa lafa ol-ka'aa (elevated landmass) bal'inaan guddaa waan qabduufi! **'Water Tower of East Africa'** kan jedhamtuuf immoo madda laggeen gurguddoo waan taateefi!",
+          "am": "🏔️ 'የምሥራቅ አፍሪካ ጣሪያ' እና 'የምሥራቅ አፍሪካ የውኃ ማማ' (የሚድ ፈተና 1 Q8)፦ ኢትዮጵያ **'Roof of East Africa'** የምትባለው በአፍሪካ ውስጥ ትልቁን ከፍተኛ የመሬት ክፍል (largest elevated landmass) ስለያዘች ነው! **'Water Tower of East Africa'** የምትባለው ደግሞ የብዙ ታላላቅ ወንዞች መነሻ ስለሆነች ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🏔️ 3.1 Altitude Extremes & Key Elevation Percentages",
+            "en": "• Determinant Era: Ethiopian topography is largely determined by the geologic activities of the **Cenozoic Era** (uplifting of Arabo-Ethiopian swell, Trappean lava outpouring, and faulting of the Rift Valley).\n• Altitude Extremes:\n  - Lowest Point: **125 meters below sea level (-125m) at the Kobar Sink** (Danakil/Dallol Depression in Afar).\n  - Highest Point: **Mount Ras Dashen (4,620 m.a.s.l.)** in the Simen Mountains — the **1st highest in Ethiopia** and **4th highest in Africa**!\n• Elevation Breakdown of Ethiopia:\n  - **>1,000 meters** (Highland-Lowland demarcation contour line!): **>50% (nearly 56%)** of Ethiopia.\n    • Lower Highlands (1,000 – 2,000 m.a.s.l.): **35%** of Ethiopia.\n    • Higher Highlands (>2,000 m.a.s.l.): **nearly 22%** of Ethiopia.\n  - **>1,500 meters:** **44%** of Ethiopia (and half of this = 22% is above 2,000m).\n  - **<1,000 meters (Lowlands):** **44%** of Ethiopia.",
+            "om": "• Fiixeewwan Ol-ka'iinsaa:\n  - Iddoo Gadi-Aanaa: **Kobar Sink (-125m below sea level)**.\n  - Iddoo Ol-Aanaa: **Gaara Raas Daashan (4,620 m.a.s.l.)** — Itoophiyaa keessaa 1ffaa, Afrikaa keessaa **4ffaa**!\n• Sarara Daangaa Gaarreenii fi Gammoojjii = **1,000 meters contour line**:\n  - **Gaarreen (>1,000m) = 56%** (Lower highlands 1,000–2,000m = 35%; Higher highlands >2,000m = 22%).\n  - **Gammoojjii (<1,000m) = 44%**.",
+            "am": "• የከፍታ ጫፎች፦\n  - ዝቅተኛው ቦታ፦ **ኮባር ሲንክ (Kobar Sink = -125 ሜትር ከባሕር ወለል በታች)**።\n  - ከፍተኛው ቦታ፦ **ራስ ዳሸን ተራራ (4,620 ሜትር)** — ከኢትዮጵያ 1ኛ፣ ከአፍሪካ **4ኛ**!\n• የደጋና የቆላ መለያ መስመር = **1,000 ሜትር (1,000m contour line)**፦\n  - **ከፍተኛ ቦታዎች (>1,000m) = 56%** (1,000–2,000m = 35%፤ >2,000m = 22%)።\n  - **ዝቅተኛ/ቆላማ ቦታዎች (<1,000m) = 44%**።"
+          },
+          {
+            "badge": "⚖️ Contrasting Features: Highlands (56%) vs. Lowlands (44%)",
+            "en": "• Ethiopian Highlands (56% of area, >1,000m):\n  - Moderate to high rainfall (**>600 mm/year**).\n  - Lower mean annual temperature (**<20°C**).\n  - Favorable climate for biotic life; **rain-fed agriculture** is practiced.\n  - Free from most tropical vector-borne diseases (like malaria).\n  - Attractive for human habitation and **densely settled** (permanent/sedentary life).\n• Ethiopian Lowlands (44% of area, <1,000m):\n  - Fewer amounts of rainfall and higher temperatures.\n  - High prevalence of tropical diseases.\n  - Lower population densities.\n  - **Nomadic and semi-nomadic (pastoral)** economic life.\n  - Vast plain lands favorable for **irrigation agriculture** along lower river basins.",
+            "om": "• Amaloota Gaarreenii (Highlands — 56%, >1,000m): Rooba gaarii (>600 mm), qilleensa qabbanaa'aa (<20°C), qonna rooba irratti hundaa'e (rain-fed agriculture), dhibee baddadaree (malaria) irraa bilisa, fi qubsuma uummataa tuucha'aa.\n• Amaloota Gammoojjii (Lowlands — 44%, <1,000m): Rooba xiqqaa fi ho'a guddaa, dhibee tropical, uummata xiqqaatee faffaca'e, jireenya horsiisee-bulaa (nomadic/pastoral), fi lafa diriiraa **qonna jallisii (irrigation)** tiif mijatu.",
+            "am": "• የደጋማ ቦታዎች ባህሪያት (Highlands — 56%፣ >1,000m)፦ ከፍተኛ ዝናብ (>600 mm)፣ ቀዝቃዛማ የአየር ንብረት (<20°C)፣ በዝናብ የሚካሄድ እርሻ (rain-fed agriculture)፣ ከቆላ በሽታዎች ነፃ የሆነና ጥቅጥቅ ያለ ቋሚ አሰፋፈር።\n• የቆላማ ቦታዎች ባህሪያት (Lowlands — 44%፣ <1,000m)፦ አነስተኛ ዝናብና ከፍተኛ ሙቀት፣ የቆላ በሽታዎች መኖር፣ ዝቅተኛ የሕዝብ ጥግግት፣ የከብት አርቢነት (pastoral/nomadic) ኑሮ እና ለ**መስኖ እርሻ (irrigation)** ምቹ የሆነ ሰፊ ሜዳ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What contour line demarcates Ethiopian Highlands from Lowlands? **1,000 meters**! What is the temperature and rainfall threshold of Highlands? **<20°C** and **>600 mm/year**!",
+          "om": "🦅 Furtuu Qormaataa: Sararri Gaarreenii fi Gammoojjii addaan baasu **1,000m** dha! Gaarreen = **<20°C** fi **>600 mm/year**!",
+          "am": "🦅 የፈተና ቁልፍ፦ ደጋማና ቆላማ ቦታዎችን የሚለየው መስመር **1,000 ሜትር** ነው! ደጋማ ቦታዎች = **<20°C** እና **>600 mm/year**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch3_l2",
+        "title": {
+          "en": "Lesson 2: The Western Highlands (4) & Western Lowlands (4)",
+          "om": "Barnoota 2: Gaarreen Dhihaa (4n) fi Gammoojjii Dhihaa (4n)",
+          "am": "ትምህርት 2፡ የምዕራብ ደጋማ ቦታዎች (4) እና የምዕራብ ቆላማ ቦታዎች (4)"
+        },
+        "real_life_hook": {
+          "en": "🎯 Two Direct HU Midterm Questions From This Lesson (Q11 & Short Answer Q1):\n1. **Midterm 1 Q11:** *'All of the following are true about the Central (Shewan) Highlands EXCEPT:'* ➔ **C. It has the smallest proportion of elevated ground among the physiographic regions!** Why is C false? Because even though the Shewa Plateau is the *smallest in area* (11%), nearly **3/4 (75%) of its area is above 2,000m**, giving it the **LARGEST proportion of elevated ground**!\n2. **Midterm 1 Short Answer Q1:** *'Mention the physiographic subdivisions of the Western Lowlands of Ethiopia in order from North to South:'* ➔ **1. Tekeze lowland ➔ 2. Abay-Dinder lowland ➔ 3. Baro lowland ➔ 4. Ghibe/Omo lowland**! (Look at Eba's answer sheet on Source 239: he wrote *'Awash lowland'* for #1 and got it marked wrong with an `X` because Awash is in the Rift Valley, not Western Lowlands!).",
+          "om": "🎯 Gaaffilee Qormaata Mid HU 2 Barnoota Kana Keessaa Ba'an:\n1. **Mid 1 Q11**: **Shewa Plateau (Central Highlands)** bal'inaan isa xiqqaa (**11%**) ta'us, lafa isaa keessaa **3/4 (75%) ol-ka'iinsa >2,000m** irra waan jiruuf **proportion lafa ol-ka'aa GUDDAA (largest proportion of elevated ground)** qaba!\n2. **Mid 1 Short Answer Q1**: Gammoojjii Dhihaa 4n Kaabaa gara Kibbaatti (North to South): **1. Tekeze lowland ➔ 2. Abay-Dinder lowland ➔ 3. Baro lowland ➔ 4. Ghibe/Omo lowland**! (Barataan Awash lowland jedhee barreessee qabxii dhabe!).",
+          "am": "🎯 ከዚህ ትምህርት በቀጥታ የወጡ 2 የሚድ ፈተና ጥያቄዎች፦\n1. **Mid 1 Q11**፦ **የሸዋ ፕላቶ (Central Highlands)** በቆዳ ስፋት ትንሹ (**11%**) ቢሆንም፣ ከመሬቱ **3/4ኛው (75%) ከ2,000 ሜትር በላይ** ስለሆነ **ከፍተኛው የከፍታ ምጣኔ (largest proportion of elevated ground)** አለው!\n2. **Mid 1 Short Answer Q1**፦ 4ቱ የምዕራብ ቆላማ ቦታዎች ከሰሜን ወደ ደቡብ፦ **1. ተከዜ ቆላ ➔ 2. ዓባይ-ዲንደር ቆላ ➔ 3. ባሮ ቆላ ➔ 4. ጊቤ/ኦሞ ቆላ**!"
+        },
+        "key_points": [
+          {
+            "badge": "⛰️ 3.2.1 The Western Highlands (76.3% of Western Region) — 4 Subdivisions",
+            "en": "• Overall Western Highlands & Lowlands: Makes up **44%** of Ethiopia's total area (76.3% highlands + 23.7% lowlands).\n• a) The Tigray Plateau (13% of region — 3rd in size):\n  - Bounded by **Mereb River** in the north (separating it from Eritrean plateau) and **Tekeze gorge** in the south.\n  - Features granite hills, rugged topography, Ambas, and **Debre-Damo monastery** (tableland climbed only by a rope pulley!).\n  - Peaks >3,000m: **Mount Tsibet (3,988m)**, **Mount Ambalage (3,291m)**, **Mount Assimba (3,248m)**.\n• b) North Central Massifs (LARGEST in Western Highlands; 2nd highest after Shewa with 58% >2,000m):\n  - Lies between Abay and Tekeze gorges; includes **Lake Tana basin** surrounded by **Fogera and Dembia plains**.\n  - Consists of **Gonder, Wello, and Gojjam Massifs** connected by the historic **Yeju-Wadla Delanta land bridge**.\n  - Hosts **19 out of the 26 peaks >4,000m** in Ethiopia! Key peaks: **Mount Ras Dashen (4,620m)**, Weynobar/Ancua (4,462m), Kidis Yared (4,453m), Bwahit (4,437m) in Simen; **Mount Guna (4,231m)** in Debre Tabor; **Abune Yoseph (4,260m)** in Lasta/Wello; and **Mount Birhan (4,154m)** in Choke/Gojjam.\n• c) The Shewa Plateau / Central Highlands (SMALLEST in area = **11%**, but HIGHEST proportion of elevated ground with **nearly 3/4 [75%] >2,000m**!):\n  - Bounded by Rift Valley (E/SE), Abay gorge (N/W), and Omo gorge (S/W).\n  - Forms a **water divide between 3 major river basins: Abay, Omo, and Awash** (HU Mid 1 Q11!).\n  - Highest peaks: **Mount Abuye-Meda (4,000m)** in Northern Shewa and **Mount Guraghe (3,721m)** in the south.\n• d) The Southwestern Highlands (2nd LARGEST = **22.7%** of region; **WETTEST plateau in Ethiopia**!):\n  - Includes Wellega, Illuababora, Jimma, Kaffa, Gamo, and Gofa (70% lies within 1,000–2,000m).\n  - Drained by Dabus, Didessa, Baro, Akobo, and Ghibe/Omo. Accommodates the most diverse ethnic-linguistic groups. Highest peak: **Guge Mountain (4,200m)**.",
+            "om": "• Kutaalee Gaarreen Dhihaa 4n (Tartiiba Guddinaan: **North Central Massifs ➔ Southwestern [22.7%] ➔ Tigray [13%] ➔ Shewa [11%]**):\n  1. **Tigray Plateau (13%)**: Laga Mereb (kaaba) fi sulula Tekeze (kibba) gidduu; gadaamii **Debre-Damo**; gaarreen **Tsibet (3,988m)**, Ambalage, Assimba.\n  2. **North Central Massifs (Isa Guddaa)**: Gonder, Wello fi Gojjam (riqicha lafaa **Yeju-Wadla Delanta** tiin walqabatu); dirree Fogera fi Dembia; fiixeewwan >4,000m 26 keessaa **19** qaba (**Ras Dashen 4,620m**, Guna, Abune Yoseph, Birhan).\n  3. **Shewa Plateau / Central Highlands (11% — Isa Xiqqaa)**: Lafa ol-ka'aa >2,000m baay'ee (**75%**) qaba! Laggeen **Abay, Omo, fi Awash** addaan qooda (water divide — Mid 1 Q11!). Fiixee: **Abuye-Meda (4,000m)** fi Guraghe (3,721m).\n  4. **Southwestern Highlands (22.7% — 2ffaa)**: Iddoo **BAAY'EE JIISAA (Wettest)** Itoophiyaa! Fiixee: **Gaara Guugee (4,200m)**.",
+            "am": "• 4ቱ የምዕራብ ደጋማ ቦታዎች (በስፋት ቅደም ተከተል፦ **North Central Massifs ➔ Southwestern [22.7%] ➔ Tigray [13%] ➔ Shewa [11%]**)፦\n  1. **የትግራይ ፕላቶ (13%)**፦ በመረብ ወንዝና በተከዜ ሸለቆ መካከል፤ **ደብረ ዳሞ ገዳም**፤ ተራሮች፦ **ጽበት (3,988m)**፣ አምባላጌ፣ አሲምባ።\n  2. **North Central Massifs (ትልቁ)**፦ ጎንደር፣ ወሎና ጎጃም (በ**የጁ-ዋድላ ደላንታ** የመሬት ድልድይ የተገናኙ)፤ ከ4,000m በላይ ካሉት 26 ተራሮች **19ኙ** እዚህ ይገኛሉ (**ራስ ዳሸን 4,620m**፣ ጉና፣ አቡነ ዮሴፍ፣ ብርሃን)።\n  3. **የሸዋ ፕላቶ / Central Highlands (11% — ትንሹ)**፦ ከመሬቱ **3/4ኛው (75%) ከ2,000m በላይ** ነው! በ**ዓባይ፣ ኦሞ እና አዋሽ** ወንዞች መካከል የውኃ መከፋፈያ (water divide — Mid 1 Q11!) ነው። ተራሮች፦ **አቡዬ ሜዳ (4,000m)** እና ጉራጌ (3,721m)።\n  4. **Southwestern Highlands (22.7% — 2ኛው)**፦ በኢትዮጵያ **እጅግ ዝናባማው (Wettest)** ክፍል! ከፍተኛው ተራራ፦ **ጉጌ ተራራ (4,200m)**።"
+          },
+          {
+            "badge": "🏜️ The Western Lowlands (23.7% of Region, 500–1,000m) — 4 Subdivisions North to South!",
+            "en": "• The 4 Subdivisions From NORTH to SOUTH (HU Midterm 1 Short Answer Q1!):\n  1. **Tekeze Lowland** (Northernmost — most arid).\n  2. **Abay-Dinder Lowland**.\n  3. **Baro Lowland** (Exception: NOT arid! Wettest western lowland with extensive flat area suitable for mechanized agriculture).\n  4. **Ghibe / Omo Lowland** (Southernmost — geographically classified in Western Lowlands, but **structurally belongs to the Rift Valley** because it is faulted and tectonically depressed!).\n• Key Frontier/Border Towns: Humera, Metema, Omedla, Kurmuk, Gambella.",
+            "om": "• Kutaalee Gammoojjii Dhihaa 4n Kaabaa gara Kibbaatti (Mid 1 Short Answer Q1!):\n  1. **Tekeze lowland**\n  2. **Abay-Dinder lowland**\n  3. **Baro lowland** (Isa jiisaa fi qonna makaanaayizdiif mijatu!)\n  4. **Ghibe/Omo lowland** (Argamaan Western Lowland keessa ta'us, **caasaadhaan [structurally] Rift Valley** jalatti ramadama!).",
+            "am": "• 4ቱ የምዕራብ ቆላማ ቦታዎች ከሰሜን ወደ ደቡብ (Mid 1 Short Answer Q1!)፦\n  1. **ተከዜ ቆላ (Tekeze lowland)**\n  2. **ዓባይ-ዲንደር ቆላ (Abay-Dinder lowland)**\n  3. **ባሮ ቆላ (Baro lowland)** (ከሌሎቹ በተለየ ዝናባማና ለሜካናይዝድ እርሻ ምቹ የሆነ!)\n  4. **ጊቤ/ኦሞ ቆላ (Ghibe/Omo lowland)** (በመገኛው በምዕራብ ቆላ ቢመደብም፣ **በመዋቅሩ [structurally] ግን የስምጥ ሸለቆ** አካል ነው!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Mnemonic for Western Lowlands North-to-South: **T - A - B - G** (**T**ekeze ➔ **A**bay-Dinder ➔ **B**aro ➔ **G**hibe/Omo)!",
+          "om": "🦅 Furtuu Gammoojjii Dhihaa Kaabaa gara Kibbaatti: **T - A - B - G** (**T**ekeze ➔ **A**bay-Dinder ➔ **B**aro ➔ **G**hibe/Omo)!",
+          "am": "🦅 የምዕራብ ቆላዎች ከሰሜን ወደ ደቡብ መያዣ፦ **T - A - B - G** (**T**ekeze ➔ **A**bay-Dinder ➔ **B**aro ➔ **G**hibe/Omo)!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch3_l3",
+        "title": {
+          "en": "Lesson 3: The Southeastern Highlands & Lowlands (37% of Ethiopia)",
+          "om": "Barnoota 3: Gaarreenii fi Gammoojjii Kibba-Bahaa (37% Itoophiyaa)",
+          "am": "ትምህርት 3፡ የደቡብ ምሥራቅ ደጋማ እና ቆላማ ቦታዎች (37%)"
+        },
+        "real_life_hook": {
+          "en": "🕳️ How Was Sof Omar Cave Formed? (Module Page 36): In the Bale Highlands, the **Weyb River** (a tributary of the Ghenale River) cut an extraordinary underground passage through **Mesozoic Limestone rocks** to create **Sof Omar Cave**—one of the world's most spectacular underground caverns!",
+          "om": "🕳️ Holqi Soof Umar Akkamiin Uumame? (Fuula 36): Gaarreen Baalee keessatti **Laga Weyb** (galoo Laga Ganaalee) dhagaa **Mesozoic Limestone** uruun **Holqa Soof Umar** (Sof Omar Cave) uume!",
+          "am": "🕳️ የሶፍ ዑመር ዋሻ እንዴት ተፈጠረ? (ገጽ 36)፦ በባሌ ተራሮች አካባቢ **ወይብ ወንዝ** (የገናሌ ወንዝ ገባር) የ**ሜሶዞይክ የኖራ ድንጋይን (Mesozoic Limestone)** ቦርቡሮ በማለፍ አስደናቂውን **የሶፍ ዑመር ዋሻ** ፈጥሯል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏔️ 3.2.2 The Southeastern Highlands (46% of SE Region): Arsi-Bale-Sidama & Hararghe",
+            "en": "• Overall Southeastern Region: **2nd largest physiographic region** in Ethiopia (**37%** of the country: 46% highlands + 54% lowlands).\n• A. The Arsi-Bale-Sidama Highlands (62% of SE Highlands):\n  1. **Arsi Highlands:** Flat rolling uplands and dissected mountains; famous grain-producing area. Peaks: **Mount Kaka (4,180m)**, **Mount Bada (4,139m)**, **Mount Chilalo (4,036m)**.\n  2. **Bale Highlands:** Separated from Arsi by the **Wabishebelle River**. Features the Afro-Alpine **Senetti Plateau** and **Pleistocene glaciation** features (trough-like gorges, hanging valleys). Peaks: **Tulu-Demtu (4,377m — highest in SE Highlands & 2nd highest in Ethiopia!)** and **Mount Batu (4,307m)**.\n  3. **Sidama Highlands:** Separated from Bale by the **Ghenale River valley**. Features the **Jemjem Plateau** (important coffee-growing area). **Weyb River** cut **Sof Omar Cave** through Mesozoic limestone.\n• B. The Hararghe Plateau (38% of SE Highlands):\n  - Extends from **Chercher highlands** in the SW to **Jigjiga** in the east.\n  - Has the **smallest proportion of upper highland (>2,000m)**; much of the Trappean lava was removed by erosion, exposing **Mesozoic rocks** extensively!\n  - Highest peak: **Mount Gara-Muleta (3,381m)**.",
+            "om": "• Southeastern Region (**37%** Itoophiyaa — guddinaan 2ffaa): Gaarreen 46% fi Gammoojjii 54%.\n• A. **Arsi-Bale-Sidama Highlands**:\n  - **Arsi**: Kaka (4,180m), Bada (4,139m), Chilalo (4,036m).\n  - **Bale** (Laga Wabi Shebelle tiin Arsi irraa adda ba'a): **Senetti Plateau**, **Tulu-Demtu (4,377m)** fi **Mount Batu (4,307m)**.\n  - **Sidama** (Laga Ghenale tiin Bale irraa adda ba'a): **Jemjem plateau** (bunaaf beekama) fi **Holqa Soof Umar** (Laga Weyb).\n• B. **Hararghe Plateau**: Chercher irraa hanga Jigjigaatti; Trappean lava irra caalaan haramee dhagaan Mesozoic mul'ata. Fiixee: **Gaara Mul'ataa (Gara-Muleta — 3,381m)**.",
+            "am": "• የደቡብ ምሥራቅ ክፍል (የኢትዮጵያ **37%** — በስፋት 2ኛው)፦ 46% ደጋማና 54% ቆላማ።\n• A. **የአርሲ-ባሌ-ሲዳማ ደጋማ ቦታዎች**፦\n  - **አርሲ**፦ ካካ (4,180m)፣ ባዳ (4,139m)፣ ጪላሎ (4,036m)።\n  - **ባሌ** (ከአርሲ በዋቢ ሸበሌ ወንዝ ይለያል)፦ **ሰነቲ ፕላቶ**፣ **ቱሉ ዲምቱ (4,377m)** እና **ባቱ ተራራ (4,307m)**።\n  - **ሲዳማ** (ከባሌ በገናሌ ወንዝ ይለያል)፦ **ጀምጀም ፕላቶ** (በቡና ምርት ይታወቃል) እና **የሶፍ ዑመር ዋሻ** (በወይብ ወንዝ የተፈጠረ)።\n• B. **የሐረርጌ ፕላቶ**፦ ከቸርቸር እስከ ጅግጅጋ ይዘልቃል፤ ከፍተኛው ተራራ፦ **ጋራ ሙለታ (3,381m)**።"
+          },
+          {
+            "badge": "🏜️ The Southeastern Lowlands (54% of SE Region — Most Extensive Lowlands!)",
+            "en": "• The **most extensive lowlands in Ethiopia** (making up ~1/5th [20%] of the country).\n• Divided into two plains: **Wabishebelle Plain (60%)** and **Ghenale Plain (40%)** — includes the plains of **Ogaden, Elkere, and Borena**.\n• Economic Potential: Animal husbandry (pastoralism), irrigation agriculture, and exploitation of **petroleum and natural gas**.",
+            "om": "• **Gammoojjii Kibba-Bahaa (54% naannichaa)**: Gammoojjii Itoophiyaa keessaa isa **BAAY'EE BAL'AA** dha! **Wabishebelle plain (60%)** fi **Ghenale plain (40%)** (Ogaden, Elkere, fi Borena) of keessaa qaba.",
+            "am": "• **የደቡብ ምሥራቅ ቆላማ ቦታዎች (54%)**፦ በኢትዮጵያ ውስጥ **እጅግ ሰፊው ቆላማ ክፍል** ሲሆን በ**ዋቢ ሸበሌ ሜዳ (60%)** እና በ**ገናሌ ሜዳ (40%)** ይከፈላል (ኦጋዴን፣ ኤልከሬ እና ቦረናን ያካትታል)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• River separating Arsi from Bale = **Wabishebelle**.\n• River separating Bale from Sidama = **Ghenale**.\n• River that carved Sof Omar Cave = **Weyb River**.\n• Highest peak in Hararghe Plateau = **Mount Gara-Muleta (3,381m)**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Arsi fi Bale kan addaan baasu = **Wabishebelle**.\n• Bale fi Sidama kan addaan baasu = **Ghenale**.\n• Holqa Soof Umar kan uume = **Weyb River**.\n• Fiixee Hararghe Plateau = **Gara-Muleta (3,381m)**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• አርሲንና ባሌን የሚለየው = **ዋቢ ሸበሌ ወንዝ**።\n• ባሌንና ሲዳማን የሚለየው = **ገናሌ ወንዝ**።\n• የሶፍ ዑመር ዋሻን የፈጠረው = **ወይብ ወንዝ**።\n• የሐረርጌ ፕላቶ ከፍተኛ ተራራ = **ጋራ ሙለታ (3,381m)**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch3_l4",
+        "title": {
+          "en": "Lesson 4: The Rift Valley (3 Subregions) & The 8 Impacts of Relief",
+          "om": "Barnoota 4: Sulula Qiinxamaa (Kutaalee 3n) fi Dhiibbaa Relief 8n",
+          "am": "ትምህርት 4፡ ስምጥ ሸለቆ (3ቱ ንዑስ ክፍሎች) እና 8ቱ የመሬት አቀማመጥ ተጽዕኖዎች"
+        },
+        "real_life_hook": {
+          "en": "🎯 Three Direct Haramaya Midterm Questions From This Lesson (T/F Q6, Fill-in Q4 & MCQ Q12):\n1. **Midterm 1 T/F Q6:** *'The Chew Bahir rift is characterized by a broad and shallow depression with massive salt accumulation.'* ➔ **FALSE!** Chew Bahir is a marshy depression covered by **tall grass** into which Segen and Woito empty—massive salt accumulation is in the **Afar Triangle (Danakil/Kobar Sink)**!\n2. **Midterm 1 Fill-in Q4:** *'______ is relatively the most densely populated and vegetated part of the Rift Valley.'* ➔ **The Main Ethiopian Rift (Central Rift / Lakes Region)**!\n3. **Midterm 1 MCQ Q12:** *'All of the following are the economic importance of the Afar Triangle EXCEPT:'* ➔ **A. Rain-fed agriculture** (Afar is hot and dry; its economic importance is salt extraction, geothermal energy, and irrigation along the Awash River)!",
+          "om": "🎯 Gaaffilee Qormaata Mid HU 3 Barnoota Kana Keessaa Ba'an:\n1. **Mid 1 T/F Q6**: Kuufamni ashaboo (salt accumulation) guddaan kan argamu **Afar Triangle (Danakil)** keessatti malee Chew Bahir keessatti miti (**FALSE**)! Chew Bahir lafa caffaa margi dheeraan irratti biqilu kan laggeen Segen fi Woito itti yaa'aniidha!\n2. **Mid 1 Fill-in Q4**: Kutaan Rift Valley inni uummanni baay'een keessa jiraatu, biqiloota qabuu fi qonni roobaa (rain-fed agriculture) keessatti gaggeeffamu = **The Main Ethiopian Rift (Central Rift)**!\n3. **Mid 1 MCQ Q12**: Faayidaa diinagdee Afar Triangle kan HIN TAANE = **A. Rain-fed agriculture**!",
+          "am": "🎯 ከዚህ ትምህርት በቀጥታ የወጡ 3 የሚድ ፈተና ጥያቄዎች፦\n1. **Mid 1 T/F Q6**፦ ከፍተኛ የጨው ክምችት የሚገኘው በ**አፋር ትሪያንግል (ዳናኪል)** እንጂ በጨው ባሕር አይደለም (**ሐሰት**)! ጨው ባሕር ሰገንና ወይጦ ወንዞች የሚገቡበት በረጅም ሣር የተሸፈነ ረግረጋማ ቦታ ነው!\n2. **Mid 1 Fill-in Q4**፦ በስምጥ ሸለቆ ውስጥ በአንጻራዊነት ከፍተኛ ሕዝብ፣ ዕፅዋትና የዝናብ እርሻ የሚገኝበት ክፍል = **ዋናው የኢትዮጵያ ስምጥ ሸለቆ (Main Ethiopian Rift / Central Rift)**!\n3. **Mid 1 MCQ Q12**፦ የአፋር ትሪያንግል ኢኮኖሚያዊ ጠቀሜታ ያልሆነው = **A. Rain-fed agriculture (የዝናብ እርሻ)**!"
+        },
+        "key_points": [
+          {
+            "badge": "🌋 3.2.3 The Rift Valley (18% of Ethiopia; 1,700 km) & Its 3 Sub-Regions",
+            "en": "• General Facts: Tectonically formed funnel-shaped depression (NE–SW orientation) covering **18%** of Ethiopia's area (~1,700 km from Afar to Chew Bahir). Elevation ranges from **-125m (Dallol/Kobar Sink)** to **2,000m (Lakes Region)**.\n• Sub-region 1: **The Afar Triangle (LARGEST & WIDEST = 54% of Rift Valley; 200–300 km wide)**:\n  - Low altitude (300–700m, dropping to **-125m at Kobar Sink / Lake Asale**, the lowest point in Africa). Hostile climate (temperatures exceed **50°C** at Dallol).\n  - Features active volcanoes, thick salt plains, Lakes **Abe, Asale, and Afrera**, and the **Awash River** in the south.\n  - **3 Economic Importances (HU Mid 1 Q12!):** (1) **Salt extraction**, (2) **Irrigation agriculture** along the Awash River, and (3) **Geothermal energy** potential. (NO rain-fed agriculture!).\n• Sub-region 2: **The Main Ethiopian Rift / Central Rift (NARROWEST [50–80 km] & HIGHEST [1,000–2,000m])**:\n  - Extends from Awash River in the north to Lake Chamo in the south.\n  - Dotted by volcanic mountains (**Mount Fentale, Boseti-Gouda, Aletu, Chebbi**) and numerous tectonic lakes.\n  - Milder, wetter climate: **most densely populated and vegetated part of the Rift Valley** (HU Mid 1 Fill-in Q4!). Supports **rain-fed agriculture**, recreation/tourism, and geothermal energy.\n• Sub-region 3: **The Chew Bahir Rift (SMALLEST & SOUTHERNMOST)**:\n  - Separated from Main Ethiopian Rift by the **Gneissic highlands of Konso**.\n  - Broad, shallow marshy depression covered by **tall grass**, into which the **Segen and Woito streams** empty (HU Mid 1 T/F Q6!).",
+            "om": "• Kutaalee Sulula Qiinxamaa (Rift Valley — **18%** Itoophiyaa) 3n:\n  1. **Afar Triangle (Isa Guddaa fi Bal'aa — 54% Rift Valley)**: Ol-ka'iinsi gadi-aanaa (-125m Kobar Sink); ho'i >50°C; Haroowwan Abe, Asale, Afrera. **Faayidaa Diinagdee 3 (Mid 1 Q12)**: Ashaboo baasuu (Salt extraction), Jallisii Laga Awash (Irrigation), fi Humna Ji'ootarmaalii (Geothermal energy) — *Rain-fed agriculture hin qabu!*\n  2. **Main Ethiopian Rift / Central Rift (Isa Dhiphaa [50–80 km] fi Ol-ka'aa [1,000–2,000m])**: Awash irraa hanga Chamo; gaarreen Fentale, Boseti-Gouda, Aletu, Chebbi; **iddoo uummanni fi biqiloonni baay'inaan jiranii fi rain-fed agriculture hojjetamu (Mid 1 Fill-in Q4)!**\n  3. **Chew Bahir Rift (Isa Xiqqaa fi Kibbaa)**: Gaarreen Konso tiin adda ba'a; lafa caffaa **marga dheeraa** qabu kan laggeen **Segen fi Woito** itti yaa'an (Mid 1 T/F Q6!).",
+            "am": "• 3ቱ የስምጥ ሸለቆ (Rift Valley — የኢትዮጵያ **18%**) ንዑስ ክፍሎች፦\n  1. **አፋር ትሪያንግል (ትልቁና ሰፊው — 54%)**፦ ዝቅተኛ ከፍታ (-125m ኮባር ሲንክ)፤ ከ50°C በላይ ሙቀት፤ አቤ፣ አሳሌና አፍሬራ ሐይቆች። **3 ኢኮኖሚያዊ ጥቅሞች (Mid 1 Q12)**፦ የጨው ማውጣት (Salt)፣ የአዋሽ መስኖ እርሻ (Irrigation) እና የጂኦተርማል ኃይል (Geothermal) — *የዝናብ እርሻ የለም!*\n  2. **ዋናው የኢትዮጵያ ስምጥ ሸለቆ / Central Rift (ጠባቡ [50–80 km] እና ከፍተኛው [1,000–2,000m])**፦ ከአዋሽ እስከ ጫሞ፤ ፈንታሌ፣ ቦሰቲ-ጉዳ፣ አለቱና чеби ተራሮች፤ **ከፍተኛ ሕዝብ፣ ዕፅዋትና የዝናብ እርሻ የሚገኝበት ክፍል (Mid 1 Fill-in Q4)!**\n  3. **ጨው ባሕር ስምጥ ሸለቆ (ትንሹና የደቡብ ጫፍ)**፦ በኮንሶ ተራሮች ይለያል፤ **ሰገንና ወይጦ** ወንዞች የሚገቡበት በ**ረጅም ሣር** የተሸፈነ ረግረጋማ ቦታ (Mid 1 T/F Q6!)።"
+          },
+          {
+            "badge": "🌾 3.3 The 8 Impacts of Relief on Biophysical & Socioeconomic Conditions (Page 39–40)",
+            "en": "1. Agricultural Practices: Fragmented/irregular small plots preventing mechanized farming; crop zonation (barley/wheat in high altitudes vs. sorghum/maize in low altitudes); livestock zonation (equines/sheep in highlands vs. camels/goats in lowlands).\n2. Settlement Pattern: Highlands are disease-free with permanent/sedentary dense settlements; lowlands have pastoral temporary/mobile settlements.\n3. Transportation & Communication: Rugged terrain isolates communities, makes roads costly, blocks TV/radio signals, and renders rivers non-navigable (waterfalls/gorges).\n4. Hydroelectric Power (HEP) Potential: Great altitude difference + high rainfall creates massive HEP potential.\n5. Socio-Cultural Feeling: Long-term isolation created high cultural diversity; highlanders identify as *degegnas* (mountaineers) and lowlanders as *kollegnas*.\n6. Impacts on Climate: Modifies tropical climate into moisture-surplus highlands vs. moisture-deficit lowlands.\n7. Impacts on Soil: Steep slopes cause high erosion and shallow, poorly developed soils.\n8. Impacts on Natural Vegetation: Controls vegetation belts via climate and hydrology.",
+            "om": "• Dhiibbaa Teessumni Lafaa (Relief) Qabu 8n (Fuula 39–40):\n  1. Qonna (lafa qonnaa ciccitaa; garbuu/qamadii fi farda/hoolaa baddaatti vs. bisingaa/boqqolloo fi gaala/re'ee gammoojjiitti).\n  2. Qubsuma (baddaatti dhaabbataa vs. gammoojjiitti socho'aa).\n  3. Geejjiba (daandii ijaaruu miyaa'aa taasisa, laggeen dooniif hin mijatan).\n  4. Humna Elektirikii Bishaanii (HEP olaanaa).\n  5. Aadaa (*degegnas* vs. *kollegnas*).\n  6. Qilleensa (Climate), 7. Biyyee (Soil — lafa hallayyaa irratti biyyee haphii), 8. Biqiloota (Natural Vegetation).",
+            "am": "• 8ቱ የመሬት አቀማመጥ (Relief) ተጽዕኖዎች (ገጽ 39–40)፦\n  1. በግብርና ላይ (የተበጣጠሰ መሬት፤ በደጋ ገብስ/ስንዴና በግ/ፈረስ፣ በቆላ ማሽላ/በቆሎና ግመል/ፍየል)።\n  2. በአሰፋፈር ላይ (በደጋ ቋሚ፣ በቆላ ተንቀሳቃሽ)።\n  3. በትራንስፖርትና ግንኙነት ላይ (መንገድ ግንባታን ውድ ያደርጋል፣ ወንዞች ለጀልባ አይመቹም)።\n  4. በውኃ ኤሌክትሪክ ኃይል (ከፍተኛ የHEP አቅም ይፈጥራል)።\n  5. በባህል ላይ (*ደገኛ* እና *ቆለኛ*)።\n  6. በአየር ንብረት፣ 7. በአፈር (በዳገት ላይ ስስ አፈር)፣ እና 8. በተፈጥሮ ዕፅዋት ላይ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Area Share Ranking of the 3 Major Physiographic Divisions of Ethiopia:\n1. **Western Highlands & Lowlands** = **44%**\n2. **Southeastern Highlands & Lowlands** = **37%**\n3. **The Rift Valley** = **18%**",
+          "om": "🦅 Bal'ina Kutaalee Gurguddoo 3n:\n1. **Western** = **44%** | 2. **Southeastern** = **37%** | 3. **Rift Valley** = **18%**!",
+          "am": "🦅 የ3ቱ ዋና የመልክዓ ምድር ክፍሎች የስፋት ድርሻ፦\n1. **ምዕራባዊው ክፍል** = **44%** | 2. **ደቡብ ምሥራቃዊው ክፍል** = **37%** | 3. **ስምጥ ሸለቆ** = **18%**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'Because the Shewa Plateau is the smallest subdivision of the Western Highlands (11%), it also has the smallest proportion of elevated ground (>2,000m).'",
+          "om": "Hubannoo Dogoggoraa #1: 'Shewa Plateau bal'inaan isa xiqqaa (11%) waan ta'eef, lafa ol-ka'aa (>2,000m) xiqqaa qaba.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የሸዋ ፕላቶ በቆዳ ስፋት ትንሹ (11%) ስለሆነ፣ ከ2,000 ሜትር በላይ ከፍታ ያለው መሬት ምጣኔውም ትንሹ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Tested directly on Haramaya Midterm 1 Question 11! While the Shewa Plateau is the smallest in total area (11%), nearly **three-fourths (75%)** of its area lies above 2,000 meters—giving it the **LARGEST proportion of elevated ground**! (It is the **Hararghe Plateau** that has the smallest proportion of upper highland >2,000m!).",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Mid HU 1 Q11 irratti gaafatameera! Shewa Plateau bal'inaan xiqqaa (11%) ta'us, lafa isaa keessaa **3/4 (75%) >2,000m** waan ta'eef **proportion lafa ol-ka'aa GUDDAA** qaba! (Lafa >2,000m xiqqaa kan qabu **Hararghe Plateau** dha!).",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሐረማያ ሚድ ፈተና 1 Q11 ላይ በቀጥታ የተጠየቀ ወጥመድ ነው! የሸዋ ፕላቶ በቆዳ ስፋት ትንሹ (11%) ቢሆንም፣ ከመሬቱ **3/4ኛው (75%) ከ2,000 ሜትር በላይ** ስለሆነ **ከፍተኛው የከፍታ ምጣኔ (largest proportion of elevated ground)** አለው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Rift Valley Subregions Comparison",
+        "prompt": {
+          "en": "Among the 3 Rift Valley subregions (Afar Triangle, Main Ethiopian Rift, Chew Bahir Rift): (1) Which is the widest and largest (54%)? (2) Which is the narrowest, highest, and most densely populated? (3) Which is the smallest and southernmost?",
+          "om": "Kutaalee Rift Valley 3n keessaa: (1) Kamtu isa bal'aa fi guddaadha (54%)? (2) Kamtu isa dhiphaa, ol-ka'aa fi uummanni baay'een keessa jiraatudha? (3) Kamtu isa xiqqaa fi kibbaati?",
+          "am": "ከ3ቱ የስምጥ ሸለቆ ክፍሎች ውስጥ፦ (1) ሰፊውና ትልቁ (54%) የቱ ነው? (2) ጠባቡ፣ ከፍተኛውና ብዙ ሕዝብ የሚኖርበት የቱ ነው? (3) ትንሹና በደቡብ ጫፍ የሚገኘው የቱ ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Widest & Largest (54%) = **Afar Triangle**.\n(2) Narrowest, Highest & Most Densely Populated = **Main Ethiopian Rift (Central Rift)**.\n(3) Smallest & Southernmost = **Chew Bahir Rift**.",
+          "om": "✅ (1) Isa Guddaa fi Bal'aa (54%) = **Afar Triangle**.\n(2) Isa Dhiphaa, Ol-ka'aa fi Uummata Baay'ee Qabu = **Main Ethiopian Rift (Central Rift)**.\n(3) Isa Xiqqaa fi Kibbaa = **Chew Bahir Rift**.",
+          "am": "✅ (1) ሰፊውና ትልቁ (54%) = **አፋር ትሪያንግል (Afar Triangle)**።\n(2) ጠባቡ፣ ከፍተኛውና ብዙ ሕዝብ የሚኖርበት = **ዋናው የኢትዮጵያ ስምጥ ሸለቆ (Main Ethiopian Rift)**።\n(3) ትንሹና የደቡብ ጫፍ = **ጨው ባሕር ስምጥ ሸለቆ (Chew Bahir Rift)**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

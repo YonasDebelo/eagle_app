@@ -1,0 +1,192 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "PHYS 1011",
+    "is_free_hook": true,
+    "title": {
+      "en": "Chapter 1: Preliminaries (Units, Uncertainty, Significant Figures & Vectors)",
+      "om": "Boqonnaa 1: Seensa Fiiziksii (Safartuulee SI, Dogoggora Safaraa, Sig Figs fi Veektaroota)",
+      "am": "ምዕራፍ 1፡ የፊዚክስ መግቢያ (የSI አሃዶች፣ የልኬት ስህተት፣ Significant Figures እና ቬክተሮች)"
+    },
+    "mission": {
+      "en": "Master the 7 Basic SI Quantities & Units, Derived Units & Dimensions (Force, Pressure, Energy, Power), Unit Conversions, Systematic vs. Random Errors, Scale vs. Digital Device Uncertainty (σ_x), the 5 Rules of Significant Digits, and 2D/3D Vector Resolution, Addition, Direction Cosines, and Unit Vectors (û = r⃗ / r).",
+      "om": "Qaamolee Bu'uuraa SI 7n, Qaamolee Dhalatoo fi Dimensions (Force, Pressure, Energy, Power), Jijjiirraa Yuunitii, Systematic vs. Random Errors, Uncertainty Meeshaa Scale vs. Digital (σ_x), Seerota Significant Digits, fi Veektaroota 2D/3D (Unit Vector û = r⃗ / r) sirriitti hubadhu.",
+      "am": "7ቱን መሠረታዊ የSI አሃዶች፣ Derived አሃዶችና ዳይሜንሽኖች (Force, Pressure, Energy, Power)፣ የአሃድ ቅየራ፣ Systematic እና Random ስህተቶች፣ የScale እና Digital መሣሪያዎች Uncertainty (σ_x)፣ የSignificant Digits ሕጎች እና የ2D/3D ቬክተሮችን (Unit Vector û = r⃗ / r) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Physics (from the Greek word for 'nature') is inherently a science of measurement! Co-authored by Haramaya University's Mr. Birhanu Mengistu, Chapter 1 lays the foundation for every calculation in General Physics (Phys 1011) and is a guaranteed source of 4 to 6 questions on the Haramaya Midterm and Lab Exams—especially Scale vs. Digital uncertainty, Significant Figure rounding in multiplication vs. addition, and finding unit vectors and scalar coefficients (aA⃗ + bB⃗ + C⃗ = 0)!",
+      "om": "Fiiziksiin saayinsii safaraati! Boqonnaan 1 kan Barsiisaa Yuunivarsiitii Haramaayaa Birhanu Mengistu waliin qophaa'e kun, qormaata Mid fi Laabii Phys 1011 irratti gaaffilee 4 hanga 6 qabata—keessattuu Scale vs. Digital uncertainty, Significant Figures, fi Unit Vectors (aA⃗ + bB⃗ + C⃗ = 0)!",
+      "am": "ፊዚክስ በመሠረቱ የልኬት ሳይንስ ነው! በሐረማያ ዩኒቨርሲቲው መምህር ብርሃኑ መንግሥቱ ትብብር የተዘጋጀው ምዕራፍ 1፣ በPhys 1011 የሚድ እና የላብራቶሪ ፈተናዎች ላይ ከ4 እስከ 6 ጥያቄዎች የሚወጡበት ወሳኝ ምዕራፍ ነው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📏",
+        "title_en": "1. The 7 Basic SI Quantities, Derived Units, Dimensions & Unit Conversions",
+        "title_om": "1. Qaamolee Bu'uuraa SI 7n, Yuunitii Dhalatoo, Dimensions fi Jijjiirraa Yuunitii",
+        "title_am": "1. 7ቱ መሠረታዊ የSI አሃዶች፣ Derived አሃዶች፣ Dimensions እና የአሃድ ቅየራ"
+      },
+      {
+        "icon": "🎯",
+        "title_en": "2. Uncertainty Analysis: Systematic vs. Random Error & Scale vs. Digital Devices",
+        "title_om": "2. Xiinxala Dogoggoraa: Systematic vs. Random Error fi Scale vs. Digital Devices",
+        "title_am": "2. የልኬት ስህተት ትንተና፦ Systematic vs. Random እና Scale vs. Digital መሣሪያዎች"
+      },
+      {
+        "icon": "🔢",
+        "title_en": "3. Significant Digits: Counting Rules & Multiplication/Division vs. Addition/Subtraction",
+        "title_om": "3. Significant Digits: Seerota Lakkaa'uu fi Baay'isuu/Hiruu vs. Ida'uu/Hir'isuu",
+        "title_am": "3. Significant Digits፦ የመቁጠሪያ ሕጎች እና የማባዛት/ማካፈል ከመደመር/መቀነስ አንጻር"
+      },
+      {
+        "icon": "🧭",
+        "title_en": "4. Vectors: Parallelogram Law, 2D/3D Components, Direction Cosines & Unit Vectors",
+        "title_om": "4. Veektaroota: Seera Parallelogram, Kutaalee 2D/3D, Direction Cosines fi Unit Vectors",
+        "title_am": "4. ቬክተሮች፦ የፓራሌሎግራም ሕግ፣ 2D/3D ክፍሎች፣ Direction Cosines እና Unit Vectors"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Physics Midterm & Lab Classic!)",
+      "question": {
+        "en": "Compare the uncertainty (σ_x) in a single measurement when using a scale measuring device (like a meter stick with smallest increment 1 mm) versus a digital measuring device (like a digital balance reading 5.7513 kg with smallest increment 0.0001 kg) (Module Pages 5–6).",
+        "om": "Meeshaa safaraa scale (akka ulee meetiraa kan smallest increment 1 mm qabuu) fi meeshaa digital (akka madaallii dijitaalaa 5.7513 kg agarsiisuu) gidduutti garaagarummaan uncertainty (σ_x) maali (Fuula 5–6)?",
+        "am": "በScale የመለኪያ መሣሪያ (እንደ ሜትር — ትንሹ ክፍፍሉ 1 mm የሆነ) እና በDigital መለኪያ መሣሪያ (እንደ ዲጂታል ሚዛን — ትንሹ ክፍፍሉ 0.0001 kg የሆነ) መካከል የUncertainty (σ_x) ልዩነት ምንድን ነው (ገጽ 5–6)?"
+      },
+      "options": [
+        "A) Both scale and digital devices have uncertainty equal to the smallest increment divided by 2.",
+        "B) Scale device uncertainty = (smallest increment) / 2 (so 0.5 mm = 0.05 cm); Digital device uncertainty = smallest increment (so 0.0001 kg).",
+        "C) Scale device uncertainty = smallest increment; Digital device uncertainty = 0.",
+        "D) Digital devices have no random or systematic errors."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! On Module Pages 5–6:\n• **Scale Measuring Device (e.g., Meter Stick):** **σ_x = (Smallest increment) / 2** = 1 mm / 2 = **0.5 mm = 0.05 cm**!\n• **Digital Measuring Device (e.g., Digital Balance):** **σ_x = Smallest increment** (the unit of the last decimal place, e.g., **0.0001 kg** for 5.7513 kg)!",
+        "om": "✅ Deebii Sirrii: B! Fuula 5–6 moojulii irratti:\n• **Scale Device (Ulee Meetiraa):** **σ_x = (Smallest increment) / 2** = 1 mm / 2 = **0.5 mm = 0.05 cm**!\n• **Digital Device (Madaallii Dijitaalaa):** **σ_x = Smallest increment** (fkn: 5.7513 kg keessatti **0.0001 kg**)!",
+        "am": "✅ ትክክለኛ መልስ፡ B! በሞጁሉ ገጽ 5–6 መሠረት፦\n• **ለScale መሣሪያ (ሜትር)፦** **σ_x = (ትንሹ ክፍፍል) / 2** = 1 mm / 2 = **0.5 mm = 0.05 cm**!\n• **ለDigital መሣሪያ (ዲጂታል ሚዛን)፦** **σ_x = ትንሹ ክፍፍል (Smallest increment)** (ለ5.7513 kg **0.0001 kg** ነው)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Physical Quantities, The 7 Basic SI Units, Derived Units & Conversions",
+          "om": "Barnoota 1: Qaamolee Fiizikaalaa, Yuunitii Bu'uuraa SI 7n, Dhalatoo fi Jijjiirraa",
+          "am": "ትምህርት 1፡ አካላዊ መጠኖች፣ 7ቱ መሠረታዊ የSI አሃዶች፣ Derived አሃዶች እና ቅየራ"
+        },
+        "real_life_hook": {
+          "en": "🌡️ Converting Cat Body Temperature & Ethiopian Speed Limits (Module Activities, Page 4):\n1. **Speed Limit:** Convert 30 km/hr to miles per hour (1 mile = 1,609.34 m = 1.60934 km): 30 / 1.60934 ≈ **18.64 mi/hr**!\n2. **Volume:** Convert 250,000 cm³ to m³ (since 1 m = 100 cm, 1 m³ = (100 cm)³ = **10⁶ cm³**!): 250,000 / 10⁶ = **0.25 m³**!\n3. **Temperature:** Convert 101.5°F to Celsius: T_C = (5/9)(101.5 - 32) = (5/9)(69.5) ≈ **38.6°C**!",
+          "om": "🌡️ Gilgaala Moojulii Fuula 4:\n1. **30 km/hr gara mile/hr**: 1 mile = 1.60934 km ⇒ 30 / 1.60934 ≈ **18.64 mi/hr**!\n2. **250,000 cm³ gara m³**: 1 m³ = (10² cm)³ = **10⁶ cm³** ⇒ 250,000 / 10⁶ = **0.25 m³**!\n3. **101.5°F gara Celsius**: T_C = (5/9)(101.5 - 32) = **38.6°C**!",
+          "am": "🌡️ የሞጁሉ ተግባራት (ገጽ 4)፦\n1. **30 km/hr ወደ mile/hr**፦ 1 mile = 1.60934 km ⇒ 30 / 1.60934 ≈ **18.64 mi/hr**!\n2. **250,000 cm³ ወደ m³**፦ 1 m³ = (100 cm)³ = **10⁶ cm³** ⇒ 250,000 / 10⁶ = **0.25 m³**!\n3. **101.5°F ወደ ሴልሺየስ**፦ T_C = (5/9)(101.5 - 32) = **38.6°C**!"
+        },
+        "key_points": [
+          {
+            "badge": "📏 1.1.1–1.1.2 Basic vs. Derived Quantities & The 7 SI Base Units (Table 1.1)",
+            "en": "• **Physical Quantity:** A quantifiable/assignable property ascribed to a phenomenon or body (specified either by how it is measured or how it is calculated).\n• **Measurement:** The act of comparing an unknown physical quantity with a known fixed standard (**unit**).\n• **1. Basic (Fundamental) Physical Quantities (7 Total — Agreed at the 11th International Conference of Weights & Measures, 1960):** Cannot be expressed in terms of any other physical quantities:\n  1. **Length (L):** meter (**m**) — Dimension: **L**\n  2. **Mass (m):** kilogram (**kg**) — Dimension: **M**\n  3. **Time (t):** second (**s**) — Dimension: **T**\n  4. **Temperature (T):** kelvin (**K**) — Dimension: **θ**\n  5. **Electric Current (I):** ampere (**A**) — Dimension: **I**\n  6. **Amount of Substance (N):** mole (**mol**) — Dimension: **N (or 1)**\n  7. **Luminous Intensity (F):** candela (**cd**) — Dimension: **J**\n• **2. Derived Physical Quantities & Their SI Base Dimensions (Table 1.2, Page 3):**\n  - **Speed (v):** m/s = **m · s⁻¹** (Dimension: **[L T⁻¹]**)\n  - **Acceleration (a):** m/s² = **m · s⁻²** (Dimension: **[L T⁻²]**)\n  - **Force (F = ma):** newton (**N**) = **kg · m · s⁻²** (Dimension: **[M L T⁻²]**)\n  - **Pressure / Stress (P = F/A):** pascal (**Pa**) = N/m² = **kg · m⁻¹ · s⁻²** (Dimension: **[M L⁻¹ T⁻²]**)\n  - **Energy / Work (E = F·d):** joule (**J**) = N·m = **kg · m² · s⁻²** (Dimension: **[M L² T⁻²]**)\n  - **Power (W = E/t):** watt (**W**) = J/s = **kg · m² · s⁻³** (Dimension: **[M L² T⁻³]**)",
+            "om": "• **Qaamolee Bu'uuraa (Basic Quantities) 7n fi Yuunitii SI Isaanii (Gabatee 1.1, Bara 1960)**:\n  1. **Length (Dheerina)**: meter (**m**) [L]\n  2. **Mass (Hanga)**: kilogram (**kg**) [M]\n  3. **Time (Yeroo)**: second (**s**) [T]\n  4. **Temperature (Ho'iyyaa)**: kelvin (**K**) [θ]\n  5. **Electric Current**: ampere (**A**) [I]\n  6. **Amount of Substance**: mole (**mol**)\n  7. **Luminous Intensity**: candela (**cd**) [J]\n• **Qaamolee Dhalatoo (Derived Quantities — Gabatee 1.2)**:\n  - **Force (N)**: **kg · m · s⁻²** | **Pressure (Pa)**: **kg · m⁻¹ · s⁻²** | **Energy (J)**: **kg · m² · s⁻²** | **Power (W)**: **kg · m² · s⁻³**!",
+            "am": "• **7ቱ መሠረታዊ አካላዊ መጠኖችና የSI አሃዶቻቸው (ሰንጠረዥ 1.1፣ 1960 እ.ኤ.አ.)**፦\n  1. **ርዝመት (Length)**፦ ሜትር (**m**) [L]\n  2. **መጠነ-ቁስ (Mass)**፦ ኪሎግራም (**kg**) [M]\n  3. **ጊዜ (Time)**፦ ሰከንድ (**s**) [T]\n  4. **ሙቀት መጠን (Temperature)**፦ ኬልቪን (**K**) [θ]\n  5. **የኤሌክትሪክ ጅረት (Current)**፦ አምፔር (**A**) [I]\n  6. **የቁስ መጠን (Amount of Substance)**፦ ሞል (**mol**)\n  7. **የብርሃን ጥንካሬ (Luminous Intensity)**፦ ካንዴላ (**cd**) [J]\n• **Derived መጠኖችና የSI መሠረታዊ አሃዶቻቸው (ሰንጠረዥ 1.2)**፦\n  - **Force (N)**፦ **kg · m · s⁻²** | **Pressure (Pa)**፦ **kg · m⁻¹ · s⁻²** | **Energy (J)**፦ **kg · m² · s⁻²** | **Power (W)**፦ **kg · m² · s⁻³**!"
+          },
+          {
+            "badge": "🔄 1.1.3 Key Unit Conversions (Table 1.3, Page 4)",
+            "en": "• **Length:** 1 inch (in) = **0.0254 m** (2.54 cm) | 1 foot (ft) = **0.3048 m** (30.48 cm) | 1 mile (mi) = **1,609.34 m**.\n• **Mass:** 1 pound (lb) = **0.4536 kg** | 1 metric ton (t) = **1,000 kg** | 1 ounce (oz) = **0.02835 kg**.\n• **Volume:** 1 liter (L) = **0.001 m³ (10⁻³ m³ = 1,000 cm³)** | 1 gallon (gal) = **0.00379 m³ (3.79 L)**.\n• **Temperature:** T_K = T_C + 273.15 | T_K = (5/9)(T_F - 32) + 273.15.",
+            "om": "• **Jijjiirraa Yuunitii Ijoo (Gabatee 1.3)**: 1 inch = **0.0254 m** | 1 ft = **0.3048 m** | 1 mile = **1,609.34 m** | 1 lb = **0.4536 kg** | 1 ton = **1,000 kg** | 1 liter = **0.001 m³ (10⁻³ m³)**.",
+            "am": "• **ዋና ዋና የአሃድ ቅየራዎች (ሰንጠረዥ 1.3)**፦ 1 ኢንች = **0.0254 m** | 1 ጫማ (ft) = **0.3048 m** | 1 ማይል = **1,609.34 m** | 1 ፓውንድ (lb) = **0.4536 kg** | 1 ቶን = **1,000 kg** | 1 ሊትር = **0.001 m³ (10⁻³ m³)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap: Students often think **Celsius (°C)** is the SI unit of temperature or **gram (g)** is the SI unit of mass—FALSE! The SI base unit of temperature is **kelvin (K)** and the SI base unit of mass is **kilogram (kg)**!",
+          "om": "🦅 Kiyyoo Qormaataa: Yuunitiin SI kan ho'iyyaa **kelvin (K)** dha (°C miti!); kan hangaa immoo **kilogram (kg)** dha (gram miti)!",
+          "am": "🦅 የፈተና ወጥመድ፦ የሙቀት መጠን የSI መሠረታዊ አሃድ **ኬልቪን (K)** እንጂ °C አይደለም! የመጠነ-ቁስ ደግሞ **ኪሎግራም (kg)** እንጂ ግራም (g) አይደለም!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch1_l2",
+        "title": {
+          "en": "Lesson 2: Uncertainty in Measurement & Significant Digits Rules",
+          "om": "Barnoota 2: Dogoggora Safaraa (Uncertainty) fi Seerota Significant Digits",
+          "am": "ትምህርት 2፡ የልኬት ስህተት (Uncertainty) እና የSignificant Digits ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "🔬 Why Does 9.65 cm + 8.4 cm - 2.89 cm Equal 15.2 cm, While (8.71 cm)(3.2 cm) Equals 28 cm²? (Module Page 7):\n• **Addition/Subtraction Rule:** Round to the **least number of DECIMAL PLACES**! Since 8.4 cm has only **1 decimal place** (tenths), 15.16 cm rounds to **15.2 cm** (which has 3 sig figs)!\n• **Multiplication/Division Rule:** Round to the **least number of SIGNIFICANT DIGITS**! Since 3.2 cm has only **2 sig figs**, 27.872 cm² rounds to **28 cm²**!",
+          "om": "🔬 Garaagarummaa Seera Ida'uu/Hir'isuu fi Baay'isuu/Hiruu (Fuula 7):\n• **Ida'uu fi Hir'isuu**: Lakkoofsa **tuqaa booda dijitii xiqqaa (least decimal places)** qabu hordofi! 9.65 + 8.4 - 2.89 = 15.16 ➔ 8.4 tuqaa booda dijitii 1 qofa waan qabuuf **15.2 cm** ta'a!\n• **Baay'isuu fi Hiruu**: Lakkoofsa **Significant Figures xiqqaa** qabu hordofi! 45 / (3.22 × 2.005) = 6.97015 ➔ 45 sig figs 2 qofa waan qabuuf **7.0 N/m²** ta'a!",
+          "am": "🔬 በመደመር/መቀነስ እና በማባዛት/ማካፈል መካከል ያለው የSignificant Figures ልዩነት (ገጽ 7)፦\n• **መደመርና መቀነስ**፦ ከነጥብ በኋላ **ትንሽ አሃዝ (least decimal places)** ያለውን ተከተል! 9.65 + 8.4 - 2.89 = 15.16 ➔ 8.4 ከነጥብ በኋላ 1 አሃዝ ብቻ ስላለው **15.2 cm** ይሆናል!\n• **ማባዛትና ማካፈል**፦ **ትንሽ Significant Figures** ያለውን ተከተል! 45 / (3.22 × 2.005) = 6.97015 ➔ 45 ሁለት sig figs ብቻ ስላለው **7.0 N/m²** ይሆናል!"
+        },
+        "key_points": [
+          {
+            "badge": "🎯 1.2 Systematic vs. Random Errors & Scale vs. Digital Uncertainty (Page 4–6)",
+            "en": "• **Preferred Form of Any Measurement:** **Measurement = x_best ± σ_x** (where x_best is the best estimate and σ_x is the uncertainty/error, reported with **only ONE uncertain digit**, e.g., 0.43 ± 0.02 m, NOT 0.428 ± 0.02 m!).\n• **Two Categories of Measurement Error (Page 5):**\n  1. **Systematic Error:** Results from measuring devices being **out of calibration**. Measurements are **consistently too small or consistently too large**. Eliminated by **pre-calibrating** against a trusted standard.\n  2. **Random Error:** Fluctuations of measurements about the average (equally probable of being too large or too small), resulting from the fineness of scale division.\n• **Rules of Thumb for Single-Measurement Uncertainty (σ_x):**\n  1. **Scale Measuring Device:** **σ_x = (Smallest increment) / 2** (e.g., Meter stick with 1 mm division has σ_x = 0.5 mm = **0.05 cm**; a stated reading of 5.7 cm implies 5.65 cm ≤ L ≤ 5.75 cm).\n  2. **Digital Measuring Device:** **σ_x = Smallest increment** (e.g., Digital balance reading 5.7513 kg has **σ_x = 0.0001 kg**).",
+            "om": "• **Unka Safaraa**: **Measurement = x_best ± σ_x** (fkn: 0.43 ± 0.02 m).\n• **Gosoota Dogoggoraa 2n (Fuula 5)**:\n  1. **Systematic Error**: Meeshaan safaraa sirrii ta'uu dhabuu (out of calibration) irraa dhufa; yeroo hunda garmalee xiqqaa ykn garmalee guddaa agarsiisa (*pre-calibration* dhaan sirreeffama).\n  2. **Random Error**: Jijjiirama tasaa giddu-galeessa (average) naanna'u.\n• **Foormulaa Uncertainty (σ_x)**:\n  - **Scale Device**: **σ_x = (Smallest increment) / 2**.\n  - **Digital Device**: **σ_x = Smallest increment**.",
+            "am": "• **የልኬት አጻጻፍ**፦ **Measurement = x_best ± σ_x** (ለምሳሌ፦ 0.43 ± 0.02 m)።\n• **2ቱ የስህተት ዓይነቶች (ገጽ 5)**፦\n  1. **Systematic Error**፦ የመለኪያ መሣሪያው ካሊብሬት ካለመደረጉ (out of calibration) የሚመጣ፤ ሁልጊዜ ከፍ ወይም ዝቅ ያለ ንባብ ያሳያል (በ*pre-calibration* ይስተካከላል)።\n  2. **Random Error**፦ በአማካይ ዋጋው ዙሪያ የሚፈጠር የዘፈቀደ ልዩነት።\n• **የUncertainty (σ_x) ቀመር**፦\n  - **ለScale መሣሪያ**፦ **σ_x = (Smallest increment) / 2**።\n  - **ለDigital መሣሪያ**፦ **σ_x = Smallest increment**።"
+          },
+          {
+            "badge": "🔢 1.2.1 The 5 Rules for Counting & Computing Significant Digits (Page 6–7)",
+            "en": "• **Master Zero Rule (Page 6):** *'If a zero has a non-zero digit anywhere to its LEFT, then the zero is significant; otherwise it is NOT!'*\n  1. **All non-zero digits** (1–9) are always significant.\n  2. **Zeros between non-zero digits (captive zeros)** are always significant (e.g., **1.0005** has **5** sig figs).\n  3. **Leading zeros** (to the left of the first non-zero digit, used only to locate the decimal point) are **NEVER significant** (e.g., **0.0005** has **1** sig fig; **0.0062** and **0.000098** have **2** sig figs).\n  4. **Trailing zeros after a decimal point** ARE significant (e.g., **5.00** and **4.00** have **3** sig figs; **4.0500** has **5** sig figs).\n  5. **Trailing zeros in a whole number without a decimal** (like 300) are ambiguous—write in scientific notation: **3 × 10²** (1 sig fig) or **3.00 × 10²** (3 sig figs)!\n• **2 Calculation Rules:**\n  - **Rule 1 (Multiplication & Division):** Final answer has the **same number of SIGNIFICANT DIGITS** as the factor with the **least sig figs**.\n  - **Rule 2 (Addition & Subtraction):** Final answer has the **same number of DECIMAL PLACES** as the term with the **smallest number of decimal places**.",
+            "om": "• **Seera Zeeroo (Significant Digits — Fuula 6–7)**:\n  - Zeeroon gara BITAATTI lakkoofsa zero hin taane yoo qabaate (gidduu ykn tuqaa booda dhuma irratti) **significant dha**; yoo hin qabaanne (leading zeros kan akka 0.0062) **significant MITI**!\n  - Fakkeenya: **0.0005** (1 sig fig), **0.0062** (2 sig figs), **5.00** (3 sig figs), **1.0005** (5 sig figs), **4.0500** (5 sig figs)!",
+            "am": "• **የዜሮ ሕግ (Significant Digits — ገጽ 6–7)**፦\n  - ከዜሮው **በስተ ግራ** ማንኛውም ዜሮ ያልሆነ ቁጥር ካለ (በመካከል ወይም ከነጥብ በኋላ በመጨረሻ) **Significant ነው**፤ ከሌለ ግን (የመጀመሪያ ዜሮዎች/leading zeros እንደ 0.0062) **Significant አይደለም**!\n  - ምሳሌ፦ **0.0005** (1 sig fig)፣ **0.0062** (2 sig figs)፣ **5.00** (3 sig figs)፣ **1.0005** (5 sig figs)፣ **4.0500** (5 sig figs)!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Does changing units from **0.428 m** to **42.8 cm** change the number of significant figures? **NO!** Both have **3 significant figures** (significant figures do NOT depend on the number of decimal places)!",
+          "om": "🦅 Furtuu Qormaataa: **0.428 m** gara **42.8 cm**tti jijjiiruun baay'ina significant figures HIN jijjiiru (lamaanuu **3 sig figs** qabu)!",
+          "am": "🦅 የፈተና ቁልፍ፦ **0.428 m**ን ወደ **42.8 cm** መቀየር የSignificant figures ብዛትን አይቀይርም (ሁለቱም **3 sig figs** አላቸው)!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch1_l3",
+        "title": {
+          "en": "Lesson 3: Vectors (Composition, Resolution, Direction Cosines & Unit Vectors)",
+          "om": "Barnoota 3: Veektaroota (Ida'uu, Qoqqooduu, Direction Cosines fi Unit Vectors)",
+          "am": "ትምህርት 3፡ ቬክተሮች (መደመር፣ መበተን፣ Direction Cosines እና Unit Vectors)"
+        },
+        "real_life_hook": {
+          "en": "🧭 Solving All 4 Chapter 1 Review Problems in Seconds (Module Page 14):\n1. **Problem 2:** Given **A⃗ = 3î - 4ĵ + 4k̂** and **B⃗ = 2î + 3ĵ - 7k̂**:\n   • **A⃗ + B⃗ = 5î - ĵ - 3k̂** ⇒ **|A⃗ + B⃗| = √(5² + (-1)² + (-3)²) = √(25 + 1 + 9) = √35 ≈ 5.92**!\n   • **2A⃗ - B⃗ = (6 - 2)î + (-8 - 3)ĵ + (8 - (-7))k̂ = 4î - 11ĵ + 15k̂** ⇒ **|2A⃗ - B⃗| = √(16 + 121 + 225) = √362 ≈ 19.03**!\n2. **Problem 3:** Given **A⃗ = 6î - 8ĵ**, **B⃗ = -8î + 3ĵ**, and **C⃗ = 26î + 19ĵ**, find **a** and **b** such that **aA⃗ + bB⃗ + C⃗ = 0**:\n   • x-components: **6a - 8b = -26**\n   • y-components: **-8a + 3b = -19**\n   • Solving simultaneously gives **a = 5** and **b = 7**!\n3. **Problem 4:** Find the unit vector in the direction of **R⃗ = A⃗ + B⃗ + C⃗** where A⃗ = 2î - 3ĵ + k̂, B⃗ = î + ĵ + 2k̂, C⃗ = 3î - 2ĵ + 4k̂:\n   • **R⃗ = (2+1+3)î + (-3+1-2)ĵ + (1+2+4)k̂ = 6î - 4ĵ + 7k̂**\n   • **|R⃗| = √(6² + (-4)² + 7²) = √(36 + 16 + 49) = √101**\n   • **û = R⃗ / |R⃗| = (6/√101)î - (4/√101)ĵ + (7/√101)k̂**!",
+          "om": "🧭 Furmaata Gaaffilee Gilgaala Boqonnaa 1 Hundaa (Fuula 14):\n1. **Gaaffii 2**: A⃗ = 3î - 4ĵ + 4k̂ fi B⃗ = 2î + 3ĵ - 7k̂ ➔ **A⃗ + B⃗ = 5î - ĵ - 3k̂** (**|A⃗ + B⃗| = √35 ≈ 5.92**); **2A⃗ - B⃗ = 4î - 11ĵ + 15k̂** (**|2A⃗ - B⃗| = √362 ≈ 19.03**)!\n2. **Gaaffii 3**: 6a - 8b = -26 fi -8a + 3b = -19 ➔ **a = 5** fi **b = 7**!\n3. **Gaaffii 4**: R⃗ = A⃗ + B⃗ + C⃗ = **6î - 4ĵ + 7k̂**, |R⃗| = **√101** ⇒ **û = (6/√101)î - (4/√101)ĵ + (7/√101)k̂**!",
+          "am": "🧭 የምዕራፍ 1 የክለሳ ጥያቄዎች ሙሉ መፍትሔ (ገጽ 14)፦\n1. **ጥያቄ 2**፦ ለA⃗ = 3î - 4ĵ + 4k̂ እና B⃗ = 2î + 3ĵ - 7k̂ ➔ **A⃗ + B⃗ = 5î - ĵ - 3k̂** (**|A⃗ + B⃗| = √35 ≈ 5.92**)፤ **2A⃗ - B⃗ = 4î - 11ĵ + 15k̂** (**|2A⃗ - B⃗| = √362 ≈ 19.03**)!\n2. **ጥያቄ 3**፦ 6a - 8b = -26 እና -8a + 3b = -19 ➔ **a = 5** እና **b = 7**!\n3. **ጥያቄ 4**፦ R⃗ = A⃗ + B⃗ + C⃗ = **6î - 4ĵ + 7k̂**፣ |R⃗| = **√101** ⇒ **û = (6/√101)î - (4/√101)ĵ + (7/√101)k̂**!"
+        },
+
+        "key_points": [
+          {
+            "badge": "🧭 1.3–1.4 Scalars vs. Vectors, 2D/3D Components, Direction Cosines & Unit Vectors",
+            "en": "• **Scalar vs. Vector (Page 8):**\n  - **Scalar:** Magnitude + unit ONLY (no direction; obeys ordinary algebra). Examples: **mass, time, volume, speed, distance, work, energy, power, temperature, pressure, electric potential**.\n  - **Vector:** Both **magnitude AND direction** (obeys vector algebra). Examples: **displacement, velocity, acceleration, force, linear momentum, impulse, electric field, magnetic field**.\n  - Multiplying a vector by a **negative number** reverses its direction; multiplying by a dimensional scalar (like velocity × time) produces a **new physical quantity** (displacement)!\n• **2D & 3D Vector Components & Direction Cosines (Page 9–11):**\n  - In 2D: **A_x = A cos θ** and **A_y = A sin θ**, with magnitude **A = √(A_x² + A_y²)**.\n  - In 3D: **A⃗ = A_x î + A_y ĵ + A_z k̂**, with magnitude **A = √(A_x² + A_y² + A_z²)**.\n  - **Direction Cosines (Angles θ_x, θ_y, θ_z with the x, y, z axes — Page 11):**\n    **cos θ_x = A_x / A,   cos θ_y = A_y / A,   cos θ_z = A_z / A**\n    *(Note the identity: **cos²θ_x + cos²θ_y + cos²θ_z = (A_x² + A_y² + A_z²) / A² = 1**!).*\n• **1.4 Unit Vector (r̂ or û — Page 11–12):**\n  - A vector with **magnitude equal to 1** that is **dimensionless (unitless)**; its sole purpose is to specify **direction**!\n  - Cartesian unit vectors: **î** (+x axis), **ĵ** (+y axis), **k̂** (+z axis), where |î| = |ĵ| = |k̂| = 1.\n  - **Formula for Unit Vector in the Direction of r⃗ = xî + yĵ + zk̂:**\n    **r̂ = r⃗ / |r⃗| = (x / r)î + (y / r)ĵ + (z / r)k̂**, where **r = √(x² + y² + z²)**!",
+            "om": "• **Scalar** (Magnitude qofa: mass, time, speed, work, energy, power, pressure) vs. **Vector** (Magnitude + Direction: displacement, velocity, acceleration, force, momentum).\n• **3D Vector & Direction Cosines (Fuula 10–11)**:\n  - **A⃗ = A_x î + A_y ĵ + A_z k̂** ➔ **A = √(A_x² + A_y² + A_z²)**.\n  - **cos θ_x = A_x / A,  cos θ_y = A_y / A,  cos θ_z = A_z / A** (yeroo hunda **cos²θ_x + cos²θ_y + cos²θ_z = 1**!).\n• **Unit Vector (r̂ — Fuula 11–12)**:\n  - Magnitude = **1**, **dimensionless (yuunitii hin qabu)**, kallattii qofa agarsiisa!\n  - Foormulaa: **r̂ = r⃗ / |r⃗| = (xî + yĵ + zk̂) / √(x² + y² + z²)**!",
+            "am": "• **Scalar** (መጠን ብቻ፦ mass, time, speed, work, energy, power, pressure) እና **Vector** (መጠንና አቅጣጫ፦ displacement, velocity, acceleration, force, momentum)።\n• **3D ቬክተር እና Direction Cosines (ገጽ 10–11)**፦\n  - **A⃗ = A_x î + A_y ĵ + A_z k̂** ➔ **A = √(A_x² + A_y² + A_z²)**።\n  - **cos θ_x = A_x / A,  cos θ_y = A_y / A,  cos θ_z = A_z / A** (ምንጊዜም **cos²θ_x + cos²θ_y + cos²θ_z = 1**!)።\n• **ዩኒት ቬክተር (Unit Vector r̂ — ገጽ 11–12)**፦\n  - መጠኑ (magnitude) **1** የሆነና **ምንም አሃድ የሌለው (dimensionless)** አቅጣጫ ጠቋሚ ቬክተር ነው!\n  - ቀመር፦ **r̂ = r⃗ / |r⃗| = (xî + yĵ + zk̂) / √(x² + y² + z²)**!"
+          }
+        ],
+        
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Chapter 1 Review Problem 1, Page 14): Vector A⃗ has magnitude 8 units at 45° with the +x-axis, and B⃗ has magnitude 8 units along the -x-axis (180°):\n• A_x = 8 cos 45° = 5.66, A_y = 8 sin 45° = 5.66; B_x = -8, B_y = 0.\n• **A⃗ + B⃗** = (5.66 - 8)î + 5.66ĵ = **-2.34î + 5.66ĵ** ⇒ **|A⃗ + B⃗| = √((-2.34)² + 5.66²) = 6.12 units**!\n• **A⃗ - B⃗** = (5.66 - (-8))î + 5.66ĵ = **13.66î + 5.66ĵ** ⇒ **|A⃗ - B⃗| = √(13.66² + 5.66²) = 14.79 units**!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 1 Q1 (Fuula 14): A⃗ = 5.66î + 5.66ĵ fi B⃗ = -8î ➔ **|A⃗ + B⃗| = 6.12 units** fi **|A⃗ - B⃗| = 14.79 units**!",
+          "am": "🦅 የምዕራፍ 1 ክለሳ ጥያቄ 1 ቁልፍ (ገጽ 14)፦ A⃗ = 5.66î + 5.66ĵ እና B⃗ = -8î ➔ **|A⃗ + B⃗| = 6.12 units** እና **|A⃗ - B⃗| = 14.79 units**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch1_m1",
+        "claim": {
+          "en": "Myth #1: 'A unit vector has the same physical units (like meters or m/s) as the original vector it is derived from.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Unit vector yuunitii fiizikaalaa (akka m ykn m/s) kan veektara jalqabaa irraa dhufe sanaa qaba.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ዩኒት ቬክተር (Unit vector) ከተገኘበት ዋና ቬክተር ጋር ተመሳሳይ አሃድ (እንደ m ወይም m/s) አለው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Because **r̂ = r⃗ / |r⃗|** divides a vector (in meters) by its magnitude (also in meters), the units cancel out completely! Page 11 explicitly states: *'A unit vector is a vector that has magnitude of one and it is **dimensionless** and its sole purpose is to point a given vector in a specified direction!'*",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Foormulaa **r̂ = r⃗ / |r⃗|** keessatti yuunitiin irraa fi jalaa waan wal-balleessuuf, Fuulli 11 ifatti: *'Unit vector magnitude 1 qaba, akkasumas **dimensionless (yuunitii hin qabu)**!'* jedha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በ**r̂ = r⃗ / |r⃗|** ቀመር ውስጥ የላዩና የታቹ አሃድ ስለሚጣፋ ገጽ 11 በግልጽ እንደሚያስቀምጠው ዩኒት ቬክተር መጠኑ 1 የሆነና **ምንም አሃድ የሌለው (dimensionless)** ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Dimensions, Sig Figs & Unit Vector",
+        "prompt": {
+          "en": "(1) State the SI base dimensions of Force (N), Pressure (Pa), Energy (J), and Power (W). (2) How many significant figures are in 0.00620 cm? (3) Find the unit vector in the direction of r⃗ = 3î - 4ĵ.",
+          "om": "(1) Yuunitii bu'uuraa SI Force (N), Pressure (Pa), Energy (J) fi Power (W) himi. (2) 0.00620 cm keessa sig figs meeqatu jira? (3) Unit vector kallattii r⃗ = 3î - 4ĵ barbaadi.",
+          "am": "(1) የForce (N), Pressure (Pa), Energy (J) እና Power (W) መሠረታዊ የSI አሃዶችን ጥቀስ። (2) በ0.00620 cm ውስጥ ስንት sig figs አሉ? (3) በr⃗ = 3î - 4ĵ አቅጣጫ ያለውን ዩኒት ቬክተር ፈልግ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Force = kg·m·s⁻²**, **Pressure = kg·m⁻¹·s⁻²**, **Energy = kg·m²·s⁻²**, **Power = kg·m²·s⁻³**.\n(2) **3 significant figures** (`6`, `2`, and the trailing `0`).\n(3) |r⃗| = √(3² + (-4)²) = 5 ⇒ **r̂ = (3/5)î - (4/5)ĵ = 0.6î - 0.8ĵ**.",
+          "om": "✅ (1) **Force = kg·m·s⁻²**, **Pressure = kg·m⁻¹·s⁻²**, **Energy = kg·m²·s⁻²**, **Power = kg·m²·s⁻³**.\n(2) **3 significant figures** (`6, 2, 0`).\n(3) **r̂ = (3/5)î - (4/5)ĵ = 0.6î - 0.8ĵ**.",
+          "am": "✅ (1) **Force = kg·m·s⁻²**፣ **Pressure = kg·m⁻¹·s⁻²**፣ **Energy = kg·m²·s⁻²**፣ **Power = kg·m²·s⁻³**።\n(2) **3 significant figures** (`6, 2, 0`)።\n(3) **r̂ = (3/5)î - (4/5)ĵ = 0.6î - 0.8ĵ**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

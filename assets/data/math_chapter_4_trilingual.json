@@ -1,0 +1,222 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "MATH 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Analytic Geometry (Lines, Circles, Parabolas, Ellipses & Hyperbolas)",
+      "om": "Boqonnaa 4: Ji'oomeetirii Xiinxalaa (Sararoota, Geengoo, Parabola, Ellipse fi Hyperbola)",
+      "am": "ምዕራፍ 4፡ አናሊቲክ ጂኦሜትሪ (ቀጥታ መስመሮች፣ ክብ፣ ፓራቦላ፣ ኤሊፕስ እና ሃይፐርቦላ)"
+    },
+    "mission": {
+      "en": "Master the Distance Formula, Section/Division Formula in Ratio r₁ : r₂ & Midpoint, Equations of Straight Lines (Slope m = tan θ, Parallel m₁ = m₂, Perpendicular m₁m₂ = -1, Distance from Point to Line d(P,L)), Circles ((x - h)² + (y - k)² = r², D² + E² - 4F, Tangent Lines), Parabolas (Focus, Directrix, Focal Width 4p), Ellipses (b² = a² - c², e = c/a < 1), and Hyperbolas (c² = a² + b², e = c/a > 1, Asymptotes).",
+      "om": "Foormulaa Fageenyaa (Distance), Qoodama Sararaa (Ratio r₁ : r₂) fi Midpoint, Himoota Sarara Qajeelaa (Slope m = tan θ, Parallel m₁ = m₂, Perpendicular m₁m₂ = -1, Fageenya Tuqaa fi Sararaa d(P,L)), Geengoo (Circle: (x - h)² + (y - k)² = r², Tangent Line), Parabola (Focus, Directrix, Latus Rectum 4p), Ellipse (b² = a² - c², e < 1), fi Hyperbola (c² = a² + b², e > 1, Asymptotes) sirriitti hubadhu.",
+      "am": "የርቀት ቀመርን፣ የመስመር ክፍፍል ቀመርን (በንጽጽር r₁ : r₂) እና አጋማሽ ነጥብን፣ የቀጥታ መስመር እኩልታዎችን (Slope m = tan θ፣ ትይዩ m₁ = m₂፣ ቀጥተኛ m₁m₂ = -1፣ ከነጥብ ወደ መስመር ያለ ርቀት d(P,L))፣ ክብን (Circle)፣ ፓራቦላን (Focus, Directrix, Latus Rectum 4p)፣ ኤሊፕስን (b² = a² - c², e < 1) እና ሃይፐርቦላን (c² = a² + b², e > 1, Asymptotes) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 accounts for the second 50% of the Haramaya University Math 1011 Final Exam! Every Final Exam tests dividing a line segment in ratio r₁ : r₂, finding the perpendicular distance from a point to a line, finding the equation of a circle tangent to a line, completing the square to find the vertex/focus/directrix of a parabola, and finding the center, vertices, foci, eccentricity, and asymptotes of shifted ellipses and hyperbolas!",
+      "om": "Boqonnaan 4 qormaata Final Math 1011 Yuunivarsiitii Haramaayaa keessaa %50 isa lammaffaa qabata! Qormaanni Final hundi qoodama sararaa (r₁ : r₂), fageenya tuqaa fi sararaa d(P,L), sarara tangent geengoo, completing the square fayyadamuun Vertex/Focus/Directrix Parabola, fi Center/Vertices/Foci/Eccentricity/Asymptotes Ellipse fi Hyperbola irratti xiyyeeffata!",
+      "am": "ምዕራፍ 4 በሐረማያ ዩኒቨርሲቲ የMath 1011 ፋይናል ፈተና ሁለተኛውን 50% ድርሻ ይይዛል! ሁሉም የፋይናል ፈተናዎች የመስመር ክፍፍልን (r₁ : r₂)፣ ከነጥብ ወደ መስመር ያለ ርቀትን d(P,L)፣ የክብ ታንጀንት መስመርን፣ እንዲሁም completing the square በመጠቀም የፓራቦላ፣ የኤሊፕስና የሃይፐርቦላ ማዕከል፣ ፎካይ (foci)፣ ቨርቴክስና አሲምፕቶት መፈለግን በስፋት ይጠይቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📏",
+        "title_en": "1. Distance Formula, Division Point (Ratio r₁ : r₂), Lines (m = tan θ) & Point-to-Line Distance d(P,L)",
+        "title_om": "1. Fageenya, Qoodama Sararaa (r₁ : r₂), Sarara Qajeelaa (m = tan θ) fi d(P,L)",
+        "title_am": "1. ርቀት፣ የመስመር ክፍፍል (r₁ : r₂)፣ የቀጥታ መስመር እኩልታ (m = tan θ) እና d(P,L)"
+      },
+      {
+        "icon": "⭕",
+        "title_en": "2. Circles: Standard & General Form (D² + E² - 4F) + Tangent Lines (d(C, l) = r)",
+        "title_om": "2. Geengoo (Circles): Standard & General Form (D² + E² - 4F) fi Tangent Lines (d(C, l) = r)",
+        "title_am": "2. ክብ (Circles)፦ መደበኛና አጠቃላይ እኩልታ (D² + E² - 4F) እና ታንጀንት መስመሮች"
+      },
+      {
+        "icon": "📡",
+        "title_en": "3. Parabolas: Vertex, Focus, Directrix, Latus Rectum (Focal Width = 4p) & 4 Orientations",
+        "title_om": "3. Parabolas: Vertex, Focus, Directrix, Latus Rectum (4p) fi Kallattiiwwan 4n",
+        "title_am": "3. ፓራቦላ (Parabolas)፦ Vertex, Focus, Directrix, Latus Rectum (4p) እና 4ቱ አቅጣጫዎች"
+      },
+      {
+        "icon": "🪐",
+        "title_en": "4. Ellipses (b² = a² - c², 0 < e < 1) vs. Hyperbolas (c² = a² + b², e > 1, Asymptotes)",
+        "title_om": "4. Ellipses (b² = a² - c², 0 < e < 1) vs. Hyperbolas (c² = a² + b², e > 1, Asymptotes)",
+        "title_am": "4. ኤሊፕስ (b² = a² - c², 0 < e < 1) እና ሃይፐርቦላ (c² = a² + b², e > 1, Asymptotes)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final Exam Classic — Example 4.19, Page 126!)",
+      "question": {
+        "en": "The endpoints of the major axis (vertices) of an ellipse are at V'(-3, 4) and V(7, 4), and its eccentricity is e = 0.6. What is the standard equation of this ellipse?",
+        "om": "Fiixeewwan major axis (vertices) ellipse tokkoo V'(-3, 4) fi V(7, 4) irratti argamu; eccentricity'n isaa immoo e = 0.6 dha. Hima standard ellipse kanaa barbaadi.",
+        "am": "የአንድ ኤሊፕስ ዋና ዛቢያ ጫፎች (vertices) በV'(-3, 4) እና V(7, 4) ላይ ይገኛሉ፤ እንዲሁም eccentricity e = 0.6 ነው። የዚህ ኤሊፕስ መደበኛ እኩልታ ማን ነው?"
+      },
+      "options": [
+        "A) (x - 2)² / 25 + (y - 4)² / 9 = 1",
+        "B) (x - 2)² / 25 + (y - 4)² / 16 = 1",
+        "C) (x - 2)² / 16 + (y - 4)² / 25 = 1",
+        "D) (x + 2)² / 25 - (y + 4)² / 16 = 1"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Here is the 15-second Eagle breakdown (Module Example 4.19, Page 126):\n1. **Center C(h, k)** = midpoint of V'(-3, 4) and V(7, 4) = **((-3 + 7)/2, (4 + 4)/2) = (2, 4)**.\n2. **Length of Major Axis (2a):** Since y = 4 is constant, the major axis is **horizontal**, and 2a = 7 - (-3) = 10 ⇒ **a = 5 ⇒ a² = 25**.\n3. **Find c and b²:** Eccentricity e = c/a = 0.6 ⇒ c = 5 × 0.6 = **3**. For an ellipse, **b² = a² - c² = 25 - 9 = 16**!\n4. **Equation:** **(x - 2)² / 25 + (y - 4)² / 16 = 1**!",
+        "om": "✅ Deebii Sirrii: B! Adeemsa salphaa (Fakkeenya Moojulii 4.19, Fuula 126):\n1. **Center C(h, k)** = walakkaa V'(-3, 4) fi V(7, 4) = **((-3+7)/2, 4) = (2, 4)**.\n2. **Major Axis (Horizontal)**: 2a = 7 - (-3) = 10 ⇒ **a = 5 ⇒ a² = 25**.\n3. **Eccentricity e = c/a = 0.6** ⇒ c = 5 × 0.6 = **3**. Ellipse keessatti **b² = a² - c² = 25 - 9 = 16**!\n4. **Hima Isaa**: **(x - 2)² / 25 + (y - 4)² / 16 = 1**!",
+        "am": "✅ ትክክለኛ መልስ፡ B! ቀላል ስሌት (የሞጁሉ ምሳሌ 4.19፣ ገጽ 126)፦\n1. **ማዕከል C(h, k)** = የV'(-3, 4) እና V(7, 4) አጋማሽ = **((-3+7)/2, 4) = (2, 4)**።\n2. **ዋና ዛቢያ (Horizontal)**፦ 2a = 7 - (-3) = 10 ⇒ **a = 5 ⇒ a² = 25**።\n3. **Eccentricity e = c/a = 0.6** ⇒ c = 5 × 0.6 = **3**። ለኤሊፕስ **b² = a² - c² = 25 - 9 = 16**!\n4. **እኩልታው**፦ **(x - 2)² / 25 + (y - 4)² / 16 = 1**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "math_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Distance, Section Formula (Ratio r₁ : r₂), Lines & Point-to-Line Distance",
+          "om": "Barnoota 1: Fageenya, Qoodama Sararaa (r₁ : r₂), Sarara Qajeelaa fi Fageenya d(P,L)",
+          "am": "ትምህርት 1፡ ርቀት፣ የመስመር ክፍፍል (r₁ : r₂)፣ ቀጥታ መስመሮች እና ከነጥብ ወደ መስመር ርቀት"
+        },
+        "real_life_hook": {
+          "en": "📐 Dividing a Line Segment in Ratio 2 : 3 (Module Example 4.2, Page 110): Given P(-3, 3) and Q(7, 8), how do you find the point R(x₀, y₀) on PQ that divides it in the ratio **|PR| : |RQ| = 2 : 3**?\nCross-multiply the ratios with the opposite endpoints: **x₀ = [r₂x₁ + r₁x₂] / (r₁ + r₂) = [3(-3) + 2(7)] / (2 + 3) = 5 / 5 = 1**, and **y₀ = [3(3) + 2(8)] / (2 + 3) = 25 / 5 = 5** ⇒ **R(1, 5)**!",
+          "om": "📐 Sarara PQ Ratio 2 : 3'n Qooduu (Fakkeenya Moojulii 4.2, Fuula 110): P(-3, 3) fi Q(7, 8) gidduutti tuqaa R(x₀, y₀) kan **|PR| : |RQ| = 2 : 3** taasisu barbaadi:\nFoormulaa: **x₀ = (r₂x₁ + r₁x₂) / (r₁ + r₂) = [3(-3) + 2(7)] / 5 = 5/5 = 1**, fi **y₀ = [3(3) + 2(8)] / 5 = 25/5 = 5** ⇒ **R(1, 5)**!",
+          "am": "📐 መስመር PQን በ2 : 3 ንጽጽር መክፈል (ምሳሌ 4.2፣ ገጽ 110)፦ በP(-3, 3) እና Q(7, 8) መካከል **|PR| : |RQ| = 2 : 3** የሚያደርገውን ነጥብ R(x₀, y₀) ፈልግ፦\nቀመር፦ **x₀ = (r₂x₁ + r₁x₂) / (r₁ + r₂) = [3(-3) + 2(7)] / 5 = 5/5 = 1** እና **y₀ = [3(3) + 2(8)] / 5 = 25/5 = 5** ⇒ **R(1, 5)**!"
+        },
+        "key_points": [
+          {
+            "badge": "📏 4.1.1 Distance Formula, Division Point (Ratio r₁ : r₂) & Midpoint Formula",
+            "en": "• **1. Distance Between P(x₁, y₁) and Q(x₂, y₂) (Page 109):**\n  **|PQ| = √[(x₂ - x₁)² + (y₂ - y₁)²]** (From the origin O(0, 0) to P(x, y): **|OP| = √(x² + y²)**).\n• **2. Division Point R(x₀, y₀) Dividing Segment PQ in Ratio |PR| : |RQ| = r₁ : r₂ (Theorem 4.1, Page 110):**\n  **(x₀, y₀) = ( (x₁r₂ + x₂r₁) / (r₁ + r₂),  (y₁r₂ + y₂r₁) / (r₁ + r₂) )**\n  *(Notice the cross-pairing: r₂ multiplies the 1st point P(x₁, y₁), and r₁ multiplies the 2nd point Q(x₂, y₂)!)*\n• **3. Midpoint Formula (when r₁ = r₂ = 1):**\n  **M = ( (x₁ + x₂) / 2,  (y₁ + y₂) / 2 )**.",
+            "om": "• **1. Foormulaa Fageenyaa**: **|PQ| = √[(x₂ - x₁)² + (y₂ - y₁)²]**.\n• **2. Tuqaa Qoodamaa R(x₀, y₀) Ratio |PR| : |RQ| = r₁ : r₂ (Theorem 4.1, Fuula 110)**:\n  **x₀ = (x₁r₂ + x₂r₁) / (r₁ + r₂)** fi **y₀ = (y₁r₂ + y₂r₁) / (r₁ + r₂)**.\n• **3. Midpoint (Walakkaa)**: **M = ( (x₁ + x₂)/2, (y₁ + y₂)/2 )**.",
+            "am": "• **1. የርቀት ቀመር**፦ **|PQ| = √[(x₂ - x₁)² + (y₂ - y₁)²]**።\n• **2. የመስመር መክፈያ ነጥብ R(x₀, y₀) በንጽጽር |PR| : |RQ| = r₁ : r₂ (ገጽ 110)**፦\n  **x₀ = (x₁r₂ + x₂r₁) / (r₁ + r₂)** እና **y₀ = (y₁r₂ + y₂r₁) / (r₁ + r₂)**።\n• **3. አጋማሽ ነጥብ (Midpoint)**፦ **M = ( (x₁ + x₂)/2, (y₁ + y₂)/2 )**።"
+          },
+          {
+            "badge": "📐 4.1.2 Equations of Straight Lines & 4.1.3 Distance From a Point to a Line",
+            "en": "• **Slope & Angle of Inclination θ (Page 111):**\n  **m = Δy / Δx = (y₂ - y₁) / (x₂ - x₁) = tan θ**\n  - Horizontal line (y = b): **m = 0** | Vertical line (x = a): **m is undefined**.\n  - *Example 4.3(i):* Line through (3, -2) with inclination θ = 135° has slope **m = tan(135°) = -1**, so y - (-2) = -1(x - 3) ⇒ **y = -x + 1**!\n• **5 Forms of the Equation of a Line (Page 112):**\n  1. **Slope-Intercept Form:** **y = mx + b** (slope m, y-intercept (0, b)).\n  2. **Point-Slope Form:** **y - y₁ = m(x - x₁)**.\n  3. **Two-Point Form:** **y - y₁ = [(y₂ - y₁)/(x₂ - x₁)](x - x₁)**.\n  4. **Double-Intercept Form** (x-intercept (a, 0) & y-intercept (0, b)): **x/a + y/b = 1**.\n  5. **General Form:** **ax + by + c = 0** (where slope **m = -a/b** and y-intercept = **-c/b**).\n• **Parallel vs. Perpendicular Lines:**\n  - **Parallel (l₁ ∥ l₂):** **m₁ = m₂**.\n  - **Perpendicular (l₁ ⊥ l₂):** **m₁ · m₂ = -1** (or m₂ = -1 / m₁).\n• **4.1.3 Distance Between a Point P(x₀, y₀) and a Line L : ax + by + c = 0 (Theorem 4.2, Page 113–114):**\n  **d(P, L) = |ax₀ + by₀ + c| / √(a² + b²)**\n  (And distance from the origin O(0, 0) to L is **d(O, L) = |c| / √(a² + b²)**!).",
+            "om": "• **Slope & Angle of Inclination θ**: **m = (y₂ - y₁)/(x₂ - x₁) = tan θ** (θ = 135° ⇒ m = tan 135° = -1).\n• **Unkaalee Hima Sararaa**:\n  - Slope-Intercept: **y = mx + b** | Point-Slope: **y - y₁ = m(x - x₁)** | Intercept Form: **x/a + y/b = 1** | General Form: **ax + by + c = 0** (m = -a/b).\n• **Parallel vs. Perpendicular**: **l₁ ∥ l₂ ⇔ m₁ = m₂** | **l₁ ⊥ l₂ ⇔ m₁ · m₂ = -1**.\n• **Fageenya Tuqaa P(x₀, y₀) fi Sarara L : ax + by + c = 0 (Theorem 4.2, Fuula 113)**:\n  **d(P, L) = |ax₀ + by₀ + c| / √(a² + b²)**!",
+            "am": "• **ስሎፕ (Slope) እና የመጋደል አንግል θ**፦ **m = (y₂ - y₁)/(x₂ - x₁) = tan θ** (θ = 135° ⇒ m = tan 135° = -1)።\n• **የመስመር እኩልታ ቅርጾች**፦\n  - Slope-Intercept፦ **y = mx + b** | Point-Slope፦ **y - y₁ = m(x - x₁)** | Intercept Form፦ **x/a + y/b = 1** | General Form፦ **ax + by + c = 0** (m = -a/b)።\n• **ትይዩ እና ቀጥተኛ መስመሮች**፦ **l₁ ∥ l₂ ⇔ m₁ = m₂** | **l₁ ⊥ l₂ ⇔ m₁ · m₂ = -1**።\n• **ከነጥብ P(x₀, y₀) ወደ መስመር L : ax + by + c = 0 ያለ ርቀት (ገጽ 113)**፦\n  **d(P, L) = |ax₀ + by₀ + c| / √(a² + b²)**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Example 4.6, Page 114): Before plugging into **d(P, L) = |ax₀ + by₀ + c| / √(a² + b²)**, ALWAYS rearrange the line into general form **ax + by + c = 0** first! For y = -(3/2)x + 13/2, multiply by 2 to get **3x + 2y - 13 = 0** (a = 3, b = 2, c = -13), so for P(6, 4), d(P, L) = |3(6) + 2(4) - 13| / √(3² + 2²) = **13 / √13 = √13**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 114): Foormulaa d(P, L) fayyadamuun dura hima sararichaa gara **ax + by + c = 0** tti jijjiiri!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 114)፦ የd(P, L) ቀመርን ከመጠቀምህ በፊት የመስመሩን እኩልታ ወደ **ax + by + c = 0** ቀይር!"
+        }
+      },
+      {
+        "lesson_id": "math_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Circles (Standard & General Forms, D² + E² - 4F & Tangent Lines)",
+          "om": "Barnoota 2: Geengoo (Circles: Standard & General Forms, D² + E² - 4F fi Tangent Lines)",
+          "am": "ትምህርት 2፡ ክብ (Circles፦ መደበኛና አጠቃላይ እኩልታዎች፣ D² + E² - 4F እና ታንጀንት መስመሮች)"
+        },
+        "real_life_hook": {
+          "en": "⭕ Two Classic Circle Problems From Pages 118 of the Haramaya Module:\n1. **Example 4.12:** Find the equation of the circle **tangent to the x-axis at P(6, 0)** whose center C(h, k) lies on the line **x - 2y = 0**:\n   • Since it is tangent to the x-axis at (6, 0), CP is vertical, so **h = 6**!\n   • Since C(6, k) lies on x - 2y = 0, 6 - 2k = 0 ⇒ **k = 3**!\n   • Radius r = |CP| = k - 0 = **3**. Equation: **(x - 6)² + (y - 3)² = 9**!\n2. **Example 4.13:** The line **y = x** is tangent to a circle at **P(2, 2)**, and its center C(h, 0) lies on the x-axis:\n   • Slope of tangent line y = x is m₁ = 1, so slope of radius CP is **m₂ = -1**!\n   • Slope of CP = (2 - 0) / (2 - h) = -1 ⇒ 2 = h - 2 ⇒ **h = 4**, so Center = **C(4, 0)** and r² = (2 - 4)² + (2 - 0)² = **8** ⇒ **(x - 4)² + y² = 8**!",
+          "om": "⭕ Fakkeenya Geengoo (Circle) Ciccimoo 2 (Fuula 118):\n1. **Fakkeenya 4.12**: Geengoo x-axis tuqaa **P(6, 0)** irratti tuqu (tangent) kan handhuurri isaa C(h, k) sarara **x - 2y = 0** irra jiru:\n   • P(6, 0) irratti x-axis waan tuquuf **h = 6**! Sarara x - 2y = 0 irra waan jiruuf 6 - 2k = 0 ⇒ **k = 3** fi **r = 3** ⇒ **(x - 6)² + (y - 3)² = 9**!\n2. **Fakkeenya 4.13**: Sararri **y = x** tuqaa **P(2, 2)** irratti geengootti tangent yoo ta'ee fi handhuurri C(h, 0) x-axis irra yoo jiraate:\n   • Slope y = x (m₁ = 1) waan ta'eef, slope CP **m₂ = -1** dha: (2 - 0)/(2 - h) = -1 ⇒ **h = 4**; r² = (2 - 4)² + 2² = **8** ⇒ **(x - 4)² + y² = 8**!",
+          "am": "⭕ ሁለት ወሳኝ የክብ (Circle) ጥያቄዎች (ገጽ 118)፦\n1. **ምሳሌ 4.12**፦ የx-ዛቢያን በ**P(6, 0)** ላይ የሚነካ (tangent) እና ማዕከሉ C(h, k) በ**x - 2y = 0** ላይ የሚገኝ ክብ፦\n   • በ(6, 0) ላይ x-axisን ስለሚነካ **h = 6**! በx - 2y = 0 ላይ ስላለ 6 - 2k = 0 ⇒ **k = 3** እና **r = 3** ⇒ **(x - 6)² + (y - 3)² = 9**!\n2. **ምሳሌ 4.13**፦ መስመሩ **y = x** በ**P(2, 2)** ላይ ለክቡ ታንጀንት ቢሆንና ማዕከሉ C(h, 0) በx-axis ላይ ቢሆን፦\n   • የy = x ስሎፕ 1 ስለሆነ የCP ስሎፕ **-1** ነው፦ (2 - 0)/(2 - h) = -1 ⇒ **h = 4**፤ r² = (2 - 4)² + 2² = **8** ⇒ **(x - 4)² + y² = 8**!"
+        },
+        "key_points": [
+          {
+            "badge": "⭕ 4.2.1–4.2.2 Circle Definition, Standard Form & General Form (D² + E² - 4F)",
+            "en": "• **Definition 4.2:** Locus of points in a plane equidistant (distance = radius **r**) from a fixed point (center **C(h, k)**).\n  - Point P(x, y) is **ON** the circle iff |PC|² = r²; **INSIDE** iff |PC|² < r²; **OUTSIDE** iff |PC|² > r².\n• **Standard Equation of a Circle with Center C(h, k) and Radius r (Page 115):**\n  **(x - h)² + (y - k)² = r²** (At the origin (0, 0): **x² + y² = r²**).\n• **General Form of a Circle (Remark, Page 117):**\n  **x² + y² + Dx + Ey + F = 0**\n  Completing the square gives (x + D/2)² + (y + E/2)² = (D² + E² - 4F) / 4. Three cases:\n  1. **D² + E² - 4F > 0:** Represents a **real circle** with Center **C(-D/2, -E/2)** and Radius **r = ½√(D² + E² - 4F)**!\n  2. **D² + E² - 4F = 0:** Satisfied only by the single point (-D/2, -E/2) — called a **point-circle (degenerate circle of zero radius)**.\n  3. **D² + E² - 4F < 0:** Has **NO locus (empty set)**!",
+            "om": "• **Standard Equation of a Circle**: **(x - h)² + (y - k)² = r²**.\n• **General Form: x² + y² + Dx + Ey + F = 0 (Fuula 117)**:\n  1. **D² + E² - 4F > 0**: **Circle** (Center = **(-D/2, -E/2)**, Radius **r = ½√(D² + E² - 4F)**).\n  2. **D² + E² - 4F = 0**: **Point-circle (Degenerate circle)** — tuqaa (-D/2, -E/2) qofa.\n  3. **D² + E² - 4F < 0**: **No locus (Tuuta duwwaa)**!",
+            "am": "• **የክብ መደበኛ እኩልታ**፦ **(x - h)² + (y - k)² = r²**።\n• **አጠቃላይ ቅርጽ፦ x² + y² + Dx + Ey + F = 0 (ገጽ 117)**፦\n  1. **D² + E² - 4F > 0**፦ **ክብ (Circle)** (ማዕከል = **(-D/2, -E/2)**፣ ራዲየስ **r = ½√(D² + E² - 4F)**)።\n  2. **D² + E² - 4F = 0**፦ **Point-circle (Degenerate circle)** — ነጠላ ነጥብ (-D/2, -E/2) ብቻ።\n  3. **D² + E² - 4F < 0**፦ **ምንም ምስል የለውም (No locus)**!"
+          },
+          {
+            "badge": "📏 4.2.3 Intersection of a Circle with a Line & Tangent Line Conditions",
+            "en": "• Given a circle with center C(h, k), radius r, and a line l, compute the perpendicular distance **d(C, l)**:\n  1. **d(C, l) > r:** The line does **NOT intersect** the circle (0 points).\n  2. **d(C, l) < r:** The line is a **secant line** intersecting the circle at **2 points**.\n  3. **d(C, l) = r:** The line is a **TANGENT line** touching the circle at **1 point of tangency P**, and the radius CP is perpendicular to the tangent line (**CP ⊥ l**, so **m_CP · m_l = -1**!).",
+            "om": "• **Hariiroo Geengoo fi Sararaa (Fuula 117–118)**:\n  1. **d(C, l) > r** ➔ Wal-hin tuqan (0 intersection).\n  2. **d(C, l) < r** ➔ **Secant line** (bakka 2tti qaxxaamura).\n  3. **d(C, l) = r** ➔ **Tangent line** (tuqaa 1 P irratti tuqa, akkasumas **CP ⊥ l ⇒ m_CP · m_l = -1**!).",
+            "am": "• **የክብና የመስመር ግንኙነት (ገጽ 117–118)**፦\n  1. **d(C, l) > r** ➔ አይገናኙም (0 ነጥብ)።\n  2. **d(C, l) < r** ➔ **Secant line** (በ2 ነጥቦች ያቋርጣል)።\n  3. **d(C, l) = r** ➔ **Tangent line** (በ1 ነጥብ P ላይ ይነካል፣ እንዲሁም **CP ⊥ l ⇒ m_CP · m_l = -1**!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If you are given the two endpoints of a **diameter** P(x₁, y₁) and Q(x₂, y₂) (Example 4.9, Page 115), the center C(h, k) is simply the **midpoint of PQ**, and r² = |CP|²!",
+          "om": "🦅 Furtuu Qormaataa: Fiixeewwan **diameter** P fi Q yoo kennaman, Center C(h, k) **walakkaa (midpoint) PQ** ti!",
+          "am": "🦅 የፈተና ቁልፍ፦ የ**ዲያሜትር (diameter)** ሁለት ጫፎች P እና Q ከተሰጡ፣ ማዕከሉ C(h, k) የPQ **አጋማሽ ነጥብ (midpoint)** ነው!"
+        }
+      },
+      {
+        "lesson_id": "math_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Parabolas (Vertex, Focus, Directrix, Latus Rectum 4p & 4 Orientations)",
+          "om": "Barnoota 3: Parabolas (Vertex, Focus, Directrix, Latus Rectum 4p fi Kallattiiwwan 4n)",
+          "am": "ትምህርት 3፡ ፓራቦላ (Vertex, Focus, Directrix, Latus Rectum 4p እና 4ቱ አቅጣጫዎች)"
+        },
+        "real_life_hook": {
+          "en": "📡 Using the Latus Rectum to Build a Parabola (Module Example 4.15, Page 121): A parabola opens upward and the endpoints of its **latus rectum** are at **A(-4, 1)** and **B(2, 1)**. Find its equation and directrix!\n1. **Focus F** is the **midpoint of the latus rectum AB**: F = ((-4 + 2)/2, (1 + 1)/2) = **(-1, 1)**!\n2. **Focal Width (4p)** = length of latus rectum |AB| = 2 - (-4) = **6** ⇒ **p = 6/4 = 3/2**!\n3. Since it opens upward, the **Vertex V(h, k)** is p = 3/2 units BELOW the focus F(-1, 1): V = (-1, 1 - 3/2) = **(-1, -1/2)**!\n4. **Directrix** is p = 3/2 units below V: **y = -1/2 - 3/2 = -2**. Equation: **(x + 1)² = 6(y + 1/2)**!",
+          "om": "📡 Latus Rectum Irraa Hima Parabola Ijaaruu (Fakkeenya Moojulii 4.15, Fuula 121): Parabola gara oliitti banamu (opens upward) kan fiixeewwan latus rectum isaa **A(-4, 1)** fi **B(2, 1)** ta'an:\n1. **Focus F** = walakkaa AB = **(-1, 1)**!\n2. **Focal Width (4p)** = |AB| = 2 - (-4) = **6** ⇒ **p = 3/2**!\n3. **Vertex V(h, k)** Focus irraa p = 3/2 gadi bu'a: V = (-1, 1 - 3/2) = **(-1, -1/2)**!\n4. **Directrix**: y = -1/2 - 3/2 = **-2**; Hima isaa: **(x + 1)² = 6(y + 1/2)**!",
+          "am": "📡 ከLatus Rectum ተነስቶ የፓራቦላ እኩልታ መሥራት (ምሳሌ 4.15፣ ገጽ 121)፦ ወደ ላይ የሚከፈት ፓራቦላ የlatus rectum ጫፎቹ **A(-4, 1)** እና **B(2, 1)** ቢሆኑ፦\n1. **Focus F** = የAB አጋማሽ = **(-1, 1)**!\n2. **Focal Width (4p)** = |AB| = 2 - (-4) = **6** ⇒ **p = 3/2**!\n3. **Vertex V(h, k)** ከFocus በp = 3/2 ወደ ታች ይወርዳል፦ V = (-1, 1 - 3/2) = **(-1, -1/2)**!\n4. **Directrix**፦ y = -1/2 - 3/2 = **-2**፤ እኩልታው፦ **(x + 1)² = 6(y + 1/2)**!"
+        },
+        "key_points": [
+          {
+            "badge": "📡 4.3.1–4.3.2 Parabola Definition, Anatomy & The 4 Standard Equations (Page 119–122)",
+            "en": "• **Definition 4.3:** Set of points P in a plane equidistant from a fixed line **L (directrix)** and a fixed point **F (focus)**: **d(P, L) = |PF|**.\n• **Core Parabola Anatomy (Focal Length = p > 0):**\n  - **Vertex V(h, k):** Midpoint halfway between the Focus F and the Directrix L (|VF| = d(V, L) = **p**).\n  - **Axis of Symmetry:** Line through V and F perpendicular to the directrix.\n  - **Latus Rectum (BB'):** Chord through Focus F perpendicular to the axis; its length (**Focal Width**) is ALWAYS **|BB'| = 4p**!\n• **The 4 Standard Equations of a Parabola with Vertex V(h, k) and Focal Length p > 0:**\n  1. **Opens UPWARD (Vertical Axis x = h):**\n     - Equation: **(x - h)² = 4p(y - k)**\n     - Focus: **F(h, k + p)** | Directrix: **y = k - p**\n  2. **Opens DOWNWARD (Vertical Axis x = h):**\n     - Equation: **(x - h)² = -4p(y - k)**\n     - Focus: **F(h, k - p)** | Directrix: **y = k + p**\n  3. **Opens to the RIGHT (Horizontal Axis y = k):**\n     - Equation: **(y - k)² = 4p(x - h)**\n     - Focus: **F(h + p, k)** | Directrix: **x = h - p**\n  4. **Opens to the LEFT (Horizontal Axis y = k):**\n     - Equation: **(y - k)² = -4p(x - h)**\n     - Focus: **F(h - p, k)** | Directrix: **x = h + p**",
+            "om": "• **Qaamolee Parabola**: **|VF| = p** (Focal length); dheerinni **Latus Rectum (Focal width) = 4p**!\n• **Unkaalee Parabola 4n (Vertex V(h, k), p > 0)**:\n  1. **Opens Upward (Oli)**: **(x - h)² = 4p(y - k)** ➔ Focus: **F(h, k + p)**, Directrix: **y = k - p**.\n  2. **Opens Downward (Gadi)**: **(x - h)² = -4p(y - k)** ➔ Focus: **F(h, k - p)**, Directrix: **y = k + p**.\n  3. **Opens Right (Mirga)**: **(y - k)² = 4p(x - h)** ➔ Focus: **F(h + p, k)**, Directrix: **x = h - p**.\n  4. **Opens Left (Bitaa)**: **(y - k)² = -4p(x - h)** ➔ Focus: **F(h - p, k)**, Directrix: **x = h + p**!",
+            "am": "• **የፓራቦላ አካላት**፦ **|VF| = p** (Focal length)፤ የ**Latus Rectum ርዝመት (Focal width) = 4p**!\n• **4ቱ የፓራቦላ መደበኛ እኩልታዎች (Vertex V(h, k), p > 0)**፦\n  1. **ወደ ላይ (Opens Upward)**፦ **(x - h)² = 4p(y - k)** ➔ Focus: **F(h, k + p)**፣ Directrix: **y = k - p**።\n  2. **ወደ ታች (Opens Downward)**፦ **(x - h)² = -4p(y - k)** ➔ Focus: **F(h, k - p)**፣ Directrix: **y = k + p**።\n  3. **ወደ ቀኝ (Opens Right)**፦ **(y - k)² = 4p(x - h)** ➔ Focus: **F(h + p, k)**፣ Directrix: **x = h - p**።\n  4. **ወደ ግራ (Opens Left)**፦ **(y - k)² = -4p(x - h)** ➔ Focus: **F(h - p, k)**፣ Directrix: **x = h + p**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Example 4.17, Page 122): Find the vertex, focus, and directrix of **y² + 4y + 8x - 4 = 0**:\nComplete the square on y: (y + 2)² = -8x + 8 = **-8(x - 1)**. Here Vertex **V(h, k) = (1, -2)**, opens **LEFT**, and 4p = 8 ⇒ **p = 2**. Thus Focus **F(1 - 2, -2) = (-1, -2)** and Directrix **x = 1 + 2 = 3**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 122): **y² + 4y + 8x - 4 = 0** ➔ **(y + 2)² = -8(x - 1)** ➔ V(1, -2), p = 2 (opens left) ➔ Focus **F(-1, -2)** fi Directrix **x = 3**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 122)፦ **y² + 4y + 8x - 4 = 0** ➔ **(y + 2)² = -8(x - 1)** ➔ V(1, -2), p = 2 (ወደ ግራ) ➔ Focus **F(-1, -2)** እና Directrix **x = 3**!"
+        }
+      },
+      {
+        "lesson_id": "math_ch4_l4",
+        "title": {
+          "en": "Lesson 4: Ellipses (b² = a² - c², e < 1) vs. Hyperbolas (c² = a² + b², e > 1)",
+          "om": "Barnoota 4: Ellipses (b² = a² - c², e < 1) vs. Hyperbolas (c² = a² + b², e > 1)",
+          "am": "ትምህርት 4፡ ኤሊፕስ (b² = a² - c², e < 1) እና ሃይፐርቦላ (c² = a² + b², e > 1)"
+        },
+        "real_life_hook": {
+          "en": "🪐 How to Never Confuse an Ellipse and a Hyperbola on the Final Exam:\n• **Ellipse (Sum of distances |PF| + |PF'| = 2a):** Has a **PLUS (+)** between the fractions. **a² is ALWAYS the LARGER denominator** (a ≥ b, and **c² = a² - b²**), so eccentricity **e = c/a < 1**!\n• **Hyperbola (Difference of distances ||PF'| - |PF|| = 2a):** Has a **MINUS (-)** between the fractions. **a² is ALWAYS the denominator of the POSITIVE term** (even if a < b!), **c² = a² + b²**, and eccentricity **e = c/a > 1**!",
+          "om": "🪐 Garaagarummaa Ijoo Ellipse fi Hyperbola:\n• **Ellipse (|PF| + |PF'| = 2a)**: Mallattoo **+** qaba; **a² yeroo hunda lakkoofsa JALA jiru isa GUDDAADHA** (**c² = a² - b²**, **0 < e = c/a < 1**)!\n• **Hyperbola (||PF'| - |PF|| = 2a)**: Mallattoo **-** qaba; **a² yeroo hunda jala term POOZATIIVII (+) jala taa'a** (**c² = a² + b²**, **e = c/a > 1**)!",
+          "am": "🪐 በኤሊፕስ እና በሃይፐርቦላ መካከል ያለው ወሳኝ ልዩነት፦\n• **ኤሊፕስ (|PF| + |PF'| = 2a)**፦ በመካከሉ የመደመር (**+**) ምልክት አለው፤ **a² ምንጊዜም ከታች ያለው ትልቁ ቁጥር ነው** (**c² = a² - b²**, **0 < e = c/a < 1**)!\n• **ሃይፐርቦላ (||PF'| - |PF|| = 2a)**፦ በመካከሉ የመቀነስ (**-**) ምልክት አለው፤ **a² ምንጊዜም ከፖዘቲVu (+) ክፍልፋይ ሥር ያለው ቁጥር ነው** (**c² = a² + b²**, **e = c/a > 1**)!"
+        },
+        "key_points": [
+          {
+            "badge": "🪐 4.4 Ellipses: |PF| + |PF'| = 2a, b² = a² - c² & Eccentricity 0 < e < 1 (Page 123–127)",
+            "en": "• **Anatomy of an Ellipse with Center C(h, k) (a > b > 0, c² = a² - b²):**\n  - **Length of Major Axis (V'V)** = **2a** | **Length of Minor Axis (BB')** = **2b** | **Distance between Foci (F'F)** = **2c**.\n  - **Eccentricity:** **e = c / a** (always **0 < e < 1**; if a = b, c = 0 and it is a circle).\n• **1. Horizontal Ellipse (Larger denominator a² is under (x - h)²):**\n  **(x - h)² / a² + (y - k)² / b² = 1**\n  - **Vertices:** **(h ± a, k)** | **Foci:** **(h ± c, k)** | **Minor Axis Endpoints:** **(h, k ± b)**.\n• **2. Vertical Ellipse (Larger denominator a² is under (y - k)²):**\n  **(x - h)² / b² + (y - k)² / a² = 1**\n  - **Vertices:** **(h, k ± a)** | **Foci:** **(h, k ± c)** | **Minor Axis Endpoints:** **(h ± b, k)**.",
+            "om": "• **Ellipse (Center C(h, k), a > b, c² = a² - b², e = c/a < 1)**:\n  - Dheerinni Major Axis = **2a** | Minor Axis = **2b** | Fageenyi Foci = **2c**.\n  1. **Horizontal Ellipse (a² jala x jiru)**: **(x - h)² / a² + (y - k)² / b² = 1** ➔ Vertices: **(h ± a, k)**, Foci: **(h ± c, k)**.\n  2. **Vertical Ellipse (a² jala y jiru)**: **(x - h)² / b² + (y - k)² / a² = 1** ➔ Vertices: **(h, k ± a)**, Foci: **(h, k ± c)**.",
+            "am": "• **ኤሊፕስ (ማዕከል C(h, k), a > b, c² = a² - b², e = c/a < 1)**፦\n  - የMajor Axis ርዝመት = **2a** | የMinor Axis ርዝመት = **2b** | የFoci ርቀት = **2c**።\n  1. **Horizontal Ellipse (ትልቁ a² ከx ሥር ሲሆን)**፦ **(x - h)² / a² + (y - k)² / b² = 1** ➔ Vertices: **(h ± a, k)**፣ Foci: **(h ± c, k)**።\n  2. **Vertical Ellipse (ትልቁ a² ከy ሥር ሲሆን)**፦ **(x - h)² / b² + (y - k)² / a² = 1** ➔ Vertices: **(h, k ± a)**፣ Foci: **(h, k ± c)**።"
+          },
+          {
+            "badge": "☄️ 4.5 Hyperbolas: ||PF'| - |PF|| = 2a, c² = a² + b², e > 1 & Asymptotes (Page 128–134)",
+            "en": "• **Anatomy of a Hyperbola with Center C(h, k) (c² = a² + b², c > a):**\n  - **Length of Transverse Axis (V'V)** = **2a** | **Length of Conjugate Axis (BB')** = **2b** | **Distance between Foci (F'F)** = **2c**.\n  - **Eccentricity:** **e = c / a > 1**.\n• **1. Horizontal Hyperbola ((x - h)² term is POSITIVE):**\n  **(x - h)² / a² - (y - k)² / b² = 1**\n  - **Vertices:** **(h ± a, k)** | **Foci:** **(h ± c, k)**\n  - **Asymptotes:** **y - k = ±(b / a)(x - h)**!\n• **2. Vertical Hyperbola ((y - k)² term is POSITIVE):**\n  **(y - k)² / a² - (x - h)² / b² = 1**\n  - **Vertices:** **(h, k ± a)** | **Foci:** **(h, k ± c)**\n  - **Asymptotes:** **y - k = ±(a / b)(x - h)**!\n• **General Conic Classifier for Ax² + Cy² + Dx + Ey + F = 0 (Page 127 & 134):**\n  - **A = C ≠ 0:** Circle (or point-circle / no locus).\n  - **A = 0 or C = 0 (only one squared term):** Parabola.\n  - **A · C > 0 (A and C have the SAME sign, A ≠ C):** Ellipse (or point-ellipse / no locus).\n  - **A · C < 0 (A and C have OPPOSITE signs):** Hyperbola (or **two intersecting lines** if degenerate, when Δ = D²C + E²A - 4ACF = 0, as in Example 4.25: -4x² + y² + 2x - 3y = 0!).",
+            "om": "• **Hyperbola (Center C(h, k), c² = a² + b², e = c/a > 1)**:\n  - Dheerinni Transverse Axis = **2a** | Conjugate Axis = **2b**.\n  1. **Horizontal Hyperbola (x² poozatiivii yoo ta'e)**: **(x - h)² / a² - (y - k)² / b² = 1**\n     - Vertices: **(h ± a, k)** | Foci: **(h ± c, k)** | Asymptotes: **y - k = ±(b/a)(x - h)**!\n  2. **Vertical Hyperbola (y² poozatiivii yoo ta'e)**: **(y - k)² / a² - (x - h)² / b² = 1**\n     - Vertices: **(h, k ± a)** | Foci: **(h, k ± c)** | Asymptotes: **y - k = ±(a/b)(x - h)**!",
+            "am": "• **ሃይፐርቦላ (ማዕከል C(h, k), c² = a² + b², e = c/a > 1)**፦\n  - የTransverse Axis ርዝመት = **2a** | የConjugate Axis ርዝመት = **2b**።\n  1. **Horizontal Hyperbola (x² ፖዘቲቭ ሲሆን)**፦ **(x - h)² / a² - (y - k)² / b² = 1**\n     - Vertices: **(h ± a, k)** | Foci: **(h ± c, k)** | Asymptotes: **y - k = ±(b/a)(x - h)**!\n  2. **Vertical Hyperbola (y² ፖዘቲቭ ሲሆን)**፦ **(y - k)² / a² - (x - h)² / b² = 1**\n     - Vertices: **(h, k ± a)** | Foci: **(h, k ± c)** | Asymptotes: **y - k = ±(a/b)(x - h)**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key for Hyperbola Asymptote Slopes: Whether the hyperbola is horizontal or vertical, the slope of its asymptotes is ALWAYS **±(√[denominator under y²] / √[denominator under x²])** (i.e., **Δy / Δx**)! For (y - 1)²/9 - (x - 4)²/4 = 1 (Example 4.24, Page 133), √9 is under y² and √4 is under x², so the asymptotes are immediately **y - 1 = ±(3/2)(x - 4)**!",
+          "om": "🦅 Tooftaa Salphaa Asymptotes Hyperbola: Slope'n asymptote yeroo hunda **±(√[lakkoofsa jala y²] / √[lakkoofsa jala x²])** dha! Fkn: (y - 1)²/9 - (x - 4)²/4 = 1 ➔ **y - 1 = ±(3/2)(x - 4)**!",
+          "am": "🦅 የሃይፐርቦላ አሲምፕቶት ፈጣን ዘዴ፦ የአሲምፕቶቱ ስሎፕ ምንጊዜም **±(√[ከy² ሥር ያለው ቁጥር] / √[ከx² ሥር ያለው ቁጥር])** ነው! ለምሳሌ ለ(y - 1)²/9 - (x - 4)²/4 = 1 ➔ **y - 1 = ±(3/2)(x - 4)**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "math_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'In the hyperbola (x + 1)² / 1 - (y - 2)² / 4 = 1, since 4 is larger than 1, a² = 4 and the hyperbola is vertical.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Hyperbola (x + 1)² / 1 - (y - 2)² / 4 = 1 keessatti 4 lakkoofsa 1 waan caaluuf a² = 4 dha, hyperbola'n kunis vertical dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በሃይፐርቦላው (x + 1)² / 1 - (y - 2)² / 4 = 1 ውስጥ 4 ከ1 ስለሚበልጥ a² = 4 ሲሆን ሃይፐርቦላውም ቨርቲካል (vertical) ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Look at Module Example 4.23 (Page 132)! Unlike an ellipse (where a² is the larger number), in a **hyperbola**, **a² is ALWAYS the denominator of the POSITIVE term**, regardless of size! Since (x + 1)² is the positive term, this hyperbola is **HORIZONTAL** with **a² = 1 (a = 1)**, **b² = 4 (b = 2)**, and **c² = a² + b² = 1 + 4 = 5**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fakkeenya Moojulii 4.23 (Fuula 132) ilaali! Hyperbola keessatti **a² yeroo hunda jala term POOZATIIVII (+) jala taa'a** (guddina hin ilaalu)! (x + 1)² poozatiivii waan ta'eef hyperbola'n kun **HORIZONTAL** dha: **a = 1, b = 2, fi c = √5**!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሞጁሉን ምሳሌ 4.23 (ገጽ 132) ተመልከት! በ**ሃይፐርቦላ** ውስጥ **a² ምንጊዜም ከፖዘቲVu (+) ክፍልፋይ ሥር ያለው ቁጥር ነው** (ትልቅነቱ አይታይም)! (x + 1)² ፖዘቲቭ ስለሆነ ይህ ሃይፐርቦላ **HORIZONTAL** ሲሆን **a = 1, b = 2 እና c = √5** ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Point-to-Line Distance, Parabola & Hyperbola Foci",
+        "prompt": {
+          "en": "(1) Find the distance from the origin O(0, 0) to the line 3x - 4y + 20 = 0. (2) Find the focus and directrix of y² + 10x = 0. (3) Find the center, vertices, and foci of 9x² - 4y² - 72x + 8y + 176 = 0 (Example 4.24).",
+          "om": "(1) Fageenya O(0, 0) irraa gara sarara 3x - 4y + 20 = 0 barbaadi. (2) Focus fi directrix parabola y² + 10x = 0 barbaadi. (3) Center, vertices fi foci 9x² - 4y² - 72x + 8y + 176 = 0 barbaadi.",
+          "am": "(1) ከO(0, 0) ወደ መስመሩ 3x - 4y + 20 = 0 ያለውን ርቀት ፈልግ። (2) የፓራቦላውን y² + 10x = 0 Focus እና Directrix ፈልግ። (3) የ9x² - 4y² - 72x + 8y + 176 = 0 ማዕከል፣ Vertices እና Foci ፈልግ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) d(O, L) = |20| / √(3² + (-4)²) = 20 / 5 = **4**.\n(2) y² = -10x (opens left, V(0, 0), 4p = 10 ⇒ p = 5/2): **Focus F(-5/2, 0)** and **Directrix x = 5/2**.\n(3) Completing the square gives **(y - 1)² / 9 - (x - 4)² / 4 = 1** (Vertical hyperbola: **Center C(4, 1)**, a = 3, b = 2, c = √13, **Vertices (4, -2) & (4, 4)**, and **Foci (4, 1 ± √13)**).",
+          "om": "✅ (1) d(O, L) = 20 / 5 = **4**.\n(2) **Focus F(-5/2, 0)** fi **Directrix x = 5/2**.\n(3) **(y - 1)² / 9 - (x - 4)² / 4 = 1** ➔ **Center C(4, 1)**, **Vertices (4, -2) & (4, 4)**, fi **Foci (4, 1 ± √13)**!",
+          "am": "✅ (1) d(O, L) = 20 / 5 = **4**።\n(2) **Focus F(-5/2, 0)** እና **Directrix x = 5/2**።\n(3) **(y - 1)² / 9 - (x - 4)² / 4 = 1** ➔ **ማዕከል C(4, 1)**፣ **Vertices (4, -2) & (4, 4)** እና **Foci (4, 1 ± √13)**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

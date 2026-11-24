@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "PHYS 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Heat and Thermodynamics",
+      "om": "Boqonnaa 4: Ho'aa fi Teermoodaayinaamiksii (Heat & Thermodynamics)",
+      "am": "ምዕራፍ 4፡ ሙቀት እና ቴርሞዳይናሚክስ (Heat & Thermodynamics)"
+    },
+    "mission": {
+      "en": "Master the Zeroth Law of Thermodynamics & Temperature Scales (°C, °F, K & Custom Scales °X), Thermal Expansion (Linear Δl = αl₀ΔT, Areal β = 2α, Volume γ = 3α & Bimetallic Strips), Heat (Q), Work (W) & Internal Energy (U), Specific Heat (Q = mcΔT) & Latent Heat (Q_L = ±mL for Fusion L_f & Vaporization L_v), Heat Transfer Mechanisms (Conduction, Convection, Radiation & Inverse-Square Law), and the First Law of Thermodynamics (ΔU = Q + W across Isolated, Cyclic, Isochoric, Adiabatic, Isothermal & Isobaric Processes).",
+      "om": "Seera Zeerooffaa (Zeroth Law) fi Safartuulee Ho'iyyaa (°C, °F, K fi °X), Babal'ina Ho'aa (Linear α, Areal β = 2α, Volume γ = 3α), Heat (Q), Work (W) fi Internal Energy (U), Specific Heat (Q = mcΔT) fi Latent Heat (Q_L = ±mL), Maloota Dabarsoo Ho'aa (Conduction, Convection, Radiation), fi Seera Tokkoffaa Thermodynamics (ΔU = Q + W adeemsota 6n keessatti) sirriitti hubadhu.",
+      "am": "የዜሮኛውን የቴርሞዳይናሚክስ ሕግና የሙቀት መለኪያዎችን (°C, °F, K እና °X)፣ በሙቀት መለጠጥን (Linear α, Areal β = 2α, Volume γ = 3α)፣ ሙቀት (Q)፣ ሥራ (W) እና ውስጣዊ ጉልበት (U)፣ Specific Heat (Q = mcΔT) እና Latent Heat (Q_L = ±mL)፣ የሙቀት መተላለፊያ መንገዶችን (Conduction, Convection, Radiation)፣ እና የመጀመሪያውን የቴርሞዳይናሚክስ ሕግ (ΔU = Q + W በ6ቱ ሂደቶች ውስጥ) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 opens the Haramaya University General Physics Final Exam scope! Every Final Exam tests custom thermometer scale conversions (50°X ice point, 200°X steam point at 60°C = 140°X!), the relationship between linear, areal, and volume expansion (β = 2α, γ = 3α), the 5-stage ice-to-steam calorimetry workout (-10°C ice to 110°C steam), the inverse-square radiation law, sign conventions in the First Law of Thermodynamics (ΔU = Q + W), and finding net heat/work in a cyclic PV triangle!",
+      "om": "Boqonnaan 4 jalqaba qormaata Final General Physics Yuunivarsiitii Haramaayaati! Qormaata Final irratti jijjiirraa safartuu ho'iyyaa haaraa (50°X fi 200°X yeroo 60°C = 140°X!), hariiroo α, β = 2α, γ = 3α, herrega cabbii -10°C gara hurka 110°C jijjiiruu, First Law of Thermodynamics (ΔU = Q + W), fi cyclic PV diagram yeroo hunda gaafatamu!",
+      "am": "ምዕራፍ 4 የሐረማያ ዩኒቨርሲቲ የGeneral Physics የፋይናል ፈተና መጀመሪያ ነው! በፋይናል ፈተና ላይ አዲስ የሙቀት መለኪያ ስሌት (50°X እና 200°X በ60°C = 140°X!)፣ የα, β = 2α, γ = 3α ግንኙነት፣ ከ-10°C በረዶ ወደ 110°C እንፋሎት የሚደረግ የ5 ደረጃ ስሌት፣ የመጀመሪያው የቴርሞዳይናሚክስ ሕግ (ΔU = Q + W) እና የPV ግራፍ ስሌቶች በተደጋጋሚ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌡️",
+        "title_en": "1. Zeroth Law of Thermodynamics, Temperature Scales (°C, °F, K, °X) & Thermal Expansion (α, β, γ)",
+        "title_om": "1. Zeroth Law, Safartuulee Ho'iyyaa (°C, °F, K, °X) fi Babal'ina Ho'aa (α, β = 2α, γ = 3α)",
+        "title_am": "1. የዜሮኛው ሕግ፣ የሙቀት መለኪያዎች (°C, °F, K, °X) እና በሙቀት መለጠጥ (α, β = 2α, γ = 3α)"
+      },
+      {
+        "icon": "🔥",
+        "title_en": "2. Heat (Q), Work (W), Internal Energy (U), Specific Heat (mcΔT) & Latent Heat (±mL)",
+        "title_om": "2. Heat (Q), Work (W), Internal Energy (U), Specific Heat (mcΔT) fi Latent Heat (±mL)",
+        "title_am": "2. ሙቀት (Q)፣ ሥራ (W)፣ ውስጣዊ ጉልበት (U)፣ Specific Heat (mcΔT) እና Latent Heat (±mL)"
+      },
+      {
+        "icon": "☀️",
+        "title_en": "3. Heat Transfer Mechanisms: Conduction, Convection, Radiation (Inverse-Square) & Fire",
+        "title_om": "3. Dabarsoo Ho'aa: Conduction, Convection, Radiation (Inverse-Square) fi Direct Burning",
+        "title_am": "3. የሙቀት መተላለፊያ መንገዶች፦ Conduction, Convection, Radiation እና Direct Burning"
+      },
+      {
+        "icon": "⚙️",
+        "title_en": "4. First Law of Thermodynamics (ΔU = Q + W) & The 6 Thermodynamic Processes",
+        "title_om": "4. Seera 1ffaa Thermodynamics (ΔU = Q + W) fi Adeemsota Thermodynamics 6n",
+        "title_am": "4. የመጀመሪያው የቴርሞዳይናሚክስ ሕግ (ΔU = Q + W) እና 6ቱ የቴርሞዳይናሚክስ ሂደቶች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Activity, Page 82!)",
+      "question": {
+        "en": "If the ice-point (0°C) and the steam-point (100°C) temperatures on an unknown thermometer scale X are 50°X and 200°X, respectively, what is the reading in °X for a temperature of 60°C?",
+        "om": "Safartuu ho'iyyaa hin beekamne X irratti qabxiin cabbii (ice-point, 0°C) 50°X fi qabxiin hurkaa (steam-point, 100°C) 200°X yoo ta'e, ho'iyyaan 60°C safartuu X irratti meeqa dubbifama (Fuula 82)?",
+        "am": "በአንድ አዲስ የሙቀት መለኪያ X ላይ የበረዶ ነጥብ (0°C) 50°X እና የእንፋሎት ነጥብ (100°C) 200°X ቢሆኑ፣ የ60°C ሙቀት በ°X ስንት ይሆናል (ገጽ 82)?"
+      },
+      "options": [
+        "A) 90°X",
+        "B) 110°X",
+        "C) 140°X",
+        "D) 150°X"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (140°X)! Use the universal linear temperature interpolation formula:\n👉 **(T_X - X_ice) / (X_steam - X_ice) = (T_C - 0) / (100 - 0)**!\nPlug in X_ice = 50, X_steam = 200, and T_C = 60:\n**(T_X - 50) / (200 - 50) = 60 / 100 = 0.6  ⇒  T_X - 50 = 0.6 × 150 = 90  ⇒  T_X = 140°X**!",
+        "om": "✅ Deebii Sirrii: C (140°X)! Foormulaa wal-bira qabiinsa safartuu ho'iyyaa:\n👉 **(T_X - X_ice) / (X_steam - X_ice) = T_C / 100**!\n(T_X - 50) / (200 - 50) = 60 / 100 = 0.6 ⇒ T_X - 50 = 90 ⇒ **T_X = 140°X**!",
+        "am": "✅ ትክክለኛ መልስ፡ C (140°X)! የሙቀት መለኪያዎች ማነጻጸሪያ ቀመር፦\n👉 **(T_X - X_ice) / (X_steam - X_ice) = T_C / 100**!\n(T_X - 50) / (200 - 50) = 60 / 100 = 0.6 ⇒ T_X - 50 = 90 ⇒ **T_X = 140°X**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Zeroth Law of Thermodynamics, Temperature Scales & Thermal Expansion",
+          "om": "Barnoota 1: Zeroth Law, Safartuulee Ho'iyyaa fi Babal'ina Ho'aa (Thermal Expansion)",
+          "am": "ትምህርት 1፡ የዜሮኛው ሕግ፣ የሙቀት መለኪያዎች እና በሙቀት መለጠጥ (Thermal Expansion)"
+        },
+        "real_life_hook": {
+          "en": "🛠️ How Does a Bimetallic Strip Work, and How Do α, β, and γ Compare? (Module Pages 83–85):\n1. **Areal & Volume Expansion Shortcuts:** For any isotropic solid with coefficient of linear expansion **α**:\n   • Coefficient of **areal expansion:** **β = 2α**!\n   • Coefficient of **volume expansion:** **γ = 3α**!\n   *(Activity, Page 85: If Metal A has α_A = 3α_B, then its areal expansion coefficient is ALSO three times larger: **β_A = 2α_A = 3(2α_B) = 3β_B**!).*\n2. **Bimetallic Strip (Figure 4.3, Page 84):** Made of two metals A and B bonded together with α_A > α_B. When **heated**, Metal A expands more than B, so the strip bends **toward Metal B** (the smaller-α side); when **cooled**, it bends **toward Metal A**!",
+          "om": "🛠️ Hariiroo α, β, γ fi Bimetallic Strip (Fuula 83–85):\n1. **Foormulaa Salphaa**: **β = 2α** (Areal expansion) fi **γ = 3α** (Volume expansion)! Kanaafuu sibiilli A α_A = 3α_B yoo qabaate, **β_A = 3β_B** ta'a (Activity Fuula 85)!\n2. **Bimetallic Strip (Fakkii 4.3)**: Sibiila lama (kan α_A > α_B ta'e) walitti maxxanfaman: yeroo **ho'ifamu** A'n caalaatti waan dheeratuuf gara **B**'tti dacha'a; yeroo **qabbanaa'u** immoo gara **A**'tti dacha'a!",
+          "am": "🛠️ የα, β, γ ግንኙነት እና Bimetallic Strip (ገጽ 83–85)፦\n1. **ፈጣን ቀመር**፦ **β = 2α** (ለስፋት/Areal) እና **γ = 3α** (ለይዘት/Volume)! ስለዚህ ብረት A α_A = 3α_B ከሆነ፣ **β_A = 3β_B** ይሆናል (Activity ገጽ 85)!\n2. **Bimetallic Strip (ምስል 4.3)**፦ α_A > α_B የሆኑ ሁለት ብረቶች ሲጣበቁ፦ **ሲሞቅ** A የበለጠ ስለሚረዝም ወደ **B** ይታጠፋል፤ **ሲቀዘቅዝ** ደግሞ ወደ **A** ይታጠፋል!"
+        },
+        "key_points": [
+          {
+            "badge": "🌡️ 4.1 Thermal Equilibrium, Zeroth Law & Temperature Conversions (Page 80–83)",
+            "en": "• **Thermal Equilibrium:** Two objects in thermal contact are in thermal equilibrium if **no net heat energy flows between them** (they have the **same temperature**).\n• **Zeroth Law of Thermodynamics (Named by Ralph Fowler in the 1930s — Page 81):**\n  👉 *'If object A is in thermal equilibrium with object B, and object B is in thermal equilibrium with object C, then object A is in thermal equilibrium with object C.'*\n  - This law is the fundamental basis of **temperature and thermometers**!\n• **Temperature Conversion Equations (Table 4.1, Page 83):**\n  - **Celsius to Fahrenheit:** **T_F = (9/5)T_C + 32**  (Note: **ΔT_F = 1.8 ΔT_C** for temperature *changes*!).\n  - **Fahrenheit to Celsius:** **T_C = (5/9)(T_F - 32)**.\n  - **Celsius to Kelvin:** **T_K = T_C + 273.15** (Note: **ΔT_K = ΔT_C**—a 1°C rise equals a 1 K rise! And Kelvin is defined as **1 / 273.16** of the triple point of water, Page 95).",
+            "om": "• **Thermal Equilibrium**: Wantoonni lama yeroo wal-tuqan anniisaan ho'aa gidduu isaaniitti yoo hin dabarre (**ho'iyyaa wal-qixa** qabu).\n• **Zeroth Law of Thermodynamics (Ralph Fowler, 1930s — Fuula 81)**: Yoo A'n B waliin, B'n immoo C waliin thermal equilibrium irra jiraate, A fi C'nis thermal equilibrium irra jiru (bu'uura **ho'iyyaa / temperature** hundeessa!).\n• **Jijjiirraa Ho'iyyaa**: **T_F = (9/5)T_C + 32**, **T_C = (5/9)(T_F - 32)**, fi **T_K = T_C + 273.15** (Jijjiiramaaf: **ΔT_K = ΔT_C**!).",
+            "am": "• **Thermal Equilibrium**፦ ሁለት አካላት ሲነካኩ በመካከላቸው የተጣራ የሙቀት ፍሰት ከሌለ (**ተመሳሳይ የሙቀት መጠን** አላቸው)።\n• **የዜሮኛው የቴርሞዳይናሚክስ ሕግ (Ralph Fowler, 1930s — ገጽ 81)**፦ A ከB ጋር፣ B ደግሞ ከC ጋር በThermal equilibrium ላይ ከሆኑ፣ A እና C ደግሞ በThermal equilibrium ላይ ናቸው (የ**Temperature** መሠረት ነው!)።\n• **የሙቀት መጠን ቅየራ**፦ **T_F = (9/5)T_C + 32**፣ **T_C = (5/9)(T_F - 32)** እና **T_K = T_C + 273.15** (ለሙቀት ለውጥ፦ **ΔT_K = ΔT_C**!)።"
+          },
+          {
+            "badge": "📏 4.2 Linear, Areal & Volume Thermal Expansion (Page 83–85)",
+            "en": "1. **Linear Thermal Expansion (1D — Length l):**\n   **Δl = α · l₀ · ΔT   ⇒   l = l₀(1 + αΔT)**\n   (Units of α: **K⁻¹** or **(°C)⁻¹**).\n2. **Areal Thermal Expansion (2D — Area A):**\n   **ΔA = β · A₀ · ΔT   ⇒   A = A₀(1 + βΔT)**, where **β = 2α**!\n3. **Volume Thermal Expansion (3D — Volume V):**\n   **ΔV = γ · V₀ · ΔT   ⇒   V = V₀(1 + γΔT)**, where **γ = 3α** for isotropic solids!",
+            "om": "• **Foormulaawwan Thermal Expansion 3n (Fuula 83–84)**:\n  1. **Linear (1D)**: **Δl = α l₀ ΔT** ⇒ **l = l₀(1 + αΔT)**.\n  2. **Areal (2D)**: **ΔA = β A₀ ΔT** ⇒ **A = A₀(1 + βΔT)**, bakka **β = 2α** ta'etti!\n  3. **Volume (3D)**: **ΔV = γ V₀ ΔT** ⇒ **V = V₀(1 + γΔT)**, bakka **γ = 3α** ta'etti!",
+            "am": "• **3ቱ የሙቀት መለጠጥ ቀመሮች (ገጽ 83–84)**፦\n  1. **Linear (1D — ርዝመት)**፦ **Δl = α l₀ ΔT** ⇒ **l = l₀(1 + αΔT)**።\n  2. **Areal (2D — ስፋት)**፦ **ΔA = β A₀ ΔT** ⇒ **A = A₀(1 + βΔT)**፣ እዚህ **β = 2α** ነው!\n  3. **Volume (3D — ይዘት)**፦ **ΔV = γ V₀ ΔT** ⇒ **V = V₀(1 + γΔT)**፣ እዚህ **γ = 3α** ነው!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What happens to the **hole inside a metal ring or washer** when the metal is heated? **The hole EXPANDS** by the exact same areal expansion factor **ΔA = 2α A₀ ΔT** as a solid disk of the same material!",
+          "om": "🦅 Furtuu Qormaataa: Sibiilli qaawwa (hole) qabu yeroo ho'ifamu, **qaawwi keessaas NI GUDDATA (expands)**!",
+          "am": "🦅 የፈተና ቁልፍ፦ መካከሉ ላይ ቀዳዳ ያለው ብረት ሲሞቅ፣ **ቀዳዳውም አብሮ ይሰፋል (expands)**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Heat, Work, Internal Energy, Specific Heat (mcΔT) & Latent Heat (±mL)",
+          "om": "Barnoota 2: Heat, Work, Internal Energy, Specific Heat (mcΔT) fi Latent Heat (±mL)",
+          "am": "ትምህርት 2፡ ሙቀት፣ ሥራ፣ ውስጣዊ ጉልበት፣ Specific Heat (mcΔT) እና Latent Heat (±mL)"
+        },
+        "real_life_hook": {
+          "en": "🔥 What Is Wrong With Saying: 'Given Any Two Objects, the One With the Higher Temperature Contains More Heat'? (Module Page 85 & Review Q2, Page 97):\n**Everything!** Page 85 explicitly states: **'A body NEVER contains heat!'** Heat (Q) and Work (W) are **transient phenomena**—they are energy **in transit** crossing a boundary due to a temperature difference (heat) or a force acting through a displacement (work). What a body *contains* inside it is **Internal Energy (U)**, NOT heat!",
+          "om": "🔥 Dogoggorri Hima: 'Wanti ho'iyyaa guddaa qabu ho'a (heat) baay'ee of keessaa qaba' Jedhuu Maali? (Fuula 85 & Fuula 97 Q2):\nFuulli 85 ifatti: **'Qaamni kamiyyuu ho'a (heat) of keessaa HIN qabu (A body never contains heat)!'** jedha. **Heat (Q)** fi **Work (W)** anniisaa daangaa qaxxaamuruun daddarbu (energy in transit) qofaadha! Anniisaan qaama tokko keessa kuufamee jiru **Internal Energy (U)** jedhama!",
+          "am": "🔥 'ከፍተኛ የሙቀት መጠን ያለው አካል ብዙ ሙቀት (heat) በውስጡ ይዟል' የሚለው አባባል ስህተቱ ምንድን ነው? (ገጽ 85 & ገጽ 97 Q2)፦\nገጽ 85 በግልጽ እንደሚያስቀምጠው፦ **'ምንም አካል በውስጡ ሙቀት (heat) አይይዝም (A body never contains heat)!'** **Heat (Q)** እና **Work (W)** ከአንድ አካል ወደ ሌላ የሚተላለፉ ጉልበቶች (energy in transit) ብቻ ናቸው! በአካሉ ውስጥ የተከማቸው ጉልበት **Internal Energy (U)** ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔥 4.3–4.4 Heat vs. Internal Energy, Specific Heat (Q = mcΔT) & Latent Heat (Q = ±mL)",
+            "en": "• **Heat (Q — Spontaneous microscopic energy transfer due to ΔT) vs. Work (W — Non-spontaneous macroscopic energy transfer due to force × displacement):** Both are measured in **Joules (J)** (1 cal = 4.186 J) and neither is a state function.\n• **Internal Energy (U — State Function, Page 85):** Total energy associated with the **random, disordered microscopic motion** of atoms and molecules (translational, rotational, and vibrational KE + intermolecular PE). *Bulk macroscopic kinetic energy of the whole system moving through space is NOT included in U!*\n• **Specific Heat Capacity (c) vs. Heat Capacity (C) (Page 86):**\n  - **Specific Heat (c):** Heat required to raise the temperature of **1 kg** of a substance by **1°C (or 1 K)**:\n    **Q = m · c · ΔT**  (SI unit of c: **J / (kg·K)** or **J / (kg·°C)**; for liquid water, **c_water = 4,186 J/(kg·°C) = 1.00 cal/(g·°C)**).\n  - **Heat Capacity (C = mc or nC):** Heat required to raise the temperature of an entire sample by 1°C (**Q = CΔT**).\n• **Latent Heat (Phase Change at CONSTANT Temperature — Page 86–88):**\n  - During a phase change (melting, freezing, boiling, condensing), **temperature remains 100% CONSTANT (ΔT = 0)** while internal potential energy changes:\n    **Q_L = ±m · L**  (SI unit of L: **J/kg**; `+` when heat is absorbed [melting/vaporizing], `-` when heat is released [freezing/condensing]).\n  - **1. Latent Heat of Fusion (L_f — Solid ↔ Liquid):** For water at 0°C, **L_f = 3.33 × 10⁵ J/kg (333.7 kJ/kg = 80 kcal/kg)**.\n  - **2. Latent Heat of Vaporization (L_v — Liquid ↔ Gas):** For water at 100°C, **L_v = 2.26 × 10⁶ J/kg (2,256 kJ/kg = 540 kcal/kg)**.\n• **Calorimetry Conservation Law (Insulated System — Page 85 & 88):**\n  **Q_lost by hotter object = Q_gained by cooler object** (or **∑ Q_i = 0**).",
+            "om": "• **Internal Energy (U)**: Anniisaa sochii maayikirooskooppii atoomotaa fi moolakiyulootaa (KE + PE keessoo).\n• **Specific Heat (c — Ho'iyyaan yeroo jijjiiramu)**:\n  **Q = mcΔT** (Yuunitii c: **J/(kg·K)**; bishaaniif **c = 4,186 J/(kg·°C) = 1 cal/(g·°C)**).\n• **Latent Heat (L — Jijjiirama Faalkaa Ho'iyyaa Dhaabbataa ΔT = 0 Irratti!)**:\n  **Q_L = ±mL** (Yuunitii L: **J/kg**).\n  1. **Latent Heat of Fusion (L_f — Cabbii ↔ Bishaan 0°C irratti)**: **L_f = 3.33 × 10⁵ J/kg = 80 cal/g**.\n  2. **Latent Heat of Vaporization (L_v — Bishaan ↔ Hurka 100°C irratti)**: **L_v = 2.26 × 10⁶ J/kg = 540 cal/g**.",
+            "am": "• **ውስጣዊ ጉልበት (Internal Energy U)**፦ የአቶሞችና ሞለኪውሎች የዘፈቀደ እንቅስቃሴና የውስጥ ፖเทንሻል ጉልበት ድምር።\n• **Specific Heat (c — የሙቀት መጠን ሲቀየር)**፦\n  **Q = mcΔT** (የc አሃድ፦ **J/(kg·K)**፤ ለውኃ **c = 4,186 J/(kg·°C) = 1 cal/(g·°C)**)።\n• **Latent Heat (L — በቋሚ የሙቀት መጠን ΔT = 0 ላይ የሚካሄድ የሁኔታ ለውጥ!)**፦\n  **Q_L = ±mL** (የL አሃድ፦ **J/kg**)።\n  1. **Latent Heat of Fusion (L_f — በረዶ ↔ ውኃ በ0°C)**፦ **L_f = 3.33 × 10⁵ J/kg = 80 cal/g**።\n  2. **Latent Heat of Vaporization (L_v — ውኃ ↔ እንፋሎት በ100°C)**፦ **L_v = 2.26 × 10⁶ J/kg = 540 cal/g**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Example 1, Page 87–88 & Review Q1–Q5, Page 97):\n1. **5-Step Ice (-10°C) to Steam (110°C) Workout:** Always add all **5 heat stages**: (1) Warm ice -10°C → 0°C (`mc_ice ΔT`), (2) Melt ice at 0°C (`mL_f`), (3) Warm water 0°C → 100°C (`mc_w ΔT`), (4) Boil water at 100°C (`mL_v`), (5) Heat steam 100°C → 110°C (`mc_steam ΔT`)! For **m = 40 g (0.04 kg)**, Q_tot = 0.196 + 3.2 + 4.0 + 21.6 + 0.192 = **29.188 kcal** (and for **m = 1 g** on Page 97 Q2, Q_tot = **729.7 cal ≈ 3,055 J**!).\n2. **Silver Bar (Page 97 Q1/Q4):** m = 0.525 kg, ΔT = 10°C, Q = 1,230 J ⇒ **c = Q / (mΔT) = 1,230 / (0.525 × 10) = 234.3 J/(kg·°C)**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 87–88 & 97): Cabbii **-10°C** gara hurka **110°C** jijjiiruuf tarkaanfii **5** walitti ida'i: (1) Cabbii -10→0°C, (2) Baqsuu 0°C (`mL_f`), (3) Bishaan 0→100°C, (4) Danfisuu 100°C (`mL_v`), (5) Hurka 100→110°C! (40 g = **29.188 kcal**; 1 g = **729.7 cal ≈ 3,055 J**).",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 87–88 & 97)፦ በረዶን ከ**-10°C** ወደ **110°C** እንፋሎት ለመቀየር **5ቱን ደረጃዎች** ደምር፦ (1) በረዶ -10→0°C፣ (2) ማቅለጥ በ0°C (`mL_f`)፣ (3) ውኃ 0→100°C፣ (4) ማፍላት በ100°C (`mL_v`)፣ (5) እንፋሎት 100→110°C! (ለ40 g = **29.188 kcal**፤ ለ1 g = **729.7 cal ≈ 3,055 J**)።"
+        }
+      },
+      {
+        "lesson_id": "phys_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Heat Transfer Mechanisms (Conduction, Convection, Radiation & Fire)",
+          "om": "Barnoota 3: Maloota Dabarsoo Ho'aa (Conduction, Convection, Radiation & Direct Burning)",
+          "am": "ትምህርት 3፡ የሙቀት መተላለፊያ መንገዶች (Conduction, Convection, Radiation & Direct Burning)"
+        },
+        "real_life_hook": {
+          "en": "☀️ The Inverse-Square Law of Thermal Radiation & Why Water Beats Sand as a Fire Extinguisher (Module Page 91–92):\n1. **Radiation Distance Trap (Page 91):** Radiant heat energy received decreases with the **SQUARE of the distance (I ∝ 1 / r²)**! So if an object is moved to **twice the distance (2r)** from a radiant heat source, it receives only **one-quarter (1/4)** of the heat energy!\n2. **Why Is Water Such an Effective Fire-Extinguishing Agent? (Page 92):** Because water has an exceptionally **high specific heat capacity** (4,186 J/kg·°C, much higher than sand) AND a massive **latent heat of vaporization**, allowing each kilogram of water to absorb a huge amount of heat from the fire!",
+          "om": "☀️ Seera Inverse-Square Radiation fi Maaliif Bishaan Ibidda Dhaamsuuf Filatama? (Fuula 91–92):\n1. **Kiyyoo Fageenya Radiation (Fuula 91)**: Anniisaan radiation fageenya iskuweeriidhaan hir'ata (**I ∝ 1 / r²**)! Kanaafuu fageenyi dachaa lama (**2r**) yoo ta'e, ho'i qaqqabu gara **1/4 (one-quarter)** tti gadi bu'a!\n2. **Bishaan fi Cirracha (Fuula 92)**: Bishaan **specific heat capacity baay'ee guddaa** (4,186 J/kg·°C) waan qabuuf, cirracha caalaa ho'a guddaa xuuxuun ibidda qabbaneessa!",
+          "am": "☀️ የRadiation ርቀት ሕግ እና ውኃ እሳትን ለማጥፋት ለምን ተመራጭ ሆነ? (ገጽ 91–92)፦\n1. **የRadiation ርቀት ወጥመድ (ገጽ 91)**፦ የጨረራ ሙቀት ከርቀቱ ስኩዌር ጋር በተቃራኒ ይቀንሳል (**I ∝ 1 / r²**)! ስለዚህ ርቀቱ በእጥፍ (**2r**) ሲጨምር የሚደርሰው ሙቀት ወደ **ሩብ (1/4)** ይቀንሳል!\n2. **ውኃ እና አሸዋ (ገጽ 92)**፦ ውኃ ከአሸዋ የበለጠ እጅግ ከፍተኛ **Specific heat capacity** (4,186 J/kg·°C) ስላለው ከፍተኛ ሙቀት በመምጠጥ እሳትን ያቀዘቅዛል!"
+        },
+        "key_points": [
+          {
+            "badge": "☀️ 4.5 The 4 Heat Transfer Mechanisms in the Module (Page 89–92)",
+            "en": "1. **Conduction (Most obvious in SOLIDS):**\n   - Heat travels through a body from particle to particle via **vibrations and collisions** (and **free electrons** in metals like copper, aluminum, and silver) **without bulk movement of matter**.\n   - All liquids (except **mercury**!) and gases are very poor conductors of heat. A **vacuum** is an extremely poor conductor (which is how a **Thermos / vacuum flask** prevents conduction and convection across its double wall!).\n2. **Convection (Occurs ONLY in LIQUIDS and GASES — Fluids):**\n   - Heat transfer by the **actual bulk movement of heated fluid particles** (heated fluid expands, becomes less dense, and rises while cooler denser fluid sinks to replace it, creating a **convection current**).\n3. **Radiation (Requires NO Medium — Travels Through Vacuum at Speed of Light):**\n   - Heat transfer via **electromagnetic waves** (infrared/light).\n   - **Black and dull surfaces** are the best absorbers AND best emitters (radiators) of thermal radiation!\n   - **White, shiny, silver surfaces** (like a firefighter's jacket) **reflect** radiant energy and do not heat up; clear glass **transmits** visible radiant energy.\n   - Obeys the **Inverse-Square Law**: at distance 2d, intensity is **1/4**.\n4. **Direct Burning:** Physical contact of a flame with available fuel along a line of fuel.",
+            "om": "• **Maloota Dabarsoo Ho'aa 4n (Fuula 89–92)**:\n  1. **Conduction (Jajjaboo / Solids keessatti)**: Sochii fi rukuttaa suudoowwanii fi *free electrons* (sibiilota keessatti) tiin darba. Dhangala'oon (**mercury**'n alatti!) fi gaasonni poor conductors dha.\n  2. **Convection (Dhangala'oo fi Gaasota QOFA keessatti)**: Sochii suudoowwan ho'anii ol-ka'aniin (*convection currents*) darba.\n  3. **Radiation (Medium HIN barbaadu — Vacuum keessa darba)**: Dambalii elektiroomaagneetikiitiin darba. Halluun **gurraachi fi dull** ho'a sirriitti xuuxa; halluun **adii fi calaqqisaan (shiny silver)** immoo ho'a calaqqisiisa (reflects)! Seera **1/r²** hordofa.\n  4. **Direct Burning**: Qaamaan wal-tuquu arraba ibiddaa fi boba'aa.",
+            "am": "• **4ቱ የሙቀት መተላለፊያ መንገዶች (ገጽ 89–92)**፦\n  1. **Conduction (በጠጣር / Solids ውስጥ)**፦ በቅንጣቶች እርግብግቢትና በነፃ ኤሌክትሮኖች (በብረቶች ውስጥ) ይተላለፋል። ከ**ሜርኩሪ (mercury)** በስተቀር ሁሉም ፈሳሾችና ጋዞች ደካማ አስተላላፊዎች ናቸው።\n  2. **Convection (በፈሳሾችና በጋዞች ውስጥ ብቻ)**፦ የሞቁት ቅንጣቶች ራሳቸው ወደ ላይ በመንቀሳቀስ (*convection currents*) የሚፈጥሩት የሙቀት ሽግግር ነው።\n  3. **Radiation (ምንም አካል/Medium አይፈልግም — በቫክዩም ውስጥ ያልፋል)**፦ በኤሌክትሮማግኔቲክ ሞገድ ይተላለፋል። **ጥቁርና ሻካራ (black/dull)** ገጽታዎች ምርጥ መጣጮች ሲሆኑ፣ **ነጭና አንጸባራቂ (shiny silver)** ገጽታዎች ግን ጨረሩን ያንጸባርቃሉ! የ**1/r²** ሕግን ይከተላል።\n  4. **Direct Burning**፦ የእሳት ነበልባል ከነዳጅ ጋር በቀጥታ በመነካካት መዛመት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Which is the ONLY liquid that is a good conductor of heat? **Mercury** (because it is a liquid metal — Page 90)!",
+          "om": "🦅 Furtuu Qormaataa: Dhangala'oon ho'a sirriitti dabarsu (good conductor) tokkichi eenyu? **Mercury** (Fuula 90)!",
+          "am": "🦅 የፈተና ቁልፍ፦ ጥሩ የሙቀት አስተላላፊ የሆነው ብቸኛው ፈሳሽ ማን ነው? **ሜርኩሪ (Mercury)** (ገጽ 90)!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch4_l4",
+        "title": {
+          "en": "Lesson 4: The First Law of Thermodynamics (ΔU = Q + W) & The 6 Processes",
+          "om": "Barnoota 4: Seera 1ffaa Thermodynamics (ΔU = Q + W) fi Adeemsota 6n",
+          "am": "ትምህርት 4፡ የመጀመሪያው የቴርሞዳይናሚክስ ሕግ (ΔU = Q + W) እና 6ቱ ሂደቶች"
+        },
+        "real_life_hook": {
+          "en": "📐 Solving the Cyclic PV Triangle on Page 98 (Review Question 11): Look at the cyclic PV diagram on Page 98 where a gas goes around triangle **A → B → C → A** (clockwise, from V_A = 6 m³ to V_C = 10 m³ and P_C = 2 kPa to P_B = 8 kPa):\n• In any complete **cyclic process**, **ΔU = 0**, so **Q_net = -W_on = W_by = Area enclosed by the triangle**!\n• Area of triangle = **½ × base × height = ½ × (10 - 6 m³) × (8 - 2 kPa) = ½ × 4 m³ × 6,000 Pa = 12,000 J = 12 kJ**!\n• **(a) Clockwise path ABCA** (expansion A→B at higher pressure than compression B→C→A): Net work is done BY the gas, so **Q_net = +12 kJ** enters the system!\n• **(b) Reversed path ACBA** (counterclockwise): **Q_net = -12 kJ** leaves the system!",
+          "om": "📐 Furmaata Gaaffii 11 Fuula 98 (Cyclic PV Triangle ABCA): Fakkii 1 Fuula 98 irratti gaasiin rog-sadee **A → B → C → A** (V = 6 m³ hanga 10 m³, P = 2 kPa hanga 8 kPa) keessa naanna'a:\n• **Cyclic process** kamiyyuu keessatti **ΔU = 0** waan ta'eef, **|Q_net| = |W| = Bal'ina rog-sadee (Area of triangle)**!\n• **Area = ½ × base × height = ½ × (10 - 6 m³) × (8 - 2 kPa) = ½ × 4 × 6,000 Pa = 12,000 J = 12 kJ**!\n• **(a) Daandii ABCA (Clockwise)**: **Q_net = +12 kJ**; **(b) Daandii ACBA (Faallaa)**: **Q_net = -12 kJ**!",
+          "am": "📐 የገጽ 98 ጥያቄ 11 መፍትሔ (Cyclic PV Triangle ABCA)፦ በገጽ 98 ምስል 1 ላይ ጋዙ በሶስት ማዕዘኑ **A → B → C → A** (ከV = 6 m³ እስከ 10 m³፣ ከP = 2 kPa እስከ 8 kPa) ይዞራል፦\n• በማንኛውም **Cyclic process** ውስጥ **ΔU = 0** ስለሆነ፣ **|Q_net| = |W| = የሶስት ማዕዘኑ ስፋት (Area)**!\n• **Area = ½ × base × height = ½ × (10 - 6 m³) × (8 - 2 kPa) = ½ × 4 × 6,000 Pa = 12,000 J = 12 kJ**!\n• **(a) በABCA አቅጣጫ (Clockwise)**፦ **Q_net = +12 kJ**፤ **(b) በተቃራኒው ACBA**፦ **Q_net = -12 kJ**!"
+        },
+        "key_points": [
+          {
+            "badge": "⚙️ 4.6 The First Law of Thermodynamics (ΔU = Q + W) & Sign Conventions (Page 92–96)",
+            "en": "• **First Law of Thermodynamics (Conservation of Energy — Page 92):**\n  **ΔU = Q + W**\n  *(Where **W = -PΔV** is the work done **ON** the system! Note: Although **Q** and **W** both depend on the thermodynamic path taken, **ΔU = U_f - U_i is 100% PATH-INDEPENDENT** [state function]!).*\n• **Sign Conventions (CRITICAL for Exam Problems!):**\n  - **Q > 0 (+):** Heat **enters (is absorbed by)** the system.\n  - **Q < 0 (-):** Heat **leaves (is released by)** the system.\n  - **W > 0 (+):** Work is done **ON** the system (gas is **compressed**, ΔV < 0).\n  - **W < 0 (-):** Work is done **BY** the system (gas **expands**, ΔV > 0).\n• **The 6 Special Thermodynamic Processes (Pages 93–96):**\n  1. **Isolated System:** **Q = 0** and **W = 0**  ⇒  **ΔU = 0** (Internal energy U is constant).\n  2. **Cyclic Process** (returns to initial state): **ΔU = 0**  ⇒  **Q = -W**.\n  3. **Isochoric (Isovolumetric / Constant Volume, ΔV = 0):** **W = 0**  ⇒  **ΔU = Q** (all heat entering goes into ΔU).\n  4. **Adiabatic Process (No heat exchange, Q = 0):** **ΔU = W**.\n     - *Adiabatic Free Expansion (into a vacuum, Page 96):* **Q = 0 AND W = 0  ⇒  ΔU = 0** (temperature of an ideal gas does not change!).\n  5. **Isothermal Process (Constant Temperature, ΔT = 0):** For an ideal gas, **ΔU = 0**  ⇒  **Q = -W**.\n     - Work done **ON** an ideal gas during isothermal process (Page 93 & 96):\n       **W = nRT ln(V_i / V_f) = -nRT ln(V_f / V_i)**!\n  6. **Isobaric Process (Constant Pressure, ΔP = 0):**\n     - Work done **ON** the gas: **W = -PΔV = -P(V_f - V_i)** (Area under the PV graph). First Law: **ΔU = Q - PΔV**.",
+            "om": "• **First Law of Thermodynamics (Fuula 92–96)**:\n  **ΔU = Q + W** (bakka **W = -PΔV** hojii sirna IRRATTI [ON the system] hojjetame bakka bu'utti!).\n  - **Mallattoo**: Ho'i yoo seenu **Q > 0**, yoo ba'u **Q < 0**; gaasiin yoo dhiibamu (compressed, ΔV < 0) **W > 0**, yoo babal'atu (expands, ΔV > 0) **W < 0**! **Q** fi **W** daandii (path) irratti hundaa'u, garuu **ΔU daandii irratti HIN hundaa'u (path-independent)**!\n• **Adeemsota 6n**:\n  1. **Isolated**: Q = 0, W = 0 ⇒ **ΔU = 0**.\n  2. **Cyclic**: **ΔU = 0 ⇒ Q = -W**.\n  3. **Isochoric (Isovolumetric, ΔV = 0)**: **W = 0 ⇒ ΔU = Q**.\n  4. **Adiabatic (Q = 0)**: **ΔU = W** (*Adiabatic free expansion*: Q = 0, W = 0 ⇒ ΔU = 0!).\n  5. **Isothermal (ΔT = 0)**: **ΔU = 0 ⇒ Q = -W**, bakka **W = nRT ln(V_i / V_f)**.\n  6. **Isobaric (ΔP = 0)**: **W = -P(V_f - V_i)** fi **ΔU = Q - PΔV**.",
+            "am": "• **የመጀመሪያው የቴርሞዳይናሚክስ ሕግ (ገጽ 92–96)**፦\n  **ΔU = Q + W** (እዚህ **W = -PΔV** በሥርዓቱ **ላይ [ON the system]** የተሠራ ሥራ ነው!)።\n  - **የምልክት ሕግ**፦ ሙቀት ሲገባ **Q > 0**፣ ሲወጣ **Q < 0**፤ ጋዙ ሲታመቅ (compressed, ΔV < 0) **W > 0**፣ ሲለጠጥ (expands, ΔV > 0) **W < 0**! **Q** እና **W** በመንገዱ (path) ላይ ይወሰናሉ፣ **ΔU ግን በመንገዱ ላይ አይወሰንም (path-independent)**!\n• **6ቱ የቴርሞዳይናሚክስ ሂደቶች**፦\n  1. **Isolated**፦ Q = 0, W = 0 ⇒ **ΔU = 0**።\n  2. **Cyclic**፦ **ΔU = 0 ⇒ Q = -W**።\n  3. **Isochoric (Isovolumetric, ΔV = 0)**፦ **W = 0 ⇒ ΔU = Q**።\n  4. **Adiabatic (Q = 0)**፦ **ΔU = W** (*Adiabatic free expansion*፦ Q = 0, W = 0 ⇒ ΔU = 0!)።\n  5. **Isothermal (ΔT = 0)**፦ **ΔU = 0 ⇒ Q = -W**፣ እዚህ **W = nRT ln(V_i / V_f)**።\n  6. **Isobaric (ΔP = 0)**፦ **W = -P(V_f - V_i)** እና **ΔU = Q - PΔV**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Solving Review Questions 6, 7 & 9 on Page 97 in Seconds!):\n1. **Question 6 (Path-Independence of ΔU):** System absorbs Q = +35 J and does 11 J of work (W = -11 J), with U_i = 205 J:\n   • **(a) ΔU = 35 - 11 = +24 J  ⇒  U_f = 205 + 24 = 229 J**!\n   • **(b)** Along a DIFFERENT path to the SAME final state (**ΔU is still +24 J!**) where the gas does 15 J of work (W = -15 J): 24 = Q - 15 ⇒ **Q = +39 J**!\n2. **Question 7 & 10:** Gas compressed at P = 0.800 atm = 8.104 × 10⁴ Pa from V_i = 9.00 L to V_f = 2.00 L (ΔV = -7.00 L = -7.00 × 10⁻³ m³) while 400 J leaves by heat (Q = -400 J):\n   • **(a) W_on = -PΔV = -(8.104 × 10⁴)(-7.00 × 10⁻³) = +567.3 J**!\n   • **(b) ΔU = Q + W = -400 + 567.3 = +167.3 J**!\n3. **Question 9:** Internal energy decreases by 500 J (**ΔU = -500 J**) while 220 J of work is done ON the system (**W = +220 J**): -500 = Q + 220 ⇒ **Q = -720 J** (720 J of heat leaves the system)!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 4 Q6, Q7 & Q9 (Fuula 97):\n1. **Q6**: Q = +35 J, W = -11 J, U_i = 205 J ➔ **(a) ΔU = +24 J, U_f = 229 J**; **(b)** Daandii biraa irratti ΔU = +24 J hin jijjiiramu, W = -15 J ⇒ **Q = 24 + 15 = +39 J**!\n2. **Q7**: P = 0.8 atm = 8.104 × 10⁴ Pa, ΔV = -7 × 10⁻³ m³, Q = -400 J ➔ **(a) W = -PΔV = +567.3 J**; **(b) ΔU = -400 + 567.3 = +167.3 J**!\n3. **Q9**: ΔU = -500 J, W = +220 J ➔ **Q = ΔU - W = -500 - 220 = -720 J**!",
+          "am": "🦅 የምዕራፍ 4 ክለሳ ጥያቄ 6፣ 7 እና 9 ቁልፍ (ገጽ 97)፦\n1. **Q6**፦ Q = +35 J, W = -11 J, U_i = 205 J ➔ **(a) ΔU = +24 J, U_f = 229 J**፤ **(b)** በሌላ መንገድ ወደ ተመሳሳይ መድረሻ ስለሄደ ΔU = +24 J አይቀየርም፣ W = -15 J ⇒ **Q = 24 + 15 = +39 J**!\n2. **Q7**፦ P = 0.8 atm = 8.104 × 10⁴ Pa, ΔV = -7 × 10⁻³ m³, Q = -400 J ➔ **(a) W = -PΔV = +567.3 J**፤ **(b) ΔU = -400 + 567.3 = +167.3 J**!\n3. **Q9**፦ ΔU = -500 J, W = +220 J ➔ **Q = ΔU - W = -500 - 220 = -720 J**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'Whenever heat Q is added to a system, its temperature MUST increase, and if a gas expands without heat exchange (Q = 0), its temperature remains constant.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Yeroo hunda ho'i Q sirna tokkotti yoo dabalame ho'iyyaan isaa ni dabala; akkasumas gaasiin Q = 0 irratti yoo babal'ate ho'iyyaan isaa hin jijjiiramu.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ወደ አንድ ሥርዓት ሙቀት Q በተጨመረ ቁጥር የሙቀት መጠኑ የግድ ይጨምራል፤ እንዲሁም አንድ ጋዝ ያለ ሙቀት ልውውጥ (Q = 0) ሲለጠጥ የሙቀት መጠኑ አይቀየርም።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) During a **phase change** (melting or boiling) OR an **isothermal expansion**, heat Q is added while **temperature remains 100% CONSTANT (ΔT = 0)**! (2) When a gas expands against a piston adiabatically (**Q = 0**), it does work (W < 0), so **ΔU = W < 0** and its temperature **DROPS** (except in an adiabatic *free* expansion into a vacuum where W = 0)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Yeroo jijjiirama faalkaa (**phase change**) ykn **isothermal expansion**, ho'i Q ni seena garuu **ho'iyyaan HIN jijjiiramu (ΔT = 0)**! (2) Adeemsa **Adiabatic (Q = 0)** keessatti gaasiin yeroo piston dhiibee babal'atu (W < 0), **ΔU = W < 0** waan ta'eef ho'iyyaan isaa ni **HIR'ATA**!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) በ**ሁኔታ ለውጥ (phase change)** ወይም በ**Isothermal expansion** ወቅት ሙቀት Q ቢገባም **የሙቀት መጠኑ ግን በፍጹም አይቀየርም (ΔT = 0)**! (2) በ**Adiabatic (Q = 0)** ሂደት ውስጥ ጋዙ ፒስተኑን ገፍቶ ሲለጠጥ (W < 0)፣ **ΔU = W < 0** ስለሚሆን የሙቀት መጠኑ **ይቀንሳል**!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Expansion Coefficients, First Law & Adiabatic Free Expansion",
+        "prompt": {
+          "en": "(1) How do the areal (β) and volume (γ) expansion coefficients relate to linear expansion (α)? (2) In which thermodynamic process does ΔU = Q? (3) What are Q, W, and ΔU in the adiabatic free expansion of a gas?",
+          "om": "(1) β fi γ akkamitti α waliin wal-qabatu? (2) Adeemsa thermodynamics kam keessatti ΔU = Q ta'a? (3) Adiabatic free expansion keessatti Q, W fi ΔU meeqa?",
+          "am": "(1) β እና γ ከα ጋር እንዴት ይዛመዳሉ? (2) ΔU = Q የሚሆነው በየትኛው የቴርሞዳይናሚክስ ሂደት ነው? (3) በAdiabatic free expansion ውስጥ Q, W እና ΔU ስንት ናቸው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **β = 2α** and **γ = 3α**.\n(2) **Isochoric (Isovolumetric / Constant-Volume) process** (since ΔV = 0 ⇒ W = 0 ⇒ ΔU = Q).\n(3) **Q = 0, W = 0, and ΔU = 0**!",
+          "om": "✅ (1) **β = 2α** fi **γ = 3α**.\n(2) **Isochoric (Isovolumetric) process** (W = 0 ⇒ ΔU = Q).\n(3) **Q = 0, W = 0, fi ΔU = 0**!",
+          "am": "✅ (1) **β = 2α** እና **γ = 3α**።\n(2) **Isochoric (Isovolumetric) ሂደት** (W = 0 ⇒ ΔU = Q)።\n(3) **Q = 0, W = 0 እና ΔU = 0**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

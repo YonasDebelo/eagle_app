@@ -1,0 +1,416 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "PHIL 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 2: Basic Concepts of Logic",
+      "om": "Boqonnaa 2: Yaad-rimeewwan Bu'uuraa Loojikii",
+      "am": "ምዕራፍ 2፡ የሎጂክ መሠረታዊ ጽንሰ-ሐሳቦች"
+    },
+    "mission": {
+      "en": "Master the anatomy of arguments, separate genuine arguments from clever look-alikes (like explanations and conditional statements), and evaluate any claim using the precision tools of Validity, Soundness, Strength, and Cogency.",
+      "om": "Caasaa falmii (argument) adda baafachuu, falmii dhugaa fi himoota falmii fakkaatan (kanneen akka ibsaa fi himoota haalaa) gargari baasuu, akkasumas madaallii Sirrummaa (Validity), Dhugummaa (Soundness), Cimina (Strength) fi Amanamummaa (Cogency) fayyadamuun madaaluu.",
+      "am": "የሙግትን (argument) መዋቅር መረዳት፣ እውነተኛ ሙግቶችን ከሚመስሉ ነገር ግን ሙግት ካልሆኑ አረፍተ ነገሮች (እንደ ማብራሪያና ሁኔታዊ አረፍተ ነገሮች) መለየት፣ እና በተገቢነት (Validity)፣ በጤናማነት (Soundness)፣ በጥንካሬ (Strength) እና በአሳማኝነት (Cogency) መመዘን።"
+    },
+    "root_foundation": {
+      "en": "If Chapter 1 gave us the map of Philosophy, Chapter 2 builds the engine: Logic. Why does this chapter exist? Because in everyday life, politics, and university exams, people constantly mix up opinions, emotional rants, and explanations with actual proof. Before you can judge whether someone is right or wrong, you must first know: (1) Are they actually giving an argument with evidence (premises) and a target (conclusion)? (2) Are they claiming 100% certainty (Deduction) or high probability (Induction)? and (3) Does their evidence actually force the conclusion to follow?",
+      "om": "Boqonnaan 1 kaartaa Falaasamaa nuuf laateera; Boqonnaan 2 immoo motara isaa—Loojikii—ijaara. Boqonnaan kun maaliif barbaachise? Jireenya guyyuu, siyaasaa fi qormaata yunivarsiitii keessatti namoonni yaada dhuunfaa, miira fi ibsa ragaa dhugaa waliin walitti maku. Namni tokko sirrii ykn dogoggora ta'uu isaa murteessuun dura: (1) Dhugumaan ragaa (premises) fi xumura (conclusion) dhiyeessaa jiruu? (2) Mirkanii 100% (Deduction) moo carraa olaanaa (Induction) himatu? (3) Ragaan isaanii dhugumaan xumura sana ni dirqisiisaa? kan jedhu adda baafachuu qabda.",
+      "am": "ምዕራፍ 1 የፍልስፍናን ካርታ ሰጥቶናል፤ ምዕራፍ 2 ደግሞ ሞተሩን ማለትም ሎጂክን ይገነባል። ይህ ምዕራፍ ለምን አስፈለገ? በዕለት ተዕለት ሕይወትና በዩኒቨርሲቲ ፈተናዎች ሰዎች ተራ አስተያየቶችንና ማብራሪያዎችን ከእውነተኛ ማስረጃ ጋር ስለሚያምታቱ ነው። አንድን ሐሳብ ከመመዘንህ በፊት፦ (1) በእርግጥ መነሻ ማስረጃ (Premise) እና መድረሻ (Conclusion) ያለው ሙግት ነው? (2) የ100% እርግጠኝነት (Deduction) ወይስ የዕድል/ይሆናል (Induction) ሙግት ነው? (3) ማስረጃውስ መደምደሚያውን ያስገድዳል? የሚለውን መለየት አለብህ።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🧱",
+        "title_en": "1. Argument Anatomy (Statements, Premises & Conclusions)",
+        "title_om": "1. Caasaa Falmii (Himoota, Ragaawwan fi Xumura)",
+        "title_am": "1. የሙግት መዋቅር (አረፍተ ነገሮች፣ መነሻዎች እና መደምደሚያ)"
+      },
+      {
+        "icon": "🎭",
+        "title_en": "2. Non-Arguments & Look-Alikes (Explanations & Conditionals)",
+        "title_om": "2. Kanneen Falmii Hin Taane (Ibsaa fi Himoota Haalaa)",
+        "title_am": "2. ሙግት ያልሆኑ ተመሳሳይ አረፍተ ነገሮች (ማብራሪያና ሁኔታዊ ቃላት)"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "3. Deductive vs. Inductive Arguments (Necessity vs. Probability)",
+        "title_om": "3. Falmii Deductive fi Inductive (Dirqama vs. Carraa)",
+        "title_am": "3. ዲዳክቲቭ እና ኢንዳክቲቭ ሙግቶች (እርግጠኝነት እና ዕድል)"
+      },
+      {
+        "icon": "🏛️",
+        "title_en": "4. Deductive Evaluation: Validity & Soundness",
+        "title_om": "4. Madaallii Deductive: Sirrummaa (Validity) fi Dhugummaa (Soundness)",
+        "title_am": "4. የዲዳክቲቭ ምዘና፦ ተገቢነት (Validity) እና ጤናማነት (Soundness)"
+      },
+      {
+        "icon": "📊",
+        "title_en": "5. Inductive Evaluation: Strength & Cogency",
+        "title_om": "5. Madaallii Inductive: Cimina (Strength) fi Amanamummaa (Cogency)",
+        "title_am": "5. የኢንዳክቲቭ ምዘና፦ ጥንካሬ (Strength) እና አሳማኝነት (Cogency)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Haramaya Midterm Trap)",
+      "question": {
+        "en": "Suppose an argument has two FALSE premises and a FALSE conclusion: 'All dogs are reptiles. All reptiles can fly. Therefore, all dogs can fly.' In logic, can this argument be VALID?",
+        "om": "Falmiin tokko ragaawwan (premises) SOBAA lamaa fi xumura (conclusion) SOBAA tokko qaba haa jennu: 'Saroonni hundi munyuuqoodha. Munyuuqoonni hundi ni balali'u. Kanaafuu, saroonni hundi ni balali'u.' Loojikii keessatti falmiin kun SIRRII (VALID) ta'uu danda'aa?",
+        "am": "አንድ ሙግት ሁለት የሐሰት መነሻዎች እና አንድ የሐሰት መደምደሚያ ቢኖረው፦ 'ሁሉም ውሾች ተሳቢ እንስሳት ናቸው። ሁሉም ተሳቢ እንስሳት ይበራሉ። ስለዚህ ሁሉም ውሾች ይበራሉ።' በሎጂክ ይህ ሙግት ተገቢ (VALID) ሊሆን ይችላል?"
+      },
+      "options": [
+        "A) No — an argument with false statements can never be valid.",
+        "B) Yes — Validity only checks IF the premises were true, would the conclusion be forced to follow.",
+        "C) It is Invalid, because dogs cannot fly in real life.",
+        "D) It is a Strong Inductive argument."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Welcome to the #1 Haramaya Midterm & COC trap! In Logic, 'Valid' does NOT mean 'True in real life.' Validity is purely about the structural connection: IF all dogs were reptiles, and IF all reptiles flew, then all dogs WOULD HAVE to fly! Only ONE combination is impossible for a Valid argument: True Premises + False Conclusion.",
+        "om": "✅ Deebii Sirrii: B! Kiyyoo qormaata Haramaya fi COC #1ffaa baga barte! Loojikii keessatti 'Valid' jechuun 'qabatamaan dhugaa' jechuu MITI. Validity'n hariiroo caasaa qofa ilaala: OSOO ragaawwan sun dhugaa ta'anii, xumurichi dirqamaan ni hordofaa? Walitti dhufeenyi falmii Valid keessatti GONKUMAA hin danda'amne tokko qofa: Ragaa Dhugaa (True Premises) + Xumura Sobaa (False Conclusion).",
+        "am": "✅ ትክክለኛ መልስ፡ B! እንኳን ወደ ሐረማያ ሚድተርም እና COC ቁጥር 1 ወጥመድ በደህና መጡ! በሎጂክ 'Valid' ማለት 'በገሃዱ ዓለም እውነት የሆነ' ማለት አይደለም። Validity የሚለካው የቅርጽ ትስስሩን ብቻ ነው፦ መነሻዎቹ እውነት ቢሆኑ ኖሮ መደምደሚያው በግድ ይከተል ነበር ወይ? የሚለውን ብቻ ያያል። በValid ሙግት ውስጥ ፈጽሞ የማይቻለው አንድ ጥምረት ብቻ ነው፦ እውነተኛ መነሻዎች (True Premises) + የሐሰት መደምደሚያ (False Conclusion)።"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "ch2_l1",
+        "title": {
+          "en": "Lesson 1: Logic, Arguments, Premises & Conclusions",
+          "om": "Barnoota 1: Loojikii, Falmii, Ragaawwan (Premises) fi Xumura (Conclusion)",
+          "am": "ትምህርት 1፡ ሎጂክ፣ ሙግት፣ መነሻዎች (Premises) እና መደምደሚያ (Conclusion)"
+        },
+        "real_life_hook": {
+          "en": "📱 Campus Dorm Scenario: Your roommate says, 'You should study Chapter 2 tonight, because the Logic quiz is tomorrow morning and Chapter 2 carries 15 points.' Notice how they didn't just shout an opinion—they gave a target claim ('You should study Chapter 2 tonight') backed by two pieces of evidence. You just witnessed a logical argument!",
+          "om": "📱 Fakkeenya Doormii: Hiriyyaan doormii kee, 'Qormaanni Loojikii boru ganama waan ta'eef, akkasumas Boqonnaan 2 qabxii 15 waan qabuuf, edana Boqonnaa 2 qo'achuu qabda' siin jedhe. Callisee yaada darbachuu osoo hin taane, xumura tokko ('Boqonnaa 2 qo'achuu qabda') ragaa lamaan deeggare. Kun falmii loojikiiti!",
+          "am": "📱 የዶርም ምሳሌ፦ የዶርም ጓደኛህ 'ነገ ጠዋት የሎጂክ ፈተና ስላለ እና ምዕራፍ 2 ከ15 ነጥብ ስለሚይዝ፣ ዛሬ ማታ ምዕራፍ 2ን ማጥናት አለብህ' አለህ። ዝም ብሎ አስተያየት መስጠት ሳይሆን አንድን የመጨረሻ ሐሳብ በሁለት ማስረጃዎች ደግፎ አቀረበ። ይህ ሎጂካዊ ሙግት (Argument) ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧱 Statement (Proposition)",
+            "en": "A sentence that is either TRUE or FALSE (has a truth value). Questions ('Where is the library?'), commands ('Close the door!'), proposals ('Let us study'), and exclamations ('Wow!') are NOT statements and can NEVER be part of an argument.",
+            "om": "Hima DHUGAA ykn SOBA ta'uu danda'u (truth value qabu). Gaaffii ('Mana kitaabaa eessa?'), ajaja ('Balbala cufi!'), yaada dhiyeessuu fi raajeffannoon hima (statement) MITI; kanaafuu qaama falmii ta'uu hin danda'an.",
+            "am": "እውነት ወይም ሐሰት መሆን የሚችል አረፍተ ነገር (Statement) ይባላል። ጥያቄዎች፣ ትዕዛዞች፣ ግብዣዎች እና አጋኖዎች እውነት ወይም ሐሰት መባል ስለማይችሉ የሙግት አካል መሆን አይችሉም።"
+          },
+          {
+            "badge": "🎯 Premise vs. Conclusion",
+            "en": "• Premises: The statements that set forth the reasons or evidence.\n• Conclusion: The single statement that the evidence is claimed to support or imply.",
+            "om": "• Premises (Ragaawwan): Himoota sababa ykn ragaa dhiyeessan.\n• Conclusion (Xumura): Hima ragaawwan dhiyaataniin deeggarame ykn mirkanaa'uuf kaayyeffame.",
+            "am": "• Premises (መነሻዎች)፦ ምክንያት ወይም ማስረጃ ሆነው የሚቀርቡ አረፍተ ነገሮች።\n• Conclusion (መደምደሚያ)፦ በማስረጃዎቹ የተደገፈው የመጨረሻ ዋና ሐሳብ።"
+          },
+          {
+            "badge": "🧭 Indicator Words (Crucial for Exams!)",
+            "en": "• Conclusion Indicators: Therefore, wherefore, thus, consequently, we may infer, accordingly, we may conclude, it must be that, for this reason, so, entails that, hence, it follows that, as a result.\n• Premise Indicators: Since, as indicated by, because, for, in that, may be inferred from, as, given that, seeing that, for the reason that, inasmuch as, owing to.\n⚠️ EXAM TRAP: 'For this reason' is a CONCLUSION indicator, whereas 'For the reason that' and standalone 'For' are PREMISE indicators!",
+            "om": "• Agarsiistota Xumuraa (Conclusion Indicators): Therefore, thus, consequently, hence, so, it follows that, we may infer, for this reason.\n• Agarsiistota Ragaa (Premise Indicators): Since, because, for, as, given that, seeing that, inasmuch as, for the reason that, may be inferred from.\n⚠️ KIYYOO QORMAATAA: 'For this reason' agarsiiftuu XUMURAA yoo ta'u, 'For the reason that' fi 'For' immoo agarsiiftota RAGAATI!",
+            "am": "• የመደምደሚያ ጠቋሚ ቃላት (Conclusion Indicators)፦ Therefore, thus, consequently, hence, so, we may infer, for this reason.\n• የመነሻ ጠቋሚ ቃላት (Premise Indicators)፦ Since, because, for, as, given that, seeing that, inasmuch as, for the reason that, may be inferred from.\n⚠️ የፈተና ወጥመድ፦ 'For this reason' የመደምደሚያ ጠቋሚ ሲሆን፣ 'For the reason that' እና 'For' ግን የመነሻ (Premise) ጠቋሚዎች ናቸው!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Rule: Never find the premises first! Always hunt for the CONCLUSION first (ask: 'What is the speaker trying to convince me of?'). Once you lock the conclusion, everything else supporting it is a premise.",
+          "om": "🦅 Seera Risaa: Dura ragaa (premise) hin barbaadin! Yeroo hunda dura XUMURA (CONCLUSION) barbaadi ('Barreessichi maal na amansiisuu barbaada?' jedhii gaafadhu). Xumura erga adda baafattee booda kan isa deeggaru hundi ragaadha.",
+          "am": "🦅 የንስር ሕግ፦ መቼም መነሻውን (Premise) አስቀድመህ አትፈልግ! ሁሌም መጀመሪያ መደምደሚያውን (Conclusion) ፈልግ ('ጸሐፊው ምን ሊያሳምነኝ ነው የሚሞክረው?' ብለህ ጠይቅ)።"
+        }
+      },
+      {
+        "lesson_id": "ch2_l2",
+        "title": {
+          "en": "Lesson 2: Recognizing Non-Arguments (Explanations & Conditionals)",
+          "om": "Barnoota 2: Himoota Falmii Hin Taane Adda Baasuu (Ibsaa fi Himoota Haalaa)",
+          "am": "ትምህርት 2፡ ሙግት ያልሆኑ ምንባቦችን መለየት (ማብራሪያና ሁኔታዊ አረፍተ ነገሮች)"
+        },
+        "real_life_hook": {
+          "en": "🔍 The 'Because' Trap: Look at this sentence: 'Water freezes at 0°C because its molecules slow down and form crystal bonds.' It has the word 'because'! Is it an argument? NO! Nobody is trying to prove that water freezes—everyone already knows water freezes! It is an EXPLANATION of WHY it happens.",
+          "om": "🔍 Kiyyoo Jecha 'Because': Hima kana ilaali: 'Bishaan 0°C irratti cabbii ta'a, sababiin isaas (because) molakiyuloonni isaa suuta socho'uun walitti qabamu.' Jecha 'because' of keessaa qaba! Garuu falmiidhaa? LAKKI! Bishaan cabbii ta'uu isaa namuu ni beeka; kanaafuu kun IBSA (EXPLANATION) malee falmii miti.",
+          "am": "🔍 የ'Because' ወጥመድ፦ 'ውኃ በ0°C ይበγዳል ምክንያቱም (because) ሞለኪውሎቹ ስለሚቀዘቅዙ' የሚለውን ዓረፍተ ነገር ተመልከት። 'Because' የሚል ቃል አለው! ግን ሙግት ነው? አይደለም! ውኃ እንደሚበγድ ማንም ስለሚያውቅ ይህ ለምን እንደተፈጠረ የሚገልጽ ማብራሪያ (Explanation) እንጂ ሙግት አይደለም።"
+        },
+        "key_points": [
+          {
+            "badge": "🔬 Argument vs. Explanation (Top Exam Question!)",
+            "en": "• An Argument tries to prove THAT something is true (the conclusion is controversial or not yet accepted).\n• An Explanation tries to show WHY something happened (the event being explained—the Explanandum—is already an accepted fact, and the Explanans gives the cause).",
+            "om": "• Falmiin (Argument) wanti tokko dhugaa TA'UU ISAA mirkaneessuuf yaala.\n• Ibsi (Explanation) immoo wanti namuu dhugaa ta'uu isaa beeku tokko (Explanandum) MAALIIF akka uumame (Explanans) ibsa.",
+            "am": "• ሙግት (Argument) አንድ አከራካሪ ነገር እውነት መሆኑን ለማረጋገጥ ይሞክራል።\n• ማብራሪያ (Explanation) ግን አስቀድሞ የታወቀና ተቀባይነት ያለው ክስተት (Explanandum) ለምን እንደተፈጠረ ምክንያቱን (Explanans) ያስረዳል።"
+          },
+          {
+            "badge": "🔗 Conditional Statements ('If... then...')",
+            "en": "A single conditional statement ('If you study hard, then you will pass Logic') is NOT an argument! Neither the Antecedent ('If...' part) nor the Consequent ('then...' part) is asserted to be true—it only asserts an 'if-then' link.\n• Necessary vs. Sufficient Conditions:\n  - 'A is a sufficient condition for B' means: A's occurrence is all that is needed for B (If A, then B). Example: Being a dog is sufficient for being an animal.\n  - 'A is a necessary condition for B' means: B cannot occur without A (If not A, then not B). Example: Oxygen is necessary for human life, and having four sides is necessary for being a square.",
+            "om": "Himni haalaa tokko ('Yooimsitee qo'atte, Loojikii ni darbaa' / 'If... then...') falmii MITI! Kutaa 'If...' (Antecedent) fi kutaa 'then...' (Consequent) keessaa kamuu dhugaa ta'uun isaa hin mirkanoofne.\n• Haala Ga'aa (Sufficient) vs. Haala Barbaachisaa (Necessary):\n  - 'A'n B'f haala ga'aadha (Sufficient)' jechuun: A'n argamuun qofti B'n akka argamu taasisa (fakkeenyaaf: Saree ta'uun bineelda ta'uuf ga'aadha).\n  - 'A'n B'f haala barbaachisaadha (Necessary)' jechuun: A'n malee B'n jiraachuu hin danda'u (fakkeenyaaf: Oksijiiniin lubbuu namaatiif barbaachisaadha).",
+            "am": "አንድ ነጠላ ሁኔታዊ አረፍተ ነገር ('ጠንክረህ ካጠናህ ሎጂክን ታልፋለህ' / 'If... then...') በራሱ ሙግት (Argument) አይደለም!\n• በቂ ሁኔታ (Sufficient) እና አስፈላጊ ሁኔታ (Necessary)፦\n  - 'A ለB በቂ ሁኔታ (Sufficient) ነው' ማለት፦ የA መኖር ብቻ B እንዲኖር በቂ ነው (ለምሳሌ፦ ውሻ መሆን እንስሳ ለመሆን በቂ ነው)።\n  - 'A ለB አስፈላጊ ሁኔታ (Necessary) ነው' ማለት፦ ያለ A፣ B ሊኖር አይችልም (ለምሳሌ፦ ኦክስጅን ለሰው ሕይወት አስፈላጊ ሁኔታ ነው)።"
+          },
+          {
+            "badge": "📋 Other Non-Arguments",
+            "en": "Warnings, pieces of advice, statements of belief/opinion ('I believe...'), loosely associated statements, reports (news articles), expository passages (elaborating a topic), and illustrations (examples using 'for example' or 'for instance') are NOT arguments.",
+            "om": "Akeekkachiisa, gorsa, ibsa amantaa/yaadaa ('Akka natti fakkaatutti...'), gabaasa oduu, ibsa bal'aa (expository passages) fi fakkeenya kennuun (illustrations) falmii MITI.",
+            "am": "ማስጠንቀቂያዎች፣ ምክሮች፣ የእምነት/አስተያየት መግለጫዎች፣ ዜናዎች/ሪፖርቶች፣ ገለጻዎች (Expository passages) እና ምሳሌዎች (Illustrations) ሙግቶች አይደሉም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exception: While a single 'If A, then B' sentence is NEVER an argument, if you add a second statement ('A is true. Therefore, B is true.'), THEN the whole passage becomes an argument!",
+          "om": "🦅 Hubachiisa Risaa: Himni 'Yoo A ta'e, B ni ta'a' jedhu qofti falmii hin ta'u; garuu hima lammaffaa ('A'n dhugaadha; kanaafuu B'n dhugaadha') yoo itti dabalte falmii ta'a!",
+          "am": "🦅 የንስር ማስታወሻ፦ አንድ 'A ከሆነ B ይሆናል' የሚል አረፍተ ነገር ብቻውን ሙግት አይደለም፤ ነገር ግን 'A እውነት ነው፤ ስለዚህ B እውነት ነው' የሚል ሲጨመርበት ሙግት ይሆናል!"
+        }
+      },
+      {
+        "lesson_id": "ch2_l3",
+        "title": {
+          "en": "Lesson 3: Deductive vs. Inductive Arguments",
+          "om": "Barnoota 3: Falmii Deductive fi Inductive Adda Baasuu",
+          "am": "ትምህርት 3፡ ዲዳክቲቭ (Deductive) እና ኢንዳክቲቭ (Inductive) ሙግቶች"
+        },
+        "real_life_hook": {
+          "en": "⚡ Stop Using the Old High School Definition! Many freshmen think 'Deduction goes from general to specific, and Induction goes from specific to general.' WRONG on Haramaya exams! You can have a Deductive argument that goes from specific to specific! The real difference is NECESSITY (100% certainty) vs. PROBABILITY (likelihood).",
+          "om": "⚡ Hiika Mana Barumsaa Sadarkaa 2ffaa Irraanfadhu! Barattoonni hedduun 'Deduction waliigala irraa gara dhuunfaatti, Induction immoo dhuunfaa irraa gara waliigalaatti deema' jedhanii yaadu. Qormaata Haramaya irratti kun kiyyoo guddaadha! Garaagarummaan dhugaa DIRQAMA (100% necessity) fi CARRAA (probability) gidduutti argama.",
+          "am": "⚡ የሁለተኛ ደረጃ ትምህርት ቤት ትርጉምን እርሳ! ብዙ ተማሪዎች 'ዲዳክቲቭ ከአጠቃላይ ወደ ዝርዝር፣ ኢንዳክቲቭ ደግሞ ከዝርዝር ወደ አጠቃላይ ይሄዳል' ብለው ያስባሉ። በዩኒቨርሲቲ ፈተና ይህ ወጥመድ ነው! ትክክለኛው ልዩነት የግድ መከተል (Necessity/100%) እና የመሆን ዕድል (Probability) ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🔒 Deductive Argument (Strict Necessity)",
+            "en": "An argument incorporating the claim that it is IMPOSSIBLE for the conclusion to be false given that the premises are true. Conclusion follows with strict necessity.\n• Indicator words: Definitely, certainly, absolutely, necessarily, it logically follows that.\n• 5 Classic Deductive Forms (Memorize: M-D-C-H-D):\n  1. Argument based on Mathematics (pure arithmetic/geometry, NOT statistics).\n  2. Argument from Definition (concludes something by defining a word, e.g., 'Jan is mendacious; therefore Jan tells lies').\n  3. Categorical Syllogism (uses 'All', 'No', 'Some').\n  4. Hypothetical Syllogism ('If A then B; If B then C; therefore If A then C').\n  5. Disjunctive Syllogism ('Either A or B; Not A; therefore B').",
+            "om": "Falmii ragaawwan dhugaa taanaan xumurichi soba ta'uun GONKUMAA HIN DANDA'AMU jedhee himatu.\n• Jechoota agarsiistuu: Necessarily, certainly,绝对 (absolutely), definitely.\n• Bocawwan Deductive 5n (M-D-C-H-D):\n  1. Herrega (Mathematics — istaatiksii osoo hin dabalatin).\n  2. Hiika Jechaa (Argument from Definition — fkn: 'Inni qeerroo dha; kanaafuu hin fuune').\n  3. Categorical Syllogism ('All', 'No', 'Some').\n  4. Hypothetical Syllogism ('If A then B...').\n  5. Disjunctive Syllogism ('Either A or B...').",
+            "am": "መነሻዎቹ እውነት ከሆኑ መደምደሚያው ሐሰት መሆን ፈጽሞ አይችልም (በግድ ይከተላል) ብሎ የሚሞግት ነው።\n• ጠቋሚ ቃላት፦ Necessarily, certainly, absolutely, definitely.\n• 5ቱ የዲዳክቲቭ ዓይነቶች (M-D-C-H-D)፦\n  1. በሒሳብ ላይ የተመሠረተ (Mathematics - ስታቲስቲክስን ሳይጨምር)።\n  2. በቃላት ትርጉም ላይ የተመሠረተ (Argument from Definition)።\n  3. ካቴጎሪካል ሲሎጂዝም ('All', 'No', 'Some')።\n  4. ሃይፖቴቲካል ሲሎጂዝም ('If... then...')።\n  5. ዲስጀንክቲቭ ሲሎጂዝም ('Either... or...')።"
+          },
+          {
+            "badge": "🎲 Inductive Argument (Probability)",
+            "en": "An argument incorporating the claim that it is IMPROBABLE for the conclusion to be false given that the premises are true. Conclusion follows only with probability.\n• Indicator words: Probably, likely, unlikely, plausible, implausible, it is reasonable to conclude.\n• 6 Classic Inductive Forms (Memorize: P-A-G-A-S-C):\n  1. Prediction (uses past/present to predict the future).\n  2. Argument from Analogy (compares similarities between two things).\n  3. Inductive Generalization (takes a sample to make a claim about a whole group).\n  4. Argument from Authority (relies on an expert/witness statement).\n  5. Argument based on Signs (traffic sign, medical symptom).\n  6. Causal Inference (links cause and effect, e.g., leaving a drink in the freezer made it freeze).",
+            "om": "Falmii ragaawwan dhugaa taanaan xumurichi carraa olaanaan (improbable to be false) dhugaa ta'a jedhu.\n• Jechoota agarsiistuu: Probably, likely, plausible, reasonable to conclude.\n• Bocawwan Inductive 6n (P-A-G-A-S-C):\n  1. Tilmaama Fuulduraa (Prediction).\n  2. Walbira Qabuu (Analogy).\n  3. Inductive Generalization (Iddattoo xiqqoo irraa gara hundaatti).\n  4. Argument from Authority (Ragaa ogeessaa/dhaabbataa).\n  5. Mallattoo (Signs).\n  6. Hariiroo Sababaa fi Bu'aa (Causal Inference).",
+            "am": "መነሻዎቹ እውነት ከሆኑ መደምደሚያው እውነት የመሆን ዕድሉ ከፍተኛ ነው (በዕድል/Probability ይከተላል) ብሎ የሚሞግት ነው።\n• ጠቋሚ ቃላት፦ Probably, likely, plausible, reasonable to conclude.\n• 6ቱ የኢንዳክቲቭ ዓይነቶች (P-A-G-A-S-C)፦\n  1. ትንበያ (Prediction - ስለ ወደፊት)።\n  2. ተመሳሳይነት (Analogy - ሁለት ነገሮችን ማነጻጸር)።\n  3. ኢንዳክቲቭ ጀነራላይዜሽን (ከናሙና ወደ አጠቃላይ)።\n  4. የባለሙያ/ምስክር ቃል (Argument from Authority)።\n  5. ምልክቶች (Signs)።\n  6. የምክንያትና ውጤት ትስስር (Causal Inference)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Shortcut: If an argument quotes a lawyer, doctor, or professor to prove something, it is ALWAYS Inductive (Argument from Authority) because human experts can be mistaken! And if it uses geometry/pure math, it is Deductive—unless it uses statistical sampling!",
+          "om": "🦅 Mala Qormaataa Risaa: Falmiin tokko jecha doktoraa, abbaa seeraa ykn piroofeesaraa wabeeffachuun yoo falme, YEROO HUNDA Inductive (Argument from Authority) dha; sababiin isaas namni dogoggoruu danda'a!",
+          "am": "🦅 የፈተና አቋራጭ፦ አንድ ሙግት የዶክተር፣ የጠበቃ ወይም የፕሮፌሰር ቃልን ጠቅሶ የሚከራከር ከሆነ ምንጊዜም ኢንዳክቲቭ (Argument from Authority) ነው፤ ምክንያቱም ሰው ሊሳሳት ይችላል!"
+        }
+      },
+      {
+        "lesson_id": "ch2_l4",
+        "title": {
+          "en": "Lesson 4: Evaluating Deductive Arguments — Validity & Soundness",
+          "om": "Barnoota 4: Falmii Deductive Madaaluu — Sirrummaa (Validity) fi Dhugummaa (Soundness)",
+          "am": "ትምህርት 4፡ ዲዳክቲቭ ሙግቶችን መመዘን — ተገቢነት (Validity) እና ጤናማነት (Soundness)"
+        },
+        "real_life_hook": {
+          "en": "🏗️ Building a House: Imagine building a house with a flawless architectural design (Valid structure), but using rotten mud bricks (False premises). The design is Valid, but the house is Unsound! To have a Sound argument, you need BOTH a flawless logical structure (Valid) AND 100% real-world true bricks (All True Premises).",
+          "om": "🏗️ Mana Ijaaruu: Diizaayinii ijaarsaa mudaa hin qabneen (Valid structure) garuu xuubii tortoraa (False premises) fayyadamtee mana ijaaruu yaadi. Diizaayinichi sirrii (Valid) ta'us, manichi garuu amansiisaa miti (Unsound)! Falmii Sound qabaachuuf lamaanuu barbaachisa: caasaa sirrii (Valid) + ragaawwan dhugaa (All True Premises).",
+          "am": "🏗️ ቤት መገንባት፦ እንከን የለሽ የምሕንድስና ዲዛይን (Valid structure) ይዘህ በበሰበሰ ጡብ (False premises) ቤት ብትሠራ፣ ዲዛይኑ ትክክል (Valid) ቢሆንም ቤቱ ግን ጤናማ አይደለም (Unsound)! ጤናማ (Sound) ሙግት እንዲኖርህ ሁለቱም ያስፈልጋሉ፦ ትክክለኛ ቅርጽ (Valid) + እውነተኛ መነሻዎች (True Premises)።"
+        },
+        "key_points": [
+          {
+            "badge": "✅ Valid vs. ❌ Invalid",
+            "en": "• Valid Deductive Argument: An argument in which it is IMPOSSIBLE for the conclusion to be false given that the premises are true.\n• Invalid Deductive Argument: A deductive argument in which it IS possible for the conclusion to be false even if all the premises are true.\n• Crucial Truth-Table Law: Almost ANY combination of True/False premises and conclusion can be Valid OR Invalid—EXCEPT ONE: If the premises are ALL TRUE and the conclusion is FALSE, the argument is GUARANTEED to be INVALID!",
+            "om": "• Valid: Ragaawwan dhugaa taanaan xumurichi soba ta'uun gonkumaa kan hin danda'amne.\n• Invalid: Ragaawwan hundi dhugaa ta'anii osoo jiranii xumurichi soba ta'uu kan danda'u.\n• Seera Murteessaa: Ragaawwan hundi DHUGAA (True) ta'anii xumurichi immoo SOBA (False) yoo ta'e, falmiin sun 100% INVALID dha!",
+            "am": "• Valid፦ መነሻዎቹ እውነት ከሆኑ መደምደሚያው ሐሰት መሆን ፈጽሞ የማይችልበት ሙግት።\n• Invalid፦ መነሻዎቹ እውነት ሆነው ሳለ መደምደሚያው ሐሰት ሊሆን የሚችልበት ሙግት።\n• ወሳኝ ሕግ፦ መነሻዎቹ ሁሉ እውነት (True) ሆነው መደምደሚያው ሐሰት (False) ከሆነ፣ ሙግቱ 100% INVALID ነው!"
+          },
+          {
+            "badge": "💎 Soundness Formula",
+            "en": "Sound Argument = Valid + All True Premises.\nIf a deductive argument is Invalid, OR if it has even ONE false premise, it is UNSOUND.",
+            "om": "Sound Argument = Valid + Ragaawwan Hundi Dhugaa (All True Premises).\nFalmiin deductive tokko Invalid yoo ta'e, YKN ragaa sobaa tokko illee yoo qabaate UNSOUND jedhama.",
+            "am": "Sound Argument = Valid + ሁሉም መነሻዎች እውነት (All True Premises)።\nአንድ ዲዳክቲቭ ሙግት Invalid ከሆነ ወይም አንድ እንኳን የሐሰት መነሻ ካለው UNSOUND ይባላል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Never Mix Labels! Deductive arguments are NEVER called 'Strong' or 'Weak'. They are ONLY Valid/Invalid and Sound/Unsound.",
+          "om": "🦅 Maqaa Walitti Hin Makin! Falmiin Deductive gonkumaa 'Strong' ykn 'Weak' hin jedhamu. Valid/Invalid fi Sound/Unsound qofa jedhama.",
+          "am": "🦅 ስያሜዎችን አታምታታ! ዲዳክቲቭ ሙግት መቼም 'Strong' ወይም 'Weak' አይባልም፤ Valid/Invalid እና Sound/Unsound ብቻ ነው የሚባለው።"
+        }
+      },
+      {
+        "lesson_id": "ch2_l5",
+        "title": {
+          "en": "Lesson 5: Evaluating Inductive Arguments — Strength & Cogency",
+          "om": "Barnoota 5: Falmii Inductive Madaaluu — Cimina (Strength) fi Amanamummaa (Cogency)",
+          "am": "ትምህርት 5፡ ኢንዳክቲቭ ሙግቶችን መመዘን — ጥንካሬ (Strength) እና አሳማኝነት (Cogency)"
+        },
+        "real_life_hook": {
+          "en": "🌧️ Barrel of Apples: Suppose a barrel contains 100 apples. You pull out 80 apples at random and all 80 are ripe, so you conclude: 'Probably all 100 apples are ripe.' That is a STRONG inductive argument! What if you only pulled out 1 apple and concluded all 100 are ripe? That is a WEAK inductive argument!",
+          "om": "🌧️ Barmeela Pooshaatii (Apples): Barmeela pooshaatii 100 qabu keessaa 80 baastee laaltee hundi bilchaatoo yoo ta'an, 'Tarii 100'ninuu bilchaatoodha' yoo jette falmii Inductive CIMAA (STRONG) dha! Tokko qofa baastee 100'ninuu bilchaatoodha yoo jette garuu LAFAA (WEAK) dha!",
+          "am": "🌧️ የፖም በርሜል፦ 100 ፖሞች ካሉበት በርሜል 80ዎቹን አውጥተህ ብታይና ሁሉም የበሰሉ ቢሆኑ፣ 'ምናልባት ሁሉም 100ዎቹ የበሰሉ ናቸው' ብትል ጠንካራ (Strong) ኢንዳክቲቭ ሙግት ነው! 1 ፖም ብቻ አይተህ 100ዎቹም የበሰሉ ናቸው ብትል ግን ደካማ (Weak) ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "💪 Strong vs. Weak Inductive Arguments",
+            "en": "• Strong Inductive Argument: It is IMPROBABLE (less than 50% chance) that the conclusion is false, assuming the premises are true (conclusion has >50% probability).\n• Weak Inductive Argument: The conclusion does NOT follow probably from the premises, even if the premises are assumed true.\n• Just like Validity, Strength does NOT require the premises to be actually true in the real world! For example: 'All previous Ethiopian Prime Ministers have been women. Therefore, probably the next Ethiopian Prime Minister will be a woman.' -> This is STRONG (if the premise were true, the conclusion would be highly probable), but it is UNCOGENT because the premise is false!",
+            "om": "• Strong Inductive Argument: Osoo ragaawwan dhugaa ta'anii, xumurichi carraa >50% oliin dhugaa ta'a.\n• Weak Inductive Argument: Ragaawwan dhugaa ta'anii illee xumurichi carraa olaanaan hin hordofu.\n• Akkuma Validity, Strength'nis ragaawwan qabatamaan dhugaa ta'uu hin gaafatu! Fakkeenyaaf: 'Muummichi Ministeeraa Itoophiyaa darban hundi dubartoota turan. Kanaafuu, kan itti aanus dubartii ta'uu mala.' -> Kun STRONG dha, garuu ragichi soba waan ta'eef UNCOGENT dha!",
+            "am": "• Strong (ጠንካራ)፦ መነሻዎቹ እውነት ቢሆኑ መደምደሚያው እውነት የመሆን ዕድሉ ከ50% በላይ የሆነ።\n• Weak (ደካማ)፦ መነሻዎቹ እውነት ቢሆኑ እንኳ መደምደሚያው የመከተል ዕድሉ ዝቅተኛ የሆነ።\n• ልክ እንደ Validity፣ Strength መነሻዎቹ በገሃዱ ዓለም እውነት እንዲሆኑ አይጠይቅም! ለምሳሌ፦ 'ቀደምት የኢትዮጵያ ጠቅላይ ሚኒስትሮች ሁሉ ሴቶች ነበሩ። ስለዚህ የሚቀጥለውም ምናልባት ሴት ይሆናል።' -> ይህ STRONG ነው፣ ግን መነሻው ሐሰት ስለሆነ UNCOGENT ነው!"
+          },
+          {
+            "badge": "🏆 Cogency Formula (Plus the Total Evidence Requirement!)",
+            "en": "Cogent Argument = Strong + All True Premises (+ Meets the Total Evidence Requirement, meaning it doesn't hide crucial counter-evidence).\nIf an inductive argument is Weak OR has a false premise, it is UNCOGENT.",
+            "om": "Cogent Argument = Strong + Ragaawwan Hundi Dhugaa (All True Premises).\nFalmiin inductive tokko Weak yoo ta'e YKN ragaa sobaa yoo qabaate UNCOGENT jedhama.",
+            "am": "Cogent Argument = Strong + ሁሉም መነሻዎች እውነት (All True Premises)።\nአንድ ኢንዳክቲቭ ሙግት Weak ከሆነ ወይም የሐሰት መነሻ ካለው UNCOGENT ይባላል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Master Summary Matrix:\n• Deductive = Valid / Invalid → Sound (Valid + True Premises) / Unsound.\n• Inductive = Strong / Weak → Cogent (Strong + True Premises) / Uncogent.",
+          "om": "🦅 Cuunfaa Gooroo:\n• Deductive = Valid / Invalid → Sound (Valid + Ragaa Dhugaa) / Unsound.\n• Inductive = Strong / Weak → Cogent (Strong + Ragaa Dhugaa) / Uncogent.",
+          "am": "🦅 ማጠቃለያ ቀመር፦\n• Deductive = Valid / Invalid → Sound (Valid + እውነተኛ መነሻ) / Unsound.\n• Inductive = Strong / Weak → Cogent (Strong + እውነተኛ መነሻ) / Uncogent."
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "ch2_m1",
+        "claim": {
+          "en": "Myth #1: 'Any passage that contains the word BECAUSE or SINCE is automatically an argument.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Barreeffamni jecha BECAUSE ykn SINCE jedhu of keessaa qabu hundi falmii (argument) dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'BECAUSE ወይም SINCE የሚል ቃል ያለው ማንኛውም ጽሑፍ ሙግት (Argument) ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Words like 'because' and 'since' are used in BOTH arguments and explanations! In 'The Titanic sank because it hit an iceberg,' everyone already knows the Titanic sank—nobody is arguing to prove it sank! It is an EXPLANATION (giving the cause of an accepted fact), NOT an argument.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Jechootni akka 'because' fi 'since' falmii keessattis ibsa (explanation) keessattis ni tajaajilu! Wanti dubbatamu sun dhugaa namuu beeku yoo ta'e, sababa uumama isaa ibsa (Explanation) malee falmii miti.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ 'Because' እና 'Since' በሙግትም በማብራሪያም (Explanation) ውስጥ ይገባሉ። ድርጊቱ አስቀድሞ ሁሉም የሚያውቀው እውነታ ከሆነ፣ ለምን እንደተፈጠረ የሚገልጽ ማብራሪያ (Explanation) እንጂ ሙግት አይደለም።"
+        }
+      },
+      {
+        "id": "ch2_m2",
+        "claim": {
+          "en": "Myth #2: 'A Valid deductive argument must have true premises.'",
+          "om": "Hubannoo Dogoggoraa #2: 'Falmiin deductive Valid ta'e tokko dirqama ragaawwan (premises) dhugaa qabaachuu qaba.'",
+          "am": "የተሳሳተ ግንዛቤ #2፡ 'አንድ Valid የሆነ ዲዳክቲቭ ሙግት የግድ እውነተኛ መነሻዎች (True premises) ሊኖሩት ይገባል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Validity ONLY measures the logical structure (if the premises WERE true, would the conclusion have to follow?). A valid argument can have completely false premises! It is SOUNDNESS (not Validity) that requires both a valid structure AND actually true premises.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Validity'n caasaa loojikii qofa madaala! Falmiin Valid ta'e tokko ragaawwan sobaa qabaachuu ni danda'a. Caasaa Valid fi ragaawwan qabatamaan dhugaa ta'an lamaanuu kan gaafatu SOUNDNESS dha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Validity የሚለካው የሐሳቡን ቅርጽ/ትስስር ብቻ ነው! Valid የሆነ ሙግት የሐሰት መነሻዎች ሊኖሩት ይችላል። እውነተኛ መነሻዎችን የግድ የሚጠይቀው SOUNDNESS ነው።"
+        }
+      },
+      {
+        "id": "ch2_m3",
+        "claim": {
+          "en": "Myth #3: 'A single conditional statement (If A, then B) is an argument with A as the premise and B as the conclusion.'",
+          "om": "Hubannoo Dogoggoraa #3: 'Himni haalaa tokko (Yoo A ta'e, B ni ta'a) falmii A'n ragaa, B'n immoo xumura ta'edha.'",
+          "am": "የተሳሳተ ግንዛቤ #3፡ 'አንድ ሁኔታዊ አረፍተ ነገር (If A, then B) A መነሻ፣ B ደግሞ መደምደሚያ የሆነበት ሙግት ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): A single conditional statement NEVER asserts that either A or B is true—it only says IF A happens, THEN B follows. Because no statement is claimed to be proved, a standalone conditional statement is NEVER an argument!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Himni haalaa ('If... then...') qofti A ykn B dhugaa ta'uu isaa hin mirkaneessu; kanaafuu himni haalaa tokko qofti gonkumaa falmii MITI!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ አንድ ነጠላ 'If A, then B' አረፍተ ነገር A ወይም B እውነት መሆኑን ስለማያረጋግጥ በፍጹም ሙግት አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Explanation vs. Argument",
+        "prompt": {
+          "en": "Without looking at your notes: How do you distinguish an Explanation ('Explanans / Explanandum') from an Argument ('Premises / Conclusion') when both use the word 'because'?",
+          "om": "Yaadannoo kee osoo hin ilaalin: Barreeffamni lama jecha 'because' yoo fayyadaman, akkamiin Ibsa (Explanation) fi Falmii (Argument) addaan baasta?",
+          "am": "ማስታወሻህን ሳታይ፦ ሁለት ጽሑፎች 'because' የሚለውን ቃል ቢጠቀሙ፣ ማብራሪያን (Explanation) ከሙግት (Argument) እንዴት ትለያለህ?"
+        },
+        "ideal_answer": {
+          "en": "✅ Ask: 'Is the statement before BECAUSE already an accepted fact?' If YES (everyone agrees it happened, and the writer is just telling us WHY it happened), it is an Explanation (the accepted fact is the Explanandum, and the cause is the Explanans). If NO (the writer is trying to convince us THAT it is true), it is an Argument!",
+          "om": "✅ 'Himni jecha BECAUSE dura jiru dhugaa namuu irratti walii galudhaa?' jedhii gaafadhu. EEYYEE yoo ta'e (maaliif akka ta'e ibsaa jira waan ta'eef) Explanation dha (dhugaan beekamaan sun Explanandum, sababni isaa immoo Explanans jedhama). LAKKI (akka amannuuf ragaa dhiyeessaa jira) yoo ta'e immoo Argument dha!",
+          "am": "✅ 'ከBECAUSE በፊት ያለው ሐሳብ ሁሉም ሰው የተቀበለው የታወቀ እውነታ ነው?' ብለህ ጠይቅ። አዎ ከሆነ (ለምን እንደተፈጠረ እያስረዳ ስለሆነ) Explanation ነው (የታወቀው ክስተት Explanandum፣ ምክንያቱ ደግሞ Explanans ይባላል)። አይደለም (እውነት መሆኑን ሊያሳምነን እየሞከረ ነው) ከሆነ ግን Argument ነው!"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: Necessary vs. Sufficient Conditions",
+        "prompt": {
+          "en": "Is drinking water a NECESSARY condition or a SUFFICIENT condition for staying alive? Explain why.",
+          "om": "Bishaan dhuguun lubbuun jiraachuuf haala BARBAACHISAA (Necessary) moo haala GA'AA (Sufficient) dha? Maaliif?",
+          "am": "ውኃ መጠጣት በሕይወት ለመኖር አስፈላጊ ሁኔታ (Necessary) ነው ወይስ በቂ ሁኔታ (Sufficient)? ለምን?"
+        },
+        "ideal_answer": {
+          "en": "✅ Drinking water is a NECESSARY condition for staying alive (because without water, you cannot stay alive). However, it is NOT a sufficient condition (because drinking water alone doesn't guarantee staying alive if you have no oxygen or food!).",
+          "om": "✅ Bishaan dhuguun lubbuun jiraachuuf haala BARBAACHISAA (Necessary condition) dha (bishaan malee jiraachuun waan hin danda'amneef). Garuu haala GA'AA (Sufficient condition) MITI (bishaan dhuguu qofti oksijiinii fi nyaata malee nama hin jiraachisu!).",
+          "am": "✅ ውኃ መጠጣት በሕይወት ለመኖር አስፈላጊ ሁኔታ (Necessary condition) ነው (ያለ ውኃ መኖር ስለማይቻል)። ነገር ግን በቂ ሁኔታ (Sufficient condition) አይደለም (ውኃ መጠጣት ብቻውን ያለ አየርና ምግብ በሕይወት እንድትኖር ዋስትና ስለማይሰጥ)!"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #3: The 4 Evaluation Labels",
+        "prompt": {
+          "en": "State the exact formula for a SOUND argument and the exact formula for a COGENT argument.",
+          "om": "Foormulaa falmii SOUND fi foormulaa falmii COGENT himi.",
+          "am": "የSOUND ሙግት እና የCOGENT ሙግት ትክክለኛ ቀመር ተናገር።"
+        },
+        "ideal_answer": {
+          "en": "✅ 1) Sound Argument = Deductive + Valid + All True Premises.\n2) Cogent Argument = Inductive + Strong + All True Premises (and meets total evidence requirement).",
+          "om": "✅ 1) Sound Argument = Deductive + Valid + Ragaawwan Hundi Dhugaa.\n2) Cogent Argument = Inductive + Strong + Ragaawwan Hundi Dhugaa.",
+          "am": "✅ 1) Sound Argument = Deductive + Valid + ሁሉም መነሻዎች እውነት።\n2) Cogent Argument = Inductive + Strong + ሁሉም መነሻዎች እውነት።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [
+      {
+        "question_id": "ch2_q1",
+        "exam_source_badge": "🏛️ Haramaya Midterm & Patrick Hurley Verbatim Trap",
+        "question_text": "Consider the passage: 'Since oxygen is required for combustion, and there is no oxygen on the Moon, it follows that a match will not burn on the Moon.' Which statement is the conclusion?",
+        "options": [
+          "A) Oxygen is required for combustion.",
+          "B) There is no oxygen on the Moon.",
+          "C) A match will not burn on the Moon.",
+          "D) The passage is an explanation, not an argument."
+        ],
+        "correct_index": 2,
+        "trap_analysis": {
+          "en": "🪤 Teacher Trap Analysis: Look at the indicator words! 'Since' introduces the two premises ('oxygen is required for combustion' and 'there is no oxygen on the Moon'), while 'it follows that' is a classic CONCLUSION indicator introducing 'A match will not burn on the Moon.'",
+          "om": "🪤 Xiinxala Kiyyoo Barsiisaa: Jechoota agarsiistuu ilaali! 'Since' kan jedhu ragaawwan (premises) lamaan jalqabsiisa; 'it follows that' kan jedhu immoo agarsiiftuu XUMURAA (Conclusion indicator) waan ta'eef 'A match will not burn on the Moon' xumura ta'a.",
+          "am": "🪤 የፈተና ወጥመድ ትንተና፦ ጠቋሚ ቃላቱን ተመልከት! 'Since' ሁለቱን መነሻዎች (Premises) ሲያስተዋውቅ፣ 'it follows that' ደግሞ የመደምደሚያ ጠቋሚ ስለሆነ 'A match will not burn on the Moon' መደምደሚያው ነው።"
+        }
+      },
+      {
+        "question_id": "ch2_q2",
+        "exam_source_badge": "🏆 30% Placement COC & HU Midterm Favorite",
+        "question_text": "Identify the nature of the following passage: 'Ethiopian runners dominate long-distance races because they train at high altitudes in the Rift Valley highlands.'",
+        "options": [
+          "A) Deductive argument based on causal inference",
+          "B) Inductive argument from authority",
+          "C) Non-argument (Explanation); 'Ethiopian runners dominate long-distance races' is the explanandum.",
+          "D) Non-argument (Conditional statement)"
+        ],
+        "correct_index": 2,
+        "trap_analysis": {
+          "en": "🪤 Teacher Trap Analysis: Students see 'because' and immediately guess A or B! But ask: Is anyone trying to prove THAT Ethiopian runners dominate long-distance races? No—that is already a world-famous, accepted fact (the Explanandum)! The passage explains WHY they dominate (high-altitude training = Explanans). Therefore, it is an Explanation (Non-argument).",
+          "om": "🪤 Xiinxala Kiyyoo Barsiisaa: Barattoonni jecha 'because' yeroo argan falmii se'anii A ykn B filatu! Garuu fiigdoonni Itoophiyaa fageenya dheeraarratti akka mo'atan dhugaa addunyaan beekuudha (Explanandum). Sababa maaliif akka mo'atan (Explanans) ibsa waan jiruuf kun Explanation (Non-argument) dha.",
+          "am": "🪤 የፈተና ወጥመድ ትንተና፦ ተማሪዎች 'because' የሚለውን ቃል ሲያዩ ሙግት መስሏቸው A ወይም B ይመርጣሉ! ነገር ግን የኢትዮጵያ አትሌቶች በረጅም ርቀት እንደሚያሸንፉ ዓለም የሚያውቀው እውነታ (Explanandum) ነው። ለምን እንደሚያሸንፉ ምክንያቱን (Explanans) ስለሚገልጽ ማብራሪያ (Explanation / Non-argument) ነው።"
+        }
+      },
+      {
+        "question_id": "ch2_q3",
+        "exam_source_badge": "🏛️ Haramaya Midterm Necessary/Sufficient Trap",
+        "question_text": "Which of the following statements is TRUE regarding necessary and sufficient conditions?",
+        "options": [
+          "A) Being a mammal is a sufficient condition for being a lion.",
+          "B) Scoring 100% on the final exam is a necessary condition for passing the course.",
+          "C) Being a square is a sufficient condition for having four sides.",
+          "D) Having fuel in the tank is a sufficient condition for a car to start."
+        ],
+        "correct_index": 2,
+        "trap_analysis": {
+          "en": "🪤 Teacher Trap Analysis: Test each with 'If A, then B' (Sufficient): \n• In C: IF a shape is a square, THEN it is guaranteed to have four sides! So being a square is SUFFICIENT for having four sides (and having four sides is NECESSARY for being a square). \n• In A: Being a mammal doesn't guarantee being a lion (could be a cat)—so mammal is Necessary, not Sufficient.\n• In D: Fuel is Necessary, not Sufficient (the battery could be dead!).",
+          "om": "🪤 Xiinxala Kiyyoo Barsiisaa: Hima 'Yoo A ta'e, dirqama B ni ta'a' jedhuun madaali (Sufficient): \n• Filannoo C keessatti: Boca tokko iskuweerii (square) taanaan, roga afur qabaachuuf GA'AADHA (Sufficient)! \n• Filannoo A fi D keessatti hoosiftoota ta'uu fi boba'aa qabaachuun Necessary dha malee Sufficient miti.",
+          "am": "🪤 የፈተና ወጥመድ ትንተና፦ 'A ከሆነ በግድ B ይሆናል' በሚለው ፈትሽ (Sufficient)፦\n• በምርጫ C፦ አንድ ቅርጽ ካሬ (Square) መሆኑ ብቻ አራት ጎን እንዲኖረው በቂ (Sufficient) ነው!\n• በA እና D ውስጥ አጥቢ መሆንና ነዳጅ መኖር አስፈላጊ (Necessary) እንጂ በቂ (Sufficient) አይደሉም።"
+        }
+      },
+      {
+        "question_id": "ch2_q4",
+        "exam_source_badge": "🏆 30% COC & Final Exam Deduction/Induction Trap",
+        "question_text": "'Because triangle ABC has three equal sides, it necessarily follows that triangle ABC has three equal angles.' This argument is:",
+        "options": [
+          "A) Inductive, because it argues from a specific triangle to a general rule.",
+          "B) Deductive, because it is an argument based on pure geometry/mathematics.",
+          "C) Inductive, because it is an argument from analogy.",
+          "D) Non-argument, because it is a conditional statement."
+        ],
+        "correct_index": 1,
+        "trap_analysis": {
+          "en": "🪤 Teacher Trap Analysis: Look at Choice A—that's the classic trap for students who memorized 'specific to general = inductive'! Even though this argument is about ONE specific triangle (ABC), it is based on pure Euclidean geometry and uses 'necessarily follows'. Therefore, it is 100% Deductive!",
+          "om": "🪤 Xiinxala Kiyyoo Barsiisaa: Filannoo A ilaali—barattoota 'dhuunfaa irraa gara waliigalaatti = inductive' jedhanii sammuutti qabatan kiyyeessuuf kaa'ame! Falmiin kun waa'ee rog-sadee tokkoo (ABC) haa dubbatu malee, herrega ji'oomeetirii qulqulluu irratti waan hundaa'eef 100% Deductive dha!",
+          "am": "🪤 የፈተና ወጥመድ ትንተና፦ ምርጫ A 'ከዝርዝር ወደ አጠቃላይ = ኢንዳክቲቭ' ብለው በቃላቸው የሸመደዱ ተማሪዎችን ለመጥለፍ የተቀመጠ ነው! ሙግቱ ስለ አንድ ጎነ-ሶስት (ABC) ቢሆንም፣ በንጹሕ ጂኦሜትሪ/ሒሳብ ላይ የተመሠረተ ስለሆነ 100% Deductive ነው!"
+        }
+      },
+      {
+        "question_id": "ch2_q5",
+        "exam_source_badge": "🏛️ Haramaya Midterm Validity & Soundness Matrix Trap",
+        "question_text": "Evaluate this argument: 'All Ethiopian universities are located in Addis Ababa. Haramaya University is an Ethiopian university. Therefore, Haramaya University is located in Addis Ababa.'",
+        "options": [
+          "A) Invalid and Unsound",
+          "B) Valid and Sound",
+          "C) Valid, but Unsound",
+          "D) Strong, but Uncogent"
+        ],
+        "correct_index": 2,
+        "trap_analysis": {
+          "en": "🪤 Teacher Trap Analysis: First, is it Deductive? Yes (Categorical Syllogism). Second, check VALIDITY: IF it were true that all Ethiopian universities were in Addis Ababa, and HU is an Ethiopian university, then HU WOULD HAVE to be in Addis Ababa. So the structure is 100% VALID! Third, check SOUNDNESS: Is Premise 1 actually true in the real world? No (Haramaya is in Oromia, East Hararghe!). Because Premise 1 is false, the argument is Valid, but UNSOUND!",
+          "om": "🪤 Xiinxala Kiyyoo Barsiisaa: Dura, falmiin kun Deductive dhaa? Eeyyee. Lammaffaa, VALIDITY ilaali: OSOO yunivarsiitiiwwan Itoophiyaa hundi Finfinnee keessa jiraatanii, Yunivarsiitiin Haramayaas Finfinnee ta'uun dirqama tura—kanaafuu caasaan isaa VALID dha! Sadaffaa, SOUNDNESS ilaali: Ragaan 1ffaan qabatamaan dhugaadhaa? Lakki (Haramayaan Baha Harargee keessa jira!). Kanaafuu Valid, garuu UNSOUND dha!",
+          "am": "🪤 የፈተና ወጥመድ ትንተና፦ መጀመሪያ ሙግቱ Deductive ነው? አዎ። ሁለተኛ VALIDITY ፈትሽ፦ ሁሉም የኢትዮጵያ ዩኒቨርሲቲዎች አዲስ አበባ ቢሆኑ ኖሮ፣ ሐረማያም አዲስ አበባ መሆኑ የግድ ነበር—ስለዚህ ቅርጹ VALID ነው! ሦስተኛ SOUNDNESS ፈትሽ፦ አንደኛው መነሻ በገሃዱ ዓለም እውነት ነው? አይደለም! ስለዚህ ሙግቱ Valid ነገር ግን UNSOUND ነው!"
+        }
+      }
+    ]
+  }
+}

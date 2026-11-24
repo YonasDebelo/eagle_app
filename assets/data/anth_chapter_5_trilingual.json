@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "ANTH 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 5: Identity, Ethnicity, and Race (Theories & Perspectives)",
+      "om": "Yuunitii 5: Eenyummaa, Sabummaa fi Sanyii (Ti'ooriiwwan fi Ilaalchota)",
+      "am": "ዩኒት 5፡ ማንነት፣ ብሔረሰብ እና ዘር (ንድፈ-ሐሳቦችና አመለካከቶች)"
+    },
+    "mission": {
+      "en": "Master the concepts of Identity, Ethnicity vs. Race, the 3 Theories of Ethnicity (Primordialism, Instrumentalism, Social Constructivism), and the Internal vs. External Aspects of Ethnic Identity.",
+      "om": "Yaad-rimee Eenyummaa, Sabummaa vs. Sanyii, Ti'ooriiwwan Sabummaa 3n (Primordialism, Instrumentalism, Constructivism), fi Amaloota Eenyummaa Sabummaa Keessaa vs. Alaa sirriitti hubadhu.",
+      "am": "የማንነት ጽንሰ-ሐሳብን፣ ብሔረሰብ ከዘር (Ethnicity vs. Race) አንጻር፣ 3ቱን የብሔረሰብ ንድፈ-ሐሳቦች (Primordialism, Instrumentalism, Social Constructivism)፣ እና የብሔረሰብ ማንነት ውስጣዊና ውጫዊ ገጽታዎችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Haramaya Final Exams strictly test the 3 theories of ethnicity! Primordialism = birth-ascribed, fixed, blood-ties; Instrumentalism = political tool for resource calculation by elites; Constructivism = socially negotiated and fluid. You also MUST know that internal aspects of identity refer to 'attitudes and feelings', while speaking a language is an external aspect!",
+      "om": "Qormaanni Final Haramaayaa Ti'ooriiwwan sabummaa 3n cimsee gaafata! Primordialism = dhalootaan, hin jijjiiramu, hidhata dhiigaa; Instrumentalism = meeshaa siyaasaa faayidaa argachuuf; Constructivism = hawaasaan ijaarama, ni jijjiirama. Akkasumas, ilaalchii fi miirri (attitudes/feelings) amala keessaati, afaan dubbachuun amala alaati!",
+      "am": "የሐረማያ ፋይናል ፈተናዎች 3ቱን የብሔረሰብ ንድፈ-ሐሳቦች በጥብቅ ይጠይቃሉ! Primordialism = በትውልድ የሚገኝ፣ የማይቀየር፣ የደም ትስስር፤ Instrumentalism = ለጥቅም ሲባል በፖለቲከኞች የሚሠራበት መሣሪያ፤ Constructivism = በማኅበረሰብ የሚገነባና ተለዋዋጭ። በተጨማሪም አስተሳሰብና ስሜት (attitudes and feelings) ውስጣዊ ገጽታዎች ሲሆኑ፣ ቋንቋ መናገር ግን ውጫዊ ገጽታ መሆኑን ማወቅ አለብህ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🎭",
+        "title_en": "1. Ethnicity vs. Race: Shared Meanings vs. Cultural Construction",
+        "title_om": "1. Sabummaa vs. Sanyii: Hiika Wal-qooduu vs. Ijaarsa Aadaa",
+        "title_am": "1. ብሔረሰብ vs. ዘር፦ የጋራ ትርጉም vs. ባህላዊ ግንባታ"
+      },
+      {
+        "icon": "🧬",
+        "title_en": "2. Primordialism: Ethnicity as Fixed, Biological & Birth-Ascribed",
+        "title_om": "2. Primordialism: Sabummaan Dhalootaan Kan Argamuu fi Hin Jijjiiramne",
+        "title_am": "2. Primordialism፦ ብሔረሰብ በትውልድ የሚገኝና የማይቀየር ሆኖ"
+      },
+      {
+        "icon": "🛠️",
+        "title_en": "3. Instrumentalism: Ethnicity as a Political Tool & Rational Calculation",
+        "title_om": "3. Instrumentalism: Sabummaan Akka Meeshaa Siyaasaa fi Faayidaa",
+        "title_am": "3. Instrumentalism፦ ብሔረሰብ እንደ ፖለቲካ መሣሪያና የጥቅም ስሌት"
+      },
+      {
+        "icon": "🧱",
+        "title_en": "4. Social Constructivism & Aspects of Ethnic Identity (Internal vs. External)",
+        "title_om": "4. Constructivism fi Amaloota Eenyummaa Sabummaa (Keessaa vs. Alaa)",
+        "title_am": "4. Social Constructivism እና የብሔረሰብ ማንነት ገጽታዎች (ውስጣዊ vs. ውጫዊ)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Q7 & Q9!)",
+      "question": {
+        "en": "Part 1: Ethnicity is a politically architected tool that politicians consume for their political goals. To which approach does this idea belong?\nPart 2: The following are central assumptions of the primordial model of ethnicity EXCEPT:",
+        "om": "Kutaa 1: Sabummaan meeshaa siyaasaa kan polotikoonni galma isaaniif itti fayyadamaniidha. Yaanni kun ti'oorii kam jalatti ramadama?\nKutaa 2: Kanneen armaan gadii hundi yaada bu'uuraa primordial model ti, TOKKO IRRAAN KAN HAFE:",
+        "am": "ክፍል 1፦ ብሔረሰብ ፖለቲከኞች ለዓላማቸው የሚጠቀሙበት የፖለቲካ መሣሪያ ነው። ይህ ሐሳብ የትኛው ንድፈ-ሐሳብ ነው?\nክፍል 2፦ ከሚከተሉት አንዱ ሲቀር ሌሎቹ የprimordial ሞዴል መሠረታዊ እሳቤዎች ናቸው፦"
+      },
+      "options": [
+        "A) Part 1: Constructive approach; Part 2: Ethnicity is an ascribed identity.",
+        "B) Part 1: Primordial approach; Part 2: Ethnic boundaries are immutable.",
+        "C) Part 1: Instrumentalist approach (C); Part 2: Ethnic membership or identities of individuals and groups are subjective (D)!",
+        "D) Part 1: Biological approach; Part 2: Common ancestry determines ethnicity."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! Directly from the Haramaya Final Exam:\n1. **Instrumentalism:** Views ethnicity as a rational calculation of advantage, manipulated and mobilized by elites/politicians as an instrument to gain resources and power!\n2. **Primordialism vs. Constructivism:** Primordialism claims ethnic identity is objective, fixed, ascribed at birth, and based on common ancestry. Claiming that ethnic identity is *subjective* and fluid belongs to **Social Constructivism**, NOT primordialism (making option D the exception/false statement for primordialism)!",
+        "om": "✅ Deebii Sirrii: C!\n1. **Instrumentalism:** Sabummaa akka meeshaa (instrument) faayidaa fi aangoo siyaasaa argachuuf polotikoonni fayyadamanitti ilaala!\n2. **Primordialism:** Sabummaan dhalootaan kan kennamu, hin jijjiiramne fi dhugaa qabatamaa (objective) dha jedha. Eenyummaan *subjective* dha kan jedhu **Constructivism** dha malee primordialism miti!",
+        "am": "✅ ትክክለኛ መልስ፡ C!\n1. **Instrumentalism፦** ብሔረሰብን ፖለቲከኞች ሥልጣንና ጥቅም ለማግኘት እንደሚጠቀሙበት መሣሪያ አድርጎ ይቆጥራል!\n2. **Primordialism፦** የብሔረሰብ ማንነት በተጨባጭ ያለ (objective)፣ የማይቀየርና በትውልድ የሚገኝ ነው ይላል። ማንነት *subjective (በአመለካከት ላይ የተመሠረተ)* ነው የሚለው **Constructivism** እንጂ primordialism ስላልሆነ፣ ምርጫ D ለprimordialism ትክክል አይደለም!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "anth_ch5_l1",
+        "title": {
+          "en": "Lesson 1: The 3 Theories of Ethnicity (Primordialism, Instrumentalism, Constructivism)",
+          "om": "Barnoota 1: Ti'ooriiwwan Sabummaa 3n",
+          "am": "ትምህርት 1፡ 3ቱ የብሔረሰብ ንድፈ-ሐሳቦች"
+        },
+        "real_life_hook": {
+          "en": "Is your ethnic identity something you are born with and can never change (Primordialism)? Or is it a label you adopt when it gives you an economic/political advantage (Instrumentalism)? Or is it something society creates and negotiates constantly through everyday interaction (Social Constructivism)?",
+          "om": "Eenyummaan sabummaa kee uumamaan kan argattee fi jijjiiruu hin dandeenye (Primordialism) dhaa? Yookiin yeroo faayidaa siif kennu kan ati itti fayyadamtu (Instrumentalism) dhaa? Yookiin hawaasni guyyaa guyyaan wal-quunnamtii keessatti kan uumu fi fooyyessu (Constructivism) dhaa?",
+          "am": "የብሔረሰብ ማንነትህ ስትወለድ ያገኘኸውና ፈጽሞ የማይቀየር (Primordialism) ነው? ወይስ የፖለቲካ/የኢኮኖሚ ጥቅም ሲያስገኝልህ የምትጠቀመው መሣሪያ (Instrumentalism) ነው? ወይስ ማኅበረሰቡ በዕለት ተዕለት መስተጋብር የሚፈጥረውና የሚቀያየረው (Social Constructivism) ነው?"
+        },
+        "key_points": [
+          {
+            "badge": "🧬 5.5 Theories of Ethnicity",
+            "en": "• **Primordialism:** Asserts that ethnicity is natural, unchangeable, and given at birth (ascribed status). Ethnic boundaries are **immutable** (fixed), and **common ancestry** determines ethnicity. A person CANNOT change their ethnicity once migrating (Source 1742 T/F Q8 = **False**!).\n• **Instrumentalism (Situational Theory):** Ethnicity is a rational calculation of advantage, created and manipulated by political elites as a **tool/instrument** to gain political power and economic resources.\n• **Social Constructivism:** Ethnicity is **socially constructed**, negotiated, and manipulated in everyday life. Ethnic identity is subjective, fluid, and not fixed at birth. It depends on shared meanings.",
+            "om": "• **Primordialism:** Sabummaan uumamaa fi hin jijjiiramnedha. Dhalootaan kennama. Hidhata dhiigaa irratti hundaa'a.\n• **Instrumentalism:** Sabummaan meeshaa siyaasaa fi faayidaati. Polotikoonni aangoo argachuuf uumu.\n• **Constructivism:** Sabummaan hawaasaan kan ijaaramu, kan jijjiiramuu fi guyyaa guyyaan kan fooyya'udha.",
+            "am": "• **Primordialism፦** ብሔረሰብ ተፈጥሯዊ፣ የማይቀየርና በትውልድ የሚገኝ ነው። የዘር ሐረግ ብሔረሰብን ይወስናል።\n• **Instrumentalism፦** ብሔረሰብ የጥቅም ስሌትና የፖለቲካ መሣሪያ ነው። ፖለቲከኞች ሥልጣን ለማግኘት ይጠቀሙበታል።\n• **Constructivism፦** ብሔረሰብ በማኅበረሰብ የሚገነባ፣ ተለዋዋጭና በዕለት ተዕለት ኑሮ የሚቀያየር ነው።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: For anthropologists, ethnicity is centrally a matter of **shared meanings** which are produced and reproduced (Source 1752 Q15 = A)!",
+          "om": "🦅 Furtuu Qormaataa: Antirooppooloojistootaaf, sabummaan irra caalaa dhimma **hiika wal-qooduu (shared meanings)** ti!",
+          "am": "🦅 የፈተና ቁልፍ፦ ለአንትሮፖሎጂስቶች፣ ብሔረሰብ በዋናነት **የጋራ ትርጉም (shared meanings)** ጉዳይ ነው!"
+        }
+      },
+      {
+        "lesson_id": "anth_ch5_l2",
+        "title": {
+          "en": "Lesson 2: Aspects of Ethnic Identity & Group Features",
+          "om": "Barnoota 2: Amaloota Eenyummaa Sabummaa",
+          "am": "ትምህርት 2፡ የብሔረሰብ ማንነት ገጽታዎች"
+        },
+        "real_life_hook": {
+          "en": "Speaking a language is obvious to anyone looking at you—it's an EXTERNAL aspect of identity. But how you feel about your heritage in your heart is invisible to others—it's an INTERNAL aspect of identity.",
+          "om": "Afaan dubbachuun nama si ilaalu hundaaf ifadha—kun amala ALAA (external) ti. Garuu aadaa keetiif miirri ati keessa keetti qabdu namoota biroof hin mul'atu—kun amala KEESSAA (internal) ti.",
+          "am": "ቋንቋ መናገር ለሚያይህ ሁሉ ግልጽ ነው—ይህ ውጫዊ (EXTERNAL) ገጽታ ነው። ነገር ግን በልብህ ስለ ባሕልህ የሚሰማህ ስሜት ለሌሎች አይታይም—ይህ ውስጣዊ (INTERNAL) የማንነት ገጽታ ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🗣️ 5.3 Ethnic Identity: Internal vs. External Aspects",
+            "en": "• **Internal Aspects of Ethnic Identity:** Cognitive dimensions, attitudes, psychological affairs, and **feelings** towards one's ethnic group (Source 1746 Q19 & Source 1758 Q15 = **C**!).\n• **External Aspects of Ethnic Identity:** Overt, visible behaviors such as **speaking an ethnic language**, practicing ethnic traditions, participating in ethnic personal networks, and joining ethnic voluntary associations (Source 1750 Q3 = **C is the exception**!).\n• **Features of an Ethnic Group:** Shared historical memory, sense of solidarity, common proper name, myth of common ancestry, and a link with a homeland. (Note: Having a strict consanguineal/blood kinship network is NOT a must for an ethnic group — Source 1753 Q16 = **D**!).",
+            "om": "• **Amaloota Keessaa (Internal):** Ilaalcha, miira (feelings), fi haala xiinsammuu sabummaa ofii irratti qaban.\n• **Amaloota Alaa (External):** Afaan dubbachuu, aadaa shaakaluu, waldaalee keessatti hirmaachuu.\n• **Amaloota Garee Sabummaa:** Seenaa wal-qooduu, tokkummaa, maqaa waliigalaa, fi lafa dhalootaa waliin hidhata qabaachuu.",
+            "am": "• **ውስጣዊ ገጽታዎች (Internal)፦** ስለ ራስ ብሔረሰብ ያለ አመለካከት እና **ስሜት (feelings)**።\n• **ውጫዊ ገጽታዎች (External)፦** የብሔረሰቡን ቋንቋ መናገር፣ ባሕልን መተግበር እና በማኅበራት ውስጥ መሳተፍ።\n• **የብሔረሰብ ቡድን መለያዎች፦** የጋራ ታሪክ፣ የአንድነት ስሜት፣ የጋራ ስም እና ከትውልድ ቦታ ጋር ያለ ትስስር።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: A Jewish person having a deep attachment to the land of Israel despite living across the world demonstrates the ethnic group feature of **'A link with a homeland'** (Source 1746 Q15 = A)!",
+          "om": "🦅 Furtuu Qormaataa: Yihudoonni addunyaa irra jiraatanis lafa Israa'el waliin hidhata cimaa qabaachuun isaanii amala garee sabummaa **'A link with a homeland'** agarsiisa!",
+          "am": "🦅 የፈተና ቁልፍ፦ አይሁዳውያን በዓለም ዙሪያ ቢኖሩም ከእስራኤል ምድር ጋር ያላቸው ጥልቅ ትስስር **'ከትውልድ ቦታ ጋር ያለ ትስስር (A link with a homeland)'** የሚለውን የብሔረሰብ ባህሪ ያሳያል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (The 3 Theories of Ethnicity)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Contrast the 3 primary anthropological theories of ethnicity: Primordialism, Instrumentalism, and Social Constructivism.",
+          "om": "Ti'ooriiwwan sabummaa 3n adda baasi: Primordialism, Instrumentalism, fi Social Constructivism.",
+          "am": "3ቱን ዋና ዋና የአንትሮፖሎጂ የብሔረሰብ ንድፈ-ሐሳቦች (Primordialism, Instrumentalism, Social Constructivism) አነጻጽር።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Primordialism:** Ethnicity is natural, fixed at birth, and immutable.\n(2) **Instrumentalism:** Ethnicity is a rational political tool manipulated by elites for economic/political gains.\n(3) **Constructivism:** Ethnicity is fluid, subjective, and socially created through everyday shared meanings.",
+          "om": "✅ (1) **Primordialism:** Dhalootaan kan murtaa'e, hin jijjiiramne.\n(2) **Instrumentalism:** Meeshaa siyaasaa kan aanga'oonni dantaa isaaniif itti fayyadaman.\n(3) **Constructivism:** Hawaasaan kan uumamu, jijjiiramaa fi yaada waliinii irratti kan hundaa'e.",
+          "am": "✅ (1) **Primordialism፦** በተፈጥሮና በትውልድ የተሰጠ የማይለወጥ ማንነት።\n(2) **Instrumentalism፦** በፖለቲከኞች ለሥልጣንና ለሀብት ማግኛ የሚውል መሣሪያ።\n(3) **Constructivism፦** በማኅበራዊ ግንኙነትና በጋራ ትርጓሜዎች የሚፈጠርና ተለዋዋጭ ማንነት።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Internal vs External Identity)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain the difference between the Internal and External aspects of ethnic identity with 2 examples of each.",
+          "om": "Garaagarummaa gama keessoo (internal) fi alaa (external) eenyummaa sabummaa fakkeenya 2n ibsi.",
+          "am": "በብሔረሰብ ማንነት ውስጥ የውስጣዊ (internal) እና የውጫዊ (external) ገጽታዎችን ልዩነት በሁለት ምሳሌዎች አስረዳ።"
+        },
+        "ideal_answer": {
+          "en": "✅ **Internal Aspects:** Subjective and cognitive—feelings of belonging and positive emotional attachment to the group.\n**External Aspects:** Observable behaviors—speaking the group's language and celebrating cultural rituals.",
+          "om": "✅ **Internal:** Miira jaalala sabaa fi ilaalcha sammuu.\n**External:** Afaan sabaa dubbachuu fi ayyaana aadaa kabajuu.",
+          "am": "✅ **ውስጣዊ (Internal)፦** የባለቤትነትና የፍቅር ስሜት እንዲሁም ሥነ-ልቦናዊ ቁርኝት።\n**ውጫዊ (External)፦** የሚታዩ ድርጊቶች—ቋንቋውን መናገርና ባህላዊ ሥርዓቶችን ማክበር።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Ethnic Attachment & Homeland)",
+        "can_skip": true,
+        "prompt": {
+          "en": "A third-generation diaspora youth born in Canada feels a profound spiritual connection to their ancestral homeland in Harar. Which core feature of an ethnic group does this exemplify, and how would an instrumentalist vs constructivist interpret it?",
+          "om": "Dargaggeessi biyya alaa dhalate tokko biyya abbaa isaatiif jaalala guddaa qabaachuun amaloota sabummaa isa kam agarsiisa? Instrumentalism fi constructivism akkamitti hiiku?",
+          "am": "በውጭ አገር የተወለደ ወጣት ለአያቶቹ የትውልድ ቦታ (ሐረር) ጥልቅ መንፈሳዊ ቁርኝት ማሳየቱ የብሔረሰብን የትኛውን መገለጫ ያሳያል? ኢንስትሩሜንታሊዝምና ኮንስትራክቲቪዝም እንዴት ይተረጉሙታል?"
+        },
+        "ideal_answer": {
+          "en": "✅ This exemplifies **\"A link with a homeland\"**. Constructivists view this as actively cultivated shared cultural narratives; Instrumentalists examine whether community organizers leverage that attachment for remittances or political lobbying.",
+          "om": "✅ Kun amala **\"Qubsuma biyya abbaa wajjin hidhata qabaachuu (link with a homeland)\"** ti. Constructivists aadaa waliiniitiin hiiku; Instrumentalists immoo aanga'oonni dantaa diinagdeetiif akkamitti akka itti fayyadaman ilaalu.",
+          "am": "✅ ይህ **\"ከትውልድ አገር ጋር ያለው ቁርኝት (link with a homeland)\"** መገለጫ ነው። ኮንስትራክቲቪስቶች በጋራ ትውስታ የሚገነባ ይሉታል፤ ኢንስትሩሜንታሊስቶች ደግሞ ለድጋፍና ለገንዘብ ማሰባሰቢያነት የሚውል ስሜት ነው ብለው ያብራራሉ።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "anth_ch5_m1",
+        "claim": {
+          "en": "Myth #1: Primordialism argues that ethnic identity is fluid, negotiable, and easily discarded whenever someone migrates to a new country.",
+          "om": "Hubannoo Dogoggoraa #1: Primordialism'n eenyummaan sabummaa salphaatti kan jijjiiramu fi yeroo namni baqatu kan hafuudha jedha.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ ፕሪሞርዲያሊዝም (Primordialism) የብሔረሰብ ማንነት ተለዋዋጭ እንደሆነና አንድ ሰው ሲሰደድ በቀላሉ እንደሚቀየር ይከራከራል።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Verbatim exam trap from Haramaya exams! Primordialism views ethnicity as fixed, primordial, and deeply rooted in birth and biology. It is Social Constructivism that views ethnicity as fluid, subjective, and socially created!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Primordialism sabummaan dhalootaan kan murtaa'e, hin jijjiiramne fi dhaabbataa dha jedha. Kan sabummaan jijjiiramaa fi uumama hawaasaati jedhu Social Constructivism dha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በፈተና ላይ በተደጋጋሚ የሚወጣ ወጥመድ! ፕሪሞርዲያሊዝም የብሔረሰብ ማንነት በተፈጥሮና በትውልድ የተሰጠ ቋሚ ነው ይላል። ማንነት ተለዋዋጭና በማኅበረሰብ ግንኙነት የሚፈጠር ነው የሚለው ሶሻል ኮንስትራክቲቪዝም (Social Constructivism) ነው!"
+        }
+      },
+      {
+        "id": "anth_ch5_m2",
+        "claim": {
+          "en": "Myth #2: To be classified as an ethnic group, all members must have verifiable biological/consanguineal blood relations with one another.",
+          "om": "Hubannoo Dogoggoraa #2: Sabummaa tokko keessatti miseensonni hundi dhiigaan fi uumama qaamaatiin walitti hidhamuu qabu.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ እንደ አንድ ብሔረሰብ ለመቆጠር ሁሉም አባላት እርስ በእርስ የተረጋገጠ የደም/የሥጋ ዝምድና ሊኖራቸው ይገባል።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Haramaya final exams emphasize: Consanguineal blood relation is NOT a mandatory feature of an ethnic group! What is required is a \"myth of common ancestry\" and shared historical memory, not genetic uniformity.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Haramaayaa: Dhiigaan walitti hidhamuun ulaagaa dirqamaa miti! Wanti barbaachisu yaad-hiddama abbootii tokkoo (myth of common ancestry) fi seenaa waliinii qabaachuudha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሐረማያ ፈተናዎች መሰረት፦ የደም ዝምድና ለብሔረሰብ የግዴታ መስፈርት አይደለም! የሚያስፈልገው የጋራ መነሻ አፈ-ታሪክ (myth of common ancestry) እና የጋራ ታሪካዊ ትውስታ እንጂ የደም መመሳሰል አይደለም።"
+        }
+      },
+      {
+        "id": "anth_ch5_m3",
+        "claim": {
+          "en": "Myth #3: Speaking an ethnic language is classified by sociologists as an internal/cognitive aspect of ethnic identity.",
+          "om": "Hubannoo Dogoggoraa #3: Afaan sabummaa tokkoo dubbachuun gama keessoo (internal/cognitive) eenyummaa sabummaa keessatti ramadama.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ የአንድን ብሔረሰብ ቋንቋ መናገር በማንነት ጥናት ውስጥ ውስጣዊ (internal/cognitive) መገለጫ ተብሎ ይመደባል።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Internal aspects are cognitive thoughts, feelings of attachment, and personal attitudes. Speaking the language, wearing traditional dress, and joining cultural associations are EXTERNAL (overt, visible) behavioral aspects!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Internal jechuun yaada, miira fi ilaalcha sammuu keessaati. Afaan dubbachuu fi aadaa calaqqisiisuun EXTERNAL (alatti kan mul'atan) dha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ውስጣዊ (internal) ገጽታዎች አስተሳሰብንና ሥነ-ልቦናዊ ስሜትን ያጠቃልላሉ። ቋንቋ መናገር፣ ባህላዊ ልብስ መልበስና ማኅበራዊ ተሳትፎ ግን ውጫዊ (external) ባህርያት ናቸው!"
+        }
+      }
+    ]
+  }
+}

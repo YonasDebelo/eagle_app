@@ -1,0 +1,254 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "PSYC 1011",
+    "is_free_hook": true,
+    "title": {
+      "en": "Chapter 1: Essence of Psychology",
+      "om": "Boqonnaa 1: Maalummaa fi Bu'uura Saayikooloojii (Essence of Psychology)",
+      "am": "ምዕራፍ 1፡ የሥነ-ልቦና ምንነት እና መሠረታዊ ጽንሰ-ሐሳቦች (Essence of Psychology)"
+    },
+    "mission": {
+      "en": "Master the scientific definition of Psychology (Science, Overt Behavior & Covert Mental Processes), the 4 Goals (Description, Explanation, Prediction, Control), Wilhelm Wundt's 1879 Leipzig lab, the 6 Modern Perspectives, the 10 Subfields, and the 3 Research Methods (Descriptive, Correlational, Experimental).",
+      "om": "Hiika saayinsaawaa Saayikooloojii (Science, Behavior fi Mental Processes), Kaayyoolee 4n (Description, Explanation, Prediction, Control), laabii Wilhelm Wundt (1879), Ilaalchawwan Ammayyaa 6n, Dameewwan 10n fi Maloota Qorannoo 3n (Descriptive, Correlational, Experimental) sirriitti hubadhu.",
+      "am": "የሥነ-ልቦናን ሳይንሳዊ ትርጉም (ሳይንስ፣ ባህሪ እና አእምሯዊ ሂደቶች)፣ 4ቱን ግቦች (Description, Explanation, Prediction, Control)፣ የዊልเฮልም ヴንድትን የ1879 ላቦራቶሪ፣ 6ቱን ዘመናዊ አመለካከቶች፣ 10ሩን ንዑስ ዘርፎች እና 3ቱን የምርምር ዘዴዎች በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Before 1879, questions about the human mind and behavior belonged exclusively to Philosophy. In 1879, Wilhelm Wundt established the world's first psychology laboratory at the University of Leipzig, Germany, using 'objective introspection' to turn Psychology into an independent empirical science. Chapter 1 is the foundation of the entire course and a guaranteed source of 4 to 6 questions on the Haramaya University Midterm and COC Placement Exam!",
+      "om": "Bara 1879 dura gaaffileen waa'ee sammuu fi amala ilma namaa Falaasama qofa jalatti qoratamu turan. Bara 1879 garuu Wilhelm Wundt Yuunivarsiitii Leipzig (Jarmanii) keessatti laabii jalqabaa hundeessuun mala 'objective introspection' fayyadamee Saayikooloojiin saayinsii of-danda'e akka ta'u taasise. Boqonnaan 1 bu'uura koorsii kanaa fi madda gaaffilee qormaata Mid fi COC Yuunivarsiitii Haramaayaati!",
+      "am": "ከ1879 በፊት ስለ ሰው ልጅ አእምሮና ባህሪ የሚነሱ ጥያቄዎች በፍልስፍና ብቻ ይጠኑ ነበር። በ1879 ግን ዊልเฮልም ヴንድት በጀርመን ላይፕዚግ ዩኒቨርሲቲ የመጀመሪያውን የሥነ-ልቦና ላቦራቶሪ በማቋቋም ሥነ-ልቦናን ራሱን የቻለ ሳይንስ አደረገው። ምዕራፍ 1 የሐረማያ ዩኒቨርሲቲ የሚድ እና የCOC ፈተናዎች ዋነኛ ምንጭ ነው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "Ψ",
+        "title_en": "1. Definition (Psyche + Logos) & The 4 Goals of Psychology",
+        "title_om": "1. Hiika (Psyche + Logos) fi Kaayyoolee Saayikooloojii 4n",
+        "title_am": "1. የሥነ-ልቦና ትርጉም (Psyche + Logos) እና 4ቱ ግቦች"
+      },
+      {
+        "icon": "🏛️",
+        "title_en": "2. History (Wundt 1879) & The 6 Modern Perspectives",
+        "title_om": "2. Seenaa (Wundt 1879) fi Ilaalchawwan Ammayyaa 6n",
+        "title_am": "2. ታሪካዊ አመጣጥ (Wundt 1879) እና 6ቱ ዘመናዊ አመለካከቶች"
+      },
+      {
+        "icon": "🏥",
+        "title_en": "3. The 10 Major Branches / Subfields of Psychology",
+        "title_om": "3. Dameewwan (Subfields) Saayikooloojii Gurguddoo 10n",
+        "title_am": "3. 10ሩ የሥነ-ልቦና ንዑስ ዘርፎች (Subfields)"
+      },
+      {
+        "icon": "🔬",
+        "title_en": "4. Research Methods: Descriptive, Correlational & Experimental + 5 Steps",
+        "title_om": "4. Maloota Qorannoo: Descriptive, Correlational fi Experimental + Tarkaanfii 5n",
+        "title_am": "4. የምርምር ዘዴዎች፦ Descriptive, Correlational እና Experimental + 5ቱ ደረጃዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2021 COC Entrance Q17)",
+      "question": {
+        "en": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 17 asked: 'Which one of the following is NOT true about modern perspectives of psychology?'",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa bara 2021 Gaaffii 17 irratti: 'Waa'ee ilaalchawwan ammayyaa saayikooloojii (modern perspectives of psychology) keessaa kamtu DHUGAA MITI?' jedhamee gaafatame.",
+        "am": "በ2021 የሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ጥያቄ 17 ላይ፦ 'ስለ ዘመናዊ የሥነ-ልቦና አመለካከቶች (modern perspectives) እውነት ያልሆነው የቱ ነው?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) They play complementary roles in explaining human behavior.",
+        "B) They help psychologists examine human behavior through several views.",
+        "C) There are different ways of explaining the same human behavior.",
+        "D) Each perspective alone is complete by itself to fully explain human behavior."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: D! In Section 1.3.1 of the module, the #1 lesson learned from the early schools of psychology is that NO single perspective is complete by itself—there are multiple complementary ways of explaining the same behavior (Psychodynamic, Behavioral, Humanistic, Cognitive, Biological, and Socio-cultural)!",
+        "om": "✅ Deebii Sirrii: D! Kutaa 1.3.1 moojulii kanaa keessatti barnoonni guddaan argame: amala ilma namaa ibsuuf ilaalchi tokko qofti guutuu miti—ilaalchawwan ammayyaa 6n wal-utubuun (complementary) amala tokko kallattii garaagaraatiin ibsu!",
+        "am": "✅ ትክክለኛ መልስ፡ D! በሞጁሉ ክፍል 1.3.1 ላይ እንደተገለጸው የሰውን ባህሪ ለማብራራት አንድ አመለካከት ብቻውን ሙሉ አይደለም፤ 6ቱ ዘመናዊ አመለካከቶች እርስ በርስ እየተደጋገፉ አንድን ባህሪ ከተለያየ አቅጣጫ ያብራራሉ!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Definition of Psychology & The 4 Goals",
+          "om": "Barnoota 1: Hiika Saayikooloojii fi Kaayyoolee 4n",
+          "am": "ትምህርት 1፡ የሥነ-ልቦና ትርጉም እና 4ቱ ግቦች"
+        },
+        "real_life_hook": {
+          "en": "🎓 The Failing Freshman Case (Module Page 4–5): Imagine a freshman student whose grades suddenly drop and who stops doing homework. A psychologist first observes WHAT is happening (Description), asks her parents WHY it is happening (Explanation), forecasts her future academic risk (Prediction), and applies study strategies to CHANGE her behavior for the better (Control)!",
+          "om": "🎓 Fakkeenya Barattuu Freshman (Fuula 4–5): Barattuun freshman tokko hojii manaa hojjechuu dhiistee qabxiin ishee gadi bu'e haa jennu. Ogeessi saayikooloojii dura MAALTU akka ta'aa jiruaa ilaala (Description), MAALIIF akka ta'e qorata (Explanation), gara fuulduraatti MAALTU akka uumamu tilmaama (Prediction), dhumarratti amala sana JIJJIIRUUF (Control) tarsiimoo qo'annoo fayyadama!",
+          "am": "🎓 የፍሬሽማን ተማሪዋ ምሳሌ (ገጽ 4–5)፦ አንዲት የፍሬሽማን ተማሪ ውጤቷ ቢያሽቆለቁል፣ የሥነ-ልቦና ባለሙያው መጀመሪያ ምን እየተፈጠረ እንዳለ ይመለከታል (Description)፣ ለምን እንደተፈጠረ ምክንያቱን ይፈልጋል (Explanation)፣ ወደፊት ምን ሊከሰት እንደሚችል ይተነብያል (Prediction)፣ በመጨረሻም ባህሪውን ለመቀየር/ለማሻሻል (Control) የጥናት ዘዴዎችን ይጠቀማል!"
+        },
+        "key_points": [
+          {
+            "badge": "Ψ 1.1 Etymology & The 3 Aspects of the Scientific Definition",
+            "en": "• Etymology: Derived from two Greek words: 'psyche' (mind, soul, or spirit) and 'logos' (study, knowledge, or discourse). Epistemologically, it means the study of the mind/soul, represented by the Greek letter Ψ (psi).\n• Scientific Definition: 'Psychology is the scientific study of human behavior and the underlying mental processes.'\n• The 3 Core Aspects:\n  1. Science: Uses empirical data and systematic scientific procedures (NOT commonsense, palm-reading, or fortune-telling!).\n  2. Behavior (Overt): All outward, directly observable actions and reactions (talking, facial expressions, movement).\n  3. Mental Processes (Covert): All internal, hidden, non-observable activities of the mind (thinking, feeling, remembering).",
+            "om": "• Madda Jechaa: Jechoota Giriikii lama irraa dhufe: 'psyche' (sammuu, lubbuu ykn hafuura) fi 'logos' (qo'annoo ykn beekumsa). Mallattoon isaa qubee Giriikii Ψ (psi) dha.\n• Hiika Saayinsaawaa: 'Saayikooloojiin qo'annoo saayinsaawaa amala ilma namaa fi adeemsa sammuu keessoo ti.'\n• Kutaalee Ijoo 3n:\n  1. Science: Odeeffannoo qabatamaa (empirical data) fi mala saayinsii fayyadama (tilmaama baramaa/commonsense ykn falfala miti!).\n  2. Behavior (Overt / Mul'ataa): Gochaalee alaan ijaan mul'atan (dubbachuu, sochii qaamaa, fuula).\n  3. Mental Processes (Covert / Dhokataa): Adeemsa sammuu keessoo kan ijaan hin mul'anne (yaaduu, miira, yaadachuu).",
+            "am": "• ሥርወ-ቃል፦ ከሁለት የግሪክ ቃላት የመጣ ነው፦ 'psyche' (አእምሮ፣ ነፍስ ወይም መንፈስ) እና 'logos' (ጥናት ወይም ዕውቀት)። በግሪክ ፊደል Ψ (psi) ይወከላል።\n• ሳይንሳዊ ትርጉም፦ 'ሥነ-ልቦና የሰውን ልጅ ባህሪ እና ውስጣዊ የአእምሮ ሂደቶችን የሚያጠና ሳይንስ ነው።'\n• 3ቱ ዋና ገጽታዎች፦\n  1. ሳይንስ (Science)፦ በተጨባጭ መረጃና በሳይንሳዊ ዘዴ ይመራል (በደመ-ነፍስ ወይም በጥንቆላ አይደለም!)።\n  2. ባህሪ (Overt Behavior)፦ በውጭ የሚታዩ ድርጊቶችና ምላሾች (ንግግር፣ የፊት ገጽታ፣ እንቅስቃሴ)።\n  3. የአእምሮ ሂደቶች (Covert Mental Processes)፦ በውስጥ የሚካሄዱ የማይታዩ ክንውኖች (ማሰብ፣ መሰማት፣ ማስታወስ)።"
+          },
+          {
+            "badge": "🎯 1.2 The 4 Goals of Psychology (D-E-P-C)",
+            "en": "1. Description ('What is happening?'): Observing behavior and noticing everything about it—What is happening? Where? To whom? Under what circumstances?\n2. Explanation ('Why is it happening?'): Finding the reasons/causes behind the observed behavior and forming theories (a theory is a general explanation of a set of observations/facts).\n3. Prediction ('What will happen in the future?'): Determining how the behavior will appear or affect the person in the future based on past research.\n4. Control ('How can it be changed?'): Modifying or changing behavior from an undesirable one (e.g., academic failure) to a desirable one (academic success), OR holding extraneous variables (like family socioeconomic status) constant during research.",
+            "om": "1. Description ('Maaltu ta'aa jira?'): Amala tokko ilaaluun 'Maaltu ta'e? Eessatti? Eenyu irratti? Haala akkamii keessatti?' gaaffilee jedhaniif deebii barbaaduu.\n2. Explanation ('Maaliif ta'aa jira?'): Sababa amala mul'atee sanaa barbaaduu fi tiyoorii (theory) ijaaruu.\n3. Prediction ('Gara fuulduraatti maaltu ta'a?'): Qorannoo darbe irratti hundaa'uun gara fuulduraatti maaltu akka uumamu tilmaamuu.\n4. Control ('Akkamiin jijjiiramuu danda'a?'): Amala hin barbaachisne (fkn: kufaatii barnootaa) gara amala barbaachisaatti (milkaa'inaatti) jijjiiruu.",
+            "am": "1. Description (መግለጽ - 'ምን እየተፈጠረ ነው?')፦ ባህሪን በመመልከት 'ምን፣ የት፣ በማን ላይ እና በምን ሁኔታ ተፈጠረ?' ለሚሉት ጥያቄዎች መልስ መፈለግ።\n2. Explanation (ማብራራት - 'ለምን ተፈጠረ?')፦ የታየውን ባህሪ መንስኤ/ምክንያት መፈለግና ንድፈ-ሐሳብ (theory) መገንባት።\n3. Prediction (መተንበይ - 'ወደፊት ምን ይፈጠራል?')፦ በቀደሙ ጥናቶች ላይ ተመሥርቶ ወደፊት ምን እንደሚከሰት መወሰን።\n4. Control (መቆጣጠር - 'እንዴት መቀየር ይቻላል?')፦ የማይፈለግን ባህሪ ወደ ተፈላጊ ባህሪ መቀየር/ማሻሻል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Match the question word to the Goal! WHAT/WHERE/TO WHOM = Description | WHY = Explanation | WILL HAPPEN NEXT = Prediction | HOW TO CHANGE/MODIFY = Control!",
+          "om": "🦅 Furtuu Qormaataa Risaa: Jecha gaaffii Kaayyoo waliin wal-qabsiisi! MAAL/EESSATTI = Description | MAALIIF (Why) = Explanation | GARA FUULDURAATTI = Prediction | AKKAMIIN JIJJIIRAMA = Control!",
+          "am": "🦅 የፈተና ቁልፍ፦ የጥያቄውን ቃል ከግቡ ጋር አዛምድ! ምን/የት = Description | ለምን (Why) = Explanation | ወደፊት ምን ይሆናል = Prediction | እንዴት ይቀየራል = Control!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch1_l2",
+        "title": {
+          "en": "Lesson 2: History (Wundt 1879) & The 6 Modern Perspectives",
+          "om": "Barnoota 2: Seenaa (Wundt 1879) fi Ilaalchawwan Ammayyaa 6n",
+          "am": "ትምህርት 2፡ ታሪካዊ አመጣጥ (Wundt 1879) እና 6ቱ ዘመናዊ አመለካከቶች"
+        },
+        "real_life_hook": {
+          "en": "📦 Why is Behaviorism Called the 'Black Box' Approach? Imagine a vending machine: you put a coin in (Environmental Input / Stimulus) and a soda comes out (Behavioral Output / Response), without ever looking at the gears inside the box! Behaviorists treat the human mind as a 'black box'—focusing only on external rewards/punishments and observable actions!",
+          "om": "📦 Ilaalchi Behavioral Maaliif 'Black Box Approach' Jedhame? Saanduqa gurraacha keessi isaa hin mul'anne yaadi: alaan wanta itti galu (Input / naannoo) fi wanta keessaa ba'u (Output / gocha mul'atu) qofa ilaala malee adeemsa sammuu keessaa hin qoratu!",
+          "am": "📦 የባህሪ አመለካከት (Behavioral Perspective) ለምን 'Black Box Approach' ተባለ? ውስጡ የማይታይ ጥቁር ሳጥን አስብ፦ የባህሪ ተመራማሪዎች ከአካባቢ የሚገባውን (Input) እና በውጭ የሚታየውን ተግባር (Output) ብቻ ያጠናሉ እንጂ በአእምሮ ውስጥ የሚካሄደውን ሂደት አያጠኑም!"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ 1.3 Birth of Scientific Psychology (1879) & Early Schools",
+            "en": "• Birth Year & Place: Psychology began as an independent science in 1879 in Leipzig, Germany, when Wilhelm Wundt established the first psychology laboratory at the University of Leipzig.\n• Founder & Method: Wilhelm Wundt is the 'founder / father of modern psychology' and developed the technique of OBJECTIVE INTROSPECTION to scientifically examine mental experiences.\n• Early Schools ('-isms'): Structuralism, Functionalism, Behaviorism, Gestalt psychology, and Psychoanalysis (mentioned in Chapter 1 Summary, Page 13).",
+            "om": "• Baraa fiIddoo Dhalootaa: Saayikooloojiin akka saayinsii of-danda'eetti bara 1879 magaalaa Leipzig, Jarmanii keessatti yeroo Wilhelm Wundt Yuunivarsiitii Leipzig keessatti laabii jalqabaa dhaabe eegale.\n• Abbaa Saayikooloojii fi Mala Isaa: Wilhelm Wundt 'abbaa saayikooloojii ammayyaa' jedhama; mala OBJECTIVE INTROSPECTION jedhamu fayyadame.\n• Manneen Yaadaa Durii (Early Schools): Structuralism, Functionalism, Behaviorism, Gestalt psychology, fi Psychoanalysis.",
+            "am": "• የተመሠረተበት ዓመትና ቦታ፦ ሥነ-ልቦና ራሱን የቻለ ሳይንስ ሆኖ የጀመረው በ1879 በጀርመን ላይፕዚግ ዩኒቨርሲቲ ዊልเฮልም ヴንድት የመጀመሪያውን ላቦራቶሪ ሲያቋቁም ነው።\n• መሥራችና ዘዴው፦ ዊልเฮልም ヴንድት 'የዘመናዊ ሥነ-ልቦና አባት' ሲሆን OBJECTIVE INTROSPECTION የሚባል ዘዴን አዳብሯል።\n• ቀደምት የሥነ-ልቦና ትምህርት ቤቶች፦ Structuralism, Functionalism, Behaviorism, Gestalt እና Psychoanalysis።"
+          },
+          {
+            "badge": "🔍 1.3.1 The 6 Modern Perspectives of Psychology (High-Yield Exam Matching!)",
+            "en": "1. Psychodynamic Perspective (Freud's legacy — 'Archaeologists of the Mind'): Emphasizes (a) unconscious mental dynamics/instinctual energy, (b) childhood experiences shaping adult personality, and (c) intrapersonal conflict.\n2. Behavioral Perspective ('Black Box' Approach): Emphasizes how learning experiences and environmental conditions (rewards and punishments) shape observable behavior (focuses on environmental input -> behavioral output, ignoring internal mental processes).\n3. Humanistic Perspective: Rejects both unconscious determinism and environmental control; emphasizes human uniqueness, FREE WILL, subjective values, creative expression, and achieving SELF-ACTUALIZATION (full potential).\n4. Cognitive Perspective: Focuses on 'what goes on in people's heads'—how people reason, remember, understand language, solve problems, and form beliefs. Uses brain electrical recording, stimulation, and radioactive tracing.\n5. Biological Perspective: Studies how bodily events, brain chemicals (neurotransmitters), genetic heritage, and evolution affect behavior, feelings, and thoughts (biology ↔ behavior interact both ways).\n6. Socio-cultural Perspective ('Fish in Water'): Holds that just as a fish cannot live without water, human behavior cannot be understood outside the social (group membership, authority) and cultural (explicit/unspoken rules and values) context. Humans are both products and producers of culture.",
+            "om": "1. Psychodynamic Perspective ('Archaeologists of the Mind'): Sammuu dhokataa (unconscious mind), muuxannoo ijoollummaa fi walitti bu'iinsa keessoo irratti xiyyeeffata.\n2. Behavioral Perspective ('Black Box' Approach): Dhiibbaa naannoo (badhaasaa fi adabbii) fi amala ijaan mul'atu qofa qorata.\n3. Humanistic Perspective: Bilisummaa filannoo (FREE WILL), gatii dhuunfaa fi SELF-ACTUALIZATION (dandeettii ofii guutummaatti galmaan ga'uu) irratti xiyyeeffata.\n4. Cognitive Perspective: Adeemsa sammuu—yaaduu, yaadachuu, afaan hubachuu fi rakkoo hiikuu qorata.\n5. Biological Perspective: Hojiin qaamaa, keemikaalonni sammuu, dhaalmayni (genetics) fi jijjiiramni tirannaa (evolution) amala irratti dhiibbaa akkamii akka qaban qorata.\n6. Socio-cultural Perspective ('Qurxummii Bishaan Keessaa'): Akkuma qurxummiin bishaan malee hin jiraanne, amalli namaas hawaasaa fi aadaa (culture) isaa alatti hin hubatamu.",
+            "am": "1. Psychodynamic Perspective ('የአእምሮ አርኪዮሎጂስቶች')፦ በድብቁ አእምሮ (unconscious)፣ በልጅነት ገጠመኞችና በውስጣዊ ግጭቶች ላይ ያተኩራል።\n2. Behavioral Perspective ('Black Box' Approach)፦ አካባቢያዊ ሁኔታዎች (ሽልማትና ቅጣት) በሚታይ ባህሪ ላይ የሚያሳድሩትን ተጽዕኖ ያጠናል።\n3. Humanistic Perspective፦ በነፃ ፈቃድ (FREE WILL)፣ በሰው ልጅ ልዩነትና ሙሉ አቅምን በመጠቀም (SELF-ACTUALIZATION) ላይ ያተኩራል።\n4. Cognitive Perspective፦ በአእምሮ ውስጥ በሚካሄዱ ሂደቶች (ማመዛዘን፣ ማስታወስ፣ ቋንቋ መረዳትና ችግር መፍታት) ላይ ያተኩራል።\n5. Biological Perspective፦ የአካል አሠራር፣ የአእምሮ ኬሚካሎች፣ የዘር ውርስና ዝግመተ ለውጥ በባህሪ ላይ ያላቸውን ተጽዕኖ ያጠናል።\n6. Socio-cultural Perspective ('ዓሣ በውኃ ውስጥ')፦ ዓሣ ያለ ውኃ መኖር እንደማይችል ሁሉ የሰውም ባህሪ ከማኅበራዊና ባህላዊ ዐውዱ ውጭ አይገባም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Keyword Key:\n• 'Archaeologists of the mind / Unconscious / Childhood' = PSYCHODYNAMIC.\n• 'Black box / Input-Output / Rewards & Punishments' = BEHAVIORAL.\n• 'Free will / Self-actualization' = HUMANISTIC.\n• 'Fish in water / Products & producers of culture' = SOCIO-CULTURAL.",
+          "om": "🦅 Furtuu Qormaataa Risaa:\n• 'Archaeologists of the mind / Unconscious' = PSYCHODYNAMIC.\n• 'Black box / Input-Output' = BEHAVIORAL.\n• 'Free will / Self-actualization' = HUMANISTIC.\n• 'Fish in water / Culture' = SOCIO-CULTURAL.",
+          "am": "🦅 የፈተና ቁልፍ ቃላት፦\n• 'Archaeologists of the mind / Unconscious' = PSYCHODYNAMIC.\n• 'Black box / Input-Output' = BEHAVIORAL.\n• 'Free will / Self-actualization' = HUMANISTIC.\n• 'Fish in water / Culture' = SOCIO-CULTURAL."
+        }
+      },
+      {
+        "lesson_id": "psyc_ch1_l3",
+        "title": {
+          "en": "Lesson 3: The 10 Major Branches / Subfields of Psychology",
+          "om": "Barnoota 3: Dameewwan (Subfields) Saayikooloojii 10n",
+          "am": "ትምህርት 3፡ 10ሩ የሥነ-ልቦና ንዑስ ዘርፎች (Subfields)"
+        },
+        "real_life_hook": {
+          "en": "🏥 Clinical vs. Counseling vs. Health Psychology: Students always mix these three up on exams! Clinical treats SEVERE psychological disorders; Counseling helps people with LESS SEVERE everyday adjustment problems; and Health Psychology focuses on preventing and treating PHYSICAL illnesses!",
+          "om": "🏥 Clinical vs. Counseling vs. Health Psychology: Barattoonni sadeen kana qormaata irratti walitti maku! Clinical dhibee sammuu CIMAA yaala; Counseling rakkoolee SALPHAA guyyuu gorsa; Health Psychology immoo dhukkuboota QAAMAA (physical illness) ittisuuf gargaara!",
+          "am": "🏥 Clinical vs. Counseling vs. Health Psychology፦ ተማሪዎች እነዚህን ሦስቱን በፈተና ላይ ያምታታሉ! Clinical ከባድ የአእምሮ ሕመሞችን ያክማል፤ Counseling ቀለል ያሉ ችግሮችን ያማክራል፤ Health Psychology ደግሞ አካላዊ (physical) ሕመሞችን በመከላከል ላይ ያተኩራል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧭 Subfields 1 to 5: Developmental, Personality, Social, Cross-Cultural & Industrial",
+            "en": "1. Developmental Psychology: Studies physical, cognitive, and psychological changes across the entire LIFE SPAN and major developmental milestones.\n2. Personality Psychology: Focuses on relatively enduring traits and characteristics of individuals (self-concept, aggression, moral development).\n3. Social Psychology: Deals with people's social interactions, relationships, social perception, and attitudes.\n4. Cross-Cultural Psychology: Compares psychological processes across different cultures to see whether phenomena are universal or culture-specific.\n5. Industrial Psychology: Applies psychological principles in industries and organizations to increase workplace PRODUCTIVITY.",
+            "om": "1. Developmental Psychology: Jijjiirama qaamaa, sammuu fi xiin-sammuu umurii guutuu (across the life span) qorata.\n2. Personality Psychology: Amaloota dhaabbatoo nama dhuunfaa (self-concept, aggression, moral development) qorata.\n3. Social Psychology: Walitti dhufeenya hawaasummaa fi ilaalcha namootaa qorata.\n4. Cross-Cultural Psychology: Adeemsi xiin-sammuu aadaalee garaagaraa keessatti walfakkaataa (universal) moo adda ta'uu isaa walbira qabee qorata.\n5. Industrial Psychology: Oomishtummaa (productivity) warshaalee fi dhaabbilee guddisuuf hojjeta.",
+            "am": "1. Developmental Psychology፦ በሕይወት ዘመን ሁሉ (across the life span) የሚከሰቱ አካላዊ፣ አእምሯዊና ሥነ-ልቦናዊ ለውጦችን ያጠናል።\n2. Personality Psychology፦ የግለሰቦችን ቋሚ ባህሪያት ያጠናል።\n3. Social Psychology፦ ማኅበራዊ ግንኙነቶችንና አመለካከቶችን ያጠናል።\n4. Cross-Cultural Psychology፦ በተለያዩ ባህሎች መካከል ያሉ ሥነ-ልቦናዊ ሂደቶችን ያነጻጽራል።\n5. Industrial Psychology፦ በኢንዱስትሪዎችና በድርጅቶች ውስጥ ምርታማነትን (productivity) ለማሳደግ ይሠራል።"
+          },
+          {
+            "badge": "⚖️ Subfields 6 to 10: Forensic, Educational, Health, Clinical & Counseling",
+            "en": "6. Forensic Psychology: Applies psychological principles to improve the LEGAL SYSTEM (police, witness testimony, courts).\n7. Educational Psychology: Applies psychological principles/theories to improve the educational process (curriculum, teaching, academic administration).\n8. Health Psychology: Applies psychological principles to the prevention and treatment of PHYSICAL illness and disease.\n9. Clinical Psychology: Applies psychological principles to the prevention, diagnosis, and treatment of severe PSYCHOLOGICAL DISORDERS.\n10. Counseling Psychology: Has the same concern as clinical psychology, but helps individuals with LESS SEVERE problems than those treated by clinical psychologists.",
+            "om": "6. Forensic Psychology: Sirna SEERAA (poolisii, ragaa mana murtii) fooyyessuuf hojjeta.\n7. Educational Psychology: Adeemsa baruu-barsiisuu fi sirna barnootaa (curriculum) fooyyessuuf hojjeta.\n8. Health Psychology: Dhukkuboota QAAMAA (physical illness) ittisuu fi yaaluuf gargaara.\n9. Clinical Psychology: Dhibeewwan sammuu (psychological disorders) ciccimoo qorachuu, adda baasuu fi yaaluu irratti xiyyeeffata.\n10. Counseling Psychology: Akkuma Clinical Psychology ta'ee, garuu namoota rakkoo SALPHAA (less severe problems) qaban gargaara.",
+            "am": "6. Forensic Psychology፦ የሕግ ሥርዓቱን (ፖሊስ፣ የፍርድ ቤት ምስክርነት) ለማሻሻል ይሠራል።\n7. Educational Psychology፦ የትምህርት ሂደቱን (ሥርዓተ-ትምህርት፣ ማስተማር) ለማሻሻል ይሠራል።\n8. Health Psychology፦ አካላዊ ሕመሞችን (physical illness) ለመከላከልና ለማከም ይሠራል።\n9. Clinical Psychology፦ ከባድ የአእምሮ ቀውሶችን (psychological disorders) በመመርመርና በማከም ላይ ያተኩራል።\n10. Counseling Psychology፦ ከClinical ጋር ተመሳሳይ ሆኖ ነገር ግን ቀለል ያሉ (less severe) ችግሮች ያሉባቸውን ሰዎች ያግዛል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap: If a question mentions 'witness testimony, police, or courts' -> Pick FORENSIC Psychology! If it mentions 'less severe problems' -> Pick COUNSELING Psychology!",
+          "om": "🦅 Kiyyoo Qormaataa: 'Poolisii, ragaa mana murtii' -> FORENSIC! 'Rakkoo salphaa (less severe)' -> COUNSELING!",
+          "am": "🦅 የፈተና ወጥመድ፦ 'ፖሊስ፣ የፍርድ ቤት ምስክርነት' -> FORENSIC! 'ቀለል ያሉ ችግሮች (less severe)' -> COUNSELING!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch1_l4",
+        "title": {
+          "en": "Lesson 4: Research Methods (Descriptive, Correlational, Experimental) & 5 Steps",
+          "om": "Barnoota 4: Maloota Qorannoo 3n fi Tarkaanfiiwwan Saayinsaawaa 5n",
+          "am": "ትምህርት 4፡ 3ቱ የምርምር ዘዴዎች እና 5ቱ የሳይንሳዊ ምርምር ደረጃዎች"
+        },
+        "real_life_hook": {
+          "en": "🚬 Does Correlation Prove Causation? Even if a study finds a strong correlation between smoking and life expectancy, Correlational Research alone CANNOT prove that A causes B! ONLY Experimental Research (by manipulating an Independent Variable and measuring a Dependent Variable) proves cause-and-effect!",
+          "om": "🚬 Correlation Sababaa fi Bu'aa (Causation) ni Mirkaneessaa? LAKKI! Qorannoon Correlational hariiroon jiraachuu qofa agarsiisa malee sababaa fi bu'aa hin mirkaneessu! Sababaa fi bu'aa (cause-and-effect) kan mirkaneessu EXPERIMENTAL Research QOFA!",
+          "am": "🚬 ኮሪሌሽን (Correlation) መንስኤና ውጤትን ያረጋግጣል? አያረጋግጥም! Correlational ምርምር ግንኙነት መኖሩን ብቻ ያሳያል። መንስኤና ውጤትን (cause-and-effect) የሚያረጋግጠው EXPERIMENTAL ምርምር ብቻ ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🔬 1.5A–B Core Terms, Descriptive (3 Types) & Correlational Research",
+            "en": "• Core Scientific Terms:\n  - Scientific Method: A system for reducing bias and error in measuring data through systematic observation, experimentation, and statistical analysis.\n  - Theory: An integrated set of principles about observed facts intended to describe and explain experience.\n  - Hypothesis: A tentative proposition/educated guess about the relationship between two or more variables.\n• 1. Descriptive Research (Records systematic observations — 3 Subtypes):\n  - (i) Naturalistic Observation: Observing subjects in their natural environment to get a real (non-artificial) picture. ⚠️ Two Limitations: Observer Effect (subjects act artificially when they know they are watched) and Observer Bias (researcher sees only what they want to see).\n  - (ii) Case Study: Studying a single individual/case in great detail. Advantage: tremendous depth of data. Disadvantage: cannot generalize results to others!\n  - (iii) Survey: Collecting data on private/covert behaviors from a very large group using identical questions. Disadvantage: requires careful selection of a representative sample.\n• 2. Correlational Research: Measures the relationship between two or more variables (tells IF a relationship exists, HOW STRONG it is, and its DIRECTION), but DOES NOT PROVE CAUSATION!",
+            "om": "• Jechoota Bu'uuraa:\n  - Scientific Method: Sirna loogii (bias) fi dogoggora hir'isuuf gargaaru.\n  - Theory: Qajeelfamoota dhugaa mul'ate ibsuuf qindaa'an.\n  - Hypothesis: Tilmaama saayinsaawaa (tentative proposition) hariiroo jijjiiramtoota (variables) lama gidduu jiru ibsu.\n• 1. Descriptive Research (Gosa 3 qaba):\n  - (i) Naturalistic Observation: Uumama keessatti daawwachuu. Hanqina 2: Observer Effect (namoonni akka daawwataman yoo beekan amala sobaa agarsiisuu) fi Observer Bias (qorataan waan barbaade qofa ilaaluu).\n  - (ii) Case Study: Nama tokko gadi fageenyaan qorachuu. Miidhaa: Namoota biroof waliigala gochuun (generalize) hin danda'amu!\n  - (iii) Survey: Namoota hedduu altokkotti gaafachuu. Miidhaa: Iddattoo bakka bu'aa (representative sample) filachuun ulfaataadha.\n• 2. Correlational Research: Hariiroo jijjiiramtoota lamaa madaala, garuu SABABAA FI BU'AA HIN MIRKANEESSU (does not prove causation)!",
+            "am": "• መሠረታዊ ቃላት፦\n  - Scientific Method፦ አድልዎንና ስህተትን የሚቀንስ ሳይንሳዊ ሥርዓት።\n  - Theory (ንድፈ-ሐሳብ)፦ የተስተዋሉ እውነታዎችን የሚያብራራ የተቀናጀ መርህ።\n  - Hypothesis (መላምት)፦ በሁለት ተለዋዋጮች መካከል ስላለው ግንኙነት የሚሰጥ ጊዜያዊ ግምት።\n• 1. Descriptive Research (3 ዓይነቶች)፦\n  - (i) Naturalistic Observation፦ በተፈጥሯዊ አካባቢ መመልከት። 2 ድክመቶች፦ Observer Effect (ሰዎች እንደሚታዩ ሲያውቁ ባህሪያቸውን መቀየር) እና Observer Bias (የተመራማሪው አድልዎ)።\n  - (ii) Case Study፦ አንድን ግለሰብ በጥልቀት ማጥናት። ድክመት፦ ውጤቱን ለሌሎች ማጠቃለል (generalize ማድረግ) አይቻልም!\n  - (iii) Survey፦ ከብዙ ሰዎች መረጃ መሰብሰብ። ድክመት፦ ወካይ ናሙና (representative sample) መምረጥ ይጠይቃል።\n• 2. Correlational Research፦ በሁለት ተለዋዋጮች መካከል ያለውን ግንኙነት ይለካል፤ ነገር ግን መንስኤና ውጤትን አያረጋግጥም!"
+          },
+          {
+            "badge": "🧪 Experimental Research (IV, DV, Groups) & The 5 Steps of Research",
+            "en": "• 3. Experimental Research (Proves Cause & Effect!):\n  - Manipulates one or more factors while holding all other factors constant.\n  - Independent Variable (IV): The manipulated, influential, experimental factor (the CAUSE — e.g., class size or tutorial support).\n  - Dependent Variable (DV): The factor/behavior that is measured and changes in response to the IV (the EFFECT — e.g., students' academic performance).\n  - Experimental Group: The group whose experience is manipulated (receives the treatment/small class size/tutorial).\n  - Control Group: Treated in every way like the experimental group EXCEPT for the manipulated factor; serves as a baseline for comparison.\n• 1.5C The 5 Steps of Scientific Research (in strict order):\n  Step 1: Defining the Problem (noticing something attention-catching).\n  Step 2: Formulating the Hypothesis (forming an educated, testable guess).\n  Step 3: Testing the Hypothesis (collecting data via research methods).\n  Step 4: Drawing Conclusions (making generalizations/implications).\n  Step 5: Reporting Results (writing up what was done and found so others can learn/predict).",
+            "om": "• 3. Experimental Research (Sababaa fi Bu'aa Mirkaneessa!):\n  - Independent Variable (IV): Jijjiiramaa qorataan jijjiiru/manipulate godhu (SABABA — fkn: class size ykn tutorial support).\n  - Dependent Variable (DV): Jijjiiramaa safaramu (BU'AA — fkn: qabxii barattootaa / academic performance).\n  - Experimental Group: Garee jijjiiramni (treatment/tutorial) irratti hojjetamu.\n  - Control Group: Garee walbira qabuuf (baseline) tajaajilu kan treatment hin fudhanne.\n• Tarkaanfiiwwan Qorannoo Saayinsaawaa 5n:\n  1. Defining the Problem ➔ 2. Formulating the Hypothesis ➔ 3. Testing the Hypothesis ➔ 4. Drawing Conclusions ➔ 5. Reporting Results.",
+            "am": "• 3. Experimental Research (መንስኤና ውጤትን ያረጋግጣል!)፦\n  - Independent Variable (IV)፦ በተመራማሪው የሚቀያየር ተለዋዋጭ (መንስኤ — ለምሳሌ፦ የክፍል ጥበት ወይም የቲቶሪያል ድጋፍ)።\n  - Dependent Variable (DV)፦ የሚለካው ውጤት (ለምሳሌ፦ የተማሪዎች ውጤት)።\n  - Experimental Group፦ ሙከራው (ቲቶሪያሉ) የሚደረግበት ቡድን።\n  - Control Group፦ ለንጽጽር የሚያገለግልና ሙከራው የማይደረግበት ቡድን።\n• 5ቱ የሳይንሳዊ ምርምር ደረጃዎች፦\n  1. Defining the Problem ➔ 2. Formulating the Hypothesis ➔ 3. Testing the Hypothesis ➔ 4. Drawing Conclusions ➔ 5. Reporting Results."
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Favorite (Module Discussion Q5, Page 13): 'A psychologist explores the effect of tutorial support on academic performance...' -> IV = Tutorial support; DV = Academic performance; Experimental Group = Group getting tutorial; Control Group = Group NOT getting tutorial!",
+          "om": "🦅 Gaaffii Moojulii (Fuula 13 Q5): 'Dhiibbaa tutorial support qabxii barattootaa irratti qabu...' -> IV = Tutorial support; DV = Academic performance; Experimental Group = Warra tutorial argatan; Control Group = Warra hin arganne!",
+          "am": "🦅 የሞጁሉ ጥያቄ (ገጽ 13 Q5)፦ 'የቲቶሪያል ድጋፍ በተማሪዎች ውጤት ላይ ያለው ተጽዕኖ...' -> IV = የቲቶሪያል ድጋፍ፤ DV = የተማሪዎች ውጤት፤ Experimental Group = ቲቶሪያል ያገኙት፤ Control Group = ያላገኙት!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch1_m1",
+        "claim": {
+          "en": "Myth #1: 'Observer effect and observer bias mean the exact same thing in naturalistic observation.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Naturalistic observation keessatti observer effect fi observer bias hiika tokko qabu.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በNaturalistic observation ውስጥ observer effect እና observer bias አንድ ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Observer EFFECT is on the SUBJECTS (people/animals act artificially because they know they are being watched). Observer BIAS is in the RESEARCHER (the observer selectively notices only what they want to see)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Observer EFFECT warra DAAWWATAMAN irratti uumama (yeroo ilaalaman amala sobaa agarsiisu). Observer BIAS immoo QORATAA biratti uumama (waan barbaade qofa ilaala)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Observer EFFECT በተጠኚዎቹ ላይ የሚፈጠር ነው (እንደሚታዩ ሲያውቁ ባህሪያቸውን ይቀይራሉ)። Observer BIAS ግን በተመራማሪው ላይ የሚፈጠር አድልዎ ነው!"
+        }
+      },
+      {
+        "id": "psyc_ch1_m2",
+        "claim": {
+          "en": "Myth #2: 'If a strong correlation is found between cigarette smoking and lung cancer, correlational research proves that smoking causes lung cancer.'",
+          "om": "Hubannoo Dogoggoraa #2: 'Qorannoon correlational sijaaraa xuuxuu fi kaansarii sombaa gidduu hariiroon cimaan jiraachuu yoo agarsiise, sijaaraan sababa kaansarii ta'uu ni mirkaneessa.'",
+          "am": "የተሳሳተ ግንዛቤ #2፡ 'በሲጋራ ማጨስና በሳንባ ካንሰር መካከል ከፍተኛ ቁርኝት መኖሩ ሲጋራ ለካንሰር መንስኤ መሆኑን በCorrelational ምርምር ያረጋግጣል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Look directly at Page 11 of the module: 'Correlation doesn't prove causation... if there is a relationship between smoking and lung cancer, this doesn't mean that smoking causes lung cancer.' Only Experimental Research proves causation!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuula 11 moojulii ilaali: 'Correlation sababaa fi bu'aa hin mirkaneessu!' Sababaa fi bu'aa kan mirkaneessu Experimental Research qofa!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሞጁሉን ገጽ 11 ተመልከት፦ 'Correlation መንስኤና ውጤትን አያረጋግጥም!' መንስኤና ውጤትን የሚያረጋግጠው Experimental ምርምር ብቻ ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: The 6 Modern Perspectives",
+        "prompt": {
+          "en": "Which modern perspective of psychology is known as (1) 'archaeologists of the mind', (2) the 'black box' approach, and (3) compares humans in culture to 'a fish in water'?",
+          "om": "Ilaalchawwan ammayyaa keessaa kamtu (1) 'archaeologists of the mind', (2) 'black box approach', fi (3) 'qurxummii bishaan keessaa' jedhamee beekama?",
+          "am": "ከዘመናዊ የሥነ-ልቦና አመለካከቶች ውስጥ (1) 'archaeologists of the mind'፣ (2) 'black box approach' እና (3) 'ዓሣ በውኃ ውስጥ' በመባል የሚታወቁት የትኞቹ ናቸው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) 'Archaeologists of the mind' = Psychodynamic Perspective.\n(2) 'Black box' approach = Behavioral Perspective.\n(3) 'Fish in water' = Socio-cultural Perspective.",
+          "om": "✅ (1) 'Archaeologists of the mind' = Psychodynamic Perspective.\n(2) 'Black box' approach = Behavioral Perspective.\n(3) 'Qurxummii bishaan keessaa' = Socio-cultural Perspective.",
+          "am": "✅ (1) 'Archaeologists of the mind' = Psychodynamic Perspective.\n(2) 'Black box' approach = Behavioral Perspective.\n(3) 'ዓሣ በውኃ ውስጥ' = Socio-cultural Perspective."
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: IV, DV, Experimental & Control Group",
+        "prompt": {
+          "en": "A researcher tests whether small class sizes improve freshman academic performance compared to large class sizes. Identify the IV, DV, Experimental Group, and Control Group.",
+          "om": "Qorataan tokko dareen dhiphaan (small class size) qabxii barattootaa daree bal'aa caalaa akka fooyyessu qorate. IV, DV, Experimental Group fi Control Group adda baasi.",
+          "am": "አንድ ተመራማሪ አነስተኛ የክፍል የተማሪዎች ቁጥር (small class size) ከትልቅ ክፍል ይልቅ የተማሪዎችን ውጤት እንደሚያሻሽል ቢያጠና IV, DV, Experimental Group እና Control Groupን ለይ።"
+        },
+        "ideal_answer": {
+          "en": "✅ • Independent Variable (IV): Class size (manipulated).\n• Dependent Variable (DV): Students' academic performance (measured).\n• Experimental Group: Students assigned to small class sizes.\n• Control Group: Students assigned to large class sizes.",
+          "om": "✅ • Independent Variable (IV): Class size.\n• Dependent Variable (DV): Students' academic performance.\n• Experimental Group: Barattoota daree xiqqaa (small class size) keessa ramadaman.\n• Control Group: Barattoota daree guddaa (large class size) keessa ramadaman.",
+          "am": "✅ • Independent Variable (IV)፦ የክፍል ስፋት (Class size)።\n• Dependent Variable (DV)፦ የተማሪዎች ውጤት (Academic performance)።\n• Experimental Group፦ በትንሽ ክፍል የተመደቡ ተማሪዎች።\n• Control Group፦ በትልቅ ክፍል የተመደቡ ተማሪዎች።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

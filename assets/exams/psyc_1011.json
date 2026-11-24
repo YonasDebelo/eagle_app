@@ -1,0 +1,1040 @@
+{
+  "course_code": "PSYC 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "psyc_ch1_coc_q17",
+        "filter": "COC",
+        "source": "🎯 HU Natural Science COC Entrance 2021 (Q17)",
+        "q": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 17 asked: Which one of the following is NOT true about modern perspectives of psychology?",
+        "options": [
+          "A. They play complementary roles in explaining human behavior.",
+          "B. They help psychologists examine human behavior through multiple viewpoints.",
+          "C. There are different ways of explaining the same human behavior.",
+          "D. Each perspective alone is complete by itself to fully explain human behavior."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! In Section 1.3.1 of the MoSHE module, early schools each claimed exclusivity, but modern psychology recognized that NO single perspective is complete by itself. The 6 modern perspectives (Psychodynamic, Behavioral, Humanistic, Cognitive, Biological, Socio-cultural) play complementary roles to explain complex behavior from different angles!",
+        "exp_om": "Deebii Sirrii: D! Moojulii kutaa 1.3.1 keessatti barnoonni guddaan argame: amala namaa guutummaatti ibsuuf ilaalchi tokko qofti guutuu miti. Ilaalchawwan ammayyaa 6n wal-utubuun (complementary) amala tokko kallattii adda addaatiin ibsu!",
+        "exp_am": "ትክክለኛ መልስ፡ D! በሞጁሉ ክፍል 1.3.1 ላይ እንደተገለጸው የሰውን ባህሪ ለማብራራት አንድ አመለካከት ብቻውን ሙሉ አይደለም፤ 6ቱ ዘመናዊ አመለካከቶች እርስ በርስ እየተደጋገፉ (complementary) አንድን ባህሪ ከተለያየ አቅጣጫ ያብራራሉ!"
+      },
+      {
+        "id": "psyc_ch1_wundt_1879",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (2018 E.C.)",
+        "q": "Psychology officially emerged as an independent formal science in 1879 when Wilhelm Wundt established the first laboratory at the University of Leipzig, Germany. Which primary method did Wundt develop to scientifically examine conscious mental experiences?",
+        "options": [
+          "A. Free association and psychoanalysis of repressed desires",
+          "B. Objective introspection to measure and observe conscious experiences",
+          "C. Naturalistic observation of unmanipulated human interactions",
+          "D. Double-blind clinical trials using biomedical placebos"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Wilhelm Wundt is recognized as the \"father of modern psychology.\" In 1879 at the University of Leipzig, he established the first psychology laboratory and developed \"objective introspection\"—the process of objectively examining and measuring one's own mental and emotional processes.",
+        "exp_om": "Deebii Sirrii: B! Wilhelm Wundt \"abbaa saayikooloojii ammayyaa\" jedhama. Bara 1879 Yuunivarsiitii Leipzig (Jarmanii) keessatti laabii jalqabaa hundeessuun mala \"objective introspection\" (adeemsa sammuu ofii of-eeggannoon qorachuu fi safaruu) uume.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ዊልሄልም ቩንድት የዘመናዊ ሥነ-ልቦና አባት በመባል ይታወቃል። በ1879 በጀርመን ላይፕዚግ ዩኒቨርሲቲ የመጀመሪያውን ላቦራቶሪ በማቋቋም ውስጣዊ የአእምሮ ሂደቶችን በተጨባጭ ለመመርመርና ለመለካት \"Objective Introspection\" የተባለውን ዘዴ አዳብሯል!"
+      },
+      {
+        "id": "psyc_ch1_goals_4",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (2016 E.C.)",
+        "q": "A university counselor observes that freshman dormitory students stay up until 4:00 AM browsing social media (Description), discovers academic anxiety is driving their insomnia (Explanation), forecasts high failure rates on upcoming midterms (Prediction), and implements a cognitive-behavioral sleep hygiene training program to change their sleep habits. Which goal of psychology does the sleep hygiene training program represent?",
+        "options": [
+          "A. Description",
+          "B. Explanation",
+          "C. Prediction",
+          "D. Control"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! The 4 goals of psychology are:\n1. Description (\"What is happening?\")\n2. Explanation (\"Why is it happening?\")\n3. Prediction (\"What will happen in the future?\")\n4. Control (\"How can it be changed/modified?\"). Modifying undesirable behavior (sleep disruption) into desirable behavior through an intervention is the goal of Control!",
+        "exp_om": "Deebii Sirrii: D! Kaayyooleen saayikooloojii 4n:\n1. Description (Maaltu ta'aa jira?)\n2. Explanation (Maaliif ta'e?)\n3. Prediction (Gara fuulduraatti maaltu ta'a?)\n4. Control (Akkamiin jijjiirama?). Sagantaa leenjii fayyadamuun amala hin barbaachisne gara amala gaariitti jijjiiruun Kaayyoo Control ti!",
+        "exp_am": "ትክክለኛ መልስ፡ D! 4ቱ የሥነ-ልቦና ግቦች፦\n1. Description (ምን እየተፈጠረ ነው?)\n2. Explanation (ለምን ተፈጠረ?)\n3. Prediction (ወደፊት ምን ይሆናል?)\n4. Control (እንዴት ይቀየራል?). የማይፈለግን ባህሪ በማሻሻል ወደ ተፈላጊ ባህሪ መቀየር የControl ግብ ነው!"
+      },
+      {
+        "id": "psyc_ch1_black_box_behavioral",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (2014 E.C.)",
+        "q": "Which modern perspective of psychology is historically referred to as the \"black box\" approach because it insists that psychology must only study observable behavior and environmental inputs/outputs, refusing to speculate about hidden internal mental processes?",
+        "options": [
+          "A. Cognitive Perspective",
+          "B. Behavioral Perspective",
+          "C. Psychodynamic Perspective",
+          "D. Humanistic Perspective"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Behavioral Perspective (Watson, Skinner) is called the \"black box\" approach because behaviorists consider the inner mind unobservable. They focus exclusively on environmental stimuli (input) and observable overt behavior (output) shaped by rewards and punishments.",
+        "exp_om": "Deebii Sirrii: B! Ilaalchi Behavioral (Behaviorism) akka \"black box\" (saanduqa gurraacha) tti beekama; sababni isaas adeemsa sammuu keessoo kan ijaan hin mul'anne dhiisee dhiibbaa naannoo (stimulus/input) fi amala alaan mul'atu (response/output) qofa qorata.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ቢሄቪየራሊዝም (Behavioral perspective) አእምሮን እንደ \"ጥቁር ሳጥን\" (black box) ይመለከተዋል፤ ምክንያቱም የማይታዩ ውስጣዊ የአእምሮ ሂደቶችን በመተው ከአካባቢ የሚመጡ ማነቃቂያዎችን (inputs) እና በውጭ የሚታይ ባህሪን (outputs) ብቻ በማጥናት ላይ ያተኩራል።"
+      },
+      {
+        "id": "psyc_ch1_archaeologists_mind",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (2018 E.C.)",
+        "q": "Psychologists who describe their analytical role as \"archaeologists of the mind\"—excavating unconscious conflicts, repressed impulses, and early childhood experiences buried beneath adult personality—align with which school of thought?",
+        "options": [
+          "A. Socio-cultural Perspective",
+          "B. Psychodynamic Perspective",
+          "C. Cognitive Perspective",
+          "D. Biological Perspective"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Sigmund Freud and modern psychodynamic theorists view themselves as \"archaeologists of the mind\" because they uncover repressed unconscious conflicts and childhood experiences that lie hidden beneath the surface of conscious awareness.",
+        "exp_om": "Deebii Sirrii: B! Ilaalchi Psychodynamic (kan Sigmund Freud) qorattoota akka \"archaeologists of the mind\" (qorattoota qabeenya sammuu lafa jalaa) tti ilaala; fedhii dhokataa (unconscious), walitti bu'iinsa keessoo fi muuxannoo ijoollummaa qotanii baasu.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሳይኮዳይናሚክ (Psychodynamic) አመለካከት ተመራማሪዎቹን እንደ \"የአእምሮ አርኪዮሎጂስቶች\" (archaeologists of the mind) ይቆጥራል፤ በድብቁ አእምሮ (unconscious) ውስጥ የተቀበሩ የልጅነት ትዝታዎችንና ውስጣዊ ግጭቶችን ቆፍረው በማውጣት የሰውን ባህሪ ያብራራሉ።"
+      },
+      {
+        "id": "psyc_ch1_fish_water_sociocultural",
+        "filter": "COC",
+        "source": "🎯 HU Placement COC Exam",
+        "q": "The famous psychological proposition that \"just as a fish cannot survive or be understood outside of water, human behavior cannot be understood apart from the social context and cultural rules in which people live\" is the central doctrine of which modern perspective?",
+        "options": [
+          "A. Humanistic Perspective",
+          "B. Behavioral Perspective",
+          "C. Socio-cultural Perspective",
+          "D. Biological Perspective"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! The Socio-cultural Perspective emphasizes that human behavior is inextricably linked to cultural rules, social norms, and community interactions. Humans are both products and producers of their culture—like a fish submerged in water!",
+        "exp_om": "Deebii Sirrii: C! Ilaalchi Socio-cultural akkuma \"qurxummiin bishaan keessatti jiraatu\", ilmi namaas aadaa, seera hawaasaa fi hariiroo hawaasummaa keessa jiraatu irraa adda ba'ee hin hubatamu jedha. Namni oomisha aadaati, akkasumas uumaa aadaati!",
+        "exp_am": "ትክክለኛ መልስ፡ C! ሶሺዮ-ካልቸራል (Socio-cultural) አመለካከት \"ዓሣ ያለ ውኃ መኖር እንደማይችል ሁሉ የሰውም ልጅ ባህሪ ከሚኖርበት ማኅበራዊና ባህላዊ ዐውድ ውጭ ሊገባ አይችልም\" የሚለውን መርህ ይከተላል። ሰው የባህሉ ውጤትም አምራችም ነው!"
+      },
+      {
+        "id": "psyc_ch1_subfields_clinical_counseling_forensic",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (2016 E.C.)",
+        "q": "Identify the correct matching of subfields of psychology to these three scenarios:\n(1) Dr. Lemma evaluates eyewitness reliability in an ongoing murder trial at the Harar High Court.\n(2) Dr. Aster counsels a college freshman dealing with homesickness and everyday relationship anxiety.\n(3) Dr. Tolosa diagnoses and manages patients suffering from severe clinical schizophrenia and bipolar psychosis.",
+        "options": [
+          "A. (1) Educational, (2) Clinical, (3) Forensic",
+          "B. (1) Forensic, (2) Counseling, (3) Clinical",
+          "C. (1) Forensic, (2) Clinical, (3) Health",
+          "D. (1) Industrial, (2) Counseling, (3) Developmental"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Key Distinctions in MoSHE Section 1.4:\n• Forensic Psychology: Applies psychology to the legal system, police work, and courtroom testimony.\n• Counseling Psychology: Helps individuals cope with less severe, everyday adjustment problems (college stress, relationships).\n• Clinical Psychology: Diagnoses and treats severe psychological disorders (schizophrenia, major depression).",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaa Ijoo Moojulii Kutaa 1.4:\n• Forensic Psychology: Sirna seeraa, poolisii fi mana murtii waliin hojjeta.\n• Counseling Psychology: Rakkoolee salphaa guyyuu (dhiphina barnootaa, hariiroo) gargaara.\n• Clinical Psychology: Dhibee sammuu cimaa (schizophrenia, depression) qoratee yaala.",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሞጁሉ ክፍል 1.4 መሠረት፦\n• Forensic Psychology፦ ከሕግ ሥርዓት፣ ከፖሊስና ከፍርድ ቤት ምስክርነት ጋር የተያያዘ ነው።\n• Counseling Psychology፦ ቀለል ያሉ የዕለት ተዕለት ችግሮችን (የትምህርት ጭንቀት፣ ግንኙነቶች) ያማክራል።\n• Clinical Psychology፦ ከባድ የአእምሮ ሕመሞችን (ስኪዞፈሪንያ፣ ከባድ ድብርት) በመመርመርና በማከም ላይ ያተኩራል።"
+      },
+      {
+        "id": "psyc_ch1_research_observer_iv_dv",
+        "filter": "TF",
+        "source": "⚡ HU Midterm & Lab Exam (Research Methods Trap)",
+        "q": "A psychology researcher investigates whether tutorial support improves freshmen SGPA. 100 students receive 4 hours of weekly tutoring (Group 1), while 100 students receive no tutoring (Group 2). Furthermore, to prevent \"Observer Bias,\" exams are graded anonymously so the graders cannot distort scores based on personal expectations. In this study, which statement correctly identifies the variables and groups?",
+        "options": [
+          "A. Tutorial support is the Dependent Variable (DV); Group 1 is the Control Group.",
+          "B. SGPA is the Independent Variable (IV); Group 2 is the Experimental Group.",
+          "C. Tutorial support is the Independent Variable (IV); Group 2 is the Control Group.",
+          "D. Observer Effect is the manipulated factor; SGPA is the Independent Variable (IV)."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! In experimental research:\n• Independent Variable (IV) = The manipulated cause (Tutorial support).\n• Dependent Variable (DV) = The measured effect (SGPA / academic performance).\n• Experimental Group = Receives the treatment (Group 1, tutoring).\n• Control Group = Receives no treatment / baseline (Group 2, no tutoring).\n• Observer Bias is the researcher selectively seeing what they expect; Observer Effect is subjects acting unnaturally because they know they are watched.",
+        "exp_om": "Deebii Sirrii: C! Qorannoo saayinsaawaa keessatti:\n• Independent Variable (IV) = Wanta jijjiirame (Tutorial support).\n• Dependent Variable (DV) = Wanta safarame (SGPA / qabxii barattootaa).\n• Experimental Group = Garee tutorial argate (Group 1).\n• Control Group = Garee tutorial hin arganne (Group 2).\n• Observer Bias qorataan waan barbaade qofa ilaaluu dha; Observer Effect immoo warri qorataman yeroo ilaalaman amala sobaa agarsiisuu dha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! በሙከራ ምርምር ውስጥ፦\n• Independent Variable (IV)፦ በተመራማሪው የተቀየረው (የቲቶሪያል ድጋፍ)።\n• Dependent Variable (DV)፦ የተለካው ውጤት (SGPA)።\n• Experimental Group፦ ሙከራው የተደረገበት (Group 1)።\n• Control Group፦ ለንጽጽር ያገለገለው (Group 2)።\n• Observer Bias የተመራማሪው አድልዎ ሲሆን፤ Observer Effect ደግሞ ተጠኚዎች እንደሚታዩ ሲያውቁ ባህሪያቸውን መቀየር ነው።"
+      }
+    ],
+    "2": [
+      {
+        "id": "psyc_ch2_q1",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q1 (Classical Conditioning)",
+        "q": "A group of ranchers places a substance on sheep wool that makes coyotes violently ill. Very quickly, the coyotes avoid the sheep entirely. What are the UCS, CS, and CR, respectively?",
+        "options": [
+          "A. The substance, the sheep's wool, aversion to the sheep",
+          "B. The sheep's wool, the substance, aversion to sheep",
+          "C. Aversion to sheep, the substance, the sheep's wool",
+          "D. The coyotes, the sheep's wool, aversion to sheep"
+        ],
+        "ans": 0,
+        "exp_en": "✅ A is correct! The UCS (Unconditioned Stimulus) is the sickening substance that naturally causes illness. The CS (Conditioned Stimulus) is the sheep's wool (formerly neutral). The CR (Conditioned Response) is the learned aversion to the sheep[cite: 223].",
+        "exp_om": "✅ A sirriidha! UCS keemikaala dhukkubsachiisu yoo ta'u, CS hikuu bushaayee, CR immoo sodaannoo bushaayee irraa fagaachuuti[cite: 223].",
+        "exp_am": "✅ ትክክለኛው መልስ A ነው! UCS የሚያሳምመው ኬሚካል ሲሆን፣ CS የበጉ ፀጉር፣ CR ደግሞ በጉን የመሸሽና የመፍራት ምላሽ ነው[cite: 223]."
+      },
+      {
+        "id": "psyc_ch2_q2",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q2 (Generalization)",
+        "q": "The same ranchers discover that now not only will the coyotes not attack the treated sheep, but they will also not attack nearby untreated sheep. This is an example of:",
+        "options": [
+          "A. Extinction",
+          "B. Discrimination",
+          "C. Stimulus Generalization",
+          "D. Spontaneous recovery"
+        ],
+        "ans": 2,
+        "exp_en": "✅ C (Stimulus Generalization) is correct! Generalization is the tendency for a stimulus similar to the original conditioned stimulus to elicit a similar conditioned response[cite: 223].",
+        "exp_om": "✅ C (Stimulus Generalization) sirriidha! Wantoota wal-fakkaatan irratti deebii walfakkaataa kennuu jechuudha[cite: 223].",
+        "exp_am": "✅ ትክክለኛው መልስ C (Stimulus Generalization) ነው! ከቀድሞው ጋር ተመሳሳይ በሆኑ ነገሮች ላይ ተመሳሳይ ምላሽ መስጠት[cite: 223]."
+      },
+      {
+        "id": "psyc_ch2_q3",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q3 (Fixed Ratio Schedule)",
+        "q": "Habtamush sells shoes for a living. His salary depends on how many pairs of shoes he can sell in a two-week period. What schedule of reinforcement is Habtamush being paid with?",
+        "options": [
+          "A. Variable ratio schedule",
+          "B. Variable interval schedule",
+          "C. Fixed ratio schedule",
+          "D. Fixed interval schedule"
+        ],
+        "ans": 2,
+        "exp_en": "✅ C (Fixed ratio schedule) is correct! Working on commission where pay depends on a fixed, set number of items sold is a classic Fixed Ratio schedule[cite: 226].",
+        "exp_om": "✅ C (Fixed ratio schedule) sirriidha! Hojii koomishinii lakkoofsa meeshaa gurgurame irratti hundaa'u Fixed Ratio dha[cite: 226].",
+        "exp_am": "✅ ትክክለኛው መልስ C (Fixed ratio schedule) ነው! በሽያጭ ብዛት የሚከፈልበት የኮሚሽን ሥራ Fixed Ratio ተብሎ ይጠራል[cite: 226]."
+      },
+      {
+        "id": "psyc_ch2_q4",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q4 (Extinction)",
+        "q": "In what manner would Ivan Pavlov have conducted extinction trials on his classically conditioned dogs?",
+        "options": [
+          "A. Reinforcing the behavior he wished to extinguish",
+          "B. Repeatedly presenting the conditioned stimulus (bell) without pairing it with the unconditioned stimulus (food)",
+          "C. Repeatedly presenting dogs with the food and bell at the same time",
+          "D. Immediately giving the food after the bell rings"
+        ],
+        "ans": 1,
+        "exp_en": "✅ B is correct! Extinction in classical conditioning occurs when the CS (bell) is repeatedly presented *without* the UCS (food), causing the CR to stop[cite: 224].",
+        "exp_om": "✅ B sirriidha! Extinction kan uumamu CS (bilbila) irra deddeebi'anii UCS (foon) malee dhiyeessuun yoo hafeezuudha[cite: 224].",
+        "exp_am": "✅ ትክክለኛው መልስ B ነው! Extinction የሚከሰተው CS (ደወል) ከUCS (ሥጋ) ጋር ሳይገናኝ ለብቻው ሲቀር ነው።"
+      },
+      {
+        "id": "psyc_ch2_q5",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q16 (Operant vs Classical)",
+        "q": "What is one major difference between operant conditioning and classical conditioning?",
+        "options": [
+          "A. Operant conditioning takes place as a result of some voluntary action, while classical conditioning takes place without choice.",
+          "B. Operant conditioning takes place before the response, while classical conditioning takes place after the response.",
+          "C. Operant conditioning is learned by association, while classical conditioning is learned by reinforcement."
+        ],
+        "ans": 0,
+        "exp_en": "✅ A is correct! Operant conditioning involves voluntary responses affected by consequences, whereas classical conditioning involves involuntary/reflexive responses[cite: 228].",
+        "exp_om": "✅ A sirriidha! Operant conditioning gocha fedhii dhuunfaatiin raawwatama, classical conditioning garuu uumamaan / fedhii malee raawwatama[cite: 228].",
+        "exp_am": "✅ ትክክለኛው መልስ A ነው! Operant conditioning በፈቃደኝነት የሚከናወን ሲሆን ክላሲካል ኮንዲሽኒንግ ግን ባለማወቅ/በተፈጥሮ የሚመጣ ነው[cite: 228]."
+      },
+      {
+        "id": "psyc_ch2_q6",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q20 (Shaping)",
+        "q": "B. F. Skinner used his \"Skinner Box\" to work on a procedure in which the experimenter successfully reinforced behaviors that led up to the desired behavior. This procedure is known as:",
+        "options": [
+          "A. Classical conditioning",
+          "B. Chaining",
+          "C. Latent learning",
+          "D. Shaping"
+        ],
+        "ans": 3,
+        "exp_en": "✅ D (Shaping) is correct! Shaping is an operant conditioning procedure where successive approximations of a desired response are reinforced step-by-step[cite: 230].",
+        "exp_om": "✅ D (Shaping) sirriidha! Tattaaffii sadarkaa sadarkaan gara amala barbaadamuutti geessu jajjabeessuun leenjisuu[cite: 230].",
+        "exp_am": "✅ ትክክለኛው መልስ D (Shaping) ነው! ተፈላጊው ባህሪ እስኪመጣ ድረስ ደረጃ በደረጃ እያበረታቱ ማሰልጠን[cite: 230]."
+      },
+      {
+        "id": "psyc_ch2_q7",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q25 (Latent Learning)",
+        "q": "Latent learning can best be described as:",
+        "options": [
+          "A. Learning that depends strictly on rewards",
+          "B. Learning that is not immediately reflected in a behavior change",
+          "C. Learning that occurs only through classical conditioning",
+          "D. A technique of precision in memory"
+        ],
+        "ans": 1,
+        "exp_en": "✅ B is correct! Latent learning occurs without immediate reinforcement and remains hidden until conditions motivate the learner to display it[cite: 231, 232].",
+        "exp_om": "✅ B sirriidha! Latent learning barachuun ni jira garuu yeroof dhokataadha (latent); yeroo barbaachisaa ta'eetti ni ba'a[cite: 231, 232].",
+        "exp_am": "✅ ትክክለኛው መልስ B ነው! Latent learning ትምህርቱ አለ ነገር ግን በጊዜው በድርጊት አይታይም (ድብቅ ነው)[cite: 231, 232]."
+      },
+      {
+        "id": "psyc_ch2_q8",
+        "filter": "COC",
+        "source": "🎯 HU Psychology Tutorial • Q27 (Insight Learning)",
+        "q": "Wolfgang Köhler placed a chimpanzee in a cage with a banana out of reach. After a period of inaction, the chimp suddenly grabbed a stick and dragged the banana within reach. This type of learning is called:",
+        "options": [
+          "A. Insight learning",
+          "B. Latent learning",
+          "C. Operant conditioning",
+          "D. Classical conditioning"
+        ],
+        "ans": 0,
+        "exp_en": "✅ A (Insight learning) is correct! Insight learning is a sudden cognitive reorganization of a problem (an \"Aha! experience\") without trial-and-error conditioning[cite: 233].",
+        "exp_om": "✅ A (Insight learning) sirriidha! Rakkoo tokko tasa sammuutti galchanii hiikuu ('Aha! experience' - fakkeenya simpanzee Sultaani)[cite: 233].",
+        "exp_am": "✅ ትክክለኛው መልስ A (Insight learning) ነው! ችግሩን በአንድ ጊዜ በብልኃት መረዳትና መፍታት ('Aha! experience' — የሲፓንዚው ሙዝ ፍለጋ)[cite: 233]."
+      }
+    ],
+    "3": [
+      {
+        "id": "psyc_ch3_coc_q19",
+        "filter": "COC",
+        "source": "🎯 HU Natural Science COC Entrance 2021 (Q19)",
+        "q": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 19 asked: What cognitive memory strategy involves organizing or grouping individual small pieces of information into larger, familiar, and meaningful units to effectively increase the capacity of Short-Term Memory?",
+        "options": [
+          "A. Maintenance rehearsal",
+          "B. Chunking",
+          "C. Elaborative rehearsal",
+          "D. Memory decay"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (Chunking)! George Miller discovered that Short-Term Memory (STM) holds only 7 ± 2 isolated items. Chunking reorganizes separate pieces of information into larger, meaningful units or \"chunks\" (such as grouping a 10-digit phone number into 3 meaningful blocks), thereby drastically expanding STM's functional capacity!",
+        "exp_om": "Deebii Sirrii: B (Chunking)! Kuusaan yeroo gabaabaa (STM) qabxiiwwan adda addaa 7 ± 2 qofa qabachuu danda'a. Chunking'n odeeffannoo xixiqqoo walitti qabuun garee hiika qabu (chunk) uumuudha (fakkeenyaaf lakkoofsa bilbilaa dheeraa kutaa sadiitti qoqqooduun qabachuu), kunis dandeettii STM daran bal'isa!",
+        "exp_am": "ትክክለኛ መልስ፡ B (Chunking)! የአጭር ጊዜ ማህደረ-ትውስታ (STM) በተናጠል ከ5 እስከ 9 (7 ± 2) መረጃዎችን ብቻ ይይዛል። Chunking ማለት ተበታትነው ያሉ ትናንሽ መረጃዎችን ትርጉም ባላቸው ትላልቅ ክፍሎች (chunks) በማደራጀት (ለምሳሌ ረጅም ስልክ ቁጥርን ከፋፍሎ በመያዝ) የSTM የመያዝ አቅምን በእጅጉ ማሳደግ ነው!"
+      },
+      {
+        "id": "psyc_ch3_atkinson_shiffrin",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Atkinson-Shiffrin Model)",
+        "q": "According to Richard Atkinson and Richard Shiffrin's multi-stage memory model, sensory memory briefly holds incoming environmental stimuli before fading. Which statement correctly distinguishes Iconic memory from Echoic memory and explains how information moves into Short-Term Memory (STM)?",
+        "options": [
+          "A. Iconic holds auditory sounds for 10 seconds; Echoic holds visual pictures for 1 second; information moves to STM through decay.",
+          "B. Iconic memory stores visual impressions for about 1 second; Echoic memory stores auditory sounds for about 2 to 4 seconds; selective Attention moves attended information into STM.",
+          "C. Echoic memory stores visual images indefinitely; Iconic memory stores motor senses; rehearsal transfers data directly to Sensory Memory.",
+          "D. Iconic and Echoic memories have unlimited storage duration and transfer all environmental inputs directly to Long-Term Memory without attention."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In the Atkinson-Shiffrin model: 1) Iconic memory holds visual sensory images for ~1 second. 2) Echoic memory holds auditory sensory echoes for ~2 to 4 seconds. Crucially, without selective Attention, sensory impressions decay immediately; focused attention acts as the gatekeeper transferring information into STM!",
+        "exp_om": "Deebii Sirrii: B! Moodeela Atkinson-Shiffrin keessatti: 1) Iconic memory'n kan ijaa yoo ta'u fakkii sekondii 1 qofa qaba. 2) Echoic memory'n kan gurraa yoo ta'u sagalee sekondii 2 hanga 4 qaba. Xiyyeeffannoo (Selective Attention) malee odeeffannoon kun dafee bada; gara STMtti kan darbus xiyyeeffannoon yoo kennameef qofa!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በአትኪንሰን-ሺፍሪን ሞዴል መሰረት፡ 1) Iconic memory የእይታ ሲሆን ምስልን ለ1 ሰከንድ ያህል ያቆያል፤ 2) Echoic memory የመስማት ሲሆን ድምፅን ለ2-4 ሰከንድ ያቆያል። ትኩረት (Selective Attention) ካልተሰጠው ወዲያውኑ ይጠፋል፤ መረጃን ወደ STM ለማሸጋገር መራጭ ትኩረት የግድ ያስፈልጋል!"
+      },
+      {
+        "id": "psyc_ch3_miller_magic_number",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (Miller's Magic Number)",
+        "q": "In cognitive psychology research on Short-Term Memory (STM), George A. Miller (1956) published his famous findings on memory limits. What is the typical storage capacity and un-rehearsed duration of human Short-Term Memory?",
+        "options": [
+          "A. Capacity of 15 to 20 items and duration of up to 10 minutes without rehearsal",
+          "B. Capacity of 7 ± 2 items (5 to 9 items) and duration of approximately 20 to 30 seconds unless maintained by rehearsal",
+          "C. Capacity of 3 ± 1 items and permanent duration without any rehearsal",
+          "D. Unlimited capacity and duration of only 1 to 2 seconds"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! George Miller identified \"The Magical Number Seven, Plus or Minus Two\" (7 ± 2 items, or 5 to 9 chunks) as the capacity limit of STM. Without maintenance rehearsal (mental repetition), information in STM rapidly decays within 20 to 30 seconds!",
+        "exp_om": "Deebii Sirrii: B! George Miller qorannoo isaatiin dandeettiin STM \"Lakkoofsa Raajii 7 ± 2\" (qabxii 5 hanga 9) qofa akka ta'e mirkaneesse. Yoo irra-deddeebiin (maintenance rehearsal) hin godhamne immoo odeeffannoon STM keessaa sekondii 20 hanga 30 keessatti dafee bada!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ጆርጅ ሚለር ባደረገው ጥናት የአጭር ጊዜ ማህደረ-ትውስታ (STM) የመያዝ አቅም \"ድንቅ ቁጥር 7 ± 2\" (ከ5 እስከ 9 ነገሮች) እንደሆነ አረጋግጧል። በውስጣችን ደጋግመን ካላጠናከርነው (maintenance rehearsal ካልተደረገ) በ20-30 ሰከንድ ውስጥ ፈጥኖ ይጠፋል!"
+      },
+      {
+        "id": "psyc_ch3_ltm_subsystems",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (LTM Subsystems)",
+        "q": "Long-Term Memory (LTM) is divided into explicit (declarative) and implicit (non-declarative) subsystems. Which option correctly matches each scenario to its memory subsystem?\n• Scenario 1: Remembering your 12th grade national exam day and celebration.\n• Scenario 2: Knowing that Addis Ababa is the capital city of Ethiopia.\n• Scenario 3: Effortlessly riding a bicycle or tying your shoelaces without conscious thought.",
+        "options": [
+          "A. Scenario 1 = Semantic; Scenario 2 = Procedural; Scenario 3 = Episodic",
+          "B. Scenario 1 = Episodic; Scenario 2 = Semantic; Scenario 3 = Procedural",
+          "C. Scenario 1 = Procedural; Scenario 2 = Episodic; Scenario 3 = Semantic",
+          "D. Scenario 1 = Semantic; Scenario 2 = Episodic; Scenario 3 = Procedural"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! LTM is divided into: 1) Episodic memory: personal autobiographical life experiences tied to specific time and place (exam celebration). 2) Semantic memory: general factual and conceptual knowledge of the world (capital city fact). 3) Procedural memory: implicit \"how-to\" motor skills and habits executed automatically (riding a bicycle)!",
+        "exp_om": "Deebii Sirrii: B! Kuusaan Yeroo Dheeraa (LTM) bakka sadiitti qoodama: 1) Episodic: seenaa jireenya dhuunfaa yeroo fi bakkaan daangeffame (guyyaa qormaata kutaa 12ffaa). 2) Semantic: beekumsa waliigalaa fi dhugaa addunyaa (Finfinneen magaalaa guddoo Itoophiyaati). 3) Procedural: dandeettii gochaa fi sochii qaamaa ofumaan raawwatamu (biskileetii oofuu)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የረጅም ጊዜ ማህደረ-ትውስታ (LTM) በ3 ይከፈላል፦ 1) Episodic፦ የግል የህይወት ታሪክና ትውስታ (የ12ኛ ክፍል ፈተና ቀን ደስታ)፤ 2) Semantic፦ አጠቃላይ ዕውቀትና እውነታዎች (አዲስ አበባ የኢትዮጵያ ዋና ከተማ መሆኗ)፤ 3) Procedural፦ ልማዳዊ የተግባርና የሞተር ክህሎት (ብስክሌት መንዳት)!"
+      },
+      {
+        "id": "psyc_ch3_serial_position_effect",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Freshman Midterm Exam (Serial Position Effect)",
+        "q": "When students are given a list of 20 unrelated words to memorize and immediately tested for free recall, they recall words from the beginning and the end much better than words in the middle (Serial Position Effect). What cognitive mechanisms explain the Primacy Effect and the Recency Effect?",
+        "options": [
+          "A. Primacy effect is caused by echoic memory; Recency effect is caused by procedural memory.",
+          "B. Primacy effect is due to greater rehearsal transferring early items into LTM; Recency effect is due to last items still lingering actively in STM.",
+          "C. Primacy effect occurs because middle items are suppressed; Recency effect is caused by retroactive interference.",
+          "D. Both primacy and recency effects occur exclusively within iconic sensory memory store."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Serial Position Effect validates the multi-store model: 1) Primacy Effect (superior recall of initial items) occurs because early words receive undivided attention and greater rehearsal, enabling transfer into Long-Term Memory (LTM). 2) Recency Effect (superior recall of ending items) occurs because those words are still lingering actively in Short-Term Memory (STM) at the moment of recall!",
+        "exp_om": "Deebii Sirrii: B! Serial Position Effect: 1) Primacy Effect (jechoota jalqabaa yaadachuu) kan dhufu irra-deddeebii baay'ee waan argataniif gara LTMtti darbuu isaaniitiin. 2) Recency Effect (jechoota dhumaa yaadachuu) kan dhufu jechoonni dhumaa ammallee kuusaa STM keessa waan turaniifi!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በSerial Position Effect መሰረት፡ 1) Primacy Effect (የመጀመሪያዎቹን ቃላት በደንብ ማስታወስ) የሚከሰተው ከፍተኛ ትኩረትና ድግግሞሽ አግኝተው ወደ LTM ስለሚሸጋገሩ ነው፤ 2) Recency Effect (የመጨረሻዎቹን ቃላት ማስታወስ) የሚከሰተው ቃላቱ በፈተናው ወቅት አሁንም በSTM ውስጥ ትኩስ ሆነው በመገኘታቸው ነው!"
+      },
+      {
+        "id": "psyc_ch3_ebbinghaus_curve",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (Ebbinghaus Forgetting Curve)",
+        "q": "German psychologist Hermann Ebbinghaus pioneered the scientific study of forgetting using himself as a subject and memorizing lists of three-letter nonsense syllables (e.g., FIW, BOZ, DAX). What did Ebbinghaus's famous \"Forgetting Curve\" discover about the rate of human forgetting?",
+        "options": [
+          "A. Forgetting occurs at a constant, linear rate evenly distributed over 30 days.",
+          "B. Forgetting is very slow at first, and accelerates dramatically after two weeks.",
+          "C. The most rapid and severe drop in retention occurs very quickly within the FIRST HOUR after learning, after which forgetting levels off.",
+          "D. Nonsense syllables are permanently retained in semantic memory without any loss."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Hermann Ebbinghaus discovered that forgetting is NOT linear. Instead, the \"Curve of Forgetting\" drops sharply right after learning: the most rapid loss of retention occurs within the FIRST HOUR (nearly 50% forgotten in 1 hour), after which the rate of forgetting stabilizes and levels off gradually!",
+        "exp_om": "Deebii Sirrii: C! Hermann Ebbinghaus akkuma mirkaneesse, irraanfiin (forgetting) wal-qixa hin deemu. Inumaayyuu, dhabamuun odeeffannoo inni daran saffisaan sa'aatii jalqabaa (FIRST HOUR) keessatti raawwatama (tilmaamaan 50% ol daqiiqaa 60 keessatti bada), sana booda garuu suuta jedhee dhaabbata!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የኤቢንግሃውስ የForgetting Curve እንደሚያሳየው መርሳት በእኩል መጠን አይከሰትም። ይልቁንም ትምህርቱን በተማርን በመጀመሪያው አንድ ሰዓት (FIRST HOUR) ውስጥ ከፍተኛውና ፈጣኑ የመርሳት መጠን (እስከ 50%) ይከሰታል፤ ከዚያ በኋላ ግን የመርሳት መጠኑ እየተረጋጋ ይሄዳል!"
+      },
+      {
+        "id": "psyc_ch3_proactive_retroactive_trap",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam Trap (Interference Theory)",
+        "q": "A Haramaya University student buys a new Ethiopian SIM card and gets a new phone number. When a friend asks for his number, he mistakenly recites his OLD phone number instead of the new one (Situation 1). Two months later, after mastering the new number, he finds he can no longer remember his old phone number at all (Situation 2). Which interference types are demonstrated in Situations 1 and 2, respectively?",
+        "options": [
+          "A. Retroactive Interference in Situation 1; Proactive Interference in Situation 2",
+          "B. Proactive Interference in Situation 1; Retroactive Interference in Situation 2",
+          "C. Trace Decay in Situation 1; Motivated Repression in Situation 2",
+          "D. Encoding Failure in Situation 1; Retrieval Failure in Situation 2"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Memory Interference: 1) Proactive Interference (Pro = forward): OLD information interferes with remembering NEW information (reciting old phone number instead of new). 2) Retroactive Interference (Retro = backward): NEW information interferes with recalling OLD information (learning new number wipes out memory of old number)!",
+        "exp_om": "Deebii Sirrii: B! Interference gosa lama qaba: 1) Proactive Interference: Odeeffannoon DURII kan HAARAA akka hin yaadanne dhorku (lakkoofsa bilbilaa durii lakkoofsa haaraa bakka waamu). 2) Retroactive Interference: Odeeffannoon HAARAAN kan DURII irraanfachiisu (lakkoofsa haaraa erga qabatanii booda kan durii dhabuu)! Yaadadhu: PRO = kan duriitu miidha; RETRO = kan haaraatu kan durii miidha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የጣልቃ-ገብነት (Interference) ህግ፦ 1) Proactive Interference፦ አሮጌው መረጃ አዲሱን እንዳናስታውስ ሲያግደን (የድሮውን ስልክ ቁጥር መጥራት)፤ 2) Retroactive Interference፦ አዲሱ መረጃ የድሮውን እንዳናስታውስ ሲጋርደን (አዲሱ ቁጥር የድሮውን ቁጥር ሲያሰርዘው) ነው!"
+      },
+      {
+        "id": "psyc_ch3_displacement_theory_tf",
+        "filter": "TF",
+        "source": "⚡ HU Freshman Midterm Exam (Displacement Theory Trap)",
+        "q": "TRUE or FALSE: According to memory theories in General Psychology, the \"Displacement Theory\" of forgetting (\"new memory for old\", where newly incoming information knocks out older information) applies equally to both Short-Term Memory (STM) and Long-Term Memory (LTM).",
+        "options": [
+          "A. TRUE — Displacement explains forgetting across both STM and LTM equally.",
+          "B. FALSE — Displacement applies ONLY to Short-Term Memory (STM) due to its limited capacity (7 ± 2 items); it CANNOT apply to Long-Term Memory (LTM) because LTM capacity is virtually unlimited, where forgetting is caused by interference, decay, or retrieval failure."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (FALSE)! Displacement (\"new memory knocking out old memory\") applies ONLY to Short-Term Memory (STM) because STM has a strictly limited capacity of 7 ± 2 items. Long-Term Memory (LTM) has virtually UNLIMITED capacity, so information in LTM is NEVER pushed out or displaced; forgetting in LTM occurs via interference, trace decay, or retrieval failure!",
+        "exp_om": "Deebii Sirrii: B (FALSE/Soba)! Yaad-hiddamni \"Displacement\" (odeeffannoo haaraan kan duraa dhiibee baasuu) kuusaa yeroo gabaabaa (STM) qofa irratti hojjeta; sababiin isaas STM'n dandeettii daangeffamaa (7 ± 2) qaba. Kuusaan yeroo dheeraa (LTM) garuu dandeettii daangaa hin qabne waan qabuuf displacement'n achi keessatti hin raawwatamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B (FALSE/ስህተት)! የDisplacement ንድፈ-ሀሳብ (አዲስ መረጃ የድሮውን ገፍቶ ማስወጣት) የሚሰራው ውስን አቅም (7 ± 2) ባለው በShort-Term Memory (STM) ላይ ብቻ ነው! Long-Term Memory (LTM) ገደብ የለሽ የመያዝ አቅም ስላለው በጭራሽ displacement አይከሰትበትም፤ በLTM መርሳት የሚከሰተው በመደናቀፍ (interference) ወይም በመፈለግ ድክመት (retrieval failure) ብቻ ነው!"
+      }
+    ],
+    "4": [
+      {
+        "id": "psyc_ch4_coc_q18_maslow",
+        "filter": "COC",
+        "source": "🎯 HU Natural Science COC Entrance 2021 (Q18)",
+        "q": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 18 asked: According to Abraham Maslow's humanistic Hierarchy of Needs, which statement is TRUE regarding how human motives operate?",
+        "options": [
+          "A. Higher-level growth needs like Self-Actualization must be satisfied before biological physiological needs can arise.",
+          "B. Lower-level deficiency needs (such as food, water, and safety) must be at least partially satisfied before an individual can pursue higher-level needs like belonging, esteem, and self-actualization.",
+          "C. All needs across the hierarchy are pursued simultaneously without any hierarchical order or priority.",
+          "D. Esteem needs form the biological foundation of the pyramid while hunger and thirst sit at the apex."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Abraham Maslow organized motives into a pyramid: 1. Physiological (food, water, sleep), 2. Safety (security, shelter), 3. Love and Belongingness (relationships, friendship), 4. Esteem (respect, recognition), and 5. Self-Actualization (realizing one's full potential). Lower-level deficiency needs must be at least partially met before higher growth needs can motivate behavior!",
+        "exp_om": "Deebii Sirrii: B! Abraham Maslow sadarkaalee fedhii namaa akka piramiditti tarreesse: 1. Qor-qaamaa (Physiological - nyaata, bishaan), 2. Nageenya (Safety), 3. Jaalala fi Tokkummaa (Love/Belongingness), 4. Kabaja (Esteem), 5. Of-dandeettii guutuu (Self-Actualization). Fedhiileen bu'uuraa jala jiran osoo hin guuttamin namni gara fedhii olaanaatti darbuu hin danda'u!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በአብርሃም ማስሎው የፍላጎት ደረጃዎች (Hierarchy of Needs) መሰረት፡ 1. የሰውነት (ምግብ፣ ውሃ)፣ 2. የደህንነት፣ 3. የፍቅርና የማህበራዊ ግንኙነት፣ 4. የክብርና እውቅና፣ እና 5. የራስን ሙሉ አቅም ማውጣት (Self-Actualization) ናቸው። ዝቅተኛ ደረጃ ላይ ያሉ መሰረታዊ ፍላጎቶች ሳይሟሉ ወደ ላይኞቹ የዕድገት ፍላጎቶች መሻገር አይቻልም!"
+      },
+      {
+        "id": "psyc_ch4_intrinsic_extrinsic",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Motivation Types)",
+        "q": "Dawit spends countless hours painting landscape portraits simply because he finds the creative process deeply fulfilling, enjoyable, and personally rewarding. His roommate Kedir studies tirelessly through the night strictly to obtain a 4.0 SGPA, avoid academic probation, and win a cash prize from his parents. What types of motivation drive Dawit and Kedir, respectively?",
+        "options": [
+          "A. Extrinsic motivation for Dawit; Intrinsic motivation for Kedir",
+          "B. Intrinsic motivation for Dawit; Extrinsic motivation for Kedir",
+          "C. Instinctive motivation for Dawit; Drive-reduction motivation for Kedir",
+          "D. Biological motivation for Dawit; Incentive motivation for Dawit"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Intrinsic motivation occurs when an activity is performed for its own sake, driven by internal satisfaction, enjoyment, and personal curiosity (Dawit painting). Extrinsic motivation occurs when an action is performed to earn external rewards or avoid punishment, such as grades, money, or praise (Kedir studying for SGPA and prizes)!",
+        "exp_om": "Deebii Sirrii: B! Intrinsic motivation = kaka'umsa keessoo irraa maddu, gammachuu fi fedhii dhuunfaa qofaan hojjechuu (Daawwit); Extrinsic motivation = wanta alaa argachuuf jecha hojjechuu (qabxii, qarshii, galata - Kadir)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Intrinsic motivation = ከውስጣዊ እርካታና ፍላጎት በመነሳት የሚከናወን ተግባር (የዳዊት ስዕል መሳል)፤ Extrinsic motivation = ከውጭ ሽልማት ለማግኘት ወይም ቅጣትን ለመሸሽ የሚከናወን ተግባር (የከድር ለውጤትና ገንዘብ መማር) ነው!"
+      },
+      {
+        "id": "psyc_ch4_drive_reduction_incentive",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm & Module Discussion Q2",
+        "q": "When a student is severely dehydrated on a hot day at the Harar campus, an internal biological need causes an uncomfortable state of tension (drive) that pushes him to drink water to restore biological balance (homeostasis). Conversely, when he smells freshly baked Harar pastries right after eating a full lunch and eats them despite not being hungry, he is drawn by an external reward. Which theories of motivation explain these two behaviors, respectively?",
+        "options": [
+          "A. Incentive Theory for the water; Drive-Reduction Theory for the pastry",
+          "B. Drive-Reduction Theory for the water; Incentive Theory for the pastry",
+          "C. Arousal Theory for both behaviors",
+          "D. Maslow's Self-Actualization Theory for both behaviors"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Clark Hull's Drive-Reduction Theory posits that biological deprivations create internal biological drives (thirst, hunger) that PUSH an organism to restore internal biological balance (Homeostasis). In contrast, Incentive Theory emphasizes the PULL of attractive external environmental stimuli or rewards (like delicious pastries after being full)!",
+        "exp_om": "Deebii Sirrii: B! Drive-Reduction Theory dhiibbaa keessoo (PUSH) kan akka dheebuu fi beelaa qaamni madaallii isaa (Homeostasis) akka eeggatuuf taasiisudha. Incentive Theory immoo hawata alaa (PULL) kan akka urgooftuu nyaata quufanii booda nama dharraasisuuti!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Drive-Reduction Theory የሰውነት ሚዛንን (Homeostasis) ለመጠበቅ ከውስጥ የሚገፋን የፍላጎት ግፊት (PUSH - እንደ ጥም) ሲሆን፤ Incentive Theory ደግሞ ከውጭ የሚስበን አጓጊ ማበረታቻ (PULL - ጠግበው ሳለ የጣፋጭ ምግብ ሽታ ሲስብዎት) ነው!"
+      },
+      {
+        "id": "psyc_ch4_arousal_theory",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Freshman Midterm Exam (Arousal Theory)",
+        "q": "During semester break, Samuel has no exams, classes, or chores. Although he is completely physically relaxed, well-fed, and safe, he feels intensely bored and restless. To cure his boredom, he volunteers to go rock-climbing and watch thrilling suspense movies. Which theory of motivation best explains Samuel's behavior?",
+        "options": [
+          "A. Drive-Reduction Theory",
+          "B. Instinct Theory of Motivation",
+          "C. Optimal Arousal Theory",
+          "D. Psychodynamic Sublimation Theory"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Arousal Theory asserts that people are motivated to maintain an optimal level of arousal/stimulation. When physiological or mental arousal is too low (boredom), individuals actively seek out exciting, challenging, or stimulating activities (like rock-climbing) to increase arousal. When arousal is too high (stress), they seek relaxation!",
+        "exp_om": "Deebii Sirrii: C! Arousal Theory akka barsiisutti, namoonni yeroo hundumaa sadarkaa dammaqina sammuu fi qaamaa (arousal) madaalawaa ta'e barbaadu. Yeroo qabsoon hin jirre fi mukaa'uun (boredom) uumamu, bashannana fi sochii addaa barbaaduun dammaqina dabalu!",
+        "exp_am": "ትክክለኛ መልስ፡ C! Arousal Theory እንደሚለው ሰዎች ሁልጊዜ ተስማሚ የሆነ የአእምሮና የአካል ንቃት ደረጃ (Optimal Arousal) ይፈልጋሉ። ንቃታቸው በጣም ሲቀንስና መሰልቸት ሲፈጠር፣ አዳዲስና የሚያነቃቁ ፈታኝ ድርጊቶችን (እንደ ተራራ መውጣት) በመፈለግ ንቃታቸውን ከፍ ያደርጋሉ!"
+      },
+      {
+        "id": "psyc_ch4_approach_avoidance_conflict",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Conflict of Motives — Page 48)",
+        "q": "On page 48 of the MoSHE General Psychology module, conflict of motives is analyzed. A first-year female engineering student at Haramaya University is invited on a romantic relationship. She really likes the person and wants companionship (+), but she is deeply anxious that the relationship will eat up her intensive study time and lower her grades (-). Because ONE single goal possesses both desirable and undesirable aspects simultaneously, which type of conflict is she experiencing?",
+        "options": [
+          "A. Approach-Approach Conflict",
+          "B. Avoidance-Avoidance Conflict",
+          "C. Approach-Avoidance Conflict",
+          "D. Multiple Avoidance Conflict"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! In Kurt Lewin's conflict typology: 1) Approach-Approach: choosing between two desirable goals. 2) Avoidance-Avoidance: choosing between two undesirable options (\"lesser of two evils\"). 3) Approach-Avoidance: ONE SINGLE goal has BOTH appealing (+) and unappealing (-) qualities at the same time, causing vacillation!",
+        "exp_om": "Deebii Sirrii: C! Approach-Avoidance Conflict: Galma TOKKO kan qabxii gaarii (+) fi miidhaa (-) altokkotti qabu yeroo ta'uudha. Jaalala keessa galuu hawwuu (+) garuu yeroo qorannoo barumsaa na jalaa gabaabsa sodaachuu (-) fakkeenya ifaadha!",
+        "exp_am": "ትክክለኛ መልስ፡ C! Approach-Avoidance Conflict የሚከሰተው አንድ ነጠላ ግብ በአንድ ጊዜ ማራኪ (+) እና አስፈሪ/አስቸጋሪ (-) ጎን ሲኖረው ነው። ጓደኝነት መመስረትን መፈለግ (+) ነገር ግን የጥናት ጊዜዬን ይሻማል ብሎ መጨነቅ (-) የአንድ ግብ ተቃራኒ ገጽታዎች ናቸው!"
+      },
+      {
+        "id": "psyc_ch4_multiple_approach_avoidance",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (Multiple Conflict)",
+        "q": "A Haramaya University graduating senior is offered two prestigious jobs: Job A offers an exceptionally high salary and quick promotion (+), but requires living in a remote rural location away from family and working 70 hours a week (-). Job B allows living in Addis Ababa near family with excellent work-life balance (+), but pays a very low starting salary with slow career progression (-). Which type of motivational conflict does this difficult choice illustrate?",
+        "options": [
+          "A. Approach-Approach Conflict",
+          "B. Avoidance-Avoidance Conflict",
+          "C. Single Approach-Avoidance Conflict",
+          "D. Multiple Approach-Avoidance Conflict"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Multiple Approach-Avoidance Conflict occurs when a person must choose between TWO OR MORE options, where each individual option has both positive (attractive) and negative (unattractive) features. Choosing between Job A (high pay but remote) and Job B (great location but low pay) is the textbook definition!",
+        "exp_om": "Deebii Sirrii: D! Multiple Approach-Avoidance Conflict kan uumamu filannoowwan LAMA YKN ISAA OL gidduutti yoo ta'eefi filannoon hundi isaaniiyyuu faayidaa (+) fi miidhaa (-) of keessaa qabaannaanidha!",
+        "exp_am": "ትክክለኛ መልስ፡ D! Multiple Approach-Avoidance Conflict የሚፈጠረው አንድ ሰው በሁለት ወይም ከሁለት በላይ አማራጮች መካከል ሲመረጥ እና እያንዳንዱ አማራጭ የራሱ የሆነ አዎንታዊ (+) እና አሉታዊ (-) ጎኖች ሲኖሩት ነው!"
+      },
+      {
+        "id": "psyc_ch4_james_lange_vs_cannon_bard",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Freshman Midterm Exam (Theories of Emotion)",
+        "q": "While walking alone through the campus forest at twilight, a student suddenly encounters a venomous snake. Which comparison accurately distinguishes the James-Lange theory from the Cannon-Bard theory regarding the sequence of bodily arousal and emotional fear?",
+        "options": [
+          "A. James-Lange claims emotion triggers bodily reaction; Cannon-Bard claims thoughts trigger bodily reaction.",
+          "B. James-Lange claims physiological arousal precedes and causes the conscious feeling of fear (\"I tremble, therefore I am afraid\"); Cannon-Bard claims the thalamus triggers physiological arousal and emotional fear simultaneously at the exact same time.",
+          "C. Cannon-Bard claims heart rate must slow down before fear can be felt; James-Lange denies autonomic participation.",
+          "D. Both theories argue that cognitive labeling of the environment must precede any physiological response."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! James-Lange Theory argues: Stimulus -> Physiological Arousal -> Emotional Feeling (\"We feel sorry because we cry, afraid because we tremble\"). Cannon-Bard Theory refuted this by demonstrating that the Thalamus sends simultaneous neural signals to the autonomic nervous system (bodily arousal) and cerebral cortex (subjective feeling of fear) at the exact same time!",
+        "exp_om": "Deebii Sirrii: B! Yaadrimee James-Lange: Jalqaba qaamni dammaqa sana booda miirri dhufa (\"Waaniin holladheef nan sodaadhe\"). Yaadrimee Cannon-Bard: Thalamus ergaa altokkotti waan erguuf dammaqinni qaamaa fi miirri sodaa yeruma tokkotti (simultaneously) uumamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ጄምስ-ላንጅ (James-Lange) ንድፈ-ሀሳብ፡ ሰውነታችን መጀመሪያ ግብረ-መልስ ይሰጣል ከዚያ ስሜቱ ይሰማናል (\"ስለተንቀጠቀጥኩ ፈራሁ\")፤ ካነን-ባርድ (Cannon-Bard) ደግሞ፡ ታላመስ (Thalamus) ምልክትን ወደ ሁለቱም በአንድ ጊዜ ስለሚልክ የአካል ንቃት እና የፍርሃት ስሜት በአንድ ቅጽበት አብረው ይከሰታሉ ይላል!"
+      },
+      {
+        "id": "psyc_ch4_schachter_singer_theory",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Two-Factor Theory)",
+        "q": "In their famous 1962 experiment, Stanley Schachter and Jerome Singer injected subjects with epinephrine (adrenaline) to induce physiological arousal, and placed them in rooms with either an euphoric or an angry confederate. Those who were not told about the drug's effects adopted the emotion of the person in the room. What two essential factors did Schachter and Singer conclude are required to experience an emotion?",
+        "options": [
+          "A. Unconscious id impulses and ego defense mechanisms",
+          "B. General physiological arousal AND a cognitive appraisal/interpretation of the environmental context to label that arousal",
+          "C. Instinctive facial feedback and thalamic sensory relay",
+          "D. Subliminal conditioning and maintenance rehearsal"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Schachter-Singer Two-Factor (Cognitive Arousal) Theory states that emotion requires two components: 1) General physiological arousal (increased heart rate, sweating) and 2) Cognitive interpretation/labeling of that arousal based on environmental situation and cues (\"My heart is racing and an angry bear is near -> I am terrified!\")!",
+        "exp_om": "Deebii Sirrii: B! Schachter-Singer (Two-Factor Theory): Miirri tokko akka uumamuuf wantoonni LAMA barbaachisu: 1) Dammaqina qaamaa (Physiological arousal) fi 2) Sammuudhaan naannoo ilaaluun hiika itti kennuu (Cognitive appraisal/labeling)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሻክተር-ሲንገር (Schachter-Singer Two-Factor) ንድፈ-ሀሳብ፡ አንድ ስሜት ሙሉ በሙሉ እንዲከሰት ሁለት ነገሮች ግድ ይላሉ፦ 1) አጠቃላይ የአካል መነቃቃት (Physiological arousal) እና 2) አካባቢን አይቶ ሁኔታውን በአእምሮ መተርጎምና ስም መስጠት (Cognitive appraisal)!"
+      }
+    ],
+    "5": [
+      {
+        "id": "psyc_ch5_coc_q20",
+        "filter": "COC",
+        "source": "🎯 HU Natural Science COC Entrance 2021 (Q20)",
+        "q": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 20 asked: According to trait theories of personality (such as those by Gordon Allport and Raymond Cattell), which statement is fundamentally TRUE regarding personality traits?",
+        "options": [
+          "A. Traits fluctuate wildly from day to day and cannot predict any behavioral tendencies across situations.",
+          "B. Traits are relatively stable, enduring characteristics over time and across diverse situations, and individuals differ primarily in the degree to which they possess each trait.",
+          "C. All individuals possess identical levels of each personality trait regardless of genetic or environmental factors.",
+          "D. Personality traits are determined exclusively by unconscious Oedipal conflicts resolved during early infancy."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The trait perspective assumes that personality traits are relatively stable, consistent, and enduring dispositions across time and varied situations. Rather than putting people into rigid categories, trait theorists view personality along continuous dimensions, meaning people differ in the degree (how much) of a specific trait they display!",
+        "exp_om": "Deebii Sirrii: B! Yaadrimee Amala Dhaabbataa (Trait Theory) keessatti: amalli dhuunfaa (trait) yeroo fi haala adda addaa keessatti tasgabbaa'aa fi kan itti fufiinsa qabuudha. Namoonni garaagarummaa kan qabaatanis hamma (degree) amala sana of keessaa qabaniin malee amala addunyaa irraa haaraa ta'e qabaachuun miti!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በባህሪ ንድፈ-ሀሳብ (Trait Theory) መሰረት፡ የሰው ልጅ ስብዕና ባህሪያት (traits) በጊዜ እና በተለያዩ ሁኔታዎች ውስጥ የማይለዋወጡ፣ ረጅም ጊዜ የሚዘልቁ እና ቋሚ ናቸው፤ ሰዎች እርስ በርሳቸው የሚለያዩትም እያንዳንዱን ባህሪ በምን ያህል መጠን (degree) እንዳላቸው በማየት ነው!"
+      },
+      {
+        "id": "psyc_ch5_personality_character_temperament",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Personality vs. Character vs. Temperament)",
+        "q": "In General Psychology, psychologists distinguish between Personality, Character, and Temperament. Which definition accurately distinguishes among these three core concepts?",
+        "options": [
+          "A. Character refers to inborn emotional reactivity; Temperament refers to ethical evaluations; Personality is purely conscious intellect.",
+          "B. Personality is the unique and relatively enduring pattern of thoughts, feelings, and behaviors; Character involves value judgments of a person's moral and ethical behavior; Temperament is the biologically based, inborn disposition apparent from infancy.",
+          "C. Temperament is learned entirely from cultural socialization; Character is genetic; Personality is temporary mood.",
+          "D. All three terms are scientifically identical and used interchangeably without any distinction in psychological assessment."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In psychological science: 1) Personality is the unique, enduring pattern of thinking, feeling, and behaving that characterizes an individual. 2) Character refers to value judgments made about a person's moral and ethical conduct (e.g., \"honest\", \"trustworthy\"). 3) Temperament is the inborn, biologically based emotional disposition (such as adaptability or irritability) evident from infancy!",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaan isaanii: 1) Personality (Sabbii) = Amala yaadaa, miiraa fi gochaa addaa fi turaa ta'e kan nama tokko ibsu. 2) Character = Madaallii naamusaa fi safuu (fakkeenyaaf nama amanamadha ykn dhabamaadha jedhanii murteessuu). 3) Temperament = Dhaala uumamaa dhalootaan dhufe kan daa'imummaa irraa mul'atudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሶስቱ ልዩነት፦ 1) Personality (ስብዕና)፦ አንድን ሰው የሚገልፅ ልዩ፣ የማይለዋወጥና ረጅም ጊዜ የሚዘልቅ የአስተሳሰብ፣ የስሜትና የተግባር ውህደት ነው። 2) Character (ባህሪ/ግብረ-ገብነት)፦ የሞራልና የስነ-ምግባር ምዘናን የሚመለከት ነው (ለምሳሌ ታማኝ፣ ጨዋ)። 3) Temperament (ተፈጥሯዊ ባሕርይ)፦ በተፈጥሮ/በዘር የሚወረስ ከመወለድ ጀምሮ የሚታይ ውስጣዊ ስሜታዊ ምላሽ ነው!"
+      },
+      {
+        "id": "psyc_ch5_freud_structural_model",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (Freud's Structural Model)",
+        "q": "According to Sigmund Freud's psychoanalytic structural model of personality, the human psyche consists of the Id, Ego, and Superego. Which statement correctly pairs each structure with its guiding operating principle and psychological function?",
+        "options": [
+          "A. Id operates on the Reality Principle; Ego operates on the Morality Principle; Superego operates on the Pleasure Principle.",
+          "B. Id operates unconsciously on the Pleasure Principle (\"if it feels good, do it now\"); Ego serves as the executive mediator on the Reality Principle; Superego acts as the moral watchdog (Ego-Ideal & Conscience) producing pride and guilt.",
+          "C. Superego seeks immediate gratification of sexual urges; Ego is fully unconscious; Id evaluates right and wrong based on social standards.",
+          "D. Id and Superego collaborate rationally to bypass the Ego's irrational biological demands."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Sigmund Freud divided personality into 3 components: 1) Id: Completely unconscious, fueled by biological libido, operating strictly on the Pleasure Principle (demanding immediate gratification regardless of consequences). 2) Ego: Conscious executive that balances the Id and environment based on the Reality Principle. 3) Superego: The moral watchdog containing the Ego-Ideal (rules for good behavior creating pride) and Conscience (producing guilt when morals are violated)!",
+        "exp_om": "Deebii Sirrii: B! Akka Sigmund Freud'tti qaamoleen sadii: 1) Id: Sammuu dhokataa keessatti \"Pleasure Principle\" (fedhii qaamaa battalumatti guuttachuu) irratti hojjeta. 2) Ego: Abbaa-murtii dhugaa qabatamaa addunyaa (\"Reality Principle\") irratti hundaa'uun Id fi Superego wal-madaalchisa. 3) Superego: Poolisii naamusaa kan qajeelfama gaariitiin boonsu (Ego-Ideal) fi seera cabsuun gaabbii fi dhiphina uumuudha (Conscience)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሲግመንድ ፍሮይድ የስብዕና መዋቅር መሰረት፦ 1) Id (ኢድ)፦ ሙሉ በሙሉ በስውር አእምሮ የሚገኝ፣ የደመ-ነፍስ ፍላጎትን አሁኑኑ ላርካ በሚል በPleasure Principle የሚመራ ነው። 2) Ego (ኢጎ)፦ በአእምሮና በተጨባጭ ዓለም መካከል የሚያስታርቅ ሚዛናዊ አስፈፃሚ (Reality Principle) ነው። 3) Superego (ሱፐር-ኢጎ)፦ የህሊና ዳኛ ሲሆን ትክክል ስንሰራ ኩራትን (Ego-Ideal)፣ ስህተት ስንሰራ ደግሞ የጥፋተኝነት ስሜትንና ፀፀትን (Conscience) ያመጣል!"
+      },
+      {
+        "id": "psyc_ch5_displacement_boss_family",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Freshman Midterm Exam (Defense Mechanisms — Page 55)",
+        "q": "On page 55 of the MoSHE General Psychology module, defense mechanisms are described. A supervisor publicly insults a company clerk at the workplace. The clerk is furious, but knowing that yelling at his boss would cost him his job, he suppresses his anger. Upon returning home, he screams at his innocent spouse and kicks the family dog. Which ego defense mechanism is being exhibited?",
+        "options": [
+          "A. Projection",
+          "B. Reaction Formation",
+          "C. Displacement",
+          "D. Repression"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C (Displacement)! Displacement occurs when an individual redirects emotional impulses (most commonly anger or aggression) from a threatening, powerful, or forbidden target (such as an abusive boss) onto a safer, less threatening substitute target (such as a spouse, child, or pet)!",
+        "exp_om": "Deebii Sirrii: C (Displacement)! Displacement kan uumamu yeroo namni aarii ykn miira hamaa nama isa miidhuu danda'u (hoggantoota hojii) irraa gara nama homaa isa gochuu hin dandeenyeetti (maatii, ijoollee, ykn saree manaatti) qajeelee dhangalaasudha!",
+        "exp_am": "ትክክለኛ መልስ፡ C (Displacement)! Displacement የሚከሰተው አንድ ሰው በስራ ቦታው ወይም በሃይል አቅራቢው (እንደ አለቃው) ላይ የተፈጠረበትን ቁጣና ንዴት ወደዚያው መግለጽ ሳይችል ሲቀር፤ ምንም ጉዳት በማያደርሱ ንፁሃን የቤተሰብ አባላት ወይም የቤት እንስሳት ላይ አዙሮ ሲያወጣ ነው!"
+      },
+      {
+        "id": "psyc_ch5_rationalization_sublimation",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Rationalization & Sublimation)",
+        "q": "Consider the following two student behaviors discussed in Chapter 5 on ego defense mechanisms:\n• Behavior 1: A freshman scores very low on a psychology midterm and justifies it to his peers by stating: \"I am knowledge-oriented rather than grade-oriented, because grades merely represent superficial memorization.\"\n• Behavior 2: A young person with intense, aggressive impulses channels that raw energy socially acceptably by becoming an elite, disciplined football player.\nWhich defense mechanisms are exhibited in Behavior 1 and Behavior 2, respectively?",
+        "options": [
+          "A. Sublimation in Behavior 1; Rationalization in Behavior 2",
+          "B. Rationalization in Behavior 1; Sublimation in Behavior 2",
+          "C. Denial in Behavior 1; Projection in Behavior 2",
+          "D. Reaction Formation in Behavior 1; Regression in Behavior 2"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) Rationalization: Creating false, self-justifying but plausible excuses to conceal the real reasons for one's failures or unacceptable behavior (\"I failed because I only seek deep knowledge, not superficial grades\"). 2) Sublimation: Channeling socially unacceptable, aggressive, or sexual urges into socially valued and productive activities (channeling aggression into competitive football)!",
+        "exp_om": "Deebii Sirrii: B! 1) Rationalization = Sababa sobaa amansiisaa fakkeessanii dhiyeessuun kufaatii ofii dhoksuu (\"Qabxii dhabuun koo beekumsa qofa waaniin hordofuufi\"). 2) Sublimation = Dhiibbaa hamaa fi loltummaa gara hojii hawaasni kabajutti (ispoortii kubbaa miilaa) jijjiiruudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 1) Rationalization (ማስተባበል)፦ በፈተና መውደቅን ለመሸፋፈን አሳማኝ የሚመስል የሀሰት ምክንያት ማቅረብ (\"እኔ እውቀት እንጂ ውጤት አላሳድድም\")። 2) Sublimation (ማላቅ)፦ ተቀባይነት የሌለውን የጠበኝነት ወይም የጥቃት ስሜት ወደተመሰገነ ማህበራዊ ተግባር (እንደ እግር ኳስ ወይም ቦክስ) መቀየር ነው!"
+      },
+      {
+        "id": "psyc_ch5_big_five_ocean",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Freshman Midterm Exam (Big Five Personality Model)",
+        "q": "The Five-Factor Model (Big Five / OCEAN) is the dominant contemporary trait framework in psychology. Which of the following descriptions accurately characterizes the dimensions of Conscientiousness, Neuroticism, and Extraversion?",
+        "options": [
+          "A. Conscientiousness reflects artistic curiosity; Neuroticism measures sociability; Extraversion indicates emotional stability.",
+          "B. Conscientiousness refers to being disciplined, organized, punctual, and reliable; Neuroticism reflects emotional instability, excessive worrying, and moodiness; Extraversion (first coined by Carl Jung) reflects sociability, talkativeness, and assertiveness.",
+          "C. Extraversion represents suspiciousness; Conscientiousness indicates carelessness with personal property; Neuroticism is high self-esteem.",
+          "D. Neuroticism and Conscientiousness are identical physical traits determined solely by endocrine gland size."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In the Big Five (OCEAN): 1) Conscientiousness: Organization, responsibility, punctuality, and self-discipline (high scorers plan ahead and care for their belongings). 2) Neuroticism: Emotional instability, anxiety, worry, moodiness, and negative affectivity. 3) Extraversion: Originating in Carl Jung's typologies, this describes outgoing, sociable, active, talkative, and assertive tendencies!",
+        "exp_om": "Deebii Sirrii: B! Moodeela Big Five (OCEAN) keessatti: 1) Conscientiousness = Nama qophaa'aa, yeroo eeggatu, itti-gaafatamummaa qabuu fi qabeenya isaa eeggatu. 2) Neuroticism = Tasgabbii dhabuu miiraa, yaaddoo daangaa darbee fi dallansuu dafee ka'u. 3) Extraversion (kan Carl Jung jalqaba uume) = Hawaasummaa jaallachuu, nama wajjin mari'achuu fi ifa ta'uudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በBig Five (OCEAN) ሞዴል መሰረት፦ 1) Conscientiousness፦ ስርዓት ያለው፣ ሰዓት አክባሪ፣ ታታሪና ንብረቱን በጥንቃቄ የሚይዝ። 2) Neuroticism፦ የስሜት መረበሽ፣ ከልክ ያለፈ ጭንቀት፣ ፍርሃትና ተለዋዋጭ ስሜት። 3) Extraversion (በካርል ጁንግ የተሰየመ)፦ ተግባቢ፣ ተጫዋችና ከሰዎች ጋር መሆንን የሚወድ ስብዕና ነው!"
+      },
+      {
+        "id": "psyc_ch5_rogers_incongruence",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Freshman Midterm Exam (Rogers' Self-Theory)",
+        "q": "In Carl Rogers' Person-Centered Humanistic Theory, the self-concept consists of the \"Real Self\" (who we actually are) and the \"Ideal Self\" (who we wish or feel we ought to be). What psychological consequence occurs when there is a major discrepancy (incongruence) between the Real Self and the Ideal Self?",
+        "options": [
+          "A. Complete self-actualization and elimination of all defense mechanisms",
+          "B. Severe anxiety, emotional maladjustment, vulnerability, and neurotic behavior",
+          "C. Immediate conversion of the Id into an automated Superego",
+          "D. Permanent loss of long-term semantic memory storage"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Carl Rogers emphasized that psychological health depends on \"congruence\"—a close match between the Real Self (how a person actually sees oneself) and the Ideal Self (who one desires to be). When a wide gap or mismatch (incongruence) exists between the Real and Ideal selves, the individual experiences severe anxiety, inner conflict, low self-worth, and maladaptive neurotic behavior!",
+        "exp_om": "Deebii Sirrii: B! Carl Rogers akka barsiisutti, fayyummaan sammuu kan mirkanaa'u yoo Real Self (eenyummaa qabatamaa) fi Ideal Self (eenyummaa ta'uu hawwinu) walitti dhiyaatan (congruence) qofa. Garaagarummaan isaanii yoo bal'ate (incongruence) garuu dhiphina olaanaa (anxiety), of jibbuu fi rakkina amalaa fida!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ካርል ሮጀርስ እንዳስረዳው ጤናማ ስብዕና የሚኖረን Real Self (ትክክለኛው ማንነታችን) እና Ideal Self (መሆን የምንመኘው ማንነት) ሲጣጣሙ (congruence ሲኖር) ነው። በእነዚህ በሁለቱ መካከል ትልቅ ክፍተት ወይም አለመጣጣም (incongruence) ሲፈጠር ከፍተኛ ጭንቀት፣ ዝቅተኛ በራስ መተማመን እና የስነ-ልቦና መዛባት ይከተላል!"
+      },
+      {
+        "id": "psyc_ch5_tirhas_chaltu_regard",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Freshman Midterm Exam (Rogers — Module Page 59)",
+        "q": "On page 59 of the MoSHE General Psychology module, a case comparison contrasts Tirhas and Chaltu:\n• Tirhas's parents offer her warmth, acceptance, and love regardless of the grades she brings home or which field of study she selects, fostering high self-esteem and self-acceptance.\n• Chaltu's parents withhold their warmth and respect, offering affection only if she maintains straight A's and agrees to become a medical doctor.\nAccording to Carl Rogers, which types of regard are Tirhas and Chaltu receiving, respectively?",
+        "options": [
+          "A. Conditional Positive Regard for Tirhas; Unconditional Positive Regard for Chaltu",
+          "B. Unconditional Positive Regard for Tirhas; Conditional Positive Regard for Chaltu",
+          "C. External Reinforcement for Tirhas; Internal Attribution for Chaltu",
+          "D. Superego Praise for Tirhas; Id Gratification for Chaltu"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Carl Rogers identified two types of parental regard: 1) Unconditional Positive Regard: Providing complete warmth, love, and acceptance with no strings attached, regardless of failures or choices (Tirhas), which nurtures a \"Fully Functioning Person.\" 2) Conditional Positive Regard: Making love and acceptance dependent on meeting strict parental standards or conditions of worth (Chaltu), leading to anxiety and a distorted self-concept!",
+        "exp_om": "Deebii Sirrii: B! Carl Rogers gosa kabajaa lama ibse: 1) Unconditional Positive Regard = Jaalalaa fi kabaja haala kamiinuu hin daangeffamne kennuu (Tirhaas — kun nama guutuu / Fully Functioning Person nama taasisa). 2) Conditional Positive Regard = Jaalala ulaagaa irra kaa'uun (yoo dooktara taate qofa si jaallanna jechuun) dhiyeessuu (Caaltuu — kun immoo dhiphina uuma)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ካርል ሮጀርስ እንዳስረዳው፦ 1) Unconditional Positive Regard (ያለ ምንም ቅድመ ሁኔታ ፍቅር መስጠት)፦ ልጁ ምንም አይነት ውጤት ወይም ምርጫ ቢኖረው ያለ ምንም ቅድመ ሁኔታ መቀበልና መውደድ (ትርሃስ — ይህም ወደ Fully Functioning Person ያደርሳል)። 2) Conditional Positive Regard (በቅድመ ሁኔታ የተገደበ ፍቅር)፦ ፍቅርንና ክብርን በውጤት ወይም በዶክተር መሆን ላይ ጥገኛ ማድረግ (ጫልቱ — ይህም ጭንቀትን ይወልዳል)!"
+      }
+    ],
+    "6": [
+      {
+        "id": "psyc_ch6_coc_q21_gad",
+        "filter": "COC",
+        "source": "🎯 HU Natural Science COC Entrance 2021 (Q21)",
+        "q": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 21 asked: An individual experiences chronic, excessive, and unrealistic anxiety and worry across diverse everyday events for at least 6 months, accompanied by motor tension and sleep disruption, severely impairing normal daily functioning. Which disorder is described, and what defines clinical anxiety?",
+        "options": [
+          "A. Specific Phobia; defined by brief transient autonomic reactivity",
+          "B. Generalized Anxiety Disorder (GAD); defined by excessive, persistent, and uncontrollable worry out of proportion to actual events that hinders daily adaptation",
+          "C. Antisocial Personality Disorder; defined by lack of remorse",
+          "D. Schizophrenia; defined exclusively by sensory dopamine depletion"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Generalized Anxiety Disorder (GAD) is characterized by chronic, excessive, and pervasive anxiety and worry about a multitude of real or imagined everyday circumstances for at least 6 months. In clinical psychology, anxiety becomes a psychological disorder when fear and apprehension are disproportionate to the actual danger, persistent, and severely impair everyday functioning!",
+        "exp_om": "Deebii Sirrii: B! Generalized Anxiety Disorder (GAD) dhiphina daangaa hin qabne, sababa gahaa malee jireenya guyyaa guyyaa irratti ji'oota 6 oliif turuudha. Yaaddoon yoom qor-sammuu keessatti dhukkuba ta'a yoo jedhame: yeroo yaaddoon sun haala qabatamaa wajjin wal hin gitne, to'annaa ala ta'ee fi jireenya idilee gufachiisudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Generalized Anxiety Disorder (GAD) ማለት ቢያንስ ለ6 ወራት የሚቆይ፣ ያለ አግባብ በዕለት ተዕለት ህይወት ላይ የሚከሰት ከፍተኛና መቆጣጠር የማይቻል ጭንቀት ነው። ጭንቀት እንደ ስነ-ልቦና መታወክ የሚቆጠረው ከሁኔታው ጋር የማይመጣጠን፣ የሰውን የዕለት ተዕለት እንቅስቃሴ የሚያውክና የሚያሰቃይ ሲሆን ነው!"
+      },
+      {
+        "id": "psyc_ch6_abnormality_criteria",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Criteria for Abnormality)",
+        "q": "When clinical psychologists assess whether an individual's behavior constitutes a psychological disorder, which three criteria are universally applied, and why must they be evaluated in context?",
+        "options": [
+          "A. Intellect, Wealth, and Social Class; because wealthy individuals cannot develop disorders.",
+          "B. Abnormality (deviance from statistical/cultural norms), Maladaptiveness (interference with daily social/occupational functioning), and Personal Distress (subjective suffering); because no single criterion alone is sufficient without contextual evaluation.",
+          "C. Heart rate, Muscle volume, and Eye color; because biological measures alone determine all psychopathologies.",
+          "D. Religiosity, Ethnicity, and Political affiliation; because dissent from authority constitutes mental pathology."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The 3 core criteria for psychological disorders are: 1) Abnormality: deviance from statistical or sociocultural norms. 2) Maladaptiveness (impairment): behavior that impairs self-care, work, or social relationships. 3) Personal Distress: significant subjective emotional pain and suffering. Psychologists emphasize that NO single criterion alone defines a disorder; behavior must always be evaluated in situational and cultural context!",
+        "exp_om": "Deebii Sirrii: B! Ulaagaaleen gurguddoon sadan dhukkuba sammuu madaaluuf gargaaran: 1) Abnormality (aadaa fi seera hawaasaa irraa fagaachuu), 2) Maladaptiveness (jireenya guyyaa guyyaa fi hojii geggeessuu dadhabuu), fi 3) Personal Distress (dhiphina fi miidhamuu miira keessoo). Ulaagaan tokko qofti gahaa miti; yeroo hundumaa haala naannoo wajjin ilaalamu qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የስነ-ልቦና መታወክን ለመለካት 3 ዋና መስፈርቶች አሉ፦ 1) Abnormality (ከተለመደው ማህበራዊ ወይም ስታቲስቲካዊ መደበኛነት ማፈንገጥ)፤ 2) Maladaptiveness (ዕለታዊ ህይወትንና ስራን በአግባቡ የመወጣት አቅም ማጣት)፤ 3) Personal Distress (የግል ስነ-ልቦናዊ ስቃይና ጭንቀት)። አንድ መስፈርት ብቻውን በቂ ባለመሆኑ ሁልጊዜ ሁኔታውንና አውዱን አገናዝቦ ማየት ያስፈልጋል!"
+      },
+      {
+        "id": "psyc_ch6_biological_dopamine_schizophrenia",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Biological Model & Schizophrenia)",
+        "q": "Under the biological (medical) perspective of psychopathology, mental disorders are attributed to physiological anomalies in genetics, brain anatomy, or biochemistry. Specifically, excessive activity and hyper-sensitivity of which neurotransmitter system in the brain is strongly linked to the positive psychotic symptoms (delusions and hallucinations) of Schizophrenia?",
+        "options": [
+          "A. Acetylcholine",
+          "B. Dopamine",
+          "C. Melatonin",
+          "D. GABA"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (Dopamine)! The Dopamine Hypothesis of Schizophrenia asserts that positive symptoms of schizophrenia (hallucinations, delusions, disorganized speech) are caused by excessive transmission and hyper-reactivity of Dopamine at D2 receptors in the brain. Antipsychotic drugs (neuroleptics) alleviate psychotic symptoms primarily by blocking dopamine receptors!",
+        "exp_om": "Deebii Sirrii: B (Dopamine)! Ilaalcha baayooloojii keessatti, mallattooleen daran ajaa'ibsiisoo dhukkuba Iskizoofireeniyaa (Schizophrenia — akka sagalee hin jirree dhagahuu fi yaada sobaa amanuu) qor-keemikaala sammuu Dopamine jedhamu garmalee baay'achuu wajjin wal-qabata!",
+        "exp_am": "ትክክለኛ መልስ፡ B (Dopamine)! በባዮሎጂካል እይታ መሰረት የስኪዞፍሬኒያ (Schizophrenia) ከባድ ምልክቶች (እንደ የሌለን ድምፅ መስማት፣ የሌለን ነገር ማየትና ቅዠት) በአእምሮ ውስጥ ያለው የዶፓሚን (Dopamine) ኒውሮትራንስሚተር ከመጠን በላይ በከፍተኛ ሁኔታ መስራት ጋር በቀጥታ የተገናኘ ነው!"
+      },
+      {
+        "id": "psyc_ch6_psychological_perspectives",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Psychological Perspectives on Disorders)",
+        "q": "Psychological perspectives propose distinct psychological origins for mental disorders. Which of the following accurately matches each psychological model to its hypothesized cause of abnormal behavior?",
+        "options": [
+          "A. Psychoanalytic = Neurotransmitter breakdown; Learning = Genetic mutation; Cognitive = Subconscious archetypes",
+          "B. Psychoanalytic = Ego's failure to mediate unconscious conflict between Id drives and Superego moral demands; Learning = Inadequate learning, inappropriate conditioning, and reinforcement of maladaptive responses; Cognitive = Distorted, irrational, self-defeating thoughts and destructive internal beliefs",
+          "C. Cognitive = Virus infection in the brain; Psychoanalytic = Lack of vitamin D; Learning = Structural cerebellar atrophy",
+          "D. All psychological perspectives claim mental disorders result entirely from demonic possession"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In psychological etiology: 1) Psychoanalytic Perspective: Disorders stem from unresolved unconscious conflicts between the Id and Superego overwhelming the Ego's defense mechanisms. 2) Behavioral / Learning Perspective: Abnormal behaviors are learned maladaptive habits acquired through conditioning, faulty modeling, or improper reinforcement. 3) Cognitive Perspective: Disorders arise from irrational, distorted beliefs, faulty cognitive schemas, and self-defeating internal dialogues!",
+        "exp_om": "Deebii Sirrii: B! Sababoota qor-sammuu: 1) Psychoanalytic = Walitti-bu'iinsa sammuu dhokataa (Id fi Superego gidduu jiru) Ego'n to'achuu dadhabuu. 2) Learning = Barachuu dogoggoraa fi amala miidhaa qabu leenjiin gabbifachuu. 3) Cognitive = Yaada dogoggoraa, amantii of-miidhuu fi xiinxala sobaa of keessatti qabaachuudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የስነ-ልቦና እይታዎች ማብራሪያ፦ 1) Psychoanalytic፦ በኢድ እና በሱፐር-ኢጎ መካከል ያለውን ውስጣዊ ግጭት ኢጎ ማስታረቅ ሲያቅተው የሚፈጠር፤ 2) Learning፦ የተሳሳተ ወይም ተገቢ ያልሆነ የመማር ሂደት እና ጎጂ ባህሪን በልምምድ ማዳበር፤ 3) Cognitive፦ የተዛቡ፣ ምክንያታዊ ያልሆኑና ራስን የሚጎዱ የተሳሳቱ የአስተሳሰብ ልማዶች!"
+      },
+      {
+        "id": "psyc_ch6_mood_disorders_trap",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam Trap (Mood Disorders Severity Pairs)",
+        "q": "In clinical psychology, mood disorders differ significantly in severity and chronicity. Which statement correctly identifies the relationship between major mood disorders and their chronic, milder counterparts?",
+        "options": [
+          "A. Major Depression is a milder form of Cyclothymia; Bipolar Disorder is a milder form of Dysthymia.",
+          "B. Dysthymic Disorder (Persistent Depressive Disorder) is a chronic, milder form of Major Depressive Disorder; whereas Cyclothymic Disorder is a chronic, milder form of Bipolar Disorder featuring oscillating hypomanic and mild depressive episodes.",
+          "C. Cyclothymia involves schizophrenia symptoms; Dysthymia involves phobic avoidance of public spaces.",
+          "D. Dysthymia and Cyclothymia are severe forms of acute dissociative fugue."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In DSM diagnostic taxonomy of mood disorders: 1) Dysthymic Disorder (Dysthymia) is a chronic, persistent, but milder form of Major Depression lasting at least 2 years. 2) Cyclothymic Disorder (Cyclothymia) is a chronic, milder counterpart of Bipolar Disorder involving alternating periods of hypomania (mild mania) and mild depression!",
+        "exp_om": "Deebii Sirrii: B! Mood Disorders keessatti kiyyoo guddaan: 1) Dysthymic Disorder = Gosa Major Depression ta'ee garuu kan laafaa (milder) fi yeroo dheeraa (waggoota 2 oliif) turuudha. 2) Cyclothymic Disorder = Gosa Bipolar Disorder ta'ee garuu kan laafaa (milder) ta'ee miirri ol-ka'uu fi gadi-bu'uu dabareedhaan mul'atudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በስሜት መታወክ (Mood Disorders) ውስጥ ትልቁ ወጥመድ፦ 1) Dysthymic Disorder፦ የከባድ ድብርት (Major Depression) ቀለል ያለ ግን ለረጅም ጊዜ (ቢያንስ 2 ዓመት) የሚቆይ ዓይነት ነው፤ 2) Cyclothymic Disorder፦ የባይፖላር (Bipolar Disorder) ቀለል ያለ ዓይነት ሆኖ የስሜት መለዋወጥ (hypomania እና መጠነኛ ድብርት) የሚፈራረቁበት ነው!"
+      },
+      {
+        "id": "psyc_ch6_personality_disorders",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Personality Disorders)",
+        "q": "How does the DSM define Personality Disorders, and what distinguishes conditions such as Paranoid, Schizoid, and Antisocial personality disorders?",
+        "options": [
+          "A. Temporary mood swings that last only a few hours after eating sweet foods",
+          "B. Rigid, inflexible, deeply ingrained, and enduring patterns of inner experience and behavior that deviate markedly from cultural expectations, causing pervasive impairment across personal and social domains",
+          "C. A loss of episodic memory caused by blunt physical trauma to the cerebellum",
+          "D. Acute bacterial infections treated with broadband antibiotics"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Personality Disorders are characterized by rigid, inflexible, maladaptive, and deeply ingrained patterns of thinking, feeling, and relating to others that begin by adolescence or early adulthood. Unlike acute episodes, they are persistent across all contexts. Examples: Paranoid (unwarranted suspicion/distrust), Schizoid (detachment from social relationships, emotional coldness), and Antisocial (disregard for and violation of the rights of others without guilt)!",
+        "exp_om": "Deebii Sirrii: B! Personality Disorders = Amala sammuu fi gochaa jabaataa, kan hin jijjiiramne, aadaa hawaasaa irraa kan faallaa ta'ee fi jireenya dhuunfaa/hawaasummaa keessatti rakkina fiduudha. Fakkeenyaaf: Paranoid (nama hunda shakkuu), Schizoid (nama irraa fagaachuu/qofummaa), Antisocial (seera hawaasaa cabsuu fi gaabbii dhabuu)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Personality Disorders (የስብዕና መታወኮች)፦ እጅግ የደነደኑ፣ የማይለዋወጡ፣ ከማህበረሰቡ ባህልና እሴት ያፈነገጡና የሰውን ማህበራዊ ግንኙነት የሚያበላሹ የቆዩ የስብዕና ጉድለቶች ናቸው። ለምሳሌ፦ Paranoid (ሁሉንም መጠራጠር)፣ Schizoid (ሰው መሸሽና ብቻ መሆን)፣ Antisocial (የሰውን መብት መጣስና የህሊና ፀፀት ማጣት)!"
+      },
+      {
+        "id": "psyc_ch6_psychotherapy_approaches",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Psychotherapy Approaches)",
+        "q": "In clinical psychotherapy practice, different therapeutic orientations demonstrate distinct efficacies for specific psychological disorders. Which pairing of therapy to target disorder is empirically supported, and what term describes clinicians who synthesize techniques from multiple therapeutic orientations?",
+        "options": [
+          "A. Psychoanalysis works best with Phobias; Behavioral therapy works best with Depression; clinicians are called Reductionists.",
+          "B. Cognitive therapy works best with Depression; Behavioral therapy (e.g., systematic desensitization) works best with Phobias; therapists who combine diverse techniques tailored to the client are called Eclectic (Integrationists).",
+          "C. Biomedical surgery is used for GAD; Cognitive therapy is used exclusively for bone fractures; clinicians are called Structuralists.",
+          "D. Behavioral therapy is ineffective for phobias; all therapists are strictly forbidden from combining approaches."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Clinical outcome research demonstrates: 1) Cognitive therapy (Beck/Ellis) excels with Depression by restructuring negative cognitive triads and cognitive distortions. 2) Behavioral therapy (systematic desensitization, exposure) is the treatment of choice for Phobias and anxiety disorders. 3) Clinicians who combine and integrate techniques from multiple psychological approaches rather than adhering dogmatically to one single model are termed Eclectic (or Integrative) therapists!",
+        "exp_om": "Deebii Sirrii: B! Qorannoo yaala sammuu (Psychotherapy) keessatti: 1) Yaalli Cognitive (yaada jijjiiruu) dhibee Depression (dhiphina gaddaa) yaaluuf baay'ee bu'a qabeessa. 2) Yaalli Behavioral (amala leenjisuu/exposure) immoo Phobia (sodaa addaa) balleessuuf filatamaadha. 3) Ogeessonni mala yaalaa adda addaa walitti fidanii akka barbaachisummaa isaatti fayyadaman Eclectic (Integrationists) jedhamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በስነ-ልቦና ሕክምና (Psychotherapy) ጥናቶች መሰረት፦ 1) Cognitive therapy ለDepression (ድብርት) የተዛቡ አስተሳሰቦችን በማስተካከል ፍቱን ነው፤ 2) Behavioral therapy ለPhobia (ከፍተኛ ፍርሃቶች) በተግባር በማላመድ ተመራጭ ነው፤ 3) ከተለያዩ የሕክምና አቀራረቦች የተሻሉ ዘዴዎችን አቀናጅተው የሚጠቀሙ ቴራፒስቶች Eclectic (Integrationists) ይባላሉ!"
+      },
+      {
+        "id": "psyc_ch6_psychotherapy_qualities_modalities",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Therapist Qualities & Group Modality)",
+        "q": "In modern psychotherapy practice, what core interpersonal qualities must an effective therapist embody, and why is Group Therapy the second most utilized treatment modality behind Individual Therapy?",
+        "options": [
+          "A. Harsh confrontation and authoritarian discipline; Group therapy is popular because it isolates clients from peers.",
+          "B. Accurate Empathy, genuine warmth, and unconditional non-judgmental acceptance; Group Therapy is widely used because it fulfills the fundamental need to belong, allows clients to see others share their struggles (universality), and instills hope.",
+          "C. Distant neutrality and legal interrogation; Group therapy is used solely because it eliminates the need for a therapist.",
+          "D. Prescribing electroshock at will; Group therapy is only used for children."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In psychotherapy: 1) The most indispensable therapist characteristics are accurate Empathy, unconditional positive regard (being non-judgmental), and authenticity. 2) Group Therapy is the second most common modality behind individual therapy because it provides a supportive social microcosm—satisfying the need to belong, reducing stigma through universality (\"I am not alone in this struggle\"), providing peer feedback, and instilling hope!",
+        "exp_om": "Deebii Sirrii: B! Yaala sammuu keessatti: 1) Amalli ogeessa yaalaa (therapist) irraa barbaadamu inni guddaan Empathy (miira namaa akka ofiitti hubachuu) fi murtii nama irratti dabarsuu dhiisuudha (non-judgmental). 2) Group Therapy'n yaala dhuunfaatti aanee filatamaa kan ta'eef fedhii miseensa ta'uu (need to belong) waan guutuuf, dhibeen koo kan koo qofa miti jechuun abdii waan kennuufi!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በስነ-ልቦና ሕክምና ውስጥ፦ 1) ከአንድ ቴራፒስት የሚፈለጉ ቁልፍ ባህሪያት Empathy (የሰውን ስሜት እንደ ራስ መረዳት) እና ያለ ምንም ፍረጃ በቅንነት መቀበል (non-judgmental) ናቸው። 2) Group Therapy ከግል ሕክምና ቀጥሎ ተመራጭ የሆነበት ምክንያት የሰዎችን የመካተት ፍላጎት (need to belong) ስለሚያሟላ፣ ብቻዬን አይደለሁም የሚል መፅናኛና ተስፋ ስለሚሰጥ ነው!"
+      }
+    ],
+    "7": [
+      {
+        "id": "psyc_ch7_who_vs_unicef_def",
+        "filter": "COC",
+        "source": "🎯 HU Final & COC Entrance (WHO vs. UNICEF Life Skills)",
+        "q": "Comparing the definitions of Life Skills formulated by international organizations, which statement accurately differentiates the World Health Organization (WHO) definition from the UNICEF definition?",
+        "options": [
+          "A. WHO defines life skills as technical vocational job training; UNICEF defines it as genetic biological instincts.",
+          "B. WHO defines life skills as \"abilities for adaptive and positive behavior that enable individuals to deal effectively with the demands and challenges of everyday life\"; whereas UNICEF defines life skills as \"a behavior change or behavioral development approach designed to address a balance of three areas: knowledge, attitude, and skills\".",
+          "C. UNICEF restricts life skills strictly to medical first-aid; WHO defines life skills as financial bookkeeping.",
+          "D. Both WHO and UNICEF state that life skills are purely academic IQ scores measured by standardized aptitude tests."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) WHO emphasizes psychosocial competence: \"abilities for adaptive and positive behavior that enable individuals to deal effectively with the demands and challenges of everyday life.\" 2) UNICEF emphasizes holistic human development: \"a behavior change or behavioral development approach designed to address a balance of three areas: knowledge, attitude, and skills\"!",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaan isaanii: 1) WHO dandeettii jireenyaa akka \"dandeettii amala madaalawaa fi gaarii kan namni qormaata fi fedhii jireenya guyyaa guyyaa ittiin ofirraa qolatu\" jedhee ibsa. 2) UNICEF immoo \"mala amala jijjiiruu ykn gabbisuu kan madaallii beekumsaa, ilaalchaa fi dandeettii eegu\" jedhee ibsa!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 1) የዓለም ጤና ድርጅት (WHO)፡ የህይወት ክህሎትን \"የዕለት ተዕለት ኑሮ ተግዳሮቶችንና ፍላጎቶችን በአግባቡ ለመወጣት የሚያስችሉ አዎንታዊና ተግባቢ ባህሪያት\" ብሎ ሲተረጉመው፤ 2) ዩኒሴፍ (UNICEF) ደግሞ \"በእውቀት፣ በአመለካከትና በክህሎት መካከል ሚዛን የሚጠብቅ የባህሪ ለውጥ ወይም ዕድገት አካሄድ\" በማለት ይገልጸዋል!"
+      },
+      {
+        "id": "psyc_ch7_self_awareness_confidence_esteem",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Self-Awareness vs. Confidence vs. Esteem)",
+        "q": "In Chapter 7 on Life Skills, psychologists distinguish between three interrelated intra-personal dimensions. Which option correctly distinguishes among Self-Awareness, Self-Confidence, and Self-Esteem?",
+        "options": [
+          "A. Self-Confidence is monitoring unconscious Freudian libido; Self-Esteem is fear of failure; Self-Awareness is public speaking ability.",
+          "B. Self-Awareness is the knowledge and understanding of one's own strengths, weaknesses, thoughts, and emotions; Self-Confidence is trust in one's capability to perform successfully alone or in public; Self-Esteem is an individual's overall subjective evaluation and appraisal of personal worth.",
+          "C. Self-Esteem is genetic IQ score; Self-Confidence is academic grades; Self-Awareness is conforming to peer pressure.",
+          "D. All three terms are scientifically identical and denote the exact same single cognitive operation."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In intra-personal life skills: 1) Self-Awareness: Accurate knowledge and deep monitoring of one's own personality, strengths, limitations, and emotional states. 2) Self-Confidence: The trust and conviction in one's capability to handle tasks and perform effectively alone or before others. 3) Self-Esteem: The overall evaluative emotional appraisal of one's self-worth (\"Do I value and respect who I am?\")!",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaan isaanii: 1) Self-Awareness (Of-baruufi of-beekuu) = Cimina, dadhabina, yaadaa fi miira ofii sirriitti beekuu. 2) Self-Confidence (Of-amantummaa) = Dandeettii hojjechuu ofii irratti amantaa guutuu qabaachuu. 3) Self-Esteem (Kabaja ofii) = Madaallii fi gatii waliigalaa namni tokko eenyummaa isaatiif kennuudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሶስቱ ልዩነት፦ 1) Self-Awareness (ራስን ማወቅ)፦ የራስን ጥንካሬ፣ ድክመት፣ አስተሳሰብና ስሜት መረዳት። 2) Self-Confidence (በራስ መተማመን)፦ በተግባር ብቃት ላይና አንድን ነገር ማከናወን በመቻል ላይ የሚኖር ፅኑ እምነት። 3) Self-Esteem (የራስ ክብር/ዋጋ)፦ አንድ ሰው ስለራሱ ማንነትና ዋጋ የሚሰጠው አጠቃላይ ስሜታዊ ምዘና ነው!"
+      },
+      {
+        "id": "psyc_ch7_problem_solving_decision_making",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Problem Solving vs. Decision Making)",
+        "q": "In cognitive life skills, how do psychologists conceptually distinguish Problem Solving from Decision Making?",
+        "options": [
+          "A. Problem Solving is an emotional outburst; Decision Making is unconscious repression.",
+          "B. Problem Solving involves identifying a discrepancy between an actual state of affairs and a desired state of affairs and taking systematic action to resolve it; whereas Decision Making involves combining available information to select one specific course of action from among multiple alternatives.",
+          "C. Decision Making only occurs in financial investments; Problem Solving is restricted to mechanical automobile repair.",
+          "D. Problem Solving and Decision Making are identical terms and contain no conceptual difference in psychology."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) Problem Solving: The goal-directed process of identifying an obstacle or gap between an actual state of affairs and a desired state of affairs and taking systematic actions to overcome it. 2) Decision Making: The cognitive evaluation of available information to choose one specific option or course of action from among two or more alternatives!",
+        "exp_om": "Deebii Sirrii: B! 1) Problem Solving (Rakkoo hiikuu) = Garaagarummaa haala amma jiruu (actual state) fi haala barbaadamu (desired state) gidduu jiru adda baasuun tarkaanfii furmaataa fudhachuu. 2) Decision Making (Murtii kennuu) = Odeeffannoo jiru xiinxaluun filannoowwan jiran keessaa isa tokko filachuu dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 1) Problem Solving (ችግር ፈቺነት)፦ አሁን ባለው ነባራዊ ሁኔታ (actual state) እና በሚፈለገው ሁኔታ (desired state) መካከል ያለውን ክፍተት ለይቶ መፍትሄ የማበጀት ሂደት ነው። 2) Decision Making (ውሳኔ አሰጣጥ)፦ ከተለያዩ አማራጮች መካከል መረጃዎችን በማመዛዘን አንዱን መርጦ የመወሰን ሂደት ነው!"
+      },
+      {
+        "id": "psyc_ch7_reflective_communication_peer_pressure",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Reflective Communication & Peer Resistance)",
+        "q": "Which option correctly contrasts Reflective Communication with Peer Pressure Resistance as interpersonal life skills?",
+        "options": [
+          "A. Reflective Communication involves aggressively talking over others; Peer Pressure Resistance means avoiding all social friendships entirely.",
+          "B. Reflective Communication involves attending to interactions with thoughtful mindfulness to reflect on one's own thinking, listening, and communicative choices; whereas Peer Pressure Resistance involves the ability to confront, resist, and withstand negative group influences while upholding personal convictions and boundaries.",
+          "C. Peer Pressure Resistance is only needed in kindergarten; Reflective Communication is exclusively for theatrical actors.",
+          "D. Both skills require passive submission to dominant peer group demands."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) Reflective Communication: Engaging in communication with thoughtful, mindful attention—listening deeply to others and reflecting critically on one's own communicative impact. 2) Peer Pressure Resistance: Standing ground assertively against peer coercion (substance use, academic dishonesty, risky behaviors) while maintaining self-respect and boundaries!",
+        "exp_om": "Deebii Sirrii: B! 1) Reflective Communication (Qunnamtii xiinxalaa) = Xiyyeeffannoo fi sammuu qulqulluun dhaggeeffachuun yaada fi amala ofii sakatta'uu. 2) Peer Pressure Resistance (Dhiibbaa hiriyyaa ofirraa ittisuu) = Yaada fi dhiibbaa hamaa hiriyyoonni fidan mormuun seera fi kabaja ofii eeggachuu dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 1) Reflective Communication (አስተውሎታዊ ግንኙነት)፦ በጥሞና በማዳመጥ የራስን አስተሳሰብና ግንኙነት መመርመር ነው። 2) Peer Pressure Resistance (የእኩዮች ጫናን መቋቋም)፦ አፍራሽ የቡድን ግፊቶችን (እንደ ሱስ ወይም ማጭበርበር) በፅናት መመከትና የራስን እሴት መጠበቅ ነው!"
+      },
+      {
+        "id": "psyc_ch7_rights_duties_interpersonal",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Rights, Duties & Interpersonal Life Skills)",
+        "q": "In social life skills education, why is \"Knowing Rights and Duties\" considered a critical cornerstone for healthy interpersonal relationships?",
+        "options": [
+          "A. Because it teaches individuals how to exploit loopholes to avoid all civic responsibility.",
+          "B. Because understanding what individuals and groups are legally, ethically, and culturally entitled to do (Rights) alongside what obligations they must fulfill toward others (Duties) creates mutual respect, prevents conflicts, and protects personal boundaries.",
+          "C. Because social laws only apply to university professors and campus administration.",
+          "D. Because interpersonal relationships require completely abandoning one's rights in favor of others' absolute demands."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Healthy social living relies on reciprocity. Understanding Rights (what you and others are legitimately entitled to claim without violation) and Duties (obligations and responsibilities owed to family, peers, and society) establishes balance, minimizes interpersonal disputes, and protects mutual dignity!",
+        "exp_om": "Deebii Sirrii: B! Mirga fi dirqama ofii beekuun (Knowing Rights and Duties) hawaasummaa gaarii ijaaruuf murteessaadha; mirga ofii fi kan namaa beekuun kabajaa uuma, wal-dhabdee ittisa, akkasumas daangaa safuu fi seeraa eegsisa!",
+        "exp_am": "ትክክለኛ መልስ፡ B! መብትና ግዴታን ማወቅ (Knowing Rights and Duties) ጤናማ ማህበራዊ ግንኙነት ለመፍጠር ወሳኝ ነው፤ ምክንያቱም የራስንም ሆነ የሌሎችን ህጋዊና ስነ-ምግባራዊ መብቶችና ኃላፊነቶችን ማወቅ መከባበርን ያመጣል፣ ግጭትን ይከላከላል፣ ጤናማ ወሰንንም ያስከብራል!"
+      },
+      {
+        "id": "psyc_ch7_academic_mastery_vs_life_skills",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Academic Mastery vs. Life Skills)",
+        "q": "A brilliant Ethiopian mathematics teacher earns master's degrees with top honors and solves complex equations effortlessly, yet continuously experiences marital breakdowns, frequent fights with colleagues, and rapid dismissal from schools due to uncontrollable anger and poor communication. What core lesson from Chapter 7 does this real-world scenario illustrate?",
+        "options": [
+          "A. Mathematics causes neurological damage to interpersonal brain centers.",
+          "B. Academic and technical hard skills alone, no matter how exceptional, are insufficient for successful living; emotional regulation, conflict resolution, and interpersonal life skills are essential to function effectively in family and workplace environments.",
+          "C. Academic intelligence (IQ) completely guarantees success in all personal relationships without requiring any interpersonal skills.",
+          "D. Schools should never hire mathematics instructors who teach algebra."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Life skills education demonstrates that hard technical/academic knowledge alone does NOT guarantee a happy or productive life. Without psychosocial life skills (anger management, empathetic communication, coping with stress, and conflict resolution), even the most academically gifted individuals face workplace termination and family breakdowns!",
+        "exp_om": "Deebii Sirrii: B! Moojuliin akka ibsutti, beekumsi barnootaa qofti (academic IQ) jireenya maatii fi hojii milkeessuuf gahaa miti. Dandeettiin jireenyaa (Life skills — aarii to'achuu, qunnamtii gaarii, walitti-bu'iinsa hiikuu) yoo hin jiraanne beekumsi dhuunfaa qofaan kufaatii jireenyaa hin oolchu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሞጁሉ ቁልፍ መልዕክት፦ የአካዳሚክ እውቀት (Hard skills/IQ) ብቻውን የተሟላ የህይወት፣ የትዳር ወይም የስራ ስኬትን አያረጋግጥም። ስሜትን መቆጣጠር፣ ግጭትን መፍታት እና ጤናማ ግንኙነት መመስረት (Life skills) ለስራና ለቤተሰብ ሰላም ወሳኝ ናቸው!"
+      },
+      {
+        "id": "psyc_ch7_health_applications_life_skills",
+        "filter": "COC",
+        "source": "🎯 HU Final & Exit COC (Health Applications of Life Skills)",
+        "q": "In public health and preventive psychology, which major health and social crises have life skills training programs been empirically proven to significantly reduce and prevent among youth?",
+        "options": [
+          "A. Only infectious malaria transmission carried by mosquitoes",
+          "B. Substance and drug abuse, sexual gender-based violence, teenage unintended pregnancy, HIV/AIDS transmission, and youth suicide",
+          "C. Genetic sickle-cell anemia and congenital blindness",
+          "D. Life skills programs have zero impact on human physical or psychological health"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Global and national public health initiatives prove that psychosocial life skills programs directly diminish high-risk youth behaviors: drastically curbing substance and drug abuse, stopping sexual gender-based violence, preventing teenage pregnancies, cutting HIV/AIDS transmission, and preventing depression and youth suicide!",
+        "exp_om": "Deebii Sirrii: B! Dandeettiin jireenyaa (Life skills) fayyaa hawaasaa eeguu keessatti gahee guddaa qaba: araada qorichaa fi baala sammuu adoochan ittisuu, saal-qunnamtii miidhaa qabu (HIV fi ulfa yeroo malee), miidhaa koorniyaa, akkasumas of-ajjeesuu dargaggootaa hir'isuu keessatti qorannoodhaan mirkanaa'eera!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የህይወት ክህሎት ትምህርት በጤና ጥበቃ ረገድ ከፍተኛ ጥቅም አለው፦ የወጣቶችን የአደንዛዥ እፅ ሱስ፣ ያልተፈለገ እርግዝናና የኤችአይቪ ስርጭት፣ ጾታዊ ጥቃትን እንዲሁም ራስን የማጥፋት አደጋን በከፍተኛ ሁኔታ እንደሚከላከል በጥናት ተረጋግጧል!"
+      },
+      {
+        "id": "psyc_ch7_lifelong_process_tf_trap",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam Trap (Life Skills Lifelong Nature — T/F)",
+        "q": "TRUE or FALSE: Life skills development is a static, terminal milestone mastered completely during a single one-semester university course, after which no further behavioral adaptation or skill refinement is required across adulthood.",
+        "options": [
+          "A. TRUE — Life skills are fully completed and finalized upon passing the PSYC 1011 final examination.",
+          "B. FALSE — Life skills development is a dynamic, lifelong developmental process that must be continuously practiced, adapted, and refined across evolving academic, workplace, family, and sociocultural contexts."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (FALSE)! Life skills development is NEVER a one-time static event. It is an evolving, lifelong developmental process. As an individual passes through adolescence, university graduation, marriage, parenting, career promotions, and retirement, changing social demands require continuous adaptation and honing of psychosocial competencies!",
+        "exp_om": "Deebii Sirrii: B (FALSE/Soba)! Dandeettiin jireenyaa (Life Skills) koorsii semisteera tokkoon kan xumuramu miti; inumaayyuu adeemsa jireenya guutuu (lifelong process) kan yeroo hojii, maatii fi hawaasummaa jijjiiramu hunda wajjin wal-madaalchisaa itti fufanidha!",
+        "exp_am": "ትክክለኛ መልስ፡ B (FALSE/ስህተት)! የህይወት ክህሎት (Life Skills) በአንድ ሴሚስተር ትምህርት ተምረው የሚያበቁት ሳይሆን በህይወት ዘመን ሁሉ (lifelong process) በትዳር፣ በስራ፣ በልጆች አስተዳደግና በማህበራዊ ኑሮ ውስጥ እያደገና እየዳበረ የሚቀጥል ተከታታይ ሂደት ነው!"
+      }
+    ],
+    "8": [
+      {
+        "id": "psyc_ch8_self_concept_gecas",
+        "filter": "COC",
+        "source": "🎯 HU Final & COC Entrance (Self-Concept — Gecas 1982)",
+        "q": "According to sociologist Viktor Gecas (1982) as highlighted in Chapter 8 of General Psychology, what is the comprehensive scientific definition of Self-Concept?",
+        "options": [
+          "A. The momentary physical sensory feedback registered by skin receptors",
+          "B. The totality of an individual's thoughts, ideas, and perceptions of oneself as a physical, social, and spiritual/moral being, encompassing past, present, and future (possible) selves",
+          "C. The strict mathematical calculation of financial assets owned by an individual",
+          "D. The unconscious instinctual drives residing exclusively in the biological Id"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Viktor Gecas (1982) defined Self-Concept as the totality of an individual's thoughts, ideas, and perceptions regarding oneself as an object. It encompasses our physical attributes, social roles, and spiritual/moral values, seamlessly integrating who we were in the past, who we are today, and who we anticipate becoming in the future!",
+        "exp_om": "Deebii Sirrii: B! Gecas (1982) akka ibsetti: Self-Concept jechuun yaada, ilaalchaa fi hubannoo guutuu namni tokko akka qaamaatti, akka hawaasummaatti, fi akka naamusa/ruuhumatti ofirratti qabu yoo ta'u, eenyummaa darbe, kan ammaafi kan fuulduraa of keessatti qabata!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ቪክተር ጌካስ (Gecas, 1982) እንዳስረዳው፡ Self-Concept (የራስ እሳቤ) ማለት አንድ ሰው ስለ ራሱ አካላዊ፣ ማህበራዊ እና መንፈሳዊ/ስነ-ምግባራዊ ማንነት ያለው አጠቃላይ የአስተሳሰብና የስሜት ድምር ውጤት ሲሆን፣ ያለፈውን፣ የአሁኑንና የወደፊቱን ማንነቱን ያጠቃልላል!"
+      },
+      {
+        "id": "psyc_ch8_self_esteem_subdivisions",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Subdivisions of Self-Esteem)",
+        "q": "In the analysis of Self-Esteem in Chapter 8, psychological theorists distinguish between two major foundational sources of self-esteem. Which statement accurately contrasts Competency-based self-esteem with Virtue-based self-esteem?",
+        "options": [
+          "A. Competency-based self-esteem is purely genetic; Virtue-based self-esteem is derived from eating healthy food.",
+          "B. Competency-based self-esteem is grounded in effective task performance, achievements, and social comparison; whereas Virtue-based self-esteem (self-worth) is rooted in adherence to moral, ethical, and cultural values such as justice, honor, and benevolence.",
+          "C. Virtue-based self-esteem requires defeating others in athletics; Competency-based self-esteem depends on solitary prayer.",
+          "D. Both forms of self-esteem depend solely on the amount of monetary inheritance a person receives."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Self-esteem branches into two pillars: 1) Competency-based self-esteem: Efficacy derived from successfully mastering tasks, academic/athletic excellence, and performance accomplishments. 2) Virtue-based self-esteem (self-worth): Derived from moral integrity, character, upholding justice, reciprocity, and living honorably according to ethical values!",
+        "exp_om": "Deebii Sirrii: B! Gosa Self-Esteem lamaan: 1) Competency-based: milkaa'ina hojii, dandeettii fi qabxii dorgommii irraa madda. 2) Virtue-based: naamusummaa, dhugaa, haqa, fi safuu hawaasaa eeguu irraa madda (ani nama gaariidha jedhanii of kabajuu)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የSelf-Esteem ሁለት መሰረቶች፦ 1) Competency-based፦ በስራ ክህሎት፣ በውጤትና ከሌሎች ጋር በሚደረግ የብቃት ንፅፅር ላይ የተመሰረተ፤ 2) Virtue-based (የስነ-ምግባር ክብር)፦ በፍትህ፣ በቅንነት፣ በሞራልና መልካም ሰው በመሆን ላይ የሚመሰረት የራስ ዋጋ ነው!"
+      },
+      {
+        "id": "psyc_ch8_confidence_known_courage_unknown",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Confidence vs. Courage — Page 81-82)",
+        "q": "On pages 81–82 of the MoSHE General Psychology module, an essential psychological distinction is drawn between Self-Confidence and Courage. What is the fundamental difference in how they operate?",
+        "options": [
+          "A. Confidence operates in terrifying unknown crises; Courage only exists when an outcome is 100% guaranteed.",
+          "B. Self-Confidence operates in the realm of the KNOWN (familiar skills and past mastered experiences); whereas Courage takes over precisely in the absence of confidence, operating in the realm of the UNKNOWN, uncertain, ambiguous, and fearsome.",
+          "C. Courage is an involuntary autonomic reflex; Confidence is an inherited metabolic rate.",
+          "D. Psychological science views Courage and Self-Confidence as absolute synonyms with no situational distinction."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Module Pages 81–82: Self-Confidence relies on familiarity and proven mastery (\"I know I can succeed because I have mastered this before\"). Courage takes over when confidence cannot exist—it operates in the realm of the UNKNOWN, terrifying, and uncertain, propelling action despite fear and ambiguous outcomes!",
+        "exp_om": "Deebii Sirrii: B! Moojulii fuula 81-82 irratti: Of-amantummaan (Self-Confidence) kan hojjetu wanta BEEKAMU fi kan duraan beekan keessatti; Gootummaan (Courage) garuu yeroo amantummaan hin jirre wanta HIN BEEKAMNE, sodaa qabu fi shakkii keessatti tarkaanfachuu dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሞጁሉ ገጽ 81-82 ላይ፦ በራስ መተማመን (Self-Confidence) የሚሰራው በሚታወቀውና ቀደም ሲል ልምድ ባለን ነገር ላይ ነው፤ ጀግንነት/ድፍረት (Courage) ግን በራስ መተማመን በሌለበት፣ በማይታወቅ፣ እርግጠኛ ባልሆነና በሚያስፈራ ሁኔታ ውስጥ እርምጃ መውሰድ ነው!"
+      },
+      {
+        "id": "psyc_ch8_emotional_intelligence_domains",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Emotional Intelligence Domains)",
+        "q": "In Daniel Goleman's model of Emotional Intelligence (EI), which option correctly outlines the core skills and the 5 recognized domains of emotional competence?",
+        "options": [
+          "A. 1 domain: Raw intellectual memory; 0 interpersonal components.",
+          "B. 3 Core Skills (emotional awareness, harnessing emotions for problem-solving, and managing emotions) organized across 5 Domains: 3 Personal competencies (Self-Awareness, Self-Regulation, Self-Motivation) and 2 Social competencies (Social Awareness/Empathy, and Relationship Management/Social Skills).",
+          "C. 5 Physical motor reflexes: running, leaping, grasping, swimming, and climbing.",
+          "D. 4 Unconscious defenses: repression, regression, projection, and sublimation."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Emotional Intelligence comprises: 1) 3 Core Skills: identifying emotions, harnessing emotions for cognitive problem solving, and regulating emotions. 2) 5 Domains: 3 Personal Competencies (Self-Awareness, Self-Regulation, Internal Motivation) and 2 Social Competencies (Social Awareness/Empathy, and Relationship Management/Social Skills)!",
+        "exp_om": "Deebii Sirrii: B! Emotional Intelligence (EI): Dandeettii ijoo 3 (miira ofii beekuu, miira gara yaadaatti jijjiiruu, miira to'achuu) fi damee gurguddoo 5 qaba: 3 Dhuunfaa (of-beeku, of-to'achuu, of-kakaasuu) fi 2 Hawaasummaa (Empathy/miira namaa hubachuu, fi qunnamtii namaa geggeessuu)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Emotional Intelligence (EI): 3 ዋና ክህሎቶችን (ስሜትን ማወቅ፣ ስሜትን ለአስተሳሰብ መጠቀም፣ ስሜትን መቆጣጠር) እና 5 መስኮችን ያካትታል፦ 3ቱ የግል (ራስን ማወቅ፣ ራስን መቆጣጠር፣ ራስን ማነሳሳት) እና 2ቱ ማህበራዊ (የሌሎችን ስሜት መረዳት/Empathy እና ማህበራዊ ግንኙነትን መምራት) ናቸው!"
+      },
+      {
+        "id": "psyc_ch8_stressors_3_categories",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (3 Categories of Stressors)",
+        "q": "Health psychologists classify life stressors into three distinct categories based on magnitude and scale. Which example set accurately pairs each stressor category with its real-world illustration?",
+        "options": [
+          "A. Catastrophes = Slow internet; Significant Life Changes = Earthquakes; Daily Hassles = Global pandemics.",
+          "B. Catastrophes = Large-scale unpredictable events like war, earthquakes, or floods; Significant Life Changes = Major life milestones like leaving home for university, marriage, or death of a loved one; Daily Hassles = Micro-stressors like rush hour traffic, irritating roommates, long cafeteria queues, and misplacing keys.",
+          "C. Daily Hassles = Nuclear explosions; Catastrophes = Losing a pencil; Significant Life Changes = Dropping a coin.",
+          "D. All stressful events in psychology are classified strictly under the category of Catastrophes."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Stressors fall into 3 tiers: 1) Catastrophes: Unpredictable, large-scale disasters (war, drought, tsunamis). 2) Significant Life Changes: Major personal milestones (leaving family for campus, getting married, divorce, bereavement). 3) Daily Hassles: Routine day-to-day irritations (roommate conflicts, slow transport, cafeteria queues), which exert the greatest cumulative toll on mental and physical well-being!",
+        "exp_om": "Deebii Sirrii: B! Gosa dhiphisaa (stressors) sadan: 1) Catastrophes: Balaa gurguddaa akka waraanaa fi kirkira lafaa. 2) Significant Life Changes: Jijjiirama jireenyaa guddaa akka fira dhabuu, bultii dhaabbachuu, ykn mana ba'anii yunivarsiitii seenuu. 3) Daily Hassles: Rakkina xixiqqoo guyyaa guyyaa akka tiraafikaa, dabaree dheeraa, fi hiriyyaa dhiphisu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 3ቱ የጭንቀት ምንጮች (Stressors)፦ 1) Catastrophes፦ እንደ ጦርነትና የመሬት መንቀጥቀጥ ያሉ ግዙፍ አደጋዎች፤ 2) Significant Life Changes፦ እንደ ቤተሰብን ጥሎ ዩኒቨርሲቲ መግባት፣ ጋብቻ ወይም የቅርብ ሰው ሞት ያሉ ትላልቅ የህይወት ለውጦች፤ 3) Daily Hassles፦ እንደ ትራፊክ መጨናነቅ፣ ረጅም ሰልፍና የሚያናድዱ የዕለት ተዕለት ጥቃቅን ግፊቶች ናቸው!"
+      },
+      {
+        "id": "psyc_ch8_coping_problem_vs_emotion",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Problem-Focused vs. Emotion-Focused Coping)",
+        "q": "When coping with intense stress, Richard Lazarus and Susan Folkman distinguished between two major strategies. A freshman falling behind in his courses organizes a rigorous study schedule and hires a peer tutor (Scenario 1). Another student facing the sudden incurable illness of a parent turns to deep prayer, meditation, and seeking comfort from friends (Scenario 2). Which coping styles are shown in Scenario 1 and 2, respectively?",
+        "options": [
+          "A. Emotion-Focused Coping in Scenario 1; Problem-Focused Coping in Scenario 2",
+          "B. Problem-Focused Coping in Scenario 1; Emotion-Focused Coping in Scenario 2",
+          "C. Denial in Scenario 1; Displacement in Scenario 2",
+          "D. Sublimation in Scenario 1; Catastrophizing in Scenario 2"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) Problem-Focused Coping: Used when an individual perceives control over the stressor, directly tackling the root problem (establishing a study plan, solving coursework). 2) Emotion-Focused Coping: Used when the situation is beyond personal control (terminal illness, sudden death), focusing on soothing negative emotions through prayer, meditation, and seeking solace!",
+        "exp_om": "Deebii Sirrii: B! 1) Problem-Focused Coping: Yeroo rakkinicha jijjiiruu dandeenyu kallattiin furmaata barbaaduu (sagantaa qorannoo baafachuu). 2) Emotion-Focused Coping: Yeroo haallichi humnaa ol ta'e (dhukkuba hin fayyine) miira ofii tasgabbeessuuf kadhannaa fi michuu bira dhaquu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 1) Problem-Focused Coping፦ ችግሩን በቀጥታ መለወጥ ስንችል ችግሩ ላይ ትኩረት አድርገን መፍትሄ መፈለግ (የጥናት ፕሮግራም ማውጣት)፤ 2) Emotion-Focused Coping፦ ሁኔታውን መለወጥ በማንችልበት ጊዜ (እንደ ሀዘንና የማይድን ህመም) ስሜትን ለማረጋጋት በፀሎትና በጓደኛ መፅናናት!"
+      },
+      {
+        "id": "psyc_ch8_critical_vs_creative_thinking",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam (Critical vs. Creative Thinking)",
+        "q": "In cognitive psychology, how do researchers distinguish Critical Thinking from Creative Thinking?",
+        "options": [
+          "A. Critical Thinking is generative and divergent; Creative Thinking is closed and unyielding.",
+          "B. Critical Thinking is analytical, convergent, vertical, hypothesis-testing, focused, and asks \"Yes, but...\"; whereas Creative Thinking is generative, divergent, lateral, hypothesis-forming, open-ended, and asks \"Yes, and...\".",
+          "C. Creative Thinking requires zero cognitive effort; Critical Thinking is strictly emotional instinct.",
+          "D. Both forms of thinking rely exclusively on rote verbatim memorization."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) Critical Thinking: Evaluative, analytic, convergent, and vertical—testing hypotheses, spotting logical flaws, and asking \"Yes, but...\". 2) Creative Thinking: Generative, divergent, and lateral—producing innovative ideas, forming hypotheses, exploring possibilities, and asking \"Yes, and...\". Both modes work symbiotically in superior problem solving!",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaan: Critical Thinking (Yaada Xiinxalaa) = xiinxalaa, gara tokkotti kan dhuunfatu (convergent), qorataa yaadaa (\"Eeyyee, garuu...\"). Creative Thinking (Yaada Kalaqaa) = haaraa uumaa, kallattii hundaan kan bal'atu (divergent/lateral), banaa ta'ee kan yaadu (\"Eeyyee, kana malees...\")!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሁለቱ ልዩነት፦ Critical Thinking (ሂሳዊ አስተሳሰብ)፦ መርማሪ፣ ወደ አንድ ትክክለኛ መደምደሚያ የሚያተኩር (convergent)፣ ክፍተትን የሚፈትሽ (\"አዎ፣ ግን...\") ሲሆን፤ Creative Thinking (የፈጠራ አስተሳሰብ)፦ አዳዲስ አማራጮችን የሚያመነጭ፣ ዘርፈ-ብዙ (divergent/lateral) የሆነ ክፍት አስተሳሰብ (\"አዎ፣ በተጨማሪም...\") ነው!"
+      },
+      {
+        "id": "psyc_ch8_well_defined_vs_ill_defined",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Well-Defined vs. Ill-Defined Problems)",
+        "q": "Cognitive psychologists classify problems based on clarity of structure. Which comparison accurately distinguishes a Well-Defined Problem from an Ill-Defined Problem?",
+        "options": [
+          "A. Well-defined problems have no solutions; Ill-defined problems are always solved in 5 seconds.",
+          "B. A Well-Defined Problem possesses a clear initial state, a clear goal state, and explicit systematic methods to reach the solution (e.g., solving a simultaneous math equation); whereas an Ill-Defined Problem lacks clear parameters, has ambiguous criteria, and lacks a guaranteed formulaic pathway (e.g., choosing a compatible life partner or finding happiness).",
+          "C. Ill-defined problems only occur in kindergarten; Well-defined problems only exist in literature.",
+          "D. Both problem types are solved strictly through classical conditioning reflexes."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 1) Well-Defined Problems: Have transparent starting points, clear goals, and algorithmic steps to reach a correct solution (e.g., solving simultaneous algebraic equations or calculating GPA). 2) Ill-Defined Problems: Have ambiguous starting boundaries, subjective success criteria, and no established algorithm (e.g., picking a lifelong partner, choosing a career, or finding true purpose)!",
+        "exp_om": "Deebii Sirrii: B! Well-Defined Problem = Jalqabni, galmi fi karaan furmaata isaa ifa kan ta'e (fakkeenyaaf herreega aljebraa shallaguu). Ill-Defined Problem = Galmi fi karaan isaa ifa hin taane, kan qajeelfama tokko qofa hin qabne (fakkeenyaaf hiriyaa jireenyaa filachuu ykn gammachuu argachuu)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Well-Defined Problem፦ መነሻው፣ ግቡና የመፍትሔ መንገዱ ግልጽ የሆነ (ለምሳሌ ሂሳብ መስራት)፤ Ill-Defined Problem ደግሞ፦ ግቡና መንገዱ ግልጽ ያልሆነ፣ አንድ ቀመር የሌለው ውስብስብ ጉዳይ (ለምሳሌ የህይወት አጋርን መምረጥ ወይም ደስተኛ መሆን) ነው!"
+      }
+    ]
+  }
+}

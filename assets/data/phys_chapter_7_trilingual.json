@@ -1,0 +1,204 @@
+{
+  "chapter": {
+    "chapter_number": 7,
+    "course_code": "PHYS 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 7: Cross-Cutting Applications of Physics",
+      "om": "Boqonnaa 7: Hojiirra Oolmaa Fiiziksii Dameewwan Adda Addaa Keessatti",
+      "am": "ምዕራፍ 7፡ የፊዚክስ ዘርፈ-ብዙ ተግባራዊነቶች (Cross-Cutting Applications of Physics)"
+    },
+    "mission": {
+      "en": "Master Agrophysics & Soil Physics (The 3 Phases of Optimal Soil: 50% Solid, 25% Liquid, 25% Gas; Soil Density, Porosity, Moisture & Surface Energy Balance 0 = R_n + G + LE + H), Physics in Industries (DC Motors vs. Generators & the 4 Factors Controlling Generated Voltage), Physics in Health Sciences & Medical Imaging (X-Ray, CT, MRI/NMR, Ultrasound, Ionizing vs. Non-Ionizing Radiation, Directly vs. Indirectly Ionizing Radiation), Physics in Archeology (Radiocarbon C-14 & Radiometric Dating), and Earth/Space Sciences & Power Generation (Seismometers, Communication & Renewable Energy).",
+      "om": "Agrophysics & Soil Physics (Faalkaalee Biyyoo 3n: %50 Solid, %25 Liquid, %25 Gas; Soil Density, Porosity, Moisture fi Madaallii Anniisaa 0 = R_n + G + LE + H), Physics Industirii Keessatti (DC Motor vs. Generator), Physics Fayyaa fi Medical Imaging Keessatti (X-Ray, CT, MRI/NMR, Ultrasound, Ionizing vs. Non-Ionizing Radiation), Archeology (Carbon-14 Dating), fi Seismometer & Power Generation sirriitti hubadhu.",
+      "am": "አግሮፊዚክስና የአፈር ፊዚክስን (3ቱ የአፈር ክፍሎች፦ 50% ጠጣር፣ 25% ፈሳሽ፣ 25% ጋዝ፤ የአፈር እፍጋት፣ Porosity, Moisture እና የጉልበት ሚዛን 0 = R_n + G + LE + H)፣ ፊዚክስ በኢንዱስትሪ ውስጥ (DC Motor vs. Generator)፣ ፊዚክስ በጤናና Medical Imaging ውስጥ (X-Ray, CT, MRI/NMR, Ultrasound, Ionizing vs. Non-Ionizing ጨረሮች)፣ አርኪዮሎጂ (Carbon-14 Dating) እና የኃይል ማመንጫዎችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Because Haramaya University is Ethiopia's premier agricultural, science, and medical university—and HU's own Mr. Birhanu Mengistu co-authored this module—Chapter 7 is a special focus on the Haramaya Final Exam! Expect direct questions on the optimal 3-phase soil volume composition (50% solid, 25% liquid, 25% gas), the soil surface energy balance equation (0 = R_n + G + LE + H), DC Motors vs. Generators, Directly vs. Indirectly Ionizing Radiation, Medical Imaging (MRI/NMR, CT, Ultrasound), and Radiocarbon dating!",
+      "om": "Yuunivarsiitiin Haramaayaa giddu-gala qonnaa, saayinsii fi fayyaa Itoophiyaa waan ta'eef, Boqonnaan 7 qormaata Final HU irratti xiyyeeffannoo addaa qaba! Qabiyyee biyyoo mijataa (%50 solid, %25 liquid, %25 gas), hima madaallii anniisaa biyyoo (0 = R_n + G + LE + H), DC Motor vs. Generator, Directly vs. Indirectly Ionizing Radiation, fi Medical Imaging (MRI/NMR, CT, Ultrasound) sirriitti qabadhu!",
+      "am": "ሐረማያ ዩኒቨርሲቲ የኢትዮጵያ ቀዳሚ የግብርና፣ የሳይንስና የሕክምና ዩኒቨርሲቲ ስለሆነ፣ ምዕራፍ 7 በፋይናል ፈተና ላይ ልዩ ትኩረት ይሰጠዋል! ተስማሚ የአፈር ይዘት (50% ጠጣር፣ 25% ፈሳሽ፣ 25% ጋዝ)፣ የአፈር ጉልበት ሚዛን እኩልታ (0 = R_n + G + LE + H)፣ DC Motor እና Generator፣ Directly እና Indirectly Ionizing Radiation፣ እና Medical Imaging (MRI/NMR, CT, Ultrasound) በቀጥታ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌱",
+        "title_en": "1. Agrophysics & Soil Physics: 3 Soil Phases (50/25/25%), Density, Porosity & Energy Balance",
+        "title_om": "1. Agrophysics & Soil Physics: Faalkaalee Biyyoo 3n (50/25/25%), Density, Porosity fi Energy Balance",
+        "title_am": "1. አግሮፊዚክስና የአፈር ፊዚክስ፦ 3ቱ የአፈር ክፍሎች (50/25/25%)፣ እፍጋት፣ Porosity እና የጉልበት ሚዛን"
+      },
+      {
+        "icon": "⚙️",
+        "title_en": "2. Physics in Industries: DC Motors vs. Electrical Generators (4 Voltage Factors)",
+        "title_om": "2. Fiiziksii Industirii Keessatti: DC Motors vs. Generators (Wantoota Voltage Murteessan 4n)",
+        "title_am": "2. ፊዚክስ በኢንዱስትሪ ውስጥ፦ DC Motors እና Generators (ቮልቴጅን የሚወስኑ 4 ነገሮች)"
+      },
+      {
+        "icon": "🏥",
+        "title_en": "3. Health Sciences & Medical Imaging: Ionizing vs. Non-Ionizing Radiation, X-Ray, CT, MRI & Ultrasound",
+        "title_om": "3. Fayyaa & Medical Imaging: Ionizing vs. Non-Ionizing Radiation, X-Ray, CT, MRI fi Ultrasound",
+        "title_am": "3. ጤና እና Medical Imaging፦ Ionizing vs. Non-Ionizing ጨረሮች፣ X-Ray, CT, MRI እና Ultrasound"
+      },
+      {
+        "icon": "🏺",
+        "title_en": "4. Physics in Archeology (C-14 Dating), Earth/Space Sciences (Seismometer) & Power Generation",
+        "title_om": "4. Archeology (C-14 Dating), Saayinsii Lafaa/Hawaa (Seismometer) fi Maddoota Anniisaa",
+        "title_am": "4. አርኪዮሎጂ (C-14 Dating)፣ የምድርና ጠፈር ሳይንስ (Seismometer) እና የኃይል ማመንጫዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Figure 7.1 & Equation 7.1, Page 169–171!)",
+      "question": {
+        "en": "Part 1 (Figure 7.1, Page 169): Under optimal conditions for the growth of upland plants, what are the volume percentages of the three phases of soil (solid, liquid, and gaseous phases)?\nPart 2 (Equation 7.1, Page 171): In the soil surface energy balance equation 0 = R_n + G + LE + H, what do the four terms R_n, G, LE, and H stand for?",
+        "om": "Kutaa 1 (Fakkii 7.1, Fuula 169): Haala mijataa guddina biqiltoota lafa ol-ka'aa keessatti, faalkaaleen biyyoo sadeen (solid, liquid, fi gas) vooliyuumii keessaa dhibbeentaa meeqa qabatu?\nKutaa 2 (Hima 7.1, Fuula 171): Hima madaallii anniisaa biyyoo 0 = R_n + G + LE + H keessatti R_n, G, LE fi H maal bakka bu'u?",
+        "am": "ክፍል 1 (ምስል 7.1፣ ገጽ 169)፦ ለተክሎች እድገት ተስማሚ በሆነ ሁኔታ ውስጥ፣ ሦስቱ የአፈር ክፍሎች (ጠጣር/solid፣ ፈሳሽ/liquid እና ጋዝ/gas) ከጠቅላላው ይዘት ስንት በመቶ ይይዛሉ?\nክፍል 2 (እኩልታ 7.1፣ ገጽ 171)፦ በአፈር ገጽታ የጉልበት ሚዛን እኩልታ 0 = R_n + G + LE + H ውስጥ R_n, G, LE እና H ምንን ይወክላሉ?"
+      },
+      "options": [
+        "A) 75% solid, 15% liquid, 10% gas; R_n = Resistance, G = Gravity, LE = Light Energy, H = Heat",
+        "B) 50% solid phase, 25% liquid phase, and 25% gaseous phase by volume; R_n = Net radiation, G = Soil heat flux, LE = Latent heat flux (evaporation), and H = Sensible heat flux",
+        "C) 33.3% solid, 33.3% liquid, 33.3% gas; R_n = Nuclear radiation, G = Geothermal flux, LE = Linear expansion, H = Humidity",
+        "D) 60% solid, 30% liquid, 10% gas; R_n = Net reflection, G = Ground work, LE = Latent energy, H = Height"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Directly from Page 169 & Page 171 of the module:\n1. **Optimal Soil Volume Composition (Figure 7.1):** **50% Solid phase** (minerals + organic matter), **25% Liquid phase** (soil water/moisture), and **25% Gaseous phase** (soil air)!\n2. **Soil Surface Energy Balance (Equation 7.1):** **0 = R_n + G + LE + H**, where **R_n = Net radiation**, **G = Soil heat flux**, **LE = Latent heat flux** (evaporative flux E × latent heat of vaporization λ), and **H = Sensible heat flux** (all measured in W/m²)!",
+        "om": "✅ Deebii Sirrii: B! Kallattiin Fuula 169 fi 171 moojulii irraa:\n1. **Qabiyyee Biyyoo Mijataa (Fakkii 7.1):** **%50 Solid phase**, **%25 Liquid phase**, fi **%25 Gaseous phase**!\n2. **Soil Surface Energy Balance (Hima 7.1):** **0 = R_n + G + LE + H**, bakka **R_n = Net radiation**, **G = Soil heat flux**, **LE = Latent heat flux (evaporation)**, fi **H = Sensible heat flux** (W/m²) ta'etti!",
+        "am": "✅ ትክክለኛ መልስ፡ B! በቀጥታ ከሞጁሉ ገጽ 169 እና 171፦\n1. **ተስማሚ የአፈር ይዘት ክፍፍል (ምስል 7.1)፦** **50% ጠጣር (Solid phase)**፣ **25% ፈሳሽ (Liquid phase)** እና **25% ጋዝ (Gaseous phase)**!\n2. **የአፈር ገጽታ የጉልበት ሚዛን (እኩልታ 7.1)፦** **0 = R_n + G + LE + H**፣ እዚህ **R_n = Net radiation**፣ **G = Soil heat flux**፣ **LE = Latent heat flux (evaporation)** እና **H = Sensible heat flux** (በW/m²) ናቸው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch7_l1",
+        "title": {
+          "en": "Lesson 1: Physics in Agriculture and Environment (Agrophysics & Soil Physics)",
+          "om": "Barnoota 1: Fiiziksii Qonnaa fi Naannoo Keessatti (Agrophysics & Soil Physics)",
+          "am": "ትምህርት 1፡ ፊዚክስ በግብርና እና በአካባቢ ጥበቃ ውስጥ (Agrophysics & Soil Physics)"
+        },
+        "real_life_hook": {
+          "en": "🌾 The Fertilizer Myth & The 4×3 Rule of Soil Physics (Module Pages 169–171):\n1. **The Fertilizer Myth (Page 169):** The module highlights a major agricultural misconception: *'There is a misconception and a myth that agricultural productivity can be sustained by addition of fertilizer and/or water alone.'* If **soil physical properties** (texture, structure, porosity, aeration, water retention) are degraded or suboptimal, expensive fertilizers and water are wasted!\n2. **The 4×3 Classification Rule (Page 170):** Notice that **Soil Density**, **Soil Porosity**, and **Soil Moisture Content** are each defined in **4 ways** in the module!",
+          "om": "🌾 Hubannoo Dogoggoraa Xaa'oo (Fertilizer Myth) fi Seera 4×3 Soil Physics (Fuula 169–171):\n1. **Hubannoo Dogoggoraa (Fuula 169)**: Amaloonni fiizikaalaa biyyoo (structure, porosity, aeration) yoo miidhaman, xaa'oo fi bishaan qofa dabaluun oomishtummaa qonnaa HIN eegu!\n2. **Seera 4×3 (Fuula 170)**: **Soil Density**, **Soil Porosity**, fi **Soil Moisture Content** tokkoon tokkoon isaanii karaa **4**'n ibsamu!",
+          "am": "🌾 የማዳበሪያ የተሳሳተ ግንዛቤ እና የSoil Physics የ4×3 ሕግ (ገጽ 169–171)፦\n1. **የተሳሳተ ግንዛቤ (ገጽ 169)**፦ የአፈር አካላዊ ባህሪያት (structure, porosity, aeration) ከተጎዱ፣ ማዳበሪያና ውኃ ብቻ በመጨመር ምርታማነትን ማስቀጠል አይቻልም!\n2. **የ4×3 ሕግ (ገጽ 170)**፦ **Soil Density**, **Soil Porosity** እና **Soil Moisture Content** እያንዳንዳቸው በ**4 መንገዶች** ይገለጻሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "🌱 7.1 Agrophysics, 3 Phases of Soil & The 4×3 Soil Physical Properties (Page 168–171)",
+            "en": "• **Agrophysics:** Branch of natural science applying physics to agriculture and environment to limit hazards (soil physical degradation, greenhouse gas emissions, crop losses) and evaluate soil and food quality.\n• **Soil & Its 3 Phases (Page 168–169):** Soil is the uppermost layer of the Earth's crust—the interface between the **lithosphere** and **atmosphere** interacting with the **biosphere** and **hydrosphere**.\n  - **Optimal Soil Volume Composition for Upland Plants (Figure 7.1):**\n    • **Solid Phase:** **50%** of total volume\n    • **Liquid Phase (Soil water):** **25%** of total volume\n    • **Gaseous Phase (Soil air):** **25%** of total volume\n• **The Three 4-Way Soil Definitions (Page 170):**\n  1. **Soil Density** (mass-to-volume relation of dry soil, in g/cm³ or kg/m³ — **4 ways**):\n     • (i) **Particle density**, (ii) **Bulk density**, (iii) **Relative density (specific gravity)**, and (iv) **Dry specific volume**.\n  2. **Soil Porosity** (relative volume of voids/pores — **4 ways**):\n     • (i) **Total porosity**, (ii) **Air-filled porosity**, (iii) **Void ratio**, and (iv) **Air ratio**.\n  3. **Soil Moisture Content** (water contained in soil — **4 ways**):\n     • (i) **Gravimetric soil moisture content**, (ii) **Volumetric soil moisture content**, (iii) **Liquid ratio**, and (iv) **Degree of saturation**.\n• **Soil Surface Energy Balance (Equation 7.1, Page 171):**\n  **0 = R_n + G + LE + H**  (in W/m²)\n  - **R_n:** Net radiation | **G:** Soil heat flux | **LE:** Latent heat flux (evaporation E × λ) | **H:** Sensible heat flux.\n• **Soil Moisture Characteristics:** The fundamental relationship between **soil's moisture content** and **soil-matric potential** (depends on soil structure, total porosity, and pore size distribution).",
+            "om": "• **Agrophysics & Soil Physics (Fuula 168–171)**:\n  - **Faalkaalee Biyyoo 3n (Optimal Soil):** **%50 Solid**, **%25 Liquid**, fi **%25 Gas**.\n  - **1. Soil Density (Karaa 4):** Particle density, Bulk density, Relative density (specific gravity), fi Dry specific volume.\n  - **2. Soil Porosity (Karaa 4):** Total porosity, Air-filled porosity, Void ratio, fi Air ratio.\n  - **3. Soil Moisture Content (Karaa 4):** Gravimetric moisture, Volumetric moisture, Liquid ratio, fi Degree of saturation.\n  - **Energy Balance (Hima 7.1):** **0 = R_n + G + LE + H**.\n  - **Soil Moisture Characteristics:** Hariiroo *soil moisture content* fi *soil-matric potential* gidduu jiru!",
+            "am": "• **Agrophysics እና Soil Physics (ገጽ 168–171)**፦\n  - **3ቱ የአፈር ክፍሎች (Optimal Soil)፦** **50% ጠጣር (Solid)**፣ **25% ፈሳሽ (Liquid)** እና **25% ጋዝ (Gas)**።\n  - **1. Soil Density (በ4 መንገድ)፦** Particle density, Bulk density, Relative density (specific gravity) እና Dry specific volume።\n  - **2. Soil Porosity (በ4 መንገድ)፦** Total porosity, Air-filled porosity, Void ratio እና Air ratio።\n  - **3. Soil Moisture Content (በ4 መንገድ)፦** Gravimetric moisture, Volumetric moisture, Liquid ratio እና Degree of saturation።\n  - **የጉልበት ሚዛን (እኩልታ 7.1)፦** **0 = R_n + G + LE + H**።\n  - **Soil Moisture Characteristics፦** በ*soil moisture content* እና በ*soil-matric potential* መካከል ያለው መሠረታዊ ግንኙነት!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If a question asks: *'What is the fundamental relationship between a soil's moisture content and its soil-matric potential called?'* Answer immediately: **Soil Moisture Characteristics** (Page 171)!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 171): Hariiroon *soil moisture content* fi *soil-matric potential* gidduu jiru **Soil Moisture Characteristics** jedhama!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 171)፦ በ*soil moisture content* እና *soil-matric potential* መካከል ያለው ግንኙነት **Soil Moisture Characteristics** ይባላል!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch7_l2",
+        "title": {
+          "en": "Lesson 2: Physics in Industries (DC Motors vs. Electrical Generators)",
+          "om": "Barnoota 2: Fiiziksii Industirii Keessatti (DC Motors vs. Generators)",
+          "am": "ትምህርት 2፡ ፊዚክስ በኢንዱስትሪ ውስጥ (DC Motors እና Generators)"
+        },
+        "real_life_hook": {
+          "en": "⚙️ Motor vs. Generator & The 4 Factors Controlling Generated Voltage (Module Page 172):\n• **Electric Motor:** Converts **Electrical Energy → Mechanical Energy** (a current-carrying conductor placed in a magnetic field experiences a force perpendicular to both B⃗ and I).\n• **Electrical Generator:** Converts **Mechanical Energy → Electrical Energy** via **Electromagnetic Induction** (moving a conductor across magnetic lines of flux).\n• **What 4 Factors Determine the AMOUNT of Voltage Generated by a Generator? (Page 172):**\n  1. **Strength of the magnetic field (B)**\n  2. **Angle (θ)** at which the conductor cuts the magnetic field\n  3. **Speed (v)** at which the conductor is moved\n  4. **Length (L)** of the conductor within the magnetic field (**ε = BLv sin θ**)! *(And the **POLARITY** of the voltage depends on the direction of the magnetic flux lines and the direction of motion!).*",
+          "om": "⚙️ Garaagarummaa Motor fi Generator (Fuula 172):\n• **Electric Motor**: **Electrical Energy → Mechanical Energy**'tti jijjiira.\n• **Generator**: **Mechanical Energy → Electrical Energy**'tti jijjiira (Magnetic Induction fayyadamuun).\n• **Hanga Voltage Generator Keessatti Uumamuu Wantoota Murteessan 4n (Fuula 172):**\n  (1) Cimina dirree maagneetii (**B**), (2) Kofa (**θ**), (3) Saffisa sochii (**v**), fi (4) Dheerina shibichaa (**L**) (**ε = BLv sin θ**)!",
+          "am": "⚙️ የሞተር (Motor) እና የጀነሬተር (Generator) ልዩነት (ገጽ 172)፦\n• **Electric Motor**፦ **የኤሌክትሪክ ጉልበትን → ወደ ሜካኒካል ጉልበት** ይቀይራል።\n• **Generator**፦ በElectromagnetic Induction አማካኝነት **የሜካኒካል ጉልበትን → ወደ ኤሌክትሪክ ጉልበት** ይቀይራል።\n• **በጀነሬተር የሚመነጨውን የቮልቴጅ መጠን የሚወስኑ 4 ነገሮች (ገጽ 172)፦**\n  (1) የማግኔት መስኩ ጥንካሬ (**B**)፣ (2) አንግሉ (**θ**)፣ (3) የሚንቀሳቀስበት ፍጥነት (**v**) እና (4) የሽቦው ርዝመት (**L**) (**ε = BLv sin θ**)!"
+        },
+        "key_points": [
+          {
+            "badge": "🏭 7.2 Physics across Scientific & Industrial Revolutions (Page 166–172)",
+            "en": "• **Branches of Physics & Their Technological Revolutions (Page 166–167):**\n  1. **Newtonian Mechanics:** Industrial revolution, engineered machines, mechanical automation, bridges, aircraft.\n  2. **Thermodynamics:** Steam engines, railroads, steamboats, power plants.\n  3. **Electricity & Magnetism:** Power distribution grids, DC/AC motors, generators, transformers, telegraphs, electronics.\n  4. **Quantum Mechanics:** **Lasers**, **atomic clocks**, quantum chemistry.\n  5. **Nuclear Science:** Nuclear power generation, medical diagnosis & radiation therapy, **Nuclear Magnetic Resonance (NMR)** to determine molecular structure using the magnetic property of the nucleus.\n  6. **Condensed Matter Physics:** **Transistors, integrated circuits (microchips)**, liquid-crystal displays (**LCDs**), polymers, **superconductors**.\n  7. **Optics:** **Fiber optics** (high-speed communication via total internal reflection), microscopes, telescopes, cameras, lasers, diffraction gratings.",
+            "om": "• **Dameewwan Fiiziksii fi Bu'aawwan Teeknooloojii Isaanii (Fuula 166–167)**:\n  - **Newtonian Mechanics**: Industirii fi maashinoota.\n  - **Thermodynamics**: Steam engines (injinii hurkaa).\n  - **Quantum Mechanics**: **Lasers** fi **Atomic clocks**.\n  - **Nuclear Science**: Nuclear power, yaala fayyaa, fi **Nuclear Magnetic Resonance (NMR)**.\n  - **Condensed Matter Physics**: **Transistors, Integrated Circuits, LCDs, Superconductors**.\n  - **Optics**: **Fiber optics** (telecommunication), microscopes, telescopes.",
+            "am": "• **የፊዚክስ ዘርፎችና የቴክኖሎጂ ውጤቶቻቸው (ገጽ 166–167)**፦\n  - **Newtonian Mechanics**፦ የኢንዱስትሪ አብዮትና ማሽኖች።\n  - **Thermodynamics**፦ የእንፋሎት ሞተሮች (Steam engines)።\n  - **Quantum Mechanics**፦ **ሌዘር (Lasers)** እና **አቶሚክ ሰዓቶች (Atomic clocks)**።\n  - **Nuclear Science**፦ የኒውክሊየር ኃይል፣ ሕክምና እና **Nuclear Magnetic Resonance (NMR)**።\n  - **Condensed Matter Physics**፦ **ትራንዚስተሮች፣ Integrated Circuits, LCDs, Superconductors**።\n  - **Optics**፦ **ፋይበር ኦፕቲክስ (Fiber optics)**፣ ማይክሮስኮፕ፣ ቴሌስኮፕ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If an MCQ asks which branch of physics gave rise to **Lasers and Atomic Clocks** vs. **Transistors, Integrated Circuits, and LCDs**:\n• **Lasers & Atomic Clocks** ➔ **Quantum Mechanics**!\n• **Transistors, Integrated Circuits & LCDs** ➔ **Condensed Matter Physics** (Page 167)!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 167): **Lasers & Atomic Clocks** = **Quantum Mechanics**; **Transistors, ICs & LCDs** = **Condensed Matter Physics**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 167)፦ **Lasers & Atomic Clocks** = **Quantum Mechanics**፤ **Transistors, ICs & LCDs** = **Condensed Matter Physics**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch7_l3",
+        "title": {
+          "en": "Lesson 3: Physics in Health Sciences, Radiation & Medical Imaging",
+          "om": "Barnoota 3: Fiiziksii Saayinsii Fayyaa, Radiation fi Medical Imaging Keessatti",
+          "am": "ትምህርት 3፡ ፊዚክስ በጤና ሳይንስ፣ ጨረራ (Radiation) እና Medical Imaging ውስጥ"
+        },
+        "real_life_hook": {
+          "en": "🏥 Directly Ionizing vs. Indirectly Ionizing Radiation (Module Page 173–174 — High-Yield Exam Distinction!):\n• **Directly Ionizing Radiation:** **Fast CHARGED particles** (**electrons, positrons, protons, α-particles**) that deposit their energy in matter directly through many small **Coulomb (electrostatic) interactions** with orbital electrons!\n• **Indirectly Ionizing Radiation:** **UNCHARGED photons or particles** (**X-ray photons, gamma-ray [γ] photons, or neutrons**) that first transfer their energy to fast charged particles in one or a few interactions, which then ionize the matter!",
+          "om": "🏥 Garaagarummaa Directly Ionizing fi Indirectly Ionizing Radiation (Fuula 173–174 — Gaaffii Qormaata Final!):\n• **Directly Ionizing Radiation**: Suudoowwan **CHAARJII QABAN** ariifatoon (**electrons, positrons, protons, α-particles**) kan kallattiin wal-harkisa **Coulomb (electrostatic)** tiin maaterii ayoonaayiz godhan!\n• **Indirectly Ionizing Radiation**: Footoonota ykn suudoowwan **CHAARJII HIN QABNE** (**X-rays, gamma rays [γ], fi neutrons**) kan dura anniisaa isaanii gara suudoowwan chaarjii qabaniitti dabarsan!",
+          "am": "🏥 የDirectly Ionizing እና Indirectly Ionizing Radiation ልዩነት (ገጽ 173–174 — ተደጋጋሚ የፋይናል ፈተና ጥያቄ!)፦\n• **Directly Ionizing Radiation**፦ **ቻርጅ ያላቸው ፈጣን ቅንጣቶች** (**ኤሌክትሮኖች፣ ፖዚትሮኖች፣ ፕሮቶኖች፣ አልፋ ቅንጣቶች**) በቀጥታ በ**Coulomb (electrostatic)** መስተጋብር ቁስን አዮናይዝ የሚያደርጉ!\n• **Indirectly Ionizing Radiation**፦ **ቻርጅ የሌላቸው ፎቶኖች ወይም ቅንጣቶች** (**X-rays, gamma rays [γ] እና ኒውትሮኖች [neutrons]**) መጀመሪያ ጉልበታቸውን ለቻርጅድ ቅንጣቶች የሚያስተላልፉ!"
+        },
+        "key_points": [
+          {
+            "badge": "🏥 7.3 Radiation Classification & The 4 Major Medical Imaging Modalities (Page 173–177)",
+            "en": "• **Classification of Radiation (Page 173–174):**\n  1. **By Nature:**\n     • **Electromagnetic Radiation:** Visible light, infrared (IR), ultraviolet (UV), X-rays, gamma rays (γ).\n     • **Particulate Radiation:** Electrons (β⁻), positrons (β⁺), protons, α-particles, neutrons.\n  2. **By Ionizing Ability:**\n     • **Non-Ionizing Radiation:** **Longer wavelength / lower frequency / lower energy**; cannot ionize matter (radio waves, microwaves, infrared, visible light, low-energy UV).\n     • **Ionizing Radiation:** **Short wavelength / high frequency / high energy**; sufficient energy to knock orbital electrons out of atoms/molecules and produce ions (X-rays, gamma rays, energetic charged particles, neutrons). Divided into **Directly Ionizing** (charged particles: e⁻, e⁺, p, α) and **Indirectly Ionizing** (uncharged: X-rays, γ-rays, neutrons).\n• **The 4 Major Medical Imaging Modalities:**\n  1. **X-Ray Radiography:** Uses high-energy electromagnetic **X-rays** (ionizing radiation); dense tissues like **bone** (high atomic number calcium) absorb X-rays strongly and appear **white/light**, while soft tissues and air appear dark.\n  2. **Computed Tomography (CT / CAT Scan):** Uses a rotating **X-ray** beam and computer reconstruction to produce cross-sectional **3D slice images** of internal organs and bones.\n  3. **Magnetic Resonance Imaging (MRI):** Uses a **strong magnetic field and radiofrequency (RF) pulses** (based on **Nuclear Magnetic Resonance [NMR]** of hydrogen protons in water/fat). Uses **NON-IONIZING radiation** (safe from ionizing radiation hazard!) and provides superior contrast for **soft tissues** (brain, spinal cord, muscles, ligaments).\n  4. **Diagnostic Ultrasound (Sonography):** Uses **high-frequency mechanical sound waves (> 20 kHz, typically 1–20 MHz)** and their reflected echoes (**non-ionizing mechanical waves**—completely safe for **fetal/pregnancy imaging** and real-time blood flow via the Doppler effect!).",
+            "om": "• **Gosoota Radiation (Fuula 173–174)**:\n  - **Non-Ionizing Radiation**: Wavelength dheeraa / frequency xiqqaa / anniisaa xiqqaa (Radio, Microwave, IR, Visible light) — maaterii ayoonaayiz gochuu HIN danda'u.\n  - **Ionizing Radiation**: Wavelength gabaabaa / frequency guddaa / anniisaa guddaa:\n    • **Directly Ionizing**: Chaarjii kan qaban (**electrons, positrons, protons**).\n    • **Indirectly Ionizing**: Chaarjii kan hin qabne (**X-rays, gamma rays, neutrons**).\n• **Meeshaalee Medical Imaging 4n**:\n  1. **X-Ray**: Lafee (bone) ilaaluuf; *ionizing EM radiation* fayyadama.\n  2. **CT Scan**: X-ray naanna'uu fi kompiitara fayyadamuun fakkii 3D cross-sectional uuma.\n  3. **MRI (Magnetic Resonance Imaging)**: Dirree maagneetii cimaa fi dambalii raadiyoo (**NMR** pirootoonii haayidiroojinii) fayyadama — **Non-ionizing** dha; qaamolee laafaa (**soft tissues** kan akka sammuu) sirriitti agarsiisa!\n  4. **Ultrasound**: **Dambalii sagalee (high-frequency mechanical sound waves)** fi calaqqee (echo/Doppler) fayyadama — **Non-ionizing** waan ta'eef dubartoota ulfaaf (fetus) 100% nageenya qaba!",
+            "am": "• **የጨረራ (Radiation) ምደባ (ገጽ 173–174)**፦\n  - **Non-Ionizing Radiation**፦ ረጅም የሞገድ ርዝመት / አነስተኛ ድግግሞሽና ጉልበት (ሬዲዮ፣ ማይክሮዌቭ፣ IR፣ የሚታይ ብርሃን)።\n  - **Ionizing Radiation**፦ አጭር የሞገድ ርዝመት / ከፍተኛ ድግግሞሽና ጉልበት፦\n    • **Directly Ionizing**፦ ቻርጅ ያላቸው (**electrons, positrons, protons**)።\n    • **Indirectly Ionizing**፦ ቻርጅ የሌላቸው (**X-rays, gamma rays, neutrons**)።\n• **4ቱ ዋና ዋና የMedical Imaging ዘዴዎች**፦\n  1. **X-Ray**፦ አጥንትን ለማየት፤ *ionizing EM radiation* ይጠቀማል።\n  2. **CT Scan**፦ የሚሽከረከር X-ray እና ኮምፒውተር በመጠቀም የውስጥ አካላትን 3D ምስል ይሰጣል።\n  3. **MRI (Magnetic Resonance Imaging)**፦ ጠንካራ የማግኔት መስክና የሬዲዮ ሞገድ (**NMR**) ይጠቀማል — **Non-ionizing** ሲሆን ለለስላሳ የሰውነት ክፍሎች (**soft tissues** እንደ አንጎል) እጅግ ተመራጭ ነው!\n  4. **Ultrasound**፦ **ከፍተኛ ድግግሞሽ ያለውን የድምፅ ሞገድ (mechanical sound waves)** ይጠቀማል — **Non-ionizing** ስለሆነ ለነፍሰ ጡር እናቶች (fetus) ፍጹም ደህንነቱ የተጠበቀ ነው!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Which two medical imaging techniques use **NO ionizing radiation** at all? **MRI** (uses magnetic fields + radio waves) and **Ultrasound** (uses high-frequency mechanical sound waves)! Which two use **ionizing X-rays**? **X-ray Radiography** and **CT Scan**!",
+          "om": "🦅 Furtuu Qormaataa: **MRI** fi **Ultrasound** *ionizing radiation* HIN fayyadaman! **X-ray** fi **CT Scan** garuu *ionizing X-rays* fayyadamu!",
+          "am": "🦅 የፈተና ቁልፍ፦ **MRI** እና **Ultrasound** ምንም *ionizing radiation* አይጠቀሙም! **X-ray** እና **CT Scan** ግን *ionizing X-rays* ይጠቀማሉ!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch7_l4",
+        "title": {
+          "en": "Lesson 4: Physics in Archeology, Earth/Space Sciences & Power Generation",
+          "om": "Barnoota 4: Fiiziksii Arkiyooloojii, Saayinsii Lafaa/Hawaa fi Maddoota Anniisaa Keessatti",
+          "am": "ትምህርት 4፡ ፊዚክስ በአርኪዮሎጂ፣ በምድርና ጠፈር ሳይንስ እና በኃይል ማመንጫዎች ውስጥ"
+        },
+        "real_life_hook": {
+          "en": "🏺 How Does Radiocarbon (Carbon-14) Dating Measure the Age of Ancient Fossils? (Module Pages 177–180):\nLiving organisms continuously exchange carbon with the atmosphere, maintaining a constant ratio of radioactive **Carbon-14 (¹⁴C, half-life T_½ = 5,730 years)** to stable **Carbon-12 (¹²C)**. When the organism dies, it stops taking in new carbon, and its ¹⁴C decays exponentially (**N(t) = N₀ e^(-λt) = N₀ (½)^(t / T_½)**, where **λ = ln 2 / T_½ = 0.693 / T_½**)! So if a fossil has **25% (¼ = (½)²)** of its original ¹⁴C remaining, it is **2 × 5,730 = 11,460 years old**!",
+          "om": "🏺 Radiocarbon (Carbon-14) Dating Umurii Haftee Lafee Durii Akkamitti Safara? (Fuula 177–180):\nLubbu-qabeeyyiin yeroo jiraatan hariiroo **Carbon-14 (¹⁴C, half-life T_½ = waggaa 5,730)** fi **Carbon-12 (¹²C)** dhaabbataa qabu. Yeroo du'an garuu ¹⁴C haaraa fudhachuu waan dhaabaniif, ¹⁴C seera **N(t) = N₀ e^(-λt) = N₀ (½)^(t / T_½)** (**λ = 0.693 / T_½**) tiin hir'ata! Kanaafuu hafteen tokko ¹⁴C jalqabaa keessaa **%25 (¼ = (½)²)** yoo qabaate, umuriin isaa **2 × 5,730 = waggaa 11,460** dha!",
+          "am": "🏺 ራዲዮካርቦን (Carbon-14) Dating የጥንት ቅሪተ አካላትን ዕድሜ እንዴት ይለካል? (ገጽ 177–180)፦\nሕያዋን ፍጥረታት በሕይወት እያሉ የራዲዮአክቲቭ **Carbon-14 (¹⁴C, half-life T_½ = 5,730 ዓመታት)** እና የ**Carbon-12 (¹²C)** ንጽጽራቸው ቋሚ ነው። ሲሞቱ ግን አዲስ ካርቦን መውሰድ ስለሚያቆሙ ¹⁴C በ**N(t) = N₀ e^(-λt) = N₀ (½)^(t / T_½)** (**λ = 0.693 / T_½**) ቀመር ይቀንሳል! ስለዚህ አንድ ቅሪተ አካል ከመነሻው ¹⁴C ውስጥ **25% (¼ = (½)²)** ከቀረው፣ ዕድሜው **2 × 5,730 = 11,460 ዓመታት** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🏺 7.3–7.5 Archeology (Radiometric Dating), Earth/Space Sciences & Power Generation (Page 177–192)",
+            "en": "• **Physics in Archeology — Radioactive Decay & Radiocarbon Dating (Page 177–180):**\n  - **Radioactive Decay Law:** **N(t) = N₀ e^(-λt)**, where **Half-life T_½ = (ln 2) / λ = 0.693 / λ** is the time required for half of the radioactive nuclei in a sample to decay.\n  - **Carbon-14 (¹⁴C) Dating:** Used to date organic archeological remains (wood, charcoal, bone, parchment) up to ~50,000 years old using **T_½ = 5,730 years** (**t = [ln(N₀ / N) / 0.693] × T_½**). Older rocks/minerals are dated using long-lived isotopes like Potassium-40, Uranium-238, or Rubidium-87.\n• **7.4 Physics in Earth and Space Sciences (Page 181–183):**\n  - **Seismology & Seismometers:** A **seismometer (seismograph)** uses a suspended **inertial mass-spring/pendulum system** (and electromagnetic induction) to detect and record ground motion caused by **seismic waves** from earthquakes or underground explosions:\n    • **P-waves (Primary waves):** **Longitudinal (compressional)** waves—travel **FASTEST** and arrive first at a seismometer, moving through **both solids and liquids** (including Earth's liquid outer core).\n    • **S-waves (Secondary / Shear waves):** **Transverse** waves—travel slower than P-waves and can travel **ONLY through SOLIDS** (blocked by Earth's liquid outer core because liquids have zero shear modulus!).\n    • **Surface waves:** Travel along Earth's surface and cause the most structural damage.\n  - **Radio, TV & Satellite Communications:** Use electromagnetic waves (modulated via **AM** [Amplitude Modulation] or **FM** [Frequency Modulation]) transmitted via antennas, ionosphere reflection, or geostationary satellites.\n• **7.5 Applications in Power Generation (Renewable & Non-Renewable Energy — Page 184–192):**\n  - **Hydroelectric Power:** Gravitational Potential Energy of dammed water (**U = mgh**) → Kinetic Energy of falling water (**½mv²**) → Mechanical rotational energy of **turbine** → Electrical energy via **electromagnetic generator**.\n  - **Wind Power:** Kinetic energy of moving air turns wind turbine blades connected to a generator (**P ∝ Av³**, proportional to the **cube of wind speed v³**!).\n  - **Solar Power (Photovoltaic Cells):** Semiconductor **P-N junction solar cells** convert sunlight photons directly into DC electricity via the **photovoltaic /光电 (photoelectric) effect**.\n  - **Geothermal & Nuclear Power:** Heat from Earth's interior (geothermal) or **nuclear fission** of Uranium-235 boils water into high-pressure steam to drive steam turbines and generators.",
+            "om": "• **Archeology — Radioactive Decay & Carbon-14 Dating (Fuula 177–180)**:\n  - **N(t) = N₀ e^(-λt) = N₀ (½)^(t / T_½)**, bakka **T_½ = 0.693 / λ** ta'etti.\n  - **Carbon-14 (¹⁴C):** Half-life **T_½ = waggaa 5,730** qaba; haftee lubbu-qabeeyyii (mukaa, lafee) safaruuf oola.\n• **Earth & Space Sciences — Seismometer & Seismic Waves (Fuula 181–183)**:\n  - **Seismometer**: Kirkira lafaa (earthquakes) safaruuf *mass-spring inertia* fi *electromagnetic induction* fayyadama.\n  - **P-waves (Primary)**: **Longitudinal** dha; **baay'ee ariifata (fastest)**; **jajjaboo fi dhangala'oo** lamaanuu keessa darba!\n  - **S-waves (Secondary / Shear)**: **Transverse** dha; **JAJJABOO (solids) QOFA** keessa darba (dhangala'oo keessa HIN darbu!).\n• **Power Generation (Fuula 184–192)**:\n  - **Hydroelectric**: Gravitational PE (mgh) → KE → Turbine → Generator (Electrical energy).\n  - **Wind Power**: KE qilleensaa → Turbine → Generator (**P ∝ v³**!).\n  - **Solar (Photovoltaic) Cells**: Semiconductor **P-N junction** ifa aduu kallattiin gara DC electricity'tti jijjiira!",
+            "am": "• **አርኪዮሎጂ — Radioactive Decay እና Carbon-14 Dating (ገጽ 177–180)**፦\n  - **N(t) = N₀ e^(-λt) = N₀ (½)^(t / T_½)**፣ እዚህ **T_½ = 0.693 / λ** ነው።\n  - **Carbon-14 (¹⁴C)፦** ግማሽ ዕድሜው **T_½ = 5,730 ዓመታት** ሲሆን፣ የጥንት ኦርጋኒክ ቅሪቶችን ዕድሜ ለመለካት ያገለግላል።\n• **የምድርና ጠፈር ሳይንስ — Seismometer እና የመሬት መንቀጥቀጥ ሞገዶች (ገጽ 181–183)**፦\n  - **Seismometer**፦ የመሬት መንቀጥቀጥን ለመለካት የ*mass-spring inertia* እና *electromagnetic induction* ይጠቀማል።\n  - **P-waves (Primary)**፦ **Longitudinal** ሞገድ ነው፤ **ከሁሉም በላይ ፈጣን (fastest)** ሲሆን **በጠጣርም ሆነ በፈሳሽ** ውስጥ ያልፋል!\n  - **S-waves (Secondary / Shear)**፦ **Transverse** ሞገድ ነው፤ **በጠጣር (solids) ውስጥ ብቻ** ያልፋል (በፈሳሽ ውስጥ አያልፍም!)።\n• **የኃይል ማመንጫዎች (Power Generation — ገጽ 184–192)**፦\n  - **Hydroelectric**፦ Gravitational PE (mgh) → KE → ተርባይን → ጀነሬተር (የኤሌክትሪክ ኃይል)።\n  - **የንፋስ ኃይል (Wind Power)**፦ የንፋስ KE → ተርባይን → ጀነሬተር (**P ∝ v³**!)።\n  - **የፀሐይ ኃይል (Solar / Photovoltaic Cells)**፦ የሴሚኮንዳክተር **P-N junction** የፀሐይ ብርሃንን በቀጥታ ወደ DC ኤሌክትሪክ ይቀይራል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice how Chapter 3 (*Shear Modulus*) and Chapter 7 (*Seismology*) connect! How do geophysicists know that the Earth's **outer core is LIQUID**? Because transverse **S-waves (shear waves) cannot travel through the outer core** (creating an S-wave shadow zone), and as we learned in Chapter 3, **liquids cannot support shear stress**!",
+          "om": "🦅 Furtuu Qormaataa: Saayintistoonni keessi lafaa (*outer core*) **dhangala'oo (liquid)** ta'uu akkamitti baran? Sababiin isaas **S-waves (transverse shear waves)** dhangala'oo keessa darbuu waan HIN dandeenyeef!",
+          "am": "🦅 የፈተና ቁልፍ፦ ሳይንቲስቶች የመሬት ውጫዊ እምብርት (*outer core*) **ፈሳሽ (liquid)** መሆኑን እንዴት አወቁ? ምክንያቱም **S-waves (transverse shear waves)** በፈሳሽ ውስጥ ማለፍ ስለማይችሉ ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch7_m1",
+        "claim": {
+          "en": "Myth #1: 'MRI and Ultrasound machines expose patients to dangerous ionizing radiation, and X-rays are directly ionizing charged particles.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Meeshaaleen MRI fi Ultrasound dhukkubsattoota ionizing radiation balaa qabuuf saaxilu, akkasumas X-rays suudoowwan chaarjii qaban kan directly ionizing ta'aniidha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የMRI እና Ultrasound ማሽኖች ታካሚዎችን ለአደገኛ Ionizing ጨረር ያጋልጣሉ፤ እንዲሁም X-rays ቻርጅ ያላቸው Directly ionizing ቅንጣቶች ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) **MRI** (magnetic fields + radio waves) and **Ultrasound** (high-frequency sound waves) use **100% NON-IONIZING** energy! (2) **X-rays and gamma rays** are uncharged electromagnetic photons, so they are **INDIRECTLY ionizing radiation** (whereas fast charged particles like electrons and protons are **DIRECTLY ionizing** — Page 174)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) **MRI** fi **Ultrasound** *ionizing radiation* tasuma HIN fayyadaman (**Non-ionizing** dha)! (2) **X-rays fi gamma rays** chaarjii waan hin qabneef **INDIRECTLY ionizing radiation** dha (Fuula 174)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) **MRI** እና **Ultrasound** ምንም *ionizing radiation* አይጠቀሙም (**Non-ionizing** ናቸው)! (2) **X-rays እና gamma rays** ቻርጅ የሌላቸው ፎቶኖች ስለሆኑ **INDIRECTLY ionizing radiation** ናቸው (ገጽ 174)!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Soil Phases, Directly vs. Indirectly Ionizing & C-14 Dating",
+        "prompt": {
+          "en": "(1) State the optimal volume percentages of the 3 phases of soil. (2) Distinguish directly vs. indirectly ionizing radiation with examples. (3) If a wooden artifact has 1/8 of its original C-14 remaining (T_½ = 5,730 yr), how old is it?",
+          "om": "(1) Dhibbeentaa vooliyuumii faalkaalee biyyoo 3n (optimal soil) himi. (2) Directly fi indirectly ionizing radiation fakkeenya waliin adda baasi. (3) Meeshaan mukaa durii C-14 jalqabaa keessaa 1/8 yoo hafeef (T_½ = waggaa 5,730), umuriin isaa meeqa?",
+          "am": "(1) የተስማሚ አፈር 3ቱ ክፍሎች የይዘት መቶኛ ስንት ነው? (2) Directly እና Indirectly ionizing radiationን በምሳሌ ለይ። (3) አንድ የጥንት የእንጨት ቅርስ ከመነሻው C-14 ውስጥ 1/8 ቢቀረው (T_½ = 5,730 ዓመት)፣ ዕድሜው ስንት ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **50% Solid, 25% Liquid, and 25% Gas**.\n(2) **Directly ionizing:** Fast charged particles (**electrons, positrons, protons, α**); **Indirectly ionizing:** Uncharged photons/particles (**X-rays, gamma rays, neutrons**).\n(3) Since 1/8 = (½)³, 3 half-lives have elapsed: **3 × 5,730 = 17,190 years old**!",
+          "om": "✅ (1) **%50 Solid, %25 Liquid, fi %25 Gas**.\n(2) **Directly ionizing:** Chaarjii kan qaban (**electrons, protons**); **Indirectly ionizing:** Chaarjii kan hin qabne (**X-rays, gamma rays, neutrons**).\n(3) 1/8 = (½)³ ⇒ **3 × 5,730 = waggaa 17,190**!",
+          "am": "✅ (1) **50% ጠጣር (Solid)፣ 25% ፈሳሽ (Liquid) እና 25% ጋዝ (Gas)**።\n(2) **Directly ionizing፦** ቻርጅ ያላቸው (**electrons, protons**)፤ **Indirectly ionizing፦** ቻርጅ የሌላቸው (**X-rays, gamma rays, neutrons**)።\n(3) 1/8 = (½)³ ⇒ **3 × 5,730 = 17,190 ዓመታት**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

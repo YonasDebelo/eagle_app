@@ -1,0 +1,204 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "MCED 1011",
+    "is_free_hook": true,
+    "title": {
+      "en": "Chapter 1: Understanding Civics, Ethics & Morality",
+      "om": "Boqonnaa 1: Barnoota Lammummaa, Naamusa (Ethics) fi Morality Hubachuu",
+      "am": "ምዕራፍ 1፡ የሥነ-ዜጋ፣ ሥነ-ምግባር (Ethics) እና ሞራሊቲ መረዳት"
+    },
+    "mission": {
+      "en": "Master the Definitions of Civic Education (Minimalist vs. Maximalist Concepts), Ethics vs. Morality vs. Law, the 5 Core Goals of Moral and Civic Education, the Interplay Between Rights and Duties (Two Sides of the Same Coin), and Almond & Verba's 3 Political Cultures (Parochial, Subject, and Participant).",
+      "om": "Hiika Barnoota Lammummaa (Minimalist vs. Maximalist), Garaagarummaa Ethics, Morality fi Seeraa, Kaayyoolee Barnoota Lammummaa fi Naamusaa 5n, Hariiroo Mirgaa fi Dirqamaa, akkasumas Aadaa Siyaasaa Almond & Verba 3n (Parochial, Subject, Participant) sirriitti hubadhu.",
+      "am": "የሥነ-ዜጋ ትምህርት ትርጉምን (Minimalist vs. Maximalist)፣ የEthics፣ Morality እና የሕግ ልዩነቶችን፣ 5ቱን የሥነ-ዜጋና ሥነ-ምግባር ግቦች፣ የመብትና ግዴታ ተመጋጋቢነትን፣ እንዲሁም 3ቱን የአልሞንድ እና ቨርባ የፖለቲካ ባሕሎች (Parochial, Subject, Participant) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 1 sets the foundational definitions tested on every Haramaya University Midterm and Final Exam! Haramaya professors heavily test: (1) Minimalist (exam-based, teacher-centered) vs. Maximalist (interactive, participatory, lifelong) civic education; (2) Morality as praxis/conduct vs. Ethics as theoretical/philosophical study; (3) The 5 reasons for teaching civics in Ethiopia; and (4) The 3 political cultures, where democracy uniquely requires a Participant Political Culture!",
+      "om": "Boqonnaan 1 hiikawwan bu'uuraa qormaata Mid fi Final Yuunivarsiitii Haramaayaa hunda irratti gaafataman qabata! Keessattuu: (1) Barnoota Lammummaa Minimalist vs. Maximalist; (2) Garaagarummaa Morality (praxis/gocha) fi Ethics (ti'oorii/qorannoo falaasamaa); (3) Sababoota 5n barnootni lammummaa itti kennamu; fi (4) Aadaa siyaasaa sadeen keessaa Demokraasiin Participant Political Culture akka barbaadu beekuudha!",
+      "am": "ምዕራፍ 1 በሁሉም የሐረማያ ዩኒቨርሲቲ የሚድና የፋይናል ፈተናዎች ላይ የሚጠየቁ መሠረታዊ ትርጓሜዎችን ይዟል! በተለይም፦ (1) Minimalist (በፈተና ላይ የተመሠረተ) እና Maximalist (ተሳታፊና ሁለንተናዊ) የሥነ-ዜጋ ትምህርት፤ (2) የMorality (የተግባር ምግባር) እና Ethics (ንድፈ-ሐሳባዊ የፍልስፍና ጥናት) ልዩነት፤ (3) 5ቱ የሥነ-ዜጋ ትምህርት አስፈላጊነት ምክንያቶች፤ እና (4) ዲሞክራሲ Participant Political Cultureን እንደሚፈልግ ማወቅ ወሳኝ ነው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏛️",
+        "title_en": "1. Defining Civic Education: International Names & Minimalist vs. Maximalist Concepts",
+        "title_om": "1. Hiika Barnoota Lammummaa: Maqaalee Addunyaa fi Yaada Minimalist vs. Maximalist",
+        "title_am": "1. የሥነ-ዜጋ ትምህርት ትርጉም፦ ዓለም አቀፍ ስያሜዎች እና Minimalist vs. Maximalist ጽንሰ-ሐሳቦች"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "2. Ethics, Morality & Law: Definitions, Differences (Praxis vs. Theory) & The 5 Disconnections",
+        "title_om": "2. Ethics, Morality fi Seera: Hiika, Garaagarummaa (Praxis vs. Theory) fi Sababoota 5n",
+        "title_am": "2. Ethics, Morality እና ሕግ፦ ትርጓሜዎች፣ ልዩነቶች (ተግባር vs. ንድፈ-ሐሳብ) እና 5ቱ መለያያዎች"
+      },
+      {
+        "icon": "🎯",
+        "title_en": "3. The 5 Rationale Pillars of Moral & Civic Education in Higher Education",
+        "title_om": "3. Sababoota Bu'uuraa 5n Barnoota Lammummaa fi Naamusaa Dhaabbilee Barnoota Olaanoo",
+        "title_am": "3. በከፍተኛ ትምህርት ተቋማት የሥነ-ዜጋና ሥነ-ምግባር ትምህርት የሚሰጥባቸው 5ቱ መሠረታዊ ምክንያቶች"
+      },
+      {
+        "icon": "🗳️",
+        "title_en": "4. Political Culture: Almond & Verba's 3 Models (Parochial, Subject & Participant)",
+        "title_om": "4. Aadaa Siyaasaa: Moodeelota Almond & Verba 3n (Parochial, Subject fi Participant)",
+        "title_am": "4. የፖለቲካ ባሕል፦ 3ቱ የአልሞንድ እና ቨርባ ሞዴሎች (Parochial, Subject እና Participant)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim Stamped HU Midterm Q15 & Final Exam T/F Q4!)",
+      "question": {
+        "en": "Part 1 (HU Midterm Q15, Source 1330): Which one of the following is INCORRECT about the minimal and maximal concepts of civic education?\nPart 2 (HU Final Exam T/F Q4, Source 1329): True or False: In a participant political culture, the role of citizens in the political sphere of their countries is insignificant.",
+        "om": "Kutaa 1 (Qormaata Mid HU Q15, Source 1330): Yaada barnoota lammummaa minimal fi maximal ilaalchisee kamtu DOGOGGORA?\nKutaa 2 (Qormaata Final HU T/F Q4, Source 1329): Dhugaa moo Soba: Participant political culture keessatti gaheen lammataa siyaasa biyya isaanii keessatti gatii hin qabu (insignificant dha).",
+        "am": "ክፍል 1 (የሐረማያ ሚድ ፈተና Q15፣ Source 1330)፦ ስለ Minimal እና Maximal የሥነ-ዜጋ ትምህርት ጽንሰ-ሐሳብ ስህተት የሆነው የቱ ነው?\nክፍል 2 (የሐረማያ ፋይናል ፈተና T/F Q4፣ Source 1329)፦ እውነት ወይም ሐሰት፦ በParticipant political culture ውስጥ ዜጎች በሀገራቸው ፖለቲካ ውስጥ ያላቸው ሚና ኢምንት (insignificant) ነው።"
+      },
+      "options": [
+        "A) Part 1: 'The maximal concept of civic education is learning for classroom consumption' is INCORRECT (Maximal civic education extends beyond the classroom to lifelong participation!); Part 2: FALSE (citizens play an ACTIVE, significant role in a participant culture)!",
+        "B) Part 1: 'The minimal concept of civic education emphasizes examination-based assessment' is incorrect; Part 2: True.",
+        "C) Part 1: 'The maximal concept is comprised of knowledge, values and skills' is incorrect; Part 2: True.",
+        "D) Part 1: 'Minimalist civic education is teacher-based' is incorrect; Part 2: False."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A! Both questions come verbatim from Haramaya University exam papers:\n1. **HU Midterm Q15 (Source 1330 & 1333):** Statement C (*'The maximal concept of civic education is learning for classroom consumption'*) is **INCORRECT**! In the module (Page 10), it is **MINIMAL** civic education that is content-led, teacher-based, and for classroom consumption/examination; whereas **MAXIMAL** civic education extends learning beyond the curriculum to active, lifelong participatory citizenship!\n2. **HU Final Exam T/F Q4 (Source 1329 & 1333):** **FALSE**! In a **participant political culture**, citizens have high orientation and play an active, highly significant role; it is in a **parochial culture** where the political role of citizens is insignificant!",
+        "om": "✅ Deebii Sirrii: A! Gaaffileen lamaanuu waraqaa qormaata Yuunivarsiitii Haramaayaa irraa fudhataman:\n1. **HU Midterm Q15 (Source 1330 & 1333):** Himni C (*'Maximal civic education daree qofaaf barabama'*) **DOGOGGORA**! Moojulii fuula 10 irratti kan daree fi qormaata qofaaf ta'u **MINIMAL** dha; **MAXIMAL** garuu jireenya guutuu keessatti hirmaannaa lammummaa qabatamaa uuma!\n2. **HU Final Exam T/F Q4 (Source 1329 & 1333):** **SOBA (FALSE)**! **Participant political culture** keessatti lammileen gahee guddaa qabu; gaheen lammataa kan dhabamu **Parochial culture** keessattidha!",
+        "am": "✅ ትክክለኛ መልስ፡ A! ሁለቱም ጥያቄዎች ከሐረማያ ዩኒቨርሲቲ የፈተና ወረቀቶች በቀጥታ የተወሰዱ ናቸው፦\n1. **የሐረማያ ሚድ ፈተና Q15 (Source 1330 & 1333)፦** ሐረግ C (*'Maximal civic education ለክፍል ፍጆታ ብቻ የሚውል ነው'*) **ስህተት** ነው! በሞጁሉ ገጽ 10 መሠረት ለክፍል ውስጥና ለፈተና ብቻ የሚሆነው **MINIMAL** ነው፤ **MAXIMAL** ግን ከክፍል ወጥቶ በሕይወት ዘመን ሙሉ ንቁ ተሳትፎን ያዳብራል!\n2. **የሐረማያ ፋይናል ፈተና T/F Q4 (Source 1329 & 1333)፦** **ሐሰት (FALSE)**! በ**Participant political culture** ውስጥ ዜጎች ከፍተኛና ንቁ ሚና አላቸው፤ የዜጎች ሚና ኢምንት የሚሆነው በ**Parochial culture** ውስጥ ነው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "civics_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Defining Civic Education (Minimalist vs. Maximalist Concepts & Global Names)",
+          "om": "Barnoota 1: Hiika Barnoota Lammummaa (Minimalist vs. Maximalist fi Maqaalee Addunyaa)",
+          "am": "ትምህርት 1፡ የሥነ-ዜጋ ትምህርት ትርጉም (Minimalist vs. Maximalist እና ዓለም አቀፍ ስያሜዎች)"
+        },
+        "real_life_hook": {
+          "en": "🏛️ Good Citizens Are Made, Not Born! (Module Page 9–10): Aristotle famously wrote in 350 BCE that citizens of a State should always be educated to suit the constitution of that State, and J.S. Mill emphasized that peaceful social progress depends on the qualities of its citizens. Across the world, this discipline takes different names: 'Right Education' in South Africa, 'Citizenship Education' in the USA and Germany, 'Citizenship and Character Education' in Singapore, and 'Civics and Ethical Education' in Ethiopia!",
+          "om": "🏛️ Lammileen Gaariin Ni Qophaa'u Malee Akkasumaan Hin Dhalatan! (Fuula 9–10): Aristootil akka jedhutti lammileen heera biyya isaaniitiin walsimanii barachuu qabu. Addunyaa irratti maqaa adda addaa qaba: Saawud Afriikaatti 'Right Education', USA fi Jarmaniitti 'Citizenship Education', Singaapooriitti 'Citizenship and Character Education', Itoophiyaatti immoo 'Civics and Ethical Education' jedhama!",
+          "am": "🏛️ ጥሩ ዜጎች ይሠራሉ እንጂ እንዲሁ አይወለዱም! (ገጽ 9–10)፦ አርስቶትል እንደገለጸው ዜጎች ከሀገሪቱ ሕገ-መንግሥት ጋር በሚስማማ መልኩ መማር አለባቸው። በደቡብ አፍሪካ 'Right Education'፣ በአሜሪካና ጀርመን 'Citizenship Education'፣ በሲንጋፖር 'Citizenship and Character Education'፣ በኢትዮጵያ ደግሞ 'Civics and Ethical Education' ተብሎ ይጠራል!"
+        },
+        "key_points": [
+          {
+            "badge": "📚 1.3.1 Definition of Civic Education & Minimalist vs. Maximalist Dichotomy (Page 9–10)",
+            "en": "• **Most Cited Definition:** The study of the **rights and responsibilities of citizens** of a politically organized group of people.\n• **Patrick (1986):** The knowledge of the constitutions, principles, values, history, and application to contemporary life.\n• **UNDP (2004):** A way of learning for effective participation in a democratic and development process.\n• **Minimalist vs. Maximalist Civic Education (Page 10 & HU Midterm Q15!):**\n  1. **Minimalist Concept:** Content-led, teacher-centered, whole-class teaching, and **examination-based assessment** restricted to classroom consumption.\n  2. **Maximalist Concept:** Comprised of **knowledge, values, and skills**; extends learning beyond the curriculum to interactive discussions, debate, active community participation, and lifelong responsible democratic citizenship.",
+            "om": "• **Hiika Beekamaa:** Barnoota waa'ee **mirgoota fi dirqamoota lammilee** qo'atudha.\n• **Minimalist vs. Maximalist Civic Education (Fuula 10 & HU Midterm Q15!):**\n  1. **Minimalist:** Barsiisaa irratti kan hundaa'e, qabiyyee qofa kan hordofu, fi **qormaata daree qofaaf** kan dhiyaatu.\n  2. **Maximalist:** **Beekumsa, dandeettii fi safuu (values)** kan of keessatti qabatu; daree barnootaa bira darbee marii, falmii fi hirmaannaa lammummaa qabatamaa jireenya guutuu uuma.",
+            "am": "• **ዋነኛ ትርጉም፦** ስለ **ዜጎች መብትና ግዴታ** የሚያጠና የትምህርት ዘርፍ ነው።\n• **Minimalist እና Maximalist የሥነ-ዜጋ ትምህርት (ገጽ 10 & HU Midterm Q15!)፦**\n  1. **Minimalist፦** በመምህሩ ላይ የተመሠረተ፣ ይዘትን ብቻ የሚከተል እና **ለክፍል ፈተና ፍጆታ ብቻ** የሚውል።\n  2. **Maximalist፦** **ዕውቀትን፣ ክህሎትንና እሴቶችን** ያካተተ፤ ከክፍል ወጥቶ በሕይወት ዘመን ሙሉ ወደሚተገበር ንቁ ዲሞክራሲያዊ ተሳትፎ የሚያመራ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If an exam question asks: 'Which concept of civic education is content-led and uses examination-based assessment?' Answer immediately: **Minimalist Civic Education** (Page 10)!",
+          "om": "🦅 Furtuu Qormaataa: Barnoota lammummaa isa qabiyyee fi qormaata daree irratti xiyyeeffatu yoo jedhe: **Minimalist Civic Education** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ በይዘትና በክፍል ፈተና ላይ ብቻ የሚያተኩረው የሥነ-ዜጋ ጽንሰ-ሐሳብ የቱ ነው ከተባለ፦ **Minimalist Civic Education** ነው!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch1_l2",
+        "title": {
+          "en": "Lesson 2: Ethics, Morality & Law (Definitions, Differences & The 5 Disconnections)",
+          "om": "Barnoota 2: Ethics, Morality fi Seera (Hiika, Garaagarummaa fi Sababoota 5n)",
+          "am": "ትምህርት 2፡ Ethics, Morality እና ሕግ (ትርጓሜዎች፣ ልዩነቶች እና 5ቱ መለያያዎች)"
+        },
+        "real_life_hook": {
+          "en": "⚖️ Why What Is Legal May Be Immoral, and What Is Moral May Be Illegal! (Module Page 15): Speeding is illegal, but speeding to save a dying passenger is an ethical obligation! In the 1800s, slavery was legal under US law, but deeply immoral! And lying is unethical, but lying to your spouse about dinner is not illegal! Law is enforced by state coercion (police, courts, fines, prison), while ethics and morality are enforced by conscience, social approval, or condemnation!",
+          "om": "⚖️ Seerri fi Naamusni Maaliif Adda Ba'u? (Fuula 15): Saffisaan konkolaachisuun seeraan dhorkaadha, garuu nama lubbuun darbaa jiru hospitaala geessuuf saffisuun dirqama naamusati! Bara 1800 keessa garbummaan seera qaba ture garuu gonkumaa naamus-dhablummaadha! Seerri humna mootummaatiin dirqisiifama, naamusni garuu sammuu namaa fi jibba hawaasaatiin murtaa'a!",
+          "am": "⚖️ ሕጋዊ የሆነ ነገር ሞራላዊ ላይሆን፣ ሞራላዊ የሆነ ነገር ደግሞ ሕገ-ወጥ ሊሆን ለምን ቻለ? (ገጽ 15)፦ በፍጥነት ማሽከርከር በሕግ ያስቀጣል፣ ነገር ግን የሞተን ሰው ለማዳን በፍጥነት መንዳት ሞራላዊ ግዴታ ነው! በ1800ዎቹ ባርነት በሕግ የተፈቀደ ነበር ነገር ግን ኢ-ሞራላዊ ነው! ሕግ በመንግሥት አስገዳጅ ኃይል (ፖሊስ፣ ፍርድ ቤት) ሲተገበር፣ ሥነ-ምግባር ግን በሕሊና እና በማኅበራዊ ተቀባይነት ይወሰናል!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 1.3.2 & 1.4 Ethics vs. Morality vs. Law (Table on Page 14–15 & HU Midterm Q1, Q3)",
+            "en": "• **Morality (from Latin 'moralitas' = manner, character):**\n  - Refers to **actual human conduct / praxis**—the principles and values that actually guide personal behavior (what one *should* do).\n  - An informal, shared social system governing right and wrong behavior.\n• **Ethics (Moral Philosophy):**\n  - The **formal, theoretical, philosophical study** of moral conduct and rules.\n  - *Morality is related to PRAXIS (practice); Ethics is related to THEORY!*\n• **Why Ethics Is Not Law (The 5 Key Reasons — Page 15):**\n  1. Some illegal acts are ethical (e.g., speeding in a medical emergency).\n  2. Some unethical acts are not illegal (e.g., lying to a friend).\n  3. Laws can be unethical or immoral (e.g., slavery laws in the 1800s).\n  4. Laws are formal, public, and codified in statutes; moral standards are often implicit.\n  5. Laws are enforced by state coercive power (fines, imprisonment, execution); ethics is enforced by conscience, disapproval, or condemnation.",
+            "om": "• **Morality:** Gocha fi amala qabatamaa (**praxis**) namaa kan gaarii fi badaa adda baasudha.\n• **Ethics:** Qorannoo falaasamaa fi ti'oorii (**theory**) waa'ee naamusaa qo'atudha.\n  - *Morality = Praxis (Hojii); Ethics = Theory (Qorannoo)!*\n• **Sababoota Naamusni (Ethics) Seera Hin Taaneef 5n (Fuula 15):**\n  1. Gochoonni seeraan alaa tokko tokko naamusaan sirrii ta'uu danda'u (fkn: balaa fayyaaf saffisuu).\n  2. Gochoonni naamus-dhabeeyyiin tokko tokko seeraan hin adabsiisan (fkn: sobuu).\n  3. Seerri ofii isaatii seera-dhabeessa/gara-jabeessa ta'uu danda'a (fkn: seera garbummaa).\n  4. Seerri ifatti barreeffama; naamusni garuu sammuu keessatti beekama.\n  5. Seerri humna mootummaatiin (mana hidhaatiin) adabsiisa; naamusni komii hawaasaatiin madaalama.",
+            "am": "• **Morality፦** የተጨባጭ ድርጊትና ምግባር (**praxis**) መገለጫ ሲሆን የጥሩና መጥፎ መለኪያ ነው።\n• **Ethics፦** የሞራልና የምግባር ንድፈ-ሐሳባዊና ፍልስፍናዊ ጥናት (**theory**) ነው።\n  - *Morality = የተግባር ልምምድ (Praxis)፤ Ethics = ንድፈ-ሐሳብ (Theory)!*\n• **Ethics ሕግ ያልሆነባቸው 5ቱ ምክንያቶች (ገጽ 15)፦**\n  1. አንዳንድ ሕገ-ወጥ ድርጊቶች ሞራላዊ ሊሆኑ ይችላሉ (ለምሳሌ፦ በድንገተኛ ሕመም በፍጥነት ማሽከርከር)።\n  2. አንዳንድ ኢ-ሞራላዊ ድርጊቶች በሕግ አያስቀጡም (ለምሳሌ፦ መዋሸት)።\n  3. ሕጎች ራሳቸው ኢ-ሞራላዊ ሊሆኑ ይችላሉ (ለምሳሌ፦ የባርነት ሕግ)።\n  4. ሕግ በግልጽ በሰነድ ይደነገጋል፤ ሞራል ግን በኅብረተሰቡ ልማድና ሕሊና ውስጥ ያለ ነው።\n  5. ሕግ በመንግሥት አስገዳጅ ኃይል (እስራት፣ ቅጣት) ይፈጸማል፤ ሞራል ግን በሕሊና ወቀሳና በማኅበራዊ ነቀፋ ይታረማል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If a question states: 'Morality is related to theory, while ethics is related to praxis' ➔ **FALSE!** Invert it: **Morality is related to PRAXIS (action), but ethics is related to THEORY** (Page 14)!",
+          "om": "🦅 Furtuu Qormaataa: 'Morality ti'ooriidha, ethics hojiidha' yoo jedhe **SOBA (FALSE)**! Sirriin isaa: **Morality = Praxis (Hojii), Ethics = Theory (Ti'oorii)** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ 'Morality ንድፈ-ሐሳብ ነው፣ Ethics ግን ተግባር ነው' ከተባለ **ሐሰት (FALSE)** ነው! ትክክለኛው፦ **Morality = የተግባር (Praxis)፣ Ethics = የንድፈ-ሐሳብ (Theory)** ነው!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch1_l3",
+        "title": {
+          "en": "Lesson 3: The 5 Goals of Moral and Civic Education in Higher Education",
+          "om": "Barnoota 3: Kaayyoolee 5n Barnoota Lammummaa fi Naamusaa Dhaabbilee Olaanoo",
+          "am": "ትምህርት 3፡ በከፍተኛ ትምህርት ተቋማት የሥነ-ዜጋና ሥነ-ምግባር ትምህርት 5ቱ ዓላማዎች"
+        },
+        "real_life_hook": {
+          "en": "🎓 Educating the Mind Without Educating the Heart Is No Education at All! (Aristotle, Module Page 21): University graduates may be brilliantly skilled engineers or doctors, but without ethical values, skills lead to corruption, embezzlement, and abuse of power! Civics and Ethics bridges this gap through 5 core pillars: rights & duties balance, participant political culture, functional skills + positive attitudes, interculturalism, and peace-building!",
+          "om": "🎓 Sammuu Qofa Barsiisanii Onnee Osoo Hin Barsiisin Hafuun Barnoota Miti! (Aristootil, Fuula 21): Hayyuun tokko ogummaa qabaatus naamusni yoo dhabame malaammaltummaa fi badiisa fida. Kanaafuu barnootni lammummaa kaayyoolee 5 irratti hundaa'a!",
+          "am": "🎓 አእምሮን ብቻ አስተምሮ ልብን አለማስተማር ትምህርት አይደለም! (አርስቶትል፣ ገጽ 21)፦ አንድ ባለሙያ ከፍተኛ ዕውቀት ቢኖረውም ሥነ-ምግባር ከሌለው ሙስናና ውድመት ይከተላል። ስለዚህ የሥነ-ዜጋ ትምህርት 5 ዓላማዎችን አንግቧል!"
+        },
+        "key_points": [
+          {
+            "badge": "🎯 1.5 The 5 Rationales for Moral & Civic Education (Page 16–21 & HU Midterm Q29)",
+            "en": "• **1. Instilling Citizens About Rights and Duties (Two Sides of the Same Coin):**\n  - Rights cannot exist without duties; the State provides healthcare, but citizens must maintain healthy habits; one's right imposes a duty on others to respect that right (Sastry et al., 2011).\n• **2. Fostering a Participant Political Culture:** Moving beyond passive voting every five years to active engagement in community and civic affairs.\n• **3. Equipping with Relevant Knowledge, Skills, and Positive Attitudes:** Preventing 'youth deficit', corruption, lateness, and absenteeism.\n• **4. Fostering Intercultural Societies & Inclusiveness:** Moving beyond mere tolerance to genuine dialogue, reciprocity, and gender equity across public and private spheres.\n• **5. Peace-Building & Conflict Resolution:** Nurturing nonviolent conflict resolution, healing, reconciliation, and sustainable peace.",
+            "om": "• **Kaayyoolee 5n (Fuula 16–21):**\n  1. Mirgaa fi dirqama wal-simsiisuu (fuula saantima tokkoo).\n  2. Aadaa siyaasaa hirmaachisaa (*Participant Political Culture*) uumuu.\n  3. Beekumsa, dandeettii fi ilaalcha gaarii (*positive attitude*) horachuu.\n  4. Hawaasa aadaa adda addaa wal-danda'u (*Interculturalism & Inclusiveness*) ijaaruu.\n  5. Nageenya ijaaruu fi wal-dhabdee karaa nagaatiin hiikuu.",
+            "am": "• **5ቱ መሠረታዊ ዓላማዎች (ገጽ 16–21)፦**\n  1. መብትና ግዴታን ማመጣጠን (የአንድ ሳንቲም ሁለት ገጽታዎች)።\n  2. ተሳታፊ የፖለቲካ ባሕልን (*Participant Political Culture*) መፍጠር።\n  3. ጠቃሚ ዕውቀትን፣ ክህሎትንና አዎንታዊ አመለካከትን (*positive attitude*) ማጎልበት።\n  4. የባሕል ብዝኃነትንና አካታችነትን (*Interculturalism & Inclusiveness*) ማዳበር።\n  5. ሰላምን መገንባትና ግጭቶችን በሰላማዊ መንገድ መፍታት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Q29, Source 1332): The goal of moral and civic education includes: (A) Instilling rights and duties, (B) Need for participant political culture, (C) Need for relevant knowledge, skills, and positive attitudes ➔ **D. ALL OF THE ABOVE**!",
+          "om": "🦅 Furtuu Qormaata Mid HU Q29: Kaayyoon barnoota lammummaa A, B, fi C hunda waan hammattuuf deebiin **D. ALL** dha!",
+          "am": "🦅 የሐረማያ ሚድ ፈተና Q29 ቁልፍ፦ የሥነ-ዜጋና ሥነ-ምግባር ትምህርት ዓላማ A, B እና Cን ስለሚያካትት መልሱ **D. ALL** ነው!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch1_l4",
+        "title": {
+          "en": "Lesson 4: Political Culture: Almond & Verba's 3 Models (Parochial, Subject & Participant)",
+          "om": "Barnoota 4: Aadaa Siyaasaa: Moodeelota Almond & Verba 3n (Parochial, Subject & Participant)",
+          "am": "ትምህርት 4፡ የፖለቲካ ባሕል፦ 3ቱ የአልሞንድ እና ቨርባ ሞዴሎች (Parochial, Subject & Participant)"
+        },
+        "real_life_hook": {
+          "en": "🗳️ Why Voting Once Every 5 Years Is Not Enough for Democracy! (Module Page 17–19): In 1963, Gabriel Almond and Sidney Verba published *The Civic Culture*, identifying 3 types of political cultures. In authoritarian regimes, people have a 'Subject' culture where they obey laws passively. In traditional isolated communities, people have a 'Parochial' culture. But for a stable democracy, citizens must possess a 'Participant' culture where they actively engage, debate, and hold leaders accountable!",
+          "om": "🗳️ Waggaa 5tti Al-Tokko Sagalee Kennuun Qofti Demokraasiif Maaliif Gahaa Miti? (Fuula 17–19): Bara 1963tti Almond fi Verba aadaa siyaasaa gosa 3 adda baasan. Demokraasiin akka dagaaguuf lammileen **Participant Political Culture** qabaachuu qabu!",
+          "am": "🗳️ በየ5 ዓመቱ አንዴ ድምፅ መስጠት ብቻ ለዲሞክራሲ ለምን በቂ አይሆንም? (ገጽ 17–19)፦ በ1963 አልሞንድ እና ቨርባ 3 የፖለቲካ ባሕሎችን ለይተዋል። ዲሞክራሲ እንዲጎለብት ዜጎች በ**Participant Political Culture** ውስጥ ንቁ ተሳታፊ መሆን አለባቸው!"
+        },
+        "key_points": [
+          {
+            "badge": "🗳️ 1.5 Almond & Verba's 3 Political Cultures (Page 18 & HU Final Exam T/F Q4)",
+            "en": "• **Definition of Political Culture:** The set of attitudes, beliefs, and sentiments that give order and meaning to a political process and govern political behavior.\n• **The 3 Models of Political Culture (Almond & Verba, 1963):**\n  1. **Parochial Culture:** Citizens have **low awareness** of the political system, institutions, and their own rights/duties. The political role of citizens is **insignificant** (people only care about narrow family/tribal concerns).\n  2. **Subject Culture:** Citizens have high awareness of the political system and laws, but view themselves as **passive subjects** (minimal input participation). Most compatible with **centralized, authoritarian systems**.\n  3. **Participant Culture:** Citizens have high awareness, actively engage in inputs (voting, debate, civic associations), influence public policy, and view themselves as **active democratic participants**. Most compatible with **democratic political structures**!",
+            "om": "• **Aadaalee Siyaasaa 3n (Almond & Verba, 1963 — Fuula 18):**\n  1. **Parochial Culture:** Hubannoo fi gaheen siyaasaa lammataa **baay'ee xiqqaa (insignificant)** kan ta'e.\n  2. **Subject Culture:** Lammileen seera ni beeku garuu siyaasa keessatti **harkifatoo (passive)** dha; sirna abbaa irree (*authoritarian*) waliin deema.\n  3. **Participant Culture:** Lammileen hubannoo guddaa qabu, **dammaqinaan hirmaatu**, mari'atu; sirna **demokraasii** waliin deema!",
+            "am": "• **3ቱ የፖለቲካ ባሕሎች (Almond & Verba, 1963 — ገጽ 18)፦**\n  1. **Parochial Culture፦** ዜጎች ስለ ፖለቲካ ሥርዓቱ ያላቸው ግንዛቤና ሚና **እጅግ ዝቅተኛ (insignificant)** የሆነበት።\n  2. **Subject Culture፦** ዜጎች ሕጉን ያውቃሉ ነገር ግን ተሳትፏቸው **ተገብሮ (passive)** ነው፤ ከፈላጭ ቆራጭ (*authoritarian*) ሥርዓት ጋር ይሄዳል።\n  3. **Participant Culture፦** ዜጎች ከፍተኛ ግንዛቤ አላቸው፣ **በንቃት ይሳተፋሉ**፤ ከ**ዲሞክራሲያዊ** ሥርዓት ጋር ይጣጣማል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Which political culture is most compatible with centralized authoritarian regimes? ➔ **Subject Culture**! Which is most compatible with democracy? ➔ **Participant Culture** (Page 18)!",
+          "om": "🦅 Furtuu Qormaataa: Sirna abbaa irree (authoritarian) waliin kan deemu: **Subject Culture**! Demokraasii waliin kan deemu: **Participant Culture** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ ከአምባገነን (authoritarian) ሥርዓት ጋር የሚጣጣመው፦ **Subject Culture**! ከዲሞክራሲ ጋር የሚጣጣመው፦ **Participant Culture** ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "civics_ch1_m1",
+        "claim": {
+          "en": "Myth #1: 'Ethics and law are synonymous, and any action that is legal is automatically morally good.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Naamusni fi seerri tokkuma, kanaafuu wanti seera qabeessa ta'e hundi naamusaan gaariidha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ሥነ-ምግባር እና ሕግ አንድ ናቸው፣ ስለዚህ ሕጋዊ የሆነ ነገር ሁሉ በሞራል ጥሩ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 15 outlines 5 disconnections! Historically, slavery and racial apartheid were legal under state law, but deeply unethical and immoral! Furthermore, ethics guides our conscience through reason, whereas law relies on external state coercion!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 15 sababoota 5 tarreessa! Seenaa keessatti garbummaan seeraan eeyyamamaa ture garuu gonkumaa naamus-dhablummaadha! Naamusni sammuudhaan hoogganama, seerri immoo humna mootummaatiin dirqisiifama!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ገጽ 15 አምስት መለያዎችን ያስቀምጣል! በታሪክ ባርነትና አፓርታይድ በሕግ የተፈቀዱ ነበሩ ነገር ግን ፍጹም ኢ-ሞራላዊ ናቸው! ሥነ-ምግባር በሕሊና ሲመራ፣ ሕግ በመንግሥት አስገዳጅነት ይፈጸማል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Minimal vs. Maximal, Ethics vs. Morality & Political Cultures",
+        "prompt": {
+          "en": "(1) Contrast minimalist vs. maximalist civic education. (2) Explain why morality is praxis while ethics is theory. (3) Name Almond & Verba's 3 political cultures.",
+          "om": "(1) Minimalist fi maximalist civic education adda baasi. (2) Morality'n maaliif praxis, ethics'n maaliif theory ta'e? (3) Aadaalee siyaasaa Almond & Verba 3n himi.",
+          "am": "(1) Minimalist እና Maximalist የሥነ-ዜጋ ትምህርትን አነጻጽር። (2) Morality ለምን praxis፣ Ethics ለምን theory እንደሆነ አብራራ። (3) 3ቱን የአልሞንድ እና ቨርባ የፖለቲካ ባሕሎች ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Minimalist:** Teacher-centered, classroom-based, examination-driven; **Maximalist:** Skills-based, interactive, lifelong active democratic participation.\n(2) **Morality** is actual conduct/action in life (**praxis**); **Ethics** is the systematic philosophical study and evaluation of that conduct (**theory**).\n(3) **Parochial, Subject, and Participant** political cultures.",
+          "om": "✅ (1) **Minimalist:** Daree fi qormaata qofaaf; **Maximalist:** Beekumsa, dandeettii fi hirmaannaa lammummaa qabatamaa jireenya guutuu.\n(2) **Morality** = gocha qabatamaa (**praxis**); **Ethics** = qorannoo falaasamaa (**theory**).\n(3) **Parochial, Subject, fi Participant**.",
+          "am": "✅ (1) **Minimalist፦** ለመምህርና ለፈተና ፍጆታ ብቻ፤ **Maximalist፦** ዕውቀትን፣ ክህሎትንና የሕይወት ዘመን ንቁ ተሳትፎን ያካተተ።\n(2) **Morality** = የተግባር ምግባር (**praxis**)፤ **Ethics** = የፍልስፍና ጥናት (**theory**)።\n(3) **Parochial, Subject, እና Participant**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "SNIE 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 5: Inclusion for Peace, Democracy and Development",
+      "om": "Boqonnaa 5: Hammattummaa Nagaa, Dimokraasii fi Misoomaaf",
+      "am": "ምዕራፍ 5፡ አካታችነት ለሰላም፣ ለዲሞክራሲ እና ለልማት"
+    },
+    "mission": {
+      "en": "Master Inclusion for Peace (creating mutual understanding, horizontal inequalities as sources of conflict, sustaining peace), Inclusion for Democracy (schools as democratic ideals, democratic classroom principles), Inclusion for Development (equitable distribution of social/material benefits), and Valuing Diversity (Ethnic, Religious, and Gender diversity).",
+      "om": "Hammattummaa Nagaaf (hubannoo waloo, wal-qixxummaa dhabuun madda walitti bu'iinsaa ta'uu), Hammattummaa Dimokraasiif (manni barumsaa bakka dimokraasiin itti baramu), Hammattummaa Misoomaaf (qabeenya wal-qixa qooduu), fi Garaagarummaa Kabajuu (Saba, Amantii, fi Saala) sirriitti hubadhu.",
+      "am": "አካታችነት ለሰላም (የጋራ መግባባትን መፍጠር፣ አግድም አለመመጣጠን የግጭት መንስኤ መሆኑ)፣ አካታችነት ለዲሞክራሲ (ትምህርት ቤቶች የዲሞክራሲ መማሪያ መሆናቸው)፣ አካታችነት ለልማት (ማኅበራዊና ቁሳዊ ጥቅሞችን በፍትሐዊነት ማከፋፈል)፣ እና ብዝኃነትን ማክበርን (ብሔር፣ ሃይማኖት እና ጾታ) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 5 covers the socio-political impact of inclusion! Exam questions focus on how horizontal educational inequalities undermine social cohesion and mobilize marginalized groups for conflict, how democratic schools treat students as active co-creators of learning, and how ethnic and religious conflicts arise from disrespect and exclusion rather than diversity itself.",
+      "om": "Boqonnaan 5 dhiibbaa siyaasaa fi hawaasummaa hammattummaa qorata! Wal-qixxummaa dhabuun barnootaa akkamitti walitti bu'iinsa akka kakaasu, manni barumsaa dimokraatawaan akkamitti barattoota akka hirmaachisu, fi garaagarummaan sabaa fi amantii akkamitti nagaa fi misoomaaf akka gargaaru qoratama.",
+      "am": "ምዕራፍ 5 የአካታችነትን ማኅበራዊና ፖለቲካዊ ፋይዳ ይዳስሳል! በትምህርት ዕድል ላይ የሚታይ አለመመጣጠን እንዴት ማኅበራዊ ትስስርን እንደሚያላላና ለግጭት እንደሚዳርግ፣ ዲሞክራሲያዊ ት/ቤቶች ተማሪዎችን እንዴት እንደሚያሳትፉ፣ እና የብሔርና የሃይማኖት ብዝኃነትን ማክበር ለሰላምና ለልማት ያለውን ጠቀሜታ ያብራራል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🕊️",
+        "title_en": "1. Inclusion for Peace: Definition, Sources of Conflict (Horizontal Inequalities) & Sustaining Peace",
+        "title_om": "1. Hammattummaa Nagaaf: Hiika, Maddoota Walitti Bu'iinsaa fi Nagaa Eeguu",
+        "title_am": "1. አካታችነት ለሰላም፦ ትርጉም፣ የግጭት መንስኤዎች (አግድም አለመመጣጠን) እና ሰላምን ማስቀጠል"
+      },
+      {
+        "icon": "🗳️",
+        "title_en": "2. Inclusion for Democracy: Democratic Schools & Principles for Inclusive Practices",
+        "title_om": "2. Hammattummaa Dimokraasiif: Manneen Barnootaa Dimokraatawaa fi Qajeeltoowwan",
+        "title_am": "2. አካታችነት ለዲሞክራሲ፦ ዲሞክራሲያዊ ት/ቤቶች እና የአካታችነት መርሆዎች"
+      },
+      {
+        "icon": "📈",
+        "title_en": "3. Inclusion for Development: Social Inclusion & Equitable Distribution of Benefits",
+        "title_om": "3. Hammattummaa Misoomaaf: Hammattummaa Hawaasaa fi Qoodinsa Qabeenyaa",
+        "title_am": "3. አካታችነት ለልማት፦ ማኅበራዊ አካታችነት እና ፍትሐዊ የጥቅም ክፍፍል"
+      },
+      {
+        "icon": "🌈",
+        "title_en": "4. Respecting and Valuing Diversity: Ethnic, Religious & Gender Dimensions",
+        "title_om": "4. Garaagarummaa Kabajuu: Saba, Amantii fi Saala",
+        "title_am": "4. ብዝኃነትን ማክበር፦ የብሔር፣ የሃይማኖት እና የጾታ ገጽታዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test",
+      "question": {
+        "en": "Why does exclusion in education lead to social conflict and instability?",
+        "om": "Maaliif qoodinsi/dhiibbaan barnootaa gara walitti bu'iinsa hawaasaatti geessa?",
+        "am": "በትምህርት ላይ የሚደረግ መገለል ለምን ወደ ማኅበራዊ ግጭትና አለመረጋጋት ያመራል?"
+      },
+      "options": [
+        "A) Because it creates horizontal inequalities that undermine social cohesion and mobilize marginalized groups.",
+        "B) Because education has no relationship with peace.",
+        "C) Because schools are isolated from communities.",
+        "D) Because diversity is naturally violent."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A! Page 130 states that educational exclusion is the consequence of severe horizontal inequalities that undermine social cohesion and underpin grievances that mobilize groups for conflict!",
+        "om": "✅ Deebii Sirrii: A! Fuula 130 irratti: Qoodinsi barnootaa wal-qixxummaa dhabuu waan uumuuf, tokkummaa hawaasaa laaffisee mormii fi walitti bu'iinsa kakaasa!",
+        "am": "✅ ትክክለኛ መልስ፡ A! ገጽ 130 ላይ እንደተገለጸው፡ በትምህርት መገለል ማኅበራዊ ትስስርን የሚያላሉና የተገለሉ ወገኖች ለግጭት እንዲነሳሱ የሚያደርጉ አግድም አለመመጣጠኖችን ይፈጥራል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "incl_ch5_l1",
+        "title": {
+          "en": "Lesson 1: Inclusion for Peace, Democracy and Development",
+          "om": "Barnoota 1: Hammattummaa Nagaa, Dimokraasii fi Misoomaaf",
+          "am": "ትምህርት 1፡ አካታችነት ለሰላም፣ ለዲሞክራሲ እና ለልማት"
+        },
+        "real_life_hook": {
+          "en": "As UNESCO's constitution famously proclaims, 'Since wars begin in the minds of men, it is in the minds of men that the defenses of peace must be constructed.' Inclusive education constructs these defenses by building mutual respect, democratic values, and shared prosperity across all diversities (Page 131).",
+          "om": "Akkuma heera UNESCO keessatti ibsame, 'Waraanni sammuu namaa keessatti waan jalqabuuf, eegumsi nagaas sammuu namaa keessatti ijaaramuu qaba.' Barnoonni hammataan kabaja waloo fi dimokraasii ijaaruun kana dhugoomsa.",
+          "am": "የUNESCO ሕገ-መንግሥት እንደሚለው፣ 'ጦርነት በሰው ልጅ አእምሮ ውስጥ ስለሚጀመር፣ የሰላም ግንቦችም መገንባት ያለባቸው በሰው ልጅ አእምሮ ውስጥ ነው።' አካታች ትምህርት የጋራ መከባበርንና ዲሞክራሲን በማስተማር ይህንን እውን ያደርጋል።"
+        },
+        "key_points": [
+          {
+            "badge": "🕊️ 5.1 Inclusion for Peace (Pages 129–133)",
+            "en": "• Peace is mutual understanding and positive relationships between heterogeneous groups living in harmony with mutual respect.\n• **Sources of Conflict:** Selfishness, greed, exploitation, and discrimination. **Horizontal inequalities** in education and resources cut people off from full participation, creating grievances that mobilize groups for violent conflict.\n• **Sustaining Peace:** Reaffirming human rights, fostering social resilience, and protecting civil society.",
+            "om": "Nagaan kabaja waloo fi wal-hubannoo dha. Qoodinsi barnootaa fi dinagdee (*horizontal inequalities*) madda walitti bu'iinsaati. Nagaa itti fufsiisuuf mirga namoomaa mirkaneessuu, jabeenya hawaasaa guddisuu fi hawaasa sivilii eeguu barbaachisa.",
+            "am": "ሰላም ማለት የጋራ መከባበርና አብሮ መኖር ነው። በትምህርትና በሀብት ላይ የሚታይ አግድም አለመመጣጠን (*horizontal inequalities*) የግጭት መንስኤ ነው። ሰላምን ለማስቀጠል የሰብዓዊ መብቶችን ማረጋገጥና የማኅበረሰብ ጽናትን ማጠናከር ያስፈልጋል።"
+          },
+          {
+            "badge": "🗳️ 5.2 Inclusion for Democracy (Pages 134–135)",
+            "en": "• Democracy is the rule of the people, by the people, for the people (where 'people' means ALL human beings regardless of diversities).\n• **Democratic Schools:** Treat democracy as both a **goal and a method of instruction**; students are active co-creators of their learning rather than passive recipients.",
+            "om": "Dimokraasiin jechuun bulchiinsa uummataa, uummataan, uummataaf ta'uu dha; 'uummata' jechuun namoota hunda garaagarummaa isaanii osoo hin ilaalin jechuu dha. Manni barumsaa dimokraatawaan barattoota akka hirmaattota dammaqootti (*active co-creators*) ilaala.",
+            "am": "ዲሞክራሲ ማለት የሕዝብ፣ በሕዝብ እና ለሕዝብ የሆነ አስተዳደር ነው፤ 'ሕዝብ' ማለት ልዩነታቸው ሳይለይ ሁሉንም ሰዎች ያካትታል። ዲሞክራሲያዊ ት/ቤቶች ተማሪዎችን የትምህርታቸው ንቁ ተሳታፊዎችና ፈጣሪዎች (*active co-creators*) አድርገው ይመለከቷቸዋል።"
+          },
+          {
+            "badge": "📈 5.3 Inclusion for Development (Pages 135–137)",
+            "en": "• Development is positive growth where social and material benefits are **equitably distributed** across divides in society.\n• **Social Inclusion:** Enhances capabilities, social cohesion, and solidarity; ensures that all marginalized groups have a voice and power in development processes.",
+            "om": "Misooma jechuun qabeenyi fi faayidaan hawaasa hundaaf wal-qixa yoo qoodamedha (*equitably distributed*). Hammattummaan hawaasaa dandeettii, tokkummaa fi deeggarsa waloo guddisuun gareewwan dhiibamoo hundi sagalee fi aangoo adeemsa misoomaa keessatti akka qabaatan mirkaneessa.",
+            "am": "ልማት ማለት ጥቅሞች በኅብረተሰቡ ውስጥ በፍትሐዊነት ሲከፋፈሉ (*equitably distributed*) ነው። ማኅበራዊ አካታችነት ችሎታን፣ ማኅበራዊ ትስስርንና አንድነትን ያጎለብታል፤ ሁሉም የተገለሉ ቡድኖች በልማት ሂደት ድምፅና ሥልጣን እንዲኖራቸው ያረጋግጣል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Inclusive development ensures that marginalized and excluded groups are **stakeholders** in development processes, preventing social exclusion and ensuring sustainability (Page 136).",
+          "om": "🦅 Furtuu Qormaataa: Misooma hammataa keessatti gareewwan dhiibamoon abbaa qoodaa (*stakeholders*) ta'uun hirmaatu!",
+          "am": "🦅 የፈተና ቁልፍ፦ በአካታች ልማት ውስጥ የተገለሉ የኅብረተሰብ ክፍሎች የልማቱ ባለድርሻ አካላት (*stakeholders*) ይሆናሉ!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Inclusion for Peace, Democracy & Development)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) Define positive peace. (2) Explain why horizontal inequality causes conflict. (3) What distinguishes a democratic school?",
+          "om": "(1) Nagaa qabatamaa (positive peace) ibsi. (2) Wal-dhabdeen maaliif dhalata? (3) Manni barumsaa demokraatawaan maaliin beekama?",
+          "am": "(1) አዎንታዊ ሰላም (positive peace) ማለት ምን ማለት ነው? (2) አግድም አለመመጣጠን (horizontal inequality) ለምን ግጭትን ያስከትላል? (3) ዴሞክራሲያዊ ትምህርት ቤት በምን ይለያል?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Positive Peace:** Mutual understanding, social justice, and harmony between diverse groups living with mutual respect (not just the absence of war).\n(2) **Horizontal Inequality:** Disparities across groups in wealth and political voice generate collective grievances leading to violence.\n(3) **Democratic School:** Treats democracy as both goal and instructional method, fostering active student co-creation.",
+          "om": "✅ (1) **Positive Peace:** Wal-hubannoo, haqa hawaasaa fi kabaja waliinii.\n(2) **Horizontal Inequality:** Qabeenyaa fi carraa wal-qixa dhabuun haaloo fi waraana fida.\n(3) **Democratic School:** Demokraasii akka mala barsiisuutti kan fayyadamuudha.",
+          "am": "✅ (1) **አዎንታዊ ሰላም (Positive Peace)፦** የጦርነት አለመኖር ብቻ ሳይሆን ማኅበራዊ ፍትሕ፣ መከባበርና እርስ በእርስ መተሳሰብ ሲኖር ነው።\n(2) **Horizontal Inequality፦** በማኅበረሰቦች መካከል ያለው የሀብትና የሥልጣን ልዩነት ቅሬታን ፈጥሮ ወደ ግጭት ይመራል።\n(3) **ዴሞክራሲያዊ ትምህርት ቤት፦** ዴሞክራሲን እንደ ማስተማሪያ ዘዴ የሚጠቀምና የተማሪዎችን ንቁ ተሳትፎ የሚያረጋግጥ ነው።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Inclusive Development Stakeholders)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a peer why modern development experts state that excluded groups must become \"stakeholders\" rather than mere recipients of aid.",
+          "om": "Gareewwan dhiibamoon maaliif qooda-fudhattoota (stakeholders) ta'uu qabu?",
+          "am": "የተገለሉ የኅብረተሰብ ክፍሎች የእርዳታ ተቀባይ ብቻ ሳይሆኑ የልማቱ \"ባለድርሻ\" (stakeholders) መሆን አለባቸው የሚባለው ለምን እንደሆነ ለጓደኛህ አስረዳ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Because top-down charitable aid creates dependency and fails to address power imbalances. When marginalized groups are genuine stakeholders with decision-making power, development becomes sustainable, equitable, and locally owned.",
+          "om": "✅ Gargaarsi qofti hirkattummaa waan fiduuf; yoo aangoo murtee qabaatan garuu misoomni waaraa fi haqa qabeessa ta'a.",
+          "am": "✅ እርዳታ ብቻ ጥገኝነትን ስለሚፈጥርና የሥልጣን አለመመጣጠንን ስለማይፈታ ነው። ውሳኔ ሰጪ ባለድርሻ ሲሆኑ ግን ልማቱ ዘላቂና ፍትሐዊ ይሆናል።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Designing an Inclusive Community Project)",
+        "can_skip": true,
+        "prompt": {
+          "en": "A regional water development program is being designed for a multi-ethnic woreda. Propose 3 inclusive governance steps to ensure equitable resource sharing and conflict prevention.",
+          "om": "Pirojektii bishaanii aanaa saba adda addaa qabuuf qophaa'u keessatti wal-qixxummaa fi nagaa eegsisuuf tarkaanfii 3n kamiin fudhatama?",
+          "am": "ብዝኃ-ብሔር ባለበት ወረዳ ውስጥ ለሚዘጋጅ የውሃ ልማት ፕሮጀክት ፍትሐዊ ተጠቃሚነትን ለማረጋገጥና ግጭትን ለመከላከል 3 አካታች የአስተዳደር እርምጃዎችን አቅርብ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Form an inclusive water management committee with proportional representation of all ethnic groups and women, (2) Jointly map water access points to avoid horizontal favoritism, and (3) Establish a local elder-led grievance mechanism to resolve boundary disputes before escalation.",
+          "om": "✅ (1) Koree bishaanii hunda hirmaachise ijaaruu, (2) Iddoo bishaanii wal-qixa qooduu, (3) Koree araara jaarsolii hundeessuu.",
+          "am": "✅ (1) ሁሉንም ብሔሮችና ሴቶችን ያካተተ የውሃ አስተዳደር ኮሚቴ ማቋቋም፣ (2) አድልዎ እንዳይኖር የውሃ ማከፋፈያ ቦታዎችን በጋራ መወሰን፣ (3) አለመግባባቶች ሲፈጠሩ በሀገር ሽማግሌዎች የሚፈቱበትን ሥርዓት መዘርጋት።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "incl_ch5_m1",
+        "claim": {
+          "en": "Myth #1: Inclusion is solely a specialized educational concept designed for students with physical wheelchair disabilities.",
+          "om": "Hubannoo Dogoggoraa #1: Hammattummaan (Inclusion) barattoota miilaan socho'uu hin dandeenye qofaaf kan qophaa'edha.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ አካታችነት (Inclusion) ለአካል ጉዳተኛ ተማሪዎች ብቻ ተብሎ የተዘጋጀ የትምህርት ጽንሰ-ሐሳብ ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Module Chapter 5 states inclusion is a broad social, political, and human rights imperative ensuring all marginalized groups (gender, poverty, minorities, learning differences) equitably participate in peace, democracy, and development!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Hammattummaan barnoota qofa osoo hin taane, mirga namoomaa fi misooma hunda galeessaa kan dubartoota, hiyyeeyyii fi gareewwan dhiibamoo hunda of keessatti qabatudha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሞጁሉ ምዕራፍ 5 እንደሚያስቀምጠው አካታችነት ሰፊ ማኅበራዊና ዴሞክራሲያዊ መርህ ሲሆን፣ ሁሉንም የተገለሉ የኅብረተሰብ ክፍሎች (ድሆችን፣ ሴቶችን፣ አናሳዎችን) በሰላምና በልማት ውስጥ እኩል ተሳታፊ ማድረግን ይመለከታል!"
+        }
+      },
+      {
+        "id": "incl_ch5_m2",
+        "claim": {
+          "en": "Myth #2: Severe horizontal inequalities in resource distribution and education have no impact on armed conflict.",
+          "om": "Hubannoo Dogoggoraa #2: Qabeenyaa fi carraa barumsaa wal-qixa dhabuun (horizontal inequality) waraana hin fidu.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ በሀብት ክፍፍልና በትምህርት ዕድል ላይ የሚታዩ ከፍተኛ ልዩነቶች (horizontal inequalities) ለግጭትና ጦርነት መነሻ አይሆኑም።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Module Page 131 emphasizes: Horizontal inequalities across cultural groups create deep grievances, resentment, and systemic marginalization that political actors mobilize into violent conflict!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 131 akka ibsutti: Qabeenyaa fi aangoo wal-qixa dhabuun haaloo fi dhiibbaa uumuun gara waraanaa fi jeequmsaatti geessa!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሞጁሉ ገጽ 131 እንደሚያስረዳው በማኅበረሰቦች መካከል የሚፈጠሩ የሀብትና የሥልጣን አለመመጣጠኖች (horizontal inequalities) ከፍተኛ ቅሬታን ፈጥረው ወደ ደም አፋሳሽ ግጭት ያመራሉ!"
+        }
+      },
+      {
+        "id": "incl_ch5_m3",
+        "claim": {
+          "en": "Myth #3: In democratic inclusive schools, students are passive recipients whose sole duty is memorizing curricula without speaking.",
+          "om": "Hubannoo Dogoggoraa #3: Mana barumsaa demokraatawaa keessatti barattoonni cal-jedhanii qabiyyee barumsaa qofa sammuutti qabatu.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ በዴሞክራሲያዊ አካታች ትምህርት ቤቶች ውስጥ ተማሪዎች ያለተሳትፎ ዝም ብለው ሥርዓተ-ትምህርትን የሚሸመድዱ ተገብሮ ተቀባዮች ናቸው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Democratic schools treat democracy as both a GOAL and a METHOD! Students are active co-creators of their educational experience, collaborating in critical dialogue and shared governance.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Manni barumsaa demokraatawaa demokraasii akka kaayyoo fi akka mala barsiisuutti fayyadama; barattoonni marii bilisaa keessatti qooda qabu!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ዴሞክራሲያዊ ትምህርት ቤቶች ዴሞክራሲን እንደ ግብም እንደ ማስተማሪያ ዘዴም ይጠቀሙበታል፤ ተማሪዎች ንቁ ተሳታፊና አብረው የሚፈጥሩ (co-creators) እንጂ ተገብሮ አድማጮች አይደሉም!"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Motivation and Emotions",
+      "om": "Boqonnaa 4: Kakka'umsaa fi Miira (Motivation and Emotions)",
+      "am": "ምዕራፍ 4፡ ተነሳሽነት እና ስሜት (Motivation and Emotions)"
+    },
+    "mission": {
+      "en": "Master Intrinsic vs. Extrinsic Motivation, the 6 Theories of Motivation (Instinct, Drive-Reduction/Homeostasis, Arousal, Incentive, Cognitive, and Maslow's 5-Level Hierarchy of Needs), the 4 Conflicts of Motives (Approach-Approach, Avoidance-Avoidance, Approach-Avoidance, Multiple Approach-Avoidance), the 3 Elements of Emotion, and the 3 Theories of Emotion (James-Lange, Cannon-Bard, Schachter-Singer).",
+      "om": "Garaagarummaa Intrinsic fi Extrinsic Motivation, Tiyooriwwan Kakka'umsaa 6n (Instinct, Drive-Reduction, Arousal, Incentive, Cognitive, fi Maslow's Hierarchy), Walitti Bu'iinsa Fedhii 4n, Kutaalee Miiraa 3n fi Tiyooriwwan Miiraa 3n (James-Lange, Cannon-Bard, Schachter-Singer) sirriitti hubadhu.",
+      "am": "ውስጣዊና ውጫዊ ተነሳሽነትን (Intrinsic vs. Extrinsic)፣ 6ቱን የተነሳሽነት ንድፈ-ሐሳቦች (የማስሎውን 5 የፍላጎት እርከኖች ጨምሮ)፣ 4ቱን የፍላጎት ግጭቶች፣ 3ቱን የስሜት አካላት እና 3ቱን የስሜት ንድፈ-ሐሳቦች (James-Lange, Cannon-Bard, Schachter-Singer) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Both 'motive' and 'emotion' come from the Latin word 'movere', meaning 'to move'. Motivation is what initiates, directs, and sustains our actions to meet physical or psychological needs, while Emotion is the feeling aspect of consciousness uniting physiology, behavior, and cognitive labeling. Chapter 4 is heavily tested on both the Haramaya Midterm and COC Entrance exams!",
+      "om": "Jechootni 'motive' fi 'emotion' jedhan lamaanuu jecha Laatiinii 'movere' ('sochoosuu / to move') jedhu irraa dhufan. Motivation gocha keenya kan jalqabsiisu, kallattii qabsiisuu fi itti fufsiisudha; Emotion immoo kutaalee qaamaa, amalaa fi sammuu kan of keessaa qabudha.",
+      "am": "'Motive' እና 'Emotion' የሚሉት ሁለቱም ቃላት 'movere' ('ማንቀሳቀስ / to move') ከሚለው የላቲን ቃል የመጡ ናቸው። ተነሳሽነት (Motivation) ተግባራትን የሚያስጀምር፣ አቅጣጫ የሚያስይዝና የሚያስቀጥል ኃይል ሲሆን፣ ስሜት (Emotion) ደግሞ አካላዊ፣ ባህሪያዊና አእምሯዊ ገጽታዎች አሉት።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🔥",
+        "title_en": "1. Definition, Intrinsic vs. Extrinsic & Early Motivation Theories (Instinct, Drive-Reduction, Arousal, Incentive)",
+        "title_om": "1. Hiika, Intrinsic vs. Extrinsic fi Tiyooriwwan Kakka'umsaa (Instinct, Drive-Reduction, Arousal, Incentive)",
+        "title_am": "1. ትርጉም፣ ውስጣዊና ውጫዊ ተነሳሽነት እና የተነሳሽነት ንድፈ-ሐሳቦች"
+      },
+      {
+        "icon": "🔺",
+        "title_en": "2. Cognitive Approach & Maslow's 5-Tier Hierarchy of Needs",
+        "title_om": "2. Ilaalcha Cognitive fi Sadarkaalee Fedhii Abraham Maslow 5n",
+        "title_am": "2. የእውቀት አመለካከት እና የአብርሃም ማስሎው 5 የፍላጎት እርከኖች"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "3. The 4 Types of Conflict of Motives (Approach / Avoidance)",
+        "title_om": "3. Gosoota Walitti Bu'iinsa Fedhii 4n (Conflict of Motives)",
+        "title_am": "3. 4ቱ የፍላጎት ግጭት ዓይነቶች (Conflict of Motives)"
+      },
+      {
+        "icon": "💓",
+        "title_en": "4. Emotion: 3 Elements & 3 Theories (James-Lange, Cannon-Bard, Schachter-Singer)",
+        "title_om": "4. Miira (Emotion): Kutaalee 3n fi Tiyooriwwan 3n (James-Lange, Cannon-Bard, Schachter-Singer)",
+        "title_am": "4. ስሜት (Emotion)፦ 3ቱ አካላት እና 3ቱ ንድፈ-ሐሳቦች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2021 COC Entrance Q18)",
+      "question": {
+        "en": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 18 asked: 'Which one of the following is TRUE about Abraham Maslow's hierarchy of needs theory of motivation?'",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa bara 2021 Gaaffii 18 irratti: 'Waa'ee tiyoorii sadarkaa fedhii Abraham Maslow (Maslow's hierarchy of needs) keessaa kamtu DHUGAADHA?' jedhamee gaafatame.",
+        "am": "በ2021 የሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ጥያቄ 18 ላይ፦ 'ስለ አብርሃም ማስሎው የፍላጎት እርከን ንድፈ-ሐሳብ (Maslow's hierarchy of needs) እውነት የሆነው የቱ ነው?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) Highest-order needs must be satisfied before lowest-order needs.",
+        "B) Safety needs are the lowest and most fundamental biological needs.",
+        "C) Needs at the lowest level must be at least partially satisfied before people can be motivated by higher-level needs.",
+        "D) Esteem needs come immediately after physiological needs."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! On Page 46 of the module, Maslow states that needs at the lowest level (Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualization) must be at least partially satisfied before a person is motivated by higher-level needs!",
+        "om": "✅ Deebii Sirrii: C! Fuula 46 moojulii irratti Maslow fedhiin sadarkaa gadii (Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualization) yoo xiqqaate gartokkeen guutamuu qaba jedha!",
+        "am": "✅ ትክክለኛ መልስ፡ C! በሞጁሉ ገጽ 46 ላይ ማስሎው እንዳስቀመጠው የታችኛው እርከን ፍላጎቶች (Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualization) በከፊልም ቢሆን ሳይሟሉ ወደ ላይኛው እርከን መሸጋገር አይቻልም!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Definition, Types & Approaches to Motivation (Instinct, Drive-Reduction, Arousal, Incentive)",
+          "om": "Barnoota 1: Hiika, Gosootaa fi Tiyooriwwan Kakka'umsaa",
+          "am": "ትምህርት 1፡ የተነሳሽነት ትርጉም፣ ዓይነቶች እና ንድፈ-ሐሳቦች"
+        },
+        "real_life_hook": {
+          "en": "🌡️ Your Body's Thermostat (Homeostasis) vs. Skydiving (Arousal): Drive-Reduction Theory explains why you eat when your blood sugar drops (to reduce tension and restore **Homeostasis**). But why do people ride rollercoasters or watch horror movies when they are bored? **Arousal Theory** explains that when stimulation is too LOW, we actively seek excitement to raise our arousal to an optimal level!",
+          "om": "🌡️ Homeostasis vs. Arousal Theory: Drive-Reduction Theory yeroo beelofnu maaliif akka nyaannu ibsa (dhiphina hir'isuun madaallii qaamaa **Homeostasis** deebisuuf). Garuu namoonni yeroo mukaa'an maaliif fiilmii sodaachisaa ilaalu? **Arousal Theory**'n yeroo si'oominni (stimulation) gadi bu'u, si'oomina dabaluuf akka barbaannu ibsa!",
+          "am": "🌡️ Homeostasis እና Arousal Theory፦ Drive-Reduction Theory ስንራብ ለምን እንደምንበላ ያብራራል (የሰውነትን ሚዛን **Homeostasis** ለመመለስ)። ነገር ግን ሰዎች ሲደብራቸው ለምን አስፈሪ ፊልም ያያሉ? **Arousal Theory** የመነቃቃት መጠናችን በጣም ዝቅ ሲል መነቃቃትን ለመጨመር ተግባራትን እንደምንፈልግ ያብራራል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔥 4.1.1 Definition & Intrinsic vs. Extrinsic Motivation",
+            "en": "• Definition: Motivation (from Latin 'movere' = 'to move') is the factor by which activities are STARTED, DIRECTED, and CONTINUED (sustained) so that physical or psychological needs or wants are met.\n• Two Main Types:\n  1. Intrinsic Motivation: Acting because the act ITSELF is internally rewarding, enjoyable, or satisfying (e.g., studying psychology because you love the subject, or a teacher giving free tutorials because she loves teaching).\n  2. Extrinsic Motivation: Acting because the action leads to an EXTERNAL outcome/reward (e.g., studying only for an 'A' grade, giving a child money for a report card, or working for a cash bonus).",
+            "om": "• Hiika: Motivation (jecha Laatiinii 'movere' = 'sochoosuu') wanta gocha tokko JALQABSIISU, KALLATTII QABSIISU fi ITTI FUFSIISU dha.\n• Gosoota 2n:\n  1. Intrinsic Motivation: Gochichi ofuma isaatiin gammachuu keessoo waan kennuuf hojjechuu (fkn: barnoota sana waan jaallattuuf qo'achuu).\n  2. Extrinsic Motivation: Badhaasa ykn bu'aa ALAA argachuuf hojjechuu (fkn: qabxii 'A' ykn maallaqa argachuuf qofa hojjechuu).",
+            "am": "• ትርጉም፦ ተነሳሽነት (ከላቲን 'movere' = 'ማንቀሳቀስ') ተግባራት የሚጀመሩበት፣ አቅጣጫ የሚይዙበትና የሚቀጥሉበት ኃይል ነው።\n• 2ቱ ዋና ዓይነቶች፦\n  1. Intrinsic Motivation (ውስጣዊ ተነሳሽነት)፦ ድርጊቱ በራሱ ውስጣዊ እርካታና ደስታ ስለሚሰጥ ማከናወን።\n  2. Extrinsic Motivation (ውጫዊ ተነሳሽነት)፦ ውጫዊ ሽልማት (ገንዘብ፣ ውጤት/ደረጃ) ለማግኘት ሲባል ማከናወን።"
+          },
+          {
+            "badge": "⚙️ 4.1.2 Theories of Motivation (Part 1: Instinct, Drive-Reduction, Arousal, Incentive)",
+            "en": "1. Instinct Approaches: Behavior is governed by biologically determined, innate patterns (migrating, nest building, reproduction, territorial protection, curiosity, flight, pugnacity/aggressiveness). Weakness: merely named instincts ('submissive people have the instinct of submission') without explaining WHY, though it highlighted hereditary factors.\n2. Drive-Reduction Approaches ('Push' Theory):\n   • Need (biological requirement like food/water) ➔ creates Psychological Tension / Physical Arousal called a DRIVE ➔ motivates behavior to reduce the drive.\n   • Primary Drives: Innate survival needs (hunger, thirst, sleep).\n   • Secondary (Acquired) Drives: Learned through experience/conditioning (need for money, social approval).\n   • Homeostasis: The body's tendency to maintain a balanced steady-state (like a house thermostat).\n3. Arousal Approaches (Beyond Drive-Reduction): People aim to maintain an OPTIMAL level of stimulation/excitement. If arousal is too high, we reduce it; if arousal is too LOW (boredom), we seek stimulation to INCREASE it!\n4. Incentive Approaches ('Pull' Theory): Motivation stems from the desire to attain external rewards/stimuli (grades, money, affection, appetizing dessert). Works together with Drive-Reduction: internal drives PUSH us, while external incentives PULL us!",
+            "om": "1. Instinct Approaches: Amalli dhalootaan (innate/hereditary) murtaa'a. Hanqina: maqaa moggaasuu malee sababa hin ibsine.\n2. Drive-Reduction Approaches ('Push' Theory):\n   • Need (fedhii qaamaa) ➔ dhiphina DRIVE jedhamu uuma ➔ gochaan drive sana hir'isa.\n   • Primary Drives (beela, dheebuu) vs. Secondary Drives (maallaqa, fudhatama hawaasaa).\n   • Homeostasis: Madaallii qaamaa keessoo eeguu (akka thermostat manaatti).\n3. Arousal Approaches: Si'oominni (stimulation) garmalee yoo ol-ka'e ni hir'isna; garmalee yoo gadi-bu'e immoo NI DABALLA!\n4. Incentive Approaches ('Pull' Theory): Badhaasni alaa (incentives) nu harkisa (Drive = Push; Incentive = Pull).",
+            "am": "1. Instinct Approaches፦ ባህሪ በተፈጥሮ የዘር ውርስ (innate patterns) ይመራል ይላል።\n2. Drive-Reduction Approaches ('Push' Theory)፦\n   • Need (ፍላጎት) ➔ ውጥረት (DRIVE) ይፈጥራል ➔ ውጥረቱን ለመቀነስ ወደ ተግባር ይገፋል።\n   • Primary Drives (ረሃብ፣ ጥም) እና Secondary Drives (ገንዘብ፣ ማኅበራዊ ተቀባይነት)።\n   • Homeostasis፦ የሰውነትን ውስጣዊ ሚዛን የመጠበቅ ሂደት (እንደ ቴርሞስታት)።\n3. Arousal Approaches፦ የመነቃቃት መጠን በጣም ሲጨምር እንቀንሰዋለን፤ በጣም ሲቀንስ ደግሞ እንጨምረዋለን!\n4. Incentive Approaches ('Pull' Theory)፦ ውጫዊ ሽልማቶች (incentives) ወደ ተግባር ይስቡናል (Drive = ይገፋል [Push]፤ Incentive = ይስባል [Pull])።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Internal biological tension PUSHING behavior = **Drive-Reduction Theory** (Homeostasis). External appetizing reward PULLING behavior = **Incentive Theory**. Seeking excitement when bored = **Arousal Theory**!",
+          "om": "🦅 Furtuu Qormaataa: Keessoon dhiibuu (Push) = **Drive-Reduction** | Alaan harkisuu (Pull) = **Incentive** | Yeroo mukaa'an si'oomina barbaaduu = **Arousal**!",
+          "am": "🦅 የፈተና ቁልፍ፦ ከውስጥ የሚገፋ (Push) = **Drive-Reduction** | ከውጭ የሚስብ (Pull) = **Incentive** | ሲደብር መነቃቃትን መፈለግ = **Arousal**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Cognitive Approach & Maslow's 5-Tier Hierarchy of Needs",
+          "om": "Barnoota 2: Ilaalcha Cognitive fi Sadarkaalee Fedhii Maslow 5n",
+          "am": "ትምህርት 2፡ የእውቀት አመለካከት እና የማስሎው 5 የፍላጎት እርከኖች"
+        },
+        "real_life_hook": {
+          "en": "🔺 Can a Starving Student Focus on Self-Actualization? According to Abraham Maslow, if a student hasn't eaten in two days (**Physiological Need**) or feels unsafe in a war zone (**Safety Need**), they cannot focus on prestige (**Esteem**) or creative self-fulfillment (**Self-Actualization**)—lower needs must be at least partially met first!",
+          "om": "🔺 Barataan Beela'e Self-Actualization Irratti Xiyyeeffachuu Danda'aa? Abraham Maslow akka jedhutti namni nyaata (Physiological) fi nageenya (Safety) hin argatin kabaja (Esteem) fi Self-Actualization barbaaduu hin danda'u—fedhiin gadii dura guutamuu qaba!",
+          "am": "🔺 የተራበ ተማሪ ስለ Self-Actualization ማሰብ ይችላል? እንደ አብርሃም ማስሎው፣ ምግብ (Physiological) እና ደኅንነት (Safety) ያላገኘ ሰው ስለ ክብር (Esteem) ወይም Self-Actualization መነሳሳት አይችልም—የታችኞቹ ፍላጎቶች በቅድሚያ በከፊልም ቢሆን መሟላት አለባቸው!"
+        },
+        "key_points": [
+          {
+            "badge": "🧠 5. Cognitive & 6. Humanistic Approaches (Abraham Maslow's Pyramid)",
+            "en": "• Cognitive Approaches: Motivation is the result of people's thoughts, beliefs, expectations, and goals (draws the key distinction between intrinsic and extrinsic motivation).\n• Humanistic Approach (Abraham Maslow's Hierarchy of Needs — from BOTTOM [1] to TOP [5]):\n  1. Physiological Needs (Bottom / Lowest): Biological requirements for survival (air, food, water, shelter, clothing, warmth, sex, sleep).\n  2. Safety Needs: Protection from elements, security, order, law, stability, freedom from fear.\n  3. Love and Belongingness Needs: Social needs—friendship, intimacy, trust, acceptance, giving/receiving affection, affiliating with family/friends/groups.\n  4. Esteem Needs (Two Categories): (i) Esteem for oneself (dignity, achievement, mastery, independence) and (ii) Desire for reputation/respect from others (status, prestige).\n  5. Self-Actualization Needs (Top / Highest): Realizing personal potential, self-fulfillment, personal growth, and peak experiences ('becoming everything one is capable of becoming').",
+            "om": "• Cognitive Approach: Kakka'umsi yaada, amantii, eeggannoo (expectations) fi galma namaa irraa madda.\n• Maslow's Hierarchy of Needs (Gadi [1] irraa gara Oliitti [5]):\n  1. Physiological Needs (Hundee/Gadii): Qilleensa, nyaata, bishaan, mana, uffata, hirriba.\n  2. Safety Needs: Nageenya, seera, tasgabbii, sodaa irraa bilisa ta'uu.\n  3. Love and Belongingness Needs: Jaalala, hiriyummaa, maatii fi garee keessatti fudhatama argachuu.\n  4. Esteem Needs (Gosa 2): Kabaja ofiif qaban (achievement, independence) fi kabaja namoota biroo irraa argatan (status, prestige).\n  5. Self-Actualization Needs (Fiixee/Olii): Dandeettii ofii guutummaatti galmaan ga'uu (self-fulfillment).",
+            "am": "• Cognitive Approach፦ ተነሳሽነት ከሰዎች አስተሳሰብ፣ እምነት፣ ግምትና ግብ ይመነጫል።\n• የማስሎው 5 የፍላጎት እርከኖች (ከታች [1] ወደ ላይ [5])፦\n  1. Physiological Needs (መሠረታዊ የታችኛው እርከን)፦ አየር፣ ምግብ፣ ውኃ፣ መጠለያ፣ እንቅልፍ።\n  2. Safety Needs (የደኅንነት ፍላጎት)፦ ጥበቃ፣ ሕግ፣ መረጋጋት፣ ከፍርሃት ነፃ መሆን።\n  3. Love and Belongingness Needs (የፍቅርና የአባልነት ፍላጎት)፦ ጓደኝነት፣ ፍቅር መስጠትና መቀበል፣ የቡድን አባል መሆን።\n  4. Esteem Needs (የክብር ፍላጎት - 2 ክፍሎች)፦ ለራስ የሚሰጥ ክብር (ብቃት፣ ነፃነት) እና ከሌሎች የሚገኝ ክብር (ዝና፣ ደረጃ)።\n  5. Self-Actualization Needs (የመጨረሻው የላይኛው እርከን)፦ የራስን እምቅ አቅም ሙሉ በሙሉ ማውጣትና መጠቀም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Memorize the Pyramid Bottom-to-Top: **P - S - L - E - SA** (Physiological ➔ Safety ➔ Love/Belongingness ➔ Esteem ➔ Self-Actualization)!",
+          "om": "🦅 Tartiiba Gadii-gara-Olii Yaadadhu: **P - S - L - E - SA** (Physiological ➔ Safety ➔ Love ➔ Esteem ➔ Self-Actualization)!",
+          "am": "🦅 ከታች ወደ ላይ ቅደም ተከተሉን አስታውስ፦ **P - S - L - E - SA** (Physiological ➔ Safety ➔ Love ➔ Esteem ➔ Self-Actualization)!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch4_l3",
+        "title": {
+          "en": "Lesson 3: The 4 Types of Conflict of Motives",
+          "om": "Barnoota 3: Gosoota Walitti Bu'iinsa Fedhii 4n (Conflict of Motives)",
+          "am": "ትምህርት 3፡ 4ቱ የፍላጎት ግጭት ዓይነቶች (Conflict of Motives)"
+        },
+        "real_life_hook": {
+          "en": "💔 The Freshman Dating Dilemma (Module Page 48): A freshman girl at Haramaya wants to start dating (attractive/+), but at the same time she is worried that dating will consume her study time and hurt her GPA (unattractive/-). Because ONE single activity (dating) has both positive and negative features, this is an **Approach-Avoidance Conflict**!",
+          "om": "💔 Fakkeenya Moojulii (Fuula 48): Barattuun freshman tokko jaalallee qabachuu barbaaddi (+), garuu yeroo qo'annoo koo na jalaa guba jettee sodaatti (-). Wanti TOKKO (dating) amala gaarii (+) fi badaa (-) walitti qabaachuu isaa irraa kan ka'e kun **Approach-Avoidance Conflict** jedhama!",
+          "am": "💔 የፍሬሽማን ተማሪዋ ምሳሌ (ገጽ 48)፦ አንዲት የፍሬሽማን ተማሪ የፍቅር ግንኙነት መጀመር ትፈልጋለች (+)፣ በተመሳሳይ ጊዜ ግን የጥናት ጊዜዬን ይሻማብኛል ብላ ትሰጋለች (-)። አንድ ነጠላ ጉዳይ ሁለቱንም (ጥሩና መጥፎ ገጽታ) ስለያዘ ይህ **Approach-Avoidance Conflict** ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 4.1.3 The 4 Basic Types of Motivational Conflicts",
+            "en": "1. Approach-Approach Conflict (+ / +): Choosing between TWO DESIRABLE alternatives (e.g., going to a movie OR going to a concert).\n2. Avoidance-Avoidance Conflict (- / -): Forced to choose between TWO UNDESIRABLE alternatives ('caught between a rock and a hard place' — e.g., forced either to sell the family home OR to declare bankruptcy).\n3. Approach-Avoidance Conflict (+ / - in ONE goal): A SINGLE event or activity has BOTH attractive and unattractive features (e.g., a freshman wanting to start dating [+] but fearing it will consume study time [-]).\n4. Multiple Approach-Avoidance Conflict (+ / - across TWO OR MORE goals): Choosing between two or more alternatives where EACH option has both positive and negative features (e.g., Job A has high salary [+] but long hours and miserable climate [-], while Job B has great climate and advancement [+] but lower pay and unpredictable schedule [-]).",
+            "om": "1. Approach-Approach Conflict (+ / +): Wantoota GAARII/JAALLATAMOO lama keessaa tokko filachuu (fkn: fiilmii ykn koonsartii).\n2. Avoidance-Avoidance Conflict (- / -): Wantoota HADHAAWOO/HIN BARBAACHISNE lama keessaa tokko dirqamaan filachuu (fkn: mana maatii gurguruu ykn kasaaraa labsachuu).\n3. Approach-Avoidance Conflict (Wanta TOKKO keessatti + / -): Wanti TOKKO faayidaa (+) fi miidhaa (-) yeroo qabaatu (fkn: jaalallee jalqabuu [+] garuu yeroo qo'annoo gubuu [-]).\n4. Multiple Approach-Avoidance Conflict (Filannoo LAMA YKN OL keessatti + / -): Filannoowwan lama ykn isaa ol ta'anii tokkoon tokkoon isaanii faayidaa (+) fi miidhaa (-) yeroo qabaatan (fkn: Hojii A fi Hojii B).",
+            "am": "1. Approach-Approach Conflict (+ / +)፦ ከሁለት ተፈላጊ/ጥሩ አማራጮች አንዱን መምረጥ (ለምሳሌ፦ ፊልም ወይስ ኮንሰርት)።\n2. Avoidance-Avoidance Conflict (- / -)፦ ከሁለት የማይፈለጉ/መጥፎ አማራጮች አንዱን ለመምረጥ መገደድ (ለምሳሌ፦ የቤተሰብ ቤት መሸጥ ወይስ መክሰር)።\n3. Approach-Avoidance Conflict (በአንድ ነገር ላይ + / -)፦ አንድ ነጠላ ድርጊት ጥሩም (+) መጥፎም (-) ገጽታ ሲኖረው (ለምሳሌ፦ ፍቅር መጀመር [+] ግን የጥናት ጊዜ መሻማት [-])።\n4. Multiple Approach-Avoidance Conflict (በሁለትና ከዚያ በላይ አማራጮች ላይ + / -)፦ እያንዳንዳቸው ጥሩና መጥፎ ገጽታ ካላቸው ሁለት ወይም ከዚያ በላይ አማራጮች መካከል መምረጥ (ለምሳሌ፦ በሁለት ሥራዎች መካከል)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Count the options first! ONE option with pros & cons = **Approach-Avoidance**. TWO options that each have pros & cons = **Multiple Approach-Avoidance**!",
+          "om": "🦅 Furtuu Qormaataa: Dura baay'ina filannoo lakkaa'i! Filannoo TOKKO (+ fi -) = **Approach-Avoidance** | Filannoo LAMA (+ fi - qaban) = **Multiple Approach-Avoidance**!",
+          "am": "🦅 የፈተና ቁልፍ፦ መጀመሪያ የአማራጮቹን ብዛት ቁጠር! አንድ አማራጭ (+ እና - ያለው) = **Approach-Avoidance** | ሁለት አማራጮች (እያንዳንዳቸው + እና - ያላቸው) = **Multiple Approach-Avoidance**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch4_l4",
+        "title": {
+          "en": "Lesson 4: Emotion: 3 Elements & 3 Theories (James-Lange, Cannon-Bard, Schachter-Singer)",
+          "om": "Barnoota 4: Miira (Emotion): Kutaalee 3n fi Tiyooriwwan 3n",
+          "am": "ትምህርት 4፡ ስሜት (Emotion)፦ 3ቱ አካላት እና 3ቱ ንድፈ-ሐሳቦች"
+        },
+        "real_life_hook": {
+          "en": "🐕 Facing a Snarling Dog (Module Pages 49–50): When a snarling dog charges at you:\n• **James-Lange** says: Your heart races FIRST, and THEN you feel afraid (*'I am afraid because I am aroused'*).\n• **Cannon-Bard** says: Your thalamus sends signals so your heart races AND you feel fear AT THE EXACT SAME TIME!\n• **Schachter-Singer** says: Your heart races + your mind cognitively appraises the scary dog AT THE SAME TIME, which then produces fear (*'I am aroused in the presence of a scary dog; therefore, I must be afraid'*)!",
+          "om": "🐕 Saree Duttu Arguu (Fuula 49–50):\n• **James-Lange**: Dura onneen kee rukuta, SAN BOODA sodaatta (*'I am afraid because I am aroused'*).\n• **Cannon-Bard**: Rukuttaa onnee fi miirri sodaa ALTOKKOTTI (simultaneously) uumamu!\n• **Schachter-Singer**: Rukuttaa onnee + xiinxalli sammuu (cognitive appraisal) wal-cinaa deemuun miira sodaa uumu!",
+          "am": "🐕 የሚናከስ ውሻ ሲያጋጥምህ (ገጽ 49–50)፦\n• **James-Lange**፦ መጀመሪያ ልብህ ይመታል፣ ከዚያ በኋላ ትፈራለህ (*'I am afraid because I am aroused'*)።\n• **Cannon-Bard**፦ የልብ ምቱና የፍርሃት ስሜቱ በአንድ ጊዜ (simultaneously) ይከሰታሉ!\n• **Schachter-Singer**፦ አካላዊ መነቃቃቱና የአእምሮ ትርጓሜው (cognitive appraisal) ተጣምረው የፍርሃት ስሜትን ይፈጥራሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "💓 4.2.1 Definition & The 3 Elements / Components of Emotion",
+            "en": "• Definition: Emotion is the 'feeling' aspect of consciousness, characterized by physical arousal, outward behavioral expression, and inner awareness of feelings.\n• The 3 Elements of Emotion:\n  1. Physiology of Emotion: Physical arousal created by the SYMPATHETIC NERVOUS SYSTEM (heart rate increases, rapid breathing, dilated pupils, dry mouth).\n  2. Behavior of Emotion: Outward facial expressions, body movements, gestures, and actions (frowning, smiling, fighting, running). Some facial expressions are universal across cultures, while others vary.\n  3. Subjective Experience / Labeling Emotion (Cognitive Component): Interpreting the subjective feeling by retrieving memories, perceiving context, and giving it a label (anger, fear, happiness, disgust)—shaped by language and culture.",
+            "om": "• Hiika: Emotion kutaalee miiraa dammaqiinsa sammuu (feeling aspect of consciousness) ti.\n• Kutaalee Miiraa 3n (3 Elements of Emotion):\n  1. Physiology of Emotion: Jijjiirama qaamaa SYMPATHETIC NERVOUS SYSTEM uumu (rukuttaa onnee dabaluu, hargansuu ariifachuu, afaan goguu).\n  2. Behavior of Emotion: Sochii fuulaa fi qaamaa alaan mul'atu (seequu, nyaara guuruu, fiiguu).\n  3. Subjective Experience / Labeling (Cognitive Component): Miira sanaaf maqaa kennuu (sodaa, aarii, gammachuu).",
+            "am": "• ትርጉም፦ ስሜት (Emotion) የንቃተ-ህሊና የስሜት ገጽታ ነው።\n• 3ቱ የስሜት አካላት (3 Elements)፦\n  1. Physiology of Emotion (አካላዊ)፦ በSYMPATHETIC NERVOUS SYSTEM የሚፈጠር አካላዊ መነቃቃት (የልብ ምት መጨመር፣ የአፍ መድረቅ)።\n  2. Behavior of Emotion (ባህሪያዊ)፦ የፊት ገጽታ፣ የሰውነት እንቅስቃሴና ድርጊት (ፈገግታ፣ መሸሽ)።\n  3. Subjective Experience / Labeling (አእምሯዊ/Cognitive)፦ ለስሜቱ ስም/ትርጉም መስጠት (ፍርሃት፣ ንዴት፣ ደስታ)።"
+          },
+          {
+            "badge": "🧠 4.2.2 The 3 Theories of Emotion (Sequence Comparison)",
+            "en": "1. James-Lange Theory (William James & Carl Lange):\n   • Sequence: Stimulus (snarling dog) ➔ Physiological Arousal (sympathetic fight-or-flight: heart racing, dry mouth) ➔ Emotion (fear).\n   • Key Quote: 'I am afraid because I am aroused; I am embarrassed because my face is red.'\n2. Cannon-Bard Theory (Walter Cannon & Philip Bard):\n   • Sequence: Stimulus ➔ Sub-cortical brain activity (THALAMUS) sends signals SIMULTANEOUSLY to the cerebral cortex (conscious emotion) AND sympathetic nervous system (physiological arousal).\n   • Key Idea: Physical changes alone are not distinct enough to tell emotions apart; fear and bodily arousal happen AT THE SAME TIME!\n3. Schachter-Singer Cognitive Arousal Theory (1962 — Two-Factor Theory):\n   • Sequence: Stimulus ➔ Physiological Arousal + Cognitive Appraisal/Labeling (based on environmental cues) occur together ➔ Emotion (fear).\n   • Key Quote: 'I am aroused in the presence of a scary dog; therefore, I must be afraid.'",
+            "om": "1. James-Lange Theory:\n   • Tartiiba: Stimulus ➔ Physiological Arousal (dura qaamatu socho'a) ➔ Emotion (fear).\n   • Jecha Ijoo: 'Waan onneen koo rukuteefan sodaadhe.'\n2. Cannon-Bard Theory:\n   • Tartiiba: Stimulus ➔ THALAMUS (Sub-cortical brain) ergaa ALTOKKOTTI gara cortex fi sympathetic nervous system erga ➔ Arousal fi Emotion ALTOKKOTTI (simultaneously) uumamu!\n3. Schachter-Singer Cognitive Arousal Theory:\n   • Tartiiba: Stimulus ➔ Physiological Arousal + Cognitive Appraisal (xiinxala naannoo) ➔ Emotion.",
+            "am": "1. James-Lange Theory፦\n   • ቅደም ተከተል፦ Stimulus ➔ አካላዊ መነቃቃት (Physiological Arousal) ➔ ስሜት (Emotion)።\n   • ቁልፍ አባባል፦ 'የፈራሁት ሰውነቴ ስለተነቃቃ ነው።'\n2. Cannon-Bard Theory፦\n   • ቅደም ተከተል፦ Stimulus ➔ ታላመስ (Thalamus) በአንድ ጊዜ ወደ አእምሮ ኮርቴክስና ወደ ነርቭ ሥርዓት መልእክት ይልካል ➔ አካላዊ መነቃቃትና ስሜት በአንድ ጊዜ (simultaneously) ይከሰታሉ!\n3. Schachter-Singer Cognitive Arousal Theory፦\n   • ቅደም ተከተል፦ Stimulus ➔ አካላዊ መነቃቃት + አእምሯዊ ግምገማ (Cognitive Appraisal) ➔ ስሜት (Emotion)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Arousal FIRST, Emotion SECOND = **James-Lange**.\n• Thalamus / Sub-cortical brain / SIMULTANEOUS Arousal & Emotion = **Cannon-Bard**.\n• Environmental Cues + COGNITIVE Appraisal/Labeling = **Schachter-Singer**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Dura Arousal, itti aansee Emotion = **James-Lange**.\n• Thalamus / Altokkotti (Simultaneously) = **Cannon-Bard**.\n• Cognitive Appraisal (Xiinxala sammuu) = **Schachter-Singer**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• መጀመሪያ አካላዊ መነቃቃት፣ ቀጥሎ ስሜት = **James-Lange**።\n• ታላመስ (Thalamus) / ሁለቱም በአንድ ጊዜ = **Cannon-Bard**።\n• አእምሯዊ ግምገማ (Cognitive Appraisal) = **Schachter-Singer**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'According to Drive-Reduction Theory, people sometimes seek to increase their inner tension and arousal when they are bored.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Drive-Reduction Theory akka jedhutti namoonni yeroo mukaa'an si'oomina (arousal) isaanii dabaluuf yaalu.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በDrive-Reduction ንድፈ-ሐሳብ መሠረት ሰዎች ሲደብራቸው ውስጣዊ መነቃቃታቸውን ለመጨመር ይጥራሉ።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Drive-Reduction Theory ONLY explains reducing tension! Seeking to INCREASE stimulation when levels are too low is the exact reason **Arousal Theory** ('beyond drive reduction', Page 45) was created!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Drive-Reduction Theory dhiphina HIR'ISUU qofa ibsa! Yeroo si'oominni gadi bu'u dabaluuf barbaaduun **Arousal Theory** (Fuula 45) dha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Drive-Reduction ውጥረትን መቀነስን ብቻ ያብራራል! መነቃቃት ሲቀንስ መልሶ ለመጨመር መፈለግን የሚያብራራው **Arousal Theory** (ገጽ 45) ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Discussion Question 2 (Module Page 51)",
+        "prompt": {
+          "en": "Module Page 51 Question 2: Your psychology professor tells you, 'Explaining behavior is easy! When we lack something, we are motivated to get it.' Which approach to motivation does your professor subscribe to?",
+          "om": "Gaaffii Moojulii Fuula 51 Q2: Piroofeesarri saayikooloojii kee 'Amala ibsuun salphaadha! Yeroo wanti tokko nuirratti hir'atu, argachuuf kakaana' siin jedhe. Kun tiyoorii motivation kami?",
+          "am": "የሞጁሉ ጥያቄ (ገጽ 51 Q2)፦ የሥነ-ልቦና መምህርህ 'ባህሪን ማብራራት ቀላል ነው! አንድ ነገር ሲጎድለን እሱን ለማግኘት እንነሳሳለን' ቢልህ፣ ይህ የትኛውን የተነሳሽነት ንድፈ-ሐሳብ ይወክላል?"
+        },
+        "ideal_answer": {
+          "en": "✅ **Drive-Reduction Approach to Motivation!** Lacking a biological requirement creates a Need -> which produces a Drive (tension) -> which motivates behavior to restore Homeostasis!",
+          "om": "✅ **Drive-Reduction Approach!** Wanti tokko hir'achuun Need uuma -> Drive (dhiphina) fida -> Homeostasis deebisuuf gocha kakaasa!",
+          "am": "✅ **Drive-Reduction Approach!** የአንድ ነገር እጥረት ፍላጎትን (Need) ይፈጥራል -> ውጥረት (Drive) ያስከትላል -> ሚዛንን (Homeostasis) ለመመለስ ወደ ተግባር ይገፋፋል!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

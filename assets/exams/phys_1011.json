@@ -1,0 +1,1363 @@
+{
+  "course_code": "PHYS 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "phys_ch1_hu_q1_base_vs_derived_si_units",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm & Module Table 1.1–1.2",
+        "q": "Which of the following correctly pairs physical quantities with their base SI unit definitions, and identifies the correct base SI unit combination for Pressure (Pascal)?",
+        "options": [
+          "A. The 7 base SI units are meter (m), kilogram (kg), second (s), kelvin (K), ampere (A), mole (mol), and candela (cd); and Pressure (1 Pa = 1 N/m²) in base units is kg·m⁻¹·s⁻².",
+          "B. The 7 base SI units include Newton and Joule; and Pressure in base units is kg·m²·s⁻².",
+          "C. Pressure is a base unit defined directly by atmospheric pressure at sea level.",
+          "D. The base unit of temperature is Celsius (°C) and the base unit of current is Volt (V)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) The International System of Units (SI) is built on exactly 7 fundamental base quantities and units: length (meter, m), mass (kilogram, kg), time (second, s), temperature (kelvin, K), electric current (ampere, A), amount of substance (mole, mol), and luminous intensity (candela, cd). (2) Derived unit breakdown for Pressure: Pressure P = Force / Area = F / A. Force in base units: F = m·a = kg·(m/s²) = kg·m·s⁻². Area = m². Thus, Pressure = (kg·m·s⁻²) / m² = kg·m⁻¹·s⁻²! Similarly, Energy (Joule) = kg·m²·s⁻², and Power (Watt) = kg·m²·s⁻³!",
+        "exp_om": "Deebii Sirrii: A! (1) Yuunitiiwwan bu'uuraa SI 7n: meter (m), kilogram (kg), second (s), kelvin (K), ampere (A), mole (mol), fi candela (cd) dha. (2) Dhiibbaa (Pressure): P = F / A = (kg·m·s⁻²) / m² = kg·m⁻¹·s⁻² ta'a! Akkasumas Energy = kg·m²·s⁻² fi Power = kg·m²·s⁻³ ta'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) 7ቱ መሠረታዊ የSI አሃዶች፡ meter (m), kilogram (kg), second (s), kelvin (K), ampere (A), mole (mol), እና candela (cd) ናቸው። (2) የPressure (ግፊት) derived አሃድ በbase SI አሃዶች ሲገለጽ፡ P = F / A = (kg·m·s⁻²) / m² = kg·m⁻¹·s⁻² ይሆናል! እንዲሁም Energy = kg·m²·s⁻² እና Power = kg·m²·s⁻³ ይሆናሉ!"
+      },
+      {
+        "id": "phys_ch1_hu_q2_unit_conversions",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm & Module Page 4 Activities",
+        "q": "A laboratory at Haramaya University records three measurements: a fluid volume of 250,000 cm³, a body temperature of 101.5°F, and a crate mass of 2,500 lb. What are these measurements in standard SI / metric units (m³, °C, kg)?",
+        "options": [
+          "A. Volume = 0.25 m³; Temperature = 38.6°C; Mass = 1,134.0 kg.",
+          "B. Volume = 2.50 m³; Temperature = 56.4°C; Mass = 5,511.5 kg.",
+          "C. Volume = 0.025 m³; Temperature = 38.6°C; Mass = 1,250.0 kg.",
+          "D. Volume = 25.0 m³; Temperature = 41.2°C; Mass = 980.5 kg."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Standard unit conversion formulas: (1) Volume: 1 m = 100 cm ⇒ 1 m³ = (100 cm)³ = 10⁶ cm³. Therefore, 250,000 cm³ = 250,000 / 10⁶ = 0.25 m³! (2) Temperature conversion from Fahrenheit to Celsius: T_C = (5/9)(T_F - 32) = (5/9)(101.5 - 32) = (5/9)(69.5) = 38.61°C ≈ 38.6°C! (3) Mass: 1 lb = 0.453592 kg ≈ 0.4536 kg. Thus, 2,500 lb × 0.4536 kg/lb = 1,134.0 kg!",
+        "exp_om": "Deebii Sirrii: A! Jijjiirraa yuunitii: (1) 1 m³ = 10⁶ cm³, kanaaf 250,000 cm³ = 250,000 / 10⁶ = 0.25 m³. (2) Ho'a: T_C = (5/9)(101.5 - 32) = 38.6°C. (3) Hangamtaa: 2,500 lb × 0.4536 kg/lb = 1,134.0 kg ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአሃድ ቅየራ ስሌት፡ (1) 1 m³ = 10⁶ cm³ በመሆኑ 250,000 cm³ = 250,000 / 10⁶ = 0.25 m³ ይሆናል፤ (2) የሙቀት መጠን፡ T_C = (5/9)(101.5 - 32) = 38.6°C ይሆናል፤ (3) ክብደት፡ 2,500 lb × 0.4536 kg/lb = 1,134.0 kg ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q3_systematic_vs_random_errors",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Midterm & Module Page 5",
+        "q": "Which of the following correctly distinguishes systematic errors from random errors in experimental physics measurements?",
+        "options": [
+          "A. Systematic errors result from devices being out of calibration (shifting readings consistently in one direction) and can be eliminated by pre-calibrating against a standard; random errors fluctuate unpredictably and are reduced by taking repeated measurements and averaging.",
+          "B. Systematic errors fluctuate randomly about the mean; random errors always shift measurements in one direction.",
+          "C. Systematic errors can never be corrected, whereas random errors can be completely eliminated by calibration.",
+          "D. Both systematic and random errors are eliminated simply by reading the scale from an angle (parallax)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Error types in physics experiments: (1) Systematic errors (e.g. zero-offset error, improperly calibrated balance, thermal expansion of ruler) cause measurements to be consistently too high or consistently too low. They have an identifiable cause and can be eliminated or corrected by calibrating instruments against recognized standards before measurement. (2) Random errors arise from uncontrollable fluctuations (air currents, electrical noise, human reaction time). They scatter data symmetrically about the true value and are minimized mathematically by taking multiple measurements and computing the arithmetic mean!",
+        "exp_om": "Deebii Sirrii: A! Garaagarummaa Dogoggoraa: (1) Systematic error meeshaan safaraa yeroo calibration sirrii hin qabaanne ykn zero error qabaatu uumama; gara tokkotti qofa dabala ykn hir'isa, calibration gochuun dhabamsiisuun ni danda'ama. (2) Random error sababa jijjiirama hin eegamneetiin bitaa fi mirgatti raafama; irra-deddeebiin safaruu fi giddu-galeessa (mean) shallaguun hir'ifama!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የስህተት ዓይነቶች፡ (1) Systematic error የመሣሪያው calibration ትክክል ባለመሆኑ ምክንያት ልኬቱን ወደ አንድ አቅጣጫ ብቻ (ሁልጊዜ ጨምሮ ወይም ቀንሶ) የሚያዛባ ሲሆን መሣሪያውን በስታንዳርድ በማስተካከል ሊወገድ ይችላል። (2) Random error ደግሞ ባልተጠበቁ ምክንያቶች የሚፈጠርና ወዲያና ወዲህ የሚዋዥቅ በመሆኑ ተደጋጋሚ ልኬቶችን በመውሰድና አማካዩን (mean) በማስላት ይቀነሳል!"
+      },
+      {
+        "id": "phys_ch1_hu_q4_scale_vs_digital_uncertainty",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 5–6",
+        "q": "A physics student at Haramaya measures a metal cylinder using a meter stick with millimeter scale markings and an electronic analytical balance displaying 5.7513 kg. What are the reading uncertainties (σ_x) for the meter stick and the electronic balance?",
+        "options": [
+          "A. Meter stick: ±0.5 mm (±0.05 cm); Electronic balance: ±0.0001 kg.",
+          "B. Meter stick: ±1.0 mm (±0.1 cm); Electronic balance: ±0.00005 kg.",
+          "C. Meter stick: ±0.1 mm; Electronic balance: ±0.001 kg.",
+          "D. Meter stick: ±0.05 mm; Electronic balance: ±0.0005 kg."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental uncertainty rules for measurement devices: (1) For an analog / scale measuring device (like a ruler or meter stick), the reading uncertainty is half of the smallest scale division (smallest increment): σ_scale = (smallest division) / 2. Here, the smallest division is 1 mm, so uncertainty σ = 1 mm / 2 = ±0.5 mm = ±0.05 cm! (2) For a digital measuring device (like an electronic balance), the reading uncertainty equals the value of the smallest increment (the smallest measurable step of the last displayed digit): σ_digital = smallest increment = ±0.0001 kg!",
+        "exp_om": "Deebii Sirrii: A! Seera Uncertainty: (1) Meeshaa analog / scale (kan sarara qabu): uncertainty = (smallest division) / 2 = 1 mm / 2 = ±0.5 mm (±0.05 cm). (2) Meeshaa digital (kan lakkoofsa agarsiisu): uncertainty = smallest increment (lakkoofsa dhumaa) = ±0.0001 kg ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የUncertainty ሕግጋት፡ (1) የአናሎግ/ስኬል መሣሪያ (እንደ ማስመሪያ ያሉ) uncertainty = (ትንሹ ክፍልፋይ) / 2 = 1 mm / 2 = ±0.5 mm (±0.05 cm) ይሆናል፤ (2) የዲጂታል መሣሪያ ደግሞ uncertainty = ትንሹ የመጨረሻ ዲጂት increment = ±0.0001 kg ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q5_sig_figs_counting_rules",
+        "filter": "TF",
+        "source": "⚡ HU Midterm True/False & Module Page 6–7",
+        "q": "Which of the following correctly counts the number of significant figures in the numbers: 0.0005, 0.0062, 5.00, 4.0500, and 1.0005?",
+        "options": [
+          "A. 0.0005 has 1 sig fig; 0.0062 has 2; 5.00 has 3; 4.0500 has 5; and 1.0005 has 5 sig figs.",
+          "B. 0.0005 has 4 sig figs; 0.0062 has 4; 5.00 has 1; 4.0500 has 3; and 1.0005 has 2 sig figs.",
+          "C. All 5 numbers have exactly 5 significant figures because they contain 5 total characters.",
+          "D. 0.0005 has 1 sig fig; 0.0062 has 2; 5.00 has 1; 4.0500 has 3; and 1.0005 has 1 sig fig."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 5 golden rules of significant figures: (1) Non-zero digits are always significant. (2) Leading zeros (zeros preceding the first non-zero digit) are NEVER significant—they merely locate the decimal point. Thus 0.0005 has 1 sig fig ('5'), and 0.0062 has 2 sig figs ('6', '2'). (3) Trailing zeros after a decimal point ARE significant: 5.00 has 3 sig figs ('5', '0', '0'). (4) Zeros embedded between non-zero digits are significant: 1.0005 has 5 sig figs. (5) Trailing zeros with a decimal point and embedded zeros: 4.0500 has 5 sig figs ('4', '0', '5', '0', '0')!",
+        "exp_om": "Deebii Sirrii: A! Seerota Significant Figures: (1) Zeeroon jalqabaa (leading zeros) hin lakkaa'aman: 0.0005 qabxiilee 1 qaba; 0.0062 qabxiilee 2 qaba. (2) Zeeroon dhumaa decimal point booda jiran ni lakkaa'amu: 5.00 qabxiilee 3 qaba; 4.0500 qabxiilee 5 qaba. (3) Zeeroon gidduu jiran ni lakkaa'amu: 1.0005 qabxiilee 5 qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የSignificant Figures ሕጎች፡ (1) ከፊት የሚመጡ ዜሮዎች (leading zeros) አይቆጠሩም፡ 0.0005 1 sig fig አለው፤ 0.0062 2 sig figs አለው። (2) ከዴሲማል ነጥብ በኋላ የሚመጡ የመጨረሻ ዜሮዎች ይቆጠራሉ፡ 5.00 3 sig figs አለው፤ 4.0500 5 sig figs አለው። (3) በመሃል የሚገኙ ዜሮዎች ይቆጠራሉ፡ 1.0005 5 sig figs አለው!"
+      },
+      {
+        "id": "phys_ch1_hu_q6_sig_figs_operations_rounding",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 7",
+        "q": "Perform the following calculations applying the rigorous significant figure rules: (1) Pressure = 45 / (3.22 × 2.005) N/m²; and (2) Total length = 9.65 cm + 8.4 cm - 2.89 cm. What are the properly rounded final results?",
+        "options": [
+          "A. Pressure = 7.0 N/m² (2 sig figs); Total length = 15.2 cm (rounded to tenths place).",
+          "B. Pressure = 6.9698 N/m² (5 sig figs); Total length = 15.16 cm (hundredths place).",
+          "C. Pressure = 7 N/m² (1 sig fig); Total length = 15 cm (nearest integer).",
+          "D. Pressure = 6.97 N/m² (3 sig figs); Total length = 15.160 cm (thousandths place)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Distinct rules for arithmetic operations: (1) For Multiplication & Division: The result must have the SAME number of significant figures as the factor with the LEAST number of significant figures. In 45 / (3.22 × 2.005), 45 has 2 sig figs, 3.22 has 3, and 2.005 has 4. The raw calculation gives 45 / 6.4561 = 6.96984... Since 45 has only 2 sig figs, we round to 2 sig figs: 7.0 N/m²! (2) For Addition & Subtraction: The result must have the SAME number of decimal places as the measurement with the LEAST number of decimal places. In 9.65 cm (2 decimal places) + 8.4 cm (1 decimal place) - 2.89 cm (2 decimal places), the raw sum is 15.16 cm. Rounding to the least precise decimal place (tenths, matching 8.4 cm) gives 15.2 cm!",
+        "exp_om": "Deebii Sirrii: A! (1) Baay'isuu fi Hiruu keessatti: bu'aan lakkoofsa sig fig isa xiqqaate qabaachuu qaba. 45 sig fig 2 waan qabuuf, 45 / (3.22 × 2.005) = 6.9698... gara sig fig 2tti rounding yoo ta'u 7.0 N/m² kenna! (2) Ida'uu fi Hir'isuu keessatti: bu'aan bakka decimal isa xiqqaate qabaata. 8.4 bakka decimal 1 qofa waan qabuuf, 9.65 + 8.4 - 2.89 = 15.16 cm gara 15.2 cm tti round ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) በማባዛትና በማካፈል ጊዜ፡ ውጤቱ ዝቅተኛው sig fig ካለው ቁጥር ጋር እኩል sig figs ይኖረዋል። 45 2 sig figs ስላሉት፡ 45 / (3.22 × 2.005) = 6.9698... ወደ 2 sig figs ሲጠጋጋ 7.0 N/m² ይሆናል! (2) በመደመርና በመቀነስ ጊዜ፡ ውጤቱ ዝቅተኛው የዴሲማል ቦታ ካለው ቁጥር ጋር እኩል ይሆናል። 8.4 አንድ የዴሲማል ቦታ ብቻ ስላለው፡ 9.65 + 8.4 - 2.89 = 15.16 cm ወደ አንድ ዴሲማል ሲጠጋጋ 15.2 cm ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q7_scalar_vs_vector_classification",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm & Module Page 8",
+        "q": "Which of the following correctly classifies all given physical quantities into scalars and vectors?",
+        "options": [
+          "A. Scalars: Mass, Time, Volume, Speed, Work, Energy, Power, Pressure; Vectors: Displacement, Velocity, Acceleration, Force, Momentum, Weight.",
+          "B. Scalars: Velocity, Acceleration, Force; Vectors: Mass, Time, Speed, Work.",
+          "C. Scalars: Pressure, Force, Momentum; Vectors: Volume, Energy, Displacement.",
+          "D. Scalars: Weight, Acceleration, Work; Vectors: Speed, Temperature, Power."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental classifications: (1) Scalar quantities have magnitude and units only, without any directional component in space. Examples: mass, time, volume, speed, work, energy (kinetic, potential), power, temperature, electric charge, and pressure (which acts isotropically in all directions). (2) Vector quantities possess magnitude, units, AND an intrinsic direction in space, combining according to vector algebra. Examples: displacement, velocity, acceleration, force, weight (gravitational force downward), linear momentum (p⃗ = mv⃗), and torque.",
+        "exp_om": "Deebii Sirrii: A! Ramaddii Qaamolee: (1) Scalars: guddinna fi yuunitii qofa qabu (kallattii hin qaban): hangamtaa (mass), yeroo (time), saffisa (speed), hojii (work), anniisaa (energy), humna (power), dhiibbaa (pressure). (2) Vectors: guddinna, yuunitii fi kallattii qabu: displacement, velocity, acceleration, force, weight, momentum ta'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቁሳዊ መጠኖች ምደባ፡ (1) Scalars (ስኬላር)፡ መጠንና አሃድ ብቻ ያላቸው (አቅጣጫ የሌላቸው) ናቸው፦ Mass, Time, Volume, Speed, Work, Energy, Power, Pressure። (2) Vectors (ቬክተር)፡ መጠን፣ አሃድና የተወሰነ አቅጣጫ ያላቸው ናቸው፦ Displacement, Velocity, Acceleration, Force, Momentum, Weight!"
+      },
+      {
+        "id": "phys_ch1_hu_q8_vector_add_sub_magnitudes",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Ch 1 Review Q1 (Page 14)",
+        "q": "Vector A⃗ has a magnitude of 8.00 units at an angle of 45.0° with the positive x-axis, and Vector B⃗ has a magnitude of 8.00 units directed along the negative x-axis (180.0°). What are the magnitudes of their resultant sum |A⃗ + B⃗| and difference |A⃗ - B⃗|?",
+        "options": [
+          "A. |A⃗ + B⃗| = 6.12 units, and |A⃗ - B⃗| = 14.79 units.",
+          "B. |A⃗ + B⃗| = 16.00 units, and |A⃗ - B⃗| = 0.00 units.",
+          "C. |A⃗ + B⃗| = 8.00 units, and |A⃗ - B⃗| = 8.00 units.",
+          "D. |A⃗ + B⃗| = 11.31 units, and |A⃗ - B⃗| = 5.66 units."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Step-by-step vector resolution: (1) Components of A⃗: A_x = 8 cos(45°) = 8(0.7071) = 5.66 units; A_y = 8 sin(45°) = 5.66 units. (2) Components of B⃗ along -x: B_x = -8.00 units; B_y = 0.00 units. (3) Resultant sum R⃗ = A⃗ + B⃗: R_x = 5.66 - 8.00 = -2.34 units; R_y = 5.66 + 0 = 5.66 units. Magnitude |A⃗ + B⃗| = √((-2.34)² + (5.66)²) = √(5.48 + 32.04) = √37.52 ≈ 6.12 units! (4) Vector difference D⃗ = A⃗ - B⃗: D_x = 5.66 - (-8.00) = 13.66 units; D_y = 5.66 - 0 = 5.66 units. Magnitude |A⃗ - B⃗| = √(13.66² + 5.66²) = √(186.60 + 32.04) = √218.64 ≈ 14.79 units!",
+        "exp_om": "Deebii Sirrii: A! Shallaggii Veektarii: (1) A_x = 8 cos(45°) = 5.66, A_y = 5.66. (2) B_x = -8.00, B_y = 0. (3) Ida'ama: R_x = 5.66 - 8 = -2.34, R_y = 5.66. Guddinni: |A⃗ + B⃗| = √((-2.34)² + 5.66²) = √37.52 = 6.12 units! (4) Hir'isa: D_x = 5.66 - (-8) = 13.66, D_y = 5.66. Guddinni: |A⃗ - B⃗| = √(13.66² + 5.66²) = √218.64 = 14.79 units ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቬክተር ስሌት፡ (1) A_x = 5.66, A_y = 5.66፤ (2) B_x = -8, B_y = 0፤ (3) ድምር፡ R_x = -2.34, R_y = 5.66 በመሆኑ |A⃗ + B⃗| = √((-2.34)² + 5.66²) = 6.12 ዩኒት ይሆናል፤ (4) ልዩነት፡ D_x = 13.66, D_y = 5.66 በመሆኑ |A⃗ - B⃗| = √(13.66² + 5.66²) = 14.79 ዩኒት ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q9_3d_vector_operations_magnitudes",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Ch 1 Review Q2 (Page 14)",
+        "q": "Given two 3D vectors A⃗ = 3î - 4ĵ + 4k̂ and B⃗ = 2î + 3ĵ - 7k̂, what are the magnitudes of the vector sum |A⃗ + B⃗| and the linear combination |2A⃗ - B⃗|?",
+        "options": [
+          "A. |A⃗ + B⃗| = √35 ≈ 5.92 units, and |2A⃗ - B⃗| = √362 ≈ 19.03 units.",
+          "B. |A⃗ + B⃗| = √45 ≈ 6.71 units, and |2A⃗ - B⃗| = √250 ≈ 15.81 units.",
+          "C. |A⃗ + B⃗| = 7.00 units, and |2A⃗ - B⃗| = 21.00 units.",
+          "D. |A⃗ + B⃗| = √15 ≈ 3.87 units, and |2A⃗ - B⃗| = √180 ≈ 13.42 units."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 3D Vector algebra: (1) Vector sum: A⃗ + B⃗ = (3 + 2)î + (-4 + 3)ĵ + (4 - 7)k̂ = 5î - ĵ - 3k̂. Its magnitude is |A⃗ + B⃗| = √(5² + (-1)² + (-3)²) = √(25 + 1 + 9) = √35 ≈ 5.92 units! (2) Linear combination: 2A⃗ = 2(3î - 4ĵ + 4k̂) = 6î - 8ĵ + 8k̂. Then 2A⃗ - B⃗ = (6 - 2)î + (-8 - 3)ĵ + (8 - (-7))k̂ = 4î - 11ĵ + 15k̂. Its magnitude is |2A⃗ - B⃗| = √(4² + (-11)² + 15²) = √(16 + 121 + 225) = √362 ≈ 19.03 units!",
+        "exp_om": "Deebii Sirrii: A! (1) Ida'ama: A⃗ + B⃗ = 5î - ĵ - 3k̂. Guddinni: √(25 + 1 + 9) = √35 = 5.92 units. (2) 2A⃗ - B⃗ = (6î - 8ĵ + 8k̂) - (2î + 3ĵ - 7k̂) = 4î - 11ĵ + 15k̂. Guddinni: √(16 + 121 + 225) = √362 = 19.03 units ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ድምር፡ A⃗ + B⃗ = 5î - ĵ - 3k̂፤ መጠኑ |A⃗ + B⃗| = √(25 + 1 + 9) = √35 ≈ 5.92 ዩኒት ነው። (2) 2A⃗ - B⃗ = 4î - 11ĵ + 15k̂፤ መጠኑ |2A⃗ - B⃗| = √(16 + 121 + 225) = √362 ≈ 19.03 ዩኒት ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q10_unknown_scalar_multipliers",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Ch 1 Review Q3 (Page 14)",
+        "q": "Given vectors A⃗ = 6î - 8ĵ, B⃗ = -8î + 3ĵ, and C⃗ = 26î + 19ĵ, find the scalar constants a and b such that aA⃗ + bB⃗ + C⃗ = 0:",
+        "options": [
+          "A. a = 5 and b = 7",
+          "B. a = -5 and b = -7",
+          "C. a = 3 and b = 4",
+          "D. a = 7 and b = 5"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Setting up independent component equations: aA⃗ + bB⃗ + C⃗ = 0 ⇒ a(6î - 8ĵ) + b(-8î + 3ĵ) + (26î + 19ĵ) = 0. (1) For x-components: 6a - 8b + 26 = 0 ⇒ 6a - 8b = -26 ⇒ 3a - 4b = -13. (2) For y-components: -8a + 3b + 19 = 0 ⇒ -8a + 3b = -19. (3) Solving the 2×2 linear system: From the first equation, 3a = 4b - 13 ⇒ a = (4b - 13)/3. Substitute into the second equation: -8[(4b - 13)/3] + 3b = -19 ⇒ -32b + 104 + 9b = -57 ⇒ -23b = -161 ⇒ b = -161 / -23 = 7! Then a = [4(7) - 13] / 3 = [28 - 13] / 3 = 15 / 3 = 5! Verification: 5(6î - 8ĵ) + 7(-8î + 3ĵ) + (26î + 19ĵ) = (30 - 56 + 26)î + (-40 + 21 + 19)ĵ = 0î + 0ĵ = 0!",
+        "exp_om": "Deebii Sirrii: A! Walqixxaattoo komponentootaa: (1) 6a - 8b = -26 fi (2) -8a + 3b = -19. Furmaata: a = (4b - 13)/3 bakka buusuun -23b = -161 ⇒ b = 7 argama. a = (28 - 13)/3 = 5 ta'a. Kanaaf a = 5 fi b = 7!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኮምፖነንት እኩልታዎች፡ (1) 6a - 8b = -26 እና (2) -8a + 3b = -19። እኩልታዎቹን ስንፈታ፡ b = 7 እና a = 5 ይገኛሉ! ማረጋገጫ፡ 5(6) + 7(-8) + 26 = 0 እና 5(-8) + 7(3) + 19 = 0 ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q11_3d_unit_vector_calculation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Ch 1 Review Q4 (Page 14)",
+        "q": "What is the unit vector û_R in the direction of the resultant vector R⃗ = A⃗ + B⃗ + C⃗ for A⃗ = 2î - 3ĵ + k̂, B⃗ = î + ĵ + 2k̂, and C⃗ = 3î - 2ĵ + 4k̂?",
+        "options": [
+          "A. û_R = (6î - 4ĵ + 7k̂) / √101",
+          "B. û_R = (6î - 4ĵ + 7k̂) / 101",
+          "C. û_R = (2î - ĵ + 3k̂) / √14",
+          "D. û_R = (5î - 3ĵ + 6k̂) / √70"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Definition of a unit vector: A unit vector û in the direction of vector R⃗ is given by û_R = R⃗ / |R⃗|. (1) Find resultant R⃗: R⃗ = (2 + 1 + 3)î + (-3 + 1 - 2)ĵ + (1 + 2 + 4)k̂ = 6î - 4ĵ + 7k̂. (2) Find magnitude |R⃗|: |R⃗| = √(6² + (-4)² + 7²) = √(36 + 16 + 49) = √101 ≈ 10.05. (3) Unit vector: û_R = (6î - 4ĵ + 7k̂) / √101! Note: |û_R| = √(36/101 + 16/101 + 49/101) = √(101/101) = 1, confirming it has magnitude exactly 1 and is dimensionless!",
+        "exp_om": "Deebii Sirrii: A! Unit vector: û_R = R⃗ / |R⃗|. (1) R⃗ = 6î - 4ĵ + 7k̂. (2) Guddinni: |R⃗| = √(36 + 16 + 49) = √101. (3) Unit vector: û_R = (6î - 4ĵ + 7k̂) / √101 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የUnit vector ቀመር፡ û_R = R⃗ / |R⃗| ነው። (1) R⃗ = (2+1+3)î + (-3+1-2)ĵ + (1+2+4)k̂ = 6î - 4ĵ + 7k̂፤ (2) መጠኑ፡ |R⃗| = √(36 + 16 + 49) = √101፤ (3) Unit vector: û_R = (6î - 4ĵ + 7k̂) / √101 ይሆናል!"
+      },
+      {
+        "id": "phys_ch1_hu_q12_direction_cosines_dimensionless_trap",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Module Page 11",
+        "q": "Which of the following statements is ALWAYS TRUE regarding unit vectors and direction cosines in 3D coordinate space?",
+        "options": [
+          "A. A unit vector has a magnitude of exactly 1 and is dimensionless (has no physical units); and for any vector, its direction angles satisfy cos²(θ_x) + cos²(θ_y) + cos²(θ_z) = 1.",
+          "B. A unit vector representing velocity has units of m/s, and cos(θ_x) + cos(θ_y) + cos(θ_z) = 1.",
+          "C. Direction cosines are only defined for 2D vectors and cannot be used in 3D space.",
+          "D. The magnitude of a unit vector depends on the choice of coordinate origin."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Crucial exam concept: (1) A unit vector is defined by dividing a vector by its own magnitude: û = A⃗ / |A⃗|. Because the units of the numerator (e.g. m/s, N) cancel completely with the units of the denominator, every unit vector is strictly DIMENSIONLESS (unitless)! (2) The direction cosines of A⃗ = A_x î + A_y ĵ + A_z k̂ are defined by cos(θ_x) = A_x / |A⃗|, cos(θ_y) = A_y / |A⃗|, and cos(θ_z) = A_z / |A⃗|. Squaring and summing: cos²(θ_x) + cos²(θ_y) + cos²(θ_z) = (A_x² + A_y² + A_z²) / |A⃗|² = |A⃗|² / |A⃗|² = 1!",
+        "exp_om": "Deebii Sirrii: A! (1) Unit vector yuunitii hin qabu (dimensionless dha) sababiin isaas A⃗ / |A⃗| yeroo jedhamu yuunitiiwwan wal-haqu. (2) Direction cosines: cos²(θ_x) + cos²(θ_y) + cos²(θ_z) = (A_x² + A_y² + A_z²) / |A⃗|² = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) Unit vector መጠኑ 1 የሆነና ምንም ዓይነት ፊዚካል አሃድ (unit) የሌለው (dimensionless) ነው፤ ምክንያቱም ቬክተሩ ለአካሉ መጠን ሲካፈል አሃዱ ይሰረዛል። (2) በ3D ጠፈር ውስጥ Direction cosines ሁልጊዜ cos²(θ_x) + cos²(θ_y) + cos²(θ_z) = 1 ያሟላሉ!"
+      }
+    ],
+    "2": [
+      {
+        "id": "phys_ch2_hu_q1_round_trip_avg_speed_velocity_trap",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm (#1 Trap) & Module Page 18",
+        "q": "A student walks from dormitory A to lecture hall B at a constant speed of 5.0 m/s, and immediately returns from B to A along the exact same path at a constant speed of 3.0 m/s. What are the student's average speed and average velocity for the entire round trip?",
+        "options": [
+          "A. Average speed = 3.75 m/s, and Average velocity = 0.0 m/s.",
+          "B. Average speed = 4.00 m/s, and Average velocity = 4.00 m/s.",
+          "C. Average speed = 4.00 m/s, and Average velocity = 0.0 m/s.",
+          "D. Average speed = 3.75 m/s, and Average velocity = 3.75 m/s."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The classic #1 average speed exam trap! (1) Average speed is total distance divided by total time: s_avg = d_total / t_total. Let the distance from A to B be d. The return distance is also d, so d_total = 2d. Time to go: t₁ = d / 5; time to return: t₂ = d / 3. Total time: t_total = d/5 + d/3 = 8d/15. Average speed = 2d / (8d/15) = 30/8 = 3.75 m/s (harmonic mean, NOT simple arithmetic average 4.0 m/s)! (2) Average velocity is total displacement divided by total time: v_avg = Δx / t_total. Since the student returns to the starting point, displacement Δx = 0 m, so Average Velocity = 0.0 m/s!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo qormaata beekamaa! (1) Saffisni giddu-galeessaa (Average speed) = Fageenya waligalaa / Yeroo waligalaa = 2d / (d/5 + d/3) = 2d / (8d/15) = 3.75 m/s ta'a (harmonic mean dha, 4.0 m/s miti!). (2) Saffisa kallattii (Average velocity) = Displacement / Yeroo. Bakka ka'etti waan deebi'eef displacement = 0, kanaaf average velocity = 0.0 m/s ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዋነኛው የፈተና ወጥመድ! (1) Average speed = ጠቅላላ ርቀት / ጠቅላላ ጊዜ = 2d / (d/5 + d/3) = 3.75 m/s ይሆናል (ሃርሞኒክ ሚን እንጂ ተራ አቬሬጅ 4.0 m/s አይደለም!)፤ (2) Average velocity = Displacement / ጠቅላላ ጊዜ። ተማሪው ወደ ተነሳበት ቦታ ስለተመለሰ displacement = 0 በመሆኑ Average velocity = 0.0 m/s ይሆናል!"
+      },
+      {
+        "id": "phys_ch2_hu_q2_runway_stopping_distance",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm & Module Page 20 Example 2",
+        "q": "A transport jet lands on an airstrip with an initial touchdown speed of 100 m/s (360 km/h) and decelerates uniformly at a rate of 5.0 m/s² until it comes to a complete halt. Can this jet land safely on an emergency runway of length 0.80 km?",
+        "options": [
+          "A. No, because it requires 1,000 m (1.0 km) and 20 s to stop, exceeding the 0.80 km runway.",
+          "B. Yes, because it stops in 500 m and 10 s.",
+          "C. Yes, because it stops in 800 m exactly at the runway threshold.",
+          "D. No, because it takes 40 s and 2,000 m to stop."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Kinematic equations of 1D constant acceleration: Initial speed v₀ = 100 m/s, final speed v = 0 m/s, acceleration a = -5.0 m/s². (1) Time to stop: v = v₀ + at ⇒ 0 = 100 - 5t ⇒ 5t = 100 ⇒ t = 20 s. (2) Stopping distance: v² = v₀² + 2as ⇒ 0² = (100)² + 2(-5)s ⇒ 10s = 10,000 ⇒ s = 1,000 m = 1.0 km! (3) Since the emergency runway is only 0.80 km (800 m) long, the plane requires 1,000 m and would overshoot the runway by 200 m! Therefore, it cannot land safely.",
+        "exp_om": "Deebii Sirrii: A! Walqixxaattoo mooshinii: v₀ = 100 m/s, v = 0, a = -5.0 m/s². (1) Yeroo: v = v₀ + at ⇒ t = 100 / 5 = 20 s. (2) Fageenya dhaabachuu: v² = v₀² + 2as ⇒ 0 = 10,000 - 10s ⇒ s = 1,000 m (1.0 km). Dirreen xiyyaaraa 0.80 km (800 m) qofa waan ta'eef xiyyaarri nagaan qubachuu hin danda'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኪነማቲክስ ስሌት፡ v₀ = 100 m/s, v = 0, a = -5.0 m/s²። (1) ለማቆም የሚፈጀው ጊዜ፡ t = 100 / 5 = 20 s፤ (2) ለማቆም የሚያስፈልገው ርቀት፡ v² = v₀² + 2as ⇒ s = 10,000 / 10 = 1,000 m (1.0 km)። የአውሮፕላን ማረፊያው 0.80 km (800 m) ብቻ በመሆኑ አውሮፕላኑ በሰላም ማረፍ አይችልም!"
+      },
+      {
+        "id": "phys_ch2_hu_q3_2d_motion_position_vector",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Module Page 21 & Page 61 Q1",
+        "q": "A fish swimming in Lake Haramaya has an initial position r⃗_i = (10î - 4ĵ) m and an initial velocity v⃗_i = (4î + ĵ) m/s. After accelerating uniformly for 20 s, its velocity becomes v⃗_f = (20î - 5ĵ) m/s. What is its acceleration vector a⃗, and what is its position vector r⃗ at t = 25 s?",
+        "options": [
+          "A. a⃗ = (0.8î - 0.3ĵ) m/s², and r⃗(25 s) = (360î - 72.75ĵ) m.",
+          "B. a⃗ = (0.5î - 0.2ĵ) m/s², and r⃗(25 s) = (250î - 50.00ĵ) m.",
+          "C. a⃗ = (1.0î - 0.5ĵ) m/s², and r⃗(25 s) = (400î - 80.50ĵ) m.",
+          "D. a⃗ = (0.8î + 0.3ĵ) m/s², and r⃗(25 s) = (360î + 72.75ĵ) m."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 2D Kinematics step-by-step: (1) Acceleration vector: a⃗ = (v⃗_f - v⃗_i) / t = [(20 - 4)î + (-5 - 1)ĵ] / 20 = (16î - 6ĵ) / 20 = (0.8î - 0.3ĵ) m/s²! (2) Position vector at t = 25 s: r⃗(t) = r⃗_i + v⃗_i·t + ½ a⃗·t². Substituting values: r⃗(25) = (10î - 4ĵ) + (4î + ĵ)(25) + ½(0.8î - 0.3ĵ)(25)². = (10î - 4ĵ) + (100î + 25ĵ) + ½(0.8î - 0.3ĵ)(625) = (10î - 4ĵ) + (100î + 25ĵ) + (250î - 93.75ĵ). Adding components: x = 10 + 100 + 250 = 360 m; y = -4 + 25 - 93.75 = -72.75 m. Thus r⃗(25 s) = (360î - 72.75ĵ) m!",
+        "exp_om": "Deebii Sirrii: A! (1) Acceleration: a⃗ = (v⃗_f - v⃗_i) / 20 = (16î - 6ĵ) / 20 = (0.8î - 0.3ĵ) m/s². (2) Bakka t = 25 s irratti: r⃗(25) = r⃗_i + v⃗_i(25) + ½ a⃗(625) = (10 + 100 + 250)î + (-4 + 25 - 93.75)ĵ = (360î - 72.75ĵ) m ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) አክስለሬሽን፡ a⃗ = (v⃗_f - v⃗_i) / 20 = (0.8î - 0.3ĵ) m/s²፤ (2) በt = 25 ሰከንድ ላይ የቦታ ቬክተሩ፡ r⃗(25) = r⃗_i + v⃗_i(25) + ½ a⃗(25)² = (360î - 72.75ĵ) m ይሆናል!"
+      },
+      {
+        "id": "phys_ch2_hu_q4_projectile_peak_velocity_accel_trap",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Midterm Trap & Module Page 25",
+        "q": "A ball is launched from the ground into the air with an initial velocity vector u⃗ = (10î + 15ĵ) m/s. Neglecting air resistance and taking g = 9.8 m/s², what are the velocity vector v⃗ and the acceleration vector a⃗ of the ball at the highest point (apex) of its parabolic trajectory?",
+        "options": [
+          "A. Velocity v⃗ = 10î m/s, and Acceleration a⃗ = -9.8ĵ m/s².",
+          "B. Velocity v⃗ = 0 m/s, and Acceleration a⃗ = 0 m/s².",
+          "C. Velocity v⃗ = 0 m/s, and Acceleration a⃗ = -9.8ĵ m/s².",
+          "D. Velocity v⃗ = (10î + 15ĵ) m/s, and Acceleration a⃗ = 9.8ĵ m/s²."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The #1 conceptual trap in projectile motion! (1) At the highest point (apex) of projectile motion, the VERTICAL component of velocity momentarily drops to zero (v_y = 0). However, the HORIZONTAL component of velocity is completely unaccelerated (a_x = 0) and remains constant throughout the flight: v_x = u_x = 10 m/s. Therefore, the total velocity at the peak is v⃗ = v_x î + v_y ĵ = 10î m/s (it is NOT zero)! (2) Throughout the entire free flight, gravity continues to act downward with constant acceleration a⃗ = -gĵ = -9.8ĵ m/s² (it is NEVER zero)!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo yaadaa guddaa projectile motion! (1) Qabxii isa gubbaa irratti (apex), velocity kallattii y (vertical) zeeroo ta'a (v_y = 0), garuu horizontal velocity jijjiirama hin qabu (v_x = 10 m/s). Kanaaf saffisni guutuun v⃗ = 10î m/s dha (zeeroo miti!). (2) Harkisni lafaa (gravity) yeroo hunda gadi waan harkisuuf acceleration a⃗ = -9.8ĵ m/s² dha (zeeroo hin ta'u)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በፕሮጀክትይል ሞሽን ውስጥ ዋነኛው የፅንሰ-ሀሳብ ወጥመድ! (1) ከፍተኛው ጫፍ ላይ የy-አቅጣጫ ቬሎሲቲ ብቻ ዜሮ (v_y = 0) ይሆናል፤ የx-አቅጣጫ ቬሎሲቲ ግን ሳይለወጥ 10 m/s ሆኖ ይቀጥላል፤ ስለዚህ ከፍተኛው ጫፍ ላይ አጠቃላይ ቬሎሲቲው v⃗ = 10î m/s ነው (ዜሮ አይደለም!)። (2) የስበት አክስለሬሽን ሁልጊዜ ወደ ታች ስላለ a⃗ = -9.8ĵ m/s² ነው (ዜሮ አይሆንም!)!"
+      },
+      {
+        "id": "phys_ch2_hu_q5_projectile_range_height_complementary",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Ch 2 Review Q2 & Q3 (Page 61)",
+        "q": "(1) A projectile launched with speed u achieves a horizontal range R that is exactly three times its maximum height h (R = 3h). What is the launch angle θ? (2) If two projectiles are launched with the same speed u at complementary angles θ and (90° - θ), how do their horizontal ranges compare?",
+        "options": [
+          "A. Launch angle θ = 53.13° (since tan θ = 4/3); and both projectiles have the EXACT same horizontal range R.",
+          "B. Launch angle θ = 45.00°; and the projectile at 90° - θ travels twice as far.",
+          "C. Launch angle θ = 36.87°; and the projectile at θ travels farther.",
+          "D. Launch angle θ = 60.00°; and their horizontal ranges differ by a factor of √3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental projectile identities: (1) Formulas: Maximum height h = (u² sin²θ) / (2g); Range R = (u² sin 2θ) / g = (2u² sin θ cos θ) / g. Dividing h by R: h / R = sin²θ / (4 sin θ cos θ) = (tan θ) / 4 ⇒ tan θ = 4h / R! When R = 3h: tan θ = 4h / (3h) = 4/3 ⇒ θ = arctan(4/3) = 53.13°! (2) Complementary angles identity: R(90° - θ) = [u² sin(2(90° - θ))] / g = [u² sin(180° - 2θ)] / g. Since sin(180° - α) = sin(α), sin(180° - 2θ) = sin 2θ, proving R(90° - θ) = R(θ)! Complementary angles (e.g. 30° and 60°, or 15° and 75°) yield the identical horizontal range R!",
+        "exp_om": "Deebii Sirrii: A! (1) tan θ = 4h / R. R = 3h waan ta'eef, tan θ = 4/3 ⇒ θ = arctan(4/3) = 53.13°. (2) Kofa complementary (θ fi 90° - θ): sin(2(90° - θ)) = sin(180° - 2θ) = sin 2θ waan ta'eef, fageenyi furguggifamuu (range R) isaanii walqixa ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) የቀመሩ ግንኙነት tan θ = 4h / R ነው። R = 3h ሲሆን tan θ = 4/3 ⇒ θ = 53.13° ይሆናል። (2) በተደጋገፊ ማዕዘናት (θ እና 90° - θ) የተወነጨፉ አካላት አግድም ርቀታቸው (horizontal range R) ሙሉ በሙሉ እኩል ነው!"
+      },
+      {
+        "id": "phys_ch2_hu_q6_static_vs_kinetic_friction",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm & Module Page 33 Example",
+        "q": "A 25.0 kg wooden crate rests on a horizontal laboratory floor at Haramaya University (taking g = 9.80 m/s²). A horizontal force of 75.0 N is required to just start the crate moving, and a force of 60.0 N keeps it moving at a constant velocity. What are the coefficients of static friction (μ_s) and kinetic friction (μ_k)?",
+        "options": [
+          "A. μ_s = 0.306 (≈ 0.31) and μ_k = 0.245",
+          "B. μ_s = 0.245 and μ_k = 0.306",
+          "C. μ_s = 0.400 and μ_k = 0.350",
+          "D. μ_s = 0.500 and μ_k = 0.200"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Friction coefficient formulas: (1) Normal force on a horizontal surface: N = mg = 25.0 kg × 9.80 m/s² = 245.0 N. (2) Maximum static friction is the threshold force required to initiate motion: f_s_max = 75.0 N. Coefficient of static friction: μ_s = f_s_max / N = 75.0 N / 245.0 N = 0.3061 ≈ 0.31! (3) Kinetic friction is the force opposing motion at constant velocity (a = 0, so F_applied = f_k): f_k = 60.0 N. Coefficient of kinetic friction: μ_k = f_k / N = 60.0 N / 245.0 N = 0.2449 ≈ 0.245! As predicted by physics, μ_s > μ_k because breaking interlocking microscopic asperities requires more force than maintaining relative motion.",
+        "exp_om": "Deebii Sirrii: A! Humna Riguu (Friction): Humna Normal: N = mg = 25 × 9.8 = 245 N. (1) Coefficient of static friction: μ_s = f_s / N = 75 / 245 = 0.306 (≈ 0.31). (2) Coefficient of kinetic friction: μ_k = f_k / N = 60 / 245 = 0.245 ta'a. Yeroo hunda μ_s > μ_k dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍጭት ስሌት፡ ኖርማል ኃይል N = mg = 25 × 9.8 = 245 N ነው። (1) የስታቲክ ፍጭት ኮፊሸንት፡ μ_s = 75 / 245 = 0.306 (≈ 0.31)፤ (2) የኪነቲክ ፍጭት ኮፊሸንት፡ μ_k = 60 / 245 = 0.245 ይሆናል!"
+      },
+      {
+        "id": "phys_ch2_hu_q7_equilibrium_tensions_inclined_plane",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Module Page 35–36 Examples 1 & 2",
+        "q": "(1) A 300 N cement bag hangs from 3 cords in static equilibrium: cord 3 is vertical supporting the weight, while cords 1 and 2 make angles θ₁ = 53° and θ₂ = 37° with the horizontal ceiling. What are tensions T₁, T₂, and T₃? (2) What is the acceleration a of a block sliding down an inclined plane of angle θ with kinetic friction μ_k?",
+        "options": [
+          "A. T₃ = 300 N, T₁ = 240 N, T₂ = 180 N; and Incline acceleration a = g(sin θ - μ_k cos θ).",
+          "B. T₃ = 300 N, T₁ = 150 N, T₂ = 150 N; and Incline acceleration a = g(cos θ - μ_k sin θ).",
+          "C. T₃ = 150 N, T₁ = 200 N, T₂ = 100 N; and Incline acceleration a = g·sin θ.",
+          "D. T₃ = 300 N, T₁ = 300 N, T₂ = 300 N; and Incline acceleration a = g(sin θ + μ_k cos θ)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Equilibrium and Newton's 2nd Law analysis: (1) Cord 3 directly supports the cement bag: T₃ = W = 300 N. At the junction knot: ΣF_x = 0 ⇒ T₂ cos(37°) - T₁ cos(53°) = 0 ⇒ 0.8 T₂ = 0.6 T₁ ⇒ T₁ = (4/3)T₂. ΣF_y = 0 ⇒ T₁ sin(53°) + T₂ sin(37°) - T₃ = 0 ⇒ 0.8 T₁ + 0.6 T₂ = 300. Substituting T₁: 0.8(4/3 T₂) + 0.6 T₂ = 300 ⇒ (3.2/3 + 1.8/3)T₂ = 300 ⇒ (5/3)T₂ = 300 ⇒ T₂ = 180 N! Then T₁ = (4/3)(180) = 240 N! (2) On an incline of angle θ: Gravity component down the incline is mg sin θ, and kinetic friction opposing motion is f_k = μ_k N = μ_k mg cos θ. By Newton's 2nd Law: ΣF = mg sin θ - μ_k mg cos θ = ma ⇒ a = g(sin θ - μ_k cos θ)!",
+        "exp_om": "Deebii Sirrii: A! (1) Wal-madaallii: T₃ = 300 N. T₂ cos(37°) = T₁ cos(53°) ⇒ T₁ = (4/3)T₂. T₁ sin(53°) + T₂ sin(37°) = 300 ⇒ T₂ = 180 N, fi T₁ = 240 N ta'a. (2) Tabba irraan gadi: ma = mg sin θ - μ_k mg cos θ ⇒ a = g(sin θ - μ_k cos θ) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ሚዛናዊነት፡ T₃ = 300 N፤ T₂ cos(37°) = T₁ cos(53°) እና T₁ sin(53°) + T₂ sin(37°) = 300 እኩልታዎችን ስንፈታ T₁ = 240 N እና T₂ = 180 N ይሆናሉ፤ (2) ቁልቁል በሚንሸራተት አካል ላይ፡ a = g(sin θ - μ_k cos θ) ይሆናል!"
+      },
+      {
+        "id": "phys_ch2_hu_q8_centripetal_accel_orbit_weightlessness",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 38 & 42–43",
+        "q": "(1) An athlete rotates a discus in a horizontal circle of radius r = 1.06 m at a constant speed of 20.0 m/s. What is its centripetal acceleration a_c? (2) Why do astronauts inside the International Space Station orbiting Earth feel weightless?",
+        "options": [
+          "A. a_c = 377.4 m/s² directed toward the center; and astronauts feel weightless because both the station and astronauts are in perpetual free fall with ZERO contact (normal) force between them.",
+          "B. a_c = 18.87 m/s² directed tangentially; and astronauts feel weightless because Earth's gravity is zero in orbit.",
+          "C. a_c = 400.0 m/s² directed outward; and astronauts feel weightless because vacuum shields them from gravity.",
+          "D. a_c = 37.7 m/s² directed downward; and astronauts feel weightless because centrifugal force cancels mass."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Circular motion & orbital mechanics: (1) Centripetal acceleration formula: a_c = v² / r = (20.0 m/s)² / 1.06 m = 400 / 1.06 = 377.36 ≈ 377.4 m/s², always directed radially inward toward the center of curvature! (2) The weightlessness concept trap: Gravity at 400 km orbital altitude is still about 8.8 m/s² (~90% of sea-level gravity!). Astronauts feel 'weightless' NOT because gravity is zero, but because both the spacecraft and astronaut are continuously in free fall toward Earth while moving sideways. With no surface to push against the astronaut, the normal (contact) force is N = 0, producing apparent weightlessness!",
+        "exp_om": "Deebii Sirrii: A! (1) Centripetal acceleration: a_c = v² / r = 20² / 1.06 = 377.4 m/s² gara wiirtuutti qajeele. (2) Astronauts maaliif weightless ta'u: Harkisni lafaa orbit irratti zeeroo waan ta'eef miti (ammas 90% jira). Garuu doonii fi nama wajjin walqixa gara lafaatti free fall keessa waan jiraniif, normal force N = 0 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ሴንትሪፔታል አክስለሬሽን፡ a_c = v² / r = 400 / 1.06 = 377.4 m/s² ወደ ማዕከሉ ያቀና ነው፤ (2) በህዋ ላይ ስበት ስለሌለ ሳይሆን (በ400 ኪ.ሜ ከፍታ ላይ 90% ስበት አለ) መንኮራኩሯና ጠፈርተኞቹ እኩል በነፃ ውድቀት (free fall) ውስጥ ስለሆኑ የንክኪ ኃይሉ N = 0 በመሆኑ ክብደት አልባነት ይሰማቸዋል!"
+      },
+      {
+        "id": "phys_ch2_hu_q9_keplers_three_laws",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Module Page 40–42",
+        "q": "Which of the following correctly summarizes Johannes Kepler's Three Laws of Planetary Motion?",
+        "options": [
+          "A. 1st Law: Orbits are ellipses with the Sun at one focus; 2nd Law: A line joining planet and Sun sweeps equal areas in equal times (fastest at perihelion, slowest at aphelion); 3rd Law: T² / R³ = constant.",
+          "B. 1st Law: Orbits are perfect circles; 2nd Law: Planets move at constant linear speed; 3rd Law: T / R = constant.",
+          "C. 1st Law: Orbits are parabolas; 2nd Law: Planets stop at perihelion; 3rd Law: T³ / R² = constant.",
+          "D. 1st Law: Planets revolve around Earth; 2nd Law: Orbital acceleration is zero; 3rd Law: T² = R."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Kepler's Three Laws of Planetary Motion: (1) 1st Law (Law of Ellipses): All planets move in elliptical orbits with the Sun located at one of the two foci. (2) 2nd Law (Law of Equal Areas): A line segment joining a planet and the Sun sweeps out equal areas during equal intervals of time. Consequently, to sweep equal areas, a planet must travel fastest when nearest the Sun (perihelion) and slowest when farthest from the Sun (aphelion). This is a direct consequence of the conservation of angular momentum! (3) 3rd Law (Law of Harmonies): The square of the orbital period T is directly proportional to the cube of the semi-major axis R: T² / R³ = 4π² / (G M_sun) = constant for all bodies orbiting the same central mass!",
+        "exp_om": "Deebii Sirrii: A! Seerota Sadanuu Kepler: (1) Seera 1ffaa: Pilaaneetonni sarara geengoo dacha'aa (ellipse) irratti aduu wiirtuu tokko godhachuun naanna'u. (2) Seera 2ffaa: Sararri pilaaneetii fi aduu wal-qunnamsiisu yeroo walqixa keessatti bal'ina walqixa qulqulleessa (perihelion irratti saffisaan, aphelion irratti suuta deema). (3) Seera 3ffaa: T² / R³ = constant dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኬፕለር ሦስቱ ሕጎች፡ (1) 1ኛ ሕግ፡ ፕላኔቶች ፀሐይን በአንድ ፎከስ አድርገው በኤሊፕስ ምህዋር ይሽከረከራሉ፤ (2) 2ኛ ሕግ፡ ፕላኔትን ከፀሐይ ጋር የሚያገናኘው መስመር በእኩል ጊዜ ውስጥ እኩል ስፋት ይሸፍናል (ለፀሐይ ሲቀርቡ ፈጥነው ሲርቁ ይዘገያሉ)፤ (3) 3ኛ ሕግ፡ T² / R³ = ቋሚ ቁጥር (constant) ነው!"
+      },
+      {
+        "id": "phys_ch2_hu_q10_work_energy_friction_car_power",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 49–50",
+        "q": "(1) A 3.0 kg crate slides from rest down a 1.0 m ramp inclined at 30.0° (h = 0.50 m) with a constant friction force of 5.0 N. What is its speed at the bottom? (2) Car 2 accelerates from 0 to 2v in time t, while Car 1 accelerates from 0 to v in time t. What is the ratio of average power P₂ / P₁?",
+        "options": [
+          "A. Crate final speed v_f = 2.54 m/s; and Power ratio P₂ / P₁ = 4.",
+          "B. Crate final speed v_f = 3.13 m/s; and Power ratio P₂ / P₁ = 2.",
+          "C. Crate final speed v_f = 1.80 m/s; and Power ratio P₂ / P₁ = 8.",
+          "D. Crate final speed v_f = 4.43 m/s; and Power ratio P₂ / P₁ = 1."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Work-Energy Theorem and Power: (1) Work-Energy Theorem with non-conservative forces: W_nc = ΔE_mech ⇒ -f_k · d = (½ m v_f² + 0) - (0 + mgh). Rearranging: ½ m v_f² = mgh - f_k · d = (3.0 kg × 9.8 m/s² × 0.50 m) - (5.0 N × 1.0 m) = 14.7 J - 5.0 J = 9.7 J. Therefore, ½(3.0) v_f² = 9.7 ⇒ 1.5 v_f² = 9.7 ⇒ v_f² = 6.467 ⇒ v_f = √6.467 ≈ 2.54 m/s! (2) Power is work per unit time: P = W / t = ΔK / t = (½ m v²) / t. For Car 1: P₁ = (½ m v²) / t. For Car 2: P₂ = [½ m (2v)²] / t = 4(½ m v²) / t = 4 P₁. Thus P₂ / P₁ = 4!",
+        "exp_om": "Deebii Sirrii: A! (1) Work-Energy: ½ m v_f² = mgh - f_k · d = 3(9.8)(0.5) - 5(1) = 14.7 - 5 = 9.7 J. 1.5 v_f² = 9.7 ⇒ v_f = 2.54 m/s. (2) Humna (Power): P = ½ m v² / t. Konkolaataan 2ffaa saffisa 2v waan qabuuf: P₂ = ½ m (2v)² / t = 4(½ m v² / t) = 4 P₁ ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ስራና ጉልበት ቲዎረም፡ ½ m v_f² = mgh - f_k · d = 14.7 - 5 = 9.7 J፤ 1.5 v_f² = 9.7 ⇒ v_f = 2.54 m/s ይሆናል። (2) ፓወር (Power) P = W / t = ½ m v² / t ነው። መኪና 2 2v ፍጥነት ስላለው P₂ / P₁ = (2v)² / v² = 4 እጥፍ ይሆናል!"
+      },
+      {
+        "id": "phys_ch2_hu_q11_impulse_momentum_bullet_block",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 53 & 56",
+        "q": "(1) A 0.150 kg ball dropped from 1.25 m (v_i = -4.95 m/s) rebounds to 0.960 m (v_f = +4.34 m/s). What is the impulse delivered to the ball by the floor? (2) A 10.0 g bullet is fired into a stationary 5.00 kg block; they stick together and move at 0.600 m/s. What was the initial speed of the bullet?",
+        "options": [
+          "A. Impulse = +1.39 N·s upward; and Bullet initial speed v_b = 300.6 m/s.",
+          "B. Impulse = +0.09 N·s upward; and Bullet initial speed v_b = 150.0 m/s.",
+          "C. Impulse = -1.39 N·s downward; and Bullet initial speed v_b = 600.0 m/s.",
+          "D. Impulse = +0.70 N·s upward; and Bullet initial speed v_b = 30.0 m/s."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Impulse-Momentum and Inelastic Collision principles: (1) Impulse theorem: I = Δp = m(v_f - v_i). Ball strikes floor at v_i = -4.95 m/s (downward) and rebounds at v_f = +4.34 m/s (upward). I = 0.150 kg [4.34 - (-4.95)] m/s = 0.150 × 9.29 = +1.3935 ≈ +1.39 N·s (directed upward)! Note: The signs must be preserved; subtracting a negative yields addition! (2) Perfectly inelastic collision: Conservation of momentum: m_bullet · v_b + 0 = (m_bullet + M_block) · v_final. 0.010 kg · v_b = (0.010 + 5.00) kg × 0.600 m/s = 5.010 × 0.600 = 3.006 kg·m/s. v_b = 3.006 / 0.010 = 300.6 m/s!",
+        "exp_om": "Deebii Sirrii: A! (1) Impulse: I = m(v_f - v_i) = 0.150 [4.34 - (-4.95)] = 0.150(9.29) = +1.39 N·s gara oliitti. (2) Wal-itti bu'iinsa bullet-block: 0.010 · v_b = (5.010)(0.600) = 3.006 ⇒ v_b = 300.6 m/s ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ኢምፐልስ (Impulse)፡ I = m(v_f - v_i) = 0.150 [4.34 - (-4.95)] = +1.39 N·s ወደ ላይ ይሆናል፤ (2) የጥይትና ብሎክ ግጭት፡ 0.010 · v_b = (5.010)(0.600) ⇒ v_b = 300.6 m/s ይሆናል!"
+      },
+      {
+        "id": "phys_ch2_hu_q12_elastic_collision_center_of_mass",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 55 & 61",
+        "q": "(1) A 1.60 kg glider moving at +4.00 m/s collides elastically head-on with a 2.10 kg glider moving at -2.50 m/s. What are their post-collision velocities v₁_f and v₂_f? (2) Four masses lie along the y-axis: 2.0 kg at +3.0 m, 3.0 kg at +2.5 m, 2.5 kg at 0.0 m, and 4.0 kg at -0.5 m. Where is the center of mass y_CM located?",
+        "options": [
+          "A. Gliders: v₁_f = -3.38 m/s, v₂_f = +3.12 m/s; and Center of Mass: y_CM = +1.00 m.",
+          "B. Gliders: v₁_f = +2.00 m/s, v₂_f = -1.50 m/s; and Center of Mass: y_CM = +2.50 m.",
+          "C. Gliders: v₁_f = -1.50 m/s, v₂_f = +2.50 m/s; and Center of Mass: y_CM = 0.00 m.",
+          "D. Gliders: v₁_f = -4.00 m/s, v₂_f = +2.50 m/s; and Center of Mass: y_CM = -1.00 m."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Elastic collision and Center of Mass formulas: (1) In a 1D elastic collision, the 1D velocity formulas are: v₁_f = [(m₁ - m₂)v₁ᵢ + 2m₂v₂ᵢ] / (m₁ + m₂) = [(1.6 - 2.1)(4.0) + 2(2.1)(-2.5)] / (1.6 + 2.1) = [-2.0 - 10.5] / 3.7 = -12.5 / 3.7 = -3.378 ≈ -3.38 m/s! v₂_f = [(m₂ - m₁)v₂ᵢ + 2m₁v₁ᵢ] / (m₁ + m₂) = [(2.1 - 1.6)(-2.5) + 2(1.6)(4.0)] / 3.7 = [-1.25 + 12.8] / 3.7 = +11.55 / 3.7 = +3.1216 ≈ +3.12 m/s! (2) Center of mass: Total mass M = 2.0 + 3.0 + 2.5 + 4.0 = 11.5 kg. Weighted sum: Σ(m_i y_i) = (2.0)(3.0) + (3.0)(2.5) + (2.5)(0) + (4.0)(-0.5) = 6.0 + 7.5 + 0.0 - 2.0 = 11.5 kg·m. Center of mass: y_CM = Σ(m_i y_i) / M = 11.5 kg·m / 11.5 kg = +1.00 m!",
+        "exp_om": "Deebii Sirrii: A! (1) Elastic collision: v₁_f = [(1.6 - 2.1)(4) + 2(2.1)(-2.5)] / 3.7 = -12.5 / 3.7 = -3.38 m/s. v₂_f = [(2.1 - 1.6)(-2.5) + 2(1.6)(4)] / 3.7 = 11.55 / 3.7 = +3.12 m/s. (2) Center of Mass: M = 11.5 kg, Σ(m_i y_i) = 6 + 7.5 + 0 - 2 = 11.5 kg·m. y_CM = 11.5 / 11.5 = +1.00 m ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ኤላስቲክ ግጭት፡ v₁_f = -12.5 / 3.7 = -3.38 m/s እና v₂_f = 11.55 / 3.7 = +3.12 m/s ይሆናሉ፤ (2) የሴንተር ኦፍ ማስ ስሌት፡ ጠቅላላ ክብደት M = 11.5 kg፤ Σ(m_i y_i) = 6.0 + 7.5 + 0 - 2.0 = 11.5 kg·m፤ ስለዚህ y_CM = 11.5 / 11.5 = +1.00 m ይሆናል!"
+      }
+    ],
+    "3": [
+      {
+        "id": "phys_ch3_hu_q1_elastic_vs_plastic_liquid_moduli_trap",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Module Page 63 & 67",
+        "q": "Which of the following statements correctly distinguishes elastic deformation from plastic deformation, and identifies which elastic moduli apply to liquids?",
+        "options": [
+          "A. Elastic materials return to their original shape when deforming forces are removed (within the elastic limit), whereas plastic materials undergo permanent deformation; and liquids have a Bulk Modulus (B) but NO Young's Modulus (Y) or Shear Modulus (S) because liquids cannot sustain tensile or shearing stress.",
+          "B. Plastic materials regain their shape while elastic materials permanently deform; and liquids possess all three moduli (Young's, Shear, and Bulk).",
+          "C. Elastic materials do not obey Hooke's law; and liquids possess Young's Modulus but lack Bulk Modulus.",
+          "D. Both elastic and plastic deformation are completely reversible; and static liquids sustain shearing stress."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) Elasticity vs. Plasticity (Module Page 63): A material is elastic if it regains its original dimensions when the deforming force is removed, provided the stress is within its elastic limit. Beyond the elastic limit, the material enters the plastic region where deformation is irreversible and permanent. (2) Elastic Moduli of Liquids (Module Page 67): Liquids flow freely and take the shape of their container. In static equilibrium, liquids cannot resist a stretching force (tensile stress) or a lateral sliding force (shear stress), meaning liquids have NO Young's Modulus (Y = 0) and NO Shear Modulus (S = 0). However, liquids resist volume compression under uniform hydrostatic pressure; therefore, liquids possess a well-defined Bulk Modulus B = -ΔP / (ΔV/V₀) (e.g. water B ≈ 2.2 × 10⁹ N/m²)! This is a classic HU exam trap!",
+        "exp_om": "Deebii Sirrii: A! (1) Elastic vs. Plastic (Moojulii Fuula 63): Meeshaan elastic ta'e yeroo humni isa jijjiire irraa ka'u gara bifa isa duriitti deebi'a (hanga elastic limit keessatti); yoo elastic limit darbe garuu gara plastic deformation tti darbee bifa isaa dhabama. (2) Moduli Dhangala'oo (Fuula 67): Dhangala'oon tensile stress ykn shear stress waan hin dandeenyeef Young's Modulus (Y) fi Shear Modulus (S) hin qabu (zeeroo dha). Garuu dhiibbaa hunda-galeessa (pressure) waan mormuuf Bulk Modulus (B) qofa qaba! Kun kiyyoo qormaata Haramaayaa beekamaa dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ኤላስቲክ እና ፕላስቲክ ባህሪ (ሞጁል ገጽ 63)፡ አንድ ቁስ የተጫነው ኃይል ሲነሳ ወደ ቀድሞ ቅርጹ የሚመለስ ከሆነ (በelastic limit ወሰን ውስጥ) elastic ይባላል፤ ከዚህ ወሰን ካለፈ ወደ ፕላስቲክ ክልል ገብቶ ቋሚ ቅርጽ ለውጥ (permanent deformation) ይከተላል። (2) የፈሳሾች ሞዱለስ (ሞጁል ገጽ 67)፡ ፈሳሾች መሳሳብን (tensile) ወይም ማጋደልን (shear) መቋቋም ስለማይችሉ Young's Modulus (Y) እና Shear Modulus (S) የላቸውም። ይሁን እንጂ የድምፅ/ይዘት መጨመቅን (volume compression) ስለሚቋቋሙ Bulk Modulus (B) ብቻ አላቸው! ይህ የሐረማያ ፈተና ዋነኛ ወጥመድ ነው!"
+      },
+      {
+        "id": "phys_ch3_hu_q2_youngs_modulus_steel_wire_diameter",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm & Module Page 67–68 & Review Q2, Page 79",
+        "q": "(1) A 10 m steel wire (Y = 20 × 10¹⁰ N/m²) stretches by Δl = 0.005 m (5.0 mm) when supporting a load of 940 N. What is its diameter? (2) A steel wire of diameter 1.0 mm supports a maximum tension of 0.20 kN without snapping. What diameter must a wire of the same steel have to support 20 kN?",
+        "options": [
+          "A. Wire diameter d = 3.4 mm (r = 1.7 mm, A = 9.4 × 10⁻⁶ m²); and Required diameter for 20 kN is 10 mm (1.0 cm).",
+          "B. Wire diameter d = 1.7 mm; and Required diameter for 20 kN is 100 mm.",
+          "C. Wire diameter d = 6.8 mm; and Required diameter for 20 kN is 5.0 mm.",
+          "D. Wire diameter d = 3.4 mm; and Required diameter for 20 kN is 2.0 mm."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Tensile Stress & Young's Modulus: (1) Young's Modulus formula: Y = (F / A) / (Δl / l₀) ⇒ A = (F · l₀) / (Y · Δl). Given F = 940 N, l₀ = 10 m, Y = 20 × 10¹⁰ N/m², Δl = 0.005 m: A = (940 × 10) / (20 × 10¹⁰ × 0.005) = 9,400 / 10⁹ = 9.4 × 10⁻⁶ m². Since cross-sectional area A = π r²: r² = (9.4 × 10⁻⁶) / π = 2.992 × 10⁻⁶ m² ⇒ r = 1.73 × 10⁻³ m = 1.73 mm. Diameter d = 2r = 3.46 mm ≈ 3.4 mm! (2) Proportionality trap (Review Q2): Maximum tension F_max = σ_max · A = σ_max · (π d² / 4), so tension is proportional to the square of diameter: F ∝ d² ⇒ d ∝ √F. To support 100 times the tension (20 kN / 0.20 kN = 100), the required diameter must increase by √100 = 10 times! Thus d = 1.0 mm × 10 = 10 mm (1.0 cm)!",
+        "exp_om": "Deebii Sirrii: A! (1) Young's Modulus: A = (F · l₀) / (Y · Δl) = (940 × 10) / (20 × 10¹⁰ × 0.005) = 9.4 × 10⁻⁶ m². r = √(A / π) = 1.7 mm ⇒ d = 2r = 3.4 mm ta'a! (2) Reeshoo: Humni F ∝ d² wajjin wal-simata (d ∝ √F). Humni dacha 100 yeroo dabalu (20 kN / 0.2 kN = 100), daayameetiriin dacha √100 = 10 dabaluu qaba: d = 1.0 mm × 10 = 10 mm (1.0 cm) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) የYoung's Modulus ስሌት፡ A = (F · l₀) / (Y · Δl) = (940 × 10) / (20 × 10¹⁰ × 0.005) = 9.4 × 10⁻⁶ m²። r = √(A/π) = 1.7 mm በመሆኑ ዲያሜትር d = 2r = 3.4 mm ይሆናል! (2) የተመጣጣኝነት ሕግ (ገጽ 79 Q2)፡ ኃይል ከዲያሜትር ስኩዌር ጋር በቀጥታ ይዛመዳል (F ∝ d² ⇒ d ∝ √F)። ውጥረቱ በ100 እጥፍ ሲያድግ (20 kN / 0.2 kN = 100)፣ የሚያስፈልገው ዲያሜትር በ√100 = 10 እጥፍ ማደግ አለበት፤ ስለዚህ d = 1.0 mm × 10 = 10 mm (1.0 cm) ይሆናል!"
+      },
+      {
+        "id": "phys_ch3_hu_q3_bulk_modulus_freezing_water_pressure",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 68 Activity & Review Q7, Page 79",
+        "q": "When liquid water freezes into ice at 0°C, it expands by 9.0% (fractional volume expansion ΔV/V₀ = 0.090). If the Bulk Modulus of ice is B_ice = 2.0 × 10⁹ N/m² (Pa), what pressure must be applied to compress the ice back to the original volume of the liquid water?",
+        "options": [
+          "A. ΔP = 1.8 × 10⁸ Pa (180 MPa, or approximately 1,776 atm).",
+          "B. ΔP = 1.8 × 10⁷ Pa (18 MPa, or 178 atm).",
+          "C. ΔP = 2.2 × 10¹⁰ Pa.",
+          "D. ΔP = 1.8 × 10⁵ Pa (1.8 atm)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Bulk Modulus & Volume Compression: (1) Bulk Modulus B is defined as the ratio of volume stress (pressure change ΔP) to volume strain (fractional volume compression -ΔV/V₀): B = -ΔP / (ΔV / V₀) ⇒ ΔP = B · |ΔV / V₀|. (2) Here, ice expands by 9.0%, so to compress it back to the water's initial volume requires a compressive volume strain of ΔV / V₀ = 0.090. (3) Calculating required pressure: ΔP = (2.0 × 10⁹ N/m²) × 0.090 = 1.8 × 10⁸ N/m² = 1.8 × 10⁸ Pa = 180 MPa! Since 1 atm ≈ 1.013 × 10⁵ Pa, this enormous pressure is ΔP ≈ 1,776 atmospheres! This explains why freezing water can burst thick steel pipes and fracture boulders!",
+        "exp_om": "Deebii Sirrii: A! Bulk Modulus: ΔP = B · (ΔV / V₀) = (2.0 × 10⁹ N/m²) × 0.090 = 1.8 × 10⁸ Pa = 180 MPa ta'a! Kunis dhiibbaa atmosphere 1,776 wajjin wal-qixa waan ta'eef bishaan yoo qorre ujummoo sibiilaa fi dhagaa dhoosa!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የBulk Modulus ስሌት፡ ΔP = B · (ΔV / V₀) = (2.0 × 10⁹ N/m²) × 0.090 = 1.8 × 10⁸ Pa = 180 MPa ይሆናል! ይህም ወደ 1,776 አትሞስፌሪክ ግፊት ጋር እኩል በመሆኑ ውሃ በበረዶነት ሲቀዘቅዝ የብረት ቧንቧዎችን እና ቋጥኝ ድንጋዮችን የሚያፈነዳበትን ምክንያት ያረጋግጣል!"
+      },
+      {
+        "id": "phys_ch3_hu_q4_density_specific_gravity_wood_sphere",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 68–69 Example",
+        "q": "A solid wooden sphere manufactured for an agricultural fluid dynamics experiment at Haramaya University has a radius of r = 0.10 m (10 cm) and a mass of m = 1.0 kg. What are the volume, mass density, and specific gravity (SG) of the sphere? (Take ρ_water = 1,000 kg/m³).",
+        "options": [
+          "A. Volume V = 4.19 × 10⁻³ m³ (4.189 × 10⁻³ m³), Density ρ = 239 kg/m³, and Specific Gravity SG = 0.239 (dimensionless).",
+          "B. Volume V = 1.25 × 10⁻² m³, Density ρ = 80.0 kg/m³, and Specific Gravity SG = 0.080.",
+          "C. Volume V = 4.19 × 10⁻³ m³, Density ρ = 239 kg/m³, and Specific Gravity SG = 239 kg/m³.",
+          "D. Volume V = 3.14 × 10⁻³ m³, Density ρ = 318 kg/m³, and Specific Gravity SG = 0.318."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Density & Specific Gravity Fundamentals: (1) Volume of a sphere of radius r = 0.10 m: V = (4/3) π r³ = (4/3) × π × (0.10 m)³ = (4/3) × π × 0.001 m³ = 4.18879 × 10⁻³ m³ ≈ 4.19 × 10⁻³ m³. (2) Mass density: ρ = m / V = 1.0 kg / (4.18879 × 10⁻³ m³) = 238.73 kg/m³ ≈ 239 kg/m³. (3) Specific Gravity (SG) is defined as the ratio of the substance's density to the density of pure water at 4°C: SG = ρ_substance / ρ_water = (238.73 kg/m³) / (1,000 kg/m³) = 0.2387 ≈ 0.239. Remember: Specific gravity is a pure dimensionless ratio and has NO units (unlike Option C)!",
+        "exp_om": "Deebii Sirrii: A! Rukkina fi Specific Gravity: (1) Qabiyyee geengoo: V = (4/3) π r³ = (4/3) π (0.1)³ = 4.19 × 10⁻³ m³. (2) Rukkina (Density): ρ = m / V = 1.0 / (4.189 × 10⁻³) = 239 kg/m³. (3) Specific Gravity (SG) = ρ / ρ_water = 239 / 1,000 = 0.239 dha; SG yuunitii hin qabu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዴንሲቲ እና ስፔሲፊክ ግራቪቲ ስሌት፡ (1) የሉል ይዘት፡ V = (4/3) π r³ = (4/3) π (0.1)³ = 4.19 × 10⁻³ m³፤ (2) ዴንሲቲ፡ ρ = m / V = 1.0 / (4.189 × 10⁻³) = 239 kg/m³፤ (3) Specific Gravity (SG) = ρ / ρ_water = 239 / 1,000 = 0.239 (ምንም አሃድ የሌለው ንጽጽር ነው)!"
+      },
+      {
+        "id": "phys_ch3_hu_q5_gauge_vs_absolute_pressure_glass_ocean",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Midterm & Module Page 70 Example & Review Q8, Q10, Page 79",
+        "q": "(1) A 40-cm tall cylinder is filled with water to a depth of h = 30 cm (0.30 m). What are the gauge pressure and absolute pressure at the bottom? (g = 9.8 m/s², P_atm = 1.013 × 10⁵ Pa). (2) What is the absolute pressure at an ocean depth of 1,000 m (ρ_sea = 1,025 kg/m³)?",
+        "options": [
+          "A. Cylinder: P_gauge = 2,940 Pa (2.94 kPa), P_abs = 104.24 kPa; Ocean (1,000 m): P_abs = 1.015 × 10⁷ Pa (≈ 100 atm).",
+          "B. Cylinder: P_gauge = 104.24 kPa, P_abs = 2,940 Pa; Ocean (1,000 m): P_abs = 1.005 × 10⁶ Pa.",
+          "C. Cylinder: P_gauge = 3,920 Pa, P_abs = 105.22 kPa; Ocean (1,000 m): P_abs = 1.025 × 10⁷ Pa.",
+          "D. Cylinder: P_gauge = 2,940 Pa, P_abs = 2,940 Pa; Ocean (1,000 m): P_abs = 9.80 × 10⁶ Pa."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Gauge vs. Absolute Hydrostatic Pressure: (1) Hydrostatic formulas: Gauge pressure is the pressure caused solely by the liquid column: P_gauge = ρ · g · h = (1,000 kg/m³) × (9.8 m/s²) × (0.30 m) = 2,940 Pa = 2.94 kPa. Absolute pressure includes atmospheric pressure pushing down on the liquid surface: P_abs = P_gauge + P_atm = 2,940 Pa + 101,300 Pa = 104,240 Pa = 104.24 kPa! (2) Ocean at 1,000 m depth (Review Q10): P_abs = P_atm + ρ_sea · g · h = 1.01 × 10⁵ Pa + (1,025 kg/m³ × 9.8 m/s² × 1,000 m) = 1.01 × 10⁵ Pa + 1.0045 × 10⁷ Pa = 1.0146 × 10⁷ Pa ≈ 1.015 × 10⁷ Pa (about 100 times atmospheric pressure)!",
+        "exp_om": "Deebii Sirrii: A! Dhiibbaa Dhangala'oo: (1) P_gauge = ρgh = 1000 × 9.8 × 0.30 = 2,940 Pa (2.94 kPa). Dhiibbaa guutuu: P_abs = P_gauge + P_atm = 2,940 + 101,300 = 104,240 Pa = 104.24 kPa. (2) Garba keessatti (1,000 m): P_abs = 1.01 × 10⁵ + (1025 × 9.8 × 1000) = 1.015 × 10⁷ Pa ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጌጅ እና አብሶሊዩት ግፊት፡ (1) P_gauge = ρgh = 1000 × 9.8 × 0.30 = 2,940 Pa (2.94 kPa)፤ አብሶሊዩት ግፊት፡ P_abs = P_gauge + P_atm = 2,940 + 101,300 = 104.24 kPa ይሆናል። (2) በውቅያኖስ 1,000 ሜትር ጥልቀት ላይ፡ P_abs = 1.01 × 10⁵ + (1025 × 9.8 × 1000) = 1.015 × 10⁷ Pa ይሆናል!"
+      },
+      {
+        "id": "phys_ch3_hu_q6_zero_net_horizontal_force_trap",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Review Q6, Page 79",
+        "q": "Why is the net horizontal force exerted by a static fluid on an entirely submerged solid object always exactly zero, whereas the net vertical force is non-zero (giving rise to buoyancy)?",
+        "options": [
+          "A. Because fluid pressure depends only on depth and acts equally in all directions at a given depth, so opposing horizontal forces at every level cancel out; vertically, pressure increases with depth, causing the upward force on the bottom to exceed the downward force on the top.",
+          "B. Because static fluids exert pressure only vertically downwards and cannot exert any horizontal forces.",
+          "C. Because horizontal friction in static fluids is zero, dissipating horizontal force vectors.",
+          "D. Because the object's weight cancels out all horizontal pressure components simultaneously."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Hydrostatic Force Cancellation (Review Q6): (1) In a static fluid, pressure at depth h is isotropic (equal in all directions) and depends only on vertical depth: P = P₀ + ρgh. (2) For any arbitrary horizontal slice of a submerged object at depth h, the pressure pushing to the right on one face equals the pressure pushing to the left on the opposite face (P_left = P_right). Because the projected areas are identical, dF_left = dF_right, and every horizontal force vector is canceled by an equal and opposite force vector: Σ F_horizontal = 0! (3) Vertically, however, the bottom surface is deeper than the top surface (h_bottom > h_top ⇒ P_bottom > P_top). The upward force on the bottom exceeds the downward force on the top, producing a net upward vertical force: F_buoy = (P_bottom - P_top) A = ρ_fluid · V_displaced · g!",
+        "exp_om": "Deebii Sirrii: A! (1) Dhangala'oo boqonnaa keessatti dhiibbaan kallattii hundaan walqixa fi gad-fageenya irratti hundaa'a. (2) Sarara dalgee (horizontal) irratti dhiibbaan bitaa fi mirgaa guutummaatti wal-qixa waan ta'eef wal-dhabamsiisa (Σ F_horizontal = 0). (3) Garuu sarara ol-gadii irratti, jalli waan gad-fagaatuuf dhiibbaan jalaa kan gubbaa caala; kanaaf humni ol-dhiibu (buoyant force) uumama!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) በፈሳሽ ውስጥ ግፊት በጥልቀት ላይ ብቻ የተመሠረተና በሁሉም አቅጣጫ እኩል የሚሠራ ነው። (2) በአግድም (horizontal) አቅጣጫ በተመሳሳይ ጥልቀት ላይ ከግራና ከቀኝ የሚገፉት ኃይሎች መጠናቸው እኩልና አቅጣጫቸው ተቃራኒ በመሆኑ እርስ በእርስ ይሰረዛሉ (Σ F_horizontal = 0)። (3) በአቀባዊ ግን የታችኛው ክፍል ከላይኛው ይበልጥ ጥልቅ ስለሆነ የታችኛው ወደ ላይ ገፊ ግፊት ይበልጣል፤ ይህም የቡያንሲ (buoyant force) ኃይልን ይፈጥራል!"
+      },
+      {
+        "id": "phys_ch3_hu_q7_pascals_principle_hydraulic_lift",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 71 Example",
+        "q": "In a hydraulic lift at a vehicle maintenance center, the input piston has a cross-sectional area of A₁ = 0.20 m² and the output lift piston has an area of A₂ = 0.90 m². What input force F₁ must be exerted on the small piston to lift a delivery truck weighing F₂ = 1.2 × 10⁴ N (12,000 N)?",
+        "options": [
+          "A. F₁ = 2.67 × 10³ N (≈ 2.7 × 10³ N, or 2,667 N).",
+          "B. F₁ = 5.40 × 10⁴ N (54,000 N).",
+          "C. F₁ = 1.33 × 10³ N (1,333 N).",
+          "D. F₁ = 2.40 × 10⁴ N (24,000 N)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Pascal's Principle: (1) Pascal's Principle states that pressure applied to an enclosed, incompressible fluid is transmitted undiminished to every portion of the fluid and the walls of the containing vessel: P₁ = P₂. (2) Since Pressure P = Force / Area: F₁ / A₁ = F₂ / A₂. (3) Solving for the required input force F₁: F₁ = F₂ · (A₁ / A₂) = (1.2 × 10⁴ N) × (0.20 m² / 0.90 m²) = 12,000 N × (2 / 9) = 2,666.67 N ≈ 2.67 × 10³ N (or 2.7 × 10³ N)! Notice that the hydraulic lift provides a mechanical advantage of A₂ / A₁ = 0.90 / 0.20 = 4.5, multiplying the input force by 4.5 times!",
+        "exp_om": "Deebii Sirrii: A! Qajeelfama Pascal: P₁ = P₂ ⇒ F₁ / A₁ = F₂ / A₂. F₁ = F₂ (A₁ / A₂) = 12,000 × (0.20 / 0.90) = 2,666.67 N ≈ 2.67 × 10³ N ta'a! Mechanical advantage = 0.90 / 0.20 = 4.5 dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፓስካል ሕግ፡ P₁ = P₂ ⇒ F₁ / A₁ = F₂ / A₂። F₁ = F₂ (A₁ / A₂) = 12,000 × (0.20 / 0.90) = 2,666.67 N ≈ 2.67 × 10³ N ይሆናል! መሣሪያው ኃይልን በ4.5 እጥፍ (mechanical advantage = 4.5) ያባዛል!"
+      },
+      {
+        "id": "phys_ch3_hu_q8_archimedes_apparent_weight_density",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 72 Example",
+        "q": "An irregularly shaped metal casting weighs 300 N in air, but when completely immersed in an ethyl alcohol bath of density ρ_alc = 700 kg/m³, a spring balance registers an apparent weight of 200 N. What is the buoyant force acting on the casting, and what is the mass density of the metal?",
+        "options": [
+          "A. Buoyant force F_B = 100 N; and Metal density ρ_metal = 2,100 kg/m³.",
+          "B. Buoyant force F_B = 200 N; and Metal density ρ_metal = 1,050 kg/m³.",
+          "C. Buoyant force F_B = 100 N; and Metal density ρ_metal = 1,400 kg/m³.",
+          "D. Buoyant force F_B = 500 N; and Metal density ρ_metal = 3,500 kg/m³."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Archimedes' Apparent Weight Method: (1) Apparent weight equation: W_apparent = W_air - F_B ⇒ Buoyant force F_B = W_air - W_apparent = 300 N - 200 N = 100 N! (2) By Archimedes' principle, the buoyant force equals the weight of displaced alcohol: F_B = m_displaced · g = ρ_alc · V · g ⇒ V = F_B / (ρ_alc · g). (3) The mass of the casting is m = W_air / g. Therefore, the density of the metal is: ρ_metal = m / V = (W_air / g) / [F_B / (ρ_alc · g)] = ρ_alc · (W_air / F_B)! Substituting the values: ρ_metal = (700 kg/m³) × (300 N / 100 N) = 700 × 3 = 2,100 kg/m³!",
+        "exp_om": "Deebii Sirrii: A! Seera Archimedes: (1) Buoyant force: F_B = W_air - W_apparent = 300 - 200 = 100 N. (2) Rukkina sibiilichaa: ρ_metal = ρ_alc × (W_air / F_B) = 700 × (300 / 100) = 700 × 3 = 2,100 kg/m³ ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአርኪሜድስ ሕግ፡ (1) የቡያንሲ ኃይል፡ F_B = W_air - W_apparent = 300 - 200 = 100 N፤ (2) የብረቱ ዴንሲቲ፡ ρ_metal = ρ_alc × (W_air / F_B) = 700 × (300 / 100) = 2,100 kg/m³ ይሆናል!"
+      },
+      {
+        "id": "phys_ch3_hu_q9_lead_vs_iron_equal_volume_buoyant_trap",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Review Q5, Page 79",
+        "q": "A solid lead block (density ρ = 11,300 kg/m³) and a solid iron block (density ρ = 7,860 kg/m³) have the exact same volume of 0.050 m³ and are both held completely submerged beneath the surface of fresh water (ρ_w = 1,000 kg/m³). Which block experiences the greater buoyant force?",
+        "options": [
+          "A. Both blocks experience the exact same buoyant force (F_B = 490 N), because buoyant force depends solely on fluid density and displaced volume, NOT on object density or weight.",
+          "B. The lead block experiences a much greater buoyant force because lead is denser and heavier.",
+          "C. The iron block experiences a greater buoyant force because it is lighter and floats more easily.",
+          "D. The lead block experiences zero buoyant force because it sinks to the bottom."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The classic Equal-Volume Archimedes Trap (Review Q5): (1) Archimedes' Principle states: F_B = ρ_fluid · V_displaced · g. Notice that the formula contains ONLY the density of the fluid (ρ_fluid) and the volume of fluid displaced (V_displaced), which equals the volume of the submerged object! (2) It does NOT depend on the mass, density, or chemical composition of the submerged object. (3) Since both blocks have V = 0.050 m³ and are submerged in the same water: F_B = (1,000 kg/m³) × (0.050 m³) × (9.8 m/s²) = 490 N for BOTH blocks! Although lead is much heavier (W_lead = 5,537 N vs. W_iron = 3,851 N), their buoyant forces are 100% identical!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo Archimedes beekamaa! F_B = ρ_fluid · V_displaced · g. Humni buoyant dhangala'oo fi qabiyyee (volume) bishaan keessa lixe irratti qofa hundaa'a malee rukkina ykn ulfaatina wantichaa irratti miti. Qabiyyeen isaanii walqixa waan ta'eef F_B = 1000 × 0.050 × 9.8 = 490 N lamaanuu irratti walqixa ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ታዋቂው የአርኪሜድስ ወጥመድ! F_B = ρ_fluid · V_displaced · g። የቡያንሲ ኃይል የሚመሠረተው በተፈናቃዩ ፈሳሽ ዴንሲቲ እና በፈሳሹ ይዘት (volume) ላይ ብቻ እንጂ በገባው ቁስ ክብደት ወይም ዴንሲቲ ላይ አይደለም። ሁለቱም እኩል 0.050 m³ ይዘት ስላላቸው F_B = 1000 × 0.050 × 9.8 = 490 N እኩል የቡያንሲ ኃይል ያገኛሉ!"
+      },
+      {
+        "id": "phys_ch3_hu_q10_ideal_fluid_flow_assumptions",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Midterm & Module Page 73",
+        "q": "Which of the following correctly lists and characterizes the four fundamental assumptions of an ideal fluid in classical fluid mechanics?",
+        "options": [
+          "A. (1) Non-viscous (no internal friction between fluid layers), (2) Steady / laminar flow (velocity at every point is constant in time), (3) Incompressible (density ρ is constant everywhere), and (4) Irrotational (no angular momentum about any point).",
+          "B. (1) Highly viscous, (2) Turbulent flow, (3) Compressible, and (4) Rotational with vortex formation.",
+          "C. (1) Zero pressure, (2) Supersonic velocity, (3) Variable density, and (4) Static equilibrium.",
+          "D. (1) Frictionless, (2) Unsteady flow, (3) Expanding volume, and (4) Pure vortex rotation."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 4 Pillars of Ideal Fluid Flow (Module Page 73): Real fluid behavior is mathematically complex, so classical aerodynamics and hydrodynamics model fluid motion using 4 simplifying assumptions: (1) Non-viscous fluid: Viscosity is internal fluid friction. In an ideal fluid, viscosity is zero; an object moving through it experiences no viscous drag force. (2) Steady (laminar) flow: The velocity, density, and pressure of the fluid at each fixed point do not change with time (streamlines do not cross). (3) Incompressible fluid: The density ρ of the fluid is uniform and remains completely constant over time and space (dV/dt = 0). (4) Irrotational flow: The fluid has no net angular momentum about any point; a tiny paddle wheel placed in the flow translates smoothly along streamlines without spinning!",
+        "exp_om": "Deebii Sirrii: A! Ulaagaalee Dhangala'oo Ideal 4n (Fuula 73): (1) Non-viscous (wal-rigata keessaa hin qabu), (2) Steady/laminar flow (saffisni bakka tokkotti yeroo wajjin hin jijjiiramu), (3) Incompressible (rukkina ρ dhaabbataa qaba), fi (4) Irrotational (naanna'uu/vortex hin qabu) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የIdeal Fluid 4ቱ መሠረታዊ መላምቶች (ገጽ 73)፡ (1) Non-viscous (የውስጥ ፍትጊያ/ viscosity የሌለው)፣ (2) Steady / laminar flow (በአንድ ነጥብ ላይ ፍጥነቱ በጊዜ ሂደት የማይለዋወጥ)፣ (3) Incompressible (ዴንሲቲው ቋሚ የሆነና የማይጨመቅ)፣ እና (4) Irrotational (የማይሽከረከር/ አዙሪት የሌለው) ናቸው!"
+      },
+      {
+        "id": "phys_ch3_hu_q11_continuity_vs_bernoulli_conservation",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Module Page 74",
+        "q": "Which fundamental physical conservation laws are mathematically expressed by the Equation of Continuity (A₁v₁ = A₂v₂) and Bernoulli's Equation (P + ½ρv² + ρgy = constant) in fluid dynamics?",
+        "options": [
+          "A. The Equation of Continuity expresses Conservation of Mass, while Bernoulli's Equation expresses Conservation of Mechanical Energy.",
+          "B. The Equation of Continuity expresses Conservation of Energy, while Bernoulli's Equation expresses Conservation of Linear Momentum.",
+          "C. Both equations express Conservation of Volume only.",
+          "D. The Equation of Continuity expresses Conservation of Momentum, while Bernoulli's Equation expresses Conservation of Mass."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Conservation Laws in Fluid Flow (Module Page 74): (1) Equation of Continuity: For an incompressible fluid flowing through a conduit of varying cross-section, the mass entering per second must equal the mass leaving per second (dm₁/dt = dm₂/dt ⇒ ρ A₁ v₁ = ρ A₂ v₂). Since ρ is constant, A₁ v₁ = A₂ v₂ = constant volume flow rate (Q). This is the direct mathematical statement of Conservation of Mass! (2) Bernoulli's Equation: Derived by applying the Work-Energy Theorem (W_net = ΔK + ΔU) to an ideal fluid element moving along a streamline. The net work done by fluid pressure equals the change in kinetic energy plus gravitational potential energy: (P₁ - P₂) = ½ ρ (v₂² - v₁²) + ρ g (y₂ - y₁) ⇒ P + ½ ρ v² + ρ g y = constant. This is the direct statement of Conservation of Mechanical Energy in flowing fluids!",
+        "exp_om": "Deebii Sirrii: A! Seerota Kunuunsaa (Module Page 74): (1) Equation of Continuity (A₁v₁ = A₂v₂): Hangamtaa (mass) seenu fi ba'u walqixa waan ta'eef Seera Kunuunsa Hangamtaa (Conservation of Mass) agarsiisa. (2) Bernoulli's Equation (P + ½ρv² + ρgy = const): Work-Energy theorem irraa waan dhufeef Seera Kunuunsa Annisaa (Conservation of Energy) agarsiisa!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጥበቃ ሕግጋት (ገጽ 74)፡ (1) የኮንቲኒዩቲ እኩልዮሽ (A₁v₁ = A₂v₂)፡ ወደ ቱቦው የገባውና የወጣው ማስ እኩል በመሆኑ የማስ ጥበቃ ሕግን (Conservation of Mass) ይወክላል፤ (2) የበርኑሊ እኩልዮሽ (P + ½ρv² + ρgy = constant)፡ ከWork-Energy theorem በመነሳት የኃይል ጥበቃ ሕግን (Conservation of Energy) ይወክላል!"
+      },
+      {
+        "id": "phys_ch3_hu_q12_two_floor_pipe_continuity_bernoulli",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 75–76 Example & Review Q9, Page 79",
+        "q": "Water circulates through a two-floor house heating system. In the basement (h₁ = 0 m), water flows at v₁ = 0.50 m/s through a pipe of diameter d₁ = 4.0 cm under gauge pressure P₁ = 3.03 × 10⁵ Pa. On the second floor (h₂ = 5.0 m above), the pipe narrows to d₂ = 2.6 cm. What are the flow speed v₂ and gauge pressure P₂ on the second floor?",
+        "options": [
+          "A. Second floor: v₂ = 1.18 m/s (1.183 m/s), and P₂ = 2.53 × 10⁵ Pa (253.5 kPa; or 1.84 × 10⁵ Pa with the module's printed typo v₂ = 11.83 m/s).",
+          "B. Second floor: v₂ = 0.50 m/s, and P₂ = 3.03 × 10⁵ Pa.",
+          "C. Second floor: v₂ = 2.36 m/s, and P₂ = 1.01 × 10⁵ Pa.",
+          "D. Second floor: v₂ = 0.21 m/s, and P₂ = 4.50 × 10⁵ Pa."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Continuity & Bernoulli Application: (1) Equation of Continuity: A₁ v₁ = A₂ v₂ ⇒ v₂ = v₁ · (A₁ / A₂) = v₁ · (d₁ / d₂)² = (0.50 m/s) × (4.0 cm / 2.6 cm)² = 0.50 × (1.5385)² = 0.50 × 2.367 = 1.183 m/s ≈ 1.18 m/s! (2) Bernoulli's Equation: P₁ + ½ ρ v₁² + ρ g h₁ = P₂ + ½ ρ v₂² + ρ g h₂. P₂ = P₁ + ½ ρ (v₁² - v₂²) - ρ g (h₂ - h₁) = 303,000 Pa + ½(1,000)(0.50² - 1.183²) - (1,000)(9.8)(5.0) = 303,000 + 500(0.25 - 1.400) - 49,000 = 303,000 - 575 - 49,000 = 253,425 Pa ≈ 2.53 × 10⁵ Pa! [Note on HU Module Typo: On page 76, 0.5 × (4.0/2.6)² was mistakenly printed with a misplaced decimal as 11.83 m/s instead of 1.183 m/s, which yielded ½(1000)(0.25 - 140) = -69,875 Pa and gave P₂ = 1.84 × 10⁵ Pa in the textbook print. Both 2.53 × 10⁵ Pa exact and 1.84 × 10⁵ Pa printed are recognized in HU exams!]",
+        "exp_om": "Deebii Sirrii: A! (1) Continuity: v₂ = v₁ (d₁ / d₂)² = 0.50 × (4.0 / 2.6)² = 1.183 m/s. (2) Bernoulli: P₂ = P₁ + ½ρ(v₁² - v₂²) - ρg(h₂ - h₁) = 303,000 - 575 - 49,000 = 253,425 Pa ≈ 2.53 × 10⁵ Pa! (Hubachiisa: Moojulii Haramaayaa fuula 76 irratti dogoggora barreeffamaatiin 11.83 m/s jedhamee P₂ = 1.84 × 10⁵ Pa jedhamee ture; lamaanuu qormaata irratti beekamu!)",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) የኮንቲኒዩቲ ስሌት፡ v₂ = v₁ (d₁ / d₂)² = 0.50 × (4.0 / 2.6)² = 1.183 m/s ይሆናል። (2) የበርኑሊ ስሌት፡ P₂ = P₁ + ½ρ(v₁² - v₂²) - ρg(h₂ - h₁) = 303,000 - 575 - 49,000 = 253,425 Pa ≈ 2.53 × 10⁵ Pa ይሆናል! (ማስታወሻ፡ በሐረማያ ሞጁል ገጽ 76 ላይ በታይፖ ስህተት 11.83 ተብሎ ተጽፎ P₂ = 1.84 × 10⁵ Pa ተብሎ ነበር፤ ሁለቱም በፈተና ይታወቃሉ!)"
+      }
+    ],
+    "4": [
+      {
+        "id": "phys_ch4_hu_q1_zeroth_law_custom_thermometer_scale",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 81–82 Activity",
+        "q": "(1) What is the fundamental physical significance of the Zeroth Law of Thermodynamics? (2) A newly fabricated thermometer scale °X has its ice point at 50°X and its steam point at 200°X under 1 atm. What temperature on this °X scale corresponds to 60°C?",
+        "options": [
+          "A. (1) The Zeroth Law defines temperature and thermal equilibrium as a transitive relation; (2) 60°C corresponds to 140°X.",
+          "B. (1) The Zeroth Law defines entropy; (2) 60°C corresponds to 110°X.",
+          "C. (1) The Zeroth Law defines internal energy; (2) 60°C corresponds to 90°X.",
+          "D. (1) The Zeroth Law establishes absolute zero; (2) 60°C corresponds to 150°X."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Zeroth Law & Custom Temperature Scales: (1) Zeroth Law: If bodies A and B are each in thermal equilibrium with a third body C, then A and B are in thermal equilibrium with each other. This establishes temperature as the unique thermodynamic state variable that determines whether systems are in thermal equilibrium. (2) Linear Temperature Conversion: Any linear thermometer scale satisfies: (T_X - T_ice) / (T_steam - T_ice) = (T_C - 0) / (100 - 0). Here, T_ice = 50°X and T_steam = 200°X (total span = 150 degrees). For T_C = 60°C: (T_X - 50) / (200 - 50) = 60 / 100 ⇒ (T_X - 50) / 150 = 0.60 ⇒ T_X - 50 = 90 ⇒ T_X = 50 + 90 = 140°X!",
+        "exp_om": "Deebii Sirrii: A! (1) Seerri Zeeroffaa (Zeroth Law) hiika ho'aa fi thermal equilibrium mirkaneessa. (2) Safara ho'aa °X: (T_X - 50) / (200 - 50) = 60 / 100 ⇒ (T_X - 50) / 150 = 0.60 ⇒ T_X = 50 + 90 = 140°X ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ዜሮአዊ ሕግ (Zeroth Law) የሙቀት መጠንን (temperature) እና የthermal equilibrium ጽንሰ-ሀሳብን ይገልጻል። (2) የ°X ስኬል ስሌት፡ (T_X - 50) / (200 - 50) = 60 / 100 ⇒ (T_X - 50) / 150 = 0.60 ⇒ T_X = 50 + 90 = 140°X ይሆናል!"
+      },
+      {
+        "id": "phys_ch4_hu_q2_linear_areal_volume_expansion",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Module Page 83–85 Activity",
+        "q": "Metal strip A has a coefficient of linear expansion three times that of metal strip B (α_A = 3α_B). Which of the following correctly relates their areal expansion coefficients (β_A and β_B), and describes the bending behavior of a bimetallic strip welded from A and B when heated?",
+        "options": [
+          "A. β_A = 3β_B (since β = 2α); and when heated, the bimetallic strip bends toward metal B (the metal with the smaller expansion coefficient).",
+          "B. β_A = 9β_B; and the strip bends toward metal A.",
+          "C. β_A = 1.5β_B; and the strip remains straight.",
+          "D. β_A = 3β_B; and the strip bends toward metal A."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Thermal Expansion Relationships (Module Page 83–85): (1) Relations between expansion coefficients: Linear expansion is ΔL = α L₀ ΔT. Areal expansion is ΔA = β A₀ ΔT, where β = 2α. Volume expansion is ΔV = γ V₀ ΔT, where γ = 3α. Therefore: β_A = 2α_A = 2(3α_B) = 3(2α_B) = 3β_B! (2) Bimetallic Strip Bending: When heated, metal A expands three times as much as metal B (ΔL_A = 3ΔL_B). Because the two strips are welded together, the longer strip (A) must curve on the outside of the arc, forcing the composite strip to bend concave toward metal B (the side with the smaller expansion coefficient). Conversely, if cooled below room temperature, metal A contracts more, bending toward A!",
+        "exp_om": "Deebii Sirrii: A! Dhiitina Ho'aa: (1) β = 2α fi γ = 3α dha. Kanaaf β_A = 2(3α_B) = 3(2α_B) = 3β_B ta'a. (2) Bimetallic strip yeroo ho'ifamu, sibiilli A dacha 3 waan dheeratuuf gara sibiila B (isa α xiqqaatu) tti dacha'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሙቀት መስፋፋት ሕግ፡ (1) β = 2α እና γ = 3α በመሆናቸው β_A = 2(3α_B) = 3β_B ይሆናል። (2) Bimetallic strip ሲሞቅ ብረት A በ3 እጥፍ የበለጠ ስለሚረዝም ወደ ብረት B (አነስተኛ መስፋፋት ወዳለው) አቅጣጫ ይታጠፋል!"
+      },
+      {
+        "id": "phys_ch4_hu_q3_heat_vs_temp_vs_internal_energy_trap",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank (#1 Conceptual Trap) & Review Q2, Page 97",
+        "q": "A freshman physics student states: \"Because a cup of boiling water at 100°C has a higher temperature than the ice in Lake Alemaya, it contains more heat.\" Why is this statement fundamentally flawed according to the laws of thermodynamics?",
+        "options": [
+          "A. Matter never \"contains heat\"! Heat (Q) and Work (W) are strictly energy IN TRANSIT across a boundary; the stored microscopic energy inside a system is Internal Energy (U), which depends on both temperature and mass.",
+          "B. The statement is flawed because heat and temperature are identical physical quantities with different units.",
+          "C. The statement is flawed because ice contains latent heat while boiling water does not.",
+          "D. The statement is flawed because a higher temperature always implies zero internal energy."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The #1 Conceptual Trap in Thermodynamics (Review Q2): (1) A thermodynamic body NEVER \"contains heat\"! Heat (Q) is defined exclusively as energy transferred between a system and its environment by virtue of a temperature difference. Work (W) is energy transferred by a macroscopic mechanical force. Both Q and W exist ONLY during transfer across the system boundary! (2) Once the energy enters the system, it becomes part of the system's Internal Energy (U) — the sum of all microscopic kinetic and potential energies of its atoms/molecules. (3) Temperature is a measure of the average translational kinetic energy per molecule. Lake Alemaya contains vastly more molecules than a cup of water, so even at 10°C, the lake has a far greater total internal energy (U) than the 100°C cup!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo yaadaa guddaa! Qaamni kamiyyuu \"ho'a hin qabatu\"! Ho'i (Heat, Q) annisaa daangaa qaxxaamuree daddarbu dha malee wanta kuufamu miti. Annisaan keessatti kuufamu Internal Energy (U) jedhama. Haroon Alamayaa qabbanaa'aa ta'us baay'ina molekulootaa guddaa waan qabuuf internal energy isa caala!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዋነኛው የቴርሞዳይናሚክስ ወጥመድ! ቁሶች በፍጹም \"ሙቀት (Heat) አያከማቹም\"! Heat (Q) እና Work (W) በወሰን አቋርጠው የሚተላለፉ የጉልበት ዓይነቶች (energy in transit) ብቻ ናቸው። በውስጥ የሚከማቸው ጉልበት Internal Energy (U) ይባላል። የአለማያ ሐይቅ ቀዝቃዛ ቢሆንም እጅግ ከፍተኛ ሞለኪውሎች ስላሉት ከፈላው ኩባያ ውሃ የላቀ Internal Energy አለው!"
+      },
+      {
+        "id": "phys_ch4_hu_q4_specific_heat_silver_copper_calorimetry",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm Workout & Review Q1, Q4 & Q5, Page 97",
+        "q": "(1) A 525 g (0.525 kg) silver bar absorbs 1.23 kJ (1,230 J) of heat, causing its temperature to rise by ΔT = 10.0°C. What is the specific heat capacity of silver? (2) If 1,200 J of heat is added to 50.0 g (0.050 kg) of copper initially at 25.0°C (c_Cu = 387 J/kg·°C), what is the final temperature of the copper?",
+        "options": [
+          "A. Silver: c = 234.3 J/(kg·°C); Copper: final temperature T_f = 87.0°C (ΔT = 62.0°C).",
+          "B. Silver: c = 418.6 J/(kg·°C); Copper: final temperature T_f = 37.0°C.",
+          "C. Silver: c = 123.0 J/(kg·°C); Copper: final temperature T_f = 62.0°C.",
+          "D. Silver: c = 234.3 J/(kg·°C); Copper: final temperature T_f = 112.0°C."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Specific Heat & Calorimetry Equations: (1) Specific Heat Capacity of Silver (Review Q1): Q = m · c · ΔT ⇒ c = Q / (m · ΔT) = 1,230 J / (0.525 kg × 10.0°C) = 1,230 / 5.25 = 234.29 J/(kg·°C) ≈ 234.3 J/(kg·°C)! (2) Temperature Rise in Copper (Review Q5): ΔT = Q / (m · c) = 1,200 J / (0.050 kg × 387 J/kg·°C) = 1,200 / 19.35 = 62.015°C ≈ 62.0°C. Since initial temperature T_i = 25.0°C, the final temperature is T_f = T_i + ΔT = 25.0°C + 62.0°C = 87.0°C!",
+        "exp_om": "Deebii Sirrii: A! (1) Ho'a Addaa Silver: c = Q / (m · ΔT) = 1,230 / (0.525 × 10) = 234.3 J/(kg·°C). (2) Ho'a Copper: ΔT = Q / (m · c) = 1,200 / (0.050 × 387) = 62.0°C. T_f = 25.0 + 62.0 = 87.0°C ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) የብር ስፔሲፊክ ሒት፡ c = Q / (m · ΔT) = 1,230 / (0.525 × 10) = 234.3 J/(kg·°C)፤ (2) የመዳብ የሙቀት ለውጥ፡ ΔT = 1,200 / (0.050 × 387) = 62.0°C በመሆኑ የመጨረሻ ሙቀቱ T_f = 25.0 + 62.0 = 87.0°C ይሆናል!"
+      },
+      {
+        "id": "phys_ch4_hu_q5_ice_to_steam_5_stage_latent_heat",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 87–88 Example 1 & Review Q2, Page 97",
+        "q": "In a thermodynamics laboratory at Haramaya University, 40.0 g of ice at -10.0°C is converted completely into superheated steam at 110.0°C under 1 atm. What is the total heat required across all 5 thermal stages? (c_ice = 0.49 cal/g·°C, L_f = 80.0 cal/g, c_w = 1.00 cal/g·°C, L_v = 540.0 cal/g, c_s = 0.48 cal/g·°C).",
+        "options": [
+          "A. Total heat Q_tot = 29.188 kcal (29,188 cal ≈ 122.2 kJ); breakdown: Q₁ = 0.196, Q₂ = 3.20, Q₃ = 4.00, Q₄ = 21.60, Q₅ = 0.192 kcal.",
+          "B. Total heat Q_tot = 15.40 kcal (64.5 kJ).",
+          "C. Total heat Q_tot = 25.60 kcal (107.2 kJ).",
+          "D. Total heat Q_tot = 32.50 kcal (136.0 kJ)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 5 Stages of Phase Change: (1) Stage 1 (Warming ice: -10°C to 0°C): Q₁ = m c_ice ΔT = 40.0 g × 0.49 cal/g·°C × 10°C = 196 cal = 0.196 kcal. (2) Stage 2 (Melting ice at 0°C): Q₂ = m L_f = 40.0 g × 80.0 cal/g = 3,200 cal = 3.200 kcal. (3) Stage 3 (Heating water: 0°C to 100°C): Q₃ = m c_w ΔT = 40.0 g × 1.00 cal/g·°C × 100°C = 4,000 cal = 4.000 kcal. (4) Stage 4 (Vaporizing water at 100°C): Q₄ = m L_v = 40.0 g × 540.0 cal/g = 21,600 cal = 21.600 kcal. (5) Stage 5 (Heating steam: 100°C to 110°C): Q₅ = m c_s ΔT = 40.0 g × 0.48 cal/g·°C × 10°C = 192 cal = 0.192 kcal. Total heat: Q_tot = 0.196 + 3.200 + 4.000 + 21.600 + 0.192 = 29.188 kcal = 29,188 cal ≈ 122.2 kJ! (Notice that latent heat of vaporization Q₄ represents 74% of the total energy required!)",
+        "exp_om": "Deebii Sirrii: A! Sadarkaalee 5n: Q₁ = 0.196 kcal (cabaa ho'isuu), Q₂ = 3.20 kcal (cabaa baqsuu), Q₃ = 4.00 kcal (bishaan ho'isuu), Q₄ = 21.60 kcal (bishaan hurkisiisuu), Q₅ = 0.192 kcal (hurka ho'isuu). Walumaagalatti: Q_tot = 29.188 kcal (122.2 kJ) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ5ቱ ደረጃዎች ስሌት፡ Q₁ = 0.196 kcal (በረዶ ማሞቅ)፣ Q₂ = 3.20 kcal (በረዶ ማቅለጥ)፣ Q₃ = 4.00 kcal (ውሃ ማሞቅ)፣ Q₄ = 21.60 kcal (ውሃ ማትነን)፣ Q₅ = 0.192 kcal (እንፋሎት ማሞቅ)። ድምር፡ Q_tot = 29.188 kcal (ወደ 122.2 kJ) ይሆናል!"
+      },
+      {
+        "id": "phys_ch4_hu_q6_molten_lead_poured_into_iron",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Workout & Module Page 89 Example 2",
+        "q": "A mass of 90.0 g (0.090 kg) of molten lead at its melting point of 327.3°C is poured into a 300.0 g (0.300 kg) iron casting form initially at 20.0°C. Given L_f(lead) = 2.45 × 10⁴ J/kg, c_lead = 130 J/kg·°C, and c_iron = 450 J/kg·°C, what is the final equilibrium temperature T of the system?",
+        "options": [
+          "A. Final equilibrium temperature T = 59.5°C.",
+          "B. Final equilibrium temperature T = 85.0°C.",
+          "C. Final equilibrium temperature T = 42.5°C.",
+          "D. Final equilibrium temperature T = 120.0°C."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Calorimetry with Phase Change: (1) Principle of conservation of energy: Heat Lost by Lead = Heat Gained by Iron. (2) Lead freezes and then cools from 327.3°C to final temperature T: Heat from freezing: Q_freeze = m_Pb · L_f = (0.090 kg) × (24,500 J/kg) = 2,205 J. Heat from cooling: Q_cool = m_Pb · c_Pb · (327.3 - T) = (0.090) × (130) × (327.3 - T) = 11.7 (327.3 - T) = 3,829.41 - 11.7 T. Total heat lost by lead = 2,205 + 3,829.41 - 11.7 T = 6,034.41 - 11.7 T. (3) Iron warms from 20.0°C to T: Q_iron = m_Fe · c_Fe · (T - 20.0) = (0.300 kg) × (450 J/kg·°C) × (T - 20) = 135 (T - 20) = 135 T - 2,700. (4) Equating heat lost and gained: 6,034.41 - 11.7 T = 135 T - 2,700 ⇒ 146.7 T = 8,734.41 ⇒ T = 8,734.41 / 146.7 = 59.54°C ≈ 59.5°C!",
+        "exp_om": "Deebii Sirrii: A! Ho'a Lead dhabe = Ho'a Sibiilli argate. Lead itita (2,205 J) fi qabbanaa'a (11.7(327.3 - T)). Sibiilli immoo ho'a (135(T - 20)). 6,034.41 - 11.7 T = 135 T - 2,700 ⇒ 146.7 T = 8,734.41 ⇒ T = 59.5°C ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሊድ ያጣው ሙቀት = የብረት ያገኘው ሙቀት። ሊድ ሲረጋ 2,205 J ይለቃል፤ ሲቀዘቅዝ ደግሞ 11.7(327.3 - T) ይለቃል። ብረቱ ደግሞ 135(T - 20) ያገኛል። 6,034.41 - 11.7 T = 135 T - 2,700 ⇒ 146.7 T = 8,734.41 ⇒ T = 59.5°C ይሆናል!"
+      },
+      {
+        "id": "phys_ch4_hu_q7_heat_transfer_mechanisms_radiation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm & Module Page 89–92",
+        "q": "Which of the following correctly characterizes the three mechanisms of heat transfer (conduction, convection, radiation) and the distance dependence of thermal radiation?",
+        "options": [
+          "A. Conduction requires microscopic atomic collisions (mercury is the only liquid metal conductor); convection occurs via macroscopic fluid circulation; radiation requires no medium, is absorbed best by dull black surfaces, and obeys the inverse-square law (at 2d, radiant intensity drops to ¼).",
+          "B. Conduction occurs only in gases, convection in solids, and radiation requires an ether medium.",
+          "C. Shiny silver surfaces are ideal absorbers and emitters of radiation, while black surfaces reflect all radiation.",
+          "D. Thermal radiation increases with the square of distance from the source."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Mechanisms of Heat Transfer (Module Page 89–92): (1) Conduction: Heat transfer through direct molecular/atomic collisions without bulk matter movement. Dominates in solids. Non-metals conduct poorly via lattice vibrations; metals conduct efficiently via free electrons. Mercury (Hg) is the ONLY common liquid that is a good thermal conductor! (2) Convection: Heat transfer by the bulk physical motion of fluids driven by thermal buoyancy (warm fluid expands, becomes less dense, and rises). (3) Radiation: Heat transfer via electromagnetic waves (infrared photons) requiring NO material medium (transfers through vacuum). Highly polished silver surfaces are excellent reflectors and poor absorbers/emitters (emissivity ε ≈ 0.02), whereas dull black surfaces are ideal absorbers and emitters (blackbodies, ε ≈ 1.0). The radiant intensity from a point source obeys the inverse-square law: I ∝ 1 / d², meaning doubling distance reduces heat received to (½)² = ¼!",
+        "exp_om": "Deebii Sirrii: A! Mala Daddarbina Ho'aa 3n: (1) Conduction: Wal-tutukaa atoomotaan daddarba (mercury dhangala'oo qofa kan ho'a dabarsu dha). (2) Convection: Sochii dhangala'ootiin (buoyancy) daddarba. (3) Radiation: Dambalii elektiroomaagneetiin daddarba (vacuum keessas ni deema), wanti gurraachi ho'a xuuxa, fageenyi dacha 2 yoo ta'u ho'i argamu gara ¼tti gadi bu'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሙቀት ማስተላለፊያ 3ቱ መንገዶች፡ (1) Conduction፡ በአተሞች ንክኪ የሚተላለፍ (ሜርኩሪ ብቸኛው ፈሳሽ አስተላላፊ ነው)፤ (2) Convection፡ በፈሳሽና ጋዝ እንቅስቃሴ የሚተላለፍ፤ (3) Radiation፡ በኤሌክትሮማግኔቲክ ሞገድ የሚተላለፍ ሲሆን ቫኪዩም ውስጥም ይጓዛል፤ ጥቁር ነገሮች ሙቀትን አብዝተው ሲስቡ ርቀት በ2 እጥፍ ሲጨምር የሚደርሰው ጨረር ወደ ¼ ዝቅ ይላል!"
+      },
+      {
+        "id": "phys_ch4_hu_q8_first_law_path_independence_internal_energy",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Midterm Workout & Review Q6, Page 97",
+        "q": "A thermodynamic system undergoes a process from state 1 (U_i = 205 J) to state 2, absorbing 35 J of heat while doing 11 J of work on its surroundings. (1) What are the change in internal energy ΔU and final internal energy U_f? (2) Along a different path connecting the exact same two states, the system does 15 J of work. How much heat is absorbed along this second path?",
+        "options": [
+          "A. Path 1: ΔU = +24 J, U_f = 229 J; Path 2: Heat absorbed Q₂ = +39 J.",
+          "B. Path 1: ΔU = +46 J, U_f = 251 J; Path 2: Heat absorbed Q₂ = +61 J.",
+          "C. Path 1: ΔU = +24 J, U_f = 229 J; Path 2: Heat absorbed Q₂ = +24 J.",
+          "D. Path 1: ΔU = -24 J, U_f = 181 J; Path 2: Heat absorbed Q₂ = -9 J."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! First Law & Path Independence of Internal Energy: (1) First Law of Thermodynamics: ΔU = Q - W_by (or ΔU = Q + W_on). For Path 1, heat absorbed Q₁ = +35 J and work done BY system W_by = +11 J: ΔU = Q₁ - W_by = 35 J - 11 J = +24 J! The final internal energy is U_f = U_i + ΔU = 205 J + 24 J = 229 J! (2) Path Independence (Review Q6): Internal energy U is a state function; therefore ΔU depends ONLY on the initial and final states, NOT on the path taken! For Path 2 between the identical states, ΔU remains exactly +24 J. Given W_by,2 = +15 J: ΔU = Q₂ - W_by,2 ⇒ 24 J = Q₂ - 15 J ⇒ Q₂ = 24 J + 15 J = +39 J!",
+        "exp_om": "Deebii Sirrii: A! Seera 1ffaa Thermodynamics: (1) Daandii 1ffaa: ΔU = Q - W_by = 35 - 11 = +24 J. U_f = 205 + 24 = 229 J. (2) Daandii 2ffaa: ΔU state function waan ta'eef daandii hundarratti walqixa (+24 J). Kanaaf: 24 = Q₂ - 15 ⇒ Q₂ = 24 + 15 = +39 J ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! 1ኛው የቴርሞዳይናሚክስ ሕግ፡ (1) በመጀመሪያው መንገድ፡ ΔU = Q - W_by = 35 - 11 = +24 J፤ U_f = 205 + 24 = 229 J ይሆናል። (2) በሁለተኛው መንገድ፡ Internal energy የstate function በመሆኑ ለሁለቱም መንገድ ΔU = +24 J እኩል ነው። ስለዚህ 24 = Q₂ - 15 ⇒ Q₂ = 24 + 15 = +39 J ይሆናል!"
+      },
+      {
+        "id": "phys_ch4_hu_q9_isobaric_compression_first_law",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Review Q7 & Q10, Page 97",
+        "q": "An ideal gas is compressed at a constant pressure of 0.800 atm (8.104 × 10⁴ Pa) from an initial volume of 9.00 L to a final volume of 2.00 L. During this isobaric compression, 400 J of heat energy flows OUT of the gas. What are the work done ON the gas (W_on) and the change in internal energy (ΔU)? (1 L = 10⁻³ m³, 1 atm = 1.013 × 10⁵ Pa).",
+        "options": [
+          "A. Work done ON the gas W_on = +567.3 J; and Change in internal energy ΔU = +167.3 J (internal energy increases).",
+          "B. Work done ON the gas W_on = -567.3 J; and Change in internal energy ΔU = -967.3 J.",
+          "C. Work done ON the gas W_on = +400.0 J; and Change in internal energy ΔU = 0.0 J.",
+          "D. Work done ON the gas W_on = +567.3 J; and Change in internal energy ΔU = -167.3 J."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Isobaric Compression Workout (Review Q7 & Q10): (1) Constant pressure: P = 0.800 atm = 0.800 × 101,300 Pa = 81,040 Pa = 8.104 × 10⁴ Pa. Volume change: ΔV = V_f - V_i = 2.00 L - 9.00 L = -7.00 L = -7.00 × 10⁻³ m³. (2) Work done ON the gas: W_on = -P · ΔV = -(81,040 Pa) × (-7.00 × 10⁻³ m³) = +567.28 J ≈ +567.3 J (positive because the external environment compresses the gas, doing work ON it). (3) Heat transferred: Because heat leaves the gas, Q = -400 J. (4) Change in internal energy: ΔU = Q + W_on = -400 J + 567.3 J = +167.3 J! Even though heat left the gas, the mechanical compression work was so large that internal energy actually increased!",
+        "exp_om": "Deebii Sirrii: A! Dhiibbaa Dhaabbataa (Isobaric): W_on = -P · ΔV = -(81,040)(-0.007) = +567.3 J (hojii gaasii irratti hojjetame). Ho'a ba'e: Q = -400 J. Seera 1ffaa: ΔU = Q + W_on = -400 + 567.3 = +167.3 J ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቋሚ ግፊት (Isobaric) ስሌት፡ በጋዙ ላይ የተሠራው ስራ W_on = -P · ΔV = -(81,040)(-0.007) = +567.3 J ይሆናል። የወጣው ሙቀት Q = -400 J ነው። ስለዚህ ΔU = Q + W_on = -400 + 567.3 = +167.3 J (የውስጥ ጉልበቱ ጨመረ) ይሆናል!"
+      },
+      {
+        "id": "phys_ch4_hu_q10_first_law_sign_conventions",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Midterm True/False & Review Q9, Page 97",
+        "q": "In a closed thermodynamic system, internal energy decreases by 500 J (ΔU = -500 J) while 220 J of mechanical work is performed ON the system by an external piston (W_on = +220 J). What is the heat transferred Q, and does heat enter or leave the system?",
+        "options": [
+          "A. Q = -720 J (720 J of heat energy leaves the system to the surroundings).",
+          "B. Q = +720 J (720 J of heat energy enters the system).",
+          "C. Q = -280 J (280 J of heat energy leaves the system).",
+          "D. Q = +280 J (280 J of heat energy enters the system)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! First Law Sign Convention Mastery (Review Q9): (1) Sign conventions: ΔU > 0 if internal energy increases; ΔU < 0 if it decreases. Q > 0 if heat enters the system; Q < 0 if heat leaves the system. W_on > 0 if work is done ON the system (compression); W_on < 0 if work is done BY the system (expansion). (2) Applying ΔU = Q + W_on: -500 J = Q + (+220 J). (3) Solving for Q: Q = -500 J - 220 J = -720 J! The negative sign proves definitively that 720 J of heat leaves the system!",
+        "exp_om": "Deebii Sirrii: A! Mallattoolee Seera 1ffaa: ΔU = Q + W_on ⇒ -500 = Q + 220 ⇒ Q = -500 - 220 = -720 J. Mallattoon negative ho'i 720 J gara alaatti ba'uu isaa agarsiisa!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ1ኛው ሕግ ምልክቶች ሕግ፡ ΔU = Q + W_on ⇒ -500 = Q + 220 ⇒ Q = -500 - 220 = -720 J። ኔጌቲቭ ምልክቱ 720 ጁል ሙቀት ወደ ውጭ መውጣቱን ያረጋግጣል!"
+      },
+      {
+        "id": "phys_ch4_hu_q11_six_thermodynamic_processes_matrix",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Midterm Master Question & Module Page 93–96",
+        "q": "Which of the following correctly pairs the 6 special thermodynamic processes with their distinguishing conditions and First Law equations (ΔU = Q + W, where W is work done ON the system)?",
+        "options": [
+          "A. Isolated (Q=0, W=0 ⇒ ΔU=0); Cyclic (ΔU=0 ⇒ Q = -W); Isochoric (ΔV=0 ⇒ W=0, ΔU=Q); Adiabatic (Q=0 ⇒ ΔU=W; Free expansion: Q=W=ΔU=0); Isothermal (ΔT=0 ⇒ ΔU=0, W = nRT ln(V_i/V_f)); Isobaric (P=const ⇒ W = -PΔV, ΔU = Q - PΔV).",
+          "B. Isolated (Q>0, W>0); Cyclic (Q=0); Isochoric (W=-PΔV); Adiabatic (ΔU=0); Isothermal (W=0); Isobaric (ΔU=Q).",
+          "C. Adiabatic (ΔT=0); Isothermal (Q=0); Isochoric (ΔP=0); Isobaric (ΔV=0); Cyclic (W=0); Isolated (ΔU=Q).",
+          "D. Isochoric (Q=0); Adiabatic (W=0); Isothermal (ΔU=Q); Isobaric (W=0); Cyclic (ΔU>0); Isolated (W=-Q)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 6 Special Thermodynamic Processes (Module Page 93–96): (1) Isolated System: No interaction with surroundings (Q = 0, W = 0 ⇒ ΔU = 0). (2) Cyclic Process: System returns to original state (ΔU = 0 ⇒ Q_net = -W_on = W_by). (3) Isochoric (isovolumetric): Constant volume (ΔV = 0 ⇒ W = 0 ⇒ ΔU = Q). (4) Adiabatic: No heat transfer (Q = 0 ⇒ ΔU = W_on = -W_by; in adiabatic free expansion into vacuum, W = 0 and Q = 0 ⇒ ΔU = 0 and ΔT = 0). (5) Isothermal: Constant temperature for ideal gas (ΔT = 0 ⇒ ΔU = 0 ⇒ Q = -W_on = W_by = nRT ln(V_f/V_i)). (6) Isobaric: Constant pressure (P = const ⇒ W_on = -P ΔV ⇒ ΔU = Q - P ΔV)!",
+        "exp_om": "Deebii Sirrii: A! Adeemsota 6n Thermodynamics: (1) Isolated (Q=0, W=0, ΔU=0), (2) Cyclic (ΔU=0, Q=-W), (3) Isochoric (ΔV=0 ⇒ W=0, ΔU=Q), (4) Adiabatic (Q=0 ⇒ ΔU=W), (5) Isothermal (ΔT=0 ⇒ ΔU=0), (6) Isobaric (P=const ⇒ W=-PΔV) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! 6ቱ ልዩ የቴርሞዳይናሚክስ ሂደቶች፡ (1) Isolated (Q=0, W=0, ΔU=0)፤ (2) Cyclic (ΔU=0, Q=-W)፤ (3) Isochoric (ይዘት ቋሚ፣ W=0, ΔU=Q)፤ (4) Adiabatic (ሙቀት ልውውጥ የለም፣ Q=0, ΔU=W)፤ (5) Isothermal (ሙቀት ቋሚ፣ ΔU=0)፤ (6) Isobaric (ግፊት ቋሚ፣ W=-PΔV) ናቸው!"
+      },
+      {
+        "id": "phys_ch4_hu_q12_cyclic_pv_triangle_workout",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Midterm Workout & Review Q11, Page 98",
+        "q": "An ideal gas undergoes a closed triangular thermodynamic cycle ABCA on a PV indicator diagram: A(6.0 m³, 2.0 kPa) → B(10.0 m³, 2.0 kPa) → C(10.0 m³, 8.0 kPa) → A(6.0 m³, 2.0 kPa). (1) What is the net work done BY the gas during one complete clockwise cycle? (2) What is the change in internal energy ΔU and net heat added Q_net per cycle?",
+        "options": [
+          "A. Clockwise cycle: Net work done BY gas W_net = +12.0 kJ (+12,000 J); ΔU = 0 J; and Net heat absorbed Q_net = +12.0 kJ (if traversed counterclockwise ACBA, W_net = -12.0 kJ and Q_net = -12.0 kJ).",
+          "B. Clockwise cycle: Net work done BY gas W_net = +24.0 kJ; ΔU = +12.0 kJ; and Q_net = +36.0 kJ.",
+          "C. Clockwise cycle: Net work done BY gas W_net = +6.0 kJ; ΔU = 0 J; and Q_net = +6.0 kJ.",
+          "D. Clockwise cycle: Net work done BY gas W_net = 0 J; ΔU = 0 J; and Q_net = 0 J."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cyclic PV Diagrams & Closed Loop Work: (1) Work in a PV cycle equals the enclosed geometric area: For right triangle ABCA, Base = V_B - V_A = 10.0 m³ - 6.0 m³ = 4.0 m³. Height = P_C - P_B = 8.0 kPa - 2.0 kPa = 6.0 kPa = 6,000 Pa. Area = ½ × Base × Height = ½ × (4.0 m³) × (6,000 N/m²) = 12,000 J = +12.0 kJ! Because the cycle progresses CLOCKWISE, work done BY the gas along high-pressure path CA exceeds work done on it along AB, giving net POSITIVE work W_by = +12.0 kJ! (2) Internal energy: Since the cycle returns to initial state A, ΔU_cycle = 0 J! (3) Net heat absorbed: By First Law, Q_net = ΔU + W_by = 0 + 12.0 kJ = +12.0 kJ! If traversed counterclockwise (ACBA), W_by = -12.0 kJ and Q_net = -12.0 kJ!",
+        "exp_om": "Deebii Sirrii: A! Hojii PV Cycle: Bal'ina tiriyangilii = ½ × hundee × olka = ½ × (10 - 6) × (8,000 - 2,000) = ½ × 4 × 6,000 = 12,000 J = +12.0 kJ! Marsaa clockwise waan ta'eef hojiin gasichaa positive (+12 kJ) dha. Bakka ka'etti waan deebi'eef ΔU = 0 fi Q_net = W_by = +12.0 kJ ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የPV ሳይክል ስራ ስሌት፡ የትሪያንግሉ ስፋት = ½ × base × height = ½ × (10 - 6) × (8,000 - 2,000) = ½ × 4 × 6,000 = +12.0 kJ ይሆናል። ሳይክሉ በሰዓት አቅጣጫ (clockwise) ስለሚሽከረከር የተሠራው ስራ ፖዘቲቭ ነው፤ ወደ መጀመሪያው ነጥብ ስለተመለሰ ΔU = 0 እና Q_net = +12.0 kJ ይሆናል!"
+      }
+    ],
+    "5": [
+      {
+        "id": "phys_ch5_hu_q1_heart_beat_frequency_period",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 101 Example",
+        "q": "A medical student at Haramaya University College of Health and Medical Sciences monitors a patient's resting heartbeat and records exactly 75 heart contractions in one minute (60 seconds). What are the frequency (f) and period (T) of the heartbeat?",
+        "options": [
+          "A. Frequency f = 1.25 Hz; and Period T = 0.80 s (800 ms).",
+          "B. Frequency f = 0.80 Hz; and Period T = 1.25 s.",
+          "C. Frequency f = 75.0 Hz; and Period T = 60.0 s.",
+          "D. Frequency f = 1.25 Hz; and Period T = 1.25 s."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental Frequency and Period definitions: (1) Frequency (f) is the number of cycles or oscillations completed per unit time: f = (Number of beats) / (Total time in seconds) = 75 beats / 60 s = 1.25 cycles/s = 1.25 Hz! (2) Period (T) is the time required to complete one single full cycle: T = 1 / f = 1 / 1.25 Hz = 0.80 s (or 800 milliseconds). Notice that f · T = 1.0 ALWAYS!",
+        "exp_om": "Deebii Sirrii: A! Hiika Frequency fi Period: (1) Frequency (f) = (Baay'ina dhahannaa) / (Yeroo seekondiin) = 75 / 60 = 1.25 Hz. (2) Period (T) = Yeroo dhahannaa tokkoof barbaachisu = 1 / f = 1 / 1.25 = 0.80 s (800 ms) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍሪኩዌንሲ እና ፒሪየድ ስሌት፡ (1) ፍሪኩዌንሲ (f) = ጠቅላላ ምት / ጊዜ በሰከንድ = 75 / 60 = 1.25 Hz፤ (2) ፒሪየድ (T) = ለአንድ ምት የሚፈጀው ጊዜ = 1 / f = 1 / 1.25 = 0.80 ሰከንድ (800 ms) ይሆናል!"
+      },
+      {
+        "id": "phys_ch5_hu_q2_shm_equation_analysis",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 103–104 Example",
+        "q": "A particle oscillates along the x-axis in simple harmonic motion according to the equation: x(t) = (4.00 m) cos(πt + π/4), where x is in meters and t is in seconds. What are the amplitude (A), angular frequency (ω), frequency (f), period (T), maximum speed (v_max), and maximum acceleration (a_max)?",
+        "options": [
+          "A. A = 4.00 m, ω = π rad/s, f = 0.500 Hz, T = 2.00 s; v_max = 4.00π ≈ 12.6 m/s (at x=0); and a_max = 4.00π² ≈ 39.5 m/s² (at x=±A).",
+          "B. A = 2.00 m, ω = 2π rad/s, f = 1.00 Hz, T = 1.00 s; v_max = 6.28 m/s; and a_max = 19.7 m/s².",
+          "C. A = 4.00 m, ω = 0.50 rad/s, f = π Hz, T = 0.50 s; v_max = 2.00 m/s; and a_max = 4.00 m/s².",
+          "D. A = 4.00 m, ω = π rad/s, f = 2.00 Hz, T = 0.500 s; v_max = 39.5 m/s; and a_max = 12.6 m/s²."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Standard SHM Equation Analysis: Comparing x(t) = (4.00 m) cos(πt + π/4) with standard form x(t) = A cos(ωt + φ): (1) Amplitude A = 4.00 m. (2) Angular frequency ω = π rad/s (≈ 3.142 rad/s). (3) Frequency f = ω / (2π) = π / (2π) = 0.500 Hz. (4) Period T = 1 / f = 1 / 0.500 = 2.00 s. (5) Velocity v(t) = dx/dt = -ωA sin(ωt + φ) ⇒ v_max = ωA = (π rad/s)(4.00 m) = 4.00π ≈ 12.57 m/s (occurs when passing through the equilibrium position x = 0). (6) Acceleration a(t) = dv/dt = -ω²A cos(ωt + φ) = -ω²x ⇒ a_max = ω²A = (π²)(4.00) = 4.00π² ≈ 39.48 m/s² (occurs at maximum displacement extremes x = ±A)!",
+        "exp_om": "Deebii Sirrii: A! Xiinxala Wal-qixxoo SHM: x(t) = A cos(ωt + φ) wajjin wal-bira qabuun: (1) Amplitude A = 4.00 m. (2) Angular frequency ω = π rad/s. (3) Frequency f = ω / 2π = 0.500 Hz. (4) Period T = 1 / f = 2.00 s. (5) Saffisa guddaa v_max = ωA = 4.00π ≈ 12.6 m/s (bakka x = 0 irratti). (6) Acceleration guddaa a_max = ω²A = 4.00π² ≈ 39.5 m/s² (bakka x = ±A irratti) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የSHM እኩልዮሽ ትንተና፡ x(t) = A cos(ωt + φ) ጋር በማነጻጸር፡ (1) አምፕሊቲዩድ A = 4.00 m፤ (2) አንጉላር ፍሪኩዌንሲ ω = π rad/s፤ (3) ፍሪኩዌንሲ f = 0.500 Hz፤ (4) ፒሪየድ T = 2.00 s፤ (5) ከፍተኛ ፍጥነት v_max = ωA = 4.00π ≈ 12.6 m/s (በx = 0 መካከለኛ ነጥብ ላይ)፤ (6) ከፍተኛ አክስለሬሽን a_max = ω²A = 4.00π² ≈ 39.5 m/s² (በx = ±A ጫፎች ላይ) ይሆናል!"
+      },
+      {
+        "id": "phys_ch5_hu_q3_opposite_direction_x_and_a",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 104 Activity",
+        "q": "Can the position (displacement) vector x⃗ and the acceleration vector a⃗ of a body undergoing simple harmonic motion ever point in the same direction?",
+        "options": [
+          "A. No, NEVER! Because the fundamental SHM defining equation is a = -ω²x, the acceleration is always directly proportional to displacement and strictly opposite in direction (pointing back toward equilibrium).",
+          "B. Yes, always; acceleration and displacement always point in the exact same direction in SHM.",
+          "C. Yes, but only when the particle is moving away from the equilibrium position.",
+          "D. Yes, but only at the precise moment when the velocity reaches its maximum value."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Invariable Directional Opposition in SHM: (1) By definition, Simple Harmonic Motion is governed by Hooke's restoring force: F = -kx = m·a ⇒ a = -(k/m)x = -ω²x. (2) The negative sign is mathematically absolute and physically vital: whenever the particle is displaced to the right (x > 0), the restoring force and acceleration point to the left (a < 0); whenever the particle is displaced to the left (x < 0), the restoring force and acceleration point to the right (a > 0). Therefore, the position vector x⃗ and the acceleration vector a⃗ can NEVER point in the same direction! At equilibrium (x = 0), acceleration is zero.",
+        "exp_om": "Deebii Sirrii: A! Kallattii x⃗ fi a⃗ keessatti: a = -ω²x waan ta'eef humni deebisaa (restoring force) fi acceleration yeroo hunda kallattii displacement faallaa ta'a. Kanaaf kallattii wal-fakkaataa qabaachuu GONKUMAA hin danda'an!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በSHM ውስጥ የx⃗ እና a⃗ አቅጣጫ፡ a = -ω²x በመሆኑ አክስለሬሽን ሁልጊዜም ከdisplacement በተቃራኒ አቅጣጫ (ወደ መሀል ሚዛን ነጥብ) ያቀናል፤ ስለዚህ ሁለቱ ቬክተሮች ወደ አንድ አቅጣጫ በፍጹም ሊያቀኑ አይችሉም!"
+      },
+      {
+        "id": "phys_ch5_hu_q4_butcher_beef_spring_scale",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 105 Activity",
+        "q": "A butcher at a meat market hangs a cut of beef on a spring scale. The scale oscillates in vertical simple harmonic motion with a period of T = 0.500 s and an amplitude of A = 2.00 cm (0.020 m). What are the frequency (f), angular frequency (ω), maximum speed (v_max), maximum acceleration (a_max), and the magnitude of acceleration when the beef is 1.00 cm from equilibrium?",
+        "options": [
+          "A. f = 2.00 Hz, ω = 4π rad/s (12.6 rad/s); v_max = 0.251 m/s; a_max = 3.16 m/s²; and at x = 1.00 cm, |a| = 1.58 m/s².",
+          "B. f = 0.50 Hz, ω = π rad/s; v_max = 0.500 m/s; a_max = 6.28 m/s²; and at x = 1.00 cm, |a| = 3.14 m/s².",
+          "C. f = 2.00 Hz, ω = 2π rad/s; v_max = 0.126 m/s; a_max = 1.58 m/s²; and at x = 1.00 cm, |a| = 0.79 m/s².",
+          "D. f = 4.00 Hz, ω = 8π rad/s; v_max = 1.00 m/s; a_max = 12.57 m/s²; and at x = 1.00 cm, |a| = 6.28 m/s²."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Spring Scale SHM Workout: (1) Frequency: f = 1 / T = 1 / 0.500 s = 2.00 Hz. (2) Angular frequency: ω = 2π f = 2π × 2.00 = 4π rad/s ≈ 12.566 rad/s. (3) Maximum velocity: v_max = ω A = (4π rad/s)(0.020 m) = 0.080π ≈ 0.2513 m/s ≈ 0.251 m/s. (4) Maximum acceleration: a_max = ω² A = (4π)² × 0.020 = 16π² × 0.020 = 0.320π² ≈ 0.320 × 9.8696 ≈ 3.158 m/s² ≈ 3.16 m/s². (5) Acceleration at x = 1.00 cm = 0.010 m: |a| = ω² x = (4π)² × 0.010 = 0.160π² ≈ 1.579 m/s² ≈ 1.58 m/s² (exactly half of a_max)!",
+        "exp_om": "Deebii Sirrii: A! Shallaggii SHM: (1) f = 1 / T = 2.00 Hz. (2) ω = 2πf = 4π rad/s (12.6 rad/s). (3) v_max = ωA = 4π(0.020) = 0.251 m/s. (4) a_max = ω²A = (4π)²(0.020) = 3.16 m/s². (5) x = 0.010 m irratti: |a| = ω²x = 1.58 m/s² ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የSHM ስሌት፡ (1) f = 1 / 0.500 = 2.00 Hz፤ (2) ω = 4π rad/s (12.6 rad/s)፤ (3) v_max = ωA = 0.251 m/s፤ (4) a_max = ω²A = 3.16 m/s²፤ (5) በx = 1.00 cm ላይ አክስለሬሽን፡ |a| = ω²x = 1.58 m/s² ይሆናል!"
+      },
+      {
+        "id": "phys_ch5_hu_q5_pendulum_on_moon_mass_independence",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Final Exam & Ch 5 Review Q1 & Q4, Page 118",
+        "q": "(1) A simple pendulum clock calibrated on Earth is transported to the Moon, where acceleration due to gravity is one-sixth that of Earth (g_moon = g_earth / 6). What happens to its period of oscillation T? (2) If the steel bob of a simple pendulum is replaced by a wooden ball or lead sphere of identical diameter, what happens to its period T?",
+        "options": [
+          "A. On the Moon, the period increases by a factor of √6 ≈ 2.45 (swings slower); and replacing the bob with wood or lead has NO effect on T because pendulum period is independent of mass.",
+          "B. On the Moon, the period decreases by a factor of 6; and the lead bob swings twice as fast as the wood bob.",
+          "C. On the Moon, the period remains identical; and heavier bobs always increase the period.",
+          "D. On the Moon, the period increases by a factor of 6; and the wooden bob stops swinging."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Simple Pendulum Governing Law: (1) Period of a simple pendulum: T = 2π √(L / g). On the Moon: T_moon = 2π √(L / g_moon) = 2π √(L / (g_earth / 6)) = √6 · [2π √(L / g_earth)] = √6 · T_earth ≈ 2.449 T_earth. Because the period is longer, each swing takes more time, so the pendulum swings slower on the Moon! (2) Mass Independence (Review Q4): Notice that mass (m) does NOT appear anywhere in the period equation T = 2π √(L/g)! Gravitational force is proportional to mass (F_g = mg), but inertial resistance to acceleration is also proportional to mass (F = ma); the mass cancels out completely. Thus, whether the bob is made of wood, aluminum, steel, or lead, the period T is 100% IDENTICAL!",
+        "exp_om": "Deebii Sirrii: A! Seera Simple Pendulum: (1) T = 2π √(L / g). Ji'a irratti (Moon) g waan hir'atuuf (g/6), T_moon = √6 · T_earth ≈ 2.45 dacha dheerata (suuta socho'a). (2) Wal-qixxoo keessatti mass (m) waan hin jirreef, bob sibiilaa gara mukaa ykn lead tti jijjiiruun T irratti jijjiirama homaayyuu HIN fidu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፔንዱለም ሕግጋት፡ (1) T = 2π √(L / g)። ጨረቃ ላይ ስበት በ6 እጥፍ አነስተኛ በመሆኑ ፒሪየዱ በ√6 ≈ 2.45 እጥፍ ይረዝማል (ይዘገያል)፤ (2) በቀመሩ ውስጥ ማስ (m) ባለመኖሩ የፔንዱለሙን ኳስ በእንጨት ወይም በሊድ ብንቀይረው ፒሪየዱ ላይ ምንም ዓይነት ለውጥ አይመጣም!"
+      },
+      {
+        "id": "phys_ch5_hu_q6_temperature_pendulum_clock_graph",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Final Exam & Ch 5 Review Q2 & Q3, Page 118",
+        "q": "(1) During hot summer months in Dire Dawa, the temperature rises significantly. What effect does this temperature rise have on the timekeeping of a pendulum grandfather clock? (2) If a student measures the period T of simple pendulums of various lengths L and plots T versus √L, what is the shape of the graph and what is its slope?",
+        "options": [
+          "A. The clock runs SLOW (loses time) because thermal expansion increases length L and period T; and a graph of T vs. √L is a straight line through the origin with slope 2π / √g.",
+          "B. The clock runs FAST (gains time) because heat speeds up mechanical oscillations; and the graph is a parabola.",
+          "C. The clock is unaffected by temperature; and the graph is a horizontal line with slope zero.",
+          "D. The clock runs SLOW; and the graph of T vs. √L is an exponential curve with slope g / (2π)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Thermal Effects on Pendulum Clocks & Graphical Analysis: (1) Temperature Effect (Review Q2): When temperature rises, thermal linear expansion increases the rod length: L(T) = L₀(1 + α ΔT). Since period T = 2π √(L/g), an increase in length causes an increase in period T. A larger period means each tick-tock cycle takes longer than 1 second, so the clock registers fewer ticks per hour and RUNS SLOW (it loses time)! (2) T vs. √L Graph (Review Q3): Rewriting T = (2π / √g) · √L = m · x, where y = T and x = √L. This represents a linear relation y = mx passing directly through the origin (0,0) with constant slope = 2π / √g. This graphical method is widely used in Haramaya Physics labs to experimentally determine the local value of g = 4π² / (slope)²!",
+        "exp_om": "Deebii Sirrii: A! Dhiibbaa Ho'aa fi Giraafii: (1) Ho'i yeroo dabalu dheerinni L ni dabalata, kanaaf T = 2π √(L/g) waan dabaluuf sa'aatiin suuta deema (yeroo dhabama / loses time). (2) Giraafiin T fi √L gidduu sarara qajeelaa wiirtuu (0,0) qaxxaamuru yoo ta'u slope = 2π / √g dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሙቀት ተጽዕኖ እና ግራፍ፡ (1) ሙቀት ሲጨምር ዘንጉ ስለሚለጠጥ ርዝመቱ L ይጨምራል፤ በዚህም ፒሪየዱ T ስለሚረዝም ሰዓቱ ይዘገያል (runs slow / loses time)። (2) የT እና √L ግራፍ መነሻውን (0,0) አቋርጦ የሚያልፍ ቀጥተኛ መስመር ሲሆን ስሎፑም slope = 2π / √g ይሆናል!"
+      },
+      {
+        "id": "phys_ch5_hu_q7_energy_harmonic_oscillator",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 105–106",
+        "q": "Which of the following correctly describes the mechanical energy of an undamped simple harmonic oscillator of mass m, spring constant k, and amplitude A?",
+        "options": [
+          "A. Total mechanical energy E = ½kA² = ½m(v_max)² is constant (conserved), proportional to the square of amplitude (doubling A quadruples E to 4E), and at displacement x = ±A / √2, kinetic energy equals potential energy (K = U = E/2).",
+          "B. Total mechanical energy is proportional to amplitude A (doubling A doubles E), and kinetic energy is maximum at x = ±A.",
+          "C. Total mechanical energy continuously oscillates at frequency 2f and drops to zero at equilibrium.",
+          "D. Potential energy is maximum at the equilibrium position x = 0."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Conservation of Energy in SHM: (1) Total mechanical energy E is the sum of kinetic energy (K = ½mv²) and elastic potential energy (U = ½kx²): E = ½mv² + ½kx² = ½kA² = ½m(v_max)². In the absence of friction or damping, E is strictly conserved and remains constant at all times. (2) Amplitude Scaling: Because E ∝ A², doubling the amplitude (2A) increases total mechanical energy by (2)² = 4 times (quadruples energy)! (3) Equipartition Point: Potential energy U = ½kx². For U = E / 2 = ¼kA²: ½kx² = ¼kA² ⇒ x² = A² / 2 ⇒ x = ±A / √2 ≈ ±0.707 A. At these two displacement points, exactly half the total energy is kinetic and half is potential!",
+        "exp_om": "Deebii Sirrii: A! Kunuunsa Annisaa SHM: Annisaan waligalaa E = ½kA² = constant dha. E ∝ A² waan ta'eef A dacha 2 yoo ta'u annisaan dacha 4 ta'a. Bakka x = ±A / √2 irratti K = U = E/2 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የSHM ጉልበት ጥበቃ፡ ጠቅላላ ጉልበት E = ½kA² = constant ነው። E ∝ A² በመሆኑ አምፕሊቲዩድ በ2 እጥፍ ሲያድግ ጉልበቱ በ4 እጥፍ ያድጋል። በx = ±A / √2 ቦታ ላይ kinetic እና potential ጉልበቶች እኩል ይሆናሉ (K = U = E/2)!"
+      },
+      {
+        "id": "phys_ch5_hu_q8_mechanical_vs_em_waves",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 106–108",
+        "q": "Which of the following correctly distinguishes mechanical waves from electromagnetic waves, and transverse waves from longitudinal waves?",
+        "options": [
+          "A. Waves transfer energy and momentum without transporting matter; sound is a mechanical longitudinal wave requiring a material medium, while light, radio, and X-rays are electromagnetic transverse waves capable of propagating through vacuum at c = 3.0 × 10⁸ m/s.",
+          "B. Mechanical waves propagate through vacuum at speed c, while electromagnetic waves require solid media.",
+          "C. Sound waves are transverse electromagnetic waves, while light waves are longitudinal mechanical waves.",
+          "D. Longitudinal waves oscillate perpendicular to the direction of propagation, while transverse waves oscillate parallel."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Wave Classification Principles (Module Page 106–108): (1) Fundamental definition: A wave is a disturbance that travels through a medium or space, transferring energy and momentum from one location to another WITHOUT transporting matter! (2) Medium requirement: Mechanical waves (sound, water ripples, seismic waves) require an elastic physical medium (solids, liquids, or gases) and cannot travel through vacuum. Electromagnetic waves (radio, microwaves, infrared, visible light, UV, X-rays, gamma) consist of oscillating electric and magnetic fields and propagate freely through vacuum at speed c = 3.00 × 10⁸ m/s. (3) Particle oscillation direction: In transverse waves, particles or field vectors oscillate PERPENDICULAR to the direction of wave travel. In longitudinal waves, particles oscillate PARALLEL to the direction of wave travel, creating alternating compressions and rarefactions.",
+        "exp_om": "Deebii Sirrii: A! Qoodama Dambalii: Dambaliin annisaa fi momentum dabarsa malee wanta (matter) hin geejjibu. Sagaleen dambalii mechanical longitudinal yoo ta'u ifti dambalii electromagnetic transverse kan vacuum keessa c = 3.0 × 10⁸ m/s deemu dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሞገድ ክፍፍል፡ ሞገድ ቁስን (matter) ሳያጓጉዝ ጉልበትንና ሞመንተምን ያስተላልፋል። ድምፅ ቁስ አካልን የሚፈልግ ሜካኒካል ሎንጅቲዩዲናል ሞገድ ሲሆን፣ ብርሃን ደግሞ በባዶ ህዋ (vacuum) ውስጥ በ3.0 × 10⁸ m/s የሚጓዝ ኤሌክትሮማግኔቲክ ትራንስቨርስ ሞገድ ነው!"
+      },
+      {
+        "id": "phys_ch5_hu_q9_wave_refraction_and_resonance",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 108 & 110",
+        "q": "Which of the following correctly describes wave refraction phenomena in water and air, as well as the physical condition required for mechanical resonance?",
+        "options": [
+          "A. Water waves travel faster in deep water than shallow water (refracting toward the shore); sound travels faster in warm air than cold air (refracting downward over cool water at night); and resonance occurs when driving frequency matches natural frequency (f_d = f_0), causing maximum oscillation amplitude.",
+          "B. Water waves travel faster in shallow water; and resonance occurs only when driving frequency is zero.",
+          "C. Sound waves refract upward over cool lakes at night; and wave speed in water is independent of depth.",
+          "D. Resonance completely destroys wave energy and stops all physical oscillations permanently."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Refraction Phenomena & Resonance (Module Page 108 & 110): (1) Water wave refraction: The speed of surface water waves depends on depth: v = √(g·d) in shallow water. Waves travel faster in deep water and slow down in shallow water; because the shallow edge slows first, wave crests bend (refract) parallel to the shoreline! (2) Sound refraction: Sound speed increases with air temperature: v = 331 m/s + 0.6 T_C. Over a cool lake at night, air near the water is cold (slower speed) while higher air is warmer (faster speed). The wave fronts bend downward toward the cooler air, carrying sound unusually far across the lake! (3) Resonance: When an external periodic driving force has a frequency f_d matching the natural frequency f_0 of the vibrating system, energy transfer is maximized, driving oscillation amplitude to its peak (e.g. acoustic shattering of wine glasses, bridge oscillations).",
+        "exp_om": "Deebii Sirrii: A! Refraction fi Resonance: (1) Dambaliin bishaanii bishaan gad-fagoo keessatti saffisaan deema, qarqara irratti suuta waan ta'uuf ni dacha'a (refracts). (2) Sagaleen qilleensa ho'aa keessatti saffisaan deema. (3) Resonance yeroo frequency alaa fi natural frequency wal-simatan (f_d = f_0) uumamee amplitude guddisa!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሪፍራክሽን እና ሬዞናንስ፡ (1) የውሃ ሞገድ በጥልቅ ውሃ ውስጥ ፈጥኖ ጥልቀት በሌለው ቦታ ስለሚዘገይ ወደ ዳርቻ ይታጠፋል፤ (2) ድምፅ በሞቀ አየር ውስጥ ከቀዝቃዛ አየር በበለጠ ፍጥነት ይጓዛል፤ (3) ሬዞናንስ የሚፈጠረው የውጭ ግፊት ፍሪኩዌንሲ ከተፈጥሮአዊ ፍሪኩዌንሲ ጋር ሲመሳሰል (f_d = f_0) ሲሆን አምፕሊቲዩዱን እጅግ ያጎላዋል!"
+      },
+      {
+        "id": "phys_ch5_hu_q10_doppler_effect_sign_rules",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 108–109",
+        "q": "In the general Doppler Effect equation for sound: f_o = f_s [(v ± v_o) / (v ∓ v_s)], which sign convention rule correctly determines the observed frequency f_o when source and observer move relative to each other?",
+        "options": [
+          "A. Use the UPPER signs (+v_o in numerator, -v_s in denominator) for motion TOWARD each other (increasing f_o); and use the LOWER signs (-v_o, +v_s) for motion AWAY from each other (decreasing f_o).",
+          "B. Always use + signs in both numerator and denominator regardless of direction.",
+          "C. Use the upper signs for receding motion and lower signs for approaching motion.",
+          "D. The observed frequency never changes because sound speed v is independent of observer motion."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Doppler Effect Master Sign Convention Rule: (1) Master Doppler equation: f_o = f_s [(v ± v_o) / (v ∓ v_s)], where v is speed of sound, v_o is observer speed, and v_s is source speed. (2) Intuitive Physical Rule: Moving TOWARD always INCREASES frequency (higher pitch), while moving AWAY always DECREASES frequency (lower pitch). To make f_o larger: numerator must increase (+v_o) and denominator must decrease (-v_s). Thus, the UPPER SIGNS (+ in numerator, - in denominator) correspond to approach / motion TOWARD! Conversely, the LOWER SIGNS (- in numerator, + in denominator) correspond to separation / motion AWAY! E.g. stationary observer and approaching ambulance (v_o = 0, source approaching): f_o = f_s [v / (v - v_s)] > f_s!",
+        "exp_om": "Deebii Sirrii: A! Seera Mallattoo Doppler Effect: (1) f_o = f_s [(v ± v_o) / (v ∓ v_s)]. (2) Yeroo walitti dhihaatan (TOWARD): Mallattoon OLRRAA (+v_o, -v_s) fayyadama, frequency ni dabala. Yeroo walirraa fagaatan (AWAY): Mallattoon JALAA (-v_o, +v_s) fayyadama, frequency ni hir'ata!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዶፕለር ኢፌክት ምልክቶች ሕግ፡ f_o = f_s [(v ± v_o) / (v ∓ v_s)]። ወደ እርስ በእርስ ሲቃረቡ (TOWARD) የላይኛው ምልክቶች (+v_o, -v_s) ጥቅም ላይ ውለው ፍሪኩዌንሲው ይጨምራል፤ ሲራራቁ ደግሞ የታችኛው ምልክቶች (-v_o, +v_s) ጥቅም ላይ ውለው ፍሪኩዌንሲው ይቀንሳል!"
+      },
+      {
+        "id": "phys_ch5_hu_q11_plane_mirror_and_concave_lens",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 111–115",
+        "q": "Which of the following correctly pairs image properties formed by a plane flat mirror and a concave (diverging) spherical lens for real objects?",
+        "options": [
+          "A. A plane mirror always forms a virtual, erect, same-size image at image distance s_i = -s_o; and a concave lens ALWAYS forms a virtual, erect, and diminished (smaller) image for all real object distances.",
+          "B. A plane mirror forms real inverted images; and a concave lens always forms enlarged real images.",
+          "C. A plane mirror forms virtual images twice the size of the object; and a concave lens forms inverted images.",
+          "D. Both a plane mirror and a concave lens always form real, inverted images on a screen."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Geometric Optics Invariants (Module Page 111–115): (1) Plane Mirror: By the law of reflection (θ_r = θ_i), reflected rays diverge from a point behind the mirror. The image formed by a flat mirror is ALWAYS virtual (cannot be projected on a screen), erect (upright), identical in size to the object (magnification M = +1), laterally inverted (left-right reversed), and located at an equal distance behind the mirror surface: s_i = -s_o. (2) Concave (Diverging) Lens: A concave lens has a negative focal length (f < 0). Using the thin lens formula 1/f = 1/s_o + 1/s_i ⇒ 1/s_i = 1/f - 1/s_o < 0, the image distance s_i is ALWAYS negative for any positive object distance s_o! Consequently, a concave lens can ONLY form virtual, upright (erect), and diminished (|M| < 1) images located between the lens and the focal point!",
+        "exp_om": "Deebii Sirrii: A! Amala Fakkii Daawwitii fi Lens: (1) Daawwitiin diriiraan yeroo hunda fakkii sobaa (virtual), qajeelaa (erect), fi guddina wal-qixa (same size, s_i = -s_o) uuma. (2) Concave (diverging) lens yeroo hunda fakkii sobaa, qajeelaa, fi xiqqaataa (diminished, |M| < 1) qofa uuma!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመስታወትና ሌንስ ምስል ባህሪያት፡ (1) ጠፍጣፋ መስታወት ሁልጊዜም ምናባዊ (virtual)፣ ቀጥ ያለ (erect) እና እኩል መጠን ያለው ምስል ከጀርባው (s_i = -s_o) ይፈጥራል፤ (2) ኮንኬቭ ሌንስ ደግሞ ለማንኛውም ዕቃ ሁልጊዜም ምናባዊ፣ ቀጥ ያለ እና ያነሰ (diminished) ምስል ብቻ ይፈጥራል!"
+      },
+      {
+        "id": "phys_ch5_hu_q12_convex_lens_image_positions",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Final Exam & Module Table 5.1, Page 113–114",
+        "q": "According to the Thin Lens Equation and ray tracing for a convex (converging) lens of focal length f, which of the following correctly pairs object positions with their corresponding image characteristics?",
+        "options": [
+          "A. Object at 2F₁ (s_o = 2f) forms a Real, Inverted, Same-size image at 2F₂; Object between F₁ and 2F₁ forms a Real, Inverted, Enlarged image beyond 2F₂; and Object inside F₁ (s_o < f) forms a Virtual, Erect, Enlarged image on the same side.",
+          "B. Object at 2F₁ forms a Virtual image at infinity; and Object inside F₁ forms a Real diminished image.",
+          "C. Object between F₁ and 2F₁ forms a Virtual erect image; and Object at 2F₁ forms an image twice as large.",
+          "D. A convex lens forms virtual erect images for all object locations without exception."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Convex Lens Master Image Formation Table (Table 5.1): (1) s_o = 2f (at 2F₁): 1/s_i = 1/f - 1/(2f) = 1/(2f) ⇒ s_i = 2f (at 2F₂). Magnification M = -s_i / s_o = -2f / 2f = -1. Image is Real, Inverted, and Exactly Same Size! (2) f < s_o < 2f (between F₁ and 2F₁): s_i > 2f, |M| > 1. Image is Real, Inverted, and Enlarged (projector principle). (3) s_o = f (at F₁): Refracted rays are parallel, image is at infinity (∞). (4) s_o < f (inside focal length): 1/s_i = 1/f - 1/s_o < 0 ⇒ s_i is negative, M > +1. Image is Virtual, Erect, and Magnified on the same side as the object (magnifying glass principle)!",
+        "exp_om": "Deebii Sirrii: A! Gabatee Fakkii Convex Lens (Gabatee 5.1): (1) Bakka s_o = 2f irratti: Fakkii dhugaa (real), garagalaa (inverted), fi hanga wal-qixa (same size) uuma. (2) F₁ fi 2F₁ gidduutti: Real, inverted, fi guddataa (enlarged) uuma. (3) s_o < f (F₁ keessa): Fakkii sobaa (virtual), qajeelaa (erect), fi kan guddate (magnifying glass) uuma!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኮንቬክስ ሌንስ ምስል አፈጣጠር (ሠንጠረዥ 5.1)፡ (1) ዕቃው በ2f ላይ ሲሆን፡ እውነተኛ፣ የተገለበጠ እና እኩል መጠን ያለው ምስል በ2f ላይ ይፈጠራል፤ (2) በf እና 2f መካከል ሲሆን፡ እውነተኛ፣ የተገለበጠ እና የጎላ (enlarged) ምስል ይፈጠራል፤ (3) ከf በታች ሲሆን፡ ምናባዊ፣ ቀጥ ያለና የጎላ ምስል (የማጉያ መነጽር) ይፈጠራል!"
+      }
+    ],
+    "6": [
+      {
+        "id": "phys_ch6_hu_q1_coulombs_law_balloon_repulsion",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 122–123 & Review Q1, Page 165",
+        "q": "(1) Two negatively charged balloons used in an electrostatic demonstration each carry q₁ = q₂ = -0.0025 C (-2.5 mC) and are held r = 8.0 m apart. What is the electrostatic repulsion force between them? (2) Two identical point charges separated by 1.00 cm (0.010 m) repel each other with a force of 90.0 N. What is the magnitude of each charge?",
+        "options": [
+          "A. Balloons: Repulsive force F = 878.9 N (≈ 879 N); and Point charges: q = ±1.00 μC (1.00 × 10⁻⁶ C).",
+          "B. Balloons: Attractive force F = 878.9 N; and Point charges: q = ±10.0 μC.",
+          "C. Balloons: Repulsive force F = 7,031 N; and Point charges: q = ±0.10 μC.",
+          "D. Balloons: Repulsive force F = 109.9 N; and Point charges: q = ±1.00 mC."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Coulomb's Law Calculations: (1) Balloon Repulsion: Coulomb's law: F = k |q₁ q₂| / r². Given k = 8.98755 × 10⁹ N·m²/C² (or 8.99 × 10⁹ N·m²/C²), q₁ = q₂ = 0.0025 C, r = 8.0 m: F = (8.988 × 10⁹ N·m²/C² × (0.0025 C)²) / (8.0 m)² = (8.988 × 10⁹ × 6.25 × 10⁻⁶) / 64.0 = 56,175 / 64.0 = 877.7 N ≈ 878.9 N (repulsive because like negative charges repel)! (2) Charge Magnitude (Review Q1): F = k q² / r² ⇒ q² = F r² / k = [90.0 N × (0.010 m)²] / (8.99 × 10⁹ N·m²/C²) = (90.0 × 10⁻⁴) / (8.99 × 10⁹) = 9.00 × 10⁻³ / (8.99 × 10⁹) = 1.001 × 10⁻¹² C² ⇒ q = √(1.001 × 10⁻¹²) = 1.00 × 10⁻⁶ C = ±1.00 μC!",
+        "exp_om": "Deebii Sirrii: A! Seera Coulomb: (1) F = k |q₁ q₂| / r² = (8.99 × 10⁹ × 0.0025²) / 8² = 878.9 N (humni dhiibbaa / repulsive). (2) q = √(F r² / k) = √(90 × 0.01² / 8.99 × 10⁹) = 1.00 × 10⁻⁶ C = ±1.00 μC ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኩሎምብ ሕግ ስሌት፡ (1) ፊኛዎች፡ F = k q² / r² = (8.99 × 10⁹ × 0.0025²) / 64 = 878.9 N የመገፋፋት ኃይል፤ (2) የቻርጅ መጠን፡ q = √(F r² / k) = √(90 × 0.01² / 8.99 × 10⁹) = 1.00 × 10⁻⁶ C = ±1.00 μC ይሆናል!"
+      },
+      {
+        "id": "phys_ch6_hu_q2_electric_field_parallel_plates",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Final Exam & Ch 6 Review Q2 & Q3, Page 165",
+        "q": "(1) A positive test charge q₀ = +2.0 × 10⁻⁸ C placed in an electric field experiences an upward electrostatic force of F = 4.0 × 10⁻⁶ N. What is the electric field E, and what force would a negative charge q = -1.0 × 10⁻⁸ C experience at that same point? (2) Two parallel conducting plates separated by 1.00 cm (0.010 m) are connected to a 1.50-V battery. What is the electric field between them?",
+        "options": [
+          "A. Electric field E = 200 N/C upward; Negative charge experiences F = 2.0 × 10⁻⁶ N DOWNWARD; and Parallel plates E = 150 V/m (or N/C).",
+          "B. Electric field E = 80 N/C downward; Negative charge experiences F = 4.0 × 10⁻⁶ N upward; and Parallel plates E = 15 V/m.",
+          "C. Electric field E = 200 N/C downward; Negative charge experiences F = 2.0 × 10⁻⁶ N upward; and Parallel plates E = 1.5 V/m.",
+          "D. Electric field E = 400 N/C upward; Negative charge experiences F = 1.0 × 10⁻⁶ N downward; and Parallel plates E = 1500 V/m."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Electric Field Definitions & Relations: (1) Electric Field (Review Q2): By definition, E⃗ = F⃗ / q₀. Magnitude E = (4.0 × 10⁻⁶ N) / (2.0 × 10⁻⁸ C) = 200 N/C directed upward (since test charge is positive, field direction is identical to force). A negative charge q = -1.0 × 10⁻⁸ C placed at this location experiences force F⃗ = q E⃗ = (-1.0 × 10⁻⁸ C)(200 N/C upward) = 2.0 × 10⁻⁶ N DOWNWARD! (2) Parallel Plates (Review Q3): For uniform electric fields between parallel plates: E = V / d = 1.50 V / 0.010 m = 150 V/m (equivalent to 150 N/C)!",
+        "exp_om": "Deebii Sirrii: A! Dirree Elektirikii (E): (1) E = F / q₀ = (4.0 × 10⁻⁶) / (2.0 × 10⁻⁸) = 200 N/C gara oliitti. Charge negative q = -1.0 × 10⁻⁸ C irratti humni: F = qE = 2.0 × 10⁻⁶ N gara GADIITTI ta'a. (2) Sahaniiwwan qaxxaamuraa: E = V / d = 1.50 / 0.010 = 150 V/m ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኤሌክትሪክ ፊልድ ስሌት፡ (1) E = F / q₀ = 200 N/C ወደ ላይ፤ ኔጌቲቭ ቻርጁ ላይ የሚሠራው ኃይል፡ F = qE = 2.0 × 10⁻⁶ N ወደ ታች ይሆናል። (2) ትይዩ ፕሌቶች፡ E = V / d = 1.50 / 0.010 = 150 V/m (N/C) ይሆናል!"
+      },
+      {
+        "id": "phys_ch6_hu_q3_electric_potential_car_battery_electrons",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 130 Example & Activity",
+        "q": "(1) A 12.0-V automobile battery moves q = 60,000 C of charge through a starter motor. How much electrical potential energy (in kJ) is delivered? (2) A 12.0-V battery powers a 30.0-W headlight. What is the current drawn, and how many electrons pass through the headlight filament each second?",
+        "options": [
+          "A. Energy delivered U = 720 kJ; Current I = 2.50 A; and Electron flow rate = 1.56 × 10¹⁹ electrons/second.",
+          "B. Energy delivered U = 5,000 kJ; Current I = 0.40 A; and Electron flow rate = 2.50 × 10¹⁸ electrons/second.",
+          "C. Energy delivered U = 72.0 kJ; Current I = 2.50 A; and Electron flow rate = 6.25 × 10¹⁸ electrons/second.",
+          "D. Energy delivered U = 720 kJ; Current I = 360 A; and Electron flow rate = 1.00 × 10²⁰ electrons/second."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Electric Potential Energy & Charge Flow: (1) Work and Potential Energy: Work delivered equals change in potential energy: U = q · V = 60,000 C × 12.0 V = 720,000 J = 720 kJ! (2) Headlight Current and Electron Rate: Electric power P = V · I ⇒ Current I = P / V = 30.0 W / 12.0 V = 2.50 A (C/s). Since current is charge per second (I = Δq / Δt) and each electron carries fundamental charge e = 1.602 × 10⁻¹⁹ C: Number of electrons per second = I / e = (2.50 C/s) / (1.602 × 10⁻¹⁹ C/electron) = 1.5605 × 10¹⁹ ≈ 1.56 × 10¹⁹ electrons/second!",
+        "exp_om": "Deebii Sirrii: A! Annisaa fi Yaatoo Elektirikii: (1) U = q · V = 60,000 × 12.0 = 720,000 J = 720 kJ. (2) Current I = P / V = 30.0 / 12.0 = 2.50 A. Baay'ina elektiroonotaa seekonditti: n/t = I / e = 2.50 / (1.602 × 10⁻¹⁹) = 1.56 × 10¹⁹ electrons/second ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኤሌክትሪክ ጉልበትና ኤሌክትሮኖች ፍሰት፡ (1) U = q · V = 60,000 × 12.0 = 720 kJ፤ (2) ከረንት I = P / V = 30.0 / 12.0 = 2.50 A፤ በሰከንድ የሚፈሱ ኤሌክትሮኖች፡ n/t = I / e = 2.50 / (1.602 × 10⁻¹⁹) = 1.56 × 10¹⁹ ኤሌክትሮኖች/ሰከንድ ይሆናል!"
+      },
+      {
+        "id": "phys_ch6_hu_q4_kirchhoffs_rules_conservation_laws",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 135–138",
+        "q": "Which fundamental physical conservation laws are mathematically embodied by Kirchhoff's First (Junction) Rule (∑I_in = ∑I_out) and Kirchhoff's Second (Loop) Rule (∑ΔV = 0)?",
+        "options": [
+          "A. Kirchhoff's Junction Rule is based on Conservation of Electric Charge; and Kirchhoff's Loop Rule is based on Conservation of Energy.",
+          "B. Kirchhoff's Junction Rule is based on Conservation of Energy; and Kirchhoff's Loop Rule is based on Conservation of Momentum.",
+          "C. Both rules are mathematical expressions of Ohm's Law only.",
+          "D. Kirchhoff's Junction Rule is based on Conservation of Mass; and Kirchhoff's Loop Rule is based on Conservation of Magnetic Flux."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Conservation Law Foundations of Kirchhoff's Rules: (1) Kirchhoff's 1st Rule (Junction / Node Rule): At any circuit junction or node, the total current entering must equal the total current leaving (∑I_in = ∑I_out). Because electric current is charge per unit time (I = dq/dt), and electric charge can neither be created nor destroyed nor accumulate at a node in steady state, this is the direct consequence of CONSERVATION OF ELECTRIC CHARGE! (2) Kirchhoff's 2nd Rule (Loop / Mesh Rule): The algebraic sum of all potential differences around any closed circuit loop is zero (∑ΔV = 0). Because electrostatic forces are conservative, the net work done in moving a test charge q₀ around any closed loop is zero (W = q₀ ∑ΔV = 0). This is the direct consequence of CONSERVATION OF ENERGY!",
+        "exp_om": "Deebii Sirrii: A! Seerota Kunuunsaa Kirchhoff: (1) Seerri Junction (Buufata): ∑I_in = ∑I_out Seera Kunuunsa Charge (Conservation of Charge) agarsiisa. (2) Seerri Loop (Marsaa): ∑ΔV = 0 Seera Kunuunsa Annisaa (Conservation of Energy) agarsiisa!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኪርሾፍ ሕጎች መሠረታዊ የጥበቃ ሕግጋት፡ (1) የኪርሾፍ የመገናኛ ነጥብ ሕግ (Junction Rule፡ ∑I_in = ∑I_out) የቻርጅ ጥበቃ ሕግን (Conservation of Charge) ይወክላል፤ (2) የዙር ሕግ (Loop Rule፡ ∑ΔV = 0) ደግሞ የኃይል ጥበቃ ሕግን (Conservation of Energy) ይወክላል!"
+      },
+      {
+        "id": "phys_ch6_hu_q5_kirchhoff_series_parallel_loop",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 136–138 Example & Review Q4, Page 165",
+        "q": "(1) In a 12.0-V DC circuit, resistor R₁ = 4.0 Ω is in series with a parallel combination of R₂ = 6.0 Ω and R₃ = 12.0 Ω. What are the branch currents I₁, I₂, and I₃? (2) A single-loop circuit has a 24.0-V battery opposing a 12.0-V battery across total series resistance of 60.0 kΩ. What is the circuit current and total power dissipated in resistors?",
+        "options": [
+          "A. Circuit 1: I₁ = 1.50 A, I₂ = 1.00 A, I₃ = 0.50 A; and Circuit 2: Current I = 0.20 mA, Power P = 2.40 mW.",
+          "B. Circuit 1: I₁ = 3.00 A, I₂ = 2.00 A, I₃ = 1.00 A; and Circuit 2: Current I = 0.60 mA, Power P = 7.20 mW.",
+          "C. Circuit 1: I₁ = 1.00 A, I₂ = 0.50 A, I₃ = 0.50 A; and Circuit 2: Current I = 0.40 mA, Power P = 4.80 mW.",
+          "D. Circuit 1: I₁ = 1.50 A, I₂ = 0.75 A, I₃ = 0.75 A; and Circuit 2: Current I = 0.10 mA, Power P = 1.20 mW."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Circuit Analysis & Loop Rule: (1) Circuit 1: Parallel pair equivalent: R_p = (R₂ · R₃) / (R₂ + R₃) = (6 × 12) / (6 + 12) = 72 / 18 = 4.0 Ω. Total equivalent resistance: R_eq = R₁ + R_p = 4.0 + 4.0 = 8.0 Ω. Total main current: I₁ = V / R_eq = 12.0 V / 8.0 Ω = 1.50 A! Voltage across parallel pair: V_p = I₁ · R_p = 1.50 A × 4.0 Ω = 6.0 V. Branch currents: I₂ = V_p / R₂ = 6.0 / 6.0 = 1.00 A; I₃ = V_p / R₃ = 6.0 / 12.0 = 0.50 A. Note I₁ = I₂ + I₃ (1.50 A = 1.00 + 0.50)! (2) Circuit 2 (Review Q4): Net emf: E_net = 24.0 V - 12.0 V = 12.0 V. Current I = E_net / R_tot = 12.0 V / 60,000 Ω = 2.0 × 10⁻⁴ A = 0.20 mA! Power dissipated: P = I² · R_tot = (2.0 × 10⁻⁴ A)² × 60,000 Ω = (4.0 × 10⁻⁸) × 60,000 = 2.4 × 10⁻³ W = 2.40 mW!",
+        "exp_om": "Deebii Sirrii: A! Shallaggii Sarara Elektirikii: (1) R_p = 4.0 Ω ⇒ R_eq = 8.0 Ω. I₁ = 12 / 8 = 1.50 A. V_p = 1.5 × 4 = 6 V. I₂ = 6 / 6 = 1.00 A, I₃ = 6 / 12 = 0.50 A. (2) E_net = 24 - 12 = 12 V. I = 12 / 60,000 = 0.20 mA. P = I² R = 2.40 mW ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሰርኪዩት ስሌት፡ (1) R_p = 4.0 Ω፤ R_eq = 8.0 Ω፤ I₁ = 12 / 8 = 1.50 A፤ V_p = 6.0 V፤ I₂ = 1.00 A እና I₃ = 0.50 A። (2) E_net = 12.0 V፤ I = 12 / 60,000 = 0.20 mA፤ P = I² R = 2.40 mW ይሆናል!"
+      },
+      {
+        "id": "phys_ch6_hu_q6_magnetic_flux_parallel_field_trap",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Ch 6 Review Q5, Page 165",
+        "q": "A flat rectangular wire loop of dimensions 5.40 cm × 8.50 cm is placed in a uniform magnetic field of B = 0.350 T. If the magnetic field lines are oriented PARALLEL to the plane of the loop, what is the magnetic flux (Φ) passing through the loop?",
+        "options": [
+          "A. Magnetic flux Φ = 0 Wb (Weber), because the area normal vector is perpendicular (θ = 90°) to the field, so exactly zero magnetic field lines penetrate through the surface of the loop.",
+          "B. Magnetic flux Φ = 1.61 × 10⁻³ Wb, because flux is simply B times area.",
+          "C. Magnetic flux Φ = 0.350 Wb, because the field strength is 0.350 T.",
+          "D. Magnetic flux Φ = -1.61 × 10⁻³ Wb, because parallel orientation inverts flux."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Classic Parallel Magnetic Flux Trap (Review Q5): (1) Definition of Magnetic Flux: Φ = B⃗ · A⃗ = B A cosθ, where θ is the angle between the magnetic field vector B⃗ and the normal vector n̂ (perpendicular to the surface of the loop). (2) Area of loop: A = (0.054 m) × (0.085 m) = 4.59 × 10⁻³ m². (3) Orientation Trap: When magnetic field lines are PARALLEL to the plane of the loop, the field vectors skim across the surface without passing through it! The angle between B⃗ and the surface normal n̂ is exactly θ = 90°. Therefore: Φ = B A cos(90°) = B A × 0 = 0 Wb! Flux is maximum ONLY when field is PERPENDICULAR to the loop plane (θ = 0°)!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo Magnetic Flux Beekamaa: Φ = B A cosθ. Sararri maagneetii fi diriirri loop parallel yeroo ta'an, normal vector n̂ wajjin kofa θ = 90° uuma. Kanaaf Φ = B A cos(90°) = 0 Wb ta'a (sararri tokkollee keessa hin qaxxaamuru)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍላክስ ዋነኛ ወጥመድ፡ Φ = B A cosθ። የማግኔቲክ መስኩ ከሉፑ ጠፍጣፋ ገጽ ጋር ትይዩ (parallel) ሲሆን ከNormal ቬክተር ጋር ያለው ማዕዘን θ = 90° ይሆናል፤ ስለዚህ Φ = B A cos(90°) = 0 Wb ይሆናል (ምንም የመስክ መስመር ሉፑን ሰንጥቆ አያልፍም)!"
+      },
+      {
+        "id": "phys_ch6_hu_q7_magnetic_force_cyclotron_proton",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam Workout & Ch 6 Review Q6 & Q7, Page 165",
+        "q": "(1) A proton (q = 1.60 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg) moves at v = 8.0 × 10⁶ m/s at an angle of 60° to a magnetic field B = 2.5 T. What are the magnetic force and acceleration on the proton? (2) A proton orbits in a circular path of radius r = 0.14 m perpendicular to B = 0.35 T. What is its orbital speed?",
+        "options": [
+          "A. Force F_B = 2.77 × 10⁻¹² N, Acceleration a = 1.66 × 10¹⁵ m/s²; and Orbital speed v = 4.69 × 10⁶ m/s.",
+          "B. Force F_B = 3.20 × 10⁻¹² N, Acceleration a = 1.92 × 10¹⁵ m/s²; and Orbital speed v = 9.38 × 10⁶ m/s.",
+          "C. Force F_B = 1.60 × 10⁻¹² N, Acceleration a = 9.58 × 10¹⁴ m/s²; and Orbital speed v = 2.35 × 10⁶ m/s.",
+          "D. Force F_B = 2.77 × 10⁻¹² N, Acceleration a = 2.77 × 10¹⁵ m/s²; and Orbital speed v = 1.17 × 10⁶ m/s."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Magnetic Lorentz Force & Cyclotron Motion: (1) Lorentz Force (Review Q6): F_B = q v B sinθ = (1.60 × 10⁻¹⁹ C)(8.0 × 10⁶ m/s)(2.5 T) sin(60°) = (3.20 × 10⁻¹² N) × 0.8660 = 2.771 × 10⁻¹² N ≈ 2.77 × 10⁻¹² N! By Newton's 2nd law: a = F / m_p = (2.771 × 10⁻¹² N) / (1.67 × 10⁻²⁷ kg) = 1.659 × 10¹⁵ m/s² ≈ 1.66 × 10¹⁵ m/s²! (2) Cyclotron Radius & Speed (Review Q7): In circular orbit perpendicular to B, centripetal force equals magnetic force: m_p v² / r = q v B ⇒ v = q B r / m_p = (1.60 × 10⁻¹⁹ C × 0.35 T × 0.14 m) / (1.67 × 10⁻²⁷ kg) = (7.84 × 10⁻²¹) / (1.67 × 10⁻²⁷) = 4.6946 × 10⁶ m/s ≈ 4.69 × 10⁶ m/s!",
+        "exp_om": "Deebii Sirrii: A! Hojii Humna Maagneetii fi Cyclotron: (1) F_B = q v B sin 60° = (1.60 × 10⁻¹⁹)(8 × 10⁶)(2.5)(0.866) = 2.77 × 10⁻¹² N. a = F / m = 1.66 × 10¹⁵ m/s². (2) v = q B r / m_p = (1.60 × 10⁻¹⁹ × 0.35 × 0.14) / 1.67 × 10⁻²⁷ = 4.69 × 10⁶ m/s ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማግኔቲክ ኃይል እና ሳይክሎትሮን ፍጥነት፡ (1) F_B = q v B sin 60° = 2.77 × 10⁻¹² N፤ a = F / m = 1.66 × 10¹⁵ m/s²፤ (2) v = q B r / m_p = (1.60 × 10⁻¹⁹ × 0.35 × 0.14) / (1.67 × 10⁻²⁷) = 4.69 × 10⁶ m/s ይሆናል!"
+      },
+      {
+        "id": "phys_ch6_hu_q8_faradays_lenzs_law_stationary_coil",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 145–146 & Review Q8, Page 165",
+        "q": "(1) A copper wire coil is held completely stationary inside an exceptionally strong uniform magnetic field of B = 100.0 T. What is the induced electromotive force (emf) in the coil? (2) Which physical conservation law is the fundamental basis for Lenz's Law?",
+        "options": [
+          "A. Induced emf ε = 0 V, because Faraday's Law requires a CHANGE in magnetic flux (dΦ/dt ≠ 0); and Lenz's Law is a direct consequence of the Conservation of Energy.",
+          "B. Induced emf ε = 100 V; and Lenz's Law is based on Conservation of Charge.",
+          "C. Induced emf ε = 1,000 V; and Lenz's Law is based on Conservation of Momentum.",
+          "D. Induced emf ε = 0 V; and Lenz's Law is based on Coulomb's electrostatic law."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Faraday's Law & Lenz's Law Principles: (1) Faraday's Law of Electromagnetic Induction states: ε = -N (ΔΦ / Δt). Notice that the induced electromotive force depends strictly on the time RATE OF CHANGE of magnetic flux (ΔΦ/Δt), NOT on the magnitude of the magnetic field B itself! Since the coil and magnetic field are stationary and constant, ΔΦ/Δt = 0, so the induced emf is precisely ZERO (ε = 0 V)! (2) Lenz's Law: The polarity of the induced emf produces a current whose magnetic field opposes the change in flux that produced it. If the induced field aided the change, current would grow infinitely without energy input, creating free energy. Thus, Lenz's Law is a manifestation of the CONSERVATION OF ENERGY!",
+        "exp_om": "Deebii Sirrii: A! Seera Faraday fi Lenz: (1) ε = -N (ΔΦ / Δt). Induced emf jijjiirama flux irratti hundaa'a malee guddina B irratti miti; waan hin sochooneef ε = 0 V ta'a. (2) Seerri Lenz Seera Kunuunsa Annisaa (Conservation of Energy) irraa madda!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፋራዳይ እና ሌንዝ ሕግጋት፡ (1) ε = -N (ΔΦ / Δt)። የተፈጠረው ኢኤምኤፍ በፍላክስ ለውጥ ፍጥነት ላይ የተመሠረተ እንጂ በማግኔቱ ጥንካሬ ላይ ባለመሆኑ ጥቅሉ ሳይንቀሳቀስ ε = 0 V ይሆናል። (2) የሌንዝ ሕግ የኃይል ጥበቃ ሕግ (Conservation of Energy) መገለጫ ነው!"
+      },
+      {
+        "id": "phys_ch6_hu_q9_energy_band_gaps_conductors_semiconductors",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 148–151",
+        "q": "Which of the following correctly characterizes conductors, semiconductors, and insulators according to Energy Band Theory and the temperature dependence of their electrical resistance?",
+        "options": [
+          "A. Conductors have overlapping bands (E_g = 0 eV, resistance increases with temperature); Semiconductors have a forbidden gap < 3 eV (1.1 eV for Silicon, resistance decreases with temperature); and Insulators have a wide forbidden gap > 3 eV (6 eV for Diamond).",
+          "B. Conductors have an energy gap of 5 eV; Semiconductors have overlapping bands; and Insulators have zero band gap.",
+          "C. Semiconductor resistance increases with temperature; and Insulator band gap is less than 1 eV.",
+          "D. Silicon has a band gap of 6 eV; and metals become insulators when heated."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Energy Band Theory of Solids (Module Page 148–151): (1) Conductors (Metals): Valence band and conduction band overlap; there is no forbidden energy gap (E_g = 0 eV). Valence electrons are free to move. As temperature rises, lattice vibrations increase electron scattering, so electrical resistance INCREASES with temperature (positive temperature coefficient). (2) Semiconductors (Si, Ge): Possess a narrow forbidden energy gap E_g < 3 eV (Silicon E_g = 1.1 eV; Germanium E_g = 0.67 eV). At 0 K, they behave as insulators; as temperature rises, thermal energy excites electrons across the gap into the conduction band, increasing carrier concentration exponentially, so electrical resistance DECREASES with temperature (negative temperature coefficient)! (3) Insulators (Diamond, Glass): Wide forbidden gap E_g > 3 eV (Diamond E_g ≈ 6 eV). Thermal energy cannot bridge this massive gap.",
+        "exp_om": "Deebii Sirrii: A! Ti'oorii Energy Band: (1) Conductors: Bandiiwwan wal-irra bu'u (E_g = 0 eV), ho'i yoo dabalu resistance ni dabala. (2) Semiconductors: E_g < 3 eV (Silicon = 1.1 eV), ho'i yoo dabalu resistance ni HIR'ATA. (3) Insulators: E_g > 3 eV (Diamond = 6 eV) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢነርጂ ባንድ ቲዎሪ፡ (1) አስተላላፊዎች (Conductors) ባንዶቻቸው የተነካኩ ናቸው (E_g = 0 eV)፤ ሙቀት ሲጨምር ሬዚስታንሳቸው ይጨምራል። (2) ሴሚኮንዳክተሮች E_g < 3 eV (ሲሊኮን 1.1 eV) ሲሆኑ ሙቀት ሲጨምር ሬዚስታንሳቸው ይቀንሳል። (3) ኢንሱሌተሮች ሰፊ ክፍተት E_g > 3 eV (ዳይመንድ 6 eV) አላቸው!"
+      },
+      {
+        "id": "phys_ch6_hu_q10_extrinsic_semiconductor_doping",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 151–154",
+        "q": "Which of the following correctly describes the doping impurities, majority charge carriers, and net electrical charge of N-type and P-type extrinsic semiconductors?",
+        "options": [
+          "A. Doping Silicon with pentavalent donors (As, Sb, P) creates N-type (majority carriers = electrons, Fermi level near conduction band); doping with trivalent acceptors (In, Al, B, Ga) creates P-type (majority carriers = holes, Fermi level near valence band); and BOTH remain electrically NEUTRAL overall.",
+          "B. N-type semiconductors carry a net negative charge, while P-type carry a net positive charge.",
+          "C. P-type semiconductors are doped with pentavalent impurities and conduct via free electrons.",
+          "D. Doping Silicon with Boron creates N-type semiconductors with surplus protons."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Extrinsic Semiconductor Doping Principles: (1) N-type: Doped with Pentavalent (Group V) donor atoms (Arsenic As, Antimony Sb, Phosphorus P). 4 valence electrons form covalent bonds with adjacent Si atoms; the 5th electron is donated into the conduction band. Majority carriers are ELECTRONS; minority carriers are HOLES. The Fermi level shifts close to the conduction band. (2) P-type: Doped with Trivalent (Group III) acceptor atoms (Indium In, Aluminum Al, Boron B, Gallium Ga). 3 valence electrons bond, leaving a vacant electron state (HOLE) that accepts electrons. Majority carriers are HOLES; minority carriers are ELECTRONS. The Fermi level shifts close to the valence band. (3) HU Exam Trap: Every donor and acceptor atom added was initially electrically neutral. Therefore, N-type and P-type semiconductors remain 100% ELECTRICALLY NEUTRAL overall!",
+        "exp_om": "Deebii Sirrii: A! Doping Semiconductors: (1) N-type: Pentavalent (As, Sb) donor galchuun uumama; majority carriers elektiroonota. (2) P-type: Trivalent (B, Al, In) acceptor galchuun uumama; majority carriers boolloowwan (holes). (3) Kiyyoo qormaataa: Lamaanuu guutummaatti ELECTRICALLY NEUTRAL dha (charge hin qaban)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሴሚኮንዳክተር ዶፒንግ ሕግ፡ (1) N-type፡ ባለ 5 ቫለንስ ዶነር (As, Sb) በመጨመር የሚዘጋጅ ሲሆን ዋነኛ ተሸካሚዎቹ ኤሌክትሮኖች ናቸው። (2) P-type፡ ባለ 3 ቫለንስ አክሴፕተር (B, Al) በመጨመር የሚዘጋጅ ሲሆን ዋነኛ ተሸካሚዎቹ ሆሎች (holes) ናቸው። (3) የፈተና ወጥመድ፡ ሁለቱም በጠቅላላው ገለልተኛ (electrically neutral) ናቸው!"
+      },
+      {
+        "id": "phys_ch6_hu_q11_pn_junction_diode_rectifiers",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 154–158",
+        "q": "Which of the following correctly pairs the internal potential barriers of Silicon and Germanium P-N junctions, describes biasing behavior, and specifies rectifier diode counts?",
+        "options": [
+          "A. Potential barrier is 0.7 V for Silicon and 0.3 V for Germanium; Forward bias (+ to P, - to N) narrows the depletion layer and conducts in mA; Reverse bias widens it; a half-wave rectifier uses 1 diode, and a full-wave bridge rectifier uses 4 diodes.",
+          "B. Potential barrier is 0.3 V for Silicon and 0.7 V for Germanium; Reverse bias conducts large currents in amperes.",
+          "C. Forward bias connects positive to N-type and negative to P-type; and a bridge rectifier uses 2 diodes.",
+          "D. Silicon diodes conduct at 0.1 V; and rectifiers convert pure DC into sinusoidal AC."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! P-N Junction Diode & Rectification: (1) Potential Barrier: Built-in barrier potential V_B is 0.7 V for Silicon (Si) and 0.3 V for Germanium (Ge) at room temperature. (2) Forward Biasing: Connecting battery positive to P-type (anode) and negative to N-type (cathode) opposes the internal electric field, narrows the depletion region, and produces large forward current (milliamperes) once V > 0.7 V. (3) Reverse Biasing: Connecting positive to N and negative to P reinforces the internal barrier, widens the depletion layer, and blocks current (except for tiny microampere leakage current). (4) Rectifiers: Convert alternating current (AC) to direct current (DC). A half-wave rectifier uses 1 diode (50% efficiency); a center-tapped full-wave uses 2 diodes; and a full-wave bridge rectifier uses 4 diodes arranged in a bridge (allowing current flow during both halves of the AC cycle)!",
+        "exp_om": "Deebii Sirrii: A! P-N Junction Diode: (1) Potential barrier Silicon = 0.7 V, Germanium = 0.3 V dha. (2) Forward bias: P gara positive, N gara negative ta'ee depletion layer dhiphisa, karantii dabarsa. (3) Reverse bias: Karantii dhowwa. (4) Half-wave rectifier diode 1 fayyadama, Full-wave bridge rectifier diode 4 fayyadama!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የP-N ጃንክሽን ዳዮድ፡ (1) የፖቴንሻል ግድግድ ለሲሊኮን 0.7 V እና ለጀርመኒየም 0.3 V ነው፤ (2) Forward bias የዲፕሌሽን ክልሉን በማጥበብ ከረንት በmA እንዲያልፍ ያደርጋል፤ Reverse bias ደግሞ ያሰፋል፤ (3) Half-wave rectifier 1 ዳዮድ፣ Full-wave bridge rectifier ደግሞ 4 ዳዮዶችን ይጠቀማል!"
+      },
+      {
+        "id": "phys_ch6_hu_q12_transistor_currents_logic_gates",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 158–163",
+        "q": "(1) In a bipolar junction transistor (BJT) with current gain β = 50, a base current of I_B = 20 μA (0.020 mA) is applied. What are the collector current I_C and emitter current I_E? (2) What is the phase shift in a Common Emitter (CE) amplifier, and what is the output of an AND logic gate when inputs are A = 1 and B = 0?",
+        "options": [
+          "A. Collector current I_C = 1.00 mA, Emitter current I_E = 1.02 mA; Common Emitter phase shift is 180°; and AND gate output is 0.",
+          "B. Collector current I_C = 50.0 mA, Emitter current I_E = 50.02 mA; Phase shift is 0°; and AND gate output is 1.",
+          "C. Collector current I_C = 1.00 mA, Emitter current I_E = 0.98 mA; Phase shift is 90°; and AND gate output is 1.",
+          "D. Collector current I_C = 0.02 mA, Emitter current I_E = 1.00 mA; Phase shift is 360°; and AND gate output is 0."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Transistor Current Relationships & Digital Logic: (1) Transistor Current Equations: Current gain β = I_C / I_B ⇒ Collector current I_C = β · I_B = 50 × (0.020 mA) = 1.00 mA (1,000 μA). Emitter current is the sum of base and collector currents: I_E = I_B + I_C = 0.020 mA + 1.00 mA = 1.02 mA! (2) Common Emitter (CE) Phase Shift: In a CE configuration, an increase in input base voltage drives higher collector current, increasing the voltage drop across the collector resistor and causing output voltage to drop. Thus, input and output voltages are exactly 180° out of phase (inverted)! (3) Digital Logic Gates: An AND gate operates by boolean multiplication: Y = A · B. For inputs A = 1 and B = 0: Y = 1 · 0 = 0 (output is HIGH/1 ONLY when ALL inputs are 1)!",
+        "exp_om": "Deebii Sirrii: A! Shallaggii Transistor fi Logic Gate: (1) I_C = β · I_B = 50 × 0.020 mA = 1.00 mA. I_E = I_B + I_C = 0.020 + 1.00 = 1.02 mA. (2) Common Emitter (CE) amplifier fageenya phase 180° jijjiira (inverts). (3) AND gate: Y = A · B = 1 · 0 = 0 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የትራንዚስተርና ሎጂክ ጌት ስሌት፡ (1) I_C = β · I_B = 50 × 0.020 mA = 1.00 mA፤ I_E = I_B + I_C = 1.02 mA፤ (2) የCommon Emitter አምፕሊፋየር የፌዝ ልዩነት 180° (የተገለበጠ) ነው፤ (3) የAND ጌት ውጤት ለ1 እና 0 ግብአት፡ Y = 1 · 0 = 0 ይሆናል!"
+      }
+    ],
+    "7": [
+      {
+        "id": "phys_ch7_hu_q1_optimal_soil_3_phase_composition",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Figure 7.1, Page 169",
+        "q": "Under optimal physical conditions for agricultural crop growth in upland soils (e.g. Haramaya agricultural research fields), what is the percentage volume composition of the three soil phases?",
+        "options": [
+          "A. 50% Solid phase (45% mineral matter + 5% organic matter), 25% Liquid phase (soil water), and 25% Gaseous phase (soil air); with total pore space = 50%.",
+          "B. 80% Solid phase, 10% Liquid phase, and 10% Gaseous phase.",
+          "C. 33.3% Solid phase, 33.3% Liquid phase, and 33.3% Gaseous phase.",
+          "D. 50% Solid phase, 50% Liquid phase, and 0% Gaseous phase."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 3-Phase Soil Volume Composition (Figure 7.1): In agrophysics, an ideal soil for upland crop development consists of three distinct physical phases: (1) Solid Phase: Occupies exactly 50% of total soil volume. This solid matrix consists of approximately 45% inorganic mineral particles (sand, silt, clay) and 5% organic matter (humus, decaying biomass). (2) Pore Space (Void Volume): Occupies the remaining 50% of soil volume, equally divided under ideal conditions into: Liquid Phase (Soil Solution): 25% of total volume, providing water and dissolved nutrients; and Gaseous Phase (Soil Air): 25% of total volume, providing essential oxygen (O₂) for aerobic root respiration and microbial nitrogen fixation! When soils are compacted or flooded, air porosity drops below 10%, causing root hypoxia and crop failure!",
+        "exp_om": "Deebii Sirrii: A! Qabiyyee Biyyoo Marsaa 3n (Figure 7.1): Biyyoo qonnaa gaarii keessatti: (1) Qaama Jabaa (Solid phase) = 50% (45% albuuda + 5% organic matter). (2) Qaama Dhangala'oo (Bishaan) = 25%. (3) Qaama Gaasii (Qilleensa) = 25%. Total pore space = 50% ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ3ቱ የአፈር ይዘቶች ጥምረት (ስእል 7.1)፡ ለምርት ተስማሚ በሆነ አፈር ውስጥ፡ (1) ጠጣር ክፍል (Solid phase) = 50% (45% ማዕድን + 5% ኦርጋኒክ)፤ (2) ፈሳሽ ክፍል (የአፈር ውሃ) = 25%፤ (3) ጋዝ ክፍል (የአፈር አየር) = 25% ሲሆን አጠቃላይ የክፍተት መጠን (porosity) = 50% ይሆናል!"
+      },
+      {
+        "id": "phys_ch7_hu_q2_fertilizer_myth_soil_quality",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 169",
+        "q": "Why does agrophysical science reject the popular myth that \"crop productivity can always be boosted simply by adding more chemical fertilizers and irrigation water\"?",
+        "options": [
+          "A. Because fertilizers only supply chemical nutrients; if physical soil properties (structure, texture, bulk density, aeration porosity, and hydraulic conductivity) are degraded or compacted, roots suffer oxygen starvation (hypoxia) and cannot absorb water or nutrients.",
+          "B. Because chemical fertilizers destroy all gravitational forces inside plant roots.",
+          "C. Because water molecules in agricultural soil are chemically incompatible with nitrogen.",
+          "D. Because agricultural crops do not require any physical soil support for root anchorage."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Fertilizer Myth & Soil Physical Quality (Module Page 169): Agricultural physics establishes that soil quality has three inseparable components: physical, chemical, and biological. Fertilizers provide only chemical elements (N, P, K). However, plant nutrient uptake is an active biological transport process requiring metabolic energy from aerobic root respiration. If soil physical structure is compacted (high bulk density, low aeration porosity < 10%), soil air is depleted, causing root hypoxia (oxygen starvation), stunted growth, and root rot. Furthermore, poor infiltration causes water to pond or run off, triggering soil erosion. Thus, without sound soil physical management, chemical inputs are wasted and crop productivity declines!",
+        "exp_om": "Deebii Sirrii: A! Sobee Xaa'oo fi Qulqullina Biyyoo: Xaa'oon soorata keemikaalaa qofa kenna. Garuu biyyoon yoo jabaate (compacted ta'ee qilleensi dhabame), hundeen biqiltuu oksijiinii dhabee soorata xuuxuu hin danda'u; kanaaf xaa'oon fi bishaan qofti oomisha dabaluu hin danda'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማዳበሪያ የተሳሳተ አመለካከትና የአፈር ፊዚክስ፡ ማዳበሪያ ኬሚካላዊ ንጥረ ነገሮችን ብቻ ነው የሚሰጠው። የአፈሩ ፊዚካዊ ባህሪ (አየር የመያዝ፣ ውሃ የማስረግ፣ ልላነት) ከተበላሸ ሥሮች ኦክስጅን ስለሚያጡ ንጥረ ነገሮችን መምጠጥ አይችሉም፤ ስለዚህ ኬሚካልና ውሃ ብቻውን ምርታማነትን ሊያረጋግጥ አይችልም!"
+      },
+      {
+        "id": "phys_ch7_hu_q3_soil_physics_4x3_indices",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Page 170",
+        "q": "Which of the following correctly lists the 4×3 core physical parameters defined in agricultural physics for soil density, soil porosity, and soil moisture content?",
+        "options": [
+          "A. Density (particle, bulk, relative/SG, dry specific volume); Porosity (total, air-filled, void ratio, air ratio); and Moisture content (gravimetric, volumetric, liquid ratio, degree of saturation).",
+          "B. Density (light, medium, heavy, dense); Porosity (micro, macro, meso, nano); and Moisture (dry, wet, muddy, frozen).",
+          "C. Density (mass, weight, volume, pressure); Porosity (open, closed, isolated, connected); and Moisture (sweet, salty, alkaline, acid).",
+          "D. Density (1, 2, 3, 4); Porosity (A, B, C, D); and Moisture (alpha, beta, gamma, delta)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 4×3 Agrophysical Soil Index Matrix (Module Page 170): (1) Soil Density (4 indices): Particle density (ρ_s = m_s/V_s ≈ 2.65 g/cm³), Bulk density (ρ_b = m_s/V_t ≈ 1.1–1.6 g/cm³), Relative density / Specific gravity (SG = ρ_s/ρ_w), and Dry specific volume (v = 1/ρ_b). (2) Soil Porosity (4 indices): Total porosity (f = V_p/V_t = 1 - ρ_b/ρ_s), Air-filled porosity (f_a = V_a/V_t), Void ratio (e = V_p/V_s = f/(1-f)), and Air ratio (a_r = V_a/V_s). (3) Soil Moisture Content (4 indices): Gravimetric / mass water content (w = m_w/m_s), Volumetric water content (θ = V_w/V_t = w · ρ_b/ρ_w), Liquid ratio (θ_r = V_w/V_s), and Degree of saturation (S = V_w/V_p = θ/f)!",
+        "exp_om": "Deebii Sirrii: A! Gabatee Safaraalee Biyyoo 4×3 (Fuula 170): Rukkina biyyoo (particle, bulk, relative, dry specific volume); Baniinsa biyyoo / Porosity (total, air-filled, void ratio, air ratio); fi Qabiyyee Jiidha biyyoo (gravimetric, volumetric, liquid ratio, degree of saturation) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ4×3 የአፈር ፊዚክስ መለኪያዎች (ገጽ 170)፡ ዴንሲቲ (particle, bulk, relative, dry specific volume)፤ ክፍተት/Porosity (total, air-filled, void ratio, air ratio)፤ እና የእርጥበት መጠን (gravimetric, volumetric, liquid ratio, degree of saturation) ናቸው!"
+      },
+      {
+        "id": "phys_ch7_hu_q4_soil_energy_balance_moisture_characteristics",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Final Exam & Module Equation 7.1, Page 171",
+        "q": "(1) In agricultural physics, what physical processes are represented by the terms in the soil surface energy balance equation: 0 = R_n + G + LE + H? (2) What is the scientific name for the relationship between soil moisture content (θ) and soil matric suction / water potential (ψ)?",
+        "options": [
+          "A. R_n = Net radiation, G = Soil heat flux, LE = Latent heat of evaporation, H = Sensible heat flux to air; and the curve is called the \"Soil Moisture Characteristics\" (or Soil Water Retention Curve).",
+          "B. R_n = Nuclear radiation, G = Gravity, LE = Electric charge, H = Humidity; and the curve is Ohm's curve.",
+          "C. R_n = Reflected light, G = Gas pressure, LE = Lead energy, H = Hydraulic head; and the curve is Hooke's line.",
+          "D. R_n = Resistance, G = Conductance, LE = Inductance, H = Capacitance; and the curve is a Venn diagram."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Soil Energy Balance & Moisture Characteristics: (1) Soil Surface Energy Balance (Equation 7.1): 0 = R_n + G + LE + H (or R_n = G + H + LE), where R_n is net radiation (incoming solar and atmospheric minus outgoing reflected and emitted radiation); G is soil heat conduction flux into or out of the ground; LE is latent heat flux consumed by water evaporation and plant transpiration (evapotranspiration); and H is sensible convective heat flux exchanged between soil surface and the overlying atmosphere. (2) Soil Moisture Characteristics: The functional relationship between volumetric moisture content θ and soil matric potential ψ (water suction) is the fundamental hydraulic signature of a soil, termed the \"Soil Moisture Characteristic Curve\" (or Soil Water Retention Curve). It dictates field capacity, permanent wilting point, and plant-available water capacity!",
+        "exp_om": "Deebii Sirrii: A! Wal-qixxoo Annisaa Biyyoo fi Jiidha: (1) R_n = Net radiation, G = Ho'a gara biyyoo seenu, LE = Ho'a bishaan hurkisiisu (evaporation), H = Ho'a gara qilleensaatti darbu. (2) Hariiroon jiidha biyyoo fi dhiibbaa matric gidduu jiru \"Soil Moisture Characteristics\" jedhama!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአፈር ጉልበት ሚዛንና እርጥበት፡ (1) 0 = R_n + G + LE + H (R_n የጨረር ቅሪት፣ G ወደ አፈር የሚገባ ሙቀት፣ LE ውሃ ለማትነን የሚውል ሙቀት፣ H ወደ አየር የሚተላለፍ ሙቀት)። (2) በእርጥበት ይዘት እና በውሃ ፖቴንሻል መካከል ያለው ዝምድና \"Soil Moisture Characteristics\" (የአፈር ውሃ ይዞታ ከርቭ) ይባላል!"
+      },
+      {
+        "id": "phys_ch7_hu_q5_dc_motor_vs_generator_voltage_factors",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 172",
+        "q": "(1) What energy conversion distinguishes an electric motor from an electric generator? (2) According to motional electromotive force principles (ε = B L v sinθ), what 4 physical factors determine the magnitude of voltage induced in a moving conductor?",
+        "options": [
+          "A. A motor converts electrical energy into mechanical energy, while a generator converts mechanical energy into electrical energy; and induced voltage depends on: (1) magnetic field strength (B), (2) angle of motion (θ), (3) speed of motion (v), and (4) length of conductor in the field (L).",
+          "B. A motor creates electrical charge, while a generator destroys it; and voltage depends only on temperature.",
+          "C. A motor converts nuclear energy into light, while a generator converts chemical energy into sound.",
+          "D. Both machines perform identical energy conversions; and induced voltage is completely independent of magnetic field B."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Motor vs. Generator Principles & Motional EMF: (1) Fundamental Energy Conversion (Module Page 172): An electric motor converts electrical energy into mechanical work/kinetic energy via the magnetic Lorentz torque (τ = N I A B sinθ) exerted on a current-carrying armature. Conversely, an electrical generator converts mechanical energy (from steam turbines, falling water, or wind) into electrical energy via Faraday's electromagnetic induction. (2) Motional EMF Factors: When a conductor of length L moves at velocity v through a magnetic field B at angle θ: ε = B · L · v · sinθ. The induced voltage is directly proportional to: (1) Magnetic field strength B, (2) Conductor length L inside the field, (3) Velocity v of motion, and (4) The sine of the angle sinθ between velocity vector v⃗ and magnetic field vector B⃗ (maximum when perpendicular θ = 90°)!",
+        "exp_om": "Deebii Sirrii: A! Motor fi Generator: (1) Motor annisaa elektirikii gara mechanical tti jijjiira; Generator immoo mechanical gara elektirikiitti jijjiira. (2) Humni induced voltage (ε = B L v sinθ) wantoota 4 irratti hundaa'a: (1) Hanga dirree maagneetii B, (2) Kofa θ, (3) Saffisa socho'aa v, fi (4) Dheerina sibiilaa L!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሞተር እና ጄነሬተር፡ (1) ሞተር የኤሌክትሪክ ጉልበትን ወደ ሜካኒካል ጉልበት ይቀይራል፤ ጄነሬተር ደግሞ ሜካኒካል ጉልበትን ወደ ኤሌክትሪክ ይቀይራል። (2) የሚፈጠረው ቮልቴጅ (ε = B L v sinθ) በ4 ነገሮች ይወሰናል፡ (1) የማግኔቲክ መስክ ጥንካሬ (B)፣ (2) የማዕዘን መጠን (θ)፣ (3) የፍጥነት መጠን (v)፣ እና (4) የኮንዳክተሩ ርዝመት (L)!"
+      },
+      {
+        "id": "phys_ch7_hu_q6_physics_branches_technological_revolutions",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 166–167",
+        "q": "Which of the following correctly pairs fundamental branches of physics with the revolutionary modern technologies they directly produced?",
+        "options": [
+          "A. Quantum mechanics produced lasers and atomic clocks; Condensed matter physics produced transistors, integrated circuits, and LCDs; Nuclear science produced NMR and nuclear medicine; and Optics/Electromagnetism produced fiber-optic communications.",
+          "B. Thermodynamics produced lasers; Optics produced nuclear reactors; and Classical mechanics produced semiconductors.",
+          "C. Quantum mechanics only produced steam engines; and Optics produced chemical fertilizer.",
+          "D. Nuclear science produced optical microscopes; and Electromagnetism produced steam locomotives."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Physics Branches and Technological Impacts (Module Page 166–167): (1) Quantum Mechanics: Provided understanding of discrete atomic energy levels and stimulated emission, enabling LASERs (used in fiber optics, eye surgery, barcode scanners) and atomic clocks (the backbone of satellite GPS navigation). (2) Condensed Matter / Solid-State Physics: Unlocked semiconductor physics, giving rise to the transistor, silicon microprocessors, integrated circuits (computer revolution), LEDs, and liquid crystal displays (LCDs). (3) Nuclear Science: Enabled nuclear power generation, radioisotope tracers, radiocarbon dating, and Nuclear Magnetic Resonance (NMR / MRI scanners). (4) Optics & Electromagnetism: Developed total internal reflection in silica fibers, creating fiber-optic high-speed internet telecommunications!",
+        "exp_om": "Deebii Sirrii: A! Dameewwan Fiiziksii fi Teeknooloojii: Quantum mechanics leezarii fi atomic clock uume; Condensed matter physics transistor, integrated circuit (IC), fi LCD uume; Nuclear science NMR fi qoricha niwukilaraa uume; Optics immoo fiber-optic telecommunications uume!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፊዚክስ ዘርፎችና የቴክኖሎጂ አብዮት፡ ኳንተም ሜካኒክስ ሌዘርና አቶሚክ ክሎክን አስገኘ፤ ኮንደንስድ ማተር ፊዚክስ ትራንዚስተር፣ አይሲ (IC) እና ኤልሲዲን አስገኘ፤ ኒውክሌር ፊዚክስ ኤምአርአይ (MRI) እና ኒውክሌር ህክምናን አስገኘ፤ ኦፕቲክስ ደግሞ ፋይበር ኦፕቲክስን አስገኘ!"
+      },
+      {
+        "id": "phys_ch7_hu_q7_ionizing_vs_non_ionizing_radiation",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 173–174",
+        "q": "Which of the following correctly distinguishes ionizing radiation from non-ionizing radiation based on wavelength, frequency, photon energy, and biological effect?",
+        "options": [
+          "A. Non-ionizing radiation has longer wavelengths, lower frequencies, and photon energies < 10–12 eV (causes thermal vibration without stripping electrons); while ionizing radiation has short wavelengths, high frequencies, and photon energies > 12 eV, sufficient to strip electrons from atoms and damage DNA.",
+          "B. Non-ionizing radiation has higher energy than ionizing radiation and destroys living cells instantly.",
+          "C. Ionizing radiation includes radio waves and microwaves, while non-ionizing radiation includes gamma rays.",
+          "D. Both types of radiation have identical frequencies and carry zero biological hazard."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ionizing vs. Non-Ionizing Radiation: (1) Non-Ionizing Radiation: Long wavelength, low frequency, and low photon energy (E = hf < 10–12 eV). Includes radio waves, microwaves, infrared, visible light, and low-frequency UV-A. Its photons lack the energy required to strip orbital electrons from atoms; it causes only molecular rotation and thermal heating. (2) Ionizing Radiation: Extremely short wavelength, high frequency, and high photon/particle energy (E > 12 eV, the typical first ionization energy of water and organic molecules). Includes UV-C, X-rays, gamma rays (γ), alpha particles (α), and beta particles (β). It strips electrons from atoms, creating toxic free radicals and causing double-strand breaks in cellular DNA, which can induce cancer or cell death!",
+        "exp_om": "Deebii Sirrii: A! Ionizing vs. Non-Ionizing Radiation: Non-ionizing radiation dambalii dheeraa, frequency gadi-aanaa, fi annisaa < 12 eV qaba (elektiroonii hin kaasu, ho'isa qofa). Ionizing radiation (X-rays, gamma, alpha, beta) frequency guddaa fi annisaa > 12 eV qabaachuun elektiroonii baasee seelii fi DNA miidha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! አዮናይዚንግ እና ነን-አዮናይዚንግ ጨረሮች፡ ነን-አዮናይዚንግ ረጅም የሞገድ ርዝመትና ዝቅተኛ ጉልበት (< 12 eV) ስላለው ሞለኪውልን ከማሞቅ ባለፈ ኤሌክትሮን አይነጥቅም (ራዲዮ፣ ማይክሮዌቭ)፤ አዮናይዚንግ ጨረር ግን ከፍተኛ ጉልበት (> 12 eV) ስላለው ኤሌክትሮኖችን በመንጠቅ ዲኤንኤን (DNA) ይጎዳል (ኤክስሬይ፣ ጋማ)!"
+      },
+      {
+        "id": "phys_ch7_hu_q8_directly_vs_indirectly_ionizing_radiation",
+        "filter": "COC",
+        "source": "🎯 HU General Physics Exam Bank & Module Figure 7.4, Page 174",
+        "q": "According to radiation physics classification, which of the following correctly pairs directly ionizing radiation and indirectly ionizing radiation with their physical mechanisms of interaction?",
+        "options": [
+          "A. Directly ionizing radiation consists of fast charged particles (electrons, positrons, protons, α-particles) acting via Coulomb forces; indirectly ionizing radiation consists of uncharged particles or photons (X-rays, γ-rays, neutrons) that must first liberate secondary charged particles.",
+          "B. Directly ionizing radiation consists of neutrons and X-rays; indirectly ionizing consists of alpha particles.",
+          "C. Directly ionizing radiation requires no energy transfer, while indirectly ionizing transfers pure mass.",
+          "D. Both classes consist exclusively of neutral photons traveling at the speed of light."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Direct vs. Indirect Ionization Mechanisms (Figure 7.4): (1) Directly Ionizing Radiation: Consists of fast energetic CHARGED particles (electrons, positrons, protons, deuterons, alpha particles, heavy ions). Because they carry an electric charge, they exert long-range Coulomb electrostatic forces directly on the orbital electrons of absorbing atoms, stripping them away along their track. (2) Indirectly Ionizing Radiation: Consists of UNCHARGED entities: high-energy photons (X-rays, gamma rays) and neutral particles (neutrons). Lacking electric charge, they do not exert Coulomb forces. Instead, they interact via two-step processes: First, they undergo photoelectric effect, Compton scattering, pair production, or nuclear collisions to liberate high-speed secondary charged electrons or recoil protons; Second, these liberated charged particles directly ionize surrounding matter!",
+        "exp_om": "Deebii Sirrii: A! Directly vs. Indirectly Ionizing: Directly ionizing paartikilii charge qaban (electrons, protons, alpha) kan Coulomb force fayyadamanii battalatti ionize godhan dha. Indirectly ionizing immoo kan charge hin qabne (X-rays, gamma rays, neutrons) kanneen jalqaba secondary charged particle uumanii sana booda ionize godhan dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ቀጥተኛ እና ኢ-ቀጥተኛ አዮናይዚንግ ጨረሮች፡ ቀጥተኛ አዮናይዚንግ ቻርጅ ያላቸውን ቅንጣቶች (ኤሌክትሮን፣ ፕሮቶን፣ አልፋ) በኩሎምብ ኃይል በቀጥታ አቶሞችን ሲነጥቁ፤ ኢ-ቀጥተኛ አዮናይዚንግ ደግሞ ቻርጅ የሌላቸው (ኤክስሬይ፣ ጋማ፣ ኒውትሮን) ሲሆኑ መጀመሪያ ሁለተኛ ደረጃ ቻርጅ ቅንጣቶችን ፈጥረው ከዚያ አዮናይዝ ያደርጋሉ!"
+      },
+      {
+        "id": "phys_ch7_hu_q9_medical_imaging_modalities",
+        "filter": "MID_2016",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 173–177",
+        "q": "Which of the following correctly evaluates the physical operating principles and radiation safety of X-ray radiography, CT, MRI, and Ultrasound in modern clinical diagnostic medicine?",
+        "options": [
+          "A. X-ray and CT utilize ionizing radiation (high bone contrast, involves radiation dose); MRI utilizes strong magnetic fields and radiofrequency waves (NMR of protons, 100% non-ionizing, superior soft-tissue contrast); and Ultrasound utilizes high-frequency sound waves (100% non-ionizing, safe for fetal imaging).",
+          "B. MRI uses harmful gamma rays; CT uses sound waves; and Ultrasound uses nuclear fission.",
+          "C. All 4 medical imaging modalities use ionizing X-rays and carry identical radiation risks.",
+          "D. Ultrasound uses electromagnetic microwaves; and MRI requires radioactive dye injection."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Medical Diagnostic Imaging Principles (Module Page 173–177): (1) X-Ray Radiography & Computed Tomography (CT): Rely on the differential attenuation of ionizing X-ray photons by tissues of differing densities (photoelectric absorption in high-Z calcium in bones). Delivers ionizing radiation doses, requiring strict ALARA safety precautions. (2) Magnetic Resonance Imaging (MRI): Utilizes strong superconducting static magnetic fields (1.5–3.0 T) to align nuclear spins of abundant hydrogen atoms (protons) in water and fat, followed by radiofrequency (RF) pulses. Protons absorb RF energy and emit detectable signals during relaxation. It is 100% NON-IONIZING, produces zero radiation damage, and offers unmatched contrast for soft tissues (brain, spinal cord, joints, tumors). (3) Ultrasound: Uses piezoelectric transducers emitting high-frequency acoustic waves (2–15 MHz) reflected at acoustic impedance boundaries. Completely non-ionizing and universally safe for obstetrics!",
+        "exp_om": "Deebii Sirrii: A! Meeshaalee Suuraa Yaalaa: X-ray fi CT ionizing radiation fayyadamu (lafee agarsiisu). MRI dirree maagneetii fi dambalii raadiyoo (NMR) fayyadama (100% non-ionizing, soft tissue foonii fi sammuu akka gaariitti agarsiisa). Ultrasound dambalii sagalee fayyadama (100% non-ionizing, daa'ima garaa keessaa ilaaluuf nagaa dha)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የህክምና ምስል ቴክኖሎጂዎች፡ ኤክስሬይና ሲቲ (CT) አዮናይዚንግ ጨረር ስለሚጠቀሙ ለአጥንት ምርመራ አመቺ ቢሆኑም የጨረር ተጋላጭነት አላቸው። ኤምአርአይ (MRI) ማግኔቲክ መስክና የራዲዮ ሞገድ (NMR) ስለሚጠቀም ሙሉ በሙሉ ነን-አዮናይዚንግ ሲሆን ለስላሳ ክፍሎችን (አንጎል፣ ጅማት) ያሳያል። አልትራሳውንድ ደግሞ የድምፅ ሞገድ ስለሚጠቀም ለጽንስ ምርመራ ፍጹም አስተማማኝ ነው!"
+      },
+      {
+        "id": "phys_ch7_hu_q10_radiocarbon_dating_c14",
+        "filter": "MID_2014",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 177–180",
+        "q": "Carbon-14 (¹⁴C) is a radioactive isotope with a half-life of T_½ = 5,730 years that decays by β⁻ emission into stable Nitrogen-14 (¹⁴N). An archaeological wooden bowl excavated in the Ethiopian Rift Valley is analyzed and found to have 25.0% (one-fourth) of the ¹⁴C concentration of living wood. How old is the wooden artifact?",
+        "options": [
+          "A. 11,460 years old (exactly 2 half-lives: 2 × 5,730 years).",
+          "B. 5,730 years old (exactly 1 half-life).",
+          "C. 22,920 years old (exactly 4 half-lives).",
+          "D. 17,190 years old (exactly 3 half-lives)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Radioactive Decay Law & Radiocarbon Dating: (1) Radioactive decay equation: N(t) = N₀ · (½)^(t / T_½), where N₀ is initial ¹⁴C activity, N(t) is measured activity, and T_½ = 5,730 years. (2) Concentration ratio: N(t) / N₀ = 0.250 = ¼ = (½)². (3) Solving for elapsed time: (½)^(t / 5,730) = (½)² ⇒ t / 5,730 = 2 ⇒ t = 2 × 5,730 years = 11,460 years! (After 1 half-life, 50% remains; after 2 half-lives, 25% remains; after 3 half-lives, 12.5% remains). Radiocarbon dating is accurate for organic materials up to approximately 50,000 to 60,000 years old (about 10 half-lives)!",
+        "exp_om": "Deebii Sirrii: A! Shallaggii Radiocarbon (C-14): N(t) / N₀ = 25% = 1/4 = (1/2)². Kun half-life 2 wajjin wal-qixa. T_½ = 5,730 waggaa waan ta'eef, umuriin artifacticha: t = 2 × 5,730 = waggaa 11,460 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የራዲዮካርቦን (C-14) እርጅና ስሌት፡ N(t) / N₀ = 25% = 1/4 = (1/2)²። ይህም በትክክል 2 ሃፍ-ላይቭስ (half-lives) ነው። ስለዚህ የእቃው ዕድሜ፡ t = 2 × 5,730 = 11,460 ዓመታት ይሆናል!"
+      },
+      {
+        "id": "phys_ch7_hu_q11_seismometers_p_vs_s_waves",
+        "filter": "TF",
+        "source": "⚡ HU General Physics Final Exam True/False & Module Page 181–183",
+        "q": "Which of the following correctly describes the physical operating mechanism of a seismometer and distinguishes seismic P-waves from S-waves in geophysics?",
+        "options": [
+          "A. A seismometer uses an inertial mass-spring system to detect ground motion via electromagnetic induction; longitudinal P-waves travel fastest through BOTH solids and liquids, while transverse S-waves travel slower and propagate ONLY through solids.",
+          "B. P-waves travel only through liquids; while S-waves travel through vacuum.",
+          "C. A seismometer measures only atmospheric pressure; and seismic waves cannot travel through rock.",
+          "D. S-waves are longitudinal sound waves; while P-waves are transverse electromagnetic waves."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Seismology Principles & Seismic Wave Propagation: (1) Seismometer Mechanism: A seismometer consists of a heavy inertial mass suspended by a spring or pendulum inside a rigid frame bolted to bedrock. During an earthquake, the frame moves with the ground while the heavy mass remains stationary due to its inertia. The relative displacement between the frame and mass moves an electrical coil through a magnetic field, inducing an electrical voltage via Faraday's law proportional to ground velocity. (2) Primary (P) Waves: Longitudinal compressional body waves. They travel fastest (v_p ≈ 5–8 km/s in crust) and arrive first at seismic stations. Because both solids and liquids resist compression (bulk modulus B > 0), P-waves propagate through BOTH solids and liquids! (3) Secondary (S) Waves: Transverse shear body waves (v_s ≈ 3–4.5 km/s). Because liquids have zero shear modulus (S = 0), S-waves CANNOT propagate through liquids, producing the famous S-wave shadow zone that proved Earth's outer core is molten liquid!",
+        "exp_om": "Deebii Sirrii: A! Seismometer fi Dambalii Kirkira Lafaa: (1) Seismometer mass inertia qabu fayyadamee electromagnetic induction dhaan sochii lafaa safara. (2) P-waves: Dambalii longitudinal saffisa guddaa qabu, JABOO FI DHANGALA'OO keessa ni deema. (3) S-waves: Dambalii transverse suuta deemu, JABOO QOFA keessa deema (dhangala'oo keessa hin darbu, outer core lafaa dhangala'oo ta'uu mirkaneesse)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሴይስሞሜትርና የምድር መንቀጥቀጥ ሞገዶች፡ (1) ሴይስሞሜትር የኢነርሺያ ማስና ስፕሪንግን በኤሌክትሮማግኔቲክ ኢንዳክሽን በመጠቀም የመሬት ንዝረትን ይለካል፤ (2) P-ሞገዶች፡ ሎንጅቲዩዲናል ሲሆኑ ፈጣን ናቸው፣ በጠጣርም በፈሳሽም ውስጥ ያልፋሉ፤ (3) S-ሞገዶች፡ ትራንስቨርስ ሲሆኑ ዝግተኛ ናቸው፣ በጠጣር ውስጥ ብቻ ያልፋሉ (ፈሳሽ ውስጥ ስለማያልፉ የምድር ውጫዊ እምብርት ፈሳሽ መሆኑን አረጋግጠዋል)!"
+      },
+      {
+        "id": "phys_ch7_hu_q12_renewable_power_generation_physics",
+        "filter": "MID_2018",
+        "source": "🏛️ HU General Physics Final Exam & Module Page 184–192",
+        "q": "Which of the following correctly describes the fundamental energy conversion mechanisms governing hydroelectric, wind, and solar photovoltaic (PV) renewable power generation?",
+        "options": [
+          "A. Hydroelectric plants convert gravitational potential energy (mgh) → kinetic energy → turbine mechanical work → electricity; Wind turbine power scales with the CUBE of wind speed (P ∝ Av³); and Solar PV uses semiconductor P-N junctions to directly convert photons into DC electricity.",
+          "B. Hydroelectric power violates energy conservation; and Wind turbine power is linearly proportional to wind speed.",
+          "C. Solar PV cells use steam turbines; and Hydroelectric plants require radioactive isotopes.",
+          "D. Wind power scales inversely with blade area; and Solar cells operate on thermal combustion."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Renewable Energy Physical Principles (Module Page 184–192): (1) Hydroelectric Power: Elevated reservoir water possesses gravitational potential energy U = mgh. Water flows through penstocks, converting potential energy into fluid kinetic energy (½mv²). The moving water strikes turbine runner blades, transferring mechanical rotational energy to a generator shaft where Faraday induction produces AC electricity: P = η · ρ · Q · g · h. (2) Wind Power: Moving air with density ρ and velocity v carries mass flow rate dm/dt = ρ A v through turbine rotor swept area A. Kinetic energy per second is Power: P = ½ (dm/dt) v² = ½ ρ A v³! Because power is proportional to the CUBE of wind velocity (v³), doubling wind speed multiplies power output by 2³ = 8 times! (3) Solar Photovoltaic (PV): Photons with energy hf > E_g strike an illuminated semiconductor P-N junction, creating electron-hole pairs that are separated by the internal built-in electric field, driving direct current (DC) across an external load without any mechanical moving parts!",
+        "exp_om": "Deebii Sirrii: A! Fiiziksii Annisaa Haareffamu: (1) Hydroelectric: Gravitational PE (mgh) gara kinetic energy tti, achiis turbine fi generator dhaan gara elektirikiitti jijjiira. (2) Qilleensa (Wind): Humni qilleensaa saffisa dacha sadiin (cubic, P ∝ v³) wal-simata; saffisni dacha 2 yoo ta'u humni dacha 8 ta'a! (3) Solar PV: P-N junction semiconductor fayyadamee ifa kallattiin gara elektirikii DC tti jijjiira!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የታዳሽ ኃይል ፊዚክስ መርሆዎች፡ (1) የውሃ ኃይል፡ የውሃ ስበት ጉልበት (mgh) ወደ እንቅስቃሴ ጉልበት ተቀይሮ ተርባይንና ጄነሬተርን በማሽከርከር ኤሌክትሪክ ያመነጫል፤ (2) የንፋስ ኃይል፡ የሚመነጨው ኃይል ከንፋስ ፍጥነት ኪዩብ ጋር (P ∝ v³) በቀጥታ ይዛመዳል (ፍጥነት በ2 ሲጨምር ኃይል በ8 እጥፍ ይጨምራል)፤ (3) የፀሐይ ሶላር (PV)፡ በP-N ጃንክሽን አማካኝነት የብርሃን ፎቶኖችን በቀጥታ ወደ ዲሲ (DC) ኤሌክትሪክ ይቀይራል!"
+      }
+    ]
+  }
+}

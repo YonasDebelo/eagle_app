@@ -1,0 +1,222 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: Memory and Forgetting",
+      "om": "Boqonnaa 3: Yaadannoo fi Irraanfachuu (Memory and Forgetting)",
+      "am": "ምዕራፍ 3፡ ትውስታ እና መርሳት (Memory and Forgetting)"
+    },
+    "mission": {
+      "en": "Master the 3 Memory Processes (Encoding, Storage, Retrieval), Atkinson & Shiffrin's 3 Memory Stages (Sensory, STM, LTM), Miller's Magic Number 7±2 & Chunking, LTM Subsystems (Declarative vs. Procedural), the Serial Position Effect, Hermann Ebbinghaus's Forgetting Curve, and the 5 Theories of Forgetting (Decay, Proactive/Retroactive Interference, Displacement, Motivated Forgetting/Repression, and Cue-Dependent Forgetting).",
+      "om": "Adeemsota Yaadannoo 3n (Encoding, Storage, Retrieval), Sadarkaalee Yaadannoo 3n (Sensory, STM, LTM), Chunking (7±2), Kutaalee LTM (Declarative vs. Procedural), Serial Position Effect, Hermann Ebbinghaus fi Tiyooriwwan Irraanfachuu 5n (Decay, Interference, Displacement, Repression, fi Cue-Dependent) sirriitti hubadhu.",
+      "am": "3ቱን የትውስታ ሂደቶች (Encoding, Storage, Retrieval)፣ የአትኪንሰንና ሺፍሪንን 3 የትውስታ ደረጃዎች (Sensory, STM, LTM)፣ ቻንኪንግ (7±2)፣ የLTM ክፍሎችን (Declarative vs. Procedural)፣ Serial Position Effect፣ የኤቢንግሀውስን ጥናት እና 5ቱን የመርሳት ንድፈ-ሐሳቦች በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Learning and memory are two sides of the same coin: learning is the initial acquisition of information, while memory is the retention of learned information over time. Without memory, intelligent life cannot exist—every moment would be a brand-new confusion with no personal identity or continuity. Chapter 3 is a core Haramaya Midterm and COC favorite!",
+      "om": "Barachuu fi yaadannoon fuula lamaan saantima tokkooti: barachuun odeeffannoo jalqaba argachuu yoo ta'u, yaadannoon immoo odeeffannoo baratame sana yeroo keessa tursiisanii qabachuudha. Yaadannoo malee jireenyi hiika hin qabu. Boqonnaan 3 qormaata Mid fi COC Yuunivarsiitii Haramaayaa irratti baay'inaan gaafatama!",
+      "am": "መማርና ትውስታ የአንድ ሳንቲም ሁለት ገጽታዎች ናቸው፦ መማር መረጃን መቀበል ሲሆን ትውስታ ደግሞ የተማሩትን መረጃ ጠብቆ ማቆየት ነው። ያለ ትውስታ ትርጉም ያለው ሕይወት አይኖርም። ምዕራፍ 3 በሐረማያ ሚድ እና COC ፈተናዎች ላይ በስፋት ይጠየቃል!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🔄",
+        "title_en": "1. Meaning & 3 Processes of Memory (Encoding, Storage, Retrieval)",
+        "title_om": "1. Hiikaa fi Adeemsota Yaadannoo 3n (Encoding, Storage, Retrieval)",
+        "title_am": "1. የትውስታ ትርጉም እና 3ቱ ሂደቶች (Encoding, Storage, Retrieval)"
+      },
+      {
+        "icon": "🗄️",
+        "title_en": "2. Atkinson & Shiffrin's 3 Stages: Sensory (Iconic/Echoic) & STM (7±2, Chunking)",
+        "title_om": "2. Sadarkaalee Yaadannoo: Sensory (Iconic/Echoic) fi STM (7±2, Chunking)",
+        "title_am": "2. የትውስታ ደረጃዎች፦ Sensory (Iconic/Echoic) እና STM (7±2, Chunking)"
+      },
+      {
+        "icon": "🧠",
+        "title_en": "3. Long-Term Memory (Semantic, Episodic, Procedural) & Serial Position Effect",
+        "title_om": "3. Long-Term Memory (Semantic, Episodic, Procedural) fi Serial Position Effect",
+        "title_am": "3. ረጅም ጊዜ ትውስታ (Semantic, Episodic, Procedural) እና Serial Position Effect"
+      },
+      {
+        "icon": "📉",
+        "title_en": "4. Forgetting (Ebbinghaus), 5 Theories of Forgetting & 6 Memory Improvement Tips",
+        "title_om": "4. Irraanfachuu (Ebbinghaus), Tiyooriwwan 5n fi Maloota Fooyyessuu 6n",
+        "title_am": "4. መርሳት (Ebbinghaus)፣ 5ቱ የመርሳት ንድፈ-ሐሳቦች እና 6 የማሻሻያ ዘዴዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Midterm & COC Classic)",
+      "question": {
+        "en": "Suppose you learned French in high school, and this semester at Haramaya University you start taking Afaan Oromoo. When the teacher asks you an Afaan Oromoo vocabulary word, your old French words keep popping into your head and blocking the new Afaan Oromoo word! Which theory of forgetting explains this?",
+        "om": "Mana barumsaa sadarkaa 2ffaatti Afaan Faransaayii baratte haa jennu; semisteera kana immoo Yuunivarsiitii Haramaayaatti Afaan Oromoo barachuu eegalte. Yeroo jecha Afaan Oromoo haaraa yaadachuu yaaltu, jechi Faransaayii inni durii sammuu keetti dhufee si duraa dhorka! Kun maali?",
+        "am": "በሁለተኛ ደረጃ ት/ቤት ፈረንሳይኛ ተምረህ፣ አሁን በሐረማያ ዩኒቨርሲቲ አፋን ኦሮሞ መማር ጀመርክ እንበል። አዲሱን የአፋን ኦሮሞ ቃል ለማስታወስ ስትሞክር የድሮው የፈረንሳይኛ ቃል እየገባ ቢያደናቅፍህ፣ ይህ የትኛው የመርሳት ዓይነት ነው?"
+      },
+      "options": [
+        "A) Retroactive Interference",
+        "B) Proactive Interference",
+        "C) Displacement Theory",
+        "D) Motivated Forgetting (Repression)"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B (Proactive Interference)! Use the golden P-O-R-N acronym: PROACTIVE = OLD memories move forward to block new ones! RETROACTIVE = NEW memories move backward to block old ones!",
+        "om": "✅ Deebii Sirrii: B (Proactive Interference)! Furtuu P-O-R-N yaadadhu: PROACTIVE = Odeeffannoon DURII (Old) isa haaraa dhorka! RETROACTIVE = Odeeffannoon HAARAAN (New) isa durii dhorka!",
+        "am": "✅ ትክክለኛ መልስ፡ B (Proactive Interference)! የP-O-R-N ቁልፍን አስታውስ፦ PROACTIVE = የድሮው (Old) መረጃ አዲሱን ያደናቅፋል! RETROACTIVE = አዲሱ (New) መረጃ የድሮውን ያደናቅፋል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Meaning & The 3 Processes of Memory",
+          "om": "Barnoota 1: Hiikaa fi Adeemsota Yaadannoo 3n",
+          "am": "ትምህርት 1፡ የትውስታ ትርጉም እና 3ቱ የትውስታ ሂደቶች"
+        },
+        "real_life_hook": {
+          "en": "💻 Your Brain as a Computer (Module Page 32–33): Think of typing a document on your laptop: (1) Typing on the keyboard translates your thoughts into digital code = ENCODING; (2) Saving the file onto your SSD/Hard Drive = STORAGE; and (3) Opening the saved file onto your screen when you need it = RETRIEVAL!",
+          "om": "💻 Sammuu Kee Akka Kompiitaraatti Yaadi (Fuula 32–33): (1) Kiiboordii irratti barreessuun gara koodiitti jijjiiruu = ENCODING; (2) Faayilicha Hard Drive irratti kuusuu = STORAGE; (3) Faayilii kuufame sana yeroo barbaaddetti banuu = RETRIEVAL!",
+          "am": "💻 አእምሮህን እንደ ኮምፒውተር አስበው (ገጽ 32–33)፦ (1) በኪቦርድ መጻፍና ወደ ኮድ መቀየር = ENCODING፤ (2) ፋይሉን በዲስክ ላይ ማስቀመጥ = STORAGE፤ (3) የተቀመጠውን ፋይል ፈልጎ ማውጣትና ስክሪን ላይ ማሳየት = RETRIEVAL!"
+        },
+        "key_points": [
+          {
+            "badge": "🔄 3.1.1 Definition & The 3 Basic Memory Processes",
+            "en": "• Definition of Memory: The retention of information / what is learned earlier over time; the bridge between our past and our present.\n• The 3 Memory Processes (Must occur in order!):\n  1. Encoding (Phase 1): Transforming sensory input into a usable form or memory code so it can be placed in memory.\n  2. Storage (Phase 2): The persistence/saving of encoded information in the nervous system as a 'memory trace' (engram) over time.\n  3. Retrieval (Phase 3): Locating stored material in memory, bringing it into conscious awareness, and using it (via recall, recognition, or relearning).\n• ⚠️ Why Memory Fails: Failure to remember can happen at ANY of the 3 phases (bad encoding, lost storage, or misfiled retrieval)!",
+            "om": "• Hiika Memory: Odeeffannoo duraan baratame yeroo keessa tursiisanii qabachuu.\n• Adeemsota Yaadannoo 3n:\n  1. Encoding (Sadarkaa 1): Odeeffannoo miiraan dhufe gara bifa/koodii sammuun qabachuu danda'uutti jijjiiruu.\n  2. Storage (Sadarkaa 2): Odeeffannoo encoded ta'e sana sirna narvii keessatti akka 'memory trace' (engram) tti kuusanii tursiisuu.\n  3. Retrieval (Sadarkaa 3): Odeeffannoo kuufame sana barbaadanii gara dammaqiinsaatti (awareness) fiduun fayyadamuu.",
+            "am": "• የትውስታ ትርጉም፦ ቀደም ብሎ የተማሩትን መረጃ በጊዜ ሂደት ጠብቆ የማቆየት ሂደት።\n• 3ቱ የትውስታ ሂደቶች፦\n  1. Encoding (ምዕራፍ 1)፦ የስሜት መረጃን ወደ አእምሮ ኮድ የመቀየር የመጀመሪያ ሂደት።\n  2. Storage (ምዕራፍ 2)፦ መረጃውን በነርቭ ሥርዓት ውስጥ (memory trace) ጠብቆ የማቆየት ሂደት።\n  3. Retrieval (ምዕራፍ 3)፦ የተቀመጠውን መረጃ ፈልጎ ወደ ንቃተ-ህሊና የማምጣትና የመጠቀም ሂደት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Initial recording into a code = ENCODING | Holding/saving in the nervous system = STORAGE | Bringing back into awareness = RETRIEVAL!",
+          "om": "🦅 Furtuu Qormaataa: Gara koodiitti galchuu = ENCODING | Kuusanii tursiisuu = STORAGE | Yaadatanii baasuu = RETRIEVAL!",
+          "am": "🦅 የፈተና ቁልፍ፦ ወደ ኮድ መቀየር = ENCODING | ጠብቆ ማቆየት = STORAGE | ፈልጎ ማውጣት = RETRIEVAL!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch3_l2",
+        "title": {
+          "en": "Lesson 2: Atkinson & Shiffrin's Stages: Sensory Memory & Short-Term Memory",
+          "om": "Barnoota 2: Sadarkaalee Yaadannoo: Sensory Memory fi Short-Term Memory",
+          "am": "ትምህርት 2፡ የትውስታ ደረጃዎች፦ Sensory Memory እና Short-Term Memory"
+        },
+        "real_life_hook": {
+          "en": "📱 How Do You Memorize a 10-Digit Ethiopian Phone Number? Try remembering `0911234567` as 10 separate digits—your Short-Term Memory (capacity 7±2) gets overloaded! Instead, you group it into `0911 - 23 - 45 - 67` (4 chunks). That is **Chunking** (tested directly on the 2021 HU COC Entrance Exam Q19)!",
+          "om": "📱 Lakkoofsa Bilbilaa Dijitii 10 Akkamiin Qabatta? `0911234567` dijitii 10 adda addatti yaadachuun STM (7±2) ni dhiphisa. Kanaafuu `0911 - 23 - 45 - 67` jechuun garee 4tti qoodna—kunis **Chunking** jedhama (Qormaata Seensaa COC HU 2021 Q19 irratti gaafatameera)!",
+          "am": "📱 ባለ 10 አሃዝ ስልክ ቁጥርን እንዴት ታስታውሳለህ? `0911234567`ን በተናጠል ከመያዝ ይልቅ `0911 - 23 - 45 - 67` ብለህ በቡድን ትከፍለዋለህ፤ ይህም **Chunking** ይባላል (በ2021 የሐረማያ COC ፈተና Q19 ላይ ተጠይቋል)!"
+        },
+        "key_points": [
+          {
+            "badge": "👁️ 1. Sensory Memory / Sensory Register (The Entryway)",
+            "en": "• Role: The first holding bin that retains unprocessed, exact replicas of environmental stimuli until we select items for ATTENTION.\n• Capacity: Virtually unlimited (holds all information reaching our senses).\n• Duration (Very Brief!):\n  - Iconic Memory (Visual images): Remains for a maximum of 1 SECOND.\n  - Echoic Memory (Auditory/sound images): Remains slightly longer, up to 2 SECONDS.\n• Fate: Information that gets ATTENTION and recognition moves into Short-Term Memory (STM); everything else decays.",
+            "om": "• Gahee: Karra seensaa yaadannoo; odeeffannoo hin qophaa'in (unprocessed) sekondii muraasaaf qabata.\n• Dandeettii (Capacity): Daangaa hin qabu.\n• Turtii (Duration):\n  - Iconic Memory (Suuraa ijaa / Visual): Hangam yoo dheerate SEKONDII 1 (1 second) tura.\n  - Echoic Memory (Sagalee gurraa / Auditory): Hanga SEKONDII 2 (2 seconds) tura.\n• Odeeffannoon XIYYEEFFANNOO (Attention) argate gara STM darba!",
+            "am": "• ሚና፦ የትውስታ መግቢያ በር ሲሆን ያልተቀነባበረ (unprocessed) መረጃን ለአጭር ጊዜ ይይዛል።\n• የመያዝ አቅም (Capacity)፦ በጣም ሰፊ።\n• የሚቆይበት ጊዜ (Duration)፦\n  - Iconic Memory (የእይታ ምስል)፦ ቢበዛ ለ1 ሰከንድ (1 second) ይቆያል።\n  - Echoic Memory (የድምፅ ምስል)፦ እስከ 2 ሰከንድ (2 seconds) ይቆያል።\n• ትኩረት (Attention) ያገኘ መረጃ ወደ STM ይሸጋገራል!"
+          },
+          {
+            "badge": "⚡ 2. Short-Term Memory (STM / Working, Immediate, Active, Primary Memory)",
+            "en": "• Also Called: Working memory, immediate memory, active memory, and primary memory.\n• 4 Distinguishing Characteristics of STM:\n  1. Active: Information stays only while consciously processed/examined (mental workspace).\n  2. Rapid Accessibility: Readily available like a file open on top of a desk.\n  3. Preserves Temporal Sequence: Maintains items in sequential order temporarily.\n  4. Limited Capacity: George Miller (1956) estimated STM capacity as the 'Magic Number 7 ± 2' (5 to 9 items/chunks at a time).\n• Chunking: Grouping small bits of information into larger meaningful units (chunks) to expand working memory.\n• Duration: Holds information for up to ~30 SECONDS, unless prolonged indefinitely by REHEARSAL (conscious repetition).",
+            "om": "• Maqaa Biroo: Working memory, immediate memory, active memory, fi primary memory.\n• Amaloota STM 4n:\n  1. Active (Iddoo hojii sammuu dammaqaa).\n  2. Rapid Accessibility (Salphaatti argama).\n  3. Preserves Temporal Sequence (Tartiiba eega).\n  4. Limited Capacity: George Miller (1956) 'Magic Number 7 ± 2' (wanta 5 hanga 9 qofa qabata).\n• Chunking: Odeeffannoo xixiqqoo gara garee hiika qabuutti (chunks) walitti qabuun dandeettii STM guddisuu.\n• Turtii: Hanga SEKONDII 30 (~30 seconds) tura; REHEARSAL (irra deddeebi'anii yaadachuu) dhaan dheeressuun ni danda'ama.",
+            "am": "• ሌሎች ስሞቹ፦ Working memory, immediate memory, active memory, እና primary memory።\n• 4ቱ የSTM ባህሪያት፦\n  1. Active (ንቁ የአእምሮ የሥራ ቦታ)።\n  2. Rapid Accessibility (በፍጥነት ተደራሽ ነው)።\n  3. Preserves Temporal Sequence (ቅደም ተከተልን ይጠብቃል)።\n  4. Limited Capacity፦ ጆርጅ ሚለር (1956) 'Magic Number 7 ± 2' (ከ5 እስከ 9 ነገሮች ብቻ ይይዛል)።\n• Chunking፦ ጥቃቅን መረጃዎችን በትልልቅ ቡድኖች (chunks) በማደራጀት የSTMን አቅም ማስፋት።\n• የሚቆይበት ጊዜ፦ እስከ 30 ሰከንድ (~30 seconds) ይቆያል፤ በREHEARSAL (በመደጋገም) ማራዘም ይቻላል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Sensory Memory -> STM requires **ATTENTION**! STM -> LTM requires **ENCODING / REHEARSAL**! Iconic = Visual (1 sec) | Echoic = Auditory (2 sec) | STM = 30 sec (7±2 chunks)!",
+          "om": "🦅 Furtuu Qormaataa: Sensory -> STM = **ATTENTION**! Iconic = Ija (1 sec) | Echoic = Gurra (2 sec) | STM = 30 sec (7±2 chunks)!",
+          "am": "🦅 የፈተና ቁልፍ፦ Sensory -> STM = **ATTENTION**! Iconic = እይታ (1 ሰከንድ) | Echoic = ድምፅ (2 ሰከንድ) | STM = 30 ሰከንድ (7±2 chunks)!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Long-Term Memory (LTM) Subsystems & The Serial Position Effect",
+          "om": "Barnoota 3: Kutaalee Long-Term Memory (LTM) fi Serial Position Effect",
+          "am": "ትምህርት 3፡ የረጅም ጊዜ ትውስታ (LTM) ክፍሎች እና Serial Position Effect"
+        },
+        "real_life_hook": {
+          "en": "🚲 Why Don't You Forget How to Ride a Bicycle? Remembering that Addis Ababa is the capital of Ethiopia is **Semantic Memory**; remembering your first day arriving at Haramaya University is **Episodic Memory**; and knowing *how* to ride a bike, swim, or type on a keyboard without consciously thinking about it is **Procedural Memory**!",
+          "om": "🚲 Biskileetii Oofuu Maaliif Hin Irraanfannu? Finfinneen magaalaa guddoo Itoophiyaa ta'uu beekuun **Semantic Memory** dha; guyyaa jalqabaa Yuunivarsiitii Haramaayaa seente yaadachuun **Episodic Memory** dha; biskileetii oofuu ykn daakuu beekuun immoo **Procedural Memory** dha!",
+          "am": "🚲 ብስክሌት መንዳትን ለምን አንረሳውም? አዲስ አበባ የኢትዮጵያ ዋና ከተማ መሆኗን ማወቅ **Semantic Memory** ነው፤ የመጀመሪያ ቀን ወደ ሐረማያ ዩኒቨርሲቲ የገባህበትን ሁኔታ ማስታወስ **Episodic Memory** ነው፤ ብስክሌት መንዳት ወይም መዋኘት ደግሞ **Procedural Memory** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🗄️ 3. Long-Term Memory (LTM) & Its Subsystems",
+            "en": "• Capacity & Duration: Virtually UNLIMITED capacity and stores meaningful information for indefinite periods (days, months, years, or a lifetime).\n• Subsystem 1: Declarative / Explicit Memory (Conscious recollection of facts/events that can be verbally communicated):\n  - (a) Semantic Memory: Factual, general world knowledge independent of personal context (meaning of words, concepts, math rules).\n  - (b) Episodic Memory: Autobiographical memories of personally experienced events and situations ('where and when' in your life).\n• Subsystem 2: Non-Declarative / Implicit Memory (Prior experience affects behavior without conscious recollection):\n  - Procedural Memory: 'How-to' knowledge of motor skills and procedures (knowing how to comb your hair, use a pencil, ride a bike, or swim).",
+            "om": "• Capacity & Duration LTM: Dandeettiin isaa daangaa hin qabu; umurii guutuu turuu danda'a.\n• 1. Declarative / Explicit Memory (Odeeffannoo jechaan ibsamu — Gosa 2 qaba):\n  - (a) Semantic Memory: Beekumsa waliigalaa fi dhugaa (hiika jechootaa, herrega).\n  - (b) Episodic Memory: Taateewwan jireenya dhuunfaa keessatti nu mudatan.\n• 2. Non-Declarative / Implicit Memory:\n  - Procedural Memory: Beekumsa dandeettii gochaa ('how-to' skills: rifeensa filachuu, biskileetii oofuu, bishaan daakuu).",
+            "am": "• የLTM አቅምና ቆይታ፦ የመያዝ አቅሙ ገደብ የለሽ ሲሆን ለዕድሜ ልክ ሊቆይ ይችላል።\n• 1. Declarative / Explicit Memory (በቃላት ሊገለጽ የሚችል ንቁ ትውስታ)፦\n  - (a) Semantic Memory፦ አጠቃላይ እውነታዎች፣ የቃላት ትርጉሞችና የሒሳብ ሕጎች።\n  - (b) Episodic Memory፦ በግል ሕይወት ያጋጠሙ ክስተቶችና ትዝታዎች።\n• 2. Non-Declarative / Implicit Memory፦\n  - Procedural Memory፦ 'እንዴት እንደሚሠራ' (how-to) የሚያሳይ የክህሎት ትውስታ (ፀጉር ማበጠር፣ መዋኘት፣ ብስክሌት መንዳት)።"
+          },
+          {
+            "badge": "📈 The Serial Position Effect (U-Shaped Recall Curve)",
+            "en": "• Definition: When shown a list of items and asked to recall them immediately, recall is best for items at the BEGINNING and at the END of the list, and worst for items in the MIDDLE (plotting a U-shaped curve).\n• Primacy Effect (Beginning items remembered best): Because STM was relatively empty when they entered, so they were thoroughly rehearsed and transferred into LTM.\n• Recency Effect (Last items remembered best): Because at the time of immediate recall, those final items are STILL sitting in Short-Term Memory (STM)!\n• Middle Items Forgotten: STM was already crowded when they arrived, so they dropped out before entering LTM.",
+            "om": "• Serial Position Effect: Tarree jechootaa keessaa warri JALQABAA fi DHUMAA sirriitti yaadatamu; warri GIDDUU garuu ni irraanfatamu (U-shaped curve).\n• Primacy Effect (Warra Jalqabaa): Yeroo seenan STM duwwaa waan tureef sirriitti qophaa'anii gara LTM darban.\n• Recency Effect (Warra Dhumaa): Yeroo gaafatamanitti ammayyuu STM keessa waan jiraniif salphaatti yaadatamu!",
+            "am": "• Serial Position Effect፦ ከዝርዝር ውስጥ የመጀመሪያዎቹና የመጨረሻዎቹ በደንብ ሲታወሱ የመካከለኞቹ ግን ይረሳሉ (U-shaped curve)።\n• Primacy Effect (የመጀመሪያዎቹ)፦ STM ባዶ ስለነበር በደንብ ተዘጋጅተው ወደ LTM ስለገቡ ይታወሳሉ።\n• Recency Effect (የመጨረሻዎቹ)፦ በሚጠየቁበት ሰዓት አሁንም በSTM ውስጥ ስለሚገኙ በቀላሉ ይታወሳሉ!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: First items = PRIMACY Effect (already in LTM) | Last items = RECENCY Effect (still in STM)!",
+          "om": "🦅 Furtuu Qormaataa: Warri jalqabaa = PRIMACY Effect (LTM keessa jiru) | Warri dhumaa = RECENCY Effect (STM keessa jiru)!",
+          "am": "🦅 የፈተና ቁልፍ፦ የመጀመሪያዎቹ = PRIMACY Effect (ወደ LTM ገብተዋል) | የመጨረሻዎቹ = RECENCY Effect (በSTM ውስጥ አሉ)!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch3_l4",
+        "title": {
+          "en": "Lesson 4: Forgetting (Ebbinghaus), 5 Theories of Forgetting & Improving Memory",
+          "om": "Barnoota 4: Irraanfachuu (Ebbinghaus), Tiyooriwwan 5n fi Yaadannoo Fooyyessuu",
+          "am": "ትምህርት 4፡ መርሳት (Ebbinghaus)፣ 5ቱ የመርሳት ንድፈ-ሐሳቦች እና ትውስታን ማሻሻል"
+        },
+        "real_life_hook": {
+          "en": "⏱️ Ebbinghaus's 1-Hour Cliff: Using three-letter nonsense syllables (`FIW`, `BOZ`) on himself, German psychologist Hermann Ebbinghaus discovered that the MOST RAPID forgetting happens within the **FIRST HOUR** after learning, and slows down after **9 hours**! That is why reviewing your lecture notes immediately after class saves your GPA!",
+          "om": "⏱️ Qorannoo Hermann Ebbinghaus: Qubeewwan hiika hin qabne (`FIW`, `BOZ`) of-irratti qorachuun, irraanfachuun inni BAAY'EE ARIIFATAAN erga baratanii **SA'AATII JALQABAA (First Hour)** keessatti akka uumamu argate! Sa'aatii 9 booda garuu ni tasgabbaa'a.",
+          "am": "⏱️ የሄርማን ኤቢንግሀውስ ግኝት፦ ትርጉም የሌላቸውን ቃላት (`FIW`, `BOZ`) በራሱ ላይ በመሞከር፣ እጅግ ፈጣኑ መርሳት የሚከሰተው ከተማሩ በኋላ ባለው **የመጀመሪያው አንድ ሰዓት (First Hour)** ውስጥ መሆኑን ደርሶበታል!"
+        },
+        "key_points": [
+          {
+            "badge": "📉 3.2.2 The 5 Theories of Forgetting (High-Yield Exam Matrix!)",
+            "en": "1. Decay Theory: Memory traces (engrams—physical changes in the brain) simply fade away over time if not accessed. (Explains SM and STM well, but does NOT fully explain LTM).\n2. Interference Theory: Similar items of information confuse/interfere with each other in storage or retrieval:\n   • Proactive Interference (P-O): OLD / earlier information interferes with recall of NEWER material.\n   • Retroactive Interference (R-N): NEW information interferes with recall of OLDER information.\n3. New Memory for Old / Displacement Theory: New information entering memory wipes out old information because of limited capacity. Strictly associated with SHORT-TERM MEMORY (7±2 chunks)—CANNOT apply to LTM because LTM is unlimited!\n4. Motivated Forgetting (Repression — Sigmund Freud): People block/banish memories from consciousness that are too threatening, anxious, or painful to live with.\n5. Cue-Dependent Forgetting: Most common failure in LTM! We fail to retrieve information because we lack the 'retrieval cues' (context or physical/emotional state—State-Dependent Memory) that were present during initial encoding.",
+            "om": "1. Decay Theory: Akeekni yaadannoo (memory trace/engram) yeroo keessa suuta bada.\n2. Interference Theory: Odeeffannoon walfakkaatu wal-keessa galuun wal-dhorka:\n   • Proactive Interference: Odeeffannoon DURII (Old) isa HAARAA dhorka.\n   • Retroactive Interference: Odeeffannoon HAARAAN (New) isa DURII dhorka.\n3. Displacement Theory (New Memory for Old): Odeeffannoon haaraan isa durii bakka bu'a — kun STM (7±2) QOFA irratti hojjeta (LTM irratti HIN hojjetu!).\n4. Motivated Forgetting (Repression — Freud): Yaadannoo nama sodaachisuu fi dhukkubsu sammuu dhokataatti (unconscious) dhiibanii irraanfachuu.\n5. Cue-Dependent Forgetting: LTM keessatti isa baay'ee baramaadha! Mallattoo yaadachiiftuu (retrieval cues) ykn haala miiraa/bakkaa (State-Dependent Memory) dhabuu irraa dhufa.",
+            "am": "1. Decay Theory፦ የትውስታ አሻራ (memory trace/engram) በጊዜ ሂደት እየደበዘዘ ይጠፋል።\n2. Interference Theory፦ ተመሳሳይ መረጃዎች እርስ በርስ ይጋጫሉ፦\n   • Proactive Interference፦ የድሮው (Old) መረጃ አዲሱን ለማስታወስ ያደናቅፋል።\n   • Retroactive Interference፦ አዲሱ (New) መረጃ የድሮውን ለማስታወስ ያደናቅፋል።\n3. Displacement Theory (New Memory for Old)፦ አዲስ መረጃ ነባሩን ያስወጣል — ይህ ከSTM (7±2) ጋር ብቻ ይያያዛል (ለLTM አይሠራም!)።\n4. Motivated Forgetting (Repression — ፍሮይድ)፦ የሚያሳምሙና የሚያስፈሩ ትዝታዎችን ወደ ድብቁ አእምሮ በመግፋት መርሳት።\n5. Cue-Dependent Forgetting፦ በLTM ውስጥ በብዛት የሚከሰት ሲሆን፣ መረጃውን ለማውጣት የሚረዱ ፍንጮችን (retrieval cues / state-dependent memory) በማጣት የሚፈጠር ነው።"
+          },
+          {
+            "badge": "🚀 3.3 The 6 Guidelines for Improving Memory & 11 Memory Factors",
+            "en": "• 6 Strategies to Improve Memory (Page 40):\n  1. Pay Attention (encode it in the first place).\n  2. Encode information in more than one way (elaborate encoding).\n  3. Add meaning (link to existing LTM).\n  4. Take your time (use rest/sleep breaks to minimize interference).\n  5. Overlearn (keep studying even after you know it).\n  6. Monitor your learning (self-testing, thorough rehearsal, periodic review).\n• 11 Factors Affecting Memory (Page 36–37): Ability to retain, Good health, Age (youngsters remember better than the aged), Maturity, Will to remember, Intelligence, Interest, Overlearning, Speed of learning (quicker learning leads to better retention), Meaningfulness of material, and Sleep/rest immediately after learning.",
+            "om": "• Maloota Yaadannoo Fooyyessuu 6n (Fuula 40):\n  1. Pay Attention (Xiyyeeffannoo kennuu).\n  2. Encode in more than one way (Karaa hedduun galmeessuu).\n  3. Add meaning (Hiika itti kennuu).\n  4. Take your time (Boqonnaa fi hirriba fudhachuu — interference hir'isa).\n  5. Overlearn (Erga bartanii boodas irra deddeebi'uu).\n  6. Monitor your learning (Of-qoruu fi irra deebi'uu).",
+            "am": "• ትውስታን የሚያሻሽሉ 6 መመሪያዎች (ገጽ 40)፦\n  1. Pay Attention (ትኩረት መስጠት)።\n  2. Encode in more than one way (በተለያየ መንገድ መመዝገብ)።\n  3. Add meaning (ትርጉም መስጠት)።\n  4. Take your time (እረፍትና እንቅልፍ መውሰድ)።\n  5. Overlearn (ካወቁትም በኋላ ደጋግሞ ማጥናት)።\n  6. Monitor your learning (ራስን በተደጋጋሚ መፈተሽ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap: Which theory of forgetting applies ONLY to Short-Term Memory (STM) and NEVER to Long-Term Memory (LTM)? **Displacement Theory (New Memory for Old)**—because STM has a tiny 7±2 limit while LTM is unlimited!",
+          "om": "🦅 Kiyyoo Qormaataa: Tiyooriin irraanfachuu STM QOFA irratti hojjetu kan LTM irratti HIN hojjenne kami? **Displacement Theory** dha!",
+          "am": "🦅 የፈተና ወጥመድ፦ ለSTM ብቻ የሚሠራና ለLTM የማይሠራው የመርሳት ንድፈ-ሐሳብ የቱ ነው? **Displacement Theory**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'Displacement theory explains why people forget childhood memories stored in Long-Term Memory (LTM).'",
+          "om": "Hubannoo Dogoggoraa #1: 'Displacement theory yaadannoo ijoollummaa LTM keessa jiru maaliif akka irraanfannu ibsa.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'Displacement theory በረጅም ጊዜ ትውስታ (LTM) ውስጥ ያሉ የልጅነት ትዝታዎችን ለምን እንደምንረሳ ያብራራል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 39 explicitly states: 'Displacement theory is mostly associated with the STM, where the capacity for information is limited to seven plus or minus chunks. It CANNOT be associated with the LTM because of its virtually unlimited capacity!'",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 39 ifatti: 'Displacement theory STM (7±2) qofa waliin walqabata; LTM dandeettii daangaa hin qabne waan qabuuf LTM waliin walqabachuu HIN danda'u!' jedha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ገጽ 39 በግልጽ እንደሚያስቀምጠው Displacement theory ከSTM (7±2) ጋር ብቻ ይያያዛል፤ LTM ገደብ የለሽ አቅም ስላለው ለLTM ሊሠራ አይችልም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Proactive vs. Retroactive Interference",
+        "prompt": {
+          "en": "You change your phone number. For a week, you keep giving people your OLD phone number instead of the new one. Later, after mastering the new number, you try to log into an old account and can't remember your OLD number because the NEW one blocks it. Name both types of interference in order!",
+          "om": "Lakkoofsa bilbilaa kee jijjiirte. Torban jalqabaa lakkoofsa DURII yaadachuun isa haaraa irraanfatte (1). Booda immoo lakkoofsi HAARAAN isa durii si jalaa dhorke (2). Gosoota interference lamaan tartiibaan himi!",
+          "am": "ስልክ ቁጥርህን ቀየርክ። መጀመሪያ የድሮው ቁጥር አዲሱን እንዳታስታውስ አደረገህ (1)። በኋላ ደግሞ አዲሱ ቁጥር የድሮውን እንድትረሳ አደረገህ (2)። ሁለቱን የInterference ዓይነቶች በቅደም ተከተል ጥቀስ!"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Old blocking New = **Proactive Interference**.\n(2) New blocking Old = **Retroactive Interference**.",
+          "om": "✅ (1) Inni durii isa haaraa dhorkuu = **Proactive Interference**.\n(2) Inni haaraan isa durii dhorkuu = **Retroactive Interference**.",
+          "am": "✅ (1) የድሮው አዲሱን ሲያደናቅፍ = **Proactive Interference**።\n(2) አዲሱ የድሮውን ሲያደናቅፍ = **Retroactive Interference**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

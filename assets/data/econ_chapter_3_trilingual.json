@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "ECON 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: Theory of Consumer Behaviour (Cardinal & Ordinal Utility)",
+      "om": "Boqonnaa 3: Ti'oorii Amala Maamiltootaa (Cardinal & Ordinal Utility Theory)",
+      "am": "ምዕራፍ 3፡ የሸማቾች ባህሪ ንድፈ-ሐሳብ (Cardinal & Ordinal Utility Theory)"
+    },
+    "mission": {
+      "en": "Master Consumer Preferences (Strict Preference ≻, Indifference ∼, Weak Preference ≽), the Concept of Utility vs. Usefulness, Cardinal Utility Theory (5 Assumptions, Total Utility TU & Marginal Utility MU = ΔTU/ΔQ, Law of Diminishing Marginal Utility, Consumer Equilibrium MU_X = P_X and MU_X/P_X = MU_Y/P_Y), and Ordinal Utility / Indifference Curve Theory (5 Assumptions, 4 Properties of Indifference Curves, Marginal Rate of Substitution MRS_X,Y = -ΔY/ΔX = MU_X/MU_Y, Budget Line P_X X + P_Y Y = M, Income & Price Shifts, and Consumer Optimum MRS_X,Y = P_X/P_Y).",
+      "om": "Filannoo Maamilaa (≻, ∼, ≽), Garaagarummaa Utility fi Usefulness, Cardinal Utility Theory (Tilmaama 5n, TU fi MU = ΔTU/ΔQ, LDMU, Equilibrium MU_X/P_X = MU_Y/P_Y), fi Ordinal Utility / Indifference Curve Theory (Amaloota Indifference Curve 4n, MRS_X,Y = MU_X/MU_Y, Budget Line P_X X + P_Y Y = M, fi Consumer Equilibrium MRS_X,Y = P_X/P_Y) sirriitti hubadhu.",
+      "am": "የሸማቾች ምርጫን (≻, ∼, ≽)፣ የUtility እና Usefulness ልዩነትን፣ Cardinal Utility Theory (5ቱ ታሳቢዎች፣ TU እና MU = ΔTU/ΔQ፣ LDMU፣ ሚዛን MU_X/P_X = MU_Y/P_Y)፣ እና Ordinal Utility / Indifference Curve Theory (4ቱ የIndifference Curve ባህሪያት፣ MRS_X,Y = MU_X/MU_Y፣ የበጀት መስመር P_X X + P_Y Y = M እና የሸማች ሚዛን MRS_X,Y = P_X/P_Y) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 3 completes the Haramaya University Economics Midterm Exam scope AND appears heavily on the HU Final Exam (look at the stamped Haramaya University College of Business and Economics exam paper on Sources 1106–1109: T/F Q5, MCQ Q6, Q7, Q14, Q15, Q16, and Workout Q24!)! Every exam tests Cardinal vs. Ordinal assumptions (trap: Diminishing MRS belongs to Ordinal, whereas Constant MU of Money belongs to Cardinal!), when TU is maximized (MU = 0!), Budget Line affordability tests, Saron's 2-good Cardinal table, and Cobb-Douglas Ordinal utility maximization (U = XᵃYᵇ)!",
+      "om": "Boqonnaan 3 xumura qormaata Mid Economics Yuunivarsiitii Haramaayaati, akkasumas waraqaa qormaata Final HU chaappaa qabu (Sources 1106–1109: Q5, Q6, Q7, Q14, Q15, Q16, fi Workout Q24) irratti baay'inaan gaafatameera! Tilmaama Cardinal vs. Ordinal, yeroo MU = 0 ta'u TU'n maximum ta'uu, Budget Line, gabatee Cardinal, fi herrega Cobb-Douglas (U = XᵃYᵇ) sirriitti qabadhu!",
+      "am": "ምዕራፍ 3 የሐረማያ ዩኒቨርሲቲ የኢኮኖሚክስ ሚድ ፈተናን ያጠቃልላል፤ እንዲሁም ማኅተም ባለው የሐረማያ ዩኒቨርሲቲ ፋይናል ፈተና ወረቀት (Sources 1106–1109: Q5, Q6, Q7, Q14, Q15, Q16 እና Workout Q24) ላይ በስፋት ተጠይቋል! የCardinal እና Ordinal ታሳቢዎችን፣ MU = 0 ሲሆን TU ከፍተኛ መሆኑን፣ የበጀት መስመር፣ የCardinal ሰንጠረዥ እና የCobb-Douglas (U = XᵃYᵇ) ስሌቶችን በሚገባ ያዝ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "❤️",
+        "title_en": "1. Consumer Preferences (≻, ∼, ≽), Concept of Utility vs. Usefulness & Cardinal Assumptions",
+        "title_om": "1. Filannoo Maamilaa (≻, ∼, ≽), Utility vs. Usefulness fi Tilmaama Cardinal Utility",
+        "title_am": "1. የሸማቾች ምርጫ (≻, ∼, ≽)፣ Utility vs. Usefulness እና የCardinal Utility ታሳቢዎች"
+      },
+      {
+        "icon": "📊",
+        "title_en": "2. Cardinal Utility Analysis: TU vs. MU, Law of Diminishing MU & Consumer Equilibrium (MU_X/P_X = MU_Y/P_Y)",
+        "title_om": "2. Cardinal Utility: TU vs. MU, Seera Hir'ina MU (LDMU) fi Equilibrium (MU_X/P_X = MU_Y/P_Y)",
+        "title_am": "2. Cardinal Utility፦ TU እና MU፣ የLDMU ሕግ እና የሸማች ሚዛን (MU_X/P_X = MU_Y/P_Y)"
+      },
+      {
+        "icon": "📉",
+        "title_en": "3. Ordinal Utility Theory: Indifference Curves, 4 Properties & Marginal Rate of Substitution (MRS)",
+        "title_om": "3. Ordinal Utility: Indifference Curves, Amaloota 4n fi Marginal Rate of Substitution (MRS)",
+        "title_am": "3. Ordinal Utility፦ Indifference Curves፣ 4ቱ ባህሪያት እና Marginal Rate of Substitution (MRS)"
+      },
+      {
+        "icon": "💰",
+        "title_en": "4. The Budget Line (P_X X + P_Y Y = M), Income/Price Shifts & Ordinal Consumer Optimum (MRS = P_X/P_Y)",
+        "title_om": "4. Budget Line (P_X X + P_Y Y = M), Jijjiirama Galii/Gatii fi Consumer Optimum (MRS = P_X/P_Y)",
+        "title_am": "4. የበጀት መስመር (P_X X + P_Y Y = M)፣ የገቢ/ዋጋ ለውጦች እና የሸማች ሚዛን (MRS = P_X/P_Y)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Stamped HU Exam Paper Q7 & Q15, Sources 1106–1107!)",
+      "question": {
+        "en": "Part 1 (HU Exam Q7, Source 1106): Which one of the following is NOT an assumption of the cardinal utility approach?\nPart 2 (HU Exam Q15, Source 1107): Which of the following best describes the situation when marginal utility (MU) becomes ZERO?",
+        "om": "Kutaa 1 (Qormaata HU Q7, Source 1106): Kanneen armaan gadii keessaa kamtu tilmaama (assumption) Cardinal Utility Approach MITI?\nKutaa 2 (Qormaata HU Q15, Source 1107): Yeroo Marginal Utility (MU) ZEEROO (0) ta'u maaltu uumama?",
+        "am": "ክፍል 1 (የሐረማያ ፈተና Q7፣ Source 1106)፦ ከሚከተሉት ውስጥ የCardinal utility approach ታሳቢ (assumption) ያልሆነው የቱ ነው?\nክፍል 2 (የሐረማያ ፈተና Q15፣ Source 1107)፦ Marginal utility (MU) ዜሮ (0) ሲሆን ያለውን ሁኔታ በትክክል የሚገልጸው የቱ ነው?"
+      },
+      "options": [
+        "A) Rationality of consumers; Total utility is zero.",
+        "B) Diminishing marginal utility; Marginal utility is maximized.",
+        "C) Diminishing marginal rate of substitution (belongs to Ordinal Utility!); and when MU = 0, Total Utility (TU) of the good is MAXIMIZED (saturation point)!",
+        "D) Constant marginal utility of money; The consumer is dissatisfied."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! Both questions come verbatim from the stamped Haramaya University exam paper on Sources 1106–1107:\n1. **HU Exam Q7:** Cardinal utility assumes (i) Rationality, (ii) Cardinal measurability in *utils*, (iii) **Constant marginal utility of money**, and (iv) **Diminishing marginal utility (DMU)**. **Diminishing marginal rate of substitution (DMRS)** is an assumption of the **Ordinal (Indifference Curve) approach** (Page 48)!\n2. **HU Exam Q15:** As shown in Table 3.1 and Figure 3.1 (Page 43–44), when **MU = 0** (at Q = 6 units), **Total Utility (TU) reaches its MAXIMUM (saturation point = 30 utils)**!",
+        "om": "✅ Deebii Sirrii: C! Gaaffileen lamaanuu waraqaa qormaata Yuunivarsiitii Haramaayaa chaappaa qabu (Sources 1106–1107) irraa fudhataman:\n1. **Qormaata HU Q7:** **Diminishing Marginal Rate of Substitution (DMRS)** tilmaama **Ordinal Utility Theory** ti malee kan Cardinal miti (Fuula 42 & 48)!\n2. **Qormaata HU Q15:** Gabatee 3.1 fi Fakkii 3.1 (Fuula 43–44) irratti yeroo **MU = 0** ta'u, **Total Utility (TU) fiixee ol-aanaa (MAXIMIZED / saturation point)** irra gaha!",
+        "am": "✅ ትክክለኛ መልስ፡ C! ሁለቱም ጥያቄዎች ማኅተም ካለው የሐረማያ ዩኒቨርሲቲ ፈተና ወረቀት (Sources 1106–1107) በቀጥታ የተወሰዱ ናቸው፦\n1. **የሐረማያ ፈተና Q7፦** **Diminishing Marginal Rate of Substitution (DMRS)** የ**Ordinal Utility Theory** ታሳቢ እንጂ የCardinal አይደለም (ገጽ 42 & 48)!\n2. **የሐረማያ ፈተና Q15፦** በሰንጠረዥ 3.1 እና ምስል 3.1 (ገጽ 43–44) መሠረት **MU = 0** ሲሆን፣ **Total Utility (TU) ከፍተኛ ደረጃው ላይ (MAXIMIZED / saturation point)** ይደርሳል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "econ_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Consumer Preferences, Concept of Utility & Cardinal Utility Assumptions",
+          "om": "Barnoota 1: Filannoo Maamilaa, Yaad-rimee Utility fi Tilmaama Cardinal Utility",
+          "am": "ትምህርት 1፡ የሸማቾች ምርጫ፣ የUtility ጽንሰ-ሐሳብ እና የCardinal Utility ታሳቢዎች"
+        },
+        "real_life_hook": {
+          "en": "🎨 Are 'Utility' and 'Usefulness' Synonymous? (Module Page 41):\n**NO!** A painting by Picasso or a cigarette may be functionally useless (or even harmful to health), yet offer high **utility** (satisfaction) to an art lover or a smoker! Why? Because **usefulness is product-centric**, whereas **utility is consumer-centric and subjective** (varies from person to person, place to place, and time to time—like coffee in the morning vs. at lunchtime)!",
+          "om": "🎨 'Utility' fi 'Usefulness' Hiika Tokko Qabuu? (Fuula 41):\n**LAKKI!** Fakkiin Picasso ykn sigaaraan faayidaa qaamaa (*usefulness*) qabaachuu dhiisuu danda'a, garuu nama jaallatuuf **utility (quufa)** guddaa kenna! Sababiin isaas **usefulness oomisha irratti xiyyeeffata (product-centric)**, **utility'n garuu maamila irratti xiyyeeffata (consumer-centric) fi subjective** dha (namaa namatti, bakkaa bakkatti fi yeroo yeroodhaan garaagarummaa qaba)!",
+          "am": "🎨 'Utility' (እርካታ) እና 'Usefulness' (ጠቃሚነት) ተመሳሳይ ናቸው? (ገጽ 41)፦\n**አይደሉም!** የፒካሶ ሥዕል ወይም ሲጋራ ተግባራዊ ጠቃሚነት (*usefulness*) ላይኖረው (ወይም ጎጂ ሊሆን) ይችላል፣ ነገር ግን ለሥዕል አፍቃሪው ወይም ለአጫሹ ከፍተኛ **Utility (እርካታ)** ይሰጣል! ምክንያቱም **Usefulness ምርት-ተኮር (product-centric)** ሲሆን፣ **Utility ግን ሸማች-ተኮር (consumer-centric) እና Subjective** ነው (ከሰው ሰው፣ ከቦታ ቦታና ከጊዜ ጊዜ ይለያያል)!"
+        },
+        "key_points": [
+          {
+            "badge": "❤️ 3.1–3.2 Preference Relations (≻, ∼, ≽) & Characteristics of Utility (Page 40–41)",
+            "en": "• **Consumer Preference Relations Between Bundles X and Y (Page 40–41):**\n  1. **Strict Preference (X ≻ Y):** The consumer definitely wants bundle X rather than bundle Y (always chooses X when Y is available).\n  2. **Indifference (X ∼ Y):** The consumer is equally satisfied consuming bundle X or bundle Y.\n  3. **Weak Preference (X ≽ Y):** The consumer thinks X is **at least as good as** Y (prefers or is indifferent).\n  - **Two Logical Identities:**\n    • If **X ≽ Y and Y ≽ X**, then **X ∼ Y**!\n    • If **X ≽ Y and NOT (X ∼ Y)**, then **X ≻ Y**!\n• **Utility (Page 41):** The satisfaction or pleasure derived from consuming a good or service (the power of a product to satisfy human wants). Key traits:\n  1. **'Utility' and 'Usefulness' are NOT synonymous** (usefulness is product-centric; utility is consumer-centric).\n  2. **Utility is subjective** (varies from person to person).\n  3. **Utility is relative across time and place** (varies for the same person at different times/places).",
+            "om": "• **Hariiroo Filannoo Maamilaa (Fuula 40–41)**:\n  - **X ≻ Y (Strict preference):** X caalaatti filata.\n  - **X ∼ Y (Indifference):** X fi Y quufa wal-qixa kennuuf.\n  - **X ≽ Y (Weak preference):** X yoo xiqqaate Y'n wal-qixa ykn irra caala. Yoo **X ≽ Y fi Y ≽ X** ta'e, **X ∼ Y**!\n• **Amaloota Utility 3n (Fuula 41)**: (1) Utility fi Usefulness wal-fakkaataa miti; (2) Utility'n *subjective* dha; (3) Yeroo fi bakkaan jijjiirama.",
+            "am": "• **የሸማቾች ምርጫ ግንኙነቶች (ገጽ 40–41)**፦\n  - **X ≻ Y (Strict preference)፦** Xን ከY በጥብቅ ይመርጣል።\n  - **X ∼ Y (Indifference)፦** በX እና Y እኩል ይረካል።\n  - **X ≽ Y (Weak preference)፦** X ቢያንስ እንደ Y ጥሩ ነው። **X ≽ Y እና Y ≽ X** ከሆነ **X ∼ Y** ይሆናል!\n• **3ቱ የUtility ባህሪያት (ገጽ 41)**፦ (1) Utility እና Usefulness አንድ አይደሉም፤ (2) Utility *subjective* ነው፤ (3) በጊዜና በቦታ ይለያያል።"
+          },
+          {
+            "badge": "📏 3.3.1 The 5 Assumptions & 2 Limitations of Cardinal Utility Theory (Page 42 & 47)",
+            "en": "• **Cardinal Utility School:** Postulates that utility is **objectively measurable** in arbitrary cardinal units called **utils** (1, 2, 3, ...).\n• **The 5 Major Assumptions of Cardinal Utility Theory (Page 42):**\n  1. **Rationality of consumers** (aim to maximize satisfaction given limited budget).\n  2. **Utility is cardinally measurable** in subjective units called **utils**.\n  3. **Constant marginal utility of money** (1 Birr has the same value to the consumer at all times/income levels).\n  4. **Diminishing marginal utility (DMU)** (utility from each successive unit diminishes).\n  5. **Additive / Independent Total Utility:** Total utility of a basket of n goods is **TU = f(X₁, X₂, ..., Xₙ)**.\n• **2 Major Limitations of the Cardinal Approach (Page 47):**\n  1. Utility **cannot be quantified/measured objectively** in absolute numbers.\n  2. The assumption of **constant MU of money is unrealistic** because as income increases, the marginal utility of money actually changes (declines)!",
+            "om": "• **Tilmaama (Assumptions) Cardinal Utility Theory 5n (Fuula 42)**:\n  1. **Rationality of consumers**\n  2. **Utility is cardinally measurable** (yuunitii **utils** jedhamuun safarama)\n  3. **Constant marginal utility of money**\n  4. **Diminishing marginal utility (DMU)**\n  5. **TU = f(X₁, X₂, ..., Xₙ)**.\n• **Hanqinaalee (Limitations) Cardinal Approach 2n (Fuula 47)**: (1) Utility'n lakkoofsaan safaramuu hin danda'u; (2) *Constant MU of money* dhugaa miti (galiin yeroo dabalu MU maallaqaa ni jijjiirama).",
+            "am": "• **5ቱ የCardinal Utility Theory ታሳቢዎች (ገጽ 42)**፦\n  1. **Rationality of consumers**\n  2. **Utility በቁጥር (በutils) ይለካል (Cardinally measurable)**\n  3. **Constant marginal utility of money**\n  4. **Diminishing marginal utility (DMU)**\n  5. **TU = f(X₁, X₂, ..., Xₙ)**።\n• **2ቱ የCardinal Approach ድክመቶች (ገጽ 47)**፦ (1) Utility በተጨባጭ በቁጥር ሊለካ አይችልም፤ (2) *Constant MU of money* ኢ-ተጨባጭ ነው (ገቢ ሲጨምር የገንዘብ MU ይቀየራል)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What are the **4 assumptions of the Law of Diminishing Marginal Utility (LDMU)** on Page 45?\n(1) The consumer is **rational**; (2) The units consumed are **identical/homogeneous** (same quality, color, size); (3) There is **no time gap** between consuming successive units; and (4) The consumer's **taste/preference remains unchanged**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 45): Tilmaamni **LDMU** 4n: (1) Rationality, (2) Homogenous/identical product, (3) **No time gap** in consumption, fi (4) Unchanged taste!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 45)፦ የ**LDMU** 4 ታሳቢዎች፦ (1) Rationality፣ (2) ተመሳሳይ ምርት (Homogeneous product)፣ (3) በፍጆታ መካከል **የጊዜ ክፍተት አለመኖር (No time gap)** እና (4) የጣዕም አለመቀየር!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch3_l2",
+        "title": {
+          "en": "Lesson 2: Total & Marginal Utility and Cardinal Consumer Equilibrium",
+          "om": "Barnoota 2: Total & Marginal Utility fi Wal-qixxummaa Maamilaa (Cardinal Equilibrium)",
+          "am": "ትምህርት 2፡ Total & Marginal Utility እና የCardinal የሸማች ሚዛን (Equilibrium)"
+        },
+        "real_life_hook": {
+          "en": "🍌 Solving Both Review Workouts #2 and #4 on Pages 58–59 in Seconds:\n1. **Review Workout Q2 (Page 58):** The last unit of Apple increased TU from 60 to 68 utils (**MU_A = 68 - 60 = 8 utils**), and the last unit of Banana increased TU from 25 to 29 utils (**MU_B = 29 - 25 = 4 utils**). If **P_A = 2 Birr**, what is **P_B** at equilibrium?\n   • By **MU_A / P_A = MU_B / P_B** ⇒ 8 / 2 = 4 / P_B ⇒ 4 = 4 / P_B ⇒ **P_B = 1 Birr**!\n2. **Review Workout Q4 (Page 59):** Budget **M = 8 Birr**, **P_A = 2 Birr**, **P_B = 1 Birr**. Divide the given MU columns by their prices (MU_A / 2 and MU_B / 1):\n   • **MU_A / P_A** (for Q_A = 1..6): `18, 12, 10, 9, 8, 5`\n   • **MU_B / P_B** (for Q_B = 1..6): `30, 22, 16, 12, 10, 4`\n   • Equal ratios occur at `12` (**Q_A = 2, Q_B = 4**, cost = 2(2) + 4(1) = **8 Birr** — matches budget!) and `10` (Q_A = 3, Q_B = 5, cost = 11 Birr > 8).\n   • **(A) Equilibrium bundle:** **2 units of Good A and 4 units of Good B**!\n   • **(B) Total Utility at equilibrium** (sum the MUs!): TU_A = 36 + 24 = **60 utils**; TU_B = 30 + 22 + 16 + 12 = **80 utils** ⇒ **TU_total = 60 + 80 = 140 utils**!",
+          "om": "🍌 Furmaata Workout Boqonnaa 3 Q2 fi Q4 (Fuula 58–59):\n1. **Workout Q2 (Fuula 58):** **MU_Apple = 68 - 60 = 8 utils**, **MU_Banana = 29 - 25 = 4 utils**, fi **P_Apple = 2 Birr** ⇒ Equilibrium irratti **MU_A / P_A = MU_B / P_B** ⇒ 8 / 2 = 4 / P_B ⇒ **P_Banana = 1 Birr**!\n2. **Workout Q4 (Fuula 59):** M = 8 Birr, P_A = 2, P_B = 1:\n   • Yeroo **Q_A = 2** fi **Q_B = 4** ta'u: **MU_A / P_A = 24 / 2 = 12** fi **MU_B / P_B = 12 / 1 = 12**; baasiin = 2(2) + 4(1) = **8 Birr**!\n   • **Total Utility = ∑MU_A + ∑MU_B = (36 + 24) + (30 + 22 + 16 + 12) = 60 + 80 = 140 utils**!",
+          "am": "🍌 የምዕራፍ 3 Workout Q2 እና Q4 መፍትሔ (ገጽ 58–59)፦\n1. **Workout Q2 (ገጽ 58)፦** **MU_Apple = 68 - 60 = 8 utils**፣ **MU_Banana = 29 - 25 = 4 utils** እና **P_Apple = 2 ብር** ⇒ በEquilibrium ላይ **MU_A / P_A = MU_B / P_B** ⇒ 8 / 2 = 4 / P_B ⇒ **P_Banana = 1 ብር**!\n2. **Workout Q4 (ገጽ 59)፦** M = 8 ብር፣ P_A = 2፣ P_B = 1፦\n   • በ**Q_A = 2** እና **Q_B = 4** ላይ፦ **MU_A / P_A = 24 / 2 = 12** እና **MU_B / P_B = 12 / 1 = 12**፤ ወጪ = 2(2) + 4(1) = **8 ብር**!\n   • **Total Utility = ∑MU_A + ∑MU_B = (36 + 24) + (30 + 22 + 16 + 12) = 60 + 80 = 140 utils**!"
+        },
+        "key_points": [
+          {
+            "badge": "📊 3.3.1.2–3.3.1.4 TU vs. MU Relationship & Cardinal Consumer Equilibrium (Page 43–47)",
+            "en": "• **Total Utility (TU) & Marginal Utility (MU = ΔTU / ΔQ = dTU / dQ):**\n  - **MU is the slope of the TU curve** (and **TU = ∑ MU**).\n  - **3 Golden Relationships Between TU and MU (Figure 3.1, Page 44):**\n    1. When **TU is increasing**, **MU is POSITIVE (MU > 0)**.\n    2. When **TU is MAXIMIZED (saturation point)**, **MU is ZERO (MU = 0)**!\n    3. When **TU is decreasing**, **MU is NEGATIVE (MU < 0)**.\n• **Cardinal Consumer Equilibrium Conditions (Page 45–46):**\n  1. **Single Commodity X:**\n     **MU_X = P_X**\n     - If **MU_X > P_X** (Point A in Figure 3.2): Consumer should **buy MORE of X**.\n     - If **MU_X < P_X** (Point B in Figure 3.2): Consumer should **buy LESS of X**.\n  2. **Two or More Commodities (Law of Equi-Marginal Utility — HU Exam Q14, Source 1107!):**\n     **(i) MU_X / P_X = MU_Y / P_Y = ... = MU_N / P_N** *(Marginal utility per Birr spent on the last unit is equal for all goods consumed!)*\n     **(ii) P_X Q_X + P_Y Q_Y + ... + P_N Q_N = M** *(Total expenditure equals income M!)*\n  - *Saron's Example (Table 3.2, Page 46–47):* With M = 7 Birr, P_banana = 1 Birr, P_bread = 4 Birr, equilibrium is at **3 bananas and 1 loaf of bread** where MU_ban/P_ban = 3/1 = **3** = MU_bread/P_bread = 12/4 = **3**, cost = 3(1) + 1(4) = **7 Birr**, and **TU = 14 + 12 = 26 utils**!",
+            "om": "• **Hariiroo TU fi MU 3n (Fakkii 3.1, Fuula 44)**:\n  1. Yeroo **TU dabalu** ➔ **MU > 0 (Positive)**.\n  2. Yeroo **TU MAXIMIZED ta'u (saturation point)** ➔ **MU = 0 (Zero)**!\n  3. Yeroo **TU hir'atu** ➔ **MU < 0 (Negative)**.\n• **Cardinal Consumer Equilibrium (Fuula 45–46)**:\n  - **Meeshaa 1 (X):** **MU_X = P_X** (Yoo MU_X > P_X ta'e dabalatee bita; yoo MU_X < P_X ta'e ni hir'isa).\n  - **Meeshaalee 2 fi Isaa Ol (Qormaata HU Q14, Source 1107!):**\n    **(i) MU_X / P_X = MU_Y / P_Y = ... = MU_N / P_N** fi **(ii) P_X Q_X + P_Y Q_Y = M**!",
+            "am": "• **3ቱ የTU እና MU ግንኙነቶች (ምስል 3.1፣ ገጽ 44)**፦\n  1. **TU ሲጨምር** ➔ **MU > 0 (Positive)**።\n  2. **TU ከፍተኛ ደረጃ ላይ ሲደርስ (MAXIMIZED / saturation point)** ➔ **MU = 0 (Zero)**!\n  3. **TU ሲቀንስ** ➔ **MU < 0 (Negative)**።\n• **የCardinal የሸማች ሚዛን (ገጽ 45–46)**፦\n  - **ለአንድ ምርት (X)፦** **MU_X = P_X** (MU_X > P_X ከሆነ ተጨማሪ ይገዛል፤ MU_X < P_X ከሆነ ይቀንሳል)።\n  - **ለሁለትና ከዚያ በላይ ምርቶች (የሐረማያ ፈተና Q14፣ Source 1107!)፦**\n    **(i) MU_X / P_X = MU_Y / P_Y = ... = MU_N / P_N** እና **(ii) P_X Q_X + P_Y Q_Y = M**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice that in Table 3.2 (Page 46), the ratio **MU_banana / P_banana = MU_bread / P_bread = 2** ALSO occurs at **4 bananas and 2 loaves of bread**—why isn't that Saron's equilibrium? Because 4(1) + 2(4) = **12 Birr**, which exceeds her **7 Birr income**! Always check **BOTH** conditions: (1) equal MU/P ratios AND (2) P_X X + P_Y Y = M!",
+          "om": "🦅 Furtuu Qormaataa: Wal-qixxummaa Cardinal keessatti ulaagaalee LAMAANUU mirkaneessi: (1) **MU_X / P_X = MU_Y / P_Y** FI (2) **P_X X + P_Y Y = M**!",
+          "am": "🦅 የፈተና ቁልፍ፦ በCardinal ሚዛን ውስጥ ሁለቱንም መስፈርቶች አረጋግጥ፦ (1) **MU_X / P_X = MU_Y / P_Y** እና (2) **P_X X + P_Y Y = M**!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Ordinal Utility Theory, Indifference Curves & Marginal Rate of Substitution (MRS)",
+          "om": "Barnoota 3: Ordinal Utility Theory, Indifference Curves fi Marginal Rate of Substitution (MRS)",
+          "am": "ትምህርት 3፡ Ordinal Utility Theory፣ Indifference Curves እና Marginal Rate of Substitution (MRS)"
+        },
+        "real_life_hook": {
+          "en": "🚫 Why Can Two Indifference Curves NEVER Intersect, and What Distinguishes an Indifference Curve From a Budget Line? (Stamped HU Exam T/F Q5, Source 1106 & Module Page 48–52):\n1. **Stamped HU Exam T/F Q5 (Source 1106):** *'Indifference curve is a line representing different combinations of two goods that a consumer can buy with a given income at a given price level.'* ➔ **FALSE!** That is the definition of the **BUDGET LINE** (Page 52)! An **Indifference Curve** shows combinations of two goods that yield the **SAME LEVEL OF UTILITY (satisfaction)** to the consumer (Page 48)!\n2. **Why Indifference Curves Never Cross (Figure 3.4, Page 49–50):** Because intersection violates the assumptions of **consistency and transitivity** (and non-satiation / 'more is better')!",
+          "om": "🚫 Kiyyoo Qormaata HU T/F Q5 (Source 1106) fi Maaliif Indifference Curves Wal-Hin Qaxxaamuran? (Fuula 48–52):\n1. **Qormaata HU T/F Q5 (Source 1106):** Sararri oomishaalee lama kan maamilli galii fi gatii kennameen bitachuu danda'u agarsiisu **BUDGET LINE** jedhama malee Indifference Curve MITI (**False**)! **Indifference Curve** oomishaalee lama kan **quufa (utility) WAL-QIXA** kennan agarsiisa!\n2. **Maaliif Indifference Curves Wal-Hin Qaxxaamuran (Fuula 49–50)?** Sababa seera **consistency fi transitivity** cabsuuf!",
+          "am": "🚫 የሐረማያ ፈተና T/F Q5 ወጥመድ (Source 1106) እና Indifference Curves ለምን አይቋረጡም? (ገጽ 48–52)፦\n1. **የሐረማያ ፈተና T/F Q5 (Source 1106)፦** አንድ ሸማች በተወሰነ ገቢና ዋጋ ሊገዛቸው የሚችላቸውን የሁለት ምርቶች ጥምረት የሚያሳየው መስመር **የበጀት መስመር (BUDGET LINE)** እንጂ Indifference Curve አይደለም (**ሐሰት**)! **Indifference Curve** የሚያሳየው **እኩል እርካታ (same utility)** የሚሰጡ ጥምረቶችን ነው!\n2. **Indifference Curves ለምን አይቋረጡም (ገጽ 49–50)?** የ**Consistency እና Transitivity** ሕጎችን ስለሚጥስ!"
+        },
+        "key_points": [
+          {
+            "badge": "📉 3.3.2.1–3.3.2.4 Ordinal Assumptions, 4 Properties of Indifference Curves & MRS (Page 47–51)",
+            "en": "• **5 Assumptions of Ordinal Utility (Indifference Curve) Theory (Page 48):**\n  1. **Consumers are rational**.\n  2. **Utility is ordinal** (consumers only **rank/order** bundles as 1st, 2nd, 3rd—no utils!).\n  3. **Diminishing Marginal Rate of Substitution (DMRS)**.\n  4. Total utility depends on the quantities of items consumed.\n  5. **Consistency and Transitivity of preferences:** If X ≻ Y and Y ≻ Z, then **X ≻ Z**.\n• **The 4 Properties of Standard Indifference Curves (Page 49–50):**\n  1. **Negative slope (downward sloping to the right):** To keep total utility constant, increasing consumption of one good requires reducing the other.\n  2. **Convex to the origin:** Slope decreases in absolute terms as we move down and right, reflecting **Diminishing Marginal Rate of Substitution (DMRS)** (goods are imperfect substitutes).\n  3. **A higher indifference curve is always preferred to a lower one** (further from origin = more of both goods = higher utility in an **indifference map**).\n  4. **Indifference curves NEVER cross (cannot intersect)** (violates consistency and transitivity).\n• **Marginal Rate of Substitution (MRS_X,Y — Page 50–51):**\n  - Number of units of **Y** that must be given up in exchange for **one extra unit of X** while maintaining the same level of satisfaction (remaining on the same IC):\n    **MRS_X,Y = -ΔY / ΔX = |Slope of Indifference Curve| = MU_X / MU_Y**\n    *(Proof via total differential along an IC where dU = 0: **dU = MU_X dX + MU_Y dY = 0 ⇒ -dY/dX = MU_X / MU_Y = MRS_X,Y**; and **MRS_Y,X = MU_Y / MU_X**!).*\n  - *Page 51 Example:* For **U(X, Y) = X⁴Y²**, **MU_X = 4X³Y²** and **MU_Y = 2X⁴Y**, so **MRS_X,Y = (4X³Y²) / (2X⁴Y) = 2Y / X**!",
+            "om": "• **Amaloota Indifference Curves 4n (Fuula 49–50)**:\n  1. **Negative slope** (gara mirgaatti gadi bu'a).\n  2. **Convex to the origin** (sababa **Diminishing MRS** tiif!).\n  3. **Higher IC is preferred to lower IC** (quufa caalu agarsiisa).\n  4. **Never intersect** (wal-hin qaxxaamuran — *transitivity* cabsa).\n• **Marginal Rate of Substitution (MRS_X,Y — Fuula 50–51)**:\n  **MRS_X,Y = -ΔY / ΔX = MU_X / MU_Y** (Fkn: **U = X⁴Y²** ➔ **MRS_X,Y = 4X³Y² / 2X⁴Y = 2Y / X**!).",
+            "am": "• **4ቱ የIndifference Curves ባህሪያት (ገጽ 49–50)**፦\n  1. **Negative slope** (ወደ ቀኝ ቁልቁል ይወርዳል)።\n  2. **Convex to the origin** (በ**Diminishing MRS** ምክንያት!)።\n  3. **ከፍ ያለ IC ምንጊዜም ከዝቅተኛው ይመረጣል** (ከፍተኛ እርካታን ያሳያል)።\n  4. **እርስ በርስ በፍጹም አይቋረጡም (Never intersect)** (*transitivity*ን ስለሚጥስ)።\n• **Marginal Rate of Substitution (MRS_X,Y — ገጽ 50–51)**፦\n  **MRS_X,Y = -ΔY / ΔX = MU_X / MU_Y** (ምሳሌ፦ ለ**U = X⁴Y²** ➔ **MRS_X,Y = 4X³Y² / 2X⁴Y = 2Y / X**!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Cobb-Douglas MRS Shortcut): For ANY Cobb-Douglas utility function **U(X, Y) = Xᵃ Yᵇ**, you don't even need to write out the full exponents when dividing MU_X by MU_Y:\n👉 **MRS_X,Y = MU_X / MU_Y = (a / b) · (Y / X)**!\nCheck with U = X⁴Y² (a = 4, b = 2): **MRS_X,Y = (4/2)(Y/X) = 2Y/X** in 2 seconds!",
+          "om": "🦅 Foormulaa Salphaa Cobb-Douglas (U = XᵃYᵇ): Sekondii 2 keessatti **MRS_X,Y = (a / b) · (Y / X)**! (Fkn: U = X⁴Y² ➔ MRS_X,Y = (4/2)(Y/X) = 2Y/X!).",
+          "am": "🦅 የCobb-Douglas (U = XᵃYᵇ) ፈጣን ቀመር፦ በ2 ሰከንድ ውስጥ **MRS_X,Y = (a / b) · (Y / X)**! (ለምሳሌ፦ ለU = X⁴Y² ➔ MRS_X,Y = (4/2)(Y/X) = 2Y/X!)።"
+        }
+      },
+      {
+        "lesson_id": "econ_ch3_l4",
+        "title": {
+          "en": "Lesson 4: The Budget Line & Ordinal Consumer Equilibrium (MRS_X,Y = P_X / P_Y)",
+          "om": "Barnoota 4: Budget Line fi Wal-qixxummaa Maamilaa (MRS_X,Y = P_X / P_Y)",
+          "am": "ትምህርት 4፡ የበጀት መስመር (Budget Line) እና የሸማች ሚዛን (MRS_X,Y = P_X / P_Y)"
+        },
+        "real_life_hook": {
+          "en": "🎓 Solving the Stamped Haramaya University Exam Questions Q16 & Workout Q24 (Sources 1107 & 1109) + Module Workout Q3 (Page 58):\n1. **Stamped HU Exam MCQ Q16 (Source 1107):** A consumer has **M = 100 Birr**, price of shoes **P_sh = 20 Birr**, and price of a shirt **P_s = 15 Birr** (Budget constraint: **20 X_shoes + 15 Y_shirts ≤ 100**). Which combination is **UNAFFORDABLE (outside the budget line)**?\n   • Check (A) 2 shoes + 4 shirts: 2(20) + 4(15) = 40 + 60 = **100 Birr** (Affordable, on the line).\n   • Check (E) 0 shoes + 8 shirts: 0(20) + 8(15) = **120 Birr > 100 Birr** (**UNAFFORDABLE**!).\n2. **Stamped HU Exam Workout Q24 (Source 1109):** Given **U(x, y) = x^0.65 y^0.25** (or x^0.75 y^0.25), **P_x = 8**, **P_y = 5**, and **Income I = 80**:\n   • **(B) MRS_xy at equilibrium:** At optimum, **MRS_xy = P_x / P_y = 8 / 5 = 1.6** (to gain 1 more unit of X, the consumer is willing to give up 1.6 units of Y)!\n   • **(A) Optimal bundle:** Using **MRS_xy = (a/b)(y/x) = P_x / P_y** ⇒ **P_x · x / P_y · y = a / b**!\n     - For **U = x^0.5 y^0.5** with P_x = 12, P_y = 4, M = 240 (**Module Review Q3, Page 58**): Since a = b = 0.5, the consumer spends half of income (120 Birr) on each good: **X* = 120 / 12 = 10 units**, **Y* = 120 / 4 = 30 units**, and **MRS_X,Y = 12 / 4 = 3**!\n     - For **HU Exam Q24** (if exponents sum to 0.75 + 0.25 = 1): **x* = (0.75 × 80) / 8 = 60 / 8 = 7.5** and **y* = (0.25 × 80) / 5 = 20 / 5 = 4** (or if 0.65 & 0.25, share of x is 0.65/0.90 of 80 ⇒ **x* = 52 / 7.2 = 65/9 ≈ 7.22** and **y* = 40/9 ≈ 4.44**; show the exact tangency step **(a/b)(y/x) = 8/5** and **8x + 5y = 80** for full marks!).",
+          "om": "🎓 Furmaata Qormaata Yuunivarsiitii Haramaayaa Q16 fi Workout Q24 (Sources 1107 & 1109) + Moojulii Q3 (Fuula 58):\n1. **Qormaata HU Q16 (Source 1107):** M = 100 Birr, P_shoes = 20, P_shirt = 15 (20X + 15Y ≤ 100): Kophee 2 fi uffata 4 = 2(20)+4(15) = 100 Birr (ni danda'ama); Kophee 0 fi uffata 8 = 8(15) = **120 Birr > 100 Birr** (**UNAFFORDABLE / bitamuu hin danda'u**!).\n2. **Foormulaa Salphaa Cobb-Douglas Equilibrium (U = XᵃYᵇ):**\n   • Yeroo hunda wal-qixxummaa (equilibrium) irratti: **MRS_X,Y = P_X / P_Y**!\n   • **X* = [a / (a + b)] · (M / P_X)** fi **Y* = [b / (a + b)] · (M / P_Y)**!\n   • **Moojulii Fuula 58 Q3 (U = X^0.5 Y^0.5, P_X = 12, P_Y = 4, M = 240):** **X* = (0.5/1)(240/12) = 10**, **Y* = (0.5/1)(240/4) = 30**, fi **MRS_X,Y = 12/4 = 3**!\n   • **Qormaata HU Workout Q24 (Source 1109 — P_x = 8, P_y = 5, I = 80):** **MRS_xy = P_x / P_y = 8 / 5 = 1.6**!",
+          "am": "🎓 የሐረማያ ዩኒቨርሲቲ ፈተና Q16 እና Workout Q24 (Sources 1107 & 1109) + የሞጁሉ Q3 (ገጽ 58) መፍትሔ፦\n1. **የሐረማያ ፈተና Q16 (Source 1107)፦** M = 100 ብር፣ P_shoes = 20፣ P_shirt = 15 (20X + 15Y ≤ 100)፦ 2 ጫማና 4 ሸሚዝ = 2(20)+4(15) = 100 ብር (ይቻላል)፤ 0 ጫማና 8 ሸሚዝ = 8(15) = **120 ብር > 100 ብር** (**UNAFFORDABLE / ከአቅም በላይ**!)።\n2. **የCobb-Douglas (U = XᵃYᵇ) ፈጣን የEquilibrium ቀመር፦**\n   • በEquilibrium ላይ ምንጊዜም፦ **MRS_X,Y = P_X / P_Y**!\n   • **X* = [a / (a + b)] · (M / P_X)** እና **Y* = [b / (a + b)] · (M / P_Y)**!\n   • **የሞጁሉ ገጽ 58 Q3 (U = X^0.5 Y^0.5, P_X = 12, P_Y = 4, M = 240)፦** **X* = (0.5/1)(240/12) = 10**፣ **Y* = (0.5/1)(240/4) = 30** እና **MRS_X,Y = 12/4 = 3**!\n   • **የሐረማያ ፈተና Workout Q24 (Source 1109 — P_x = 8, P_y = 5, I = 80)፦** **MRS_xy = P_x / P_y = 8 / 5 = 1.6**!"
+        },
+        "key_points": [
+          {
+            "badge": "💰 3.3.2.5–3.3.2.6 The Budget Line, Shifts/Rotations & Consumer Equilibrium (Page 51–56)",
+            "en": "• **The Budget Line (Price Line — Page 51–53):**\n  - Equation: **P_X X + P_Y Y = M   ⇔   Y = (M / P_Y) - (P_X / P_Y)X**\n  - **Vertical (Y) Intercept:** **M / P_Y** (when X = 0) | **Horizontal (X) Intercept:** **M / P_X** (when Y = 0).\n  - **Slope of the Budget Line:** **-P_X / P_Y** (negative ratio of the prices).\n  - Bundles **inside or on** the budget line are **attainable (affordable)**; bundles **outside** the budget line are **unattainable (unaffordable)**.\n• **Effects of Changes in Income & Prices on the Budget Line (Page 53–54 & Review Q1, Page 58):**\n  1. **Change in Income M (Prices constant):** Parallel shift outward (if M ↑) or inward (if M ↓); **the slope -P_X/P_Y does NOT change**!\n  2. **Equal Proportionate Change in BOTH Prices:** Parallel shift inward (if both prices ↑ by same %) or outward (if both prices ↓ by same %); **slope does NOT change**!\n  3. **Change in Price of ONLY Good X (P_Y and M constant):** Rotates the budget line around the fixed Y-intercept (M/P_Y): if **P_X decreases**, X-intercept moves outward and the budget line becomes **flatter**; if **P_X increases**, X-intercept moves inward and the line becomes **steeper**.\n• **Ordinal Consumer Equilibrium (Tangency Condition — Figure 3.10, Page 55):**\n  - A rational consumer maximizes utility where the **budget line is TANGENT to the highest attainable indifference curve**:\n    👉 **Slope of Indifference Curve = Slope of Budget Line**\n    👉 **MRS_X,Y = MU_X / MU_Y = P_X / P_Y**   and   **P_X X + P_Y Y = M**!\n  - *Page 55–56 Example:* For **U(X, Y) = XY + 2X** with P_X = 4, P_Y = 2, M = 60: **MU_X = Y + 2** and **MU_Y = X**. Tangency gives (Y + 2)/X = 4/2 = 2 ⇒ **Y = 2X - 2**. Substituting into 4X + 2(2X - 2) = 60 gives 8X = 64 ⇒ **X* = 8, Y* = 14**, and **MRS_X,Y = 4/2 = 2**!",
+            "om": "• **Budget Line (Price Line — Fuula 51–53)**:\n  - **P_X X + P_Y Y = M  ⇔  Y = (M / P_Y) - (P_X / P_Y)X**.\n  - **Y-intercept = M / P_Y** | **X-intercept = M / P_X** | **Slope = -P_X / P_Y**.\n  - **Galiin M yoo jijjiirame:** Budget line parallel ta'ee siqa, **slope (-P_X/P_Y) HIN jijjiiramu**!\n  - **P_X qofti yoo hir'ate:** X-intercept gara alaatti siqa (budget line **flatter** ta'a).\n• **Ordinal Consumer Equilibrium (Tangency — Fuula 55)**:\n  - Bakka Budget Line fi Indifference Curve wal-tuqanitti (**tangent**):\n    👉 **MRS_X,Y = MU_X / MU_Y = P_X / P_Y**   fi   **P_X X + P_Y Y = M**!",
+            "am": "• **የበጀት መስመር (Budget Line — ገጽ 51–53)**፦\n  - **P_X X + P_Y Y = M  ⇔  Y = (M / P_Y) - (P_X / P_Y)X**።\n  - **Y-intercept = M / P_Y** | **X-intercept = M / P_X** | **ስሎፕ (Slope) = -P_X / P_Y**።\n  - **ገቢ M ሲቀየር፦** የበጀት መስመሩ በትይዩ ይሸጋገራል፣ **ስሎፑ (-P_X/P_Y) ግን አይቀየርም**!\n  - **P_X ብቻ ሲቀንስ፦** X-intercept ወደ ውጭ ይሰፋል (መስመሩ **flatter** ይሆናል)።\n• **የOrdinal የሸማች ሚዛን (Tangency — ገጽ 55)**፦\n  - የበጀት መስመሩ ከከፍተኛው Indifference Curve ጋር በሚነካካበት (**tangent**) ነጥብ ላይ፦\n    👉 **MRS_X,Y = MU_X / MU_Y = P_X / P_Y**   እና   **P_X X + P_Y Y = M**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Workout Q1, Page 58): Given M = $100, P_X = $3, P_Y = $5 (Original intercepts: X = 33.33, Y = 20, slope = -3/5):\n• **(B) Budget falls by 25% (to M' = $75):** Parallel shift inward to **3X + 5Y = 75** (new intercepts: X = 25, Y = 15; slope unchanged at -3/5).\n• **(C) Price of X doubles (to P_X' = $6):** X-intercept rotates inward from 33.33 to **100/6 = 16.67** (Y-intercept stays 20; slope becomes steeper at -6/5).\n• **(D) Price of Y falls to $4:** Y-intercept rotates upward from 20 to **100/4 = 25** (X-intercept stays 33.33; slope becomes -3/4)!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 3 Q1 (Fuula 58): M = $100, P_X = $3, P_Y = $5:\n• **(B) M %25'n yoo hir'ate ($75):** 3X + 5Y = 75 (X = 25, Y = 15, slope = -3/5).\n• **(C) P_X dachaa 2 yoo ta'e ($6):** X-intercept gara **16.67**tti gadi siqa (Y = 20 hin jijjiiramu).\n• **(D) P_Y gara $4 yoo bu'e:** Y-intercept gara **25**tti ol-ka'a (X = 33.33 hin jijjiiramu)!",
+          "am": "🦅 የምዕራፍ 3 ክለሳ ጥያቄ 1 ቁልፍ (ገጽ 58)፦ M = $100, P_X = $3, P_Y = $5፦\n• **(B) በጀቱ በ25% ቢቀንስ ($75)፦** 3X + 5Y = 75 (X = 25, Y = 15, ስሎፑ -3/5 አይቀየርም)።\n• **(C) የX ዋጋ በእጥፍ ቢጨምር ($6)፦** X-intercept ወደ **16.67** ይገባል (Y = 20 አይቀየርም)።\n• **(D) የY ዋጋ ወደ $4 ቢወርድ፦** Y-intercept ወደ **25** ከፍ ይላል (X = 33.33 አይቀየርም)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "econ_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'A consumer is in equilibrium when the total utility from each good is equal (TU_X = TU_Y), and an increase in consumer income changes the slope of the budget line.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Maamilli tokko wal-qixxummaa (equilibrium) irra kan gahu yeroo Total Utility meeshaalee hundaa wal-qixa ta'uudha (TU_X = TU_Y); akkasumas galiin yoo dabale slope budget line ni jijjiirama.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'አንድ ሸማች ሚዛን (equilibrium) ላይ የሚደርሰው ከእያንዳንዱ ምርት የሚያገኘው ጠቅላላ እርካታ እኩል ሲሆን (TU_X = TU_Y) ነው፤ እንዲሁም የሸማቹ ገቢ ሲጨምር የበጀት መስመሩ ስሎፕ ይቀየራል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Tested directly on the stamped Haramaya University exam paper (Source 1107 Q14) and Module Page 58 Q5!\n1. Consumer equilibrium requires **equal MARGINAL utility per Birr spent (MU_X / P_X = MU_Y / P_Y)**—NOT equal total utility!\n2. Because the slope of the budget line is **-P_X / P_Y** (which depends ONLY on the prices of the two goods), a change in income M shifts the budget line parallel without changing its slope!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Equilibrium maamilaa **MU_X / P_X = MU_Y / P_Y** gaafata malee TU wal-qixa hin gaafatu (Source 1107 Q14)! (2) Slope budget line **-P_X / P_Y** gatii meeshaalee lamaanii qofa irratti waan hundaa'uuf, jijjiiramni galii (M) slope isaa HIN jijjiiru!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) የሸማች ሚዛን የሚጠይቀው **MU_X / P_X = MU_Y / P_Y** መሆኑን እንጂ የTU እኩልነትን አይደለም (Source 1107 Q14)! (2) የበጀት መስመሩ ስሎፕ **-P_X / P_Y** በዋጋዎች ጥምርታ ላይ ብቻ ስለሚወሰን፣ የገቢ (M) ለውጥ ስሎፑን አይቀይረውም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: TU vs. MU, Indifference Curve Properties & Equilibrium",
+        "prompt": {
+          "en": "(1) What is the value of MU when TU is maximized? (2) State the 4 properties of indifference curves. (3) If U(X,Y) = XY + 2X, P_X = 4, P_Y = 2, and M = 60, what are X*, Y*, and MRS_X,Y at equilibrium?",
+          "om": "(1) Yeroo TU'n maximum ta'u MU'n meeqa? (2) Amaloota Indifference Curves 4n himi. (3) Yoo U(X,Y) = XY + 2X, P_X = 4, P_Y = 2, fi M = 60 ta'e, X*, Y* fi MRS_X,Y barbaadi.",
+          "am": "(1) TU ከፍተኛ (maximum) ሲሆን MU ስንት ነው? (2) 4ቱን የIndifference Curves ባህሪያት ጥቀስ። (3) U(X,Y) = XY + 2X, P_X = 4, P_Y = 2 እና M = 60 ቢሆኑ፣ X*, Y* እና MRS_X,Y ፈልግ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **MU = 0**.\n(2) (i) Negative slope, (ii) Convex to the origin (diminishing MRS), (iii) Higher IC is preferred to lower IC, (iv) Never intersect.\n(3) **X* = 8, Y* = 14**, and **MRS_X,Y = P_X / P_Y = 4 / 2 = 2**!",
+          "om": "✅ (1) **MU = 0**.\n(2) (i) Negative slope, (ii) Convex to the origin, (iii) Higher IC is preferred, (iv) Never intersect.\n(3) **X* = 8, Y* = 14**, fi **MRS_X,Y = 4 / 2 = 2**!",
+          "am": "✅ (1) **MU = 0**።\n(2) (i) Negative slope፣ (ii) Convex to the origin፣ (iii) ከፍ ያለ IC ይመረጣል፣ (iv) አይቋረጡም።\n(3) **X* = 8, Y* = 14** እና **MRS_X,Y = 4 / 2 = 2**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

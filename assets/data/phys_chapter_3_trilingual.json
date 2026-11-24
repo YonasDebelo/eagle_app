@@ -1,0 +1,216 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "PHYS 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: Fluid Mechanics (Elasticity, Hydrostatics, Archimedes & Bernoulli)",
+      "om": "Boqonnaa 3: Makaaniksii Dhangala'oo (Elasticity, Hydrostatics, Archimedes fi Bernoulli)",
+      "am": "ምዕራፍ 3፡ የፈሳሽ ሜካኒክስ (Elasticity, Hydrostatics, Archimedes እና Bernoulli)"
+    },
+    "mission": {
+      "en": "Master Properties of Bulk Matter (Elastic vs. Plastic Deformation, Tensile/Shear/Volume Stress & Strain, Young's/Shear/Bulk Moduli, Compressibility & Strain Energy), Static Fluids (Density ρ = m/V, Specific Gravity, Pressure P = F_⊥/A, Depth Pressure P_gauge = ρgh, Absolute vs. Gauge Pressure), Pascal's Principle & Hydraulic Press (F₁/A₁ = F₂/A₂), Archimedes' Principle & Buoyancy (F_b = ρ_fluid V_disp g), and Fluid Dynamics (Laminar vs. Turbulent Flow, 4 Ideal Fluid Assumptions, Continuity Equation A₁v₁ = A₂v₂ & Bernoulli's Equation P + ½ρv² + ρgy = constant).",
+      "om": "Amaloota Maaterii (Elastic vs. Plastic, Stress & Strain 3n, Young's/Shear/Bulk Moduli), Dhangala'oo Dhaabbataa (Density ρ = m/V, Specific Gravity, Gauge vs. Absolute Pressure P = P₀ + ρgh), Seera Pascal (F₁/A₁ = F₂/A₂), Seera Archimedes (F_b = ρ_fluid V_disp g), fi Dhangala'oo Socho'aa (Laminar vs. Turbulent, Continuity Equation A₁v₁ = A₂v₂ fi Bernoulli's Equation) sirriitti hubadhu.",
+      "am": "የቁስ አካል ባህሪያትን (Elastic vs. Plastic፣ 3ቱ Stress እና Strain፣ Young's/Shear/Bulk Moduli)፣ የቆመ ፈሳሽ (Density ρ = m/V፣ Specific Gravity፣ Gauge እና Absolute ግፊት P = P₀ + ρgh)፣ የፓስካል ሕግ (F₁/A₁ = F₂/A₂)፣ የአርኪሜድስ ሕግ (F_b = ρ_fluid V_disp g)፣ እና የፈሳሽ እንቅስቃሴን (Laminar vs. Turbulent፣ Continuity Equation A₁v₁ = A₂v₂ እና የበር努ሊ እኩልታ) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 3 completes the Haramaya University General Physics (Phys 1011) Midterm Exam scope! On every HU Midterm, professors test Young's & Bulk Modulus calculations, Gauge vs. Absolute Pressure at ocean depth, Hydraulic Lift force ratios, Archimedes' apparent-weight density shortcut (ρ_obj = ρ_fluid × [W_air / (W_air - W_sub)]), the Lead vs. Iron equal-volume buoyant force trap (Question 5, Page 79!), and the 2-floor house heating pipe Continuity + Bernoulli workout (Page 75 & Question 9, Page 79)!",
+      "om": "Boqonnaan 3 xumura qormaata Mid General Physics (Phys 1011) Yuunivarsiitii Haramaayaati! Qormaata Mid irratti Young's & Bulk Modulus, Gauge vs. Absolute Pressure, Hydraulic Lift, Foormulaa Salphaa Archimedes (ρ_obj = ρ_fluid × [W_air / F_buoy]), kiyyoo Lead vs. Iron (Gaaffii 5, Fuula 79!), fi workout Continuity + Bernoulli ujummoo bishaanii (Fuula 75 & 79) yeroo hunda gaafatamu!",
+      "am": "ምዕራፍ 3 የሐረማያ ዩኒቨርሲቲ የGeneral Physics (Phys 1011) የሚድ ፈተናን ያጠቃልላል! በሚድ ፈተና ላይ የYoung's & Bulk Modulus ስሌቶች፣ Gauge እና Absolute ግፊት፣ Hydraulic Lift፣ የአርኪሜድስ አቋራጭ ቀመር (ρ_obj = ρ_fluid × [W_air / F_buoy])፣ የእርሳስና ብረት (Lead vs. Iron) ወጥመድ (ጥያቄ 5፣ ገጽ 79!) እና የContinuity + Bernoulli የቧንቧ ስሌት (ገጽ 75 & 79) በተደጋጋሚ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🔩",
+        "title_en": "1. Elasticity of Bulk Matter: Stress, Strain & The 3 Elastic Moduli (Young's Y, Shear S, Bulk B)",
+        "title_om": "1. Elasticity: Stress, Strain fi Elastic Moduli 3n (Young's Y, Shear S, Bulk B)",
+        "title_am": "1. ተለጣጭነት (Elasticity)፦ Stress, Strain እና 3ቱ Elastic Moduli (Young's Y, Shear S, Bulk B)"
+      },
+      {
+        "icon": "🌊",
+        "title_en": "2. Hydrostatics: Density (ρ), Specific Gravity (SG) & Pressure (Gauge vs. Absolute Pressure)",
+        "title_om": "2. Hydrostatics: Density (ρ), Specific Gravity (SG) fi Dhiibbaa (Gauge vs. Absolute Pressure)",
+        "title_am": "2. ሃይድሮስታቲክስ፦ እፍጋት (ρ)፣ Specific Gravity (SG) እና ግፊት (Gauge vs. Absolute Pressure)"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "3. Pascal's Principle (Hydraulic Press) & Archimedes' Principle (Buoyancy & Floatation)",
+        "title_om": "3. Seera Pascal (Hydraulic Press) fi Seera Archimedes (Buoyancy & Bololi'uu)",
+        "title_am": "3. የፓስካል መርህ (Hydraulic Press) እና የአርኪሜድስ መርህ (Buoyancy እና መንሳፈፍ)"
+      },
+      {
+        "icon": "✈️",
+        "title_en": "4. Fluid Dynamics: Laminar vs. Turbulent Flow, Continuity (A₁v₁ = A₂v₂) & Bernoulli's Equation",
+        "title_om": "4. Fluid Dynamics: Laminar vs. Turbulent, Continuity (A₁v₁ = A₂v₂) fi Bernoulli's Equation",
+        "title_am": "4. የፈሳሽ እንቅስቃሴ፦ Laminar vs. Turbulent፣ Continuity (A₁v₁ = A₂v₂) እና የበርኑሊ እኩልታ"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Chapter 3 Review Question 5, Page 79!)",
+      "question": {
+        "en": "Lead has a greater density than iron, and both are denser than water (so both sink completely when submerged). Is the buoyant force on a solid lead object greater than, less than, or equal to the buoyant force on a solid iron object of the EXACT SAME VOLUME?",
+        "om": "Lead (irsaasiin) iron (sibiila) caalaa rukkaadha (dense dha), lamaanuu immoo bishaan caalaa rukkaadha (kanaafuu bishaan keessatti guutummaatti liqimfamu). Humni ol-dhiibbaa (buoyant force) lead fi iron VOOLIYUUMII WAL-QIXA qaban irratti dalagu wal-caala moo wal-qixa (Fuula 79 Q5)?",
+        "am": "እርሳስ (Lead) ከብረት (Iron) የበለጠ እፍጋት (density) አለው፤ ሁለቱም ደግሞ ከውኃ የበለጠ እፍጋት ስላላቸው ውኃ ውስጥ ሙሉ በሙሉ ይሰጥማሉ። እኩል ይዘት (SAME VOLUME) ባላቸው የእርሳስና የብረት አካላት ላይ የሚያርፈው የውኃው ወደ ላይ የመግፋት ኃይል (buoyant force) እንዴት ይነጻጸራል (ገጽ 79 Q5)?"
+      },
+      "options": [
+        "A) Greater on the lead object because lead has greater density and weight.",
+        "B) Greater on the iron object because iron is lighter.",
+        "C) EQUAL on both objects!",
+        "D) Zero on both objects because both sink to the bottom."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (EQUAL on both objects — Chapter 3 Review Q5, Page 79)! By Archimedes' Principle, **F_buoyant = ρ_fluid · V_displaced · g**! Notice that the buoyant force depends ONLY on the **density of the fluid (water)** and the **volume of fluid displaced (V_displaced)**—NOT on the density or mass of the submerged object! Since both objects are completely submerged and have the **same volume V**, they displace the exact same volume of water and experience the **EXACT SAME buoyant force**!",
+        "om": "✅ Deebii Sirrii: C (Lamaanuu irratti WAL-QIXA — Fuula 79 Q5)! Seera Archimedes'tiin **F_buoyant = ρ_fluid · V_displaced · g** dha! Humni ol-dhiibbaa (buoyant force) rukkinna dhangala'ichaa (**ρ_fluid**) fi vooliyuumii bishaan bakka buqqa'ee (**V_displaced**) irratti QOFA hundaa'a malee, rukkinna ykn ulfaatina wanta bishaan keessa bu'ee irratti HIN hundaa'u! Vooliyuumiin isaanii wal-qixa waan ta'eef **F_buoyant wal-qixa** qabu!",
+        "am": "✅ ትክክለኛ መልስ፡ C (በሁለቱም ላይ እኩል ነው — ገጽ 79 Q5)! በአርኪሜድስ መርህ መሠረት **F_buoyant = ρ_fluid · V_displaced · g** ነው! የመንሳፈፍ ኃይሉ (buoyant force) የሚወሰነው በፈሳሹ እፍጋት (**ρ_fluid**) እና በተፈናቀለው ፈሳሽ ይዘት (**V_displaced**) ብቻ እንጂ በሰጠመው አካል እፍጋት ወይም ክብደት አይደለም! ሁለቱም እኩል ይዘት (Volume) ስላላቸው **እኩል Buoyant force** ያርፍባቸዋል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Properties of Bulk Matter (Stress, Strain & The 3 Elastic Moduli)",
+          "om": "Barnoota 1: Amaloota Maaterii (Stress, Strain fi Elastic Moduli 3n: Y, S, B)",
+          "am": "ትምህርት 1፡ የቁስ አካል ባህሪያት (Stress, Strain እና 3ቱ Elastic Moduli: Y, S, B)"
+        },
+        "real_life_hook": {
+          "en": "🧊 Why Does Freezing Water Crack a Car Engine Block? (Chapter 3 Review Q7, Page 79): When water freezes into ice, its volume expands by about **9.0% (ΔV / V₀ = 0.09)**. Given that the Bulk Modulus of ice is **B = 2.0 × 10⁹ N/m²**, what pressure increase ΔP occurs inside your engine block?\nBy the Bulk Modulus formula **B = ΔP / (ΔV / V₀)**, we get **ΔP = B × (ΔV / V₀) = (2.0 × 10⁹ N/m²)(0.09) = 1.8 × 10⁸ Pa (≈ 1,800 atmospheres)**—more than enough to crack solid cast iron!",
+          "om": "🧊 Bishaan Qorraan Cabbiitti Jijjiiramu Maaliif Injinii Konkolaataa Baqaqsa? (Fuula 79 Q7): Bishaan yeroo cabbii ta'u vooliyuumiin isaa **%9.0 (ΔV / V₀ = 0.09)** dabala. Bulk modulus cabbii **B = 2.0 × 10⁹ N/m²** yoo ta'e, dhiibbaan ΔP uumamu meeqa?\n**ΔP = B × (ΔV / V₀) = (2.0 × 10⁹)(0.09) = 1.8 × 10⁸ Pa (≈ 1,800 atm)**!",
+          "am": "🧊 ውኃ ወደ በረዶነት ሲቀየር ለምን የመኪና ሞተርን ይሰነጥቃል? (ገጽ 79 Q7)፦ ውኃ ወደ በረዶነት ሲቀየር ይዘቱ በ**9.0% (ΔV / V₀ = 0.09)** ይጨምራል። የበረዶ Bulk modulus **B = 2.0 × 10⁹ N/m²** ቢሆን፣ የሚፈጠረው የግፊት ጭማሪ ΔP ስንት ነው?\n**ΔP = B × (ΔV / V₀) = (2.0 × 10⁹)(0.09) = 1.8 × 10⁸ Pa (≈ 1,800 atm)**!"
+        },
+        "key_points": [
+          {
+            "badge": "🔩 3.1 Elastic vs. Plastic Deformation, Stress, Strain & The 3 Elastic Moduli (Page 62–67)",
+            "en": "• **Fluid Definition (Page 62):** A substance (liquid or gas) that **continually deforms (flows) under an applied shear stress**.\n• **Elastic vs. Plastic Materials (Page 63):**\n  - **Elastic:** Regains its original shape and size when the deforming force is removed (reversible deformation **within the elastic limit**).\n  - **Plastic:** Does NOT regain its original shape and size when the deforming force is removed (permanent, irreversible deformation **beyond the elastic limit**).\n• **Stress vs. Strain:**\n  - **Stress = Force / Area = F / A** (SI unit: **N/m² = Pascal [Pa]**, same unit as pressure).\n  - **Strain = (Change in configuration) / (Initial configuration)** (**Dimensionless / Unitless**!).\n  - **Elastic Modulus = Stress / Strain** (SI unit: **Pa = N/m²**).\n• **The 3 Types of Stress, Strain & Elastic Moduli (Pages 63–66):**\n  1. **Tensile / Compressive (Length Deformation — Solids only):**\n     - **Tensile Stress = F_⊥ / A** | **Tensile Strain = Δl / l₀**\n     - **Young's Modulus (Y):**\n       **Y = (F_⊥ / A) / (Δl / l₀) = (F_⊥ · l₀) / (A · Δl)**\n  2. **Shear (Shape Deformation Parallel to Face, No Volume Change — Solids only):**\n     - **Shear Stress = F_∥ / A** | **Shear Strain = x / h = tan φ**\n     - **Shear Modulus (S):**\n       **S = (F_∥ / A) / (x / h)**\n  3. **Volume / Hydraulic (Volume Deformation — BOTH Solids AND Liquids!):**\n     - **Volume Stress = ΔF_⊥ / A = ΔP** | **Volume Strain = ΔV / V₀**\n     - **Bulk Modulus (B):**\n       **B = -ΔP / (ΔV / V₀) = -(ΔP · V₀) / ΔV**\n       *(Negative sign ensures B > 0 because an increase in pressure ΔP > 0 causes a decrease in volume ΔV < 0!).*\n     - **Compressibility (k):** The reciprocal of Bulk Modulus (**k = 1 / B**).\n     - ⚠️ **Liquid Exam Trap (Page 67):** Liquids have a **Bulk Modulus (B)**, but **NO Young's Modulus (Y) and NO Shear Modulus (S)** because liquids simply flow under tensile or shear stress!\n• **Strain Energy Stored in a Stretched Wire (Equation 3.12, Page 67):**\n  **Strain Energy = ½kx² = ½F·Δl**!",
+            "om": "• **Elastic** (yeroo humni irraa ka'u boca jalqabaatti deebi'a) vs. **Plastic** (daangaa elastic limit darbee boca jalqabaatti hin deebi'u).\n• **Stress = F / A** (Yuunitii: **Pa = N/m²**) | **Strain** = Jijjiirama / Jalqaba (**Yuunitii HIN qabu / unitless**!).\n• **Elastic Moduli 3n (Stress / Strain — Yuunitii: Pa)**:\n  1. **Young's Modulus (Y — Dheerina)**: **Y = (F_⊥ / A) / (Δl / l₀)**.\n  2. **Shear Modulus (S — Boca)**: **S = (F_∥ / A) / (x / h)**.\n  3. **Bulk Modulus (B — Vooliyuumii)**: **B = -ΔP / (ΔV / V₀)** (**Compressibility = 1 / B**).\n  - ⚠️ **Kiyyoo Qormaataa (Fuula 67)**: Dhangala'oon (Liquids) **Bulk Modulus (B)** qabu, garuu **Young's Modulus fi Shear Modulus HIN QABAN**!\n• **Strain Energy**: **E = ½kx² = ½FΔl**.",
+            "am": "• **Elastic** (ኃይሉ ሲነሳ ወደ ቀድሞ ቅርጹ ይመለሳል) እና **Plastic** (ከelastic limit በላይ ስለተለጠጠ ወደ ቀድሞ ቅርጹ አይመለስም)።\n• **Stress = F / A** (አሃዱ፦ **Pa = N/m²**) | **Strain** = ለውጥ / መነሻ (**ምንም አሃድ የለውም / unitless**!)።\n• **3ቱ Elastic Moduli (Stress / Strain — አሃድ፦ Pa)**፦\n  1. **Young's Modulus (Y — ለርዝመት)**፦ **Y = (F_⊥ / A) / (Δl / l₀)**።\n  2. **Shear Modulus (S — ለቅርጽ)**፦ **S = (F_∥ / A) / (x / h)**።\n  3. **Bulk Modulus (B — ለይዘት/Volume)**፦ **B = -ΔP / (ΔV / V₀)** (**Compressibility = 1 / B**)።\n  - ⚠️ **የፈተና ወጥመድ (ገጽ 67)**፦ ፈሳሾች (Liquids) **Bulk Modulus (B)** አላቸው፤ ነገር ግን **Young's Modulus እና Shear Modulus የላቸውም**!\n• **Strain Energy**፦ **E = ½kx² = ½FΔl**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Activity, Page 68 & Ch 3 Review Q2, Page 79):\n1. **Brass Sphere Activity (Page 68):** P₀ = 1.0 × 10⁵ Pa, P = 2.0 × 10⁷ Pa (ΔP ≈ 1.99 × 10⁷ Pa), V₀ = 0.50 m³, B_brass = 6.1 × 10¹⁰ Pa ⇒ **|ΔV| = (ΔP · V₀) / B = (1.99 × 10⁷ × 0.50) / (6.1 × 10¹⁰) ≈ 1.63 × 10⁻⁴ m³**!\n2. **Wire Diameter Scaling (Page 79 Q2):** Since F_max = Stress_max × (πd²/4), **F ∝ d²**! To support **100 times** the tension (20 kN vs. 0.2 kN), the diameter must increase by **√100 = 10 times**: 1 mm × 10 = **10 mm (1 cm)**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 79 Q2): Sababa **F ∝ Area ∝ d²** ta'eef, tension dachaa 100 (0.2 kN ➔ 20 kN) baachuuf diyaameetiriin shibichaa dachaa **√100 = 10** guddachuu qaba: 1 mm × 10 = **10 mm (1 cm)**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 79 Q2)፦ **F ∝ Area ∝ d²** ስለሆነ፣ በ100 እጥፍ የሚበልጥ ውጥረት (ከ0.2 kN ወደ 20 kN) ለመሸከም የሽቦው ዲያሜትር በ**√100 = 10 እጥፍ** ማደግ አለበት፦ 1 mm × 10 = **10 mm (1 cm)**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch3_l2",
+        "title": {
+          "en": "Lesson 2: Density, Specific Gravity & Pressure in Static Fluids (Gauge vs. Absolute)",
+          "om": "Barnoota 2: Density (ρ), Specific Gravity (SG) fi Dhiibbaa Dhangala'oo Dhaabbataa",
+          "am": "ትምህርት 2፡ እፍጋት (ρ)፣ Specific Gravity (SG) እና በቆመ ፈሳሽ ውስጥ ያለ ግፊት"
+        },
+        "real_life_hook": {
+          "en": "🤿 Scuba Diver & Ocean Depth Pressure (Module Example, Page 70 & Review Q8, Q10, Page 79):\n1. **Page 70 Example:** At depth **h = 18.3 m** in seawater (**ρ = 1,025 kg/m³**):\n   • **Gauge Pressure:** **P_gauge = ρgh = (1,025)(9.80)(18.3) = 1.838 × 10⁵ Pa ≈ 183.8 kPa**.\n   • **Absolute Pressure:** **P_abs = P_gauge + P_atm = 1.838 × 10⁵ + 1.013 × 10⁵ = 2.85 × 10⁵ Pa (285 kPa)**!\n2. **Review Q8 (Page 79):** A 40-cm tall glass is filled with water (ρ = 1,000 kg/m³) to a depth of **h = 30 cm = 0.30 m** (⚠️ Ignore the 40 cm height of the glass—only the 30 cm water depth matters!):\n   • **(A) P_gauge = ρgh = (1,000)(9.8)(0.30) = 2,940 Pa (2.94 kPa)**!\n   • **(B) P_abs = 2,940 + 101,300 = 104,240 Pa (104.24 kPa)**!",
+          "om": "🤿 Fakkeenya Fuula 70 fi Gilgaala Q8 (Fuula 79):\n1. **Fuula 70**: Gad-fageenya **h = 18.3 m** bishaan galaanaa (**ρ = 1,025 kg/m³**) keessatti:\n   • **P_gauge = ρgh = 1.838 × 10⁵ Pa (183.8 kPa)**.\n   • **P_abs = P_gauge + P_atm = 1.838 × 10⁵ + 1.013 × 10⁵ = 2.85 × 10⁵ Pa**!\n2. **Fuula 79 Q8**: Burchuqqoo 40 cm keessa bishaan **h = 30 cm = 0.30 m** yoo jiraate (40 cm dhiisi, 0.30 m qofa fudhadhu!):\n   • **P_gauge = (1,000)(9.8)(0.30) = 2,940 Pa**; **P_abs = 2,940 + 101,300 = 104,240 Pa**!",
+          "am": "🤿 የገጽ 70 ምሳሌ እና የክለሳ ጥያቄ 8 (ገጽ 79)፦\n1. **ገጽ 70**፦ በባሕር ውኃ (**ρ = 1,025 kg/m³**) በ**h = 18.3 m** ጥልቀት ላይ፦\n   • **P_gauge = ρgh = 1.838 × 10⁵ Pa (183.8 kPa)**።\n   • **P_abs = P_gauge + P_atm = 1.838 × 10⁵ + 1.013 × 10⁵ = 2.85 × 10⁵ Pa**!\n2. **ገጽ 79 Q8**፦ 40 cm ቁመት ባለው ብርጭቆ ውስጥ **h = 30 cm = 0.30 m** ውኃ ቢሞላ (40 cmን ተወው፣ የውኃውን ጥልቀት 0.30 m ብቻ ውሰድ!)፦\n   • **P_gauge = (1,000)(9.8)(0.30) = 2,940 Pa**፤ **P_abs = 2,940 + 101,300 = 104,240 Pa**!"
+        },
+        "key_points": [
+          {
+            "badge": "🌊 3.2 Density (ρ), Specific Gravity (SG) & Fluid Pressure Laws (Page 68–70)",
+            "en": "• **Density (ρ):** Mass per unit volume: **ρ = m / V** (SI unit: **kg/m³**; note that 1 g/cm³ = 1,000 kg/m³).\n• **Specific Gravity (SG):** Ratio of the density of a substance to the density of pure water at **4°C** (**ρ_water = 1.0 × 10³ kg/m³ = 1,000 kg/m³**):\n  **SG = ρ_substance / ρ_water** *(Dimensionless / unitless! E.g., Aluminum with ρ = 2.7 × 10³ kg/m³ has **SG = 2.7**; wood sphere of r = 0.1 m and m = 1.0 kg has V = 4.18 × 10⁻³ m³, ρ = 239 kg/m³, and **SG = 0.239**!).*\n• **Pressure (P = F_⊥ / A):** SI unit: **Pa = N/m²**. Standard atmospheric pressure at sea level: **1 atm = 101.3 kPa = 1.013 × 10⁵ Pa**.\n• **3 Fundamental Laws of Static Fluid Pressure (Page 69 & Review Q6, Page 79):**\n  1. **All points at the SAME horizontal level** in a connected static fluid have the **EXACT SAME pressure** (This is why the net horizontal force on an immersed object is **ZERO**—Review Q6!).\n  2. Fluid pressure **increases linearly with depth h**: **P_fluid = ρgh**.\n  3. Fluid pressure depends ONLY on depth h and density ρ—it does **NOT depend on the shape or width of the container**!\n• **Gauge Pressure vs. Absolute Pressure (Equations 3.16 & 3.17, Page 69–70):**\n  - **Gauge Pressure:** Excess pressure above atmospheric pressure: **P_gauge = P_system - P_atm = ρgh** (positive above P_atm, negative in a partial vacuum; smallest possible gauge pressure is **-P_atm**).\n  - **Absolute (Total) Pressure:** **P_abs = P_gauge + P_atm = P₀ + ρgh** (smallest possible absolute pressure in a fluid is **0** because fluids push rather than pull!).",
+            "om": "• **Density (ρ = m / V)** (kg/m³) | **Specific Gravity (SG = ρ / ρ_water)** (yuunitii hin qabu; ρ_water at 4°C = **1,000 kg/m³**).\n• **Seerota Dhiibbaa Dhangala'oo 3n (Fuula 69 & Fuula 79 Q6)**:\n  1. Sadarkaa dalgee (horizontal level) walfakkaataa irratti dhiibbaan **WAL-QIXA** (kanaafuu wanta bishaan keessa jiru irratti humni dalgee net horizontal force = **0**!).\n  2. Gad-fageenya (depth h) waliin dabala: **P_fluid = ρgh**.\n  3. Boca meeshaa (shape of container) irratti **HIN hundaa'u**!\n• **Gauge vs. Absolute Pressure**: **P_gauge = P_abs - P_atm = ρgh** fi **P_abs = P_atm + ρgh** (1 atm = **101.3 kPa = 1.013 × 10⁵ Pa**).",
+            "am": "• **እፍጋት (Density ρ = m / V)** (kg/m³) | **Specific Gravity (SG = ρ / ρ_water)** (ምንም አሃድ የለውም፤ በ4°C የውኃ እፍጋት = **1,000 kg/m³**)።\n• **3ቱ የቆመ ፈሳሽ ግፊት ሕጎች (ገጽ 69 & ገጽ 79 Q6)**፦\n  1. በተመሳሳይ አግድም ደረጃ (same level) ላይ ግፊቱ **እኩል** ነው (ስለዚህ በውኃ ውስጥ ባለ አካል ላይ አግድም የተጣራ ኃይል/net horizontal force = **0** ነው!)።\n  2. ከጥልቀት (depth h) ጋር ይጨምራል፦ **P_fluid = ρgh**።\n  3. በዕቃው ቅርጽ (shape of container) ላይ **አይወሰንም**!\n• **Gauge እና Absolute ግፊት**፦ **P_gauge = P_abs - P_atm = ρgh** እና **P_abs = P_atm + ρgh** (1 atm = **101.3 kPa = 1.013 × 10⁵ Pa**)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Chapter 3 Review Q10, Page 79): Calculate the absolute pressure at an ocean depth of **h = 1.0 × 10³ m (1,000 m)** where ρ = 1.025 × 10³ kg/m³ and P_atm = 1.01 × 10⁵ Pa:\n• P_gauge = ρgh = (1,025)(9.8)(1,000) = **1.0045 × 10⁷ Pa**.\n• **P_abs = P_atm + P_gauge = 1.01 × 10⁵ + 1.0045 × 10⁷ ≈ 1.015 × 10⁷ Pa**!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 3 Q10 (Fuula 79): h = 1,000 m, ρ = 1,025 kg/m³ ➔ P_gauge = 1.0045 × 10⁷ Pa ⇒ **P_abs = 1.01 × 10⁵ + 1.0045 × 10⁷ = 1.015 × 10⁷ Pa**!",
+          "am": "🦅 የምዕራፍ 3 ክለሳ ጥያቄ 10 ቁልፍ (ገጽ 79)፦ ለh = 1,000 m, ρ = 1,025 kg/m³ ➔ P_gauge = 1.0045 × 10⁷ Pa ⇒ **P_abs = 1.01 × 10⁵ + 1.0045 × 10⁷ = 1.015 × 10⁷ Pa**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Pascal's Principle (Hydraulic Press) & Archimedes' Principle (Buoyancy)",
+          "om": "Barnoota 3: Seera Pascal (Hydraulic Press) fi Seera Archimedes (Buoyant Force)",
+          "am": "ትምህርት 3፡ የፓስካል መርህ (Hydraulic Press) እና የአርኪሜድስ መርህ (Buoyant Force)"
+        },
+        "real_life_hook": {
+          "en": "👑 The 5-Second Archimedes Apparent-Weight Formula (Module Example, Page 72): An unknown material weighs **W_air = 300 N** in air and **W_alcohol = 200 N** when submerged in alcohol of density **ρ_alcohol = 0.70 × 10³ kg/m³ (700 kg/m³)**. What is the density ρ₀ of the material?\n1. **Buoyant Force:** **F_buoy = W_air - W_submerged = 300 N - 200 N = 100 N**.\n2. **Golden Ratio Formula:**\n   👉 **ρ_object / ρ_fluid = W_air / F_buoy  ⇒  ρ_object = ρ_fluid × [W_air / (W_air - W_sub)]**!\n3. Plug in: **ρ₀ = 700 × (300 / 100) = 2,100 kg/m³ (2.1 × 10³ kg/m³)**!",
+          "om": "👑 Foormulaa Salphaa Archimedes Sekondii 5 (Fakkeenya Moojulii Fuula 72): Wanti tokko qilleensa keessatti **W_air = 300 N**, alkoolii (**ρ_alc = 700 kg/m³**) keessatti immoo **W_alc = 200 N** ulfaata. Rukkinni (density ρ₀) wantichaa meeqa?\n1. **F_buoy = W_air - W_alc = 300 - 200 = 100 N**.\n2. **Foormulaa Warqee**: **ρ₀ = ρ_fluid × (W_air / F_buoy) = 700 × (300 / 100) = 2,100 kg/m³ (2.1 × 10³ kg/m³)**!",
+          "am": "👑 የ5 ሰከንድ የአርኪሜድስ አቋራጭ ቀመር (የሞጁሉ ምሳሌ፣ ገጽ 72)፦ አንድ አካል በአየር ላይ **W_air = 300 N**፣ በአልኮል (**ρ_alc = 700 kg/m³**) ውስጥ ደግሞ **W_alc = 200 N** ይመዝናል። የአካሉ እፍጋት (ρ₀) ስንት ነው?\n1. **F_buoy = W_air - W_alc = 300 - 200 = 100 N**።\n2. **ወርቃማ ቀመር**፦ **ρ₀ = ρ_fluid × (W_air / F_buoy) = 700 × (300 / 100) = 2,100 kg/m³ (2.1 × 10³ kg/m³)**!"
+        },
+        "key_points": [
+          {
+            "badge": "🚗 3.3 Pascal's Principle & Hydraulic Press (Page 70–71)",
+            "en": "• **Pascal's Principle:** Pressure applied to an enclosed, confined fluid is **transmitted undiminished (equally)** to every point of the fluid and to the walls of the container.\n• **Hydraulic Press / Lift Formula:**\n  **P₁ = P₂  ⇒  F₁ / A₁ = F₂ / A₂  ⇒  F₁ = F₂ (A₁ / A₂)**\n  - Also by volume conservation: **A₁ Δx₁ = A₂ Δx₂** and work input equals work output (**F₁ Δx₁ = F₂ Δx₂** — a hydraulic press multiplies **FORCE**, never work or energy!).\n  - *Page 71 Example:* Small piston A₁ = 0.20 m², large piston A₂ = 0.90 m², car weight F₂ = 1.2 × 10⁴ N ⇒ **F₁ = (1.2 × 10⁴ N) × (0.20 / 0.90) = 2.67 × 10³ N (≈ 2.7 × 10³ N)**! *(Note: On Page 71 of the module, the author accidentally wrote 0.90/0.20 in the middle step, but still wrote the correct final answer **2.7 × 10³ N**!).*",
+            "om": "• **Pascal's Principle (Fuula 70–71)**: Dhiibbaan dhangala'oo cufaa irratti darbu osoo hin hir'atin wal-qixa kallattii hundaan darba:\n  **P₁ = P₂  ⇒  F₁ / A₁ = F₂ / A₂** (akkasumas **A₁Δx₁ = A₂Δx₂** fi **W₁ = W₂**).\n• **Fakkeenya Fuula 71**: A₁ = 0.20 m², A₂ = 0.90 m², F₂ = 1.2 × 10⁴ N ⇒ **F₁ = F₂(A₁ / A₂) = 1.2 × 10⁴ × (0.20 / 0.90) = 2.67 × 10³ N (≈ 2.7 × 10³ N)**!",
+            "am": "• **የፓስካል መርህ (ገጽ 70–71)**፦ በዝግ ፈሳሽ ላይ የሚተገበር ግፊት ሳይቀንስ በእኩል መጠን ወደ ሁሉም የፈሳሹ ክፍሎች ይተላለፋል፦\n  **P₁ = P₂  ⇒  F₁ / A₁ = F₂ / A₂** (እንዲሁም **A₁Δx₁ = A₂Δx₂** እና **W₁ = W₂**)።\n• **የገጽ 71 ምሳሌ**፦ A₁ = 0.20 m², A₂ = 0.90 m², F₂ = 1.2 × 10⁴ N ⇒ **F₁ = F₂(A₁ / A₂) = 1.2 × 10⁴ × (0.20 / 0.90) = 2.67 × 10³ N (≈ 2.7 × 10³ N)**!"
+          },
+          {
+            "badge": "⚓ 3.3.1 Archimedes' Principle, Buoyant Force & Laws of Floatation (Page 72)",
+            "en": "• **Archimedes' Principle (c. 250 B.C.):** Any body completely or partially submerged in a fluid is buoyed up by an upward **buoyant force (F_b)** equal to the **weight of the fluid displaced by the body**:\n  **F_buoyant = W_fluid = ρ_fluid · V_displaced · g**\n  - Physical cause: Fluid pressure increases with depth, so the upward pressure at the bottom of the object is greater than the downward pressure at the top!\n• **3 Cases of Floatation & Sinking (Activity, Page 72):**\n  1. **ρ_object > ρ_fluid (W_obj > F_b):** Object **SINKS** to the bottom; apparent weight when submerged is **W_sub = W_air - F_b**, and **ρ_obj / ρ_fluid = W_air / F_b**.\n  2. **ρ_object = ρ_fluid (W_obj = F_b):** Object is **neutrally buoyant** (remains suspended at any depth when fully submerged).\n  3. **ρ_object < ρ_fluid:** Object **FLOATS** partially submerged at the surface with **F_b = W_object**, so the **fraction of its volume submerged** is:\n     👉 **V_submerged / V_total = ρ_object / ρ_fluid**!\n     *(e.g., Ice with ρ_ice = 917 kg/m³ floating in seawater of ρ_sea = 1,025 kg/m³ has 917 / 1,025 ≈ **89.5% submerged** below the waterline!).*",
+            "om": "• **Archimedes' Principle (Fuula 72)**: **F_buoyant = W_fluid = ρ_fluid · V_displaced · g**.\n• **Seera Bololi'uu fi Liqimfamuu (Floatation)**:\n  1. **ρ_obj > ρ_fluid**: Ni **liqimfama (sinks)**; **F_b = W_air - W_sub** fi **ρ_obj / ρ_fluid = W_air / F_b**.\n  2. **ρ_obj < ρ_fluid**: Ni **bololi'a (floats)**; harki bishaan keessa seenu: **V_sub / V_total = ρ_obj / ρ_fluid**!",
+            "am": "• **የአርኪሜድስ መርህ (ገጽ 72)**፦ **F_buoyant = W_fluid = ρ_fluid · V_displaced · g**።\n• **የመንሳፈፍና የመስጠም ሕጎች (Floatation)**፦\n  1. **ρ_obj > ρ_fluid**፦ **ይሰጥማል (sinks)**፤ **F_b = W_air - W_sub** እና **ρ_obj / ρ_fluid = W_air / F_b**።\n  2. **ρ_obj < ρ_fluid**፦ **ይንሳፈፋል (floats)**፤ በውኃ ውስጥ የሚገባው የይዘት ክፍልፋይ፦ **V_sub / V_total = ρ_obj / ρ_fluid**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If a floating wooden block has **60% of its volume submerged in water** (ρ_water = 1,000 kg/m³), what is the density of the wood? Immediately **ρ_wood = 0.60 × 1,000 = 600 kg/m³**!",
+          "om": "🦅 Furtuu Qormaataa: Mukti bishaan irra bololi'u %60 vooliyuumii isaa bishaan keessa yoo seene, rukkinni mukichaa **ρ = 0.60 × 1,000 = 600 kg/m³** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ በውኃ ላይ የሚንሳፈፍ እንጨት 60% ይዘቱ ውኃ ውስጥ ቢገባ፣ የእንጨቱ እፍጋት ወዲያውኑ **ρ = 0.60 × 1,000 = 600 kg/m³** ነው!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch3_l4",
+        "title": {
+          "en": "Lesson 4: Fluid Dynamics (Ideal Fluid Flow, Continuity Equation & Bernoulli's Equation)",
+          "om": "Barnoota 4: Fluid Dynamics (Ideal Fluid, Continuity Equation A₁v₁ = A₂v₂ fi Bernoulli)",
+          "am": "ትምህርት 4፡ የፈሳሽ እንቅስቃሴ (Ideal Fluid, Continuity Equation A₁v₁ = A₂v₂ እና Bernoulli)"
+        },
+        "real_life_hook": {
+          "en": "🏠 Solving the 2-Floor House Heating Pipe Problem (Module Example, Page 75–76 & Review Q9, Page 79): Water (ρ = 1,000 kg/m³) is pumped at **v₁ = 0.50 m/s** through a **d₁ = 4.0 cm** diameter pipe in the basement (**h₁ = 0**) under pressure **P₁ = 3.03 × 10⁵ Pa**. What are the velocity **v₂** and pressure **P₂** in a **d₂ = 2.6 cm** diameter pipe on the second floor **h₂ = 5.0 m** above?\n1. **Continuity Equation (A₁v₁ = A₂v₂ ⇒ d₁²v₁ = d₂²v₂):**\n   • **v₂ = v₁ × (d₁ / d₂)² = 0.50 × (4.0 / 2.6)² = 0.50 × (16 / 6.76) = 1.183 m/s**! *(Note: Notice the decimal-point typo on Page 76 of the module where 0.0002/0.000169 was written as 11.83 m/s instead of **1.183 m/s**! Know both **1.183 m/s** [exact math, giving **P₂ ≈ 2.53 × 10⁵ Pa**] and **11.83 m/s** [module typo, giving **P₂ = 1.84 × 10⁵ Pa**] so you spot whichever option appears on your exam!).*",
+          "om": "🏠 Fakkeenya Moojulii Fuula 75–76 fi Gaaffii 9 (Fuula 79): Bishaan (ρ = 1,000 kg/m³) ujummoo **d₁ = 4.0 cm** keessaan saffisa **v₁ = 0.50 m/s** fi dhiibbaa **P₁ = 3.03 × 10⁵ Pa** tiin (h₁ = 0) gara darbii 2ffaa (**h₂ = 5.0 m**, **d₂ = 2.6 cm**) ol-dhiibama:\n1. **Continuity Equation (d₁²v₁ = d₂²v₂)**:\n   • **v₂ = 0.50 × (4.0 / 2.6)² = 1.183 m/s** (⚠️ Hubachiisa: Moojuliin fuula 76 irratti dogoggora tuqaatiin **11.83 m/s** jedhee **P₂ = 1.84 × 10⁵ Pa** baase; herrega sirriidhaan garuu **v₂ = 1.183 m/s** fi **P₂ = 2.53 × 10⁵ Pa** dha—filannoo qormaataa irratti lamaanuu beeki!).",
+          "am": "🏠 የሞጁሉ ምሳሌ (ገጽ 75–76) እና የክለሳ ጥያቄ 9 (ገጽ 79)፦ ውኃ (ρ = 1,000 kg/m³) በምድር ቤት (**h₁ = 0**) በ**d₁ = 4.0 cm** ቧንቧ በ**v₁ = 0.50 m/s** ፍጥነትና በ**P₁ = 3.03 × 10⁵ Pa** ግፊት ወደ 2ኛ ፎቅ (**h₂ = 5.0 m**, **d₂ = 2.6 cm**) ይገፋል፦\n1. **Continuity Equation (d₁²v₁ = d₂²v₂)**፦\n   • **v₂ = 0.50 × (4.0 / 2.6)² = 1.183 m/s** (⚠️ ማስታወሻ፦ ሞጁሉ በገጽ 76 ላይ በነጥብ ስህተት **11.83 m/s** ብሎ **P₂ = 1.84 × 10⁵ Pa** አውጥቷል፤ በትክክለኛ ስሌት ግን **v₂ = 1.183 m/s** እና **P₂ = 2.53 × 10⁵ Pa** ነው—በፈተና ምርጫ ላይ ሁለቱንም እወቅ!)።"
+        },
+        "key_points": [
+          {
+            "badge": "🌊 3.4 Laminar vs. Turbulent Flow, 4 Ideal Fluid Assumptions & Continuity Equation",
+            "en": "• **Laminar (Streamline / Steady) Flow vs. Turbulent Flow (Page 73):**\n  - **Laminar Flow:** Fluid layers slide smoothly past each other; velocity and pressure at any given point remain constant in time.\n  - **Turbulent Flow:** Irregular, chaotic movement above a critical velocity, causing energy loss due to internal friction (**viscosity**).\n• **The 4 Assumptions of Ideal Fluid Flow (Page 73 — High-Yield MCQ!):**\n  1. **Non-viscous:** Zero internal friction between adjacent layers.\n  2. **Steady (Laminar) Flow:** Velocity at each point remains constant in time.\n  3. **Incompressible:** Density ρ of the fluid is constant.\n  4. **Irrotational:** Fluid has zero angular momentum about any point.\n• **Equation of Continuity (Conservation of Mass for Incompressible Fluid — Page 74):**\n  **Flow Rate (Volume Flux) = Volume / Time = A · v = constant**\n  **A₁v₁ = A₂v₂**  (For circular pipes of diameter d or radius r: **d₁²v₁ = d₂²v₂** or **r₁²v₁ = r₂²v₂**!)\n  *(Where cross-sectional area A decreases, fluid speed v INCREASES!).*",
+            "om": "• **Laminar (Streamline) Flow** (dhangala'oon laafaa wal-irra mucucaatu) vs. **Turbulent Flow** (sochii jeeqamaa kan rigata keessoo / **viscosity** qabu).\n• **Tilmaama Dhangala'oo Ideal 4n (Fuula 73 — Gaaffii MCQ!)**:\n  1. **Non-viscous** (rigata keessoo hin qabu)\n  2. **Steady flow** (saffisni tuqaa tokko irratti hin jijjiiramu)\n  3. **Incompressible** (rukkinni ρ dhaabbataadha)\n  4. **Irrotational** (angular momentum hin qabu).\n• **Equation of Continuity (Conservation of Mass — Fuula 74)**:\n  **Flow Rate = V / t = A₁v₁ = A₂v₂ = constant** (Ujummoo geengootiif: **d₁²v₁ = d₂²v₂**!).",
+            "am": "• **Laminar (Streamline) Flow** (ለስላሳና የተስተካከለ ፍሰት) እና **Turbulent Flow** (የተዘበራረቀና ውስጣዊ ሰበቃ/**viscosity** ያለው ፍሰት)።\n• **4ቱ የIdeal Fluid ታሳቢዎች (ገጽ 73 — ተደጋጋሚ የMCQ ጥያቄ!)**፦\n  1. **Non-viscous** (ውስጣዊ ሰበቃ የለውም)\n  2. **Steady flow** (በማንኛውም ነጥብ ላይ ፍጥነቱ በጊዜ አይቀየርም)\n  3. **Incompressible** (እፍጋቱ ρ ቋሚ ነው)\n  4. **Irrotational** (ሽክርክሪት/angular momentum የለውም)።\n• **Equation of Continuity (Conservation of Mass — ገጽ 74)**፦\n  **Flow Rate = V / t = A₁v₁ = A₂v₂ = constant** (ለክብ ቧንቧ፦ **d₁²v₁ = d₂²v₂**!)።"
+          },
+          {
+            "badge": "✈️ 3.4.1 Bernoulli's Principle & Bernoulli's Equation (Conservation of Energy — Page 74–76)",
+            "en": "• **Bernoulli's Principle (Daniel Bernoulli):** *'Swiftly moving fluids exert **LESS pressure** than slowly moving fluids!'* (Explains airplane wing lift, curving baseballs, sailboats sailing into the wind, and chimney draft).\n• **Bernoulli's Equation (Consequence of Conservation of Energy per Unit Volume):**\n  **P + ½ρv² + ρgy = constant**\n  **P₁ + ½ρv₁² + ρgy₁ = P₂ + ½ρv₂² + ρgy₂**\n  - In a **horizontal pipe (y₁ = y₂)**: **P₁ + ½ρv₁² = P₂ + ½ρv₂²** (so wherever the pipe narrows, speed **v increases** and pressure **P DECREASES**!).",
+            "om": "• **Bernoulli's Principle (Conservation of Energy — Fuula 74–75)**:\n  - Bakka saffisni dhangala'oo **DABALUTTI**, dhiibbaan (pressure) ni **HIR'ATA**!\n  - **P₁ + ½ρv₁² + ρgy₁ = P₂ + ½ρv₂² + ρgy₂ = constant**.",
+            "am": "• **የበርኑሊ መርህና እኩልታ (Conservation of Energy — ገጽ 74–75)**፦\n  - የፈሳሹ ፍጥነት **በሚጨምርበት** ቦታ ግፊቱ (pressure) **ይቀንሳል**!\n  - **P₁ + ½ρv₁² + ρgy₁ = P₂ + ½ρv₂² + ρgy₂ = constant**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the two conservation laws in Fluid Dynamics:\n• **Equation of Continuity (A₁v₁ = A₂v₂)** expresses **Conservation of MASS**!\n• **Bernoulli's Equation (P + ½ρv² + ρgy = constant)** expresses **Conservation of ENERGY**!",
+          "om": "🦅 Furtuu Qormaataa: **Equation of Continuity** = **Conservation of MASS**; **Bernoulli's Equation** = **Conservation of ENERGY**!",
+          "am": "🦅 የፈተና ቁልፍ፦ **Equation of Continuity** = **Conservation of MASS**፤ **Bernoulli's Equation** = **Conservation of ENERGY**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'When water flows through a horizontal pipe into a narrower constriction, the water pressure increases because the water is squeezed into a smaller area.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Bishaan ujummoo dalgee keessa yaa'u yeroo gara kutaa dhiphaatti seenu, dhiibbaan (pressure) bishaanichaa ni dabala.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በአግድም ቧንቧ ውስጥ የሚፈስ ውኃ ወደ ጠባብ ክፍል ሲገባ፣ ውኃው ስለሚጨነቅ ግፊቱ (pressure) ይጨምራል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): By the **Continuity Equation (A₁v₁ = A₂v₂)**, when the pipe narrows (A₂ < A₁), the water speed **INCREASES (v₂ > v₁)**. Then by **Bernoulli's Equation (P₁ + ½ρv₁² = P₂ + ½ρv₂²)**, since ½ρv₂² increased, the fluid pressure **P₂ DECREASES**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Ujummoon yeroo dhiphatu (A₂ < A₁), saffisni **v₂ ni dabala**; Seera Bernoulli'tiin immoo bakka saffisni dabalutti **dhiibbaan P₂ ni HIR'ATA**!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ቧንቧው ሲጠብ (A₂ < A₁) በContinuity Equation መሠረት ፍጥነቱ **v₂ ይጨምራል**፤ በBernoulli እኩልታ መሠረት ደግሞ ፍጥነት ሲጨምር **ግፊቱ P₂ ይቀንሳል**!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Bulk Modulus, Archimedes & Continuity/Bernoulli",
+        "prompt": {
+          "en": "(1) Which elastic modulus applies to both solids and liquids? (2) State Archimedes' apparent-weight formula for object density ρ₀. (3) If a pipe's diameter is halved (d₂ = ½d₁), how does the fluid speed v₂ change?",
+          "om": "(1) Elastic modulus kamtu jajjaboo fi dhangala'oo lamaaniifuu hojjeta? (2) Foormulaa Archimedes kan rukkinna ρ₀ himi. (3) Diyaameetiriin ujummoo walakkaatti yoo hir'ate (d₂ = ½d₁), saffisni v₂ akkam ta'a?",
+          "am": "(1) ለጠጣርም ሆነ ለፈሳሽ የሚሠራው Elastic modulus የቱ ነው? (2) የአካልን እፍጋት ρ₀ መፈለጊያ የአርኪሜድስ ቀመር ጥቀስ። (3) የቧንቧ ዲያሜትር በግማሽ ቢቀንስ (d₂ = ½d₁) ፍጥነቱ v₂ ምን ይሆናል?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Bulk Modulus (B = -ΔP / [ΔV/V₀])**.\n(2) **ρ₀ = ρ_fluid × [W_air / (W_air - W_sub)]**.\n(3) Since v₂ = v₁(d₁/d₂)², halving the diameter increases the speed by **2² = 4 times (v₂ = 4v₁)**!",
+          "om": "✅ (1) **Bulk Modulus (B)**.\n(2) **ρ₀ = ρ_fluid × [W_air / (W_air - W_sub)]**.\n(3) **Dachaa 4 dabala (v₂ = 4v₁)**!",
+          "am": "✅ (1) **Bulk Modulus (B)**።\n(2) **ρ₀ = ρ_fluid × [W_air / (W_air - W_sub)]**።\n(3) **በ4 እጥፍ ይጨምራል (v₂ = 4v₁)**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

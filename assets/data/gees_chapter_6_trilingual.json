@@ -1,0 +1,222 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 6: Soils, Natural Vegetation and Wildlife Resources of Ethiopia and the Horn",
+      "om": "Boqonnaa 6: Biyyee, Biqiloota Uumamaa fi Bineensota Bosonaa Itoophiyaa",
+      "am": "ምዕራፍ 6፡ የኢትዮጵያና የአፍሪካ ቀንድ የአፈር፣ የተፈጥሮ ዕፅዋት እና የዱር እንስሳት ሀብት"
+    },
+    "mission": {
+      "en": "Master Soil Composition (45% mineral, 5% organic, 20–30% water & air), 3 Weathering Types, FAO's 6 Major Soil Groups in Ethiopia (Nitosols/Acrisols, Vertisols, Lithosols/Cambisols/Regosols, Xerosols/Yermosols/Solanchaks, Fluvisols, Luvisols), 3 Types of Soil Degradation & 2 Control Measures, the 5 Natural Vegetation Belts (Afro-Alpine Giberra/Asta, Forests, Woodland Savannah, Steppe, Semi-Desert), and Ethiopia's 5 Wildlife Groups & National Parks.",
+      "om": "Qabiyyee Biyyee (45% mineral, 5% organic, 20–30% water & air), Gosoota Weathering 3n, Gareewwan Biyyee Itoophiyaa 6n (Nitosols/Acrisols, Vertisols, Lithosols/Cambisols/Regosols, Xerosols/Yermosols/Solanchaks, Fluvisols, Luvisols), Miidhaa Biyyee 3n, Biqiloota Uumamaa 5n (Giberra/Asta), fi Bineensota Bosonaa (Walia Ibex, Nyala, Gelada, Semien Fox) fi Paarkiiwwan Biyyaalessaa 21n sirriitti hubadhu.",
+      "am": "የአፈር ይዘትን (45% ማዕድን፣ 5% ኦርጋኒክ፣ 20–30% ውኃና አየር)፣ 3ቱን የአለት መፈረካከስ (Weathering) ዓይነቶች፣ 6ቱን የኢትዮጵያ ዋና የአፈር ዓይነቶች፣ 3ቱን የአፈር መጎዳት ዓይነቶችና የጥበቃ ዘዴዎች፣ 5ቱን የተፈጥሮ ዕፅዋት ክልሎች (ጅብራ/አስታ) እና የኢትዮጵያን ብርቅዬ የዱር እንስሳትና 21 ብሔራዊ ፓርኮች በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 6 is one of the highest-yield chapters on both the Haramaya University Final Exam and the HU Natural Science COC Entrance Exam! On the 2021 and 2022 HU COC Entrance exams, questions directly tested Xerosols/Yermosols/Solanchaks (desert soils high in salt, low in organic matter, rich in phosphorus & potash), Vertisols (heavy clay that swells when wet and cracks when dry), and Nitosols (reddish-brown highland soils leached of soluble minerals but rich in iron and aluminum)!",
+      "om": "Boqonnaan 6 qormaata Final fi COC Seensaa Yuunivarsiitii Haramaayaa irratti gaaffilee hedduu qaba! Qormaata COC HU 2021 fi 2022 irratti Xerosols/Yermosols/Solanchaks (biyyee gammoojjii ashaboo baay'ee qabu), Vertisols (biyyee suphee jiidhaan dhiita'ee gogaan baqaqu), fi Nitosols (biyyee diimaa-magaala baddaa kan sibiila/iron fi aluminiyeemiin badhaadhe) kallattiin gaafatamaniiru!",
+      "am": "ምዕራፍ 6 በሐረማያ ዩኒቨርሲቲ የፋይናል እና የCOC መግቢያ ፈተናዎች ላይ በብዛት የሚጠየቅ ምዕራፍ ነው! በ2021 እና 2022 የCOC ፈተናዎች ላይ Xerosols/Yermosols/Solanchaks (የበረሃ አፈር)፣ Vertisols (ሲረጥብ የሚያብጥና ሲደርቅ የሚሰነጣጠቅ የሸክላ አፈር) እና Nitosols (በብረትና አሉሚኒየም የበለጸገ ቀይ-ቡናማ የደጋ አፈር) በቀጥታ ተጠይቀዋል!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌱",
+        "title_en": "1. Soil Composition (45/5/20–30), 5 Soil-Forming Factors & 3 Weathering Types",
+        "title_om": "1. Qabiyyee Biyyee (45/5/20–30), Factoroota 5n fi Gosoota Weathering 3n",
+        "title_am": "1. የአፈር ይዘት (45/5/20–30)፣ 5ቱ የአፈር መፈጠር ምክንያቶች እና 3ቱ የWeathering ዓይነቶች"
+      },
+      {
+        "icon": "🪨",
+        "title_en": "2. FAO's 6 Major Soil Groups in Ethiopia & Soil Degradation / Conservation",
+        "title_om": "2. Gareewwan Biyyee Itoophiyaa 6n (FAO) fi Miidhaa / Eegumsa Biyyee",
+        "title_am": "2. 6ቱ የኢትዮጵያ ዋና የአፈር ቡድኖች (FAO) እና የአፈር መጎዳትና ጥበቃ"
+      },
+      {
+        "icon": "🌲",
+        "title_en": "3. The 5 Natural Vegetation Belts of Ethiopia, Degradation & Conservation",
+        "title_om": "3. Naannolee Biqiloota Uumamaa Itoophiyaa 5n, Miidhaa fi Eegumsa Bosonaa",
+        "title_am": "3. 5ቱ የኢትዮጵያ የተፈጥሮ ዕፅዋት ክልሎች፣ መመናመንና ጥበቃ"
+      },
+      {
+        "icon": "🦌",
+        "title_en": "4. Wildlife Resources of Ethiopia: Endemic Species, 5 Animal Groups & 21 National Parks",
+        "title_om": "4. Bineensota Bosonaa Itoophiyaa: Gosoota Endemic, Garee 5n fi Paarkiiwwan 21n",
+        "title_am": "4. የኢትዮጵያ የዱር እንስሳት ሀብት፦ ብርቅዬ እንስሳት፣ 5ቱ ምድቦች እና 21 ብሔራዊ ፓርኮች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2021 & 2022 COC Entrance Exam!)",
+      "question": {
+        "en": "On the Haramaya University Natural Science Entrance (COC) Exam, a question asked: 'Which group of Ethiopian soils is found in arid and semi-arid desert areas (like Afar and Ogaden), characterized by high salt content, low organic/humus content, and poor nitrogen, but rich in phosphorus and potash?'",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa irratti: 'Gareen biyyee Itoophiyaa naannoo gammoojjii gogaa (akka Afar fi Ogaden) keessatti argamu, kan ashaboo (salt) baay'ee fi organic/humus xiqqaa qabu, garuu phosphorus fi potash'dhaan badhaadhe kami?'",
+        "am": "በሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ላይ፦ 'በደረቅና ከፊል ደረቅ የበረሃ አካባቢዎች (እንደ አፋርና ኦጋዴን) የሚገኝ፣ ከፍተኛ የጨው መጠንና ዝቅተኛ የኦርጋኒክ/ብስባሽ ይዘት ያለው፣ ነገር ግን በፎስፎረስና በፖታሽ የበለጸገው የአፈር ቡድን የቱ ነው?'"
+      },
+      "options": [
+        "A) Nitosols and Acrisols",
+        "B) Vertisols",
+        "C) Xerosols, Yermosols and Solanchaks",
+        "D) Fluvisols and Luvisols"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (**Xerosols, Yermosols and Solanchaks**)! On Module Page 74, these desert/dry steppe soils have high salt content and low organic/nitrogen content, but are rich in phosphorus and potash. **Yermosols** are even drier than Xerosols, and **Solanchaks** are saline soils in high-evaporation salty plains like Afar (badly managed irrigation can turn soils into Solanchaks)!",
+        "om": "✅ Deebii Sirrii: C (**Xerosols, Yermosols and Solanchaks**)! Fuula 74 moojulii irratti biyyeen gammoojjii kunniin ashaboo olaanaa fi humus/nitrogen xiqqaa qabu, garuu phosphorus fi potash'dhaan badhaadhoodha! **Solanchaks** biyyee ashaboo dirree Afar keessatti argamudha!",
+        "am": "✅ ትክክለኛ መልስ፡ C (**Xerosols, Yermosols and Solanchaks**)! በሞጁሉ ገጽ 74 መሠረት እነዚህ የበረሃ አፈሮች ከፍተኛ የጨው መጠንና ዝቅተኛ ኦርጋኒክ/ናይትሮጅን ያላቸው ሲሆኑ በፎስፎረስና ፖታሽ ግን የበለጸጉ ናቸው! **Solanchaks** በአፋር ጨዋማ ሜዳዎች የሚገኙ ጨዋማ አፈሮች ናቸው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch6_l1",
+        "title": {
+          "en": "Lesson 1: Soil Composition, 5 Soil-Forming Factors & 3 Types of Weathering",
+          "om": "Barnoota 1: Qabiyyee Biyyee, Factoroota 5n fi Gosoota Weathering 3n",
+          "am": "ትምህርት 1፡ የአፈር ይዘት፣ 5ቱ የአፈር መፈጠር ምክንያቶች እና 3ቱ የWeathering ዓይነቶች"
+        },
+        "real_life_hook": {
+          "en": "🥧 The Soil Pie Chart (Module Page 71): Every Haramaya student must know the exact percentages of the 4 components of soil:\n• **Weathered Mineral Materials** = **45%**\n• **Organic Matter** = **5%**\n• **Air** = **20–30%**\n• **Water** = **20–30%**!",
+          "om": "🥧 Qabiyyee Biyyee 4n Dhibbeentaadhaan (%) (Fuula 71):\n• **Weathered Mineral Materials (Albuuda)** = **45%**\n• **Organic Matter (Wantoota Lubbu-qabeeyyii)** = **5%**\n• **Air (Qilleensa)** = **20–30%**\n• **Water (Bishaan)** = **20–30%**!",
+          "am": "🥧 4ቱ የአፈር ይዘቶች በመቶኛ (%) (ገጽ 71)፦\n• **የተፈረካከሱ ማዕድናት (Mineral Materials)** = **45%**\n• **ኦርጋኒክ ነገሮች (Organic Matter)** = **5%**\n• **አየር (Air)** = **20–30%**\n• **ውኃ (Water)** = **20–30%**!"
+        },
+        "key_points": [
+          {
+            "badge": "🌱 6.2.1 Soil Composition, 5 Soil-Forming Factors & 3 Types of Weathering",
+            "en": "• Soil Composition: Weathered mineral materials (**45%**), organic matter (**5%**), air (**20–30%**), and water (**20–30%**).\n• 5 Factors of Soil Formation: (1) Parent material, (2) Climate, (3) Topography, (4) Living organisms, and (5) Time.\n• 3 Types of Weathering (Breakdown of rocks at Earth's surface — Page 71):\n  1. **Mechanical (Physical) Weathering:** Physical disintegration decreasing rock size *without* altering chemical composition (caused by differential heating/cooling, ice expansion, or **abrasion** by sediment-laden water/wind).\n  2. **Biological Weathering:** Weakening and disintegration of rock by **plants, animals, and microbes** (plant roots exerting physical pressure; microbes altering rock chemical composition).\n  3. **Chemical Weathering:** Modification of the chemical and mineralogical composition of rock via **6 processes: hydrolysis, oxidation, reduction, hydration, carbonation, and solution**.\n• Two Basic Soil Properties (Page 72):\n  - **Physical Properties:** Texture, structure, porosity (control air and water movement).\n  - **Chemical Properties:** Availability of minerals, electrical conductivity, **soil pH** (affect biological activity and nutrient dynamics).",
+            "om": "• Factoroota Uumama Biyyee 5n: Parent material, Climate, Topography, Living organisms, fi Time.\n• Gosoota Weathering 3n (Fuula 71):\n  1. **Mechanical (Physical) Weathering**: Qabiyyee keemikaalaa osoo hin jijjiirin dhagaa caccabsuu (ho'aa fi qorra, cabbii, fi **abrasion**).\n  2. **Biological Weathering**: Hidda biqilootaa, bineensotaa fi maayikiroobotaan dhagaa laaffisuu.\n  3. **Chemical Weathering**: Qabiyyee keemikaalaa dhagaa jijjiiruu (**hydrolysis, oxidation, reduction, hydration, carbonation, fi solution**).\n• Amaloota Biyyee 2n: **Physical properties** (texture, structure, porosity) vs. **Chemical properties** (minerals, electrical conductivity, **soil pH**).",
+            "am": "• 5ቱ የአፈር መፈጠር ምክንያቶች፦ መነሻ አለት (Parent material)፣ የአየር ንብረት (Climate)፣ መልክዓ ምድር (Topography)፣ ሕያዋን ፍጡራን እና ጊዜ (Time)።\n• 3ቱ የWeathering ዓይነቶች (ገጽ 71)፦\n  1. **Mechanical (Physical) Weathering**፦ ኬሚካላዊ ይዘቱን ሳይቀይር አለቱን መፈረካከስ (በሙቀትና ቅዝቃዜ፣ በበረዶ እና በፍጭት/**abrasion**)።\n  2. **Biological Weathering**፦ በዕፅዋት ሥሮች፣ በእንስሳትና በጥቃቅን ዘአካላት (microbes) አማካኝነት።\n  3. **Chemical Weathering**፦ የአለቱን ኬሚካላዊ ይዘት መቀየር (**hydrolysis, oxidation, reduction, hydration, carbonation, እና solution**)።\n• 2ቱ የአፈር ባህሪያት፦ **አካላዊ (Physical)** (texture, structure, porosity) እና **ኬሚካላዊ (Chemical)** (minerals, electrical conductivity, **soil pH**)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Unlike residual soils, **Alluvial soils** do NOT share the minerals of the underlying rock where they sit—because they were transported from elsewhere by running water (Page 72)!",
+          "om": "🦅 Furtuu Qormaataa: Biyyeen **Alluvial soils** bishaan yaa'uun bakka biraa irraa waan fidamaniif dhagaa jala isaanii jiru waliin wal-hin fakkaatan (Fuula 72)!",
+          "am": "🦅 የፈተና ቁልፍ፦ **የደለል አፈሮች (Alluvial soils)** በወራጅ ውኃ ከሌላ ቦታ ተጠርገው የመጡ ስለሆኑ ከሥራቸው ካለው አለት ጋር ተመሳሳይ ማዕድን የላቸውም (ገጽ 72)!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch6_l2",
+        "title": {
+          "en": "Lesson 2: FAO's 6 Major Soil Groups in Ethiopia & Soil Degradation / Conservation",
+          "om": "Barnoota 2: Gareewwan Biyyee Itoophiyaa 6n (FAO) fi Miidhaa / Eegumsa Biyyee",
+          "am": "ትምህርት 2፡ 6ቱ የኢትዮጵያ ዋና የአፈር ቡድኖች (FAO) እና የአፈር መጎዳትና ጥበቃ"
+        },
+        "real_life_hook": {
+          "en": "🧱 Why Are Vertisols So Hard to Plough, Even Though They Are Chemically Rich? (Module Page 73): **Vertisols** are heavy clay soils that **swell and become sticky when wet**, and **crack deeply when dry**! They have **very high natural chemical fertility**, but their heavy clay physical structure makes them extremely difficult to manage!",
+          "om": "🧱 Vertisols Keemikaalaan Badhaadhaa Ta'ee Maaliif Qonnaaf Ulfaata? (Fuula 73): **Vertisols** biyyee suphee ulfaataa (heavy clay) kan **yeroo jiidhu dhiita'uu (swells)** fi **yeroo gogu baqaqu (cracks)** dha! Keemikaalaan baay'ee gabbataa ta'us, qotuuf rakkisaadha!",
+          "am": "🧱 ቨርቲሶል (Vertisols) በኬሚካል ለም ሆኖ ሳለ ለእርሻ ለምን አስቸጋሪ ሆነ? (ገጽ 73)፦ **Vertisols** ከባድ የሸክላ አፈር (heavy clay) ስለሆነ **ሲረጥብ ያብጣል/ይጣበቃል (swells)**፣ **ሲደርቅ ደግሞ ይሰነጣጠቃል (cracks)**!"
+        },
+        "key_points": [
+          {
+            "badge": "🪨 6.2.2 The 6 Major Soil Groups of Ethiopia (FAO Classification — Page 72–75)",
+            "en": "• FAO identified **18 soil associations** in Ethiopia (11 cover **87.4%** of the land), grouped into **6 major soil groups**:\n1. **Nitosols and Acrisols:**\n   - **Nitosols:** Develop on gently sloping highland ground from trap series volcanics; strongly weathered but **far more productive** than most tropical soils. Heavy rainfall causes **leaching**—making Nitosols poor in soluble minerals (potassium, calcium) and **rich in non-soluble iron and aluminum** (giving them a **reddish-brown color** from ferric oxides!). Dominant in Wellega, Kaffa, Illuababora, Central/Southern/Eastern highlands.\n   - **Acrisols:** Inherently **infertile** tropical soils that degrade very quickly; lost most base nutrients (found in high-rainfall pockets of SW highlands).\n2. **Vertisols:**\n   - Heavy clay soils that **swell when wet and crack when dry**. Very high natural chemical fertility, but difficult to manage. Found in Gojjam, Shewa, Arsi, Bale, and central Hararghe.\n3. **Lithosols, Cambisols and Regosols:**\n   - Found on **rugged topography and steep slopes** with little pedogenic (soil-forming) development. Young, shallow, coarse-textured with **low water-holding capacity** and limited agricultural use (left for grazing). Found in rugged Central Highlands, Rift Valley escarpments, W. Hararghe, Danakil, and E. Ogaden.\n4. **Xerosols, Yermosols and Solanchaks (Desert / Dry Steppe Soils):**\n   - High salt content, low organic/humus and nitrogen, but **rich in phosphorus and potash** (fertile if irrigated).\n   - **Xerosols:** Desert soils prone to wind erosion and soluble salts (Ogaden & NE escarpments).\n   - **Yermosols:** Even drier and more problematic than Xerosols (Ogaden & Afar).\n   - **Solanchaks:** Saline soils in high-evaporation areas (**salty plains of Afar**; badly managed irrigation turns soils into Solanchaks!).\n5. **Fluvisols:**\n   - Develop on flat ground from **recent alluvial (fluvial/river, marine, lacustrine) deposits** in lower valleys/depressions (lower Omo, Awash, Abay, Baro-Akobo plains, Rift Valley lakes). Prized for intensive/irrigation agriculture because **their fertility is continuously renewed** by new sediment deposition!\n6. **Luvisols:**\n   - Develop where **pronounced wet and dry seasons alternate** (moderate leaching, associated with Nitosols). Good chemical nutrients—among the **best agricultural soils in the tropics** (Lake Tana area, N/C/E Highlands, S. lowlands).",
+            "om": "• **Gareewwan Biyyee Itoophiyaa 6n (FAO — Fuula 72–75)**:\n  1. **Nitosols** (baddaa rooba guddaa; leaching irraa kan ka'e **iron fi aluminum** baay'ee qaba -> halluu **diimaa-magaala / reddish-brown**; qonnaaf gaarii: Wellega, Kaffa, Illuababora) vs. **Acrisols** (biyyee hin gabbatin / infertile).\n  2. **Vertisols** (biyyee suphee/clay: jiidhaan ni dhiita'a, gogaan ni baqaqa; keemikaalaan gabbataa — Gojjam, Shewa, Arsi, Bale).\n  3. **Lithosols, Cambisols & Regosols** (lafa hallayyaa fi rakkisaa irratti; haphii fi bishaan hin qabatu).\n  4. **Xerosols, Yermosols & Solanchaks** (biyyee gammoojjii: ashaboo baay'ee, humus/nitrogen xiqqaa, **phosphorus fi potash** baay'ee; **Solanchaks** = biyyee ashaboo Afar).\n  5. **Fluvisols** (kuufama bishaan lagaa/haroo haaraa — Omo, Awash, Abay, Baro; yeroo hunda haaromsama!).\n  6. **Luvisols** (iddoo waqtiin jiidhaa fi gogaan wal-jijjiirutti argama — Lake Tana, Highlands).",
+            "am": "• **6ቱ የኢትዮጵያ ዋና የአፈር ቡድኖች (FAO — ገጽ 72–75)**፦\n  1. **Nitosols** (በዝናባማ ደጋማ ቦታዎች፤ በመታጠብ/leaching ምክንያት በ**ብረትና አሉሚኒየም [iron & aluminum]** የበለጸገ -> **ቀይ-ቡናማ ቀለም**፤ ለእርሻ ምቹ፦ ወለጋ፣ ከፋ፣ ኢሉአባቦራ) እና **Acrisols** (ለም ያልሆነ አፈር)።\n  2. **Vertisols** (ከባድ የሸክላ አፈር/ወልቃ አፈር፦ ሲረጥብ የሚያብጥና ሲደርቅ የሚሰነጣጠቅ፤ በኬሚካል ለም — ጎጃም፣ ሸዋ፣ አርሲ፣ ባሌ)።\n  3. **Lithosols, Cambisols & Regosols** (በዳገታማና ወጣ ገባ መሬት ላይ የሚገኝ ስስና ውኃ የማይቋጥር አፈር)።\n  4. **Xerosols, Yermosols & Solanchaks** (የበረሃ አፈር፦ ከፍተኛ ጨው፣ ዝቅተኛ ኦርጋኒክ/ናይትሮጅን፣ በ**ፎስፎረስና ፖታሽ** የበለጸገ፤ **Solanchaks** = የአፋር ጨዋማ አፈር)።\n  5. **Fluvisols** (በወንዞችና ሐይቆች ደለል የተፈጠረ ለም አፈር — ኦሞ፣ አዋሽ፣ ዓባይ፣ ባሮ)።\n  6. **Luvisols** (እርጥብና ደረቅ ወቅቶች በሚፈራረቁበት አካባቢ የሚገኝ ምርጥ የእርሻ አፈር — ጣና ዙሪያና ደጋማ ቦታዎች)።"
+          },
+          {
+            "badge": "⚠️ 6.2.2 Soil Degradation (3 Types; 42 Tons/ha/yr) & 6.2.3 Erosion Control (2 Types)",
+            "en": "• Soil Degradation in Ethiopia: Average of **42 tons per hectare of soil is eroded annually** in Ethiopia!\n• 3 Major Types of Soil Degradation (Page 76–77):\n  1. **Physical Degradation:** (a) **Compaction** (elimination of structural pores causing accelerated runoff) and (b) **Soil Erosion** (3-phase process: **detachment ➔ transportation ➔ deposition**).\n  2. **Biological Degradation:** Reduction in organic matter, decline in biomass carbon, and decrease in soil fauna (more severe in the **tropics** than temperate zones due to high soil/air temperatures).\n  3. **Chemical Degradation:** Nutrient depletion, excessive leaching of cations causing a **decline in soil pH (acidification)**, and toxic chemical buildup.\n• 2 Major Soil Erosion Control Mechanisms (Page 77):\n  A. **Biological Control Measures:** Vegetative strips, plantation, and reforestation (prevents splash erosion, reduces runoff velocity, increases infiltration).\n  B. **Physical (Structural) Control Measures:** **Terracing, check dams, gabions, trenches, contour ploughing, and soil bunds**.",
+            "om": "• Itoophiyaa keessatti waggaatti giddu-galeessaan biyyeen **toonii 42 heektaara tokko irraa (42 tons/ha)** harama!\n• Gosoota Soil Degradation 3n:\n  1. **Physical Degradation**: **Compaction** fi **Soil Erosion** (sadarkaa 3: *detachment ➔ transportation ➔ deposition*).\n  2. **Biological Degradation**: Hir'achuu organic matter fi lubbu-qabeeyyii biyyee (sababa ho'aatiin naannoo **tropics** keessatti cimaadha!).\n  3. **Chemical Degradation**: Dhumuu albuudaa fi gadi-bu'uu **soil pH**.\n• Maloota Eegumsa Biyyee 2n:\n  - **Biological Control**: Biqiloota dhaabuu (vegetative strips, reforestation).\n  - **Physical Control**: **Terracing (daagaa), check dams, gabion, trenches, contour ploughing, fi soil bunds**.",
+            "am": "• በኢትዮጵያ በየዓመቱ በአማካይ በሄክታር **42 ቶን አፈር (42 tons/ha)** ይሸረሸራል!\n• 3ቱ የአፈር መጎዳት (Degradation) ዓይነቶች፦\n  1. **Physical Degradation**፦ መጠቅጠቅ (**Compaction**) እና መሸርሸር (**Soil Erosion** — 3 ደረጃዎች፦ *detachment ➔ transportation ➔ deposition*)።\n  2. **Biological Degradation**፦ የኦርጋኒክ ነገሮች መቀነስ (በከፍተኛ ሙቀት ምክንያት በ**ሞቃታማ አካባቢዎች/tropics** ይበልጥ የከፋ ነው!)።\n  3. **Chemical Degradation**፦ የንጥረ ነገሮች መሟጠጥና የ**soil pH** መቀነስ።\n• 2ቱ የአፈር ጥበቃ ዘዴዎች፦\n  - **Biological Control**፦ ዛፍ መትከል (reforestation, vegetative strips)።\n  - **Physical Control**፦ **እርከን መሥራት (terracing)፣ ቼክ ዳም (check dams)፣ ጋቢዮን (gabion)፣ አግድም ማረስ (contour ploughing) እና የአፈር ክትር (soil bunds)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Reddish-brown leached highland soil rich in iron/aluminum = **Nitosols**.\n• Heavy clay that swells when wet & cracks when dry = **Vertisols**.\n• Alluvial river/lake soil continuously renewed = **Fluvisols**.\n• Desert saline soils rich in phosphorus & potash = **Xerosols, Yermosols, Solanchaks**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Halluu diimaa-magaala (iron & aluminum) = **Nitosols**.\n• Suphee dhiita'uu fi baqaqu = **Vertisols**.\n• Kuufama lagaa haaromsamu = **Fluvisols**.\n• Biyyee gammoojjii/ashaboo = **Xerosols, Yermosols, Solanchaks**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• ቀይ-ቡናማ በብረትና አሉሚኒየም የበለጸገ = **Nitosols**።\n• ሲረጥብ የሚያብጥና ሲደርቅ የሚሰነጣጠቅ = **Vertisols**።\n• በወንዝ ደለል የሚታደስ = **Fluvisols**።\n• የበረሃና ጨዋማ አፈር = **Xerosols, Yermosols, Solanchaks**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch6_l3",
+        "title": {
+          "en": "Lesson 3: The 5 Natural Vegetation Belts of Ethiopia, Degradation & Conservation",
+          "om": "Barnoota 3: Naannolee Biqiloota Uumamaa Itoophiyaa 5n, Miidhaa fi Eegumsa",
+          "am": "ትምህርት 3፡ 5ቱ የኢትዮጵያ የተፈጥሮ ዕፅዋት ክልሎች፣ መመናመንና ጥበቃ"
+        },
+        "real_life_hook": {
+          "en": "🌿 Giberra vs. Asta on Ethiopian Mountains (Module Page 79): Students always get tested on these two indicator plants! In the **Afro-Alpine Region (4,000–4,620m)**, the dominant indicator plant is **Lobelia rhynchopetalum (*Giberra*)**! In the **Sub-Afro-Alpine Region (3,300–4,000m)** right below it, the dominant indicator plant is **Erica arborea (*Asta* / Heather)**!",
+          "om": "🌿 Giberra vs. Asta (Fuula 79 — Qormaata Final Irratti Yeroo Hunda Dhufa!):\n• **Afro-Alpine Region (4,000–4,620m)** keessatti biqiltuun beekamaan **Lobelia rhynchopetalum (*Giberra*)** dha!\n• **Sub-Afro-Alpine Region (3,300–4,000m)** keessatti immoo **Erica arborea (*Asta*)** dha!",
+          "am": "🌿 ጅብራ እና አስታ (ገጽ 79 — የፋይናል ፈተና ተወዳጅ ጥያቄ!)፦\n• በ**Afro-Alpine ክልል (4,000–4,620m)** ውስጥ ዋነኛው ዕፅዋት **Lobelia rhynchopetalum (*ጅብራ / Giberra*)** ነው!\n• በ**Sub-Afro-Alpine ክልል (3,300–4,000m)** ውስጥ ደግሞ **Erica arborea (*አስታ / Asta*)** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌲 6.3.1–6.3.2 The 5 Natural Vegetation Belts of Ethiopia (Page 78–81)",
+            "en": "• Overall Plant Diversity: Ethiopia possesses ~**6,000 species of higher plants**, of which **10% are endemic**! Spatial distribution is controlled primarily by **elevation (temperature) and rainfall** (natural vegetation is the single best indicator of climatic conditions).\n• Classified by Altitude into 5 Major Vegetation Belts:\n1. **Afro-Alpine and Sub-Afro-Alpine Region (3,200 – 4,620m; covers 1.3% of Ethiopia — largest extent in Africa! Typical in Bale & Simen Mountains):**\n   - **Afro-Alpine (4,000 – 4,620m):** Temp $\\le 0^\\circ\\text{C}$, precipitation 800–1,500 mm (mostly sleet/snow); tussock grasslands, mosses, lichens. Dominant species: **Lobelia rhynchopetalum (*Giberra*)**.\n   - **Sub-Afro-Alpine (3,300 – 4,000m):** Less extreme; woodland/scrub and wet grasslands. Dominant species: **Erica arborea (*Asta*)**.\n2. **Forest Region (450–3,500m in humid parts; 2,300–3,300m in arid parts; RF 200–2,200 mm):**\n   - **Highland Forests:** *Hagenia abyssinica* (**Kosso**), *Juniperus procera* (**Tid**), *Arundinaria alpina* (**Kerkha** / bamboo), *Podocarpus falcatus* (**Zigba**), *Aningeria adolfi-friedericii* (**Keraro**), and *Olea africana* (**Weyra**).\n   - **Lowland Forests:** **Baphia** + **Gallery (Riverine) Forests** along banks of lower courses of Awash, Wabishebelle, and Ghenale (dominated by *Ficus sur* [**Sholla**] and acacias).\n3. **Woodland Savannah Region (250 – 2,300m; RF 200–1,400 mm; xeromorphic plants):**\n   - (i) **Juniperus Woodland** (1,350–2,200m, RF 500–900 mm): Dominated by *Juniperus procera* (*Tid* — **10–15m tall** in woodlands vs. **3–45m tall** in forests!).\n   - (ii) **Acacia Woodland** (250–2,300m, RF 200–1,000 mm): *Acacia etbaica* (**Grar**), *Acacia mellifera* (**Konter**).\n   - (iii) **Mixed Deciduous Woodland** (300–1,300m, RF 800–1,400 mm): Trees shed leaves during the dry season.\n4 & 5. **Steppe (100 – 1,400m; RF 100–550 mm; 2-month growing period) & Semi-Desert (-130m to 600m; RF 50–300 mm; ≤1-month growing period):**\n   - Alkaline and saline soils; dominated by **xerophytic (drought-resisting) plants** (short shrubs, tufts of grass, acacias, palms near moist watercourses).",
+            "om": "• Itoophiyaan biqiloota ol-aanoo **6,000** qabdi (**10% endemic** dha!).\n• **Naannolee Biqiloota Uumamaa 5n (Fuula 78–81)**:\n  1. **Afro-Alpine (4,000–4,620m -> *Giberra* / Lobelia)** fi **Sub-Afro-Alpine (3,300–4,000m -> *Asta* / Erica)** — Gaarreen Bale fi Simen (1.3% lafa Itoophiyaa).\n  2. **Forest Region**:\n     - *Highland Forests*: **Kosso, Tid, Kerkha, Zigba, Keraro, Weyra**.\n     - *Lowland & Gallery (Riverine) Forests*: **Baphia**, fi qarqara laggeen Awash/Wabishebelle/Ghenale irratti **Sholla (*Ficus sur*)** fi Acacia.\n  3. **Woodland Savannah (250–2,300m)**: (i) *Juniperus woodland* (Tid dheerinni 10–15m), (ii) *Acacia woodland* (Grar, Konter), (iii) *Mixed deciduous woodland* (bonaan baala harcaasu).\n  4 & 5. **Steppe (100–1,400m, RF 100–550 mm)** fi **Semi-Desert (-130m hanga 600m, RF 50–300 mm)**: Biqiloota goginsa dandamatan (**xerophytic plants**).",
+            "am": "• ኢትዮጵያ ወደ **6,000** የሚጠጉ ከፍተኛ የዕፅዋት ዝርያዎች አሏት (**10% ብርቅዬ/endemic** ናቸው!)።\n• **5ቱ የተፈጥሮ ዕፅዋት ክልሎች (ገጽ 78–81)**፦\n  1. **Afro-Alpine (4,000–4,620m -> *ጅብራ* / Lobelia)** እና **Sub-Afro-Alpine (3,300–4,000m -> *አስታ* / Erica)** — በባሌና ስሜን ተራሮች (1.3%)።\n  2. **የደን ክልል (Forest Region)**፦\n     - *የደጋ ደኖች (Highland Forests)*፦ **ኮሶ፣ ጽድ፣ ቀርከሃ፣ ዝግባ፣ ቀረሮ፣ ወይራ**።\n     - *የቆላና የተፋሰስ ደኖች (Lowland & Gallery/Riverine Forests)*፦ **Baphia**፣ እና በአዋሽ፣ ዋቢ ሸበሌና ገናሌ ወንዞች ዳርቻ የሚገኙ **ሾላ (*Ficus sur*)** እና ግራር።\n  3. **Woodland Savannah (250–2,300m)**፦ (i) *Juniperus woodland* (ከ10–15m የሚረዝም ጽድ)፣ (ii) *Acacia woodland* (ግራር፣ ቆንጠር)፣ (iii) *Mixed deciduous woodland* (በበጋ ቅጠላቸውን የሚያረግፉ)።\n  4 & 5. **Steppe (100–1,400m)** እና **Semi-Desert (-130m እስከ 600m)**፦ ድርቅን የሚቋቋሙ ዕፅዋት (**xerophytic plants**)።"
+          },
+          {
+            "badge": "🪓 6.3.3 Vegetation Degradation (40% a Century Ago) & 3 Conservation Approaches",
+            "en": "• Forest Loss: A century ago, forests covered about **40%** of Ethiopia's total land area. Major causes of disappearance: clearing for cultivation, timber exploitation, charcoal/fuelwood cutting, coffee/tea expansion, overgrazing, and rural/urban settlement expansion.\n• 3 Main Approaches to Biodiversity / Forest Conservation (Page 82):\n  1. **Protection:** Designating and managing protected areas (sanctuaries, national parks, community conservation areas).\n  2. **Sustainable Forest Management:** Sustainable harvesting of forest products to provide financial income without destroying the forest.\n  3. **Restoration or Rehabilitation:** Assisting the recovery of a degraded, damaged, or destroyed forest ecosystem back to its original composition, structure, and function.",
+            "om": "• Jaarraa tokko dura bosonni lafa Itoophiyaa **40%** uwwisa ture.\n• **Maloota Eegumsa Bosonaa/Biodiversity 3n (Fuula 82)**:\n  1. **Protection** (Iddoo eegamaa daangessuu — parks, sanctuaries).\n  2. **Sustainable Forest Management** (Haala itti-fufiinsa qabuun fayyadamuu).\n  3. **Restoration or Rehabilitation** (Bosona miidhame ykn bade deebisanii dandamachiisuu).",
+            "am": "• ከአንድ ምዕተ-ዓመት በፊት ደኖች የኢትዮጵያን **40%** መሬት ይሸፍኑ ነበር።\n• **3ቱ የብዝኃ-ሕይወት/ደን ጥበቃ ዘዴዎች (ገጽ 82)**፦\n  1. **Protection (ጥበቃ)**፦ ጥብቅ ቦታዎችን መከለል (ፓርኮች፣ መጠለያዎች)።\n  2. **Sustainable Forest Management**፦ ደኑን ሳይጎዱ በዘላቂነት መጠቀም።\n  3. **Restoration or Rehabilitation (መልሶ ማቋቋም)**፦ የተጎዳን ወይም የወደመን የደን ሥነ-ምኅዳር ወደ ነበረበት መመለስ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Forests along river banks (Awash, Wabishebelle, Ghenale) dominated by *Ficus sur* (*Sholla*) = **Gallery (Riverine) Forests** (classified as **Lowland Forests**!).\n• Assisting the recovery of a degraded/destroyed forest ecosystem = **Restoration / Rehabilitation**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Bosonni qarqara lagaa (*Sholla*) = **Gallery (Riverine) Forests** (Lowland forest jalatti ramadama!).\n• Bosona miidhame deebisanii bayyanachiisuu = **Restoration / Rehabilitation**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• በወንዞች ዳርቻ የሚገኝ ደን (*ሾላ*) = **Gallery (Riverine) Forests** (በቆላ ደን/Lowland forest ይመደባል!)።\n• የተጎዳ ደንን መልሶ ማቋቋም = **Restoration / Rehabilitation**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch6_l4",
+        "title": {
+          "en": "Lesson 4: Wildlife Resources of Ethiopia, 5 Animal Groups & 21 National Parks",
+          "om": "Barnoota 4: Bineensota Bosonaa Itoophiyaa, Gareewwan 5n fi Paarkiiwwan 21n",
+          "am": "ትምህርት 4፡ የኢትዮጵያ የዱር እንስሳት ሀብት፣ 5ቱ ምድቦች እና 21 ብሔራዊ ፓርኮች"
+        },
+        "real_life_hook": {
+          "en": "🦊 Walia Ibex vs. Mountain Nyala & Oldest vs. Largest National Park (Module Pages 82–85):\n• **Walia Ibex** is found in the **Simen Massifs**, while **Mountain Nyala** is found in the **Arsi-Bale Massifs** (and **Gelada Baboon & Semien Fox / Ethiopian Wolf** are found in the highlands)!\n• Looking at Table 6.2 (Page 85): **Awash National Park (1958)** is the **OLDEST** national park in Ethiopia (followed by Simen & Omo in 1959), while **Kafeta Shiraro (5,000 km²)** in Tigray is the **LARGEST** in Table 6.2!",
+          "om": "🦊 Walia Ibex vs. Mountain Nyala & Paarkii Hangafaa vs. Guddaa (Fuula 82–85):\n• **Walia Ibex** gaarreen **Simen** keessatti qofa argama; **Mountain Nyala** immoo gaarreen **Arsi-Bale** keessatti argama!\n• Gabatee 6.2 (Fuula 85) irratti: Paarkiin **HANGAFAA (Oldest)** **Awash National Park (1958)** yoo ta'u, inni **BALLINAAN GUDDAAN** immoo **Kafeta Shiraro (5,000 km²)** dha!",
+          "am": "🦊 ዋሊያ አይቤክስ እና የደጋ አጋዘን (Nyala) እንዲሁም አንጋፋውና ትልቁ ፓርክ (ገጽ 82–85)፦\n• **ዋሊያ አይቤክስ (Walia Ibex)** በ**ስሜን ተራሮች** ብቻ ሲገኝ፣ **የደጋ አጋዘን (Mountain Nyala)** ደግሞ በ**አርሲ-ባሌ ተራሮች** ይገኛል!\n• በሰንጠረዥ 6.2 (ገጽ 85) መሠረት፦ **አንጋፋው (Oldest)** ፓርክ **አዋሽ ብሔራዊ ፓርክ (1958 እ.ኤ.አ.)** ሲሆን፣ **በስፋት ትልቁ** ደግሞ **ቃፍታ ሽራሮ (5,000 ካሬ ኪ.ሜ)** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🦌 6.4.1 Faunal Diversity, Endemic Species & The 5 Major Wildlife Groups",
+            "en": "• Ethiopia's Faunal Diversity & Endemicity (Page 82):\n  - **Birds (Avian):** **860 species** (**16 endemic species** & 2 endemic genera).\n  - **Mammals:** **279 species** (**31 endemic species** & 6 endemic genera).\n  - **Reptiles:** **201 species** (**14 endemic species**).\n  - **Amphibians:** **23 species** (**23 endemic species**).\n  - **Freshwater Fish:** **150 species** (**6 endemic species**).\n• 5 Flagship Endemic Mammals Requiring Urgent Conservation:\n  1. **Walia Ibex** (*Capra walie*) — Simen Massifs.\n  2. **Gelada Baboon** (*Theropithecus gelada*) — Highlands (Simen).\n  3. **Mountain Nyala** (*Tragelaphus buxtoni*) — Arsi-Bale Massifs.\n  4. **Ethiopian Wolf / Semien Fox** (*Canis simensis*) — Highlands (Bale & Simen).\n  5. **Starck's Hare** (*Lepus starcki*).\n• The 5 Major Groups of Wild Animals in Ethiopia (Page 82–83):\n  1. **Common wild animals:** Found in many parts of the country (e.g., hyenas, jackals).\n  2. **Game (lowland) animals:** Herbivores (giraffes, wild asses, zebras) and carnivores (lions, leopards, cheetahs).\n  3. **Tree animals (Arboreals):** Monkeys, colobus monkeys, baboons.\n  4. **A variety of birds:** Clustered in the Rift Valley lakes.\n  5. **Rare (endemic) animals:** Gelada baboon & Semien fox in highlands; Walia ibex in Simen Massifs; Nyala in Arsi-Bale Massifs.",
+            "om": "• Baay'ina Bineensota Itoophiyaa (Fuula 82): Allaattiiwwan (**860** — 16 endemic), Hoosiftoota/Mammals (**279** — **31 endemic**), Munyuuqtoota/Reptiles (**201** — 14 endemic), Amphibians (**23**), fi Qurxummii (**150** — 6 endemic).\n• Hoosiftoota Endemic Ijoo 5n: **Walia Ibex** (*Capra walie* — Simen), **Gelada Baboon** (*Theropithecus gelada*), **Mountain Nyala** (*Tragelaphus buxtoni* — Arsi-Bale), **Ethiopian Wolf / Semien Fox** (*Canis simensis*), fi **Starck's Hare** (*Lepus starcki*).\n• Gareewwan Bineensota Bosonaa 5n: (1) Common wild animals (waraabessa, jeedaloo), (2) Game/lowland animals (satawwaa, harree diidoo, leenca, qeerransa), (3) Tree animals / Arboreals (jaldeessa, qamalee), (4) Birds in Rift Valley lakes, (5) Rare/endemic animals.",
+            "am": "• የኢትዮጵያ የዱር እንስሳት ብዝኃነት (ገጽ 82)፦ አዕዋፍ (**860** — 16 ብርቅዬ)፣ አጥቢዎች/Mammals (**279** — **31 ብርቅዬ**)፣ ተሳቢዎች/Reptiles (**201** — 14 ብርቅዬ)፣ Amphibians (**23**) እና ዓሦች (**150** — 6 ብርቅዬ)።\n• 5ቱ ዋና ብርቅዬ አጥቢ እንስሳት፦ **ዋሊያ አይቤክስ** (*Capra walie* — ስሜን)፣ **ጭላዳ ዝንጀሮ** (*Theropithecus gelada*)፣ **የደጋ አጋዘን** (*Tragelaphus buxtoni* — አርሲ-ባሌ)፣ **ቀይ ቀበሮ** (*Canis simensis*) እና **Starck's Hare** (*Lepus starcki*)።\n• 5ቱ የዱር እንስሳት ምድቦች፦ (1) Common wild animals (ጅብ፣ ቀበሮ)፣ (2) Game/lowland animals (ቀጭኔ፣ የሜዳ አህያ፣ አንበሳ፣ ነብር)፣ (3) የዛፍ ላይ እንስሳት / Arboreals (ጦጣ፣ ጉሬዛ)፣ (4) የስምጥ ሸለቆ ሐይቆች አዕዋፍ፣ (5) ብርቅዬ እንስሳት (Rare animals)።"
+          },
+          {
+            "badge": "🏞️ 6.4.2 Conservation Areas (~100,000 km²), Unique Parks & Challenges",
+            "en": "• Protected Areas Network (~100,000 km² total — Page 83):\n  - **21 major National Parks**, **2 major Wildlife Sanctuaries**, **3 Wildlife Reserves**, **6 Community Conservation Areas**, **2 Wildlife Rescue Centres**, **22 Controlled Hunting Areas**, **2 Botanical Gardens**, and **3 Biosphere Reserves**.\n• Unique National Parks to Memorize (Page 85):\n  1. **Abijatta-Shalla Lakes National Park:** Predominantly a **bird sanctuary** (famous for **flamingos and pelicans**).\n  2. **Omo, Mago, and Gambella National Parks:** Famous for **hippopotamus and crocodiles** in rivers and lakes.\n  3. **Simen and Bale Mountains National Parks:** Home to rare highland endemics (**Walia ibex, Semien fox, Gelada baboon, and Mountain Nyala**).\n  4. **Oldest vs. Largest (Table 6.2):** **Awash NP (est. 1958)** is the oldest; **Simen (412 km²)** and **Omo (3,566 km²)** were established in **1959**; **Kafeta Shiraro (5,000 km²)** is the largest, while **Maze (202 km²)** is the smallest.\n• Major Challenges Facing Protected Areas (Page 86): Limited public awareness, **expansion of human settlement** into parks, resource conflict, overgrazing, illegal wildlife trade, excessive hunting, tourism pressure, mining/construction extraction, and forest fires.",
+            "om": "• Iddoowwan Eegamoo (~100,000 km²): **National Parks 21**, Wildlife Sanctuaries 2, Wildlife Reserves 3, Controlled Hunting Areas 22, Biosphere Reserves 3.\n• Paarkiiwwan Addaa 3n (Fuula 85):\n  1. **Abijatta-Shalla NP**: Iddoo allaattiiwwanii (**bird sanctuary — flamingos & pelicans**).\n  2. **Omo, Mago & Gambella NP**: Roobii (**hippopotamus**) fi naacha (**crocodiles**).\n  3. **Simen & Bale Mountains NP**: Bineensota endemic (**Walia ibex, Semien fox, Gelada baboon, Nyala**).\n  - Paarkii Hangafaa = **Awash (1958)**; Isa Guddaa = **Kafeta Shiraro (5,000 km²)**; Isa Xiqqaa = **Maze (202 km²)**.",
+            "am": "• ጥብቅ ቦታዎች (~100,000 ካሬ ኪ.ሜ)፦ **21 ብሔራዊ ፓርኮች**፣ 2 መጠለያዎች (Sanctuaries)፣ 3 ጥብቅ ቦታዎች (Reserves)፣ 22 የአደን ቦታዎች እና 3 ባዮስፌር ጥብቅ ቦታዎች።\n• 3 ልዩ ብሔራዊ ፓርኮች (ገጽ 85)፦\n  1. **አቢጃታ-ሻላ ብሔራዊ ፓርክ**፦ በዋናነት **የአዕዋፍ መጠለያ (bird sanctuary — ፍላሚንጎና Пеሊካን)**።\n  2. **ኦሞ፣ ማጎ እና ጋምቤላ ፓርኮች**፦ በወንዞችና ሐይቆች ውስጥ በሚገኙ **ጉማሬዎችና አዞዎች (hippopotamus & crocodiles)** ይታወቃሉ።\n  3. **ስሜን እና ባሌ ተራሮች ፓርኮች**፦ የብርቅዬ እንስሳት መገኛ (**ዋሊያ፣ ቀይ ቀበሮ፣ ጭላዳ ዝንጀሮ እና የደጋ አጋዘን**)።\n  - አንጋፋው ፓርክ = **አዋሽ (1958 እ.ኤ.አ.)**፤ ትልቁ = **ቃፍታ ሽራሮ (5,000 ካሬ ኪ.ሜ)**፤ ትንሹ = **ማዜ (202 ካሬ ኪ.ሜ)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Bird sanctuary park (flamingos & pelicans) = **Abijatta-Shalla NP**.\n• Hippos & crocodiles = **Omo, Mago & Gambella NP**.\n• Monkeys & baboons living in trees = **Arboreals**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Flamingos & Pelicans = **Abijatta-Shalla NP**.\n• Hippos & Crocodiles = **Omo, Mago & Gambella NP**.\n• Bineensota muka irra jiraatan = **Arboreals**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• የፍላሚንጎና ፔሊካን አዕዋፍ መጠለያ = **አቢጃታ-ሻላ ፓርክ**።\n• የጉማሬና አዞ መገኛ = **ኦሞ፣ ማጎ እና ጋምቤላ ፓርኮች**።\n• በዛፍ ላይ የሚኖሩ እንስሳት = **Arboreals**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch6_m1",
+        "claim": {
+          "en": "Myth #1: 'Nitosols and Acrisols are both highly fertile highland soils with identical agricultural productivity.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Nitosols fi Acrisols lamaanuu biyyee baddaa baay'ee gabbatoo fi oomishtummaa qonnaa wal-qixa qabaniidha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'Nitosols እና Acrisols ሁለቱም እኩል የእርሻ ምርታማነት ያላቸው እጅግ ለም የደጋ አፈሮች ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Look at Page 73: While **Nitosols** are far more productive than most other tropical soils, **Acrisols** are among the **most inherently INFERTILE soils of the tropics**, losing their nutrients and degrading chemically and organically very quickly when utilized!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuula 73 ilaali: **Nitosols** biyyee qonnaaf gaarii fi oomishtummaa qabu yoo ta'u, **Acrisols** garuu biyyee uumamaan **HIN GABBATIN (inherently infertile)** fi dafee miidhamudha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በገጽ 73 መሠረት **Nitosols** ለእርሻ ምርታማ ቢሆንም፣ **Acrisols** ግን በተፈጥሮው **ለም ያልሆነ (inherently infertile)** እና ጥቅም ላይ ሲውል በፍጥነት የሚጎዳ አፈር ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Indicator Plants & Endemic Mammals",
+        "prompt": {
+          "en": "(1) Name the dominant plant in the Afro-Alpine (4,000–4,620m) vs. Sub-Afro-Alpine (3,300–4,000m) belt. (2) Where is the Walia Ibex found vs. the Mountain Nyala?",
+          "om": "(1) Biqiltuu beekamaa Afro-Alpine (4,000–4,620m) fi Sub-Afro-Alpine (3,300–4,000m) himi. (2) Walia Ibex fi Mountain Nyala eessatti argamu?",
+          "am": "(1) በAfro-Alpine (4,000–4,620m) እና በSub-Afro-Alpine (3,300–4,000m) የሚገኙትን ዋና ዕፅዋት ጥቀስ። (2) ዋሊያ አይቤክስ እና የደጋ አጋዘን (Mountain Nyala) የት ይገኛሉ?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Afro-Alpine = **Lobelia rhynchopetalum (*Giberra*)**; Sub-Afro-Alpine = **Erica arborea (*Asta*)**.\n(2) Walia Ibex = **Simen Massifs**; Mountain Nyala = **Arsi-Bale Massifs**.",
+          "om": "✅ (1) Afro-Alpine = **Lobelia rhynchopetalum (*Giberra*)**; Sub-Afro-Alpine = **Erica arborea (*Asta*)**.\n(2) Walia Ibex = **Gaarreen Simen**; Mountain Nyala = **Gaarreen Arsi-Bale**.",
+          "am": "✅ (1) Afro-Alpine = **Lobelia rhynchopetalum (*ጅብራ*)**፤ Sub-Afro-Alpine = **Erica arborea (*አስታ*)**።\n(2) ዋሊያ አይቤክስ = **ስሜን ተራሮች**፤ የደጋ አጋዘን (Nyala) = **አርሲ-ባሌ ተራሮች**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,1169 @@
+{
+  "course_code": "ECON 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "econ_ch1_hu_q1_central_problem_adam_smith",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 1–2, Source 1074 Q1",
+        "q": "What is the fundamental or central problem that every economic society faces, and which landmark publication marks the birth of modern economics as a distinct social science discipline?",
+        "options": [
+          "A. The allocation of scarce productive resources to satisfy unlimited human wants; and Adam Smith's 1776 book \"An Inquiry into the Nature and Causes of Wealth of Nations\".",
+          "B. The printing of sufficient paper currency to eradicate poverty; and Karl Marx's 1867 treatise \"Das Kapital\".",
+          "C. The total elimination of market price fluctuations through administrative rationing; and John Maynard Keynes' 1936 \"General Theory\".",
+          "D. The equalization of physical resource endowments across all nations; and David Ricardo's 1817 \"Principles of Political Economy\"."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Central Problem of Economics & Adam Smith (Module Page 1–2): (1) Fundamental Economic Problem: The central problem of economics arises from SCARCITY—human material wants are virtually unlimited, while productive resources (land, labour, capital, entrepreneurship) available to satisfy those wants are strictly limited or finite. Therefore, economics is the study of how society chooses to allocate scarce resources to produce goods and distribute them among individuals. (2) Genesis of Modern Economics: While economic thoughts existed anciently, modern economics was formally born in 1776 with the publication of Adam Smith's monumental book \"An Inquiry into the Nature and Causes of Wealth of Nations\". Adam Smith is widely recognized as the \"Father of Modern Economics\".",
+        "exp_om": "Deebii Sirrii: A! Rakkina Bu'uuraa Ikonoomiksii fi Adam Smith (Fuula 1–2): (1) Rakkina Bu'uuraa: Hawwiin dhala namaa daangaa hin qabu; qabeenyi oomishaa garuu daanga'aa dha (hanqina / scarcity). Ikonoomiksiin akkamitti qabeenya murtaa'aa kanatti fayyadamnee hawwii daangaa hin qabne akka guunnu qorata. (2) Dhaloota Ikonoomiksii Ammayyaa: Ikonoomiksiin bara 1776tti kitaaba Adam Smith \"The Wealth of Nations\" jedhuun dhalate. Adam Smith \"Abbaa Ikonoomiksii Ammayyaa\" jedhama.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢኮኖሚክስ መሠረታዊ ችግር እና አዳም ስሚዝ (ገጽ 1–2)፡ (1) መሠረታዊው ችግር፡ የሰው ልጅ ፍላጎት ወሰን የለውም፤ ፍላጎቱን የሚያሟሉ የምርት ግብዓቶች ግን ውስን (scarcity) ናቸው። ኢኮኖሚክስ ውስን ሀብትን በመጠቀም ያልተገደበውን ፍላጎት እንዴት ማሟላት እንደሚቻል የሚያጠና የማህበራዊ ሳይንስ ዘርፍ ነው። (2) የዘመናዊ ኢኮኖሚክስ አጀማመር፡ በ1776 እ.ኤ.አ. በአዳም ስሚዝ \"The Wealth of Nations\" መጽሐፍ ታተመ። አዳም ስሚዝ \"የዘመናዊ ኢኮኖሚክስ አባት\" ይባላል።"
+      },
+      {
+        "id": "econ_ch1_hu_q2_micro_vs_macroeconomics",
+        "filter": "MID_2016",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 3, Source 1075 Q3",
+        "q": "Which of the following correctly distinguishes Microeconomics from Macroeconomics based on their primary analytical scopes and decision-making units?",
+        "options": [
+          "A. Microeconomics examines individual decision-making units such as households, firms, and single-commodity pricing (e.g., pricing of coffee in Harar or consumer choice); whereas Macroeconomics examines economy-wide aggregates (e.g., national inflation, total unemployment, GDP/GNP, and fiscal/monetary policy).",
+          "B. Microeconomics studies only government ministries; whereas Macroeconomics studies individual retail grocery stores.",
+          "C. Microeconomics focuses exclusively on foreign trade treaties; whereas Macroeconomics analyzes individual consumer budget constraints.",
+          "D. Microeconomics deals with subjective moral philosophies; whereas Macroeconomics is strictly limited to geometry and calculus."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Microeconomics vs. Macroeconomics (Module Page 3): (1) Microeconomics (derived from Greek \"mikros\" = small): Analyzes the economic behavior of individual decision-making units—individual consumers, individual households, individual business firms, and individual markets/industries. Examples: How a consumer decides between tea and coffee, how a firm minimizes cost, and how the price of wheat or teff is determined in a local market. (2) Macroeconomics (derived from Greek \"makros\" = large): Analyzes the aggregate economy as a whole. Examples: Gross Domestic Product (GDP), Gross National Product (GNP), economy-wide inflation rate, national unemployment rate, balance of payments, and government fiscal and monetary policies.",
+        "exp_om": "Deebii Sirrii: A! Maayikiroo fi Maakiroo-ikonoomiksii (Fuula 3): (1) Microeconomics: Qaamolee murtoo kennan dhuunfaa (fakk. maatii tokko, dhaabbata dhuunfaa tokko, gatii bunaa ykn qamadii gabaa Harar keessatti) qorata. (2) Macroeconomics: Waliigala dinagdee biyya tokkoo (fakk. guddina GDP/GNP, sadarkaa hoji-dhabdummaa biyyaalessaa, gatii jireenyaa/inflation, fi imaammata maallaqaa) qorata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ማይክሮ እና ማክሮ ኢኮኖሚክስ (ገጽ 3)፡ (1) ማይክሮ ኢኮኖሚክስ፡ የግለሰቦችን፣ የአባወራዎችን፣ የአንድ ድርጅትን ወይም የአንድን ምርት ዋጋ ውሳኔ (ለምሳሌ በሐረር የቡና ዋጋ አወሳሰን) በጥልቀት ያጠናል። (2) ማክሮ ኢኮኖሚክስ፡ አጠቃላይ የአገር አቀፍ ኢኮኖሚን (ጠቅላላ የአገር ውስጥ ምርት GDP/GNP፣ የዋጋ ግሽበት inflation፣ አገር አቀፍ የሥራ አጥነት መጠን እና የፊስካልና የገንዘብ ፖሊሲ) ያጠናል።"
+      },
+      {
+        "id": "econ_ch1_hu_q3_positive_vs_normative_economics",
+        "filter": "TF",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 4, Source 1075 Q4",
+        "q": "Which of the following statements accurately characterizes the distinction between Positive Economics and Normative Economics?",
+        "options": [
+          "A. Positive economics describes objective facts and cause-and-effect relationships (\"what was, is, or will be\"), which can be tested and verified by empirical data; whereas Normative economics involves subjective value judgments and ethical prescriptions (\"what ought to be\" or \"what should be\", e.g., \"The poor should pay no income tax\"), which cannot be proven true or false by data alone.",
+          "B. Positive economics represents beneficial economic policies; whereas Normative economics represents harmful, recessionary policies.",
+          "C. Positive economics applies only to capitalistic free markets; whereas Normative economics is exclusive to socialist planned economies.",
+          "D. Positive statements can never be validated by historical evidence; whereas Normative statements are universally accepted mathematical axioms."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Positive vs. Normative Economics (Module Page 4): (1) Positive Economics: Deals with factual statements of \"what was, what is, or what will be\". It is purely descriptive, objective, value-free, and can be verified, accepted, or rejected using empirical statistical data. Example: \"An increase in the tax on cigarettes will increase retail cigarette prices.\" (2) Normative Economics: Deals with subjective value judgments of \"what ought to be\" or \"what should be\". It reflects ethical beliefs, social philosophies, and political preferences. Example: \"The government should subsidize bread for low-income university students.\" Because normative statements are opinions, they cannot be settled by factual testing or empirical observation—they are settled by value consensus or political voting.",
+        "exp_om": "Deebii Sirrii: A! Positive fi Normative Economics (Fuula 4): (1) Positive Economics: Dhugaa qabatamaa (\"maaltu ture, maaltu jira, maaltu ta'a\") qorata; ragaa qabatamaa (data) dhaan mirkanaa'uu danda'a. Fakk: \"Gatiin boba'aa yoo dabale, kaffaltiin geejjibaa ni dabala.\" (2) Normative Economics: Yaada dhuunfaa fi qajeelfama naamusaa (\"maal ta'uu qaba / what ought to be\") calaqqisa. Ragaa lakkoofsaatiin soba ykn dhugaa jechuun hin danda'amu. Fakk: \"Hiyyeeyyiin gibira kaffaluu hin qaban.\"",
+        "exp_am": "ትክክለኛ መልስ፡ A! ፖዚቲቭ እና ኖርማቲቭ ኢኮኖሚክስ (ገጽ 4)፡ (1) ፖዚቲቭ ኢኮኖሚክስ፡ ተጨባጭ እውነታዎችን (\"ምን ነበረ፣ ምን አለ፣ ምን ሊሆን ይችላል\") ያጠናል። በመረጃ (ዳታ) ሊረጋገጥ ወይም ውድቅ ሊደረግ ይችላል። ምሳሌ፡ \"የነዳጅ ዋጋ ሲጨምር የትራንስፖርት ታሪፍ ይጨምራል።\" (2) ኖርማቲቭ ኢኮኖሚክስ፡ የግል እሴትንና ፍርዶችን (\"ምን መሆን አለበት / what ought to be\") ያካትታል። በዳታ ሊረጋገጥ አይችልም። ምሳሌ፡ \"መንግስት ለድሃ ተማሪዎች ነፃ ድጎማ መስጠት አለበት።\""
+      },
+      {
+        "id": "econ_ch1_hu_q4_inductive_vs_deductive_reasoning",
+        "filter": "MID_2014",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 4–5",
+        "q": "In the scientific methodology of economic investigation, how are the Inductive and Deductive methods of reasoning distinguished?",
+        "options": [
+          "A. Inductive reasoning moves from particular/specific observed facts to a general economic principle or theory; whereas Deductive reasoning moves from general assumptions or axioms down to specific conclusions and testable hypotheses.",
+          "B. Inductive reasoning proceeds from abstract mathematical axioms to specific cases; whereas Deductive reasoning derives theories from empirical field surveys.",
+          "C. Inductive reasoning is applied solely in macroeconomics; whereas Deductive reasoning is strictly prohibited in microeconomic consumer analysis.",
+          "D. Both inductive and deductive methods reject empirical facts and rely entirely on ideological dogma."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inductive vs. Deductive Economic Methods (Module Page 4–5): (1) Inductive Method (Empirical / Historical Approach): Moves from the specific to the general (Particular → General). Economists collect specific historical observations, conduct experiments or surveys, analyze the empirical data, and formulate a generalized economic law or model. (2) Deductive Method (Analytical / Abstract Approach): Moves from the general to the specific (General → Particular). Economists begin with self-evident general assumptions or axioms (e.g., \"Consumers are rational and seek to maximize utility\"), logically deduce hypotheses or theorems from these premises, and then test those specific predictions against real-world observations.",
+        "exp_om": "Deebii Sirrii: A! Tooftaa Inductive fi Deductive (Fuula 4–5): (1) Tooftaa Inductive (Particular → General): Qabatamaa addaa fi ragaalee lafarraa qorachuun gara seera ykn tiyoorii waliigalaatti guddata. (2) Tooftaa Deductive (General → Particular): Yaada waliigalaa ykn hubannoo duraan tureerraa ka'uun yaada murtaa'aa fi xiqqaa mirkaneessa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢንዳክቲቭ እና ዲዳክቲቭ አስተሳሰብ ዘዴዎች (ገጽ 4–5)፡ (1) ኢንዳክቲቭ ዘዴ (ከተወሰነ ወደ አጠቃላይ / Particular → General)፡ ከተወሰኑ ተጨባጭ እውነታዎችና የዳሰሳ መረጃዎች በመነሳት አጠቃላይ የኢኮኖሚክስ ሕግ ወይም ንድፈ ሐሳብ ማውጣት ነው። (2) ዲዳክቲቭ ዘዴ (ከአጠቃላይ ወደ ተወሰነ / General → Particular)፡ ከአጠቃላይ ግምቶችና መርሆዎች በመነሳት ምክንያታዊ በሆነ መንገድ የተወሰኑ መደምደሚያዎችን ማመንጨት ነው።"
+      },
+      {
+        "id": "econ_ch1_hu_q5_free_vs_scarce_resources_clean_air_trap",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 6, Review Q6 Page 19",
+        "q": "How do economists distinguish between \"free resources\" and \"scarce (economic) resources\", and why does clean fresh air in heavily industrialized or polluted cities classify as an economic good?",
+        "options": [
+          "A. A free resource is available in nature in quantities that exceed human desire at zero price (zero opportunity cost); whereas clean air around heavily polluted cities becomes a scarce economic resource because its supply is limited relative to human demand at zero price, requiring costly pollution control and filtration.",
+          "B. Free resources are manufactured by municipal city halls without cost; and city air is free regardless of toxic pollution levels.",
+          "C. All natural environmental resources are perpetually free goods because nature does not charge a monetary bill.",
+          "D. Clean air is a capital good manufactured exclusively by combustion turbines."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Free vs. Economic Resources & The Clean Air Trap (Module Page 6 & Review Q6 Page 19): (1) Free Resources (Free Goods): Goods provided by nature that are abundant such that the quantity available exceeds human demand at a price of zero. They have zero opportunity cost and carry no market price (e.g., desert sunshine, wilderness air). (2) Scarce Resources (Economic Goods): Goods whose available quantity is less than the desire for them at zero price. Obtaining them requires sacrificing other desirable things (positive opportunity cost). (3) The Clean Air Trap: While ambient air in open rural highlands is a free good, clean fresh air in heavily polluted industrial or urban centers is SCARCE! Maintaining clean breathable air requires investing real economic resources into smog-control equipment, catalytic converters, zoning laws, and air purifiers. Therefore, clean city air is an economic good with an opportunity cost!",
+        "exp_om": "Deebii Sirrii: A! Qabeenya Bilisaa fi Qabeenya Dinagdee (Fuula 6 & 19): (1) Qabeenya Bilisaa (Free Goods): Wanta uumamaan baay'inaan jiru kan gatii malee argamu, kan opportunity cost hin qabne (fakk. aduu). (2) Qabeenya Dinagdee (Economic Goods): Wanta fedhii namaatiin wal-bira qabamee ilaalamuun daanga'aa ta'e (opportunity cost qabu). (3) Qilleensa Qulqulluu Magaalaa: Baadiyyaa keessatti qilleensi bilisa ta'us, magaalota xuraa'an keessatti qilleensa qulqulluu argachuuf maallaqa fi meeshaalee qulqulleessan waan barbaachisuuf qabeenya dinagdee (economic good) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ነፃ ሀብትና የኢኮኖሚክስ ሀብት (ገጽ 6 እና 19)፡ (1) ነፃ ሀብት (Free Goods)፡ በተፈጥሮ በብዛት የሚገኝና ያለ ምንም ዋጋ የሰውን ፍላጎት የሚያረካ (ምንም ዓይነት opportunity cost የሌለው፤ ለምሳሌ የፀሐይ ብርሃን) ነው። (2) የኢኮኖሚክስ ሀብት (Economic Goods)፡ ካለው ፍላጎት አንጻር ውስን የሆነና መስዋዕትነት የሚጠይቅ ነው። (3) በበከሉ ከተሞች ንጹህ አየር፡ በገጠር አየር ነፃ ሀብት ቢሆንም፣ በኢንዱስትሪ በበከሉ ከተሞች ንጹህ አየር ለማግኘት ማጣሪያና ወጪ ስለሚጠይቅ የኢኮኖሚክስ ሀብት (economic good) ይሆናል!"
+      },
+      {
+        "id": "econ_ch1_hu_q6_factors_of_production_rewards",
+        "filter": "COC",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 6",
+        "q": "Which of the following correctly matches the four fundamental factors of production with their respective economic factor rewards (factor payments)?",
+        "options": [
+          "A. Labour earns Wages, Land (natural resources) earns Rent, Capital (man-made physical machinery and tools) earns Interest, and Entrepreneurship (risk-taking and innovation) earns Profit.",
+          "B. Labour earns Rent, Land earns Interest, Capital earns Wages, and Entrepreneurship earns Subsidy.",
+          "C. Labour earns Capital Gains, Land earns Dividend, Capital earns Rent, and Entrepreneurship earns Royalties.",
+          "D. Financial money earns Wages, Factory equipment earns Rent, Labour earns Dividends, and Land earns Interest."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 4 Factors of Production & Factor Payments (Module Page 6): Productive resources (inputs) are grouped into 4 categories: (1) Labour: Human physical and mental efforts exerted in production. Reward = Wages (or Salaries). (2) Land: All natural resources provided by nature (soil, minerals, water, forests). Reward = Rent. (3) Capital: All man-made physical goods used to produce other goods and services (factories, machinery, tools, equipment—NOT money, as money produces nothing directly). Reward = Interest. (4) Entrepreneurship: The human ability that organizes land, labour, and capital, innovates, and assumes business risk. Reward = Normal / Economic Profit.",
+        "exp_om": "Deebii Sirrii: A! Qabxiilee Oomishaa 4 fi Kaffaltii Isaanii (Fuula 6): (1) Hojii (Labour) → Miindaa (Wages) argata; (2) Lafaa fi Qabeenya Uumamaa (Land) → Kiree (Rent) argata; (3) Kaappitaala (Capital - meeshaalee oomishaa kan namaan tolfaman) → Dhala (Interest) argata; (4) Hojii-Uumtummaa (Entrepreneurship - qindeessuu fi balaa fudhachuu) → Bu'aa (Profit) argata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! 4ቱ የምርት ግብዓቶችና ገቢያቸው (ገጽ 6)፡ (1) የሰው ጉልበት (Labour) → ደመወዝ (Wages)፤ (2) መሬትና የተፈጥሮ ሀብት (Land) → ኪራይ (Rent)፤ (3) ካፒታል (Capital - ለምርት የሚያገለግሉ ማሽኖችና ህንጻዎች) → ወለድ (Interest)፤ (4) ሥራ ፈጣሪነት (Entrepreneurship - ማስተባበርና ስጋት መውሰድ) → ትርፍ (Profit) ያገኛሉ።"
+      },
+      {
+        "id": "econ_ch1_hu_q7_scarcity_vs_shortage_distinction",
+        "filter": "MID_2016",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 6, Source 1081 Q5",
+        "q": "What is the crucial theoretical and practical distinction between the economic concepts of \"Scarcity\" and \"Shortage\"?",
+        "options": [
+          "A. Scarcity is a permanent, universal condition caused by the fact that society's productive resources are finite relative to unlimited human wants at zero price; whereas Shortage is a temporary, specific market imbalance where quantity demanded exceeds quantity supplied (Q_d > Q_s) at the prevailing price.",
+          "B. Scarcity exists only during wartime famine; whereas Shortage is an unavoidable law of nature across all eras.",
+          "C. Scarcity can be completely resolved by printing paper currency; whereas Shortage occurs only in pure barter economies.",
+          "D. Scarcity and Shortage are exact economic synonyms referring solely to agricultural crop failure."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Scarcity vs. Shortage Distinction (Module Page 6 & Source 1081 Q5): (1) Scarcity: A universal, perpetual condition of reality. Even in the wealthiest economies (like the USA, Germany, or Japan), resources are scarce because people cannot have everything they desire. It cannot be eliminated by market forces or government action. (2) Shortage (Excess Demand): A specific, short-run disequilibrium condition in a particular market where Quantity Demanded exceeds Quantity Supplied (Q_d > Q_s) at a given price (often caused by government price ceilings set below equilibrium). A shortage CAN be fully eliminated by allowing the market price to rise to equilibrium, whereas scarcity remains forever!",
+        "exp_om": "Deebii Sirrii: A! Hanqina Baramaa (Scarcity) fi Hir'ina Gabaa (Shortage) (Fuula 6): (1) Scarcity: Haala uumamaa yeroo hunda jiru kan qabeenyi daanga'aa ta'e hawwii namaa guutuu dadhabuudha. Biyyi sooreyyiinis qaba; dhabamsiisuun hin danda'amu. (2) Shortage: Haala yeroo gabaabaa gabaa keessatti fedhiin dhiyeessii caalu (Q_d > Q_s) yoo ta'u, gatiin akka gabaatti ol-ka'uun dhabamsiisuun ni danda'ama.",
+        "exp_am": "ትክክለኛ መልስ፡ A! እጥረት (Scarcity) እና የገበያ ጉድለት (Shortage) (ገጽ 6)፡ (1) Scarcity፡ የሰው ልጅ ፍላጎት ካለው ውስን የተፈጥሮ ሀብት በመብለጡ የሚፈጠር ዘላለማዊና ሁለንተናዊ እውነታ ነው (ሀብታም አገራትም ውስጥ አለ)፤ ሊጠፋ አይችልም። (2) Shortage፡ በተወሰነ ገበያ ውስጥ ተፈላጊው መጠን ከቀረበው መጠን ሲበልጥ (Q_d > Q_s) የሚፈጠር ጊዜያዊ ችግር ሲሆን፣ የገበያ ዋጋ ወደ ሚዛን (equilibrium) እንዲያድግ በመፍቀድ በቀላሉ ማጥፋት ይቻላል።"
+      },
+      {
+        "id": "econ_ch1_hu_q8_opportunity_cost_single_next_best_trap",
+        "filter": "TF",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 7, Source 1085 T/F Q4",
+        "q": "Which of the following statements provides the rigorous economic definition of Opportunity Cost and avoids the classic university exam trap?",
+        "options": [
+          "A. Opportunity cost is the value of the SINGLE next-best alternative forgone or sacrificed when making a choice—it is NOT the cumulative sum of all possible rejected alternatives.",
+          "B. Opportunity cost is the total summation of all potential career paths and financial options combined.",
+          "C. Opportunity cost represents exclusively the explicit accounting cash spent on a purchase, ignoring sacrificed time.",
+          "D. Opportunity cost is strictly zero whenever a university student receives a fully funded scholarship."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Opportunity Cost Definition & Trap (Module Page 7 & Source 1085 T/F Q4): (1) Rigorous Definition: Opportunity cost is the value of the next-best alternative forgone when a choice is made. (2) The Classic HU Exam Trap: If a student chooses to attend class, and the alternatives were (a) working a part-time job for 200 Birr, (b) sleeping (valued at 150 Birr), and (c) watching a movie (valued at 100 Birr), the opportunity cost is NOT the sum (200 + 150 + 100 = 450 Birr)! The student can only engage in ONE alternative at a time; therefore, the opportunity cost is simply the value of the SINGLE highest-ranked alternative forgone (200 Birr). (3) \"There is no such thing as a free lunch\": Even a free scholarship carries an opportunity cost (the salary forgone by not working full-time).",
+        "exp_om": "Deebii Sirrii: A! Baasii Filannoo Qisaasa'e (Opportunity Cost) (Fuula 7): (1) Opportunity Cost jechuun gatii filannoo isa lammaffaa filatamaa ta'e kan dhiifamee ti. (2) Kiyyoo Qormaataa: Filannoowwan dhiifaman hunda walitti ida'uu MITI! Namni tokko yeroo tokkotti wanta tokko qofa waan hojjetuuf, filannoo isa lammaffaa isa caalu qofaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዕድል ዋጋ (Opportunity Cost) (ገጽ 7)፡ (1) ትርጉም፡ አንድን ነገር ስንመርጥ የምንተወው የአንድ ቀጣይ ከሁሉ የተሻለ አማራጭ ዋጋ (the single next-best alternative) ነው። (2) የፈተና ወጥመድ፡ የተተዉትን አማራጮች ድምር በአንድነት መደመር ስህተት ነው! ምክንያቱም በአንድ ጊዜ አንድ አማራጭ ብቻ መጠቀም ስለሚቻል የዕድል ዋጋው ከፍተኛ ዋጋ ያለው አንዱ ምርጫ ብቻ ነው።"
+      },
+      {
+        "id": "econ_ch1_hu_q9_ppf_attainable_efficient_concave_law",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 8, Source 1076 Q5",
+        "q": "Regarding the Production Possibilities Frontier (PPF), which statement correctly explains the economic classification of output combinations and the reason for its standard concave-to-the-origin (bowed-out) shape?",
+        "options": [
+          "A. Points on the PPF boundary are attainable and productively efficient; points inside the curve are attainable but inefficient (involving unemployed or misallocated resources); points outside are unattainable given current resources/technology; and the PPF is concave due to the Law of Increasing Opportunity Cost resulting from specialized, imperfectly adaptable inputs.",
+          "B. Points inside the PPF are unattainable; points on the curve indicate hyperinflation; and the PPF is concave because all inputs are 100% perfectly substitutable across all economic sectors.",
+          "C. Points outside the PPF represent acute depression; and the PPF is always a linear 45-degree straight line under all realistic conditions.",
+          "D. Points on the PPF reflect Pareto inefficiency; and its concave shape results from decreasing returns to money creation."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! PPF Points & The Law of Increasing Opportunity Cost (Module Page 8): (1) Classification of Output Points: (a) Points ON the curve: Attainable and Efficient (full utilization of resources using best technology). (b) Points INSIDE the curve: Attainable but Inefficient (underutilization of resources, idle capital, or unemployment). (c) Points OUTSIDE the curve: Unattainable with existing resources and technology (scarcity barrier). (2) Why is the PPF Concave (Bowed-out)?: Because resources are NOT equally suited to the production of all goods! When an economy reallocates resources from computers to food, it first reallocates fertile agricultural land. As food production expands further, less adaptable inputs (e.g., computer engineers, Silicon chip foundries) must be shifted to farming, requiring increasingly larger sacrifices of computers per unit of food gained (Law of Increasing Opportunity Cost).",
+        "exp_om": "Deebii Sirrii: A! Sarara Dandeettii Oomishaa (PPF) (Fuula 8): (1) Qabxiilee PPF: Sararicha IRRA kan jiran = Danda'amaa fi Gahumsa qabu (full employment); Sararicha KEESSA = Danda'amaa garuu Gahumsa kan hin qabne (hoji-dhabdummaa qaba); Sararicha ALAA = Hamma qabeenya jiruun hin danda'amu. (2) Maaliif Concave Ta'a?: Seera \"Law of Increasing Opportunity Cost\" irraa kan ka'e; qabeenyi hundi oomisha hundaaf qixa waan hin mijanneef, oomisha tokko dabaluuf wanti aarsaa ta'u dabalaa deema.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዕድል ወሰን ጠመዝማዛ (PPF) (ገጽ 8)፡ (1) የነጥቦች ትርጉም፡ በመስመሩ ላይ = ሊደረስበት የሚችልና ውጤታማ (ሙሉ አቅም)፤ በመስመሩ ውስጥ = ሊደረስበት የሚችል ግን ውጤታማ ያልሆነ (ሥራ አጥነትና የሀብት ብክነት ያለበት)፤ ከመስመሩ ውጪ = አሁን ባለው ሀብትና ቴክኖሎጂ የማይደረስበት። (2) ቅርጹ ለምን Concave ይሆናል?፡ ሁሉም ግብዓቶች ለሁሉም ምርት እኩል ተስማሚ ስላልሆኑ፣ የአንዱን ምርት መጠን በጨመርን ቁጥር የምንተወው ሌላው ምርት እያደገ ስለሚሄድ (Law of Increasing Opportunity Cost) ነው።"
+      },
+      {
+        "id": "econ_ch1_hu_q10_ppf_opportunity_cost_calculation",
+        "filter": "MID_2014",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 8–9, Workout Q1 Page 20",
+        "q": "A country produces Food (metric tons) and Computers on its PPF. If moving from combination B (420 Food, 500 Computers) to combination C (320 Food, 1000 Computers), what is the per-unit opportunity cost of producing one additional computer, and what pattern does opportunity cost follow in the Module Page 20 schedule?",
+        "options": [
+          "A. Per-unit opportunity cost = |320 - 420| / (1000 - 500) = 100 / 500 = 0.2 metric tons of food per computer; and in the Module Page 20 schedule, the per-unit opportunity cost of Good X progressively increases (rising from 5 to 15 to 20 units of Y forgone).",
+          "B. Per-unit opportunity cost = 500 / 100 = 5.0 metric tons of food per computer; and opportunity cost remains fixed at 1 unit.",
+          "C. Per-unit opportunity cost = 420 + 320 = 740 computers; and opportunity cost falls to zero.",
+          "D. Opportunity cost cannot be calculated without knowing market monetary prices in Birr."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! PPF Opportunity Cost Calculation (Module Page 8–9 & Page 20 Workout Q1): (1) Per-Unit Opportunity Cost Formula: OC = |ΔGood_forgone| / ΔGood_gained. Moving from B to C: Food forgone = |320 - 420| = 100 metric tons. Computers gained = 1,000 - 500 = 500 computers. Thus, OC per computer = 100 / 500 = 0.2 metric tons of food per computer! (2) In the Page 20 table: As production of Good X increases from bundle A to B to C to D, the opportunity cost of Good X in terms of Good Y forgone progressively increases: from 5 to 15 to 20 units of Y forgone, confirming the Law of Increasing Opportunity Cost and the concave shape of the PPF!",
+        "exp_om": "Deebii Sirrii: A! Herrega Opportunity Cost PPF (Fuula 8–9 & 20): (1) Herrega: OC = |Garaagarummaa dhiifamee| / Garaagarummaa argamee. Midhaan dhiifame = 420 - 320 = 100; Kompitarri argame = 1000 - 500 = 500. Kanaafuu, OC = 100 / 500 = 0.2 metric tons midhaanii kompitara tokkoof aarsaa ta'a. (2) Gabatee Fuula 20: Oomishni X yoo dabalu, aarsaan Y dabalaa deema (5 irraa gara 15 fi 20 tti ol-guddata).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የPPF ዕድል ዋጋ ስሌት (ገጽ 8–9 እና 20)፡ (1) ቀመር፡ OC = |የተተወው መጠን| / የተገኘው መጠን። የተተወው እህል = 420 - 320 = 100 ቶን፤ የተገኘው ኮምፒውተር = 1000 - 500 = 500። ስለዚህ ለአንድ ኮምፒውተር የዕድል ዋጋው = 100 / 500 = 0.2 ቶን እህል ይሆናል! (2) በገጽ 20 ሠንጠረዥ፡ የX ምርት ሲጨምር የሚተወው የY መጠን ከ5 ወደ 15 ከዚያም ወደ 20 እያደገ ይሄዳል (Law of Increasing Opportunity Cost)።"
+      },
+      {
+        "id": "econ_ch1_hu_q11_economic_growth_vs_inside_ppf_trap",
+        "filter": "TF",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 9, Source 1085 T/F Q5",
+        "q": "An economy operating at an internal point with high unemployment puts idle factories and workers back to work, moving to an efficient point directly on its PPF boundary. Does this movement constitute \"Economic Growth\"?",
+        "options": [
+          "A. No! Moving from inside the PPF to a point on the PPF increases economic efficiency and employment, but NOT economic growth; true economic growth is represented exclusively by an outward shift of the entire PPF boundary driven by technological advancement or resource expansion.",
+          "B. Yes! Any physical increase in industrial output, regardless of idle capacity utilization, is by definition economic growth.",
+          "C. Yes! Moving to the PPF boundary causes the boundary itself to shrink inward toward the origin.",
+          "D. No! Moving from inside to the boundary triggers stagflation and permanently reduces potential capacity."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Economic Growth vs. Moving to the Frontier Trap (Module Page 9 & Source 1085 T/F Q5): (1) Eliminating Inefficiency: Moving from an inefficient internal point (unemployment) to an efficient point on the existing PPF boundary simply utilizes EXISTING capacity that was previously idle. It changes actual output without expanding the economy's maximum productive capacity. (2) True Economic Growth: Economic growth is an increase in the economy's total productive CAPACITY, represented graphically by an OUTWARD SHIFT of the entire PPF curve (from PPF₁ to PPF₂). This outward shift occurs ONLY if there is: (a) An increase in the quantity of resources (more labor, discovered mineral deposits), (b) An increase in the quality of resources (education, skill training), or (c) Technological progress.",
+        "exp_om": "Deebii Sirrii: A! Guddina Dinagdee fi Sochii PPF Keessaa (Fuula 9): (1) PPF Keessaa gara Sararaatti Siiquu: Hoji-dhabdummaa balleessuun gahumsa dabaluu danda'a malee guddina dinagdee (economic growth) jedhamuu hin danda'u; dandeettii duraan turetti fayyadamuu qofa. (2) Guddina Dinagdee Dhugaa: Sararri PPF guutuu dhaan gara alaatti (outward shift) yoo siqe qofaadha; kunis teeknooloojii haaraa ykn qabeenya dabalataa argachuun ta'a.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢኮኖሚ እድገትና ከPPF ውስጥ ወደ መስመሩ መሄድ (ገጽ 9)፡ (1) ከውስጥ ወደ መስመሩ መሄድ፡ ሥራ አጥነትን በማስወገድ ያሉትን ስራ ፈት ማሽኖችና ሠራተኞች መጠቀም ውጤታማነትን ያሳያል እንጂ የኢኮኖሚ እድገት (economic growth) አይደለም። (2) እውነተኛ የኢኮኖሚ እድገት፡ አጠቃላይ የPPF መስመር ወደ ውጭ (outward shift) ሲገፋ ብቻ ነው፤ ይኸውም አዳዲስ ቴክኖሎጂዎች ሲፈጠሩ ወይም አጠቃላይ ሀብቶች ሲጨምሩ ብቻ ይከሰታል።"
+      },
+      {
+        "id": "econ_ch1_hu_q12_economic_systems_circular_flow_model",
+        "filter": "COC",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 11–18",
+        "q": "How do distinct economic systems resolve the central question of \"How to produce?\", and how do households and business firms interact in the standard two-sector Circular Flow Model?",
+        "options": [
+          "A. Capitalism relies on the price mechanism and cost-minimization to maximize profit; Command socialism relies on central planning quotas; and in the Circular Flow Model, households supply factors of production in factor markets and buy finished goods in product markets (real flow of goods/factors clockwise; monetary flow of Birr anti-clockwise).",
+          "B. Capitalism uses central state ministries to assign farm production quotas; while households purchase factors of production directly from grocery retailers.",
+          "C. In the Circular Flow Model, business firms supply labour and land to households in exchange for tax subsidies.",
+          "D. Mixed economies abolish private property; and money moves in the exact same direction as physical commodities."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Economic Systems & The Circular Flow Model (Module Page 11–18): (1) Solving \"How to Produce?\": (a) Capitalist Market Economy: Solved through market competition; firms adopt the least-cost combination of inputs (capital-intensive vs. labour-intensive) to maximize profits. (b) Command / Socialist Economy: Solved by central planning agencies dictating techniques and quotas. (c) Mixed Economy: Solved by both price signals and government regulations. (2) Circular Flow Model: In factor markets, households sell factors of production (land, labour, capital) to business firms, earning factor incomes (rent, wages, interest). In product markets, business firms sell finished goods and services to households, receiving consumer expenditures. The real flow (factors and goods) runs clockwise, while the monetary flow (Birr expenditures and incomes) runs anti-clockwise!",
+        "exp_om": "Deebii Sirrii: A! Sirna Dinagdee fi Moodeela Naanna'a Dinagdee (Fuula 11–18): (1) Sirna Dinagdee: Kaappitaalizimiin baasii hir'isee bu'aa guddisuuf gatii gabaatiin oomisha; Hawaasummaan (Command) ammoo karoora mootummaatiin murteessa. (2) Moodeela Circular Flow: Maatiin gabaa factor keessatti humna, lafa fi kaappitaala dhiyeessee kaffaltii argata; gabaa oomishaa keessatti ammoo bu'aa oomishame bitata. Maallaqni fi qabeenyi karaa faallaa walii deemu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢኮኖሚ ሥርዓቶችና የገንዘብ/ምርት ዝውውር ሞዴል (ገጽ 11–18)፡ (1) የኢኮኖሚ ሥርዓቶች፡ ካፒታሊዝም ወጪን ቀንሶ ትርፍ ለማብዛት በገበያ ዋጋና ውድድር ይመራል፤ ኮማንድ ኢኮኖሚ በማዕከላዊ መንግስት እቅድ ይመራል። (2) የሰርኩላር ፍሰት ሞዴል (Circular Flow)፡ አባወራዎች በግብዓት ገበያ የሰው ኃይልና መሬት አቅርበው ገቢ ያገኛሉ፤ በምርት ገበያ ደግሞ የተመረተውን ዕቃ ገዝተው ይጠቀማሉ። የምርት ፍሰቱና የገንዘብ ፍሰቱ በተቃራኒ አቅጣጫ ይጓዛሉ!"
+      }
+    ],
+    "2": [
+      {
+        "id": "econ_ch2_hu_q1_law_of_demand_downward_slope_reasons",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 22, Source 1088 Q1",
+        "q": "What does the Law of Demand state, and which two fundamental economic effects explain why individual and market demand curves slope downwards from left to right?",
+        "options": [
+          "A. Ceteris paribus, as the price of a good increases, quantity demanded decreases (inverse relationship); explained primarily by the Substitution Effect (consumers switch to relatively cheaper substitutes) and the Income Effect (purchasing power falls as price rises).",
+          "B. As price increases, quantity demanded increases; explained by the Law of Diminishing Marginal Returns.",
+          "C. Price and quantity demanded are completely independent; explained by government price regulation.",
+          "D. Demand slopes downward solely because production costs increase when output expands."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Law of Demand & Downward Slope (Module Page 22 & Source 1088 Q1): (1) The Law of Demand: Ceteris paribus (all other non-price factors held constant), price and quantity demanded are inversely (negatively) related: when Price (P) rises, Quantity Demanded (Q_d) falls; when Price falls, Quantity Demanded rises. (2) Why Demand Slopes Downward: (a) Substitution Effect: When the price of a good rises, it becomes relatively more expensive than alternative substitute goods, prompting consumers to replace it with cheaper substitutes. (b) Income Effect: When the price rises, consumer real purchasing power (real income) falls, reducing the quantity of the good they can afford to purchase. (Note: Giffen goods represent the rare theoretical exception where the income effect outweighs the substitution effect).",
+        "exp_om": "Deebii Sirrii: A! Seera Fedhii (Law of Demand) (Fuula 22): (1) Seera Fedhii: Wanti biraa hundi osoo hin jijjiiramin (ceteris paribus), gatiin yoo dabalu hamma fedhii ni xiqqaata; gatiin yoo hir'atu hamma fedhii ni dabala (walitti dhufeenya faallaa). (2) Maaliif Gadi Rarra'a?: (a) Substitution Effect: Gatiin yoo dabalu namoonni meeshaa bakka bu'u isa salphaa bitatu; (b) Income Effect: Dandeettiin bituu maallaqa isaanii waan xiqqaatuuf.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍላጎት ሕግ (Law of Demand) (ገጽ 22)፡ (1) የፍላጎት ሕግ፡ ሌሎች ነገሮች ሳይለወጡ (ceteris paribus)፣ የአንድ ዕቃ ዋጋ ሲጨምር የሚፈለገው መጠን ይቀንሳል፤ ዋጋው ሲቀንስ ደግሞ የሚፈለገው መጠን ይጨምራል (ተቃራኒ ዝምድና)። (2) ወደ ታች የሚያዘቀዝቅበት ምክንያት፡ (ሀ) የመተካት ውጤት (Substitution Effect)፡ ዋጋው ሲወደድ ተጠቃሚዎች ወደ ረከሱ ተለዋጭ ዕቃዎች ስለሚሸጋገሩ፤ (ለ) የገቢ ውጤት (Income Effect)፡ ዋጋ ሲጨምር የተጠቃሚው የመግዛት አቅም (real income) ስለሚቀንስ ነው።"
+      },
+      {
+        "id": "econ_ch2_hu_q2_market_demand_horizontal_summation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 24, Page 38 Q4",
+        "q": "How is a Market Demand curve derived from individual consumer demand curves, and what is the market demand equation if 100 identical consumers each have individual demand P = 10 - Q/2 (or for 10 identical consumers with P = 101 - 10Qᵢ)?",
+        "options": [
+          "A. Market demand is derived by HORIZONTALLY summing individual quantities demanded at each given price: for P = 10 - Q/2 -> Q = 20 - 2P, so Q_m = 100(20 - 2P) = 2,000 - 200P; and for 10 buyers with P = 101 - 10Qᵢ -> Qᵢ = 10.1 - 0.1P, so Q_m = 10(10.1 - 0.1P) = 101 - P.",
+          "B. Market demand is derived by vertically summing prices at each quantity: Q_m = 100(10 - Q/2) = 1,000 - 50Q.",
+          "C. Market demand is found by multiplying individual price by quantity: Q_m = 100P × Q.",
+          "D. Market demand is identical to individual demand and does not change with the number of buyers."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Horizontal Summation of Market Demand (Module Page 24 & Page 38 Q4): (1) Derivation Rule: Market demand is the HORIZONTAL summation of individual demand curves—meaning we add the QUANTITIES demanded by all buyers at every given price level: Q_m(P) = Σ Qᵢ(P). (2) 100 Identical Buyers: Given P = 10 - Q/2 -> Q/2 = 10 - P -> Q = 20 - 2P. For 100 identical buyers: Q_m = 100 × (20 - 2P) = 2,000 - 200P! (3) 10 Identical Buyers (Page 38 Q4): Given P = 101 - 10Qᵢ -> 10Qᵢ = 101 - P -> Qᵢ = 10.1 - 0.1P. For 10 buyers: Q_m = 10 × (10.1 - 0.1P) = 101 - P!",
+        "exp_om": "Deebii Sirrii: A! Fedhii Gabaa Walitti Qabuu (Fuula 24 & 38): (1) Fedhii Gabaa: Gatii tokko irratti hamma fedhii (Q) namoota hunda dalga walitti ida'uun (horizontal summation) argama: Q_m = Σ Qᵢ. (2) Namoota 100f: P = 10 - Q/2 yoo ta'e, Q = 20 - 2P ta'a. Namoota 100f: Q_m = 100 × (20 - 2P) = 2,000 - 200P! (3) Namoota 10f (Fuula 38): P = 101 - 10Qᵢ yoo ta'e, Qᵢ = 10.1 - 0.1P ta'a; 10 × (10.1 - 0.1P) = 101 - P ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የገበያ ፍላጎት አግድም ድምር (ገጽ 24 እና 38)፡ (1) የገበያ ፍላጎት፡ በእያንዳንዱ ዋጋ ላይ የግለሰቦችን ተፈላጊ መጠን (Q) በአግድም በመደመር (horizontal summation) ይገኛል፡ Q_m = Σ Qᵢ። (2) ለ100 ገዢዎች፡ P = 10 - Q/2 ሲሆን፣ Q = 20 - 2P ይሆናል። ለ100 ገዢዎች፡ Q_m = 100 × (20 - 2P) = 2,000 - 200P ይሆናል! (3) ለ10 ገዢዎች (ገጽ 38)፡ P = 101 - 10Qᵢ ሲሆን፣ Qᵢ = 10.1 - 0.1P ይሆናል፤ Q_m = 10 × (10.1 - 0.1P) = 101 - P ይሆናል!"
+      },
+      {
+        "id": "econ_ch2_hu_q3_change_in_qd_vs_change_in_demand",
+        "filter": "TF",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 25, Source 1093 Q2",
+        "q": "Which of the following correctly distinguishes a \"Change in Quantity Demanded\" from a \"Change in Demand\"?",
+        "options": [
+          "A. A change in the good's own price causes a movement ALONG a stationary demand curve (change in quantity demanded); whereas a change in any non-price determinant (consumer income, tastes, prices of related goods, expectations) SHIFTS the entire demand curve (change in demand).",
+          "B. A change in consumer income causes a movement along the fixed curve; while a change in own price shifts the curve.",
+          "C. Both terms refer to an outward shift of the demand curve caused exclusively by supplier advertising.",
+          "D. Change in quantity demanded shifts supply to the left; change in demand shifts supply to the right."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Change in Quantity Demanded vs. Change in Demand (Module Page 25 & Source 1093 Q2): (1) Change in Quantity Demanded: Caused SOLELY by a change in the commodity's OWN PRICE (P). Graphically, it is represented by a movement from one point to another ALONG the same unchanged demand curve (expansion/contraction of demand). (2) Change in Demand: Caused by changes in non-price determinants of demand (Consumer income, Tastes/preferences, Prices of substitutes/complements, Number of buyers, Price expectations). Graphically, it is represented by a SHIFT of the entire demand curve (rightward shift = increase in demand; leftward shift = decrease in demand).",
+        "exp_om": "Deebii Sirrii: A! Jijjiirama Hamma Fedhii fi Jijjiirama Fedhii (Fuula 25): (1) Jijjiirama Hamma Fedhii (Change in Quantity Demanded): GATII MEESHAICHAA QOFAAN dhufa; sarara fedhii isa duraa IRRA socho'a (movement along the curve). (2) Jijjiirama Fedhii (Change in Demand): Sababoota gatiin alaa (galii maatii, fedhii, gatii meeshaalee wal-qabatanii) kan dhufu yoo ta'u, sararri fedhii guutummaatti gara mirgaatti ykn bitaatti SIQA (shift of the curve).",
+        "exp_am": "ትክክለኛ መልስ፡ A! በተፈላጊው መጠን ለውጥ እና በፍላጎት ለውጥ መካከል ያለው ልዩነት (ገጽ 25)፡ (1) በተፈላጊው መጠን ለውጥ (Change in Quantity Demanded)፡ በራሱ በዕቃው ዋጋ ለውጥ ብቻ የሚከሰት ሲሆን፣ ባለው የፍላጎት መስመር ላይ ብቻ መንሸራተት (movement along the curve) ያሳያል። (2) በፍላጎት ለውጥ (Change in Demand)፡ ከዋጋ ውጭ ባሉ ምክንያቶች (የተጠቃሚ ገቢ፣ ምርጫ፣ የተዛማጅ ዕቃዎች ዋጋ) የሚከሰት ሲሆን፣ ሙሉውን የፍላጎት መስመር ወደ ቀኝ ወይም ወደ ግራ ያዛውረዋል (shift of the curve)።"
+      },
+      {
+        "id": "econ_ch2_hu_q4_normal_inferior_substitute_complementary",
+        "filter": "COC",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 25–26",
+        "q": "How do economists classify goods based on income changes and cross-price relationships?",
+        "options": [
+          "A. Normal goods experience demand increase when consumer income rises (Inferior goods experience demand decrease when income rises); Substitute goods (tea & coffee) have D_x ↑ when P_y ↑; Complementary goods (car & fuel, tea & sugar) have D_x ↓ when P_y ↑.",
+          "B. Normal goods have negative income elasticity; while substitute goods are consumed simultaneously in fixed proportions.",
+          "C. Inferior goods have positive income elasticity; and complementary goods can easily replace each other in consumption.",
+          "D. Luxury goods are inferior goods with zero price elasticity; and substitute goods have negative cross-price elasticity."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Normal/Inferior & Substitute/Complementary Goods (Module Page 25–26): (1) By Income: (a) Normal Goods: Demand increases as consumer income increases (positive relationship, Income Elasticity E_I > 0). (b) Inferior Goods: Demand decreases as consumer income increases (negative relationship, E_I < 0; e.g., low-grade grains, public transport vs. private car). (2) By Related Prices: (a) Substitute Goods: Goods used in place of each other (tea and coffee). When the price of Good Y rises, demand for Good X increases (D_x shifts right, Cross Elasticity E_xy > 0). (b) Complementary Goods: Goods consumed together jointly (cars and gasoline, tea and sugar). When the price of Good Y rises, demand for Good X decreases (D_x shifts left, Cross Elasticity E_xy < 0).",
+        "exp_om": "Deebii Sirrii: A! Ramaddii Meeshaalee Galii fi Gatii Wal-qabateen (Fuula 25–26): (1) Galii: Normal goods galiin yoo dabalu fedhiin isaanii ni dabala; Inferior goods ammoo galiin yoo dabalu fedhiin isaanii ni xiqqaata. (2) Meeshaalee Wal-qabatan: Substitutes (Buna fi Shayee) gatiin shayee yoo dabale fedhiin bunaa ni dabala (E_xy > 0); Complements (Konkolaataa fi Boba'aa) gatiin boba'aa yoo dabale fedhiin konkolaataa ni xiqqaata (E_xy < 0).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዕቃዎች አመዳደብ በገቢና በተዛማጅ ዋጋ (ገጽ 25–26)፡ (1) በገቢ፡ ኖርማል ዕቃዎች ገቢ ሲጨምር ፍላጎታቸው ይጨምራል፤ ዝቅተኛ (Inferior) ዕቃዎች ደግሞ ገቢ ሲጨምር ፍላጎታቸው ይቀንሳል። (2) በተዛማጅ ዋጋ፡ ተተኪ ዕቃዎች (ቡናና ሻይ) የሻይ ዋጋ ሲጨምር የቡና ፍላጎት ይጨምራል (E_xy > 0)፤ አሟይ ዕቃዎች (መኪናና ነዳጅ) የነዳጅ ዋጋ ሲጨምር የመኪና ፍላጎት ይቀንሳል (E_xy < 0)።"
+      },
+      {
+        "id": "econ_ch2_hu_q5_point_price_elasticity_demand_workout",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 38 Q5",
+        "q": "A cinema ticket market has demand function D(p) = 200,000 - 10,000p. At a ticket price of p = 12 Birr, what is the point price elasticity of demand (E_d) and its economic classification?",
+        "options": [
+          "A. At p = 12, Q = 200,000 - 10,000(12) = 80,000 tickets. Point E_d = (dQ/dp) × (p/Q) = -10,000 × (12 / 80,000) = -1.5 (|E_d| = 1.5 > 1, Price Elastic demand).",
+          "B. At p = 12, Q = 100,000 tickets. Point E_d = -0.50 (Price Inelastic demand).",
+          "C. At p = 12, Q = 80,000 tickets. Point E_d = -1.00 (Unit Elastic demand).",
+          "D. At p = 12, Q = 200,000 tickets. Point E_d = -2.50 (|E_d| > 1, Perfectly Inelastic demand)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Point Price Elasticity Workout (Module Page 38 Q5): (1) Point Elasticity Formula: E_d = (dQ / dp) × (p / Q). (2) Given: D(p) = 200,000 - 10,000p. Taking the first derivative with respect to p: dQ / dp = -10,000. (3) At p = 12 Birr: Quantity demanded Q = 200,000 - 10,000(12) = 200,000 - 120,000 = 80,000 tickets. (4) Substituting: E_d = -10,000 × (12 / 80,000) = -120,000 / 80,000 = -1.5! (5) Classification: Because the absolute value |E_d| = 1.5 is greater than 1, demand at p = 12 is PRICE ELASTIC (a 1% increase in ticket price causes a 1.5% decrease in ticket quantity demanded, which decreases total revenue).",
+        "exp_om": "Deebii Sirrii: A! Herrega Qabxii Elasticity Fedhii (Fuula 38): (1) Foormulaa: E_d = (dQ/dp) × (p/Q). (2) dQ/dp = -10,000. Gatiin p = 12 yoo ta'u: Q = 200,000 - 10,000(12) = 80,000. (3) E_d = -10,000 × (12 / 80,000) = -1.5 ta'a! (4) Ramaddii: |-1.5| = 1.5 > 1 waan ta'eef, fedhiin sun Elastic (jijjiirama qabaataadha).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የነጥብ የዋጋ ፍላጎት ላስቲክነት ስሌት (ገጽ 38)፡ (1) ቀመር፡ E_d = (dQ/dp) × (p/Q)። (2) dQ/dp = -10,000፤ p = 12 ሲሆን፡ Q = 200,000 - 10,000(12) = 80,000 ትኬት። (3) E_d = -10,000 × (12 / 80,000) = -1.5 ይሆናል! (4) ምድብ፡ ፍፁም ዋጋው |-1.5| = 1.5 > 1 ስለሆነ ፍላጎቱ Elastic (ተለዋዋጭ) ነው (ዋጋ በ1% ሲጨምር ተፈላጊ መጠን በ1.5% ይቀንሳል)።"
+      },
+      {
+        "id": "econ_ch2_hu_q6_arc_midpoint_price_elasticity_workout",
+        "filter": "MID_2014",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 28–29",
+        "q": "When the price of a commodity falls from 5.00 Birr to 4.00 Birr, the quantity demanded increases from 100 units to 110 units. Using the Arc (Midpoint) formula, what is the price elasticity of demand?",
+        "options": [
+          "A. Arc E_d = [(Q₂ - Q₁) / (Q₁ + Q₂)] ÷ [(P₂ - P₁) / (P₁ + P₂)] = [(110 - 100) / (100 + 110)] ÷ [(4 - 5) / (5 + 4)] = (10 / 210) ÷ (-1 / 9) = (1/21) × (-9) = -3/7 ≈ -0.43 (Inelastic demand).",
+          "B. Arc E_d = (10 / 100) ÷ (-1 / 5) = 0.10 / -0.20 = -0.50 (Elastic demand).",
+          "C. Arc E_d = (110 / 100) ÷ (4 / 5) = 1.10 / 0.80 = +1.375 (Unit elastic demand).",
+          "D. Arc E_d = -2.33 (Highly elastic demand)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Arc (Midpoint) Price Elasticity of Demand (Module Page 28–29): (1) Arc Elasticity Formula: Arc E_d = [(Q₂ - Q₁) / ((Q₁ + Q₂)/2)] ÷ [(P₂ - P₁) / ((P₁ + P₂)/2)] = [(Q₂ - Q₁) / (Q₁ + Q₂)] ÷ [(P₂ - P₁) / (P₁ + P₂)]. (2) Calculation: Q₁ = 100, Q₂ = 110, P₁ = 5, P₂ = 4. ΔQ / (Q₁ + Q₂) = (110 - 100) / (100 + 110) = 10 / 210 = 1 / 21. ΔP / (P₁ + P₂) = (4 - 5) / (5 + 4) = -1 / 9. (3) Dividing: Arc E_d = (1 / 21) / (-1 / 9) = (1 / 21) × (-9 / 1) = -9 / 21 = -3 / 7 ≈ -0.4286 ≈ -0.43! (4) Classification: Since |E_d| = 0.43 < 1, demand is PRICE INELASTIC over this price range.",
+        "exp_om": "Deebii Sirrii: A! Herrega Arc Elasticity (Fuula 28–29): (1) Foormulaa Midpoint: Arc E_d = [(Q₂ - Q₁) / (Q₁ + Q₂)] ÷ [(P₂ - P₁) / (P₁ + P₂)]. (2) Q₂ - Q₁ = 10, Q₁ + Q₂ = 210; P₂ - P₁ = -1, P₁ + P₂ = 9. (3) Arc E_d = (10 / 210) ÷ (-1 / 9) = (1/21) × (-9) = -3/7 ≈ -0.43 ta'a! (4) Ramaddii: |-0.43| < 1 waan ta'eef Inelastic dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአርክ (Arc Midpoint) የዋጋ ላስቲክነት ስሌት (ገጽ 28–29)፡ (1) ቀመር፡ Arc E_d = [(Q₂ - Q₁) / (Q₁ + Q₂)] ÷ [(P₂ - P₁) / (P₁ + P₂)]። (2) ስሌት፡ (110 - 100)/(100 + 110) = 10/210 = 1/21፤ (4 - 5)/(5 + 4) = -1/9። (3) Arc E_d = (1/21) ÷ (-1/9) = -9/21 = -3/7 ≈ -0.43 ይሆናል! (4) ምድብ፡ ፍፁም ዋጋው |-0.43| < 1 ስለሆነ Inelastic (የማይለዋወጥ) ነው።"
+      },
+      {
+        "id": "econ_ch2_hu_q7_income_elasticity_classification",
+        "filter": "MID_2016",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 30, Page 39 Q7",
+        "q": "How do economists classify goods using Income Elasticity of Demand (E_I = %ΔQ / %ΔI), and what good is represented if a consumer with income increase of 20% increases consumption of milk by 10% (E_I = +0.5)?",
+        "options": [
+          "A. E_I > 1 indicates a Luxury normal good; 0 < E_I < 1 indicates a Necessity normal good (e.g., E_I = 0.5 for milk); and E_I < 0 indicates an Inferior good.",
+          "B. E_I > 1 indicates an Inferior good; while E_I < 0 indicates a Luxury good.",
+          "C. 0 < E_I < 1 indicates a Giffen good; and E_I = 0 indicates a perfect substitute.",
+          "D. Income elasticity is always negative for all agricultural and food products."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Income Elasticity of Demand Classification (Module Page 30 & Page 39 Q7): (1) Formula: E_I = (% Change in Q_d) / (% Change in Income) = (ΔQ / ΔI) × (I / Q). (2) Classification Benchmark: (a) Normal Goods: E_I > 0. If E_I > 1: Luxury Good (demand responds more than proportionately to income; e.g., jewelry, sports cars). If 0 < E_I < 1: Necessity Good (demand responds positively but less than proportionately to income; e.g., milk, salt, teff; here E_I = 10% / 20% = +0.5). (b) Inferior Goods: E_I < 0 (demand falls as income rises; e.g., cheap second-hand clothing).",
+        "exp_om": "Deebii Sirrii: A! Ramaddii Income Elasticity (Fuula 30 & 39): (1) E_I > 1 yoo ta'e: Luxury (Meeshaa mi'aa qananii); (2) 0 < E_I < 1 yoo ta'e: Necessity (Meeshaa bu'uuraa kan akka aannanii fi soogiddaa; fakk. 10%/20% = +0.5); (3) E_I < 0 yoo ta'e: Inferior good (meeshaa gatii gad-aanaa kan galii yoo dabalu bitamuun isaa xiqqaatu).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የገቢ ላስቲክነት አመዳደብ (ገጽ 30 እና 39)፡ (1) E_I > 1 ሲሆን፡ የቅንጦት ዕቃ (Luxury)፤ (2) 0 < E_I < 1 ሲሆን፡ መሠረታዊ የዕለት ፍጆታ ዕቃ (Necessity፤ ለምሳሌ ለወተት E_I = 10%/20% = +0.5)፤ (3) E_I < 0 ሲሆን፡ ዝቅተኛ ዕቃ (Inferior Good - ገቢ ሲጨምር ፍላጎቱ የሚቀንስ) ነው።"
+      },
+      {
+        "id": "econ_ch2_hu_q8_cross_price_elasticity_workout",
+        "filter": "COC",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 30, Page 39 Q8",
+        "q": "What does Cross-Price Elasticity of Demand (E_xy = %ΔQ_x / %ΔP_y) measure, and what is the economic relationship between goods X and Y if E_xy = -0.67 versus if E_xy = +1.33?",
+        "options": [
+          "A. Cross-price elasticity measures the responsiveness of quantity demanded of Good X to a percentage change in the price of Good Y: E_xy < 0 (e.g., -0.67) indicates Complementary goods; E_xy > 0 (e.g., +1.33 for tea and coffee) indicates Substitute goods; and E_xy = 0 indicates Unrelated independent goods.",
+          "B. E_xy < 0 indicates Substitute goods; while E_xy > 0 indicates Complementary goods.",
+          "C. E_xy < 0 indicates Giffen goods; while E_xy > 0 indicates Inferior goods.",
+          "D. Cross-price elasticity cannot be positive because demand curves always slope downwards."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cross-Price Elasticity of Demand (Module Page 30 & Page 39 Q8): (1) Formula: E_xy = (%ΔQ_x) / (%ΔP_y) = (ΔQ_x / ΔP_y) × (P_y / Q_x). (2) Economic Interpretation of Sign: (a) E_xy > 0 (Positive): Substitute Goods (an increase in the price of Y causes consumers to buy more of X; e.g., E_xy = +1.33 for tea and coffee). (b) E_xy < 0 (Negative): Complementary Goods (an increase in the price of Y makes using both goods more expensive, reducing quantity demanded of X; e.g., E_xy = -0.67 for coffee and sugar, or cars and fuel). (c) E_xy = 0: Independent / Unrelated Goods (a change in the price of salt has zero effect on the demand for cars).",
+        "exp_om": "Deebii Sirrii: A! Cross-Price Elasticity (Fuula 30 & 39): (1) E_xy > 0 (positive) yoo ta'e: Meeshaalee wal-bakka bu'an (Substitutes; buna fi shayee, E_xy = +1.33); (2) E_xy < 0 (negative) yoo ta'e: Meeshaalee wal-guutan (Complements; buna fi sukkaara, E_xy = -0.67); (3) E_xy = 0 yoo ta'e: Meeshaalee walitti dhufeenya hin qabne (unrelated).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የተዛማጅ ዋጋ ላስቲክነት (Cross-Price Elasticity) (ገጽ 30 እና 39)፡ (1) E_xy > 0 (አዎንታዊ) ሲሆን፡ ተተኪ ዕቃዎች (Substitutes፤ ለምሳሌ ሻይና ቡና E_xy = +1.33)፤ (2) E_xy < 0 (አሉታዊ) ሲሆን፡ አሟይ ዕቃዎች (Complements፤ ለምሳሌ ቡናና ስኳር E_xy = -0.67)፤ (3) E_xy = 0 ሲሆን፡ ምንም ዝምድና የሌላቸው ነፃ ዕቃዎች ናቸው።"
+      },
+      {
+        "id": "econ_ch2_hu_q9_supply_shifters_perfectly_inelastic_curve",
+        "filter": "TF",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 32–33, Source 1090 Q5",
+        "q": "Which factors shift the market supply curve to the right, and how is a Perfectly Inelastic Supply curve (E_s = 0) graphically represented?",
+        "options": [
+          "A. Technological advancements, lower input prices, and government production subsidies shift supply to the right (increase supply); and a perfectly inelastic supply curve (E_s = 0) is a strictly VERTICAL line showing quantity supplied is completely unresponsive to price.",
+          "B. Higher business excise taxes and increased wage rates shift supply to the right; and E_s = 0 is a horizontal line.",
+          "C. An increase in the good's own price shifts the entire supply curve rightward; and E_s = 0 is downward-sloping.",
+          "D. Natural disasters shift supply to the right; and perfectly inelastic supply has infinite slope."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Supply Determinants & Perfectly Inelastic Supply (Module Page 32–33 & Source 1090 Q5): (1) Factors Shifting Supply Right (Increase in Supply): (a) Improvements in production technology, (b) Decreases in factor input prices (lower wages, cheaper raw materials), (c) Favorable weather for agriculture, (d) Government production subsidies, (e) Increase in the number of sellers. (Note: Higher taxes or factor prices shift supply LEFT!). (2) Perfectly Inelastic Supply (E_s = 0): A situation where quantity supplied does not change at all regardless of price changes (e.g., original Leonardo da Vinci painting, fixed land area, stadium seating on match day). Graphically, it is represented by a strictly VERTICAL line parallel to the vertical price axis.",
+        "exp_om": "Deebii Sirrii: A! Sababoota Dhiyeessii fi Dhiyeessii Perfectly Inelastic (Fuula 32–33): (1) Gara Mirgaatti Kan Siqsu: Teeknooloojii ammayyaa, gatiin meeshaa oomishaa hir'achuu, fi gargaarsa mootummaa (subsidy). (2) Perfectly Inelastic Supply (E_s = 0): Sarara Dhaabbataa Qajeelaa (VERTICAL line) yoo ta'u, gatiin yoo jijjiiramellee hamma oomishaa hin jijjiiramu (fakk. teessoo isteediyemii).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአቅርቦት ለውጥ ምክንያቶችና ፍፁም Inelastic አቅርቦት (ገጽ 32–33)፡ (1) አቅርቦትን ወደ ቀኝ የሚያዛውሩ፡ የተሻሻለ ቴክኖሎጂ፣ የግብዓት ዋጋ መቀነስ እና የመንግስት ድጎማ (subsidy) ናቸው። (2) ፍፁም Inelastic አቅርቦት (E_s = 0)፡ ዋጋ ቢለዋወጥም የቀረበው መጠን ፈጽሞ የማይለወጥ ሲሆን፣ በግራፉ ላይ ቀጥ ያለ ቋሚ መስመር (strictly VERTICAL line) ሆኖ ይሳላል (ለምሳሌ የእስታዲየም ወንበሮች ብዛት)።"
+      },
+      {
+        "id": "econ_ch2_hu_q10_market_equilibrium_surplus_shortage_workout",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 34, Page 38 Q6",
+        "q": "In a competitive market with demand Q_d = 100 - 2P and supply Q_s = 2P - 20, what are the equilibrium price (P*) and equilibrium quantity (Q*), and what market condition occurs if price is set at P = 25 vs P = 35?",
+        "options": [
+          "A. Setting Q_d = Q_s: 100 - 2P = 2P - 20 -> 4P = 120 -> P* = 30 Birr, and Q* = 100 - 2(30) = 40 units. At P = 25: Q_d = 50 and Q_s = 30 -> Shortage of 20 units; at P = 35: Q_d = 30 and Q_s = 50 -> Surplus of 20 units.",
+          "B. Equilibrium is P* = 20 Birr and Q* = 60 units; with a surplus at P = 25 and shortage at P = 35.",
+          "C. Equilibrium is P* = 40 Birr and Q* = 20 units; with zero shortage or surplus at all prices.",
+          "D. Equilibrium cannot be reached because demand and supply slopes have opposite signs."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Market Equilibrium, Surplus & Shortage Workout (Module Page 34 & Page 38 Q6): (1) Finding Equilibrium: Equilibrium occurs where Quantity Demanded equals Quantity Supplied: Q_d = Q_s -> 100 - 2P = 2P - 20 -> 4P = 120 -> P* = 30 Birr! (2) Equilibrium Quantity: Substitute P* = 30 into either equation: Q* = 100 - 2(30) = 40 units (Check: Q_s = 2(30) - 20 = 40 units). (3) At P = 25 (below equilibrium): Q_d = 100 - 2(25) = 50 units; Q_s = 2(25) - 20 = 30 units. Since Q_d > Q_s, there is a SHORTAGE of 50 - 30 = 20 units! (4) At P = 35 (above equilibrium): Q_d = 100 - 2(35) = 30 units; Q_s = 2(35) - 20 = 50 units. Since Q_s > Q_d, there is a SURPLUS of 50 - 30 = 20 units!",
+        "exp_om": "Deebii Sirrii: A! Herrega Walgitiinsa Gabaa (Equilibrium) (Fuula 34 & 38): (1) Q_d = Q_s: 100 - 2P = 2P - 20 → 4P = 120 → P* = 30 Birr! (2) Q* = 100 - 2(30) = 40 units. (3) Gatiin P = 25 yoo ta'u: Q_d = 50, Q_s = 30 → Hir'ina (Shortage) 20 units uuma. (4) Gatiin P = 35 yoo ta'u: Q_d = 30, Q_s = 50 → Dhangala'aa (Surplus) 20 units uuma.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የገበያ ሚዛንና የትርፍ/እጥረት ስሌት (ገጽ 34 እና 38)፡ (1) ሚዛን መፈለጊያ፡ Q_d = Q_s → 100 - 2P = 2P - 20 → 4P = 120 → P* = 30 ብር! (2) ሚዛናዊ መጠን፡ Q* = 100 - 2(30) = 40 ዕቃዎች። (3) በP = 25 ብር፡ Q_d = 50, Q_s = 30 → የ20 ዕቃዎች እጥረት (Shortage) ይፈጠራል፤ (4) በP = 35 ብር፡ Q_d = 30, Q_s = 50 → የ20 ዕቃዎች ትርፍ (Surplus) ይፈጠራል!"
+      },
+      {
+        "id": "econ_ch2_hu_q11_price_ceiling_vs_price_floor_effects",
+        "filter": "MID_2016",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 35–36, Source 1089 Q4",
+        "q": "When a government imposes legally binding price controls, what are the market consequences of a Price Ceiling set below equilibrium versus a Price Floor set above equilibrium?",
+        "options": [
+          "A. A binding Price Ceiling set below equilibrium price (e.g., maximum bread price) creates an excess demand or Market Shortage (Q_d > Q_s), leading to non-price rationing and black markets; whereas a binding Price Floor set above equilibrium (e.g., minimum wage or agricultural support price) creates an excess supply or Market Surplus (Q_s > Q_d).",
+          "B. A price ceiling below equilibrium creates a market surplus; while a price floor above equilibrium creates a severe shortage.",
+          "C. Both price ceilings and price floors automatically restore Pareto efficient equilibrium without any deadweight loss.",
+          "D. A price ceiling is only binding if established above equilibrium; while a price floor is binding only below equilibrium."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Price Ceilings vs. Price Floors (Module Page 35–36 & Source 1089 Q4): (1) Price Ceiling (Maximum Legal Price): Imposed to protect consumers. To be BINDING, it must be set BELOW the market equilibrium price (P_c < P*). At P_c, quantity demanded exceeds quantity supplied (Q_d > Q_s), resulting in a persistent MARKET SHORTAGE, long waiting lines, rationing coupons, and black market illegal trading. (2) Price Floor (Minimum Legal Price): Imposed to protect producers (e.g., minimum crop prices or minimum wage for workers). To be BINDING, it must be set ABOVE the market equilibrium price (P_f > P*). At P_f, quantity supplied exceeds quantity demanded (Q_s > Q_d), resulting in a persistent MARKET SURPLUS or unsold unemployment.",
+        "exp_om": "Deebii Sirrii: A! Daangaa Gatii Ol-aanaa (Ceiling) fi Gad-aanaa (Floor) (Fuula 35–36): (1) Price Ceiling (Gatii Ol-aanaa): Fayyadamtoota gargaaruuf gatii equilibrium GADI yoo ta'e qofa hojjeta; kunis Hir'ina Gabaa (Shortage, Q_d > Q_s) fi gabaa seeraan alaa (black market) uuma. (2) Price Floor (Gatii Gad-aanaa): Oomishtoota ykn hojjettoota gargaaruuf gatii equilibrium OL yoo ta'e qofa hojjeta; kunis Oomisha Dhangala'aa (Surplus, Q_s > Q_d) uuma.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጣሪያ ዋጋ (Price Ceiling) እና የወለል ዋጋ (Price Floor) (ገጽ 35–36)፡ (1) የጣሪያ ዋጋ (Price Ceiling)፡ ተጠቃሚዎችን ለመጠበቅ የሚጣል ከፍተኛ ዋጋ ሲሆን፣ ተፈፃሚ የሚሆነው ከሚዛን ዋጋ በታች ሲቀመጥ ነው፤ ይህም የገበያ እጥረት (Shortage, Q_d > Q_s) እና የጥቁር ገበያ ንግድ ያስከትላል። (2) የወለል ዋጋ (Price Floor)፡ አምራቾችን ለመደገፍ ከሚዛን ዋጋ በላይ የሚቀመጥ ዝቅተኛ ዋጋ ሲሆን፣ የትርፍ ምርት ክምችት (Surplus, Q_s > Q_d) ወይም ሥራ አጥነት ያስከትላል።"
+      },
+      {
+        "id": "econ_ch2_hu_q12_simultaneous_shifts_demand_supply",
+        "filter": "MID_2014",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 36, Source 1088 Q2",
+        "q": "Suppose a medical study announces that drinking coffee prevents liver disease (shifting coffee demand right), while simultaneously a severe frost in Brazil and Harar destroys 40% of the coffee harvest (shifting coffee supply left). What happens to the equilibrium price (P*) and equilibrium quantity (Q*) of coffee?",
+        "options": [
+          "A. Equilibrium price (P*) definitely increases; but the change in equilibrium quantity (Q*) is indeterminate (ambiguous, depending on the relative magnitudes of the demand increase versus the supply decrease).",
+          "B. Both equilibrium price and equilibrium quantity definitely increase.",
+          "C. Equilibrium price definitely decreases; while equilibrium quantity definitely increases.",
+          "D. Equilibrium quantity definitely decreases; while equilibrium price is completely unaffected."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Simultaneous Shifts in Demand & Supply (Module Page 36 & Source 1088 Q2): (1) Demand Shift: Demand increases (shifts right) -> exerts UPWARD pressure on price (P ↑) and UPWARD pressure on quantity (Q ↑). (2) Supply Shift: Supply decreases (shifts left) -> exerts UPWARD pressure on price (P ↑) and DOWNWARD pressure on quantity (Q ↓). (3) Net Combined Result: Because both shifts push price in the same upward direction, equilibrium price P* DEFINITELY RISES (increases)! However, because the demand shift pushes quantity up while the supply shift pushes quantity down, the net change in equilibrium quantity Q* is INDETERMINATE (ambiguous)—Q* will rise if the demand increase is larger than the supply decrease, fall if the supply decrease is larger, or remain unchanged if the two shifts are exactly equal in size.",
+        "exp_om": "Deebii Sirrii: A! Jijjiirama Wal-faana Fedhii fi Dhiyeessii (Fuula 36): (1) Fedhiin gara mirgaatti yoo dabalu: Gatiin ni dabala (P ↑), Hamma ni dabala (Q ↑). (2) Dhiyeessiin yoo hir'atu: Gatiin ni dabala (P ↑), Hamma ni xiqqaata (Q ↓). (3) Bu'aa Waliigalaa: Gatiin (P*) lamaanuu ol waan dhiibaniif MIKKII DABALA! Hamma (Q*) garuu tokko ol tokko gadi waan dhiibuuf, isa kamtu caalaatti akka siqe osoo hin beekin murteessuun hin danda'amu (indeterminate).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍላጎትና የአቅርቦት በአንድ ጊዜ መዛወር (ገጽ 36)፡ (1) የቡና ፍላጎት ወደ ቀኝ ሲጨምር፡ ዋጋ ይጨምራል (P ↑)፣ መጠንም ይጨምራል (Q ↑)። (2) የቡና አቅርቦት በበረዶ ምክንያት ወደ ግራ ሲቀንስ፡ ዋጋ ይጨምራል (P ↑)፣ መጠን ይቀንሳል (Q ↓)። (3) የመጨረሻ ውጤት፡ ሁለቱም ዋጋን ወደ ላይ ስለሚገፉ የገበያ ሚዛን ዋጋ (P*) በእርግጠኝነት ይጨምራል! መጠኑ (Q*) ግን አንዱ ሲጨምር ሌላው ስለሚቀንስ የትኛው እንደሚያይል ሳይታወቅ አይታወቅም (indeterminate ይሆናል)።"
+      }
+    ],
+    "3": [
+      {
+        "id": "econ_ch3_hu_q1_preference_relations_utility_usefulness",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 40–41",
+        "q": "In consumer theory, what does the preference relation X ≽ Y and Y ≽ X signify, and how do economists distinguish \"Utility\" from \"Usefulness\"?",
+        "options": [
+          "A. If X ≽ Y (bundle X is at least as good as Y) and Y ≽ X, then the consumer is Indifferent between bundles (X ∼ Y); and Utility is a subjective, consumer-centric measure of satisfaction (even harmful items like cigarettes have utility), whereas Usefulness is an objective, product-centric functional feature.",
+          "B. If X ≽ Y and Y ≽ X, the consumer strictly prefers X over Y; and utility and usefulness are identical physical terms.",
+          "C. Utility is measured in grams and meters; whereas usefulness is purely subjective.",
+          "D. Preference relations violate mathematical transitivity whenever more than two goods are consumed."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Consumer Preferences & Utility vs. Usefulness (Module Page 40–41): (1) Axioms of Consumer Preference: (a) Completeness: A consumer can compare any two bundles (either X ≻ Y, Y ≻ X, or X ∼ Y). (b) Indifference: If X ≽ Y (X is weakly preferred to Y) and simultaneously Y ≽ X (Y is weakly preferred to X), the consumer derives equal satisfaction from both, meaning X ∼ Y (X is indifferent to Y). (2) Utility vs. Usefulness: Utility is subjective and psychological—it represents the capacity of a good to satisfy a human want, regardless of moral, ethical, or physical health consequences (e.g., alcohol or cigarettes yield utility to the user even though they are medically harmful). Usefulness is an objective, functional attribute of a good.",
+        "exp_om": "Deebii Sirrii: A! Filannoo Fayyadamaa fi Utility vs Usefulness (Fuula 40–41): (1) X ≽ Y fi Y ≽ X yoo ta'e, namichi lameen keessaa tokko kan biraarra hin caalchisu (wal-qixa itti tola, X ∼ Y). (2) Utility vs Usefulness: Utility fedhii dhuunfaa nama tokkoo guutuu dha (wanta miidhaa qabu kan akka sigaaraas ta'uu danda'a); Usefulness garuu faayidaa qabatamaa meeshaan sun kennuudha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የተጠቃሚ ምርጫ እና ዩቲሊቲ ከጥቅም ጋር ያለው ልዩነት (ገጽ 40–41)፡ (1) X ≽ Y እና Y ≽ X በአንድ ላይ ሲሆኑ ተጠቃሚው በሁለቱ ምርጫዎች መካከል እኩል እርካታ ያገኛል (X ∼ Y Indifferent ነው)። (2) ዩቲሊቲ (Utility) ከተጠቃሚው ስሜታዊ እርካታ ጋር የሚያያዝ ሲሆን ለጤና ጎጂ የሆኑ ነገሮችም (ለምሳሌ ሲጋራ) ዩቲሊቲ አላቸው፤ Usefulness ግን የዕቃው ተጨባጭ ተግባራዊ ጠቀሜታ ነው።"
+      },
+      {
+        "id": "econ_ch3_hu_q2_cardinal_vs_ordinal_assumptions_trap",
+        "filter": "MID_2016",
+        "source": "🏛️ Stamped HU CBE Midterm Exam Q7 & Module Page 42, 48",
+        "q": "Which of the following is NOT an underlying assumption of the Cardinal Utility Approach, representing the classic Stamped HU Exam trap?",
+        "options": [
+          "A. Diminishing Marginal Rate of Substitution (DMRS)—which is an assumption of the ORDINAL (indifference curve) approach, NOT the Cardinal approach (which assumes rationality, utils measurability, constant MU of money, and diminishing marginal utility).",
+          "B. The consumer behaves rationally to maximize total satisfaction given budget constraints.",
+          "C. Utility is quantitatively measurable in cardinal units called \"utils\".",
+          "D. The marginal utility of money remains constant as income or expenditure changes."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cardinal Utility Assumptions Trap (Stamped HU Exam Q7 & Module Page 42, 48): (1) The 4 Core Assumptions of Cardinal Utility: (a) Rationality: The consumer aims to maximize total utility subject to income. (b) Cardinal Measurability: Utility is measurable in quantitative units called \"utils\" (like meters or kilograms). (c) Constant Marginal Utility of Money: The utility value of one unit of money remains unchanged as spending occurs (used as a fixed measuring rod). (d) Diminishing Marginal Utility (DMU): The additional satisfaction from consuming successive units of a good declines. (2) The Exam Trap: Diminishing Marginal Rate of Substitution (DMRS) is an assumption of the ORDINAL (Indifference Curve) approach, NOT the Cardinal approach!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo Qormaata HU: Cardinal vs Ordinal (Fuula 42 & 48): (1) Cardinal Utility: Qorannoo util dhaan safaramuu, faayidaa maallaqaa dhaabbataa (constant MU of money), fi seera Diminishing Marginal Utility irratti hundaa'a. (2) Kiyyoo Qormaataa: \"Diminishing Marginal Rate of Substitution (DMRS)\" kan Ordinal Utility (Indifference Curve) ti malee kan Cardinal MITI!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ወጥመድ፡ ካርዲናል ዩቲሊቲ (ገጽ 42 እና 48)፡ (1) የካርዲናል ዩቲሊቲ መላምቶች፡ ምክንያታዊነት፣ በዩቲል (utils) መለካት መቻል፣ የገንዘብ ማርጂናል ዩቲሊቲ ቋሚ መሆን እና የቀናሽ ማርጂናል ዩቲሊቲ ሕግ ናቸው። (2) የፈተናው ወጥመድ፡ Diminishing Marginal Rate of Substitution (DMRS) የኦርዲናል (የኢንዲፈረንስ ከርቭ) መላምት እንጂ የካርዲናል መላምት አይደለም!"
+      },
+      {
+        "id": "econ_ch3_hu_q3_tu_and_mu_relationship",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU CBE Midterm Exam Q6, Q15 & Module Page 43–44",
+        "q": "What is the exact mathematical and graphical relationship between Total Utility (TU) and Marginal Utility (MU = ΔTU / ΔQ)?",
+        "options": [
+          "A. MU is the first derivative or slope of the TU curve: as long as TU is increasing, MU is positive (MU > 0); when TU reaches its MAXIMUM (point of satiety or saturation), MU equals ZERO (MU = 0); and when TU begins decreasing, MU becomes NEGATIVE (MU < 0).",
+          "B. When MU is zero, Total Utility is at its minimum; and when MU is negative, TU continues to increase.",
+          "C. MU is always equal to Total Utility divided by price (MU = TU / P).",
+          "D. Total Utility is maximized when Marginal Utility is at its peak highest positive value."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Relationship Between TU and MU (Stamped HU Exam Q6 & Q15 & Module Page 43–44): (1) Mathematical Definition: Marginal Utility is the change in total utility resulting from a one-unit change in consumption: MU = ΔTU / ΔQ = d(TU) / dQ. Thus, MU is the mathematical SLOPE of the TU curve! (2) The 3 Critical Stages: (a) When TU is increasing at a decreasing rate: MU is positive but falling (MU > 0). (b) When TU reaches its MAXIMUM peak (Point of Satiety / Saturation): MU is exactly ZERO (MU = 0)! (c) When consumption continues past saturation such that TU decreases: MU becomes NEGATIVE (disutility, MU < 0).",
+        "exp_om": "Deebii Sirrii: A! Walitti Dhufeenya TU fi MU (Fuula 43–44): (1) MU slope TU ti: MU = ΔTU / ΔQ. (2) Yeroo TU dabalu: MU > 0 (positive). (3) Yeroo TU sadarkaa isa ol-aanaa (maximum / saturation point) ga'u: MU = 0 ta'a! (4) Yeroo TU gadi bu'u: MU < 0 (negative) ta'a.",
+        "exp_am": "ትክክለኛ መልስ፡ A! በጠቅላላ ዩቲሊቲ (TU) እና ማርጂናል ዩቲሊቲ (MU) መካከል ያለው ዝምድና (ገጽ 43–44)፡ (1) MU የTU መስመር ስሎፕ (ዳገት) ነው፡ MU = ΔTU / ΔQ። (2) TU እያደገ ሲሄድ፡ MU አዎንታዊ (MU > 0) ይሆናል፤ (3) TU ከፍተኛው ጫፍ (Saturation point) ላይ ሲደርስ፡ MU ዜሮ (MU = 0) ይሆናል! (4) TU ማሽቆልቆል ሲጀምር፡ MU አሉታዊ (MU < 0) ይሆናል።"
+      },
+      {
+        "id": "econ_ch3_hu_q4_cardinal_consumer_equilibrium_condition",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU CBE Midterm Exam Q14 & Module Page 45–46",
+        "q": "Under the Cardinal Utility approach, what are the necessary and sufficient conditions for a consumer spending an entire budget M on goods X and Y to achieve utility maximization (consumer equilibrium)?",
+        "options": [
+          "A. The ratio of marginal utility to price must be equal across all goods (Equi-Marginal Principle: MU_X / P_X = MU_Y / P_Y = MU_m) and the entire income must be exhausted on the two goods: P_X · X + P_Y · Y = M.",
+          "B. Marginal utility of Good X must equal the total utility of Good Y: MU_X = TU_Y.",
+          "C. The price of Good X must equal the price of Good Y: P_X = P_Y.",
+          "D. The consumer must consume identical quantities of both goods regardless of their relative prices: X = Y."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cardinal Consumer Equilibrium Conditions (Stamped HU Exam Q14 & Module Page 45–46): (1) Single-Good Case: The consumer consumes up to the point where the marginal utility of the good equals its price: MU_X = P_X (or MU_X / P_X = MU_m). (2) Multi-Good Case (Equi-Marginal Principle): A consumer maximizes utility when the last Birr spent on each commodity yields the exact same marginal utility: (MU_X / P_X) = (MU_Y / P_Y) = ... = MU_m. (3) Budget Constraint Condition: The consumer must spend their entire money income M: P_X · X + P_Y · Y = M. (If MU_X / P_X > MU_Y / P_Y, the consumer can increase utility by spending more on X and less on Y!).",
+        "exp_om": "Deebii Sirrii: A! Ulaagaa Walgitiinsa Fayyadamaa Cardinal (Fuula 45–46): (1) Equi-Marginal Principle: Faayidaan dabalataa birrii dhumaatiin argamu meeshaalee hundaaf wal-qixa ta'uu qaba: MU_X / P_X = MU_Y / P_Y. (2) Galii Guutuu Fayyadamuu: P_X · X + P_Y · Y = M.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የካርዲናል ተጠቃሚ ሚዛን መሥፈርቶች (ገጽ 45–46)፡ (1) በእያንዳንዱ ዕቃ ላይ የወጣው የመጨረሻው አንድ ብር እኩል ማርጂናል ዩቲሊቲ መስጠት አለበት (Equi-Marginal Principle)፡ MU_X / P_X = MU_Y / P_Y። (2) የተጠቃሚው ጠቅላላ ገቢ በዕቃዎቹ ላይ ሙሉ በሙሉ መዋል አለበት፡ P_X · X + P_Y · Y = M።"
+      },
+      {
+        "id": "econ_ch3_hu_q5_cardinal_equilibrium_apple_banana_workout",
+        "filter": "MID_2014",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 46, Page 58–59 Q2, Q4",
+        "q": "A consumer in cardinal equilibrium consumes Apples and Bananas. The last apple consumed yields MU_A = 68 - 60 = 8 utils at price P_A = 2 Birr. If the last banana yields MU_B = 29 - 25 = 4 utils, what is the equilibrium price of Bananas (P_B), and in the Page 59 problem (M = 8, P_A = 2, P_B = 1), what is the optimal bundle?",
+        "options": [
+          "A. At equilibrium MU_A / P_A = MU_B / P_B -> 8 / 2 = 4 / P_B -> 4 = 4 / P_B -> P_B = 1 Birr; and with budget M = 8 Birr (P_A = 2, P_B = 1), the optimal utility-maximizing bundle is 2 Apples and 4 Bananas (spending 2(2) + 1(4) = 8 Birr).",
+          "B. P_B = 2 Birr; and the optimal bundle is 4 Apples and 0 Bananas.",
+          "C. P_B = 0.50 Birr; and the optimal bundle is 1 Apple and 6 Bananas.",
+          "D. P_B = 4 Birr; and the optimal bundle cannot be determined without knowing income elasticity."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cardinal Utility Workouts (Module Page 46 & Page 58–59 Q2, Q4): (1) Solving for P_B: By the equi-marginal rule, MU_A / P_A = MU_B / P_B. Given MU_A = 8, P_A = 2, and MU_B = 4: 8 / 2 = 4 / P_B -> 4 = 4 / P_B -> P_B = 1 Birr! (2) Solving for the Optimal Bundle (Page 59 Q4): Budget M = 8 Birr, P_A = 2, P_B = 1. Using the module schedule, at 2 units of Apple, MU_A / P_A = 10 / 2 = 5; at 4 units of Banana, MU_B / P_B = 5 / 1 = 5. Checking budget: P_A(2) + P_B(4) = 2(2) + 1(4) = 4 + 4 = 8 Birr! Total Utility is maximized at TU = 60 + 80 = 140 utils!",
+        "exp_om": "Deebii Sirrii: A! Herrega Walgitiinsa Hawaasaa (Fuula 46 & 58–59): (1) Gatii P_B: MU_A / P_A = MU_B / P_B → 8 / 2 = 4 / P_B → 4 = 4 / P_B → P_B = 1 Birr! (2) Baajata M = 8 Birr: 2 Apples (2 × 2 = 4 Birr) fi 4 Bananas (4 × 1 = 4 Birr) = 8 Birr. TU = 140 utils.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የካርዲናል ሚዛንና የሙዝ ዋጋ ስሌት (ገጽ 46 እና 58–59)፡ (1) የሙዝ ዋጋ P_B፡ MU_A / P_A = MU_B / P_B → 8 / 2 = 4 / P_B → 4 = 4 / P_B → P_B = 1 ብር! (2) በ8 ብር በጀት፡ 2 ፖም (2 × 2 = 4 ብር) እና 4 ሙዝ (4 × 1 = 4 ብር) በአጠቃላይ 8 ብር ያወጣል፤ ጠቅላላ ዩቲሊቲም 140 ይሆናል!"
+      },
+      {
+        "id": "econ_ch3_hu_q6_indifference_curve_vs_budget_line_trap",
+        "filter": "TF",
+        "source": "🏛️ Stamped HU CBE Midterm Exam T/F Q5 & Module Page 48, 52",
+        "q": "Which statement correctly resolves the classic Stamped HU Exam trap: \"A line that shows different combinations of two goods that a consumer can purchase with a given income and commodity prices\"?",
+        "options": [
+          "A. This statement defines the BUDGET LINE (budget constraint)—calling it an indifference curve is FALSE! An Indifference Curve represents combinations of two goods that yield the EXACT SAME level of satisfaction or total utility to the consumer.",
+          "B. This statement defines an Indifference Curve; while the budget line represents subjective preferences.",
+          "C. This statement defines the Production Possibilities Frontier of the consumer.",
+          "D. This statement defines the Engel Curve showing income changes."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Indifference Curve vs. Budget Line Trap (Stamped HU Exam T/F Q5 & Module Page 48, 52): (1) Budget Line: Shows all possible combinations of two commodities that a consumer can BUY or AFFORD given money income M and market prices P_X and P_Y (objective financial constraint: P_X · X + P_Y · Y = M). (2) Indifference Curve: Shows all combinations of two commodities that yield the EXACT SAME level of subjective satisfaction (utility) to the consumer (U(X, Y) = U₀). (3) The Stamped HU Exam Trap: Question 5 states: \"An indifference curve shows combinations of two goods a consumer can buy with given income and prices\" -> This is FALSE because that is the exact definition of the Budget Line!",
+        "exp_om": "Deebii Sirrii: A! Kiyyoo Qormaata HU: Budget Line fi Indifference Curve (Fuula 48 & 52): (1) Budget Line: Hamma meeshaalee lamaan namni tokko galii fi gatii jiruun BITUU DANDA'U (dandeettii maallaqaa) agarsiisa. (2) Indifference Curve: Meeshaalee lamaan walitti qabamanii fayyadamaadhaaf ITTI-TOLINSA WAL-QIXA (same utility) kennan agarsiisa. Qormaata irratti Indifference Curve dha yoo jedhe SOBA (False)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ወጥመድ፡ የበጀት መስመር እና ኢንዲፈረንስ ከርቭ (ገጽ 48 እና 52)፡ (1) የበጀት መስመር (Budget Line)፡ ተጠቃሚው በተሰጠው ገቢና የዕቃዎች ዋጋ መግዛት የሚችላቸውን አማራጮች ያሳያል። (2) ኢንዲፈረንስ ከርቭ (Indifference Curve)፡ ለተጠቃሚው እኩል እርካታ የሚሰጡ የሁለት ዕቃዎች ቅንጅቶችን ያሳያል። ስለዚህ \"በገቢና በዋጋ ሊገዛ የሚችለው ኢንዲፈረንስ ከርቭ ነው\" የሚለው አባባል ሐሰት (FALSE) ነው፤ ምክንያቱም ትክክለኛው የበጀት መስመር ነው!"
+      },
+      {
+        "id": "econ_ch3_hu_q7_indifference_curve_four_properties",
+        "filter": "MID_2018",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 49–50",
+        "q": "Which of the following correctly outlines the four fundamental properties of standard, well-behaved Indifference Curves in ordinal consumer theory?",
+        "options": [
+          "A. (1) Downward sloping (negative slope due to non-satiation); (2) Convex to the origin (due to Diminishing Marginal Rate of Substitution); (3) Higher indifference curves represent higher utility levels; and (4) Two indifference curves can NEVER intersect (ensured by consistency and transitivity of preferences).",
+          "B. (1) Upward sloping; (2) Concave to origin; (3) Lower curves represent higher utility; (4) Frequently intersect.",
+          "C. (1) Completely vertical; (2) Linear; (3) Tangent to the X-axis; (4) Intersect at the origin.",
+          "D. (1) Downward sloping; (2) Bowed outward away from origin; (3) Parallel to the budget line; (4) Intersect at saturation."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 4 Properties of Standard Indifference Curves (Module Page 49–50): (1) Downward Sloping from Left to Right: If a consumer consumes more of Good X, they must consume less of Good Y to maintain the exact same total utility (monotonicity / non-satiation). (2) Convex to the Origin: The slope of the indifference curve is the Marginal Rate of Substitution (MRS_x,y). As X increases, the consumer is willing to give up fewer and fewer units of Y for an additional unit of X (Law of Diminishing MRS). (3) Higher Curves Represent Higher Satisfaction: Due to the assumption that \"more is preferred to less\" (non-satiation). (4) Indifference Curves Never Intersect: If two curves intersected, transitivity would be violated (a single bundle would simultaneously yield two different levels of utility, which is logically impossible).",
+        "exp_om": "Deebii Sirrii: A! Amaloota Bu'uuraa 4 kan Indifference Curves (Fuula 49–50): (1) Gadi rarra'aa dha (negative slope); (2) Gara origin tti Convex dha (sababa seera Diminishing MRS); (3) Sararri ol-aanaan faayidaa ol-aanaa calaqqisa; (4) Sararoonni lama matumaa WAL HIN QAXAAMURAN (transitivity waan eeganiif).",
+        "exp_am": "ትክክለኛ መልስ፡ A! 4ቱ የኢንዲፈረንስ ከርቭ መሠረታዊ ባሕርያት (ገጽ 49–50)፡ (1) ወደ ታች ያዘቀዘቀ (Downward sloping) ነው፤ (2) ወደ መነሻ ነጥቡ (Origin) ኮንቬክስ (Convex) ነው (በቀናሽ MRS ምክንያት)፤ (3) ወደ ላይ ከፍ ያሉ ከርቮች የበለጠ እርካታን ያሳያሉ፤ (4) ሁለት የኢንዲፈረንስ ከርቮች ፈጽሞ አይቆራረጡም (የTransitivity መርህን ስለሚከተሉ)።"
+      },
+      {
+        "id": "econ_ch3_hu_q8_mrs_formula_cobb_douglas_derivation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 50–51",
+        "q": "What is the Marginal Rate of Substitution of Good X for Good Y (MRS_x,y), and what is its algebraic expression for the Cobb-Douglas utility function U(X, Y) = X⁴ · Y²?",
+        "options": [
+          "A. MRS_x,y = -ΔY / ΔX = MU_X / MU_Y (the amount of Y the consumer is willing to give up for one more unit of X while keeping utility constant); for U = X⁴Y², MU_X = 4X³Y² and MU_Y = 2X⁴Y, so MRS_x,y = (4X³Y²) / (2X⁴Y) = 2Y / X.",
+          "B. MRS_x,y = MU_Y / MU_X = X / (2Y).",
+          "C. MRS_x,y = -ΔX / ΔY = P_X · P_Y = 4X + 2Y.",
+          "D. MRS_x,y = TU_X / TU_Y = 8X²Y."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Marginal Rate of Substitution & Cobb-Douglas Derivation (Module Page 50–51): (1) Definition of MRS_x,y: The rate at which a consumer can substitute Good X for Good Y without changing their total utility level: MRS_x,y = -dY / dX. Along an indifference curve, dU = MU_X dX + MU_Y dY = 0 -> -dY / dX = MU_X / MU_Y! (2) Derivation for U(X, Y) = X⁴ Y²: Marginal utility of X: MU_X = ∂U / ∂X = 4X³ Y². Marginal utility of Y: MU_Y = ∂U / ∂Y = 2X⁴ Y. Dividing: MRS_x,y = MU_X / MU_Y = (4X³ Y²) / (2X⁴ Y) = (4 / 2) · (Y² / Y) · (X³ / X⁴) = 2Y / X!",
+        "exp_om": "Deebii Sirrii: A! Herrega MRS fi Cobb-Douglas (Fuula 50–51): (1) MRS_x,y = MU_X / MU_Y. (2) U = X⁴Y² yoo ta'e: MU_X = 4X³Y² fi MU_Y = 2X⁴Y ta'a. Kanaafuu, MRS_x,y = (4X³Y²) / (2X⁴Y) = 2Y / X ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የMRS ቀመርና የCobb-Douglas ስሌት (ገጽ 50–51)፡ (1) MRS_x,y = MU_X / MU_Y (እርካታ ሳይለወጥ ለተጨማሪ አንድ X የሚተወው የY መጠን)። (2) ለU = X⁴Y²፡ MU_X = 4X³Y² እና MU_Y = 2X⁴Y ይሆናል። ስለዚህ MRS_x,y = (4X³Y²) / (2X⁴Y) = 2Y / X ይሆናል!"
+      },
+      {
+        "id": "econ_ch3_hu_q9_budget_line_affordability_workout",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU CBE Midterm Exam Q16 & Module Page 52–53",
+        "q": "A consumer has money income M = 100 Birr to spend on shoes (P_shoes = 20 Birr) and shirts (P_shirt = 15 Birr). Which bundle lies on or within the budget set (affordable), and which bundle is unattainable (outside the budget line)?",
+        "options": [
+          "A. The budget constraint is 20X + 15Y ≤ 100: Bundle (2 shoes, 4 shirts) costs 20(2) + 15(4) = 40 + 60 = 100 Birr (exactly affordable on the budget line); whereas Bundle (0 shoes, 8 shirts) costs 20(0) + 15(8) = 120 Birr > 100 Birr (unattainable outside the budget line).",
+          "B. Bundle (5 shoes, 5 shirts) is affordable for 100 Birr.",
+          "C. Bundle (4 shoes, 2 shirts) costs 80 Birr and is unattainable.",
+          "D. All commodity bundles are affordable because budget lines do not restrict quantities."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Budget Line Affordability Workout (Stamped HU Exam Q16 & Module Page 52–53): (1) Budget Equation: P_X · X + P_Y · Y ≤ M -> 20X + 15Y ≤ 100 Birr. (2) Testing Bundle (2 shoes, 4 shirts): Cost = 20(2) + 15(4) = 40 + 60 = 100 Birr! Because cost equals money income, this bundle lies EXACTLY ON the budget line and is fully affordable. (3) Testing Bundle (0 shoes, 8 shirts): Cost = 20(0) + 15(8) = 120 Birr! Because 120 Birr exceeds the consumer's total income of 100 Birr, this bundle is UNATTAINABLE and lies strictly OUTSIDE the budget line.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU: Herrega Budget Line (Fuula 52–53): (1) Baajata: 20X + 15Y ≤ 100 Birr. (2) Koomboo (2 kophee, 4 shaamizii): 20(2) + 15(4) = 40 + 60 = 100 Birr (sirriitti sarara baajataa irra jira, bitamuu danda'a). (3) Koomboo (0 kophee, 8 shaamizii): 20(0) + 15(8) = 120 Birr > 100 Birr waan ta'eef baajataan ol, bitamuu hin danda'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና የበጀት መስመር ስሌት (ገጽ 52–53)፡ (1) የበጀት ቀመር፡ 20X + 15Y ≤ 100 ብር። (2) አማራጭ (2 ጫማ፣ 4 ሸሚዝ)፡ 20(2) + 15(4) = 40 + 60 = 100 ብር (በትክክል በበጀት መስመሩ ላይ ያለና የሚገዛ) ነው። (3) አማራጭ (0 ጫማ፣ 8 ሸሚዝ)፡ 20(0) + 15(8) = 120 ብር > 100 ብር ስለሚሆን ከበጀት በላይና የማይደረስበት ነው!"
+      },
+      {
+        "id": "econ_ch3_hu_q10_budget_line_shifts_and_rotations",
+        "filter": "TF",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 53–54, Page 58 Q1",
+        "q": "How do changes in consumer income and commodity prices geometrically transform the Budget Line (P_X · X + P_Y · Y = M)?",
+        "options": [
+          "A. An increase in money income M shifts the budget line PARALLEL outward (leaving slope -P_X / P_Y unchanged); whereas a decrease in the price of Good X (P_X ↓) ROTATES the budget line outward around the fixed Y-intercept (making the slope flatter).",
+          "B. An increase in income rotates the budget line around the origin; while a price change causes a parallel shift.",
+          "C. An increase in P_X shifts the entire budget line parallel inward.",
+          "D. Changing both prices and income by the exact same proportion changes the slope of the budget line."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Budget Line Shifts & Rotations (Module Page 53–54 & Page 58 Q1): (1) Equation of the Budget Line: Y = (M / P_Y) - (P_X / P_Y) · X. The slope is -(P_X / P_Y), the Y-intercept is M / P_Y, and the X-intercept is M / P_X. (2) Income Changes: A change in money income M changes both intercepts by the same proportion while keeping the relative price ratio (slope) constant. Therefore, an income increase causes a PARALLEL SHIFT OUTWARD, and an income decrease causes a PARALLEL SHIFT INWARD. (3) Price Changes: A change in P_X changes only the X-intercept (M / P_X), while the Y-intercept (M / P_Y) remains fixed. Thus, a fall in P_X causes the line to PIVOT / ROTATE OUTWARD along the X-axis (making it flatter), while a rise in P_X rotates it inward (steeper).",
+        "exp_om": "Deebii Sirrii: A! Sochii fi Naanna'a Sarara Baajataa (Fuula 53–54): (1) Galiin (M) yoo dabalu: Sararri baajataa slope osoo hin jijjiiramin PARALLEL ta'ee gara alaatti siqa. (2) Gatiin X (P_X) yoo gadi bu'u: Qabxii Y irratti rarra'ee gara mirgaatti NAANNA'A (rotates outward, flatter ta'a).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የበጀት መስመር መዛወርና መሽከርከር (ገጽ 53–54)፡ (1) ገቢ (M) ሲጨምር፡ ስሎፑ ሳይለወጥ የበጀት መስመሩ ትይዩ ሆኖ ወደ ውጭ ይገፋል (Parallel shift outward)። (2) የX ዋጋ (P_X) ሲቀንስ፡ የY መነሻ ሳይለወጥ መስመሩ በX ዘንግ ወደ ውጭ ይሽከረከራል (rotates outward፤ ስሎፑም ይረግባል)።"
+      },
+      {
+        "id": "econ_ch3_hu_q11_ordinal_equilibrium_xy_2x_workout",
+        "filter": "MID_2014",
+        "source": "🏛️ HU CBE Midterm Exam & Module Page 55–56",
+        "q": "A consumer has utility function U(X, Y) = XY + 2X with prices P_X = 4 Birr, P_Y = 2 Birr, and money income M = 60 Birr. What is the optimal consumption bundle (X*, Y*) and the MRS_x,y at consumer equilibrium?",
+        "options": [
+          "A. MU_X = Y + 2 and MU_Y = X. Tangency condition: MU_X / MU_Y = P_X / P_Y -> (Y + 2) / X = 4 / 2 = 2 -> Y = 2X - 2. Substituting into budget 4X + 2(2X - 2) = 60 -> 8X - 4 = 60 -> 8X = 64 -> X* = 8 units, Y* = 2(8) - 2 = 14 units, and MRS_x,y = P_X / P_Y = 2.",
+          "B. Optimal bundle is X* = 10, Y* = 10, and MRS_x,y = 1.",
+          "C. Optimal bundle is X* = 15, Y* = 0, and MRS_x,y = 4.",
+          "D. Optimal bundle is X* = 5, Y* = 20, and MRS_x,y = 0.5."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ordinal Consumer Equilibrium Workout (Module Page 55–56): (1) Tangency Condition: MRS_x,y = MU_X / MU_Y = P_X / P_Y. (2) Given U = XY + 2X: MU_X = ∂U/∂X = Y + 2, and MU_Y = ∂U/∂Y = X. (3) Setting equal to price ratio: (Y + 2) / X = 4 / 2 = 2 -> Y + 2 = 2X -> Y = 2X - 2. (4) Substitute into Budget Constraint 4X + 2Y = 60: 4X + 2(2X - 2) = 60 -> 4X + 4X - 4 = 60 -> 8X = 64 -> X* = 8 units! (5) Find Y*: Y* = 2(8) - 2 = 14 units! (6) Check budget: 4(8) + 2(14) = 32 + 28 = 60 Birr (exhausted). At equilibrium, MRS_x,y = P_X / P_Y = 4 / 2 = 2.",
+        "exp_om": "Deebii Sirrii: A! Herrega Walgitiinsa Ordinal (Fuula 55–56): (1) MU_X / MU_Y = P_X / P_Y → (Y + 2) / X = 4 / 2 = 2 → Y = 2X - 2. (2) Baajata keessa galchuu: 4X + 2(2X - 2) = 60 → 8X = 64 → X* = 8 units. (3) Y* = 2(8) - 2 = 14 units. MRS = 2.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኦርዲናል ተጠቃሚ ሚዛን ስሌት (ገጽ 55–56)፡ (1) የመነካካት ሁኔታ (Tangency)፡ (Y + 2) / X = 4 / 2 = 2 → Y = 2X - 2። (2) በበጀት ቀመር ውስጥ መተካት፡ 4X + 2(2X - 2) = 60 → 8X = 64 → X* = 8 ዕቃዎች። (3) Y* = 2(8) - 2 = 14 ዕቃዎች። በዚሁ ነጥብ ላይ MRS_x,y = 2 ይሆናል!"
+      },
+      {
+        "id": "econ_ch3_hu_q12_stamped_hu_cobb_douglas_workout",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU CBE Midterm Exam Q24 & Module Page 58 Q3",
+        "q": "In the Stamped HU Exam Q24 (where a consumer maximizes utility with P_x = 8, P_y = 5, and Income = 80 Birr), what is the MRS_xy at equilibrium, and for U = X^0.5 · Y^0.5 with P_X = 12, P_Y = 4, and M = 240, what is the optimal bundle?",
+        "options": [
+          "A. In HU Exam Q24, at equilibrium MRS_xy = P_x / P_y = 8 / 5 = 1.6; and for U = X^0.5 Y^0.5 (M = 240, P_X = 12, P_Y = 4), spending half the budget on each good gives X* = 120 / 12 = 10 units, Y* = 120 / 4 = 30 units, and MRS_x,y = 12 / 4 = 3.",
+          "B. In HU Exam Q24, MRS_xy = 5 / 8 = 0.625; and X* = 20, Y* = 10.",
+          "C. In HU Exam Q24, MRS_xy = 80 / 13 = 6.15; and X* = 5, Y* = 45.",
+          "D. In HU Exam Q24, MRS_xy = 0; and X* = 15, Y* = 15."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Stamped HU Exam Q24 & Cobb-Douglas Utility Maximization (Stamped HU Exam Q24 & Module Page 58 Q3): (1) Stamped HU Exam Q24: At the point of consumer equilibrium, the indifference curve is tangent to the budget line, meaning the slope of the indifference curve (MRS_xy) MUST EQUAL the slope of the budget line (P_x / P_y). Therefore: MRS_xy = P_x / P_y = 8 / 5 = 1.6! (2) Cobb-Douglas U = X^0.5 Y^0.5: Equal exponents (0.5 and 0.5) indicate the consumer spends exactly 50% of income M on Good X and 50% on Good Y. With M = 240 Birr: Spending on X = 120 Birr -> X* = 120 / 12 = 10 units! Spending on Y = 120 Birr -> Y* = 120 / 4 = 30 units! At equilibrium, MRS_x,y = P_X / P_Y = 12 / 4 = 3!",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Q24 fi Cobb-Douglas (Fuula 58): (1) Qormaata HU Q24: Walgitiinsa irratti MRS_xy = P_x / P_y ta'a; kanaafuu MRS_xy = 8 / 5 = 1.6! (2) U = X^0.5 Y^0.5 (M = 240, P_x = 12, P_y = 4): Galii walakkaa (120 Birr) X irratti baasa: X* = 120 / 12 = 10 units; walakkaa Y irratti baasa: Y* = 120 / 4 = 30 units. MRS = 12 / 4 = 3.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና Q24 እና Cobb-Douglas ስሌት (ገጽ 58)፡ (1) በሐረማያ ፈተና ጥያቄ 24 ላይ፡ ሚዛን ላይ የኢንዲፈረንስ ከርቭ ስሎፕ ከበጀት መስመር ስሎፕ ጋር እኩል ስለሚሆን MRS_xy = P_x / P_y = 8 / 5 = 1.6 ይሆናል! (2) U = X^0.5 Y^0.5 ሲሆን፡ ተጠቃሚው እኩል ግማሽ በጀቱን (120 ብር) ለእያንዳንዱ ዕቃ ያወጣል። X* = 120 / 12 = 10 ዕቃዎች፤ Y* = 120 / 4 = 30 ዕቃዎች ይሆናሉ!"
+      }
+    ],
+    "4": [
+      {
+        "id": "econ_ch4_hu_q1_explicit_vs_implicit_costs",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 1 Q1, Matching Q1 & Exam 2 T/F Q2 (Sources 1100, 1103, 1106)",
+        "q": "Which of the following statements is INCORRECT regarding economic costs, accounting costs, and profit?",
+        "options": [
+          "A. Accounting profit equals total revenue minus total explicit costs (TR - Explicit Costs).",
+          "B. Explicit costs are the opportunity costs associated with a firm's use of resources it owns.",
+          "C. Economic costs equal the sum of both explicit (monetary out-of-pocket) and implicit (opportunity) costs.",
+          "D. When implicit costs exist, accounting profit is strictly larger than economic profit."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Explicit vs. Implicit Costs & Profits (Stamped HU Final Exam 1 Q1, Matching Q1 & Exam 2 T/F Q2): Statement B is INCORRECT because the opportunity costs associated with a firm's use of resources it already OWNS (such as the owner's time, self-owned land, or invested personal capital) are IMPLICIT costs, NOT explicit costs! (1) Explicit Costs: Monetary payments made to outsiders for purchasing or hiring inputs (e.g., employee wages, raw material invoices, utility bills, and bank loan interest). (2) Implicit Costs: The money income a firm gives up by using self-owned, self-employed resources rather than renting them out to the best alternative employment (e.g., forgone salary, forgone rent, normal profit). (3) Profits Relationship: Accounting Profit = TR - Explicit Costs. Economic Profit = TR - (Explicit Costs + Implicit Costs) = Accounting Profit - Implicit Costs. Therefore, as long as implicit costs > 0, Accounting Profit is always LARGER than Economic Profit!",
+        "exp_om": "Deebii Sirrii: B! Baasii Ifaa (Explicit) fi Dhokataa (Implicit) (Qormaata HU Final Exam 1 Q1 & Exam 2 T/F Q2): Himni B SOBA dha sababiin isaas gatiin qabeenya dhaabbatichi mataan isaa dhuunfaatti qabu (kan akka yeroo abbaa qabeenyaa, lafa ofii) baasii IMPLICIT (dhokataa) jedhama malee explicit miti! Baasiin explicit kaffaltii maallaqaa alatti bahedha (mindaa, kiraa). Bu'aan herregaa (Accounting Profit) = TR - Explicit Costs yoo ta'u; Bu'aan dinagdee (Economic Profit) = TR - (Explicit + Implicit) dha. Kanaafuu yeroo baasiin implicit jiru bu'aan herregaa bu'aa dinagdee caala!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ግልጽ (Explicit) እና ድብቅ (Implicit) ወጪዎች (የሐረማያ ፈተና 1 ጥያቄ 1 እና ፈተና 2 T/F Q2)፡ ዓረፍተ-ነገር B ስህተት ነው፤ ምክንያቱም አንድ ድርጅት በባለቤትነት የያዛቸውን የራሱን ሀብቶች (የባለቤቱ ጊዜ፣ የራሱ ሕንፃና ካፒታል) በመጠቀሙ የሚያጣው የዕድል ወጪ IMPLICIT (ድብቅ ወጪ) እንጂ explicit አይባልም! Explicit ወጪ ማለት ለውጭ ግብዓቶች በጥሬ ገንዘብ የሚከፈል (ደመወዝ፣ ጥሬ ዕቃ) ነው። የሂሳብ ትርፍ (Accounting Profit) = TR - Explicit Costs ሲሆን፤ የኢኮኖሚክስ ትርፍ (Economic Profit) = TR - (Explicit + Implicit) ነው። በመሆኑም ድብቅ ወጪ ባለበት ጊዜ ሁሉ የሂሳብ ትርፍ ከኢኮኖሚክስ ትርፍ ይበልጣል!"
+      },
+      {
+        "id": "econ_ch4_hu_q2_short_run_tp_mp_maximum_tp",
+        "filter": "MID_2016",
+        "source": "🏛️ Stamped HU Final Exam 1 Q2 & Exam 2 Q17 (Sources 1100, 1108)",
+        "q": "Which of the following statements is INCORRECT regarding short-run production relationships between Total Product (TP) and Marginal Product (MP)?",
+        "options": [
+          "A. Marginal Product (MP) measures the rate of change in total product per unit change in the variable input (MP = dTP/dL).",
+          "B. When Marginal Product is greater than Average Product (MP > AP), the Average Product curve is rising.",
+          "C. When Total Product reaches its maximum, Marginal Product (MP) will be negative.",
+          "D. Total Product decreases if and only if Marginal Product becomes negative (MP < 0)."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Short-Run Production Relationships (Stamped HU Final Exam 1 Q2 & Exam 2 Q17): Statement C is INCORRECT because when Total Product (TP) reaches its MAXIMUM, Marginal Product (MP) is EXACTLY ZERO (MP = 0), NOT negative! (1) Relationship rules: (i) When MP > 0, TP is increasing; (ii) When MP is at its maximum, the slope of TP is steepest (inflection point); (iii) When MP = 0, TP reaches its absolute maximum (the peak of TP); (iv) TP declines ONLY when MP becomes strictly negative (MP < 0). Therefore, stating that MP is negative when TP is at its maximum contradicts fundamental calculus where the derivative of a function at its maximum is zero (dTP/dL = 0).",
+        "exp_om": "Deebii Sirrii: C! Hariiroo Oomishaa Yeroo Gabaabaa TP fi MP (Qormaata HU Final Exam 1 Q2 & Exam 2 Q17): Himni C SOBA dha sababiin isaas yeroo Oomishni Waliigalaa (TP) sadarkaa isa guddaa (maximum) irra ga'u, Oomishni Dabalataa (MP) SIRRIITTI ZEEROO (MP = 0) ta'a malee negative hin ta'u! TP kan gadi hir'atu yoo MP'n negative ta'e qofaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአጭር ጊዜ የምርት ዝምድና TP እና MP (የሐረማያ ፈተና 1 ጥያቄ 2 እና ፈተና 2 Q17)፡ ዓረፍተ-ነገር C ስህተት ነው፤ ምክንያቱም ጠቅላላ ምርት (TP) ከፍተኛው ጣሪያ (maximum) ላይ ሲደርስ፣ ተጨማሪ ምርት (MP) በትክክል ዜሮ (MP = 0) ይሆናል እንጂ ኔጌቲቭ አይሆንም! ጠቅላላ ምርት መቀነስ የሚጀምረው MP ኔጌቲቭ (ከዜሮ በታች) ሲሆን ብቻ ነው።"
+      },
+      {
+        "id": "econ_ch4_hu_q3_three_stages_of_production_rules",
+        "filter": "TF",
+        "source": "🏛️ Stamped HU Final Exam 1 Q3 & Exam 2 T/F Q4 (Sources 1100, 1106)",
+        "q": "Concerning the three stages of short-run production for a variable input: (A) In Stage II, Marginal Product (MP) is positive, (B) Stage I extends from the origin up to where Average Product (AP) reaches its maximum, (C) Stage III runs from where Marginal Product is zero onwards. Which statement is correct?",
+        "options": [
+          "A. Only (A) and (B) are true.",
+          "B. Only (B) and (C) are true.",
+          "C. Only (A) is true.",
+          "D. All of the above are True."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! The Three Stages of Production (Stamped HU Final Exam 1 Q3 & Exam 2 T/F Q4): All three statements are TRUE! (1) Stage I: Begins at the origin (L = 0) and extends to the point where Average Product of Labor (AP_L) reaches its maximum (where MP_L = AP_L). In this stage, fixed capital is underutilized relative to labor. Note that HU Exam 2 T/F Q4 confirms that claiming 'TP, AP, and MP all increase throughout Stage I' is FALSE because MP reaches its maximum and begins declining during the second half of Stage I. (2) Stage II (The Rational / Efficient Stage): Extends from maximum AP_L (MP_L = AP_L) down to where MP_L = 0 (maximum TP). In Stage II, MP is strictly positive (0 <= MP <= AP), and both MP and AP are falling. Any rational profit-maximizing producer will operate exclusively in Stage II. (3) Stage III: Begins where MP_L = 0 and MP becomes negative (TP declines). Here, adding variable input reduces total output due to overcrowding and congestion (irrational stage).",
+        "exp_om": "Deebii Sirrii: D! Sadarkaalee Sadantaan Oomishaa (Qormaata HU Final Exam 1 Q3 & Exam 2 T/F Q4): Hunduu SIRRII dha! (1) Sadarkaa I: L = 0 irraa eegalee hanga AP guddaa ta'utti (MP = AP) deema. (2) Sadarkaa II: Max AP irraa kaasee hanga MP = 0 ta'utti; MP'n poozatiivii dha; oomishtoonni qalbii qaban hunduu sadarkaa kana qofa keessatti hojjatu (rational stage). (3) Sadarkaa III: Bakka MP < 0 ta'ee fi TP gadi bu'udha.",
+        "exp_am": "ትክክለኛ መልስ፡ D! ሦስቱ የአጭር ጊዜ የምርት ደረጃዎች (የሐረማያ ፈተና 1 ጥያቄ 3 እና ፈተና 2 T/F Q4)፡ ሁሉም የተገለጹት ነጥቦች እውነት ናቸው! (1) ደረጃ 1፡ ከመነሻው አንስቶ AP ጣሪያው ላይ እስኪደርስ (MP = AP) ድረስ ይዘልቃል። (2) ደረጃ 2፡ ከከፍተኛው AP አንስቶ MP = 0 (TP ጣሪያው ላይ) እስኪደርስ ድረስ ይዘልቃል፤ በዚህ ደረጃ MP ፖዘቲቭ ነው፤ አምራቾች በምክንያታዊነት የሚያመርቱት በዚሁ በደረጃ 2 ውስጥ ብቻ ነው! (3) ደረጃ 3፡ MP ከዜሮ በታች ኔጌቲቭ የሚሆንበትና TP የሚቀንስበት ምክንያታዊ ያልሆነ ደረጃ ነው።"
+      },
+      {
+        "id": "econ_ch4_hu_q4_vertical_distance_atc_avc_afc",
+        "filter": "MID_2014",
+        "source": "🏛️ Stamped HU Final Exam 1 Q6 (Source 1100)",
+        "q": "In short-run cost curves, what does the vertical distance between the Average Total Cost (ATC / AC) curve and the Average Variable Cost (AVC) curve measure?",
+        "options": [
+          "A. Marginal Cost (MC).",
+          "B. Total Fixed Cost (TFC).",
+          "C. Total Variable Cost (TVC).",
+          "D. Average Fixed Cost (AFC), which continuously declines as output Q increases."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Vertical Distance Between ATC and AVC (Stamped HU Final Exam 1 Q6): (1) Cost Relationship: Total Cost is the sum of Total Fixed Cost and Total Variable Cost: TC = TFC + TVC. Dividing through by quantity Q gives: TC/Q = TFC/Q + TVC/Q -> ATC = AFC + AVC. (2) Rearranging for vertical distance: ATC - AVC = AFC = TFC / Q. Because TFC is a fixed constant, as output Q increases, Average Fixed Cost (AFC) continuously declines towards zero (spreading the overhead). Therefore, the vertical distance between the ATC and AVC curves equals AFC, and the two curves get closer and closer together as output expands, but NEVER intersect!",
+        "exp_om": "Deebii Sirrii: D! Fageenya Dhaabbataa ATC fi AVC Gidduu (Qormaata HU Final Exam 1 Q6): Fageenyi dhaabbataa (vertical distance) sarara ATC fi AVC gidduu jiru Average Fixed Cost (AFC) agarsiisa (AFC = ATC - AVC = TFC / Q). TFC'n dhaabbataa waan ta'eef, baay'inni oomishaa (Q) yeroo dabalu AFC'n walitti aansee gadi bu'a. Kanaafuu sararri ATC fi AVC yeroo Q dabalu walitti dhihaatu garuu wal hin tuqan!",
+        "exp_am": "ትክክለኛ መልስ፡ D! በATC እና AVC ከርቮች መካከል ያለው ቀጥተኛ ርቀት (የሐረማያ ፈተና 1 ጥያቄ 6)፡ በATC እና AVC ከርቮች መካከል ያለው ቀጥተኛ የቁመት ርቀት አማካይ ቋሚ ወጪን (AFC = ATC - AVC = TFC / Q) ይለካል! ቋሚ ወጪ (TFC) የማይለወጥ ቁጥር በመሆኑ፣ የምርት መጠን Q እየጨመረ በሄደ ቁጥር AFC ያለማቋረጥ እየቀነሰ ወደ ዜሮ ይጠጋል። ስለዚህም ሁለቱ ከርቮች ምርት ሲጨምር ይበልጥ እየተቀራረቡ ይሄዳሉ እንጂ በጭራሽ አይነካኩም!"
+      },
+      {
+        "id": "econ_ch4_hu_q5_short_run_vs_long_run_fixed_inputs",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU Final Exam 1 Q11 & Matching Q3 (Sources 1101, 1103)",
+        "q": "Which production time period is defined as a time horizon not sufficient for a firm to change the quantities of all its inputs, such that at least one productive input remains fixed?",
+        "options": [
+          "A. Very long run.",
+          "B. Long run (where all inputs and plant sizes are fully variable).",
+          "C. Short run (where at least one input is fixed and at least one is variable).",
+          "D. Market period (momentary period where all inputs are completely fixed)."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Short Run vs. Long Run Production Horizons (Stamped HU Final Exam 1 Q11 & Matching Q3): (1) Short Run: A period of time so brief that at least one factor of production is FIXED (typically physical capital, land, or plant capacity), while output can be altered only by varying the quantities of variable inputs (such as labor and raw materials). (2) Long Run: A planning horizon of sufficient length that ALL inputs are VARIABLE; firms can alter plant size, adopt new technologies, or enter/exit the industry (no fixed inputs exist in the long run). (3) Market Period: Output cannot be adjusted at all; supply is completely inelastic.",
+        "exp_om": "Deebii Sirrii: C! Yeroo Oomishaa Gabaabaa fi Dheeraa (Qormaata HU Final Exam 1 Q11 & Matching Q3): Yeroon oomishaa kan galteewwan hundi jijjiiramuu hin dandeenye, yoo xiqqaate galteen tokko dhaabbataa (fixed) ta'ee hafu YEROO GABAABAA (Short run) jedhama. Yeroo dheeraa (Long run) keessatti galteewwan hundi jijjiiramoo (variable) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአጭር እና የረጅም ጊዜ የምርት ዘመን (የሐረማያ ፈተና 1 ጥያቄ 11 እና ማዛመጃ Q3)፡ ድርጅቱ ሁሉንም ግብዓቶች ለመለወጥ በቂ ጊዜ የማያገኝበትና ቢያንስ አንዱ የምርት ግብዓት (እንደ ካፒታል ወይም ሕንፃ) ቋሚ ሆኖ የሚቆይበት ጊዜ የአጭር ጊዜ የምርት ዘመን (Short run) ይባላል። በረጅም ጊዜ (Long run) ግን ሁሉም ግብዓቶች ተለዋዋጭ ይሆናሉ።"
+      },
+      {
+        "id": "econ_ch4_hu_q6_mp_less_than_ap_slope_negative",
+        "filter": "MID_2016",
+        "source": "🏛️ Stamped HU Final Exam 1 Q12 & Exam 2 Q10 (Sources 1101, 1106)",
+        "q": "When the Marginal Product of Labor is strictly less than the Average Product of Labor (MP_L < AP_L), what is the behavior and slope of the Average Product curve?",
+        "options": [
+          "A. The slope of AP_L is negative (AP_L is decreasing).",
+          "B. The slope of AP_L is positive (AP_L is increasing).",
+          "C. The slope of AP_L is zero (AP_L is at its maximum).",
+          "D. Total Product (TP) must be negative."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Mathematical Relationship Between MP and AP (Stamped HU Final Exam 1 Q12 & Exam 2 Q10): By calculus, the derivative of Average Product AP = Q/L with respect to labor L is: d(AP)/dL = (L · dQ/dL - Q) / L² = (MP - AP) / L. (1) When MP_L > AP_L: The numerator (MP - AP) is positive, so d(AP)/dL > 0, meaning the slope of AP is positive and AP is RISING. (2) When MP_L = AP_L: The numerator is zero, so d(AP)/dL = 0, meaning AP is at its MAXIMUM. (3) When MP_L < AP_L: The numerator is negative, so d(AP)/dL < 0, meaning the slope of AP_L is NEGATIVE and AP_L is DECREASING! Think of your GPA: if your marginal semester grade is lower than your cumulative GPA, your cumulative GPA must fall.",
+        "exp_om": "Deebii Sirrii: A! Hariiroo MP fi AP (Qormaata HU Final Exam 1 Q12 & Exam 2 Q10): Yeroo Oomishni Dabalataa oomisha giddu-galeessaa gadi ta'u (MP_L < AP_L), slope sarara AP_L negative ta'a (AP'n gadi bu'aa jira). Yeroo MP > AP ta'u AP'n ni dabala; yeroo MP = AP ta'u AP'n sadarkaa guddaa (maximum) irra ga'a.",
+        "exp_am": "ትክክለኛ መልስ፡ A! በMP እና AP መካከል ያለው የዳገት (Slope) ዝምድና (የሐረማያ ፈተና 1 ጥያቄ 12 እና ፈተና 2 Q10)፡ ተጨማሪ ምርት ከአማካይ ምርት ሲያንስ (MP_L < AP_L)፣ የአማካይ ምርት ከርቭ ስሎፕ ኔጌቲቭ ይሆናል (AP እየቀነሰ ይወርዳል)! ልክ እንደ ተማሪ ውጤት፤ የአንድ ሴሚስተር ውጤትህ (MP) ከአጠቃላይ አማካይህ (AP) ካነሰ አጠቃላይ አማካይህን ወደታች እንደሚጎትተው ማለት ነው።"
+      },
+      {
+        "id": "econ_ch4_hu_q7_maximum_apl_all_except",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 2 Q18 (Source 1108)",
+        "q": "When short-run Average Product of Labor (AP_L) is at its maximum, all of the following events occur EXCEPT:",
+        "options": [
+          "A. Marginal Product of Labor equals Average Product of Labor (MP_L = AP_L).",
+          "B. The firm is at the boundary dividing Stage I from Stage II of production.",
+          "C. Average Variable Cost (AVC) is at its minimum point.",
+          "D. Average Total Cost (AC / ATC) is at its minimum point."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Events at Maximum Average Product (Stamped HU Final Exam 2 Q18): Statement D is FALSE (and therefore the correct EXCEPT answer) because at maximum AP_L, Average VARIABLE Cost (AVC) is at its minimum, NOT Average Total Cost (AC)! Due to duality: AVC = w / AP_L; when AP_L reaches its maximum, AVC reaches its minimum. However, Average Total Cost (ATC = AVC + AFC) reaches its minimum at a HIGHER level of output than AVC, because ATC continues falling as long as the decline in AFC exceeds the rise in AVC. The minimum of ATC occurs where MC = ATC, which is strictly to the right of minimum AVC.",
+        "exp_om": "Deebii Sirrii: D! Qabxii AP_L Isa Guddaa (Qormaata HU Final Exam 2 Q18): Himni D SOBA dha sababiin isaas yeroo AP_L max ta'u kan minimum ta'u Average VARIABLE Cost (AVC) dha malee Average Total Cost (AC) miti! Duality: AVC = w / AP_L waan ta'eef AP yoo guddate AVC'n gadi aanaa ta'a. AC'n garuu boodarra bakka MC = AC ta'utti minimum ta'a.",
+        "exp_am": "ትክክለኛ መልስ፡ D! AP_L ከፍተኛው ጣሪያ ላይ ሲደርስ (የሐረማያ ፈተና 2 Q18)፡ ዓረፍተ-ነገር D ስህተት ነው (ስለዚህም ትክክለኛው መልስ ነው)፤ ምክንያቱም AP_L ከፍተኛው ላይ ሲደርስ ዝቅተኛው የሚሆነው አማካይ ተለዋዋጭ ወጪ (AVC) እንጂ አማካይ ጠቅላላ ወጪ (AC) አይደለም! AVC = w / AP_L ስለሆነ AP ከፍተኛ ሲሆን AVC ዝቅተኛ ይሆናል። AC ዝቅተኛ የሚሆነው ግን ወደፊት MC = AC በሚሆኑበት ነጥብ ላይ ነው።"
+      },
+      {
+        "id": "econ_ch4_hu_q8_stamped_hu_cost_calculation_workout",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU Final Exam 1 Q23 & Q24 (Source 1102)",
+        "q": "A firm has the short-run total cost function TC = 3Q² + 7Q + 12. What is Marginal Cost (MC) when output Q = 5, and what are Average Total Cost (ATC) and Average Fixed Cost (AFC) when output Q = 3?",
+        "options": [
+          "A. MC = 37 at Q = 5; and at Q = 3, ATC = 20 and AFC = 4.",
+          "B. MC = 22 at Q = 5; and at Q = 3, ATC = 18 and AFC = 6.",
+          "C. MC = 30 at Q = 5; and at Q = 3, ATC = 24 and AFC = 12.",
+          "D. MC = 45 at Q = 5; and at Q = 3, ATC = 60 and AFC = 3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Short-Run Cost Derivation Workout (Stamped HU Final Exam 1 Q23 & Q24): (1) Finding MC: Marginal Cost is the first derivative of Total Cost: MC = dTC/dQ = d(3Q² + 7Q + 12)/dQ = 6Q + 7. At Q = 5: MC(5) = 6(5) + 7 = 30 + 7 = 37 Birr (HU Exam 1 Q23 = A). (2) Finding ATC and AFC at Q = 3: At Q = 3, TC(3) = 3(3²) + 7(3) + 12 = 3(9) + 21 + 12 = 27 + 21 + 12 = 60 Birr. Therefore, Average Total Cost: ATC = TC / Q = 60 / 3 = 20 Birr. The fixed cost is the constant term TFC = 12 Birr. Therefore, Average Fixed Cost: AFC = TFC / Q = 12 / 3 = 4 Birr (HU Exam 1 Q24 = C: 20 and 4).",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam 1 Q23 & Q24: (1) MC herreguu: MC = dTC/dQ = 6Q + 7. Q = 5 irratti: MC = 6(5) + 7 = 37 Birr. (2) Q = 3 irratti: TC = 3(9) + 7(3) + 12 = 60 Birr. ATC = TC / Q = 60 / 3 = 20 Birr. TFC = 12 waan ta'eef, AFC = TFC / Q = 12 / 3 = 4 Birr.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና 1 ጥያቄ 23 እና 24 የወጪ ስሌት፡ (1) MCን ማስላት፡ MC = dTC/dQ = 6Q + 7። Q = 5 ሲሆን፡ MC = 6(5) + 7 = 37 ብር ይሆናል። (2) Q = 3 ሲሆን፡ TC = 3(9) + 7(3) + 12 = 60 ብር። ATC = TC / Q = 60 / 3 = 20 ብር። ቋሚ ወጪው TFC = 12 በመሆኑ፣ AFC = 12 / 3 = 4 ብር ይሆናል!"
+      },
+      {
+        "id": "econ_ch4_hu_q9_stamped_hu_exam2_workout_q27",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 2 Workout Q27 (Source 1109)",
+        "q": "A firm employs L = 8 workers at a competitive market wage rate w = 80 Birr per worker. At this employment level, Average Product AP_L = 10 units and Marginal Product MP_L = 8 units. What are the firm's Marginal Cost (MC) and Average Variable Cost (AVC), and in which production stage is the firm operating?",
+        "options": [
+          "A. MC = 10 Birr and AVC = 8 Birr (so MC > AVC); and the firm is operating in Stage II (the efficient stage).",
+          "B. MC = 8 Birr and AVC = 10 Birr (so MC < AVC); and the firm is operating in Stage I.",
+          "C. MC = 80 Birr and AVC = 80 Birr; and the firm is operating in Stage III.",
+          "D. MC = 64 Birr and AVC = 80 Birr; and the firm is at the shutdown point."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Short-Run Dual Costs & Production Stage Workout (Stamped HU Final Exam 2 Workout Q27): (1) Part (i) Calculating MC and AVC: By the duality relations between production and costs: MC = w / MP_L = 80 / 8 = 10 Birr. AVC = w / AP_L = 80 / 10 = 8 Birr. Comparing the two, MC (10 Birr) > AVC (8 Birr). (2) Part (ii) Identifying the Stage of Production: In Stage I, MP_L > AP_L (meaning AVC is falling and MC < AVC). In Stage II, MP_L < AP_L while MP_L > 0 (meaning both AP and MP are falling, AVC is rising, and MC > AVC). Here, 0 < MP_L (8) < AP_L (10). Because Marginal Product is positive but strictly below Average Product, the firm is operating squarely in STAGE II (the only economically rational and efficient stage of production)!",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam 2 Workout Q27: (1) MC fi AVC: MC = w / MP_L = 80 / 8 = 10 Birr. AVC = w / AP_L = 80 / 10 = 8 Birr. Kanaafuu MC > AVC dha. (2) Sadarkaa oomishaa: MP_L (8) < AP_L (10) fi MP_L > 0 waan ta'eef dhaabbatichi SADARKAA II (Stage II - sadarkaa gahumsaa fi bu'a-qabeessa) keessa jira!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና 2 ስሌት ጥያቄ 27፡ (1) MC እና AVC፡ MC = w / MP_L = 80 / 8 = 10 ብር። AVC = w / AP_L = 80 / 10 = 8 ብር። ስለዚህ MC > AVC ነው። (2) የምርት ደረጃው፡ MP_L (8) < AP_L (10) እና MP_L > 0 በመሆኑ፣ ድርጅቱ በደረጃ 2 (Stage II - ብቸኛው አዋጭና ውጤታማ የምርት ደረጃ) ውስጥ እያመረተ ይገኛል!"
+      },
+      {
+        "id": "econ_ch4_hu_q10_inverse_mirror_image_duality_proof",
+        "filter": "TF",
+        "source": "🏛️ Stamped HU Final Exam 1 Part III Q1 & Exam 2 Q28 (Sources 1103, 1109)",
+        "q": "What mathematical duality explains why short-run cost curves (MC and AVC) are inverse mirror images of short-run productivity curves (MP_L and AP_L)?",
+        "options": [
+          "A. MC = w / MP_L and AVC = w / AP_L: Therefore, when MP_L reaches its maximum, MC is at its minimum; and when AP_L reaches its maximum, AVC is at its minimum.",
+          "B. MC = w · MP_L and AVC = w · AP_L: Therefore, costs and productivity rise and fall together.",
+          "C. MC equals total fixed costs divided by labor, while AVC equals price multiplied by capital.",
+          "D. Cost curves are U-shaped because of consumer preferences, while product curves are shaped by government taxes."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inverse Mirror-Image Duality (Stamped HU Final Exam 1 Part III Q1 & Exam 2 Q28): (1) Derivation of MC: Total Variable Cost is TVC = w · L (where w is wage and L is labor). By definition, MC = d(TVC)/dQ = d(w · L)/dQ = w · (dL/dQ). Since Marginal Product of Labor is MP_L = dQ/dL, its reciprocal is dL/dQ = 1 / MP_L. Substituting gives: MC = w / MP_L! (2) Derivation of AVC: AVC = TVC / Q = (w · L) / Q = w / (Q / L). Since Average Product is AP_L = Q / L, this yields: AVC = w / AP_L! (3) Duality Conclusions: Because w is constant in a competitive factor market, cost and productivity are inversely related: (i) As MP_L rises, MC falls; (ii) When MP_L peaks (inflection point of TP), MC reaches its MINIMUM; (iii) As AP_L rises, AVC falls; (iv) When AP_L peaks, AVC reaches its MINIMUM; (v) Where MP_L intersects AP_L from above, MC intersects AVC from below!",
+        "exp_om": "Deebii Sirrii: A! Duality Oomishaa fi Baasii (Qormaata HU Final Exam 1 Part III Q1 & Exam 2 Q28): MC = w / MP_L fi AVC = w / AP_L dha. Mindaan (w) dhaabbataa waan ta'eef, yeroo MP'n sadarkaa guddaa (peak) irra ga'u MC'n gadi aanaa (minimum) ta'a; yeroo AP'n guddaa ta'u AVC'n gadi aanaa ta'a. Kanasabaatiin sararri baasii fi oomishaa daawwitii faallaa walii ta'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የምርትና የወጪ የተገላቢጦሽ መስታወት ዝምድና (የሐረማያ ፈተና 1 ክፍል 3 ጥያቄ 1 እና ፈተና 2 Q28)፡ MC = w / MP_L እና AVC = w / AP_L ናቸው። የደመወዝ መጠን (w) ቋሚ በመሆኑ፡ MP ከፍተኛው ጣሪያ ላይ ሲደርስ MC ዝቅተኛው ወለል ላይ ይሆናል፤ AP ከፍተኛው ጣሪያ ላይ ሲደርስ AVC ዝቅተኛው ወለል ላይ ይሆናል። ስለዚህም የወጪ ከርቮች የምርታማነት ከርቮች የተገለበጠ መስታወት (mirror image) ናቸው!"
+      },
+      {
+        "id": "econ_ch4_hu_q11_cut_flower_firm_module_workout",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Cut-Flower Firm Workout (Page 63–64 Example)",
+        "q": "A cut-flower exporting firm operates with the short-run production function Q = 4KL - 0.6K² - 0.1L², where capital is fixed at K = 5 units. What is the firm's Average Product of Labor (AP_L), how many workers maximize total flower output, and what is the maximum flower output (Q_max)?",
+        "options": [
+          "A. AP_L = 20 - 15/L - 0.1L; output is maximized at L = 100 workers; and maximum output is Q_max = 985 units of flowers.",
+          "B. AP_L = 20 - 0.2L; output is maximized at L = 50 workers; and maximum output is Q_max = 500 units of flowers.",
+          "C. AP_L = 10 - 15/L; output is maximized at L = 20 workers; and maximum output is Q_max = 400 units of flowers.",
+          "D. AP_L = 25 - 0.1L; output is maximized at L = 80 workers; and maximum output is Q_max = 1,200 units of flowers."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cut-Flower Export Firm Workout (Module Page 63–64 Example): (1) Substitute fixed capital K = 5 into the production function: Q = 4(5)L - 0.6(5²) - 0.1L² = 20L - 0.6(25) - 0.1L² = 20L - 15 - 0.1L². (2) Average Product of Labor: AP_L = Q / L = (20L - 15 - 0.1L²) / L = 20 - 15/L - 0.1L. (3) Marginal Product of Labor: MP_L = dQ/dL = 20 - 0.2L. (4) Total output Q is maximized when MP_L = 0: 20 - 0.2L = 0 -> 0.2L = 20 -> L = 20 / 0.2 = 100 workers! (5) Maximum Output Q_max: Substitute L = 100 into Q: Q_max = 20(100) - 15 - 0.1(100²) = 2,000 - 15 - 0.1(10,000) = 2,000 - 15 - 1,000 = 985 units of cut flowers!",
+        "exp_om": "Deebii Sirrii: A! Dhaabbata Abaaboo Fuula 63–64: (1) K = 5 galchu: Q = 20L - 15 - 0.1L². (2) AP_L = Q / L = 20 - 15/L - 0.1L. (3) MP_L = dQ/dL = 20 - 0.2L. (4) Oomishni guutuu kan guddatu yoo MP = 0 ta'e: 20 - 0.2L = 0 → L = 100 hojjattoota. (5) Oomisha guddaa: Q_max = 20(100) - 15 - 0.1(10,000) = 985 yuunitii abaaboo!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአበባ አምራች ድርጅት ስሌት (ሞጁል ገጽ 63–64)፡ (1) ቋሚ ካፒታል K = 5 መተካት፡ Q = 20L - 15 - 0.1L²። (2) አማካይ ምርት፡ AP_L = Q / L = 20 - 15/L - 0.1L። (3) ተጨማሪ ምርት፡ MP_L = dQ/dL = 20 - 0.2L። (4) ምርት ጣሪያ ላይ የሚደርሰው MP = 0 ሲሆን ነው፡ 20 - 0.2L = 0 → L = 100 ሠራተኞች። (5) ከፍተኛው ምርት፡ Q_max = 20(100) - 15 - 0.1(10,000) = 985 የአበባ ምርት ይሆናል!"
+      },
+      {
+        "id": "econ_ch4_hu_q12_cubic_production_max_tp_mp_ap",
+        "filter": "COC",
+        "source": "🏛️ Module Review Workout Q2 (Page 73)",
+        "q": "For the short-run production function Q = 6L² - 0.4L³, at what labor employment levels are total product (TP), marginal product (MP_L), and average product (AP_L) respectively maximized?",
+        "options": [
+          "A. TP is maximized at L = 10 workers; MP_L is maximized at L = 5 workers; and AP_L is maximized at L = 7.5 workers.",
+          "B. TP is maximized at L = 15 workers; MP_L is maximized at L = 7.5 workers; and AP_L is maximized at L = 10 workers.",
+          "C. TP is maximized at L = 8 workers; MP_L is maximized at L = 4 workers; and AP_L is maximized at L = 6 workers.",
+          "D. TP is maximized at L = 12 workers; MP_L is maximized at L = 6 workers; and AP_L is maximized at L = 9 workers."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cubic Production Maximization Workout (Module Review Page 73 Q2): Given Q = 6L² - 0.4L³: (1) Total Product (TP) Maximum: First derive MP_L = dQ/dL = 12L - 1.2L². Setting MP_L = 0 for maximum TP: 12L - 1.2L² = 0 -> 1.2L(10 - L) = 0 -> L = 10 workers (since L > 0). At L = 10, TP reaches its maximum. (2) Marginal Product (MP_L) Maximum: Take derivative of MP_L with respect to L and set to zero: d(MP_L)/dL = 12 - 2.4L = 0 -> 2.4L = 12 -> L = 12 / 2.4 = 5 workers! (This is the inflection point of TP). (3) Average Product (AP_L) Maximum: AP_L = Q / L = (6L² - 0.4L³) / L = 6L - 0.4L². Setting d(AP_L)/dL = 0: 6 - 0.8L = 0 -> 0.8L = 6 -> L = 6 / 0.8 = 7.5 workers! (At L = 7.5, MP_L = AP_L = 22.5 units).",
+        "exp_om": "Deebii Sirrii: A! Herrega Oomishaa Q2 (Fuula 73): (1) TP max: MP = 12L - 1.2L² = 0 → L = 10 hojjattoota. (2) MP max: d(MP)/dL = 12 - 2.4L = 0 → L = 5 hojjattoota (inflection point). (3) AP max: AP = 6L - 0.4L² → d(AP)/dL = 6 - 0.8L = 0 → L = 7.5 hojjattoota!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የክብደት ምርት ቀመር ስሌት (ሞጁል ገጽ 73 ጥያቄ 2)፡ (1) TP ጣሪያ ላይ የሚደርሰው፡ MP = 12L - 1.2L² = 0 → L = 10 ሠራተኞች ላይ። (2) MP ጣሪያ ላይ የሚደርሰው፡ d(MP)/dL = 12 - 2.4L = 0 → L = 5 ሠራተኞች ላይ። (3) AP ጣሪያ ላይ የሚደርሰው፡ d(AP)/dL = 6 - 0.8L = 0 → L = 7.5 ሠራተኞች ላይ ይሆናል!"
+      }
+    ],
+    "5": [
+      {
+        "id": "econ_ch5_hu_q1_perfect_vs_monopolistic_competition",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 1 Q5 & Exam 2 Q19 (Sources 1100, 1108)",
+        "q": "In the comparative study of market structures, what is the defining feature common to both Perfect Competition and Monopolistic Competition, and what constitutes the critical difference between them?",
+        "options": [
+          "A. Common feature: Price-making power; Key difference: Number of buyers in the marketplace.",
+          "B. Common feature: Extreme barriers to entry; Key difference: Ownership structure of firms.",
+          "C. Common feature: Freedom of entry and exit (no barriers to entry); Key difference: Perfect competition produces identical (homogeneous) products, whereas monopolistic competition produces differentiated (slightly different) products.",
+          "D. Common feature: Downward-sloping firm demand; Key difference: Long-run economic profits."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Perfect Competition vs. Monopolistic Competition (Stamped HU Final Exam 1 Q5 & Exam 2 Q19): (1) Common Characteristics (Exam 1 Q5): Both market structures feature a large number of buyers and sellers and complete FREEDOM OF ENTRY AND EXIT (no legal, technological, or financial barriers). In the long run, free entry drives economic profits down to zero (normal profit) in both markets. (2) Key Distinguishing Difference (Exam 2 Q19): In Perfect Competition, firms sell IDENTICAL (homogeneous/standardized) goods with zero product differentiation; consumers view products of all firms as perfect substitutes. In Monopolistic Competition, firms sell DIFFERENTIATED (slightly different) products distinguished by branding, quality, design, packaging, or customer service. This differentiation gives the monopolistically competitive firm some degree of monopoly power over its own brand, making its individual demand curve downward-sloping rather than perfectly horizontal.",
+        "exp_om": "Deebii Sirrii: C! Dorgommii Guutuu fi Monopolistic Competition (Qormaata HU Final Exam 1 Q5 & Exam 2 Q19): (1) Amala Waloomaa: Lachuunuu dorgomtoota hedduu qabu; seerri ykn danqaan gabaa keessa seenuu fi ba'uu hin jiru (no barrier to entry). (2) Garaagarummaa Guddaa: Dorgommii guutuu (perfect competition) keessatti oomishni hundi WALIFFI FAKKAATAA (identical/homogeneous) dha; monopolistic competition keessatti garuu oomishni GARAAGARUMMAA XIQQAA (differentiated) qaba.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ፍጹም ውድድር እና ሞኖፖሊስቲክ ውድድር (የሐረማያ ፈተና 1 ጥያቄ 5 እና ፈተና 2 Q19)፡ (1) የጋራ መለያቸው፡ ሁለቱም በርካታ ገዢዎችና ሻጮች አሏቸው፤ ወደ ገበያው ለመግባትና ለመውጣት ምንም ዓይነት እገዳ ወይም በር የለም (no barrier to entry)። (2) መሠረታዊ ልዩነታቸው፡ በፍጹም ውድድር ገበያ ውስጥ የሚመረቱት ዕቃዎች ተመሳሳይ (identical/homogeneous) ናቸው፤ በሞኖፖሊስቲክ ውድድር ውስጥ ግን የሚመረቱት ዕቃዎች በብራንድ፣ በጥራት ወይም በማሸጊያ የተለያየ ባሕርይ የተሰጣቸው (differentiated) ናቸው።"
+      },
+      {
+        "id": "econ_ch5_hu_q2_price_taker_increase_revenue",
+        "filter": "MID_2016",
+        "source": "🏛️ Stamped HU Final Exam 1 Q13 & Exam 2 Q22 (Sources 1101, 1108)",
+        "q": "Why are individual firms in a perfectly competitive market designated as 'price takers', and by what exclusive means can an individual competitive firm expand its total sales revenue?",
+        "options": [
+          "A. They are price takers because they collude in secret cartels; and they can increase revenue by charging price premiums.",
+          "B. They are price takers because the state fixes maximum retail prices; and they expand revenue through aggressive advertising.",
+          "C. They are price takers because a large number of small firms produce identical goods such that no individual firm can influence market price (Exam 2 Q22 = C); therefore, a firm can increase total revenue ONLY by increasing its output/production Q (Exam 1 Q13 = C).",
+          "D. They are price takers because buyers set input prices; and they expand revenue by shutting down competitor plants."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Price Takers & Total Revenue Expansion (Stamped HU Final Exam 1 Q13 & Exam 2 Q22): (1) Why Price Takers (Exam 2 Q22 = C): An individual perfectly competitive firm produces such an infinitesimally small fraction of total industry output, and its product is completely identical to all competitors, that it possesses zero market power. If the firm tries to charge even one cent above the prevailing market price P, buyers will buy from thousands of identical rival sellers. Thus, the firm must take the equilibrium market price established by industry supply and demand as given. (2) Revenue Expansion (Exam 1 Q13 = C): Total revenue is TR = P · Q. Because market price P is fixed and exogenous to the firm, the firm CANNOT increase price without losing all sales. Therefore, the ONLY way a perfectly competitive firm can increase its total sales revenue is by producing and selling a larger quantity of output Q!",
+        "exp_om": "Deebii Sirrii: C! Gatii Fudhataa (Price Taker) fi Galii Guddisuu (Qormaata HU Final Exam 1 Q13 & Exam 2 Q22): Dhaabbatichi gatii fudhataa kan ta'eef dhaabbileen xixiqqoo hedduun oomisha wal fakkaatu waan oomisbaniif dhiibbaa gatii irratti uumuu hin danda'an. Gatiin (P) dhaabbataa waan ta'eef, galiin waliigalaa (TR = P · Q) akka dabaluuf dhaabbatichi KAN DANDA'U BAAY'INA OOMISHAA (Q) DABALUU QOFAANI!",
+        "exp_am": "ትክክለኛ መልስ፡ C! ዋጋ ተቀባይነትና ሽያጭን ማሳደግ (የሐረማያ ፈተና 1 ጥያቄ 13 እና ፈተና 2 Q22)፡ በፍጹም ውድድር ገበያ ውስጥ በርካታ አምራቾች ተመሳሳይ ዕቃ ስለሚያመርቱ አንዳቸውም በገበያው ዋጋ ላይ ተፅዕኖ ማሳደር አይችሉም (ዋጋ ተቀባይ ናቸው)። የገበያው ዋጋ (P) ቋሚ ስለሆነ ድርጅቱ ጠቅላላ ገቢውን (TR = P · Q) ማሳደግ የሚችለው የምርት መጠኑን (Q) በመጨመር ብቻ ነው!"
+      },
+      {
+        "id": "econ_ch5_hu_q3_horizontal_demand_curve_ar_mr",
+        "filter": "TF",
+        "source": "🏛️ Stamped HU Final Exam 1 Q15, Exam 2 T/F Q3 & Workout Q26 (Sources 1101, 1106, 1109)",
+        "q": "What is the defining geometric and mathematical characteristic of the demand curve facing an individual firm in a perfectly competitive market?",
+        "options": [
+          "A. It is a perfectly horizontal (infinitely elastic) line at the prevailing market price, where Price equals Average Revenue and Marginal Revenue (P = AR = MR = D_firm).",
+          "B. It is a downward-sloping linear curve where Price strictly exceeds Marginal Revenue (P > MR).",
+          "C. It is a vertical line indicating zero price elasticity of demand.",
+          "D. It is a U-shaped curve identical to the firm's marginal cost curve."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Perfectly Elastic Firm Demand (Stamped HU Final Exam 1 Q15, Exam 2 T/F Q3 & Workout Q26): (1) Perfectly Elastic Demand: While the entire industry demand curve slopes downward, the demand curve facing an individual competitive firm is HORIZONTAL (perfectly elastic, elasticity = infinity) at the market equilibrium price P. (2) Equality P = AR = MR: Total revenue is TR = P · Q. Average revenue is AR = TR / Q = (P · Q) / Q = P. Marginal revenue is MR = d(TR)/dQ = d(P · Q)/dQ = P. Therefore, for a competitive firm, Price, Average Revenue, and Marginal Revenue are identically equal: P = AR = MR = D_firm. The firm can sell as many units as it produces at the prevailing market price without depressing that price.",
+        "exp_om": "Deebii Sirrii: A! Sarara Gaaffii Dhaabbata Dorgommii Guutuu (Qormaata HU Final Exam 1 Q15 & Exam 2 T/F Q3): Sararri gaaffii dhaabbata dhuunfaa sarara qajeelaa dalga ciisu (horizontal / perfectly elastic) dha. Sababiin isaas gatiin gabaa dhaabbataa waan ta'eef: Gatii (P) = Average Revenue (AR) = Marginal Revenue (MR) = D_firm ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍጹም ውድድር ድርጅት የፍላጎት መስመር (የሐረማያ ፈተና 1 ጥያቄ 15 እና ፈተና 2 T/F Q3)፡ የአንድ ፍጹም ተወዳዳሪ ድርጅት የፍላጎት ከርቭ አግድም ቀጥ ያለ (Horizontal / Perfectly Elastic) ነው። ዋጋው ቋሚ ስለሆነ ሁልጊዜም ዋጋ = አማካይ ገቢ = ተጨማሪ ገቢ (P = AR = MR = D_firm) ይሆናል!"
+      },
+      {
+        "id": "econ_ch5_hu_q4_imperfect_market_sources_realistic",
+        "filter": "MID_2014",
+        "source": "🏛️ Stamped HU Final Exam 1 Q14 & Q18 (Sources 1101, 1102)",
+        "q": "Which of the following represents a recognized source/barrier that generates imperfectly competitive markets, and which market structure is considered the most realistic and prevalent in the real world?",
+        "options": [
+          "A. Legal barriers (patents/franchises), product differentiation, and protective tariffs (All are correct); and Monopolistic Competition is the most applicable in the real world.",
+          "B. Homogeneous commodities and zero transaction costs; and Pure Monopoly is the most prevalent.",
+          "C. Perfect buyer mobility; and Perfect Competition is the most prevalent.",
+          "D. Free market entry; and Duopoly is the most prevalent."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Sources of Imperfect Competition & Real-World Structure (Stamped HU Final Exam 1 Q14 & Q18): (1) Sources of Imperfect Competition (Exam 1 Q14 = D): Imperfect competition arises whenever there are market barriers or imperfections preventing pure price taking. These include: (i) Legal barriers (government patents, copyrights, licenses, and public franchises), (ii) Product differentiation (creating brand loyalty through advertising, design, and trademarks), (iii) Control over essential raw materials, and (iv) Tariff protection and trade quotas shielding domestic producers. (2) Most Realistic Market Structure (Exam 1 Q18 = C): Pure competition and pure monopoly are theoretical benchmarks rarely found in unadulterated form. MONOPOLISTIC COMPETITION (e.g., restaurants, clothing stores, hairdressers, shoe manufacturers, retail soaps) is the most applicable and ubiquitous market structure observed in modern economies.",
+        "exp_om": "Deebii Sirrii: A! Madda Dorgommii Hir'uu fi Gabaa Qabatamaa (Qormaata HU Final Exam 1 Q14 & Q18): (1) Madda dorgommii hir'uu: Heeyyama seeraa (patents), garaagarummaa oomishaa (branding), fi taarifa kaffaltii dha (Hunduu deebii dha). (2) Gabaa addunyaa qabatamaa keessatti bal'inaan jiru: MONOPOLISTIC COMPETITION dha (fakk. mana nyaataa, suuqiwwan uffataa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢ-ፍጹም ውድድር ምንጮችና በገሃዱ ዓለም የሚታየው ገበያ (የሐረማያ ፈተና 1 ጥያቄ 14 እና 18)፡ (1) የኢ-ፍጹም ውድድር ምንጮች፡ ሕጋዊ እገዳዎች (ፓተንት/ፈቃድ)፣ የምርት ልዩነት (ብራንዲንግ) እና የታሪፍ ጥበቃዎች ናቸው (ሁሉም ትክክል ናቸው)። (2) በገሃዱ ዓለም በስፋት የሚገኘውና ተጨባጭ የገበያ መዋቅር፡ ሞኖፖሊስቲክ ውድድር (Monopolistic Competition) ነው (ምሳሌ፡ ሬስቶራንቶች፣ የልብስ ሱቆች፣ የጫማ አምራቾች)።"
+      },
+      {
+        "id": "econ_ch5_hu_q5_oligopoly_misconceptions_interdependence",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU Final Exam 2 Q8 & Q9 (Source 1106)",
+        "q": "According to the Haramaya University Exam: which statement is INCORRECT regarding Oligopoly, and what is the primary defining behavioral characteristic of an oligopolistic industry?",
+        "options": [
+          "A. It is incorrect to claim 'Oligopoly is a market of a single seller' (single seller is a Monopoly); and an oligopoly is characterized by mutual interdependence among a few dominant firms (firms are NOT independent).",
+          "B. It is incorrect to claim oligopolies advertise; and oligopolists operate completely independently.",
+          "C. It is incorrect to claim barriers to entry exist; and oligopolists face perfectly horizontal demand.",
+          "D. It is incorrect to claim cartels exist; and oligopolists have infinite sellers."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Oligopoly Analysis & Mutual Interdependence (Stamped HU Final Exam 2 Q8 & Q9): (1) Exam 2 Q8: The incorrect statement is B ('Oligopoly is the market of a single seller'). A single seller is the definition of a MONOPOLY, where the firm and the industry are synonymous! An Oligopoly is a market structure dominated by a FEW large sellers (e.g., cement, telecom, airlines, automobiles). (2) Exam 2 Q9: An oligopolistic industry is characterized by all of the following: barriers to entry, homogeneous or differentiated goods, and strategic interactions EXCEPT that 'Firms are independent' is FALSE! The defining hallmark of oligopoly is MUTUAL INTERDEPENDENCE—the pricing, output, and advertising decisions of each firm directly affect the sales and profits of its rivals, forcing each firm to anticipate competitor reactions (e.g., game theory, kinked demand curve).",
+        "exp_om": "Deebii Sirrii: A! Qorannoo Oligopoly (Qormaata HU Final Exam 2 Q8 & Q9): (1) Q8: Himni sobaa 'Oligopoly gabaa gurguraa tokkichaati' kan jedhudha; gurguraan tokkichi Monopoly dha! (2) Q9: Amalli oligopoly inni guddaan dhaabbileen muraasni wal irratti hirkachuudha (MUTUAL INTERDEPENDENCE). Kanaafuu 'Firms are independent' kan jedhu soba!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኦሊጎፖሊ ገበያ ትንተና (የሐረማያ ፈተና 2 ጥያቄ 8 እና 9)፡ (1) ጥያቄ 8፡ ስህተት የሆነው አባባል 'ኦሊጎፖሊ የአንድ ሻጭ ገበያ ነው' የሚለው ነው፤ አንድ ሻጭ ብቻ ያለው ሞኖፖሊ (Monopoly) ነው! (2) ጥያቄ 9፡ የኦሊጎፖሊ ዋነኛ መገለጫ በድርጅቶች መካከል ያለው የጋራ መደጋገፍና መተያየት (MUTUAL INTERDEPENDENCE) ነው፤ ስለዚህ 'ድርጅቶች እርስ በርስ ነፃ ናቸው' የሚለው ስህተት ነው!"
+      },
+      {
+        "id": "econ_ch5_hu_q6_monopoly_equilibrium_equality",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 2 Q20 (Source 1108)",
+        "q": "For a pure monopoly firm maximizing profits in the short run, which equality is ALWAYS satisfied at its equilibrium output level?",
+        "options": [
+          "A. Price = Marginal Cost (P = MC).",
+          "B. Price = Marginal Revenue (P = MR).",
+          "C. Marginal Revenue = Average Total Cost (MR = ATC).",
+          "D. Marginal Revenue = Marginal Cost (MR = MC)."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Monopoly Profit-Maximizing Equilibrium Condition (Stamped HU Final Exam 2 Q20): (1) Profit-Maximizing Rule: Any firm, regardless of market structure, maximizes total economic profit by producing the output where MARGINAL REVENUE EQUALS MARGINAL COST (MR = MC), provided that the marginal cost curve cuts the marginal revenue curve from below. (2) Why other options are incorrect: For a monopoly facing a downward-sloping demand curve, Price strictly exceeds Marginal Revenue: P = AR > MR. Because MR = MC at equilibrium, it follows that Price strictly exceeds Marginal Cost: P > MC. The gap between P and MC represents the monopolist's mark-up and degree of monopoly power (Lerner Index: L = (P - MC)/P = 1 / |Ed|). Thus, P = MC is true ONLY in perfect competition, whereas MR = MC is the universal equilibrium equality for a monopoly!",
+        "exp_om": "Deebii Sirrii: D! Walgitiinsa Bu'aa Guddisuu Monopoly (Qormaata HU Final Exam 2 Q20): Dhaabbanni monopoly bu'aa isaa kan guddisu bakka MARGINAL REVENUE = MARGINAL COST (MR = MC) ta'utti qofaadha! Monopoly keessatti sararri gaaffii gadi bu'aa waan ta'eef P = AR > MR = MC ta'a. P = MC dorgommii guutuu keessatti qofa sirriidha.",
+        "exp_am": "ትክክለኛ መልስ፡ D! የሞኖፖሊ ድርጅት ሚዛን ሁኔታ (የሐረማያ ፈተና 2 Q20)፡ አንድ የሞኖፖሊ ድርጅት ትርፉን የሚያበዛበት ሁለንተናዊ ሚዛን ነጥብ ተጨማሪ ገቢ ከተጨማሪ ወጪ ጋር እኩል የሚሆንበት (MR = MC) ነጥብ ነው! በሞኖፖሊ ውስጥ የፍላጎት ከርቭ ወደታች የሚያዘነብል በመሆኑ P = AR > MR = MC ይሆናል። ዋጋ ከMC ጋር እኩል (P = MC) የሚሆነው በፍጹም ውድድር ብቻ ነው!"
+      },
+      {
+        "id": "econ_ch5_hu_q7_profit_breakeven_shutdown_thresholds",
+        "filter": "TF",
+        "source": "🏛️ Stamped HU Final Exam 2 T/F Q1, MCQ Q21 & Workout Q23 (Sources 1106, 1108, 1109)",
+        "q": "In short-run competitive market equilibrium: which condition generates economic profit, and what decision must the firm take if the market price drops below minimum Average Variable Cost (P < min AVC)?",
+        "options": [
+          "A. P > AC generates positive economic profit; P = AC is breakeven (normal profit); min AVC <= P < AC yields short-run loss; and if P < min AVC, the firm should SHUT DOWN immediately (Exam 2 Q21 = C).",
+          "B. AC > P generates positive economic profit; and if P < min AVC, the firm should double production.",
+          "C. P = AVC generates economic profit; and if P < min AVC, the firm should raise its price above market price.",
+          "D. A firm must shut down whenever P < AC in the short run."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Profit, Loss, Breakeven & Shutdown Decisions (Stamped HU Final Exam 2 T/F Q1, MCQ Q21 & Workout Q23): (1) Falsehood of T/F Q1: Exam 2 T/F Q1 asked if a firm earns positive profit when AC > P. That is FALSE; when AC > P, Total Cost exceeds Total Revenue, resulting in an economic LOSS! Positive economic profit requires P > AC. (2) Breakeven Point: When market price equals minimum Average Total Cost (P = min ATC), economic profit is zero (the firm earns a normal profit). (3) Short-Run Loss Minimization: When min AVC <= P < ATC, the firm incurs a loss, but because price covers all variable costs and a portion of fixed costs, the firm continues producing in the short run (loss < TFC). (4) Shutdown Rule (MCQ Q21 = C): When market price falls strictly below minimum Average Variable Cost (P < min AVC), total revenue is insufficient even to pay variable operating expenses (TR < TVC). Producing output adds variable losses to fixed costs. Therefore, the firm must immediately CLOSE / SHUT DOWN its business to limit its losses to fixed costs (TFC) only!",
+        "exp_om": "Deebii Sirrii: A! Bu'aa, Kasaaraa fi Cufuu Dhaabbataa (Qormaata HU Final Exam 2 T/F Q1 & Q21): (1) P > AC: Bu'aa poozatiivii argata. (2) P = AC: Qabxii wal-qixxee (breakeven). (3) min AVC <= P < AC: Kasaaraa keessa jira garuu oomishuu itti fufa. (4) P < min AVC (Q21): Gatiin baasii variable waan hin haguugneef dhaabbatichi DAWWITTI CUFAMEE (SHUT DOWN) cufamuu qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ትርፍ፣ ኪሳራና ሥራ የማቆም ውሳኔ (የሐረማያ ፈተና 2 T/F Q1 እና Q21)፡ (1) P > AC፡ አዎንታዊ የኢኮኖሚክስ ትርፍ ያስገኛል። (2) P = AC፡ እኩል በእኩል መውጫ (Breakeven) ነው። (3) min AVC <= P < AC፡ ድርጅቱ ቢያከስርም ተለዋዋጭ ወጪውን ስለሚሸፍን በአጭር ጊዜ ውስጥ ማምረቱን ይቀጥላል። (4) P < min AVC (ጥያቄ 21)፡ ዋጋው ተለዋዋጭ ወጪን እንኳ የማይሸፍን ከሆነ ድርጅቱ ኪሳራውን ወደ ቋሚ ወጪ ብቻ ለመገደብ ወዲያውኑ ድርጅቱን መዝጋት (SHUT DOWN) አለበት!"
+      },
+      {
+        "id": "econ_ch5_hu_q8_stamped_hu_workout_5pts",
+        "filter": "MID_2016",
+        "source": "🏛️ Stamped HU Final Exam 1 Part IV Workout (Source 1105 — 5 Points)",
+        "q": "A firm operating in a perfectly competitive market faces a short-run total cost function TC = 3Q² + 7Q + 12 and total revenue function TR = 43Q. What is the profit-maximizing output level (Q*), and what is the maximum economic profit (π)?",
+        "options": [
+          "A. Q* = 6 units, Total Revenue = 258 Birr, Total Cost = 162 Birr, and Maximum Profit π = +96 Birr.",
+          "B. Q* = 5 units, Total Revenue = 215 Birr, Total Cost = 122 Birr, and Maximum Profit π = +93 Birr.",
+          "C. Q* = 7 units, Total Revenue = 301 Birr, Total Cost = 208 Birr, and Maximum Profit π = +93 Birr.",
+          "D. Q* = 8 units, Total Revenue = 344 Birr, Total Cost = 260 Birr, and Maximum Profit π = +84 Birr."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Profit Maximization 5-Point Workout (Stamped HU Final Exam 1 Part IV Workout): (1) Find Marginal Revenue (MR): TR = 43Q -> MR = d(TR)/dQ = 43 Birr (the market price P = 43). (2) Find Marginal Cost (MC): TC = 3Q² + 7Q + 12 -> MC = d(TC)/dQ = 6Q + 7. (3) Equate MR = MC to find profit-maximizing output Q*: 6Q + 7 = 43 -> 6Q = 43 - 7 -> 6Q = 36 -> Q* = 36 / 6 = 6 units! (4) Check Second-Order Condition: d²(TR)/dQ² - d²(TC)/dQ² = 0 - 6 = -6 < 0 (sufficient condition for profit maximum satisfied). (5) Calculate Maximum Profit π: TR(6) = 43(6) = 258 Birr. TC(6) = 3(6²) + 7(6) + 12 = 3(36) + 42 + 12 = 108 + 42 + 12 = 162 Birr. Profit π = TR - TC = 258 - 162 = +96 Birr!",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam 1 Part IV Workout (Qabxii 5): (1) MR = dTR/dQ = 43. (2) MC = dTC/dQ = 6Q + 7. (3) MR = MC: 6Q + 7 = 43 → 6Q = 36 → Q* = 6 yuunitii! (4) Bu'aa waliigalaa: TR = 43(6) = 258 Birr. TC = 3(36) + 7(6) + 12 = 162 Birr. Bu'aan guddaan (Profit) = 258 - 162 = +96 Birr!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና 1 ክፍል 4 ስሌት (5 ነጥብ)፡ (1) MR = dTR/dQ = 43። (2) MC = dTC/dQ = 6Q + 7። (3) MR = MC በማመሳከር፡ 6Q + 7 = 43 → 6Q = 36 → Q* = 6 ዕቃዎች! (4) ከፍተኛ ትርፍ፡ TR(6) = 43(6) = 258 ብር። TC(6) = 3(36) + 7(6) + 12 = 162 ብር። ከፍተኛ ትርፍ π = 258 - 162 = +96 ብር ይሆናል!"
+      },
+      {
+        "id": "econ_ch5_hu_q9_stamped_hu_workout_6pts_cubic",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU Final Exam 2 Workout Q25 (Source 1109 — 6 Points)",
+        "q": "A perfectly competitive firm faces total cost TC = (1/3)Q³ - 5Q² + 41Q + 100 and market price P = 80 Birr: (A) Find profit-maximizing output Q* and maximum profit; (B) Find the shutdown output and shutdown price (min AVC); (C) Find the output that minimizes Marginal Cost.",
+        "options": [
+          "A. (A) Q* = 13 units and Profit π = 519.67 Birr; (B) Shutdown at Q = 7.5 units with P_min = 22.25 Birr; (C) Minimum MC occurs at Q = 5 units where MC = 16 Birr.",
+          "B. (A) Q* = 10 units and Profit π = 450 Birr; (B) Shutdown at Q = 5 units with P_min = 20 Birr; (C) Minimum MC occurs at Q = 4 units where MC = 12 Birr.",
+          "C. (A) Q* = 14 units and Profit π = 550 Birr; (B) Shutdown at Q = 8 units with P_min = 25 Birr; (C) Minimum MC occurs at Q = 6 units where MC = 18 Birr.",
+          "D. (A) Q* = 12 units and Profit π = 480 Birr; (B) Shutdown at Q = 7 units with P_min = 21 Birr; (C) Minimum MC occurs at Q = 5 units where MC = 20 Birr."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Stamped HU Final Exam 2 Workout Q25 (6 Points): (1) Part A: Profit-Maximizing Q*: Marginal Cost is MC = dTC/dQ = Q² - 10Q + 41. Setting P = MC: Q² - 10Q + 41 = 80 -> Q² - 10Q - 39 = 0 -> (Q - 13)(Q + 3) = 0. Since Q > 0, Q* = 13 units! TR(13) = 80(13) = 1,040 Birr. TC(13) = (1/3)(13³) - 5(13²) + 41(13) + 100 = (1/3)(2197) - 5(169) + 533 + 100 = 732.33 - 845 + 633 = 520.33 Birr. Maximum Profit π = 1,040 - 520.33 = 519.67 Birr! (2) Part B: Shutdown Point (min AVC): TVC = (1/3)Q³ - 5Q² + 41Q -> AVC = TVC / Q = (1/3)Q² - 5Q + 41. To find min AVC, set d(AVC)/dQ = 0: (2/3)Q - 5 = 0 -> (2/3)Q = 5 -> Q = 15 / 2 = 7.5 units! Shutdown Price P_min = min AVC = (1/3)(7.5²) - 5(7.5) + 41 = 18.75 - 37.5 + 41 = 22.25 Birr. (3) Part C: Output that Minimizes MC: Set d(MC)/dQ = 0: 2Q - 10 = 0 -> Q = 5 units! Minimum MC = 5² - 10(5) + 41 = 25 - 50 + 41 = 16 Birr.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam 2 Workout Q25 (Qabxii 6): (1) Kutaa A: MC = Q² - 10Q + 41 = 80 → Q² - 10Q - 39 = 0 → (Q - 13)(Q + 3) = 0 → Q* = 13 units. Profit π = 1,040 - 520.33 = 519.67 Birr. (2) Kutaa B: AVC = (1/3)Q² - 5Q + 41 → dAVC/dQ = (2/3)Q - 5 = 0 → Q = 7.5 units; P_min = min AVC = 22.25 Birr. (3) Kutaa C: dMC/dQ = 2Q - 10 = 0 → Q = 5 units; Min MC = 16 Birr.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና 2 ስሌት ጥያቄ 25 (6 ነጥብ)፡ (1) ክፍል A፡ MC = Q² - 10Q + 41 = 80 → Q² - 10Q - 39 = 0 → Q* = 13 ዕቃዎች፤ ትርፍ π = 1,040 - 520.33 = 519.67 ብር። (2) ክፍል B፡ ሥራ የማቆሚያ ነጥብ (min AVC)፡ dAVC/dQ = (2/3)Q - 5 = 0 → Q = 7.5 ዕቃዎች፤ የመዝጊያ ዋጋ P_min = 22.25 ብር። (3) ክፍል C፡ ዝቅተኛ MC የሚገኘው፡ dMC/dQ = 2Q - 10 = 0 → Q = 5 ዕቃዎች ላይ ሲሆን ዝቅተኛው MC = 16 ብር ይሆናል!"
+      },
+      {
+        "id": "econ_ch5_hu_q10_module_example_workout_p10",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Page 80–82 Example Workout",
+        "q": "A competitive firm has the total cost function TC = 2 + 10q - 4q² + q³ and sells its product at market price P = 10 USD. What is the profit-maximizing output (q*), the maximum profit, and the minimum price for the firm to remain in business?",
+        "options": [
+          "A. Profit-maximizing output is q* = 8/3 ≈ 2.67 units, maximum profit is π = 7.48 USD, and the minimum price to stay open is min AVC = 6 USD (at q = 2).",
+          "B. Profit-maximizing output is q* = 2 units, maximum profit is π = 6 USD, and min AVC = 4 USD.",
+          "C. Profit-maximizing output is q* = 3 units, maximum profit is π = 8.50 USD, and min AVC = 5 USD.",
+          "D. Profit-maximizing output is q* = 0 units, maximum profit is π = 0 USD, and min AVC = 10 USD."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Module Page 80–82 Competitive Firm Workout: (1) Setting P = MC: MC = dTC/dq = 10 - 8q + 3q². Setting P = MC: 10 = 10 - 8q + 3q² -> 3q² - 8q = 0 -> q(3q - 8) = 0 -> q = 0 or q = 8/3. (2) Checking Second-Order Condition: d(MC)/dq = -8 + 6q. At q = 0, d(MC)/dq = -8 < 0 (MC is falling, local MINIMUM profit, reject). At q = 8/3, d(MC)/dq = -8 + 6(8/3) = -8 + 16 = +8 > 0 (MC is rising, local MAXIMUM profit!). Thus, q* = 8/3 ≈ 2.67 units. (3) Calculating Maximum Profit: TR = 10(8/3) = 80/3 ≈ 26.67 USD. TC(8/3) = 2 + 10(8/3) - 4(64/9) + (512/27) = 2 + 26.67 - 28.44 + 18.96 ≈ 19.18 USD. Maximum Profit π = 26.67 - 19.18 = 7.48 USD! (4) Shutdown Condition: TVC = 10q - 4q² + q³ -> AVC = 10 - 4q + q². Min AVC occurs where dAVC/dq = -4 + 2q = 0 -> q = 2. Min AVC = 10 - 4(2) + 2² = 10 - 8 + 4 = 6 USD. The firm stays open because market price (10 USD) exceeds min AVC (6 USD).",
+        "exp_om": "Deebii Sirrii: A! Fakkeenya Moojulii Fuula 80–82: (1) P = MC: 10 - 8q + 3q² = 10 → 3q² - 8q = 0 → q* = 8/3 ≈ 2.67 units. (2) Bu'aa guddaa: TR = 26.67 USD; TC = 19.18 USD; Profit π = 26.67 - 19.18 = 7.48 USD. (3) Min AVC: AVC = 10 - 4q + q² → dAVC/dq = -4 + 2q = 0 → q = 2; Min AVC = 6 USD. Gatiin (10 USD) > min AVC (6 USD) waan ta'eef dhaabbatichi banaa ta'ee oomisha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሞጁሉ ስሌት ገጽ 80–82፡ (1) P = MC በማድረግ፡ 10 - 8q + 3q² = 10 → 3q² - 8q = 0 → q* = 8/3 ≈ 2.67 ዕቃዎች። (2) ከፍተኛ ትርፍ፡ TR = 26.67 USD፤ TC = 19.18 USD፤ ትርፍ π = 26.67 - 19.18 = 7.48 USD። (3) ዝቅተኛው የመዝጊያ ዋጋ፡ AVC = 10 - 4q + q²፤ dAVC/dq = -4 + 2q = 0 → q = 2 ላይ min AVC = 6 USD ይሆናል። የገበያው ዋጋ (10 USD) ከmin AVC (6 USD) ስለሚበልጥ ድርጅቱ ማምረቱን ይቀጥላል!"
+      },
+      {
+        "id": "econ_ch5_hu_q11_module_review_workout_p4",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Review Workout Q5 (Page 86)",
+        "q": "A competitive firm has total cost TC = (1/3)Q³ - 5Q² + 20Q + 50 and sells output at market price P = 4 Birr. What is the optimal output Q*, the profit or loss at this output, and should the firm continue producing or shut down in the short run?",
+        "options": [
+          "A. Optimal output is Q* = 8 units; the firm incurs a loss of π = -28.67 Birr; but since P = 4 Birr exceeds min AVC = 1.25 Birr (at Q = 7.5), the firm should CONTINUE PRODUCING in the short run to minimize losses.",
+          "B. Optimal output is Q* = 2 units; profit is +15 Birr; and it should expand.",
+          "C. Optimal output is Q* = 7.5 units; profit is 0 Birr; and it should shut down.",
+          "D. Optimal output is Q* = 8 units; the firm incurs a loss of -28.67 Birr and must SHUT DOWN immediately because profit is negative."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Module Review Workout Q5 (Page 86): (1) Equating P = MC: MC = dTC/dQ = Q² - 10Q + 20. Setting P = MC: Q² - 10Q + 20 = 4 -> Q² - 10Q + 16 = 0 -> (Q - 8)(Q - 2) = 0. Checking Second-Order Condition: d(MC)/dQ = 2Q - 10. At Q = 2, d(MC)/dQ = -6 < 0 (falling MC, reject). At Q = 8, d(MC)/dQ = 2(8) - 10 = +6 > 0 (rising MC, profit maximizing/loss minimizing Q* = 8). (2) Profit Calculation: TR(8) = 4(8) = 32 Birr. TC(8) = (1/3)(512) - 5(64) + 20(8) + 50 = 170.67 - 320 + 160 + 50 = 60.67 Birr. Profit π = 32 - 60.67 = -28.67 Birr (a loss of 28.67 Birr). (3) Shutdown Check: TVC = (1/3)Q³ - 5Q² + 20Q -> AVC = (1/3)Q² - 5Q + 20. Setting d(AVC)/dQ = (2/3)Q - 5 = 0 -> Q = 7.5 units. Min AVC = (1/3)(56.25) - 37.5 + 20 = 18.75 - 37.5 + 20 = 1.25 Birr. Because market price P = 4 Birr > min AVC = 1.25 Birr, the firm covers all its variable costs plus 21.33 Birr toward its fixed costs (TFC = 50 Birr). If it shut down, its loss would be 50 Birr; by operating, its loss is only 28.67 Birr. Therefore, it MUST PRODUCE in the short run!",
+        "exp_om": "Deebii Sirrii: A! Moojulii Fuula 86 Q5: (1) Q² - 10Q + 16 = 0 → Q* = 8 units. (2) TR = 32 Birr; TC = 60.67 Birr; Kasaaraan π = -28.67 Birr. (3) Min AVC = 1.25 Birr (Q = 7.5 irratti). Gatiin (4 Birr) > min AVC (1.25 Birr) waan ta'eef, oomishuu yoo dhaabe TFC = 50 Birr kasaara; yoo oomishe garuu kasaaraan 28.67 Birr qofa. Kanaafuu YEROO GABAABAA KEESSATTI OOMISHUU ITTI FUFUU QABA!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሞጁል መልመጃ ገጽ 86 ጥያቄ 5፡ (1) P = MC በማድረግ፡ Q² - 10Q + 16 = 0 → Q* = 8 ዕቃዎች። (2) TR = 32 ብር፤ TC = 60.67 ብር፤ ኪሳራ π = -28.67 ብር። (3) ዝቅተኛ AVC = 1.25 ብር (Q = 7.5 ላይ)። የገበያ ዋጋው (4 ብር) ከmin AVC (1.25 ብር) ስለሚበልጥ፣ ድርጅቱ ቢያቆም 50 ብር (ቋሚ ወጪ) ይከስራል፤ ቢያመርት ግን ኪሳራው 28.67 ብር ብቻ ይሆናል። ስለዚህ በአጭር ጊዜ ውስጥ ማምረቱን መቀጠል አለበት!"
+      },
+      {
+        "id": "econ_ch5_hu_q12_sources_monopoly_differentiation_duopoly",
+        "filter": "COC",
+        "source": "🏛️ Sources of Monopoly & Real vs. Fancied Differentiation (Module Page 83–85)",
+        "q": "According to the Economics Module, what are the four primary barriers to entry that create a monopoly, how is product differentiation categorized in monopolistic competition, and what is an oligopoly with exactly two sellers called?",
+        "options": [
+          "A. The 4 sources of monopoly are legal restrictions (patents/franchises), exclusive control of essential raw materials (e.g., bauxite), economies of scale (natural monopoly), and patent rights; differentiation is real (physical/quality) or fancied (packaging/advertising); and a 2-firm oligopoly is a Duopoly.",
+          "B. The 4 sources are government subsidies, low wages, high interest, and deflation; differentiation is only numerical; and 2 firms form a cartel.",
+          "C. The 4 sources are free entry, homogeneous products, perfect knowledge, and atomistic sellers; and 2 firms form perfect competition.",
+          "D. The 4 sources are foreign treaties, import quotas, currency devaluation, and price controls; and 2 firms form a monopsony."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Monopoly Barriers, Differentiation & Duopoly (Module Page 83–85): (1) Four Primary Sources of Monopoly: (i) Legal restrictions: Governments grant exclusive charters, public franchises, or licenses; (ii) Control over key raw materials: e.g., the Aluminum Company of America (ALCOA) formerly controlled almost all world bauxite reserves; (iii) Economies of scale / Natural monopoly: A single large firm can supply the entire market demand at a lower average cost than two or more smaller firms could (e.g., electric power grid, municipal piped water); (iv) Patent rights and copyrights: Exclusive legal protection granted to inventors to encourage R&D. (2) Product Differentiation: Can be 'Real' (intrinsic physical differences, superior technical specifications, durability, or ingredients) or 'Fancied' (superficial differences created by attractive packaging, brand names, prestige advertising, or salesmanship). (3) Duopoly: A special market structure where an industry is supplied by exactly TWO independent producing firms.",
+        "exp_om": "Deebii Sirrii: A! Madda Monopoly, Garaagarummaa fi Duopoly (Fuula 83–85): (1) Danqaalee 4n monopoly uuman: Heeyyama seeraa (legal restrictions), to'annoo qabeenya bu'uuraa (raw materials, fakk. bauxite), economies of scale (natural monopoly), fi mirga paatentii (patents). (2) Garaagarummaan oomishaa 'Dhugaa' (real - qulqullina) ykn 'Yaadaa' (fancied - faaya/beeksisa) ta'a. (3) Dhaabbilee 2 qofa kan qabu DUOPOLY jedhama.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሞኖፖሊ መነሻዎች፣ የምርት ልዩነትና ዱኦፖሊ (ገጽ 83–85)፡ (1) 4ቱ የሞኖፖሊ መነሻ መሰናክሎች፡ ሕጋዊ ክልከላዎች (ፍቃድ/ፈቃድ)፣ ወሳኝ ጥሬ ዕቃዎችን በብቸኝነት መቆጣጠር (እንደ ቦክሳይት)፣ የተፈጥሮ ሞኖፖሊ (economies of scale - እንደ ኤሌክትሪክና ውኃ) እና የፈጠራ ባለቤትነት መብት (ፓተንት) ናቸው። (2) የምርት ልዩነት፡ 'እውነተኛ' (ጥራትና ግብዓት) ወይም 'ሰው ሠራሽ/የማስታወቂያ' (ማሸጊያና ስም) ሊሆን ይችላል። (3) ሁለት አምራቾች ብቻ ያሉበት ገበያ ዱኦፖሊ (Duopoly) ይባላል።"
+      }
+    ],
+    "6": [
+      {
+        "id": "econ_ch6_hu_q1_business_cycle_phases",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 1 Q4 & Q8 (Sources 1100, 1101)",
+        "q": "In macroeconomic business cycle analysis, which phase represents the absolute maximum level of economic prosperity and activity, and which phase constitutes the eve/prelude of a depression (trough)?",
+        "options": [
+          "A. Maximum prosperity is Recovery; and eve of depression is Peak.",
+          "B. Maximum prosperity is Boom / Peak (Exam 1 Q4 = B); and Contraction / Recession is the eve of depression / trough (Exam 1 Q8 = B).",
+          "C. Maximum prosperity is Expansion; and eve of depression is Recovery.",
+          "D. Maximum prosperity is Trough; and eve of depression is Stagflation."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Four Phases of the Business Cycle (Stamped HU Final Exam 1 Q4 & Q8): The business cycle refers to economy-wide fluctuations in production, trade, and general economic activity over several months or years. It consists of four distinct phases: (1) Peak / Boom (Exam 1 Q4 = B): The maximum turning point of the business cycle, characterized by peak employment, maximum national output, high corporate profits, and escalating demand-pull inflationary pressures. (2) Contraction / Recession (Exam 1 Q8 = B): The eve and precursor of a depression or trough; a period of widespread economic slowdown characterized by falling consumer spending, rising business inventories, declining real GDP for at least two consecutive quarters, and rising unemployment. (3) Trough / Depression: The lowest turning point where economic activity bottoms out and unemployment reaches its maximum. (4) Recovery / Expansion: The upturn phase where economic activity rebounds, employment increases, and output rises back toward full capacity.",
+        "exp_om": "Deebii Sirrii: B! Marsaalee Meeshaalee Dinagdee (Business Cycle) (Qormaata HU Final Exam 1 Q4 & Q8): (1) Sadarkaa badhaadhina isa guddaa (maximum prosperity): BOOM / PEAK jedhama (Q4 = B). (2) Qarqara kuffaatii (eve of depression): Gadi-bu'iinsa dinagdee (CONTRACTION / RECESSION) dha (Q8 = B). Marsaan dinagdee afur qaba: Peak, Recession, Trough, fi Recovery.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢኮኖሚ ዑደት (Business Cycle) ደረጃዎች (የሐረማያ ፈተና 1 ጥያቄ 4 እና 8)፡ (1) ከፍተኛው የኢኮኖሚ ብልጽግና ደረጃ፡ ቦም ወይም ጫፍ (Boom / Peak) ይባላል (Q4 = B)። (2) የኢኮኖሚ ድቀት ዋዜማ ወይም መግቢያ፡ የኢኮኖሚ ውልቀት (Contraction / Recession) ይባላል (Q8 = B)። አራቱ የኢኮኖሚ ዑደት ደረጃዎች፡ ጫፍ (Peak)፣ ውልቀት (Recession)፣ ድቀት (Trough) እና ማገገም (Recovery) ናቸው።"
+      },
+      {
+        "id": "econ_ch6_hu_q2_natural_rate_unemployment",
+        "filter": "TF",
+        "source": "🏛️ Stamped HU Final Exam 1 Q7 (Source 1100)",
+        "q": "Which types of unemployment are unavoidable in a dynamic, growing market economy and together constitute the economy's 'Natural Rate of Unemployment' (NRU)?",
+        "options": [
+          "A. Frictional unemployment only.",
+          "B. Structural unemployment only.",
+          "C. Cyclical unemployment only.",
+          "D. Both Frictional unemployment and Structural unemployment (A and B are correct)."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! The Natural Rate of Unemployment (Stamped HU Final Exam 1 Q7): In macroeconomic theory, full employment does NOT mean 0% unemployment because certain types of unemployment are inevitable in a free, dynamic economy. (1) Frictional Unemployment: Arises from voluntary job transitions, search time between graduation and initial hiring, or geographic relocation. It is short-term and unavoidable as individuals search for the best-matching employment. (2) Structural Unemployment: Arises from fundamental mismatches between the skills possessed by workers and the technical skills demanded by employers, or from technological obsolescence and sectoral shifts in the economy. It is long-term and unavoidable in an evolving industrial society. Together, Frictional + Structural unemployment constitute the NATURAL RATE OF UNEMPLOYMENT (Full-Employment Unemployment). (3) Cyclical Unemployment: Arises exclusively from recessions and inadequate aggregate demand; it can and should be eliminated through macroeconomic stabilization policies.",
+        "exp_om": "Deebii Sirrii: D! Hoji-dhabdummaa Uumamaa (Natural Rate of Unemployment) (Qormaata HU Final Exam 1 Q7): Hoji-dhabdummaan dinagdee keessatti hin oolle lamaan: (1) Frictional Unemployment (yeroo hojii jijjiirrachuu fi barbaaduu) fi (2) Structural Unemployment (dhabamuu ogummaa sababa teeknooloojiitiin dhufe) dha. Lachuunuu walitti qabamanii 'Natural Rate of Unemployment' jedhamu. Cyclical Unemployment garuu hanqina gabaa yeroo kuffaatiitiin kan dhufudha.",
+        "exp_am": "ትክክለኛ መልስ፡ D! ተፈጥሯዊ የሥራ አጥነት መጠን (የሐረማያ ፈተና 1 ጥያቄ 7)፡ በማደግ ላይ ባለ ኢኮኖሚ ውስጥ በፍጹም የማይቀሩትና ተፈጥሯዊ የሥራ አጥነት መጠንን (Natural Rate of Unemployment) የሚፈጥሩት፡ (1) ፍሪክሽናል (Frictional) የሥራ አጥነት (ሥራ ለመቀየር ወይም አዲስ ሥራ ለመፈለግ የሚፈጅ ጊዜ) እና (2) መዋቅራዊ (Structural) የሥራ አጥነት (በቴክኖሎጂ ለውጥ ምክንያት የክህሎት አለመጣጣም) ናቸው (A እና B ትክክል ናቸው)። ሳይክሊካል (Cyclical) የሥራ አጥነት ግን በኢኮኖሚ ድቀት ምክንያት የሚከሰት ነው።"
+      },
+      {
+        "id": "econ_ch6_hu_q3_gdp_limitations_developing_nations",
+        "filter": "MID_2016",
+        "source": "🏛️ Stamped HU Final Exam 1 Q9 & Q16 (Source 1101)",
+        "q": "What are the primary conceptual and empirical limitations of using Gross Domestic Product (GDP) as a measure of economic welfare in developing countries, and what factors determine a nation's national income?",
+        "options": [
+          "A. Limitations include inadequate statistical data, large underground/informal economy, and non-monetized subsistence barter sector; while national income is determined by political stability, input quality, and technical know-how (All of the above).",
+          "B. Limitations are solely paper currency shortages; while national income depends only on gold imports.",
+          "C. Developing nations have zero limitations because GDP captures national happiness; while national income is determined by foreign grants.",
+          "D. Limitations arise only from population growth; while national income depends strictly on military expenditure."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! GDP Limitations in Developing Countries & Determinants of National Income (Stamped HU Final Exam 1 Q9 & Q16): (1) GDP Measurement Limitations in Developing Countries (Exam 1 Q9 = D): (i) Large Non-Monetized Subsistence Sector: Subsistence farming, self-construction of huts, and barter trade are consumed directly without passing through formal money markets, hence excluded from GDP; (ii) Inadequate Statistical Infrastructure: Lack of accurate census data, trained enumerators, and comprehensive tax records leads to severe undercounting; (iii) Underground / Informal Economy: Street vendors, informal artisans, and unreported cash transactions constitute up to 40-60% of economic activity; (iv) Neglect of Environmental Depletion and Income Inequality. (2) Determinants of National Income (Exam 1 Q16 = D): A nation's productive capacity and national income are determined by: (i) Political stability and property rights security, (ii) Quality and abundance of productive inputs (skilled labor, fertile soil, capital stock), and (iii) Technical know-how, managerial entrepreneurship, and modern technology.",
+        "exp_om": "Deebii Sirrii: A! Hanqinoota GDP Biyyoota Guddachaa Jiranii fi Murteessitoota Galii Biyyaalessaa (Qormaata HU Final Exam 1 Q9 & Q16): (1) Hanqinoota GDP: Oomisha maatii kan gabaaf hin dhihaanne (subsistence sector), daldala seeraan alaa (informal economy), fi hanqina ragaa qabatamaati. (2) Murteessitoota galii: Tasgabbii siyaasaa, qulqullina galteewwanii (labor, capital), fi beekumsa teeknooloojii dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! በታዳጊ አገራት የGDP ውስንነቶችና የአገር አቀፍ ገቢ መወሰኛዎች (የሐረማያ ፈተና 1 ጥያቄ 9 እና 16)፡ (1) የGDP ውስንነቶች፡ ለገበያ የማይቀርብ የራስ ፍጆታ እርሻ (subsistence sector)፣ መደበኛ ያልሆነው የጥላ ገበያ (informal economy) እና የተሟላ መረጃ እጥረት ናቸው። (2) የአገር አቀፍ ገቢ መወሰኛዎች፡ የፖለቲካ መረጋጋት፣ የግብዓቶች (የሰው ኃይልና ካፒታል) ጥራት እና የቴክኖሎጂ ዕውቀት ናቸው (ሁሉም ትክክል ናቸው)።"
+      },
+      {
+        "id": "econ_ch6_hu_q4_gdp_expenditure_identity_shift",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU Final Exam 1 Q10 (Source 1101)",
+        "q": "According to national income accounting using the expenditure approach GDP = C + I + G + (X - M), if investment expenditures (I) increase by Birr 400 billion and at the same time imports (M) increase by Birr 400 billion, ceteris paribus, what is the net impact on Gross Domestic Product?",
+        "options": [
+          "A. GDP increases by Birr 800 billion.",
+          "B. GDP increases by Birr 400 billion.",
+          "C. GDP decreases by Birr 400 billion.",
+          "D. GDP does NOT change (net change is zero)."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Expenditure Identity & Offset Workout (Stamped HU Final Exam 1 Q10): (1) Macroeconomic Identity: Gross Domestic Product measured by the expenditure approach is defined as: GDP = C + I + G + Net Exports = C + I + G + (X - M). (2) Total Differential / Change Formulation: The change in GDP is given by: Delta GDP = Delta C + Delta I + Delta G + Delta X - Delta M. (3) Applying Given Data: Delta C = 0, Delta I = +400 billion Birr, Delta G = 0, Delta X = 0, and Delta M = +400 billion Birr. Substituting gives: Delta GDP = 0 + 400B + 0 + 0 - (400B) = +400B - 400B = 0 Birr! The Birr 400 billion increase in domestic investment spending is completely offset by the Birr 400 billion outflow of spending on foreign imported goods. Therefore, Gross Domestic Product does NOT change at all!",
+        "exp_om": "Deebii Sirrii: D! Qormaata HU Final Exam 1 Q10: Qabeenyi GDP herregamu: GDP = C + I + G + (X - M). Yoo Inveestimentiin (I) Birr biliyoona 400n dabalee fi Al-ergiin (M) Birr biliyoona 400n dabale: Delta GDP = +400B - 400B = 0 Birr! Kanaafuu GDP'n HIN JIJJIIRAMU (does not change)!",
+        "exp_am": "ትክክለኛ መልስ፡ D! የGDP ወጪ ቀመር ለውጥ ስሌት (የሐረማያ ፈተና 1 ጥያቄ 10)፡ በወጪ ቀመር GDP = C + I + G + (X - M) መሠረት፤ ኢንቨስትመንት (I) በ400 ቢሊዮን ብር ጨምሮ በተመሳሳይ ጊዜ ከውጭ የሚገቡ ዕቃዎች (M) በ400 ቢሊዮን ብር ቢጨምሩ፡ Delta GDP = +400B - 400B = 0 ብር ይሆናል! ስለዚህ አጠቃላይ የአገር ውስጥ ምርት (GDP) ምንም ዓይነት ለውጥ አያሳይም!"
+      },
+      {
+        "id": "econ_ch6_hu_q5_recession_policy_fiscal_vs_monetary",
+        "filter": "MID_2014",
+        "source": "🏛️ Stamped HU Final Exam 1 Q17 & Matching Q2, Q6 (Sources 1101–1103)",
+        "q": "During an economic recession, what counter-cyclical macroeconomic policy combination should be implemented, and how are monetary policy and fiscal policy fundamentally distinguished?",
+        "options": [
+          "A. The government should increase personal income tax rates and the central bank should contract the monetary base.",
+          "B. The central bank should raise reserve requirements and the ministry of finance should eliminate all infrastructure spending.",
+          "C. The state should outlaw imports and freeze commercial bank lending.",
+          "D. The government should reduce taxes and increase public spending (expansionary fiscal policy), while the central bank increases money supply and lowers interest rates (expansionary monetary policy)."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Counter-Cyclical Policy Mix (Stamped HU Final Exam 1 Q17 & Matching Q2, Q6): (1) Anti-Recession Policy Mix (Exam 1 Q17 = D): In a recession, aggregate demand is insufficient, causing unemployment and idle factories. To stimulate the economy, the government must adopt EXPANSIONARY FISCAL POLICY (cutting taxes to raise disposable income and increasing government spending on infrastructure), while the central bank adopts EXPANSIONARY MONETARY POLICY (increasing money supply and lowering interest rates to spur business investment and consumer borrowing). (2) Defining the Two Policies: (i) Monetary Policy (Matching Q2 = A): Managed by the Central Bank (e.g., National Bank of Ethiopia); controls money supply, credit availability, bank reserve ratios, and discount/interest rates; (ii) Fiscal Policy (Matching Q6 = F): Managed by the Ministry of Finance / Parliament; uses government taxation, government budgetary expenditures, and sovereign borrowing to influence aggregate demand.",
+        "exp_om": "Deebii Sirrii: D! Imaammata Yeroo Kuffaatii Dinagdee (Qormaata HU Final Exam 1 Q17 & Matching Q2, Q6): Yeroo kuffaatii dinagdee (recession): Mootummaan gibira hir'isuu fi baasii mootummaa dabaluu qaba (Expansionary Fiscal Policy); Baankiin Biyyaalessaa ammoo dhiheessii maallaqaa dabalee fi dhala gadi buusuu qaba (Expansionary Monetary Policy).",
+        "exp_am": "ትክክለኛ መልስ፡ D! በኢኮኖሚ ድቀት ወቅት የሚወሰዱ የፖሊሲ እርምጃዎች (የሐረማያ ፈተና 1 ጥያቄ 17 እና ማዛመጃ Q2, Q6)፡ በኢኮኖሚ ድቀት ወቅት ፍላጎትን ለማነቃቃት፡ መንግስት ግብር መቀነስና ወጪውን መጨመር አለበት (Expansionary Fiscal Policy)፤ ማዕከላዊ ባንኩ ደግሞ የገንዘብ አቅርቦትን በመጨመር የወለድ ምጣኔን መቀነስ አለበት (Expansionary Monetary Policy)።"
+      },
+      {
+        "id": "econ_ch6_hu_q6_gdp_gnp_nnp_workout",
+        "filter": "MID_2018",
+        "source": "🏛️ Stamped HU Final Exam 1 Q19 & Q20 (Source 1102)",
+        "q": "Given macroeconomic data (in millions): Consumption C = 100,000, Investment I = 25,000, Government spending G = 12,500, Depreciation = 6,000, Exports X = 6,000, Imports M = 9,000, and Net Factor Income from abroad NFI = 750: What are Gross National Product (GNP) and Net National Product (NNP)?",
+        "options": [
+          "A. GNP = 135,250 and NNP = 129,250.",
+          "B. GNP = 134,500 and NNP = 128,500.",
+          "C. GNP = 137,500 and NNP = 131,500.",
+          "D. GNP = 130,000 and NNP = 124,000."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! National Accounting Table Workout (Stamped HU Final Exam 1 Q19 & Q20): (1) Step 1: Calculate Gross Domestic Product (GDP): GDP = C + I + G + (X - M) = 100,000 + 25,000 + 12,500 + (6,000 - 9,000) = 137,500 + (-3,000) = 134,500 million Birr. (2) Step 2: Calculate Gross National Product (GNP) (Exam 1 Q19 = A): GNP = GDP + Net Factor Income from abroad (NFI) = 134,500 + 750 = 135,250 million Birr! (3) Step 3: Calculate Net National Product (NNP) (Exam 1 Q20 = B): NNP = GNP - Depreciation (Capital Consumption Allowance) = 135,250 - 6,000 = 129,250 million Birr!",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam 1 Q19 & Q20: (1) GDP = C + I + G + (X - M) = 100,000 + 25,000 + 12,500 + (6,000 - 9,000) = 134,500. (2) GNP = GDP + NFI = 134,500 + 750 = 135,250 (Q19 = A). (3) NNP = GNP - Depreciation = 135,250 - 6,000 = 129,250 (Q20 = B).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአገር አቀፍ ገቢ ስሌት (የሐረማያ ፈተና 1 ጥያቄ 19 እና 20)፡ (1) GDP ማስላት፡ GDP = 100,000 + 25,000 + 12,500 + (6,000 - 9,000) = 134,500። (2) GNP ማስላት፡ GNP = GDP + NFI = 134,500 + 750 = 135,250 (ጥያቄ 19 = A)። (3) NNP ማስላት፡ NNP = GNP - እርጅና (Depreciation) = 135,250 - 6,000 = 129,250 (ጥያቄ 20 = B) ይሆናል!"
+      },
+      {
+        "id": "econ_ch6_hu_q7_disposable_income_consumption_ratio",
+        "filter": "COC",
+        "source": "🏛️ Stamped HU Final Exam 1 Q21 & Q22 (Source 1102)",
+        "q": "Using the same national accounting dataset where GDP = 134,500 and Consumption C = 100,000: if Personal Disposable Income (Y_d) is 15% of GDP, what is Disposable Income, and what percentage of total GDP is spent on consumption?",
+        "options": [
+          "A. Personal Disposable Income is 20,175; and Consumption expenditure is 74.35% of total GDP.",
+          "B. Personal Disposable Income is 18,500; and Consumption expenditure is 80.00% of total GDP.",
+          "C. Personal Disposable Income is 22,300; and Consumption expenditure is 68.50% of total GDP.",
+          "D. Personal Disposable Income is 15,200; and Consumption expenditure is 71.25% of total GDP."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Disposable Income & Consumption Share Workout (Stamped HU Final Exam 1 Q21 & Q22): (1) Calculating Personal Disposable Income Y_d (Exam 1 Q21 = C): Given that Y_d equals 15% (0.15) of GDP: Y_d = 0.15 × 134,500 = 20,175 million Birr! (2) Calculating Consumption Expenditure Percentage of GDP (Exam 1 Q22 = C): Consumption Share = (Consumption C / Total GDP) × 100% = (100,000 / 134,500) × 100% = 0.743494 × 100% = 74.35% of total GDP! This demonstrates that household consumption represents by far the largest single component of national expenditure.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam 1 Q21 & Q22: (1) Y_d = 0.15 × GDP = 0.15 × 134,500 = 20,175 (Q21 = C). (2) Dhibbeentaa Baasii Nyaataa fi Dhugaatii (Consumption): (100,000 / 134,500) × 100% = 74.35% GDP (Q22 = C).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፍጆታ ወጪ ድርሻና የግል ገቢ ስሌት (የሐረማያ ፈተና 1 ጥያቄ 21 እና 22)፡ (1) የግል የተጣራ ገቢ (Y_d) = 0.15 × 134,500 = 20,175 (ጥያቄ 21 = C)። (2) የፍጆታ ወጪ የGDP መቶኛ ድርሻ፡ (100,000 / 134,500) × 100% = 74.35% (ጥያቄ 22 = C) ይሆናል!"
+      },
+      {
+        "id": "econ_ch6_hu_q8_avoiding_double_counting_transfer_payments",
+        "filter": "TF",
+        "source": "🏛️ Avoiding Double Counting in GDP & Transfer Payments Trap (Module Page 89–92)",
+        "q": "How do national income accountants avoid double counting when calculating GDP, and why are government transfer payments strictly excluded from GDP?",
+        "options": [
+          "A. Double counting is avoided by either counting only final goods/services OR summing the Value Added (Value of Output - Cost of Intermediate Goods) at each production stage; and transfer payments (pensions, subsidies, relief aid) are excluded because they do not reflect current production of goods or services.",
+          "B. Double counting is avoided by subtracting intermediate sales; and transfer payments are excluded to lower national debt.",
+          "C. Double counting is avoided by taking only corporate profits; and transfer payments are included under capital investments.",
+          "D. Double counting is avoided by multiplying imports by 2; and transfer payments are excluded because they are private loans."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Avoiding Double Counting & The Transfer Payments Exclusion (Module Page 89–92): (1) Double Counting Problem: If the sales of intermediate goods (e.g., raw wheat, milled flour) were added to the sale of final bread, the intermediate inputs would be counted multiple times, grossly exaggerating GDP. To prevent this, accountants use two equivalent methods: (i) Final Product Approach: Summing only the market value of final goods and services; (ii) Value Added Approach: Summing the value added at each production stage (Value Added = Gross Output Value - Cost of Intermediate Goods). (2) Exclusion of Transfer Payments: Government transfer payments (such as old-age pensions, social security, unemployment benefits, poverty food vouchers, and student stipends) are unilateral financial transfers from taxpayers to recipients WITHOUT any corresponding current production of goods or services in return. Including them would count the same output twice (once when the government transfers money and again when the recipient spends it).",
+        "exp_om": "Deebii Sirrii: A! Dogoggora Lammata Lakkaa'uu (Double Counting) fi Transfer Payments (Fuula 89–92): (1) Double counting ittisuuf: Oomisha xumuraa (final goods) qofa lakkaa'uu ykn Value Added (Gatii Oomishaa - Baasii Galtee) qofa walitti ida'u. (2) Transfer Payments (fakk. soorama, gargaarsa) GDP keessa hin galan; sababiin isaas oomisha haaraa dhiheessan waan hin qabneef maallaqa naannessuu qofaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ድርብ ቆጠራን ማስቀረትና የዝውውር ክፍያዎች (ሞጁል ገጽ 89–92)፡ (1) ድርብ ቆጠራን (Double counting) ለማስቀረት፡ የመጨረሻ ምርቶችን (Final goods) ብቻ መቁጠር ወይም በእያንዳንዱ ደረጃ ላይ የተፈጠረውን የተጣራ እሴት (Value Added = የምርት ዋጋ - የጥሬ ዕቃ ዋጋ) ብቻ መደመር ያስፈልጋል። (2) የዝውውር ክፍያዎች (Transfer payments - ጡረታ፣ ድጎማ፣ እርዳታ) አዲስ የተመረተ ምርት ወይም አገልግሎት ስለማይወክሉ በGDP ውስጥ አይካተቱም!"
+      },
+      {
+        "id": "econ_ch6_hu_q9_nominal_vs_real_gdp_deflator",
+        "filter": "MID_2016",
+        "source": "🏛️ Nominal vs. Real GDP & GDP Deflator Workout (Stamped HU Final Exam 1 Part III Q4 & Module Page 95–96)",
+        "q": "In national income accounting, why is Real GDP a more accurate indicator of economic growth than Nominal GDP, and if in 2018 an economy has Nominal GDP of 1,500 USD and Real GDP of 625 USD, what is the GDP Deflator?",
+        "options": [
+          "A. Real GDP measures output using constant base-year prices (filtering out price inflation); and the GDP Deflator is (1,500 / 625) × 100 = 240 (indicating prices rose by 140% above the base year).",
+          "B. Real GDP measures bank reserves; and the GDP Deflator is 41.67.",
+          "C. Real GDP ignores services; and the GDP Deflator is 875.",
+          "D. Real GDP measures current market prices; and the GDP Deflator is 2.40."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Nominal vs. Real GDP & GDP Deflator Workout (Stamped HU Final Exam 1 Part III Q4 & Module Page 95–96): (1) Nominal vs. Real GDP: Nominal GDP evaluates current output at current prevailing market prices (GDP_nominal = Sum of P_current · Q_current). Thus, Nominal GDP can rise merely because of inflation even if physical output falls! REAL GDP evaluates current output using CONSTANT base-year prices (GDP_real = Sum of P_base · Q_current), thereby isolating genuine physical changes in production. (2) GDP Deflator Formula: GDP Deflator = (Nominal GDP / Real GDP) × 100. (3) Calculation: GDP Deflator = (1,500 / 625) × 100 = 2.4 × 100 = 240! An index value of 240 means the overall price level of domestically produced goods has increased by (240 - 100) = 140% since the base year.",
+        "exp_om": "Deebii Sirrii: A! GDP Dhugaa (Real) fi Nominal (Qormaata HU Final Exam 1 Part III Q4 & Fuula 95–96): (1) Real GDP'n oomisha gatii waggaa bu'uuraa (constant base prices) dhaan waan madaaluuf dhiibbaa inflation balleessa. (2) GDP Deflator = (Nominal GDP / Real GDP) × 100 = (1,500 / 625) × 100 = 240. Kunis gatiin waggaa bu'uuraa irraa 140% dabaluu agarsiisa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ኖሚናል እና ሪል GDP እንዲሁም የGDP ዲፍሌተር (የሐረማያ ፈተና 1 ክፍል 3 ጥያቄ 4 እና ሞጁል ገጽ 95–96)፡ (1) ሪል GDP ምርትን በመነሻ ዓመት ቋሚ ዋጋ (constant base prices) ስለሚለካ የዋጋ ግሽበትን ያስወግዳል። (2) GDP Deflator = (Nominal GDP / Real GDP) × 100 = (1,500 / 625) × 100 = 240! ይህም አጠቃላይ የዋጋ ደረጃ ከመነሻው ዓመት አንጻር በ140% መጨመሩን ያሳያል።"
+      },
+      {
+        "id": "econ_ch6_hu_q10_gdp_deflator_vs_cpi_differences",
+        "filter": "MID_2014",
+        "source": "🏛️ 3 Differences Between GDP Deflator and CPI (Module Page 96)",
+        "q": "What are the three fundamental differences between the Consumer Price Index (CPI) and the GDP Deflator as measures of the overall price level and inflation?",
+        "options": [
+          "A. (1) GDP Deflator reflects prices of ALL domestically produced goods/services (including capital/government goods), while CPI reflects only consumer goods bought by households; (2) GDP Deflator excludes imported goods, while CPI includes imported consumer goods; (3) CPI uses a fixed basket of goods (fixed weights), while the GDP Deflator uses currently produced quantities (changing weights).",
+          "B. (1) GDP Deflator measures only food prices; (2) CPI measures only fuel prices; (3) Both use identical fixed weights.",
+          "C. (1) GDP Deflator is compiled monthly; (2) CPI is compiled once a decade; (3) Both include capital equipment only.",
+          "D. (1) GDP Deflator applies only to socialist economies; (2) CPI applies only to capitalist economies; (3) Neither uses prices."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 3 Differences Between GDP Deflator and CPI (Module Page 96): (1) Scope of Goods Covered: The GDP Deflator reflects the prices of all newly produced final goods and services produced DOMESTICALLY within the nation (including industrial machinery, military hardware, office buildings, and exported goods). The CPI reflects only the prices of a representative basket of consumer goods and services purchased by typical urban consumers. (2) Treatment of Imported Goods: Capital equipment or consumer goods imported from abroad (e.g., imported Toyota cars, imported petroleum) are NOT produced domestically, so they are EXCLUDED from the GDP Deflator. However, imported consumer goods ARE INCLUDED in the CPI if purchased by typical households. (3) Weighting System: The CPI assigns fixed weights to a predetermined basket of goods (Laspeyres price index formula), which suffers from substitution bias. The GDP Deflator automatically allows the basket of goods to change from year to year as the composition of GDP changes (Paasche price index formula).",
+        "exp_om": "Deebii Sirrii: A! Garaagarummaa 3n GDP Deflator fi CPI Gidduu (Fuula 96): (1) GDP Deflator oomisha biyya keessaa hunda (meeshaalee kaappitaalaa fi loltummaa dabalatee) qabata; CPI garuu meeshaalee maatiin dhuunfaa fayyadaman qofa qorata. (2) GDP Deflator meeshaalee alaa dhufan (imports) hin qabatu; CPI garuu meeshaalee alaa dhufan kan fayyadamtoonni bitan ni qabata. (3) CPI qorannoo meeshaalee murtaa'aa (fixed basket) yoo ta'u; GDP Deflator waggaa waggaan kan jijjiiramudha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! በGDP Deflator እና በCPI መካከል ያሉ 3ቱ መሠረታዊ ልዩነቶች (ሞጁል ገጽ 96)፡ (1) የሸቀጦች ሽፋን፡ GDP Deflator በአገር ውስጥ የተመረቱ አጠቃላይ ምርቶችን (የካፒታልና የመንግስት ዕቃዎችን ጨምሮ) ይሸፍናል፤ CPI ግን በአባወራዎች የሚገዙ የፍጆታ ዕቃዎችን ብቻ ያካትታል። (2) ከውጭ የሚገቡ ምርቶች፡ GDP Deflator ከውጭ የሚገቡ (Imports) አያካትትም፤ CPI ግን ሸማቾች የሚገዟቸውን የውጭ ምርቶች ያካትታል። (3) የክብደት አሰጣጥ፡ CPI ቋሚ የዕቃዎች ቅርጫት (Fixed basket) ሲጠቀም፤ GDP Deflator በየዓመቱ የሚለዋወጥ የምርት መጠን ክብደት ይጠቀማል።"
+      },
+      {
+        "id": "econ_ch6_hu_q11_inflation_causes_costs_fisher_equation",
+        "filter": "TF",
+        "source": "🏛️ Causes & Costs of Inflation (Stamped HU Final Exam 1 Part III Q3 & Module Page 100–101)",
+        "q": "How do economists classify the causes and social costs of inflation, what is Fisher's equation for nominal interest rate, and who gains vs. loses from unexpectedly high inflation?",
+        "options": [
+          "A. Causes: Demand-pull ('too much money chasing too few goods') vs. Cost-push (supply-side cost shocks); Costs: shoe-leather costs (frequent bank trips) and menu costs (reprinting price catalogs); Fisher's equation: Nominal Interest Rate i = Real Interest Rate r + Inflation π; unexpected inflation benefits debtors (borrowers) and harms creditors (lenders) and fixed-income earners.",
+          "B. Causes: Excessive domestic savings only; Costs: storage fees only; Fisher's equation: i = r - π; debtors always lose.",
+          "C. Causes: Deflationary spirals only; Costs: machinery depreciation; Fisher's equation: i = r / π; fixed-income earners gain most.",
+          "D. Causes: High protective tariffs only; Costs: export taxes; Fisher's equation: i = r · π; no wealth redistribution occurs."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Causes, Costs & Redistributive Effects of Inflation (Stamped HU Final Exam 1 Part III Q3 & Module Page 100–101): (1) Causes of Inflation: (i) Demand-Pull Inflation: Occurs when aggregate demand exceeds aggregate supply at full capacity ('too much money chasing too few goods'); (ii) Cost-Push / Supply-Shock Inflation: Occurs when aggregate supply shifts inward due to sharp increases in production costs (e.g., global oil price spikes, severe droughts, wage push). (2) Social Costs of Inflation: (i) Shoe-leather costs: The waste of time and physical effort spent making frequent trips to financial institutions to minimize holding depreciating cash; (ii) Menu costs: The physical expenses incurred by firms in updating and reprinting menus, price lists, barcodes, and catalogs. (3) Fisher's Equation: Nominal Interest Rate i = Real Interest Rate r + Expected Inflation rate π (i = r + π). (4) Wealth Redistribution: Unexpectedly high inflation arbitrary transfers real wealth: DEBTORS (borrowers) GAIN because they repay fixed debts in depreciated currency with lower real purchasing power; CREDITORS (lenders) and FIXED-INCOME EARNERS (pensioners, fixed-wage workers) LOSE because the real value of their receipts declines.",
+        "exp_om": "Deebii Sirrii: A! Sababoota, Baasii fi Miidhaa Inflation (Qormaata HU Final Exam 1 Part III Q3 & Fuula 100–101): (1) Sababoota: Demand-pull (gaaffiin oomisha caaluu) fi Cost-push (dabaluu baasii oomishaa). (2) Baasii hawaasummaa: Shoe-leather cost (baankiitti deddeebi'uu) fi Menu cost (tarree gatii irra deebi'anii maxxansuu). (3) Qoraan Fisher: i = r + π. (4) Miidhaa fi Bu'aa: Inflation hin eegamne LIQEEYFATOOTA (debtors) ni fayyada; LIQEESSITOOTA (creditors) fi warra galii dhaabbataa qaban ni miidha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዋጋ ግሽበት መንስኤዎች፣ ወጪዎችና የሀብት ክፍፍል (የሐረማያ ፈተና 1 ክፍል 3 ጥያቄ 3 እና ገጽ 100–101)፡ (1) መንስኤዎች፡ የፍላጎት መብዛት (Demand-pull) እና የወጪ መጨመር (Cost-push) ናቸው። (2) ማህበራዊ ወጪዎች፡ የባንክ ምልልስ ወጪ (Shoe-leather cost) እና የዋጋ ዝርዝር ህትመት ወጪ (Menu cost) ናቸው። (3) የፊሸር ቀመር፡ ኖሚናል ወለድ i = ሪል ወለድ r + የዋጋ ግሽበት π። (4) የሀብት ዝውውር፡ ያልተጠበቀ ከፍተኛ የዋጋ ግሽበት ተበዳሪዎችን (Debtors) ይጠቅማል፤ አበዳሪዎችን (Creditors) እና ቋሚ ገቢ ያላቸውን (ጡረተኞች) ይጎዳል!"
+      },
+      {
+        "id": "econ_ch6_hu_q12_budget_deficit_trade_balance_fiscal_functions",
+        "filter": "COC",
+        "source": "🏛️ Budget Deficit, Trade Balance Identity & 4 Fiscal Policy Functions (Module Page 101–104)",
+        "q": "In macroeconomic policy, what defines the government budget balance and the trade balance identity, and what are the four primary functions of fiscal policy identified in the Economics Module?",
+        "options": [
+          "A. Public saving is T - G (budget deficit when G > T); Net Capital Outflow equals Trade Balance (S - I = NX = X - M: positive = trade surplus / net lender, negative = trade deficit / net borrower); and the four fiscal policy functions are Allocation, Distribution, Stabilization, and Development.",
+          "B. Public saving is G - T; Trade balance is S + I; and the four fiscal functions are Taxation, Printing notes, Borrowing, and National defense.",
+          "C. Budget balance is always zero; Trade balance equals foreign currency reserves; and fiscal policy serves only 1 function (inflation control).",
+          "D. Public saving is C + I; Trade balance equals imports only; and the four fiscal functions are Banking, Farming, Trade, and Construction."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Budget Balance, Trade Identity & 4 Fiscal Functions (Module Page 101–104): (1) Government Budget Balance: Public saving is defined as Tax revenues minus Government expenditures: S_public = T - G. When Government spending exceeds Tax revenues (G > T), the government runs a BUDGET DEFICIT financed by borrowing; when T > G, it runs a BUDGET SURPLUS. (2) Trade Balance Identity: In an open economy, National Savings S minus Investment I equals Net Exports: S - I = NX = (X - M). When S > I, NX > 0 (Trade Surplus): the nation is a net foreign lender (capital outflow). When S < I, NX < 0 (Trade Deficit): the nation is a net foreign borrower (capital inflow). (3) Four Fundamental Functions of Fiscal Policy: (i) Allocation Function: Channeling resources toward public goods (roads, education, defense) where market mechanisms fail; (ii) Distribution Function: Achieving an equitable distribution of income and wealth through progressive income taxes, subsidies, and transfer programs; (iii) Stabilization Function: Dampening business cycle swings to achieve full employment with price stability; (iv) Development Function: Promoting long-term economic growth by financing public infrastructure, healthcare, and capital formation.",
+        "exp_om": "Deebii Sirrii: A! Baajata Mootummaa, Daldala Alaa fi Gahee Fiscal Policy 4n (Fuula 101–104): (1) Baajata: S_public = T - G; yoo G > T ta'e budget deficit dha. (2) Walgitiinsa daldala alaa: S - I = NX = X - M; yoo X > M ta'e surplus, yoo X < M ta'e deficit. (3) Gahee 4n Fiscal Policy: Allocation (hirmaannaa qabeenyaa), Distribution (haqa qabeessummaa galii), Stabilization (tasgabbii dinagdee), fi Development (guddina dinagdee).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመንግስት በጀት ሚዛን፣ የንግድ ሂሳብና 4ቱ የፊስካል ፖሊሲ ተግባራት (ገጽ 101–104)፡ (1) የበጀት ሚዛን፡ S_public = T - G፤ የመንግስት ወጪ ከገቢው ሲበልጥ (G > T) የበጀት ጉድለት (Deficit) ይባላል። (2) የውጭ ንግድ ሚዛን፡ S - I = NX = X - M፤ X > M ከሆነ ትርፍ (Surplus)፣ X < M ከሆነ ጉድለት (Deficit) ነው። (3) 4ቱ የፊስካል ፖሊሲ ተግባራት፡ ሀብት ድልደላ (Allocation)፣ ፍትሃዊ ክፍፍል (Distribution)፣ ኢኮኖሚን ማረጋጋት (Stabilization) እና ልማት (Development) ናቸው።"
+      }
+    ]
+  }
+}

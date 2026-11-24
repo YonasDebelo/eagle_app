@@ -1,0 +1,460 @@
+{
+  "course_id": "PHIL_1011",
+  "university_scope": "Haramaya University (Master Catalog + HU Exam Vault)",
+  "course_title": {
+    "en": "🧠 Logic and Critical Thinking",
+    "om": "🧠 Loojikii fi Yaada Qeeqaa (Logic & Critical Thinking)",
+    "am": "🧠 ሎጂክ እና ሂሳዊ አስተሳሰብ (Logic & Critical Thinking)"
+  },
+  "coc_weight_info": {
+    "en": "🏆 Counts toward your SGPA + 5 Questions on Haramaya's 30% Department Placement COC Exam!",
+    "om": "🏆 SGPA kee irratti dabalataan qormaata ramaddii muummee (30% HU Placement COC) keessaa gaaffii 5 qaba!",
+    "am": "🏆 ከSGPA በተጨማሪ በሐረማያ 30% የዲፓርትመንት መመደቢያ COC ፈተና ላይ 5 ጥያቄዎችንይይዛል!"
+  },
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "PHIL 1011",
+    "is_free_hook": true,
+    "is_free_tier": true,
+    "estimated_minutes": 18,
+    "eis_points_reward": 50,
+    "title": {
+      "en": "🏛️ Chapter 1: Introducing Philosophy",
+      "om": "🏛️ Boqonnaa 1: Walbarsiisa Falaasamaa (Introducing Philosophy)",
+      "am": "🏛️ ምዕራፍ 1፡ የፍልስፍና ትውውቅ (Introducing Philosophy)"
+    },
+    "mission": {
+      "en": "🦅 Your Mission: Stop memorizing dry definitions! Discover why Philosophy is the 'root tree' of all university sciences, master Metaphysics, Epistemology, Axiology, and Logic, and spot every Chapter 1 trap Haramaya examiners set on Midterms and the 30% COC.",
+      "om": "🦅 Ergama Kee: Hiika gogaa sammuutti حفظ (memorize) gochuu dhaabi! Falaasamni maaliif 'hundee mukaa' saayinsii hundaa akka ta'e hubadhu; Metaphysics, Epistemology, Axiology fi Logic adda baasi; kiyyoowwan (traps) barsiisonni Haramaayaa qormaata Midterm fi 30% COC irratti kaa'an hunda injifadhu.",
+      "am": "🦅 ተልዕኮህ፦ ደረቅ ትርጉሞችን በቃል ማጥናት አቁም! ፍልስፍና ለምን የሁሉም ሳይንሶች «ዋና ሥር እና ግንድ» እንደሆነ ተረዳ፤ Metaphysics፣ Epistemology፣ Axiology እና Logicን ለይተህ እወቅ፤ የሐረማያ መምህራን በMidterm እና በ30% COC ፈተናዎች ላይ የሚያዘጋጇቸውን ወጥመዶች (traps) ሁሉ አሸንፍ።"
+    },
+    "root_foundation": {
+      "en": "🌱 The Root Problem: Why do Physics, Biology, Law, and Computer Science exist as separate departments at Haramaya University? 🔬 Physics studies matter and energy, 🧬 Biology studies living cells, and 🧪 Chemistry studies molecules. Each science cuts a small slice of the universe. But NO single science stops to ask: 'What does it mean for anything to be real? 🤔 How do we know our senses aren't lying to us? ⚖️ What makes an action right or wrong? 🎯 What makes an argument valid?' Humans needed a foundational discipline without a narrow boundary to question the assumptions all other sciences take for granted. That root tree is PHILOSOPHY! 🌳",
+      "om": "🌱 Rakkoo Hundee (The Root): Yuunivarsiitii Haramaayaatti Fiiziksiin, Baayoloojiin, Seerri fi Saayinsiin Kompiitaraa maaliif muummee gargaraa ta'an? 🔬 Fiiziksiin maatirii fiannisaa qorata; 🧬 Baayoloojiin lubbu-qabeeyyii qorata. Saayinsiin tokko tokko kutaa addunyaa xinnoo qofa murateetu qorata. Garuu saayinsiin kamiyyuu dhaabbatee: '🤔 Waan tokko dhugaa (real) jechuun maal jechuudha? 👀 Qaamoleen miiraa keenya akka nu hin sobne akkamitti beekna? ⚖️ Gocha tokko sirrii ykn dogoggora maaltu taasisa?' jedhee hin gaafatu. Kanaafuu, dhimmoota bu'uuraa saayinsiin biroo osoo hin gaafatin bira darban qorachuuf dameen daangaa mata-duree tokkoon hin hidhamne barbaachise—innis FALAASAMA (PHILOSOPHY) dha! 🌳",
+      "am": "🌱 መሠረታዊው ጥያቄ (The Root)፦ በሐረማያ ዩኒቨርሲቲ ፊዚክስ፣ ባዮሎጂ፣ ህግ እና ኮምፒውተር ሳይንስ ለምን የተለያዩ ዲፓርትመንቶች ሆኑ? 🔬 ፊዚክስ ቁስ አካልንና ኃይልን ያጠናል፤ 🧬 ባዮሎጂ ህያዋን ሴሎችን ያጠናል። እያንዳንዱ ሳይንስ የዓለምን ትንሽ ክፍል ብቻ ቆርጦ ያጠናል። ነገር ግን የትኛውም ሳይንስ ቆም ብሎ፦ '🤔 አንድ ነገር እውነተኛ (real) ነው ማለት ምን ማለት ነው? 👀 የስሜት ህዋሳቶቻችን እየዋሹን አለመሆኑን እንዴት እናውቃለን? ⚖️ አንድን ድርጊት ትክክል ወይም ስህተት የሚያሰኘው ምንድን ነው?' ብሎ አይጠይቅም። ስለዚህ ሌሎች ሳይንሶች ያለ ጥያቄ የሚቀበሏቸውን መሠረታዊ ግምቶች የሚመረምር በአንድ ርዕሰ-ጉዳይ ያልተገደበ ጥናት አስፈለገ—እሱም ፍልስፍና (PHILOSOPHY) ነው! 🌳"
+    },
+    "knowledge_tree": [
+      {
+        "id": "node_1",
+        "icon": "🌱",
+        "title_en": "Lesson 1: Meaning & Nature (Philo + Sophia = Love of Wisdom)",
+        "title_om": "Kutaa 1: Hiika fi Uumama Falaasamaa (Jaalala Ogummaa)",
+        "title_am": "ክፍል 1፡ የፍልስፍና ትርጉምና ተፈጥሮ (የጥበብ ፍቅር)"
+      },
+      {
+        "id": "node_2",
+        "icon": "🌿",
+        "title_en": "Lesson 2: 5 Basic Features ('Having' vs. 'Doing' Philosophy)",
+        "title_om": "Kutaa 2: Amaloota Bu'uuraa 5 ('Qabaachuu' fi 'Dalaguu')",
+        "title_am": "ክፍል 2፡ 5ቱ የፍልስፍና መሠረታዊ ባህሪያት ('መያዝ' እና 'መተግበር')"
+      },
+      {
+        "id": "node_3",
+        "icon": "🌌",
+        "title_en": "Lesson 3: Metaphysics (Reality) & Epistemology (Knowledge)",
+        "title_om": "Kutaa 3: Metaphysics (Dhugaa) fi Epistemology (Beekumsa)",
+        "title_am": "ክፍል 3፡ Metaphysics (እውነታ) እና Epistemology (እውቀት)"
+      },
+      {
+        "id": "node_4",
+        "icon": "⚖️",
+        "title_en": "Lesson 4: Axiology (Ethics, Aesthetics, Politics) & Logic",
+        "title_om": "Kutaa 4: Axiology (Gatii: Safuu, Bareedina, Siyaasa) fi Logic",
+        "title_am": "ክፍል 4፡ Axiology (እሴት፦ ስነ-ምግባር፣ ውበት፣ ፖለቲካ) እና Logic"
+      },
+      {
+        "id": "node_5",
+        "icon": "🦅",
+        "title_en": "Lesson 5: Importance of Philosophy (Self-Actualization)",
+        "title_om": "Kutaa 5: Faayidaa Falaasama Barachuu (Of-ga'oomsuu)",
+        "title_am": "ክፍል 5፡ ፍልስፍናን የመማር ጠቀሜታ (ራስን ማብቃት)"
+      }
+    ],
+    "pre_test": {
+      "badge": "⚡ Curiosity Gap Pre-Test (Real HU Midterm Question)",
+      "question": {
+        "en": "🤔 Before you read: Which of the following questions is an EPISTEMOLOGICAL question rather than a METAPHYSICAL question?",
+        "om": "🤔 Osoo hin dubbisin yaali: Kanneen armaan gadii keessaa gaaffiin METAPHYSICAL osoo hin taane EPISTEMOLOGICAL ta'e kami?",
+        "am": "🤔 ከማንበብህ በፊት ሞክር፦ ከሚከተሉት ውስጥ የMETAPHYSICS ሳይሆን የEPISTEMOLOGY ጥያቄ የሆነው የቱ ነው?"
+      },
+      "options": [
+        "A. How are real things and imaginary things different? What distinguishes reality from appearance?",
+        "B. How is the existence of an individual thing different from the totality of all things?",
+        "C. Are human beings free? Does God exist? Is there an afterlife?",
+        "D. What does it mean to know something? How is knowledge different from opinion?"
+      ],
+      "correct_index": 3,
+      "hook_reveal": {
+        "en": "🪤 80% of freshmen pick A because 'imaginary/appearance' sounds like the mind! But Reality vs. Appearance is Metaphysics. Choice D ('know / knowledge vs. opinion') is Epistemology! Let's see why 👇",
+        "om": "🪤 Barattoonni 80% filannoo A filatu; sababni isaas 'imaginary/appearance' kan jedhu waa'ee sammuu fakkaata! Garuu Reality vs. Appearance gaaffii Metaphysics ti. Filannoon D ('know / knowledge vs. opinion') deebii sirrii Epistemology ti! 👇",
+        "am": "🪤 80% የሚሆኑ አዲስ ገቢ ተማሪዎች 'imaginary/appearance' የሚለውን ሲያዩ ምርጫ Aን ይመርጣሉ! ነገር ግን እውነታና ውጫዊ እይታ (Reality vs. Appearance) የMetaphysics ጥያቄ ነው። ምርጫ D ('ማወቅ / እውቀትና አስተያየት') ትክክለኛው የEpistemology ጥያቄ ነው! 👇"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_number": 1,
+        "title": {
+          "en": "🌱 Lesson 1: Meaning, Etymology & Nature of Philosophy",
+          "om": "🌱 Kutaa 1: Hiika, Dhufaata Jechichaa fi Uumama Falaasamaa",
+          "am": "🌱 ክፍል 1፡ የፍልስፍና ትርጉም፣ የቃሉ አመጣጥና ተፈጥሮ"
+        },
+        "real_life_hook": {
+          "en": "☕ Haramaya Cafeteria Scenario: Imagine two students studying for finals. Student A memorizes 400 pages of handouts like a dictionary ('encyclopedic'), but panics when the professor changes one word on the exam. Student B always asks 'Why does this rule exist?' Socrates warns us: someone can be encyclopedic and seemingly smart, yet foolish when it comes to understanding the meaning and significance of what they know!",
+          "om": "☕ Fakkeenya Kaafeeteriyaa Haramaayaa: Barattoota lama yaadi. Barataan A fuula 400 akkuma jirutti sammuutti qabata ('encyclopedic'), garuu qormaata irratti jechi tokko yoo jijjiirame ni wareera. Barataan B garuu yeroo hunda 'Seerri kun maaliif uumame?' jedhee gaafata. Socrates akkana jedha: namni tokko odeeffannoo hedduu sammuutti qabachuu danda'a, garuu hiika fi faayidaa waan beeku sanaa hubachuu irratti gowwaa ta'uu mala!",
+          "am": "☕ የሐረማያ ካፌቴሪያ ምሳሌ፦ ለፋይናል ፈተና የሚያጠኑ ሁለት ተማሪዎችን አስብ። ተማሪ A 400 ገጽ ሞጁል በቃሉ ይሸመድዳል ('encyclopedic')፣ ነገር ግን ፈተና ላይ አንድ ቃል ሲቀየር ግራ ይጋባል። ተማሪ B ግን ምንጊዜም 'ይህ ህግ ለምን ተፈጠረ?' ብሎ ይጠይቃል። ሶቅራጥስ እንዳስጠነቀቀው፦ አንድ ሰው ብዙ መረጃ በቃሉ የያዘ ቢመስልም፣ የሚያውቀውን ነገር ትርጉምና ፋይዳ በመረዳት ረገድ ግን ሞኝ ሊሆን ይችላል!"
+        },
+        "key_points": [
+          {
+            "badge": "📌 Core Rule 1",
+            "en": "🌐 No Specific Subject Matter: Unlike Physics or Chemistry, philosophy has NO specific subject matter because it deals primarily with universal issues (existence, knowledge, truth, beauty, law, justice, validity, mind, language). The best way to learn philosophy is to PHILOSOPHIZE!",
+            "om": "🌐 Mata-duree Murtaa'e Tokko Hin Qabu: Akka Fiiziksii ykn Keemistirii, falaasamni mata-duree dhiphoo tokkoon hin daangeffamu; dhimmoota waliigalaa (universal issues: jiraachuu, beekumsa, dhugaa, bareedina, seera, haqa, afaan) qorata. Karaan falaasama barachuuf hundarra gaariin FALAASAMUU (to philosophize) dha!",
+            "am": "🌐 የተወሰነ ርዕሰ-ጉዳይ የለውም፦ እንደ ፊዚክስ ወይም ኬሚስትሪ ፍልስፍና በአንድ የተወሰነ ርዕሰ-ጉዳይ (specific subject matter) አይገደብም፤ ምክንያቱም አጠቃላይ ጉዳዮችን (universal issues፦ ህልውና፣ እውቀት፣ እውነት፣ ውበት፣ ህግ፣ ፍትህ፣ ቋንቋ) ያጠናል። ፍልስፍናን ለመማር ምርጡ መንገድ መፈላሰፍ (to philosophize) ነው!"
+          },
+          {
+            "badge": "🏛️ Etymology",
+            "en": "✨ Wonder & Pythagoras: Socrates said, 'Wonder is the feeling of a philosopher, and philosophy begins in wonder.' Pythagoras was the first to use the word 'philosopher' from Greek 'philo' (love) + 'sophia' (wisdom) = 'Love of Wisdom'.",
+            "om": "✨ Dinqisiifannaa fi Pythagoras: Socrates 'Dinqisiifannaan (Wonder) miira falaasafaati; falaasamnis dinqisiifannaa irraa eegala' jedhe. Pythagoras nama jalqaba jecha 'philosopher' jedhu fayyadameedha: jechoota Giriikii 'philo' (jaalala) + 'sophia' (ogummaa) = 'Love of Wisdom' (Jaalala Ogummaa).",
+            "am": "✨ መደነቅ እና ፓይታጎረስ፦ ሶቅራጥስ 'መደነቅ (Wonder) የፈላስፋ ስሜት ነው፤ ፍልስፍናም የሚጀምረው ከመደነቅ ነው' ብሏል። ፓይታጎረስ (Pythagoras) ለመጀመሪያ ጊዜ 'philosopher' የሚለውን ቃል የተጠቀመ ሲሆን ከግሪኩ 'philo' (ፍቅር) + 'sophia' (ጥበብ) = 'Love of Wisdom' (የጥበብ ፍቅር) ማለት ነው።"
+          },
+          {
+            "badge": "🦉 Socratic Wisdom",
+            "en": "🔍 What Wisdom Do Philosophers Seek? According to Socrates, wisdom is NOT technical professional skill—it is a critical habit, eternal vigilance about all things, and a reverence for truth. Thus, philosophy is the development of critical habits, continuous search for truth, and QUESTIONING THE APPARENT.",
+            "om": "🔍 Ogummaa Akkamiiti? Akka Socrates jedhutti, ogummaan falaasafonni barbaadan ogummaa teeknikaa ogeeyyii miti; amala qeeqaa (critical habit), waan hunda dammaqinaan ilaaluu (eternal vigilance), fi kabaja dhugaaf qabaachuudha. Kanaafuu falaasamni waan ifa fakkaatu gaafachuudha (QUESTIONING THE APPARENT).",
+            "am": "🔍 ፈላስፎች የሚፈልጉት ጥበብ ምንድን ነው? እንደ ሶቅራጥስ አገላለጽ ጥበብ የባለሙያዎች ቴክኒካዊ ክህሎት አይደለም፤ ይልቁንም የሂሳዊ ምርመራ ልምድ (critical habit)፣ የማያቋርጥ ንቁነት (eternal vigilance) እና ለእውነት ክብር መስጠት ነው። ስለዚህ ፍልስፍና ግልጽ የሚመስሉ ነገሮችን መጠየቅ (QUESTIONING THE APPARENT) ነው።"
+          },
+          {
+            "badge": "⚠️ Exam Alert",
+            "en": "🪤 'Questioning the Apparent' Trap: Questioning the apparent does NOT mean denying obvious facts or practical reality! It means creatively going beyond common understanding to examine what others accept without doubt. Also remember Philosophy's 2 sides: CONSTRUCTIVE (formulating rational answers) and CRITICAL (analyzing and evaluating answers).",
+            "om": "🪤 Kiyyoo Qormaataa ('Questioning the Apparent'): Waan ifa fakkaatu gaafachuun dhugaa qabatamaa ganuu (denying practical reality) jechuu MITI! Waan namoonni biroo osoo hin shakkine fudhatan gadi fageenyaan xiinxaluu jechuudha. Akkasumas fuula lamaan falaasamaa yaadadhu: CONSTRUCTIVE (deebii sababa qabu ijaaruu) fi CRITICAL (deebiiwwan qeequu fi madaaluu).",
+            "am": "🪤 የፈተና ወጥመድ ('Questioning the Apparent')፦ ግልጽ የሚመስለውን መጠየቅ ማለት ተጨባጭ እውነታን መካድ (denying practical reality) ማለት አይደለም! ብዙሃኑ ያለ ጥርጥር የሚቀበሉትን በጥልቀት መመርመር ማለት ነው። እንዲሁም ሁለቱን የፍልስፍና ገጽታዎች አስታውስ፦ CONSTRUCTIVE (ምክንያታዊ ምላሽ መገንባት) እና CRITICAL (ምላሾችን መተቸትና መገምገም)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Memory Hook: When you see 'Socrates' on an exam, link him to 3 things: 1) 'Philosophy begins in wonder', 2) 'Wisdom = critical habit & eternal vigilance', and 3) 'The unexamined life is not worth living.'",
+          "om": "🦅 Gorsa Eagle: Qormaata irratti maqaa 'Socrates' yoo argite waan 3 yaadadhu: 1) 'Philosophy begins in wonder', 2) 'Wisdom = critical habit & eternal vigilance', 3) 'The unexamined life is not worth living.'",
+          "am": "🦅 የEagle ምክር፦ በፈተና ላይ 'Socrates' የሚለውን ስም ስታይ ከ3 ነገሮች ጋር አያይዘው፦ 1) 'Philosophy begins in wonder'፣ 2) 'Wisdom = critical habit & eternal vigilance'፣ 3) 'The unexamined life is not worth living'።"
+        }
+      },
+      {
+        "lesson_number": 2,
+        "title": {
+          "en": "🌿 Lesson 2: The 5 Basic Features of Philosophy",
+          "om": "🌿 Kutaa 2: Amaloota Bu'uuraa Falaasamaa 5'n",
+          "am": "🌿 ክፍል 2፡ አምስቱ የፍልስፍና መሠረታዊ ባህሪያት"
+        },
+        "real_life_hook": {
+          "en": "🛏️ Haramaya Dorm Hook: Your roommate says, 'My philosophy is simple: whatever happens, happens.' He HAS an informal philosophy (uncritical belief). The moment you ask him, 'Wait—do we really have zero control over our future, or is that an excuse?' you are DOING formal philosophy!",
+          "om": "🛏️ Fakkeenya Doormii Haramaayaa: Hiriyaan doormii kee 'Falaasamni koo salphaadha: waan dhufe haa dhufu' jedha. Inni falaasama al-idilee QABA ('having' an informal philosophy). Yeroo ati 'Dhuguma jireenya keenya irratti aangoo hin qabnuu?' jettee qeeqxuu fi xiinxaltu garuu falaasama idilee DALAGAA jirta ('doing' formal philosophy)!",
+          "am": "🛏️ የሐረማያ ዶርም ምሳሌ፦ የዶርም ጓደኛህ 'የእኔ ፍልስፍና ቀላል ነው፤ የመጣው ይምጣ' ይላል። እሱ ኢ-መደበኛ ፍልስፍና አለው ('having' an informal philosophy)። አንተ ግን 'ቆይ እውነት በህይወታችን ላይ ምንም ቁጥጥር የለንም ወይስ ሰበብ ነው?' ብለህ ስትጠይቅና ስትመረምር መደበኛ ፍልስፍናን እየተገበርክ ነው ('doing' formal philosophy)!"
+        },
+        "key_points": [
+          {
+            "badge": "1️⃣ vs 2️⃣",
+            "en": "⚖️ Feature 1 ('Having' - Informal) vs. Feature 2 ('Doing' - Formal): 'Having' a philosophy is a set of views or beliefs about life and the universe held UNCRITICALLY. 'Doing' philosophy (the formal sense) is a process of REFLECTING ON AND CRITICIZING our most deeply held conceptions and beliefs!",
+            "om": "⚖️ Amala 1ffaa ('Having' - Al-idilee) fi 2ffaa ('Doing' - Idilee): Falaasama 'qabaachuun' (Informal sense) ilaalcha waa'ee jireenyaa OSOO HIN QEEQIN (uncritically) qabannuudha. Falaasama 'dalaguun' (Formal sense) immoo amantaa fi yaadota keenya gadi fagoo XIINXALUU FI QEEQUUDHA (reflecting on and criticizing)!",
+            "am": "⚖️ ባህሪ 1 ('Having' - ኢ-መደበኛ) እና ባህሪ 2 ('Doing' - መደበኛ)፦ ፍልስፍና 'መያዝ' (Informal) ያለ ምንም ምርመራ (uncritically) የምንይዘው የግል እምነት ነው። ፍልስፍናን 'መተግበር' (Formal sense) ግን ጥልቅ እምነቶቻችንንና ፅንሰ-ሀሳቦቻችንን የማሰላሰልና የመተቸት (reflecting on and criticizing) ሂደት ነው!"
+          },
+          {
+            "badge": "🤔 Why Disagree?",
+            "en": "🧩 Why Do Philosophers Disagree? (3 Reasons): 1) They view things from different points of view/assumptions and backgrounds; 2) They live in a changing universe (people, society, and nature change); 3) They deal with areas of human experience where evidence is incomplete.",
+            "om": "🧩 Falaasafonni Maaliif Wal-dhabu? (Sababa 3): 1) Muuxannoo fi tilmaama (assumptions) garaagaraa irraa waan ka'aniif; 2) Addunyaa jijjiiramaa keessa waan jiraataniif; 3) Dhimmoota ragaan guutuun hin jirre irratti waan qorataniif.",
+            "am": "🧩 ፈላስፎች ለምን ይለያያሉ? (3 ምክንያቶች)፦ 1) ከተለያየ ልምድና ግምት (assumptions) ስለሚነሱ፤ 2) በሚለዋወጥ ዩኒቨርስ ውስጥ ስለሚኖሩ፤ 3) ማስረጃው ሙሉ ባልሆነበት የሰው ልጅ ተሞክሮ ላይ ስለሚመራመሩ።"
+          },
+          {
+            "badge": "3️⃣, 4️⃣ & 5️⃣",
+            "en": "🌍 Features 3, 4 & 5: (3) Rational attempt to look at the WORLD AS A WHOLE (combining science, history & religion into a consistent worldview); (4) Logical ANALYSIS OF LANGUAGE and clarification of meaning; (5) A group of PERENNIAL PROBLEMS (timeless questions like 'What is truth?' vs. simple facts like 'Did Ram cheat on his taxes?').",
+            "om": "🌍 Amaloota 3, 4 fi 5: (3) Addunyaa GUUTUMMAATTI (as a whole) ilaaluuf yaaluu; (4) Xiinxala AFAANII (logical analysis of language) fi hiika jechootaa ifoomsuu; (5) Gaaffilee YEROO HUNDAA JIRAATAN (Perennial problems—fkn 'Dhugaan maali?').",
+            "am": "🌍 ባህሪያት 3፣ 4 እና 5፦ (3) ዓለምን በአጠቃላይ (as a whole) የመመልከት ምክንያታዊ ጥረት፤ (4) የቋንቋ ሎጂካዊ ትንተና (logical analysis of language) እና የቃላትን ትርጉም ማጥራት፤ (5) ዘላቂ መሠረታዊ ጥያቄዎች (Perennial problems—ለምሳሌ 'እውነት ምንድን ነው?')።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Radar: On Haramaya tests, examiners love swapping the definitions of 'Informal' and 'Formal' philosophy. Remember: Uncritically held = Informal ('Having'). Reflecting & criticizing = Formal ('Doing')!",
+          "om": "🦅 Raadaarii Qormaataa Eagle: Qormaata Haramaayaa irratti barsiisonni hiika 'Informal' fi 'Formal' wal-jijjiiruun si qoru. Yaadadhu: Uncritically held = Informal ('Having'). Reflecting & criticizing = Formal ('Doing')!",
+          "am": "🦅 የEagle የፈተና ራዳር፦ በሐረማያ ፈተናዎች ላይ መምህራን የ'Informal' እና 'Formal' ትርጉሞችን አቀያይረው ማምጣት ይወዳሉ። አስታውስ፦ Uncritically held = Informal ('Having')። Reflecting & criticizing = Formal ('Doing')!"
+        }
+      },
+      {
+        "lesson_number": 3,
+        "title": {
+          "en": "🌌 Lesson 3: Core Fields I — Metaphysics & Epistemology",
+          "om": "🌌 Kutaa 3: Dameewwan Bu'uuraa I — Metaphysics fi Epistemology",
+          "am": "🌌 ክፍል 3፡ ዋና ዘርፎች I — Metaphysics እና Epistemology"
+        },
+        "real_life_hook": {
+          "en": "🧱 George Knight's Dorm Floor & The Bent Stick: Look at the floor under your feet. Is it solid concrete (common sense), vibrating atoms and electric energy (Physics), or hydrocarbon chains (Chemistry)? Asking 'What is the floor REALLY made of?' is METAPHYSICS! Now put a straight stick in a glass of water—it looks bent to your eyes, but your brain knows it's straight. Asking 'Can I trust my senses, or do I need reason?' is EPISTEMOLOGY!",
+          "om": "🧱 Fakkeenya Lafa Dareetii fi Ulee Bishaan Keessaa: Lafa miila kee jala jiru ilaali. Dhagaa jabaadha (ijatti), atoomotaa fi humna elektirikiiti (Fiiziksiitti), moo haayidirookaarbooniidha (Keemistiriitti)? 'Dhugumaan lafti kun maali?' jedhanii gaafachuun METAPHYSICS dha! Amma immoo ulee qajeelaa bishaan keessa kaa'i—ijatti jallataa fakkaata, sammuun kee garuu qajeelaa ta'uu isaa beeka. 'Qaama miiraa koo amanuu moo sababa (reason) fayyadamuu?' jedhanii gaafachuun immoo EPISTEMOLOGY dha!",
+          "am": "🧱 የዶርም ወለል እና ውሃ ውስጥ የገባ እንጨት ምሳሌ፦ ከእግርህ በታች ያለውን ወለል ተመልከት። ጠንካራ ኮንክሪት ነው (ለዓይን)፣ አቶሞችና የኤሌክትሪክ ኃይል ነው (ለፊዚክስ)፣ ወይስ ሃይድሮካርቦን (ለኬሚስትሪ)? 'የመጨረሻው እውነታ ምንድን ነው?' ብሎ መጠየቅ METAPHYSICS ነው! አሁን ደግሞ ቀጥ ያለ እንጨት ውሃ ውስጥ ክተት—ለዓይንህ ጎ부ጦ ይታያል፣ አእምሮህ ግን ቀጥ እንዳለ ያውቃል። 'የስሜት ህዋሳቴን ልመን ወይስ ምክንያትን (reason)?' ብሎ መጠየቅ ደግሞ EPISTEMOLOGY ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌌 Metaphysics",
+            "en": "🪐 Metaphysics (meta = beyond/after + physika = physics, named by Andronicus of Rhodes): Studies the ULTIMATE NATURE OF REALITY OR EXISTENCE. Divided into 4 Aspects:\n• 🌌 Cosmological: Origin, nature & development of the universe (accident vs. design).\n• 🙏 Theological: Conceptions of God (existence, attributes, why evil exists if God is all-good & omnipotent).\n• 🧍 Anthropological: Study of human beings (mind-body problem, free will vs. determinism, moral status, soul).\n• 💎 Ontological: Nature of existence itself (matter/physical energy vs. spirit, one vs. many, fixed vs. changing).",
+            "om": "🪐 Metaphysics (meta = booda/ol + physika = fiiziksii; kan moggaase Andronicus of Rhodes): UUMAMA DHUGAA DHUMAA (ULTIMATE REALITY) ykn JIRAACHUU (EXISTENCE) qorata. Damee 4 qaba:\n• 🌌 Cosmological: Madda, uumama fi guddina yuunivarsii (tasaa moo karooraan uumame?).\n• 🙏 Theological: Waa'ee Waaqayyoo (jiraachuu, amala Isaa, maaliif hammeenyi jiraate?).\n• 🧍 Anthropological: Waa'ee dhala namaa (hariiroo sammuu fi qaamaa / mind-body, bilisummaa filannoo / free will, lubbuu / soul).\n• 💎 Ontological: Hiika jiraachuu (existence) ofii isaatii (maatii moo hafuura? Dhaabbataa moo jijjiiramaa?).",
+            "am": "🪐 Metaphysics (meta = ከ... በኋላ/ባሻገር + physika = ፊዚክስ፤ ስሙን የሰጠው Andronicus of Rhodes)፦ የመጨረሻውን እውነታ (ULTIMATE REALITY) ወይም ህልውና (EXISTENCE) ያጠናል። በ4 ይከፈላል፦\n• 🌌 Cosmological: የዩኒቨርስ አመጣጥ፣ ተፈጥሮና እድገት (በአጋጣሚ ወይስ በዲዛይን?)።\n• 🙏 Theological: ስለ አምላክ (መኖሩ፣ ባህሪያቱ፣ ክፉ ነገር ለምን ኖረ?)።\n• 🧍 Anthropological: ስለ ሰው ልጅ (የአእምሮና የአካል ግንኙነት / mind-body፣ ነጻ ፈቃድ / free will፣ ነፍስ / soul)።\n• 💎 Ontological: የህልውና (existence) ምንነት (ቁስ አካል ወይስ መንፈስ? ቋሚ ወይስ ተለዋዋጭ?)።"
+          },
+          {
+            "badge": "🧠 Epistemology",
+            "en": "📚 Epistemology (episteme = knowledge + logos = study of): Theory of knowledge—studies the nature, scope, meaning, source, and validity of knowledge.\n• ❓ Skepticism: Claims humans CANNOT acquire reliable knowledge (Gorgias). (Tested on HU 2022 COC!)\n• 🤷 Agnosticism: Profession of ignorance about the existence or nonexistence of God.\n• 🔄 Relative vs. Absolute Truth: Relative truth changes across time/place; Absolute truth is universal and eternal.",
+            "om": "📚 Epistemology (episteme = beekumsa + logos = qorannoo): Theory of knowledge—uumama, daangaa, madda fi dhugummaa beekumsaa qorata.\n• ❓ Skepticism: Ilmi namaa beekumsa amanamaa argachuu HIN danda'u jedha (Gorgias). (Qormaata COC Haramaayaa 2022 irratti dhufe!)\n• 🤷 Agnosticism: Jiraachuu fi jiraachuu dhiisuu Waaqayyoo beekuun hin danda'amu jechuu.\n• 🔄 Relative vs. Absolute Truth: Dhugaan relative yeroo fi bakkaan jijjiirama; Absolute truth garuu yeroo hunda dhaabbataadha.",
+            "am": "📚 Epistemology (episteme = እውቀት + logos = ጥናት)፦ የእውቀት ንድፈ-ሀሳብ—የእውቀትን ምንነት፣ ስፋት፣ ምንጭና ትክክለኛነት ያጠናል።\n• ❓ Skepticism (ተጠራጣሪነት)፦ የሰው ልጅ አስተማማኝ እውቀት ማግኘት አይችልም የሚል አቋም (Gorgias)። (በ2022 የሐረማያ COC ላይ የወጣ!)\n• 🤷 Agnosticism፦ አምላክ መኖሩን ወይም አለመኖሩን ማወቅ አይቻልም ማለት።\n• 🔄 Relative vs. Absolute Truth፦ አንጻራዊ እውነት በጊዜና ቦታ ይቀየራል፤ ፍጹማዊ እውነት ግን ዘላለማዊ ነው።"
+          },
+          {
+            "badge": "🖐️ 5 Sources",
+            "en": "🔑 The 5 Sources of Knowledge (100% Guaranteed HU Exam Matching!):\n1. 👀 Empiricism: Sense experience (replicable, but senses can be deceived).\n2. 🧮 Rationalism: Reason, thought, and formal logic organize raw sensory data.\n3. ⚡ Intuitionism: Direct apprehension / sudden flash of insight beneath consciousness.\n4. 🕊️ Revelation: Supernatural/divine communication accepted by faith.\n5. 👨‍🏫 Authority: Experts, textbooks, teachers, or sanctified tradition.",
+            "om": "🔑 Maddoota Beekumsaa 5'n (Qormaata Matching Haramaayaa Irratti Yeroo Hunda Dhufa!):\n1. 👀 Empiricism: Muuxannoo qaama miiraa (sense experience).\n2. 🧮 Rationalism: Sababa (reason), yaada fi loojikii.\n3. ⚡ Intuitionism: Battaluma keessa ofiitti kallattiin hubachuu (direct awareness / flash of insight).\n4. 🕊️ Revelation: Mul'ata Waaqaa (divine intervention) karaa amantiitiin fudhatamu.\n5. 👨‍🏫 Authority: Beekumsa ogeeyyii (experts), kitaabilee fi barsiisota irraa argamu.",
+            "am": "🔑 አምስቱ የእውቀት ምንጮች (በሐረማያ Matching ፈተና ላይ ምንጊዜም የሚወጣ!)፦\n1. 👀 Empiricism: የስሜት ህዋሳት ተሞክሮ (sense experience)።\n2. 🧮 Rationalism: ምክንያት (reason)፣ አስተሳሰብና ሎጂክ።\n3. ⚡ Intuitionism: ያለ ምክንያት ወይም ህዋሳት በቀጥታ በውስጣዊ ብልጭታ መረዳት (direct awareness / flash of insight)።\n4. 🕊️ Revelation: መለኮታዊ ራዕይ (divine intervention) በእምነት የሚቀበሉት።\n5. 👨‍🏫 Authority: ከባለሙያዎች (experts)፣ መጽሐፍትና መምህራን የሚገኝ እውቀት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Trap Shield: Never confuse 'What distinguishes reality from appearance?' (Metaphysics!) with 'What distinguishes knowledge from opinion?' (Epistemology!).",
+          "om": "🦅 Gaachana Kiyyoo Eagle: 'What distinguishes reality from appearance?' (Metaphysics!) fi 'What distinguishes knowledge from opinion?' (Epistemology!) tasumaa walitti hinmakin!",
+          "am": "🦅 የEagle ወጥመድ መከላከያ፦ 'What distinguishes reality from appearance?' (Metaphysics!) እና 'What distinguishes knowledge from opinion?' (Epistemology!) በፍጹም እንዳይምታቱብህ!"
+        }
+      },
+      {
+        "lesson_number": 4,
+        "title": {
+          "en": "⚖️ Lesson 4: Core Fields II — Axiology & Logic",
+          "om": "⚖️ Kutaa 4: Dameewwan Bu'uuraa II — Axiology fi Logic",
+          "am": "⚖️ ክፍል 4፡ ዋና ዘርፎች II — Axiology እና Logic"
+        },
+        "real_life_hook": {
+          "en": "🎨 Campus Life Hook: When you debate whether cheating on an exam is ever morally acceptable, you are in ETHICS. When you admire a sunset over Lake Haramaya or argue whether a song is beautiful, you are in AESTHETICS. When you debate what makes a government just, you are in POLITICAL PHILOSOPHY. All three judge 'value/worth'—so all three live inside AXIOLOGY!",
+          "om": "🎨 Fakkeenya Mooraa Yuunivarsiitii: Qormaata irratti hatuun sirriidha moo dogoggora jettee yeroo falmitu ETHICS keessa jirta. Bareedina aduu lixxuu ykn sirba tokkoo yeroo madaaltu AESTHETICS keessa jirta. Mootummaa haqa-qabeessa jechuun maali jettee yeroo mari'attu POLITICAL PHILOSOPHY keessa jirta. Sadiinuu waa'ee 'gatii' (value) waan qorataniif AXIOLOGY jalatti ramadamu!",
+          "am": "🎨 የግቢ ህይወት ምሳሌ፦ በፈተና ላይ መኮረጅ ከሞራል አንጻር ትክክል ነው ወይስ ስህተት ብለህ ስትከራከር ETHICS ውስጥ ነህ። የፀሐይ መግቢያን ወይም የሙዚቃን ውበት ስታደንቅ AESTHETICS ውስጥ ነህ። ፍትሃዊ የመንግስት ስርዓት ምንድን ነው ብለህ ስትጠይቅ POLITICAL PHILOSOPHY ውስጥ ነህ። ሦስቱም ስለ 'እሴት/ዋጋ' (value) ስለሚያጠኑ በAXIOLOGY ስር ይጠቃለላሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "💎 Axiology",
+            "en": "⚖️ Axiology (axios = value/worth + logos = study of): The philosophical study of value. Contains 3 branches: Ethics, Aesthetics, and Social/Political Philosophy.",
+            "om": "⚖️ Axiology (axios = gatii/worth + logos = qorannoo): Qorannoo falaasamaa waa'ee gatii (value) ti. Damee 3 of jalatti qabata: Ethics, Aesthetics fi Social/Political Philosophy.",
+            "am": "⚖️ Axiology (axios = ዋጋ/እሴት + logos = ጥናት)፦ ስለ እሴት (value) የሚያጠና የፍልስፍና ዘርፍ ሲሆን 3 ንዑስ ዘርፎችን ይይዛል፦ Ethics፣ Aesthetics እና Social/Political Philosophy።"
+          },
+          {
+            "badge": "🧭 3 Ethics Branches",
+            "en": "🚦 1. Ethics (Moral Philosophy) & Its 3 Categories:\n• 📏 Normative Ethics: Studies moral rules, principles & standards to judge conduct (Teleological/Consequentialism, Deontological, Virtue Ethics).\n• 🔬 Meta-ethics: Investigates the MEANING of ethical terms ('good', 'bad') and how moral statements are verified (Emotivism, Intuitionism, Prescriptivism, Nihilism, Relativism).\n• 🏥 Applied Ethics: Applies moral rules to SPECIFIC controversial moral issues (abortion, euthanasia, capital punishment, animal rights).",
+            "om": "🚦 1. Ethics (Moral Philosophy) fi Dameewwan Isaa 3'n:\n• 📏 Normative Ethics: Seerotaa fi ulaagaalee safuu gocha namaa madaalan qorata (Teleological, Deontological, Virtue Ethics).\n• 🔬 Meta-ethics: HIIKA jechoota safuu ('gaarii', 'badaa') fi akkamitti akka mirkanaa'an qorata (Emotivism, Intuitionism, Relativism).\n• 🏥 Applied Ethics: Seerota safuu dhimmoota ADDAA fi falmisiisoo ta'an (abortion, euthanasia, capital punishment) irratti hojiirra oolcha.",
+            "am": "🚦 1. Ethics (Moral Philosophy) እና 3ቱ ክፍሎቹ፦\n• 📏 Normative Ethics: የሰዎችን ድርጊት የምንመዝንባቸውን የሞራል ደንቦችና መርሆዎች ያጠናል (Teleological, Deontological, Virtue Ethics)።\n• 🔬 Meta-ethics: የሞራል ቃላትን ትርጉም (MEANING of ethical terms—'ጥሩ'፣ 'መጥፎ') ይመረምራል (Emotivism, Intuitionism, Relativism)።\n• 🏥 Applied Ethics: የሞራል መርሆዎችን በተወሰኑ አከራካሪ ጉዳዮች (abortion, euthanasia, capital punishment) ላይ ተግባራዊ ያደርጋል።"
+          },
+          {
+            "badge": "🎨🏛️🎯 Other Branches",
+            "en": "🎨 2. Aesthetics: Theory of beauty, art, and taste.\n🏛️ 3. Social/Political Philosophy: Studies value judgments in civil society (justice, best form of government, how society/state come to exist).\n🎯 4. Logic (Core Field #4 of Philosophy): Studies arguments and principles of right reasoning. Treated both as a FIELD OF STUDY and as an INSTRUMENT/TOOL for all philosophy!",
+            "om": "🎨 2. Aesthetics: Qorannoo bareedinaa fi aartii (beauty & art).\n🏛️ 3. Social/Political Philosophy: Waa'ee haqaa (justice), mootummaa gaarii fi uumama hawaasaa qorata.\n🎯 4. Logic (Damee 4ffaa Falaasamaa): Falmiiwwan (arguments) fi seera yaada sirrii qorata; akka DAMEE QORANNOOTTIS (field of study) akkasumas akka MEESHAATTIS (instrument) tajaajila!",
+            "am": "🎨 2. Aesthetics (ስነ-ውበት)፦ ስለ ውበትና ስነ-ጥበብ (beauty & art) ያጠናል።\n🏛️ 3. Social/Political Philosophy፦ ስለ ፍትህ (justice)፣ ምርጥ የመንግስት ስርዓትና የማህበረሰብ አመጣጥ ያጠናል።\n🎯 4. Logic (4ኛው የፍልስፍና ዋና ዘርፍ)፦ ሙግቶችን (arguments) እና የትክክለኛ አስተሳሰብ መርሆዎችን ያጠናል፤ እንደ የጥናት መስክም (field of study) እንደ መሣሪያም (instrument) ያገለግላል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Distinction: 'Why do we honor and obey moral rules?' = ETHICS. 'Are we obligated to obey all laws of the State?' = POLITICAL PHILOSOPHY. Don't mix them up on test day!",
+          "om": "🦅 Garaagarummaa Qormaataa Eagle: 'Why do we honor and obey moral rules?' = ETHICS dha. 'Are we obligated to obey all laws of the State?' = POLITICAL PHILOSOPHY dha!",
+          "am": "🦅 የEagle የፈተና ልዩነት፦ 'Why do we honor and obey moral rules?' = ETHICS ነው። 'Are we obligated to obey all laws of the State?' = POLITICAL PHILOSOPHY ነው!"
+        }
+      },
+      {
+        "lesson_number": 5,
+        "title": {
+          "en": "🦅 Lesson 5: Importance of Learning Philosophy",
+          "om": "🦅 Kutaa 5: Faayidaa Falaasama Barachuu",
+          "am": "🦅 ክፍል 5፡ ፍልስፍናን የመማር ጠቀሜታ"
+        },
+        "real_life_hook": {
+          "en": "🔓 Breaking Free from the Crowd: Why do some students blindly follow whatever rumour spreads on Telegram, while others pause, ask for evidence, and think independently? Philosophy upgrades you from merely surviving ('Maintenance Needs' like food and sleep) to reaching your highest human potential ('Actualizing Needs')!",
+          "om": "🔓 Hordoffii Jaamaa Jalaa Bahuu: Barattoonni tokko tokko oduu Telegram irratti faca'u hunda maaliif osoo hin mirkaneeffatin amanu? Kaan immoo maaliif ragaa gaafatu? Falaasamni fedhiiwwan bu'uuraa ('Maintenance Needs'—nyaata, hirriba) irraa gara dandeettii kee guutuu baasuutti ('Actualizing Needs') si guddisa!",
+          "am": "🔓 ከጭፍን ተከታይነት መላቀቅ፦ ለምንድነው አንዳንድ ተማሪዎች በTelegram የሚናፈሰውን ወሬ ሁሉ ያለ ማስረጃ የሚያምኑት? ሌሎች ደግሞ ቆም ብለው ማስረጃ የሚጠይቁት? ፍልስፍና ከመሠረታዊ የህልውና ፍላጎቶች ('Maintenance Needs'—ምግብ፣ መጠለያ) ወደ ከፍተኛው የሰው ልጅ አቅም ማውጣት ('Actualizing Needs') ያሸጋግርሃል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ Socrates",
+            "en": "🔥 'The Unexamined Life Is Not Worth Living': Socrates taught that critically examining ourselves and the world every day is the highest human activity.",
+            "om": "🔥 'Jireenyi Hin Qoratamin Jiraachuuf Hin Malu' ('The Unexamined Life Is Not Worth Living'): Socrates ofii keenyaa fi addunyaa keessa jiraannu qeeqanii qorachuun hojii namaa isa olaanaadha jedhe.",
+            "am": "🔥 'ያልተመረመረ ህይወት ሊኖሩት አይገባም' ('The Unexamined Life Is Not Worth Living')፦ ሶቅራጥስ ራሳችንንና የምንኖርበትን ዓለም በየዕለቱ በጥልቀት መመርመር የሰው ልጅ ከፍተኛው ተግባር ነው ብሏል።"
+          },
+          {
+            "badge": "🚀 5 Self-Actualization Traits",
+            "en": "🌟 5 Characteristics of Self-Actualization Gained from Philosophy:\n1. 🧠 Intellectual & Behavioral Independence (forming your own worldview).\n2. 🪞 Reflective Self-Awareness (knowing yourself deeply).\n3. 🤝 Flexibility, Tolerance & Open-Mindedness (the exact opposite of RIGIDITY! Tested on HU 2021 COC).\n4. 💡 Creative & Critical Thinking.\n5. ⚖️ Conceptualized and well-thought-out Value Systems in morality, art & politics.",
+            "om": "🌟 Amaloota Of-Ga'oomsuu (Self-Actualization) 5'n Falaasamni Nuuf Kennu:\n1. 🧠 Intellectual & Behavioral Independence (bilisummaa yaadaa fi amalaa).\n2. 🪞 Reflective Self-Awareness (of-beekumsa xiinxala irratti hundaa'e).\n3. 🤝 Flexibility, Tolerance & Open-Mindedness (jijjiiramummaa, obsa fi sammuu banaa—faallaa RIGIDITY! Qormaata COC 2021 irratti dhufe).\n4. 💡 Creative & Critical Thinking (yaada kalaqaa fi qeeqaa).\n5. ⚖️ Conceptualized Value Systems (sirna gatii safuu, aartii fi siyaasaa ijaaramoo).",
+            "am": "🌟 ፍልስፍና የሚያጎናጽፈን 5ቱ የራስን ማብቃት (Self-Actualization) ባህሪያት፦\n1. 🧠 Intellectual & Behavioral Independence (የአስተሳሰብና የባህሪ ነጻነት)።\n2. 🪞 Reflective Self-Awareness (ራስን በጥልቀት ማወቅ)።\n3. 🤝 Flexibility, Tolerance & Open-Mindedness (ተለዋዋጭነት፣ መቻቻልና ክፍት አእምሮ—የRIGIDITY/ግትርነት ተቃራኒ! በ2021 COC ላይ የወጣ)።\n4. 💡 Creative & Critical Thinking (የፈጠራና ሂሳዊ አስተሳሰብ)።\n5. ⚖️ Conceptualized Value Systems (በሞራል፣ ጥበብና ፖለቲካ የተደራጀ የእሴት ስርዓት)።"
+          },
+          {
+            "badge": "🌌 Bertrand Russell",
+            "en": "🔓 Dealing with Uncertainty (Bertrand Russell): A person without philosophy goes through life 'imprisoned in the prejudices derived from common sense.' Philosophy frees us from arrogant dogmatism and keeps alive our sense of wonder by showing familiar things in an unfamiliar aspect.",
+            "om": "🔓 Shakkii Jireenyaa Waliin Jiraachuu (Bertrand Russell): Namni falaasama hin qabne 'mana hidhaa ilaalcha dhiphoo fi baramaa (common sense prejudices)' keessa jiraata. Falaasamni garuu of-tuulummaa fi ilaalcha cufaa (dogmatism) jalaa bilisa nu baasa.",
+            "am": "🔓 እርግጠኛ ካልሆነው የህይወት ባህሪ ጋር መኖር (Bertrand Russell)፦ የፍልስፍና ግንዛቤ የሌለው ሰው 'ከተለመደው አስተሳሰብ በተወረሱ ጭፍን ጥላቻዎች (prejudices) ውስጥ ታስሮ' ይኖራል። ፍልስፍና ግን ከጭፍን ወግ አጥባቂነት (dogmatism) ነጻ ያወጣናል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle COC Alert: If a Haramaya COC question asks 'Which is NOT a benefit of philosophy?', look immediately for words like 'Rigidity', 'Dogmatism', or 'Closed-mindedness'!",
+          "om": "🦅 Akeekkachiisa COC Eagle: Qormaanni COC Haramaayaa 'Kamtu faayidaa falaasamaa MITI?' yoo jedhe, jechoota akka 'Rigidity', 'Dogmatism', ykn 'Closed-mindedness' barbaadi!",
+          "am": "🦅 የEagle COC ማስጠንቀቂያ፦ የሐረማያ COC ጥያቄ 'የፍልስፍና ጥቅም ያልሆነው የቱ ነው?' ብሎ ከጠየቀ ወዲያውኑ 'Rigidity'፣ 'Dogmatism' ወይም 'Closed-mindedness' የሚሉትን ቃላት ፈልግ!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "misc_1",
+        "claim": {
+          "en": "🔥 Claim 1: 'Philosophy searches for truth primarily about the physical and empirical world.'",
+          "om": "🔥 Himannaa 1: 'Falaasamni dhugaa waa'ee addunyaa fiizikaalaa (physical/empirical world) barbaada.'",
+          "am": "🔥 አባባል 1፦ 'ፍልስፍና በዋናነት ስለ ግዙፉ/ቁሳዊው ዓለም (physical/empirical world) እውነትን ይፈልጋል።'"
+        },
+        "correct_verdict": "FALSE",
+        "destruction": {
+          "en": "❌ DESTROYED! Natural/Empirical Sciences (Physics, Biology, Chemistry) search for truth about the physical world. Philosophy deals mainly with fundamental issues BEYOND the physical world (ultimate reality, knowledge validity, moral values). This exact trap appeared on both the 2014 and 2015 Haramaya Midterms!",
+          "om": "❌ DOGOGGORA! Addunyaa fiizikaalaa (physical/empirical world) kan qoratu Saayinsii Uumamaati (Fiiziksii, Baayoloojii). Falaasamni garuu dhimmoota addunyaa fiizikaalaa OL TA'AN (beyond the physical world) qorata. Kiyyoon kun qormaata Midterm Haramaayaa 2014 fi 2015 lamaanuu irratti ba'eera!",
+          "am": "❌ ሐሰት! ግዙፉን/ቁሳዊውን ዓለም የሚያጠናው የተፈጥሮ ሳይንስ (ፊዚክስ፣ ባዮሎጂ) ነው። ፍልስፍና ግን ከቁሳዊው ዓለም ባሻገር ያሉ (beyond the physical world) መሠረታዊ ጉዳዮችን ያጠናል። ይህ ወጥመድ በ2014 እና 2015 የሐረማያ Midterm ፈተናዎች ላይ ወጥቷል!"
+        }
+      },
+      {
+        "id": "misc_2",
+        "claim": {
+          "en": "🔥 Claim 2: 'Applied ethics investigates the meaning of ethical terms like good and bad.'",
+          "om": "🔥 Himannaa 2: 'Applied ethics hiika jechoota safuu kanneen akka gaarii fi badaa qorata.'",
+          "am": "🔥 አባባል 2፦ 'Applied ethics እንደ ጥሩ እና መጥፎ ያሉ የሞራል ቃላትን ትርጉም ይመረምራል።'"
+        },
+        "correct_verdict": "FALSE",
+        "destruction": {
+          "en": "❌ DESTROYED! META-ETHICS investigates the meaning of ethical terms. APPLIED ETHICS applies moral principles to specific, controversial real-life issues (like abortion, euthanasia, capital punishment)!",
+          "om": "❌ DOGOGGORA! Hiika jechoota safuu kan qoratu META-ETHICS dha. APPLIED ETHICS immoo seerota safuu dhimmoota qabatamaa fi falmisiisoo (fkn abortion, euthanasia) irratti hojiirra oolcha!",
+          "am": "❌ ሐሰት! የሞራል ቃላትን ትርጉም የሚመረምረው META-ETHICS ነው። APPLIED ETHICS ግን የሞራል መርሆዎችን በተወሰኑ አከራካሪ ጉዳዮች (ለምሳሌ ውርጃ፣ የሞት ቅጣት) ላይ ተግባራዊ ያደርጋል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "level": 1,
+        "badge": "🥉 Level 1: Quick Recall",
+        "can_skip": true,
+        "prompt": {
+          "en": "🧠 Without looking back: What two Greek words form 'Philosophy', and who was the first thinker to use the word 'philosopher'?",
+          "om": "🧠 Osoo duubatti hin deebi'in: Jechoota Giriikii lamaan 'Philosophy' uuman maalfa'i? Namni jalqaba jecha 'philosopher' fayyadamehoo eenyu?",
+          "am": "🧠 ወደ ኋላ ሳትመለስ፦ 'Philosophy' የሚለውን ቃል የፈጠሩት ሁለቱ የግሪክ ቃላት እነማን ናቸው? ለመጀመሪያ ጊዜ 'philosopher' የሚለውን ቃል የተጠቀመውስ ማን ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ Philo (love) + Sophia (wisdom) = 'Love of Wisdom'. Coined by Pythagoras!",
+          "om": "✅ Philo (jaalala) + Sophia (ogummaa) = 'Jaalala Ogummaa'. Kan jalqaba fayyadame Pythagoras dha!",
+          "am": "✅ Philo (ፍቅር) + Sophia (ጥበብ) = 'የጥበብ ፍቅር'። ለመጀመሪያ ጊዜ የተጠቀመው ፓይታጎረስ (Pythagoras) ነው!"
+        }
+      },
+      {
+        "level": 2,
+        "badge": "🥈 Level 2: Explain to a Friend",
+        "can_skip": true,
+        "prompt": {
+          "en": "🗣️ Explain in your own words to a dormmate: What is the difference between 'Having' a philosophy (Informal) and 'Doing' philosophy (Formal)?",
+          "om": "🗣️ Jechuma keetiin hiriyaa doormii keetiif ibsi: Garaagarummaan falaasama 'Qabaachuu' (Informal) fi falaasama 'Dalaguu' (Formal) maali?",
+          "am": "🗣️ በራስህ አገላለጽ ለዶርም ጓደኛህ አስረዳ፦ ፍልስፍናን 'በመያዝ' (Informal) እና ፍልስፍናን 'በመተግበር' (Formal) መካከል ያለው ልዩነት ምንድን ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ 'Having' a philosophy is holding uncritical personal beliefs about life. 'Doing' philosophy is actively reflecting on, questioning, and criticizing our deepest beliefs.",
+          "om": "✅ Falaasama 'qabaachuun' amantaa dhuunfaa osoo hin qeeqin qabachuudha. Falaasama 'dalaguun' immoo amantaa keenya gadi fageenyaan xiinxaluu fi qeequudha.",
+          "am": "✅ ፍልስፍና 'መያዝ' ያለ ምርመራ የግል እምነትን መያዝ ሲሆን፣ ፍልስፍናን 'መተግበር' ደግሞ ጥልቅ እምነቶቻችንን በጥልቀት ማሰላሰልና መተቸት ነው።"
+        }
+      },
+      {
+        "level": 3,
+        "badge": "🥇 Level 3: Connect Concepts",
+        "can_skip": true,
+        "prompt": {
+          "en": "🔗 Match the 5 Sources of Knowledge mentally: Senses = ?, Reason = ?, Sudden inner flash = ?, Divine communication = ?, Experts/Textbooks = ?",
+          "om": "🔗 Maddoota Beekumsaa 5'n sammuu keetti walitti firoomsi: Qaama miiraa = ?, Sababa/Sammuu = ?, Hubannoo battalaa = ?, Mul'ata Waaqaa = ?, Ogeeyyii/Kitaaba = ?",
+          "am": "🔗 አምስቱን የእውቀት ምንጮች በአእምሮህ አዛምድ፦ የስሜት ህዋሳት = ?፣ ምክንያት/አእምሮ = ?፣ ድንገተኛ ውስጣዊ ብልጭታ = ?፣ መለኮታዊ ራዕይ = ?፣ ባለሙያዎች/መጽሐፍት = ?"
+        },
+        "ideal_answer": {
+          "en": "✅ Senses = Empiricism | Reason = Rationalism | Sudden flash = Intuitionism | Divine = Revelation | Experts = Authority.",
+          "om": "✅ Qaama miiraa = Empiricism | Sababa = Rationalism | Hubannoo battalaa = Intuitionism | Mul'ata Waaqaa = Revelation | Ogeeyyii = Authority.",
+          "am": "✅ የስሜት ህዋሳት = Empiricism | ምክንያት = Rationalism | ውስጣዊ ብልጭታ = Intuitionism | መለኮታዊ ራዕይ = Revelation | ባለሙያዎች = Authority።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [
+      {
+        "question_id": "HU_COC_2021_Q11",
+        "exam_source_badge": "🏆 Haramaya 30% COC Exam (2021 / 2015, Q11)",
+        "question_text": "Which one of the following is NOT the benefit of learning philosophy?",
+        "options": [
+          "A. Rigidity.",
+          "B. Open-mindedness.",
+          "C. Reasonableness.",
+          "D. Critical reflection.",
+          "E. Flexibility."
+        ],
+        "correct_index": 0,
+        "trap_analysis": {
+          "en": "🪤 TEACHER TRAP DETECTED: In Lesson 5, 'Flexibility, Tolerance, and Open-Mindedness' are core benefits of philosophy. The Haramaya COC examiner placed 'Rigidity' (being stubborn and closed-minded) at Choice A because it is the exact opposite of Flexibility (E) and Open-mindedness (B). Rule: When two options in a 'NOT' question are opposites, one of them is the answer!",
+          "om": "🪤 KIYYOO BARSIISAA (TEACHER TRAP): Lesson 5 keessatti 'Flexibility, Tolerance, and Open-Mindedness' faayidaa ijoo falaasamaati. Barsiisaan COC Haramaayaa jecha 'Rigidity' (mata-jabina / yaada jijjiiruu diduu) filannoo A irratti kaa'e; sababni isaas faallaa kallattii Flexibility (E) fi Open-mindedness (B) ti!",
+          "am": "🪤 የመምህሩ ወጥመድ (TEACHER TRAP)፦ በLesson 5 ላይ 'Flexibility, Tolerance, and Open-Mindedness' የፍልስፍና ዋና ጥቅሞች ናቸው። የሐረማያ COC ፈታኝ 'Rigidity' (ግትርነት/አቋምን አለመቀየር) የሚለውን በምርጫ A ላይ ያስቀመጠው የFlexibility (E) እና Open-mindedness (B) ቀጥተኛ ተቃራኒ ስለሆነ ነው!"
+        }
+      },
+      {
+        "question_id": "HU_COC_2022_Q26",
+        "exam_source_badge": "🏆 Haramaya 30% COC Exam (2022 / 2014 E.C., Q26)",
+        "question_text": "What is scepticism?",
+        "options": [
+          "A. It doubts the existence of knowledge.",
+          "B. It applies moral principle to moral problems.",
+          "C. It argues that authority is the only source of knowledge.",
+          "D. It is a philosophical view which assumes that knowledge could be acquired through sense organs.",
+          "E. It states that knowledge could be acquired through intellect."
+        ],
+        "correct_index": 0,
+        "trap_analysis": {
+          "en": "🪤 TEACHER TRAP DETECTED: Every wrong option is a real definition from Chapter 1 designed to trick fast readers! B = Applied Ethics; C = Authority; D = Empiricism; E = Rationalism. Skepticism (Gorgias) is the epistemological position that doubts whether reliable knowledge is possible at all (A)!",
+          "om": "🪤 KIYYOO BARSIISAA (TEACHER TRAP): Filannoowwan dogoggoraa hundi hiika Boqonnaa 1 keessaa fudhataman: B = Applied Ethics; C = Authority; D = Empiricism (qaama miiraa); E = Rationalism (sammuu/intellect). Skepticism (Gorgias) garuu beekumsi amanamaan jiraachuu isaa kan shakkuudha (A)!",
+          "am": "🪤 የመምህሩ ወጥመድ (TEACHER TRAP)፦ እያንዳንዱ የተሳሳተ ምርጫ ከምዕራፍ 1 የተወሰደ ትርጉም ነው! B = Applied Ethics፤ C = Authority፤ D = Empiricism (የስሜት ህዋሳት)፤ E = Rationalism (አእምሮ/intellect)። Skepticism (ተጠራጣሪነት) ግን አስተማማኝ እውቀት መኖሩን የሚጠራጠር አቋም ነው (A)!"
+        }
+      },
+      {
+        "question_id": "HU_MID_2014_Q5",
+        "exam_source_badge": "📝 Haramaya Midterm Exam (2014 Q5 & 2015 Q19)",
+        "question_text": "Philosophy as a field of study CANNOT be described as:",
+        "options": [
+          "A. A study of all things in their ultimate reasons, causes and principles.",
+          "B. A critical and rational examination of concepts and clarification of meaning.",
+          "C. Seeking understanding about the nature of the universe as a whole.",
+          "D. Searching for truth about the physical/empirical world.",
+          "E. It uses the method of logical reasoning."
+        ],
+        "correct_index": 3,
+        "trap_analysis": {
+          "en": "🪤 TEACHER TRAP DETECTED: On the scanned 2014 Haramaya paper, the student chose E and lost the point! Why? Because 'Searching for truth' sounds like philosophy. The trap phrase is 'about the physical/empirical world.' Natural sciences study the physical world; Philosophy studies issues BEYOND the physical world (as confirmed on 2015 Midterm True/False Q19)!",
+          "om": "🪤 KIYYOO BARSIISAA (TEACHER TRAP): Waraqaa qormaataa Haramaayaa 2014 irratti barataan sun E filachuun qabxii dhabe! Sababni isaas 'Searching for truth' falaasama fakkaata. Jechi kiyyoo garuu 'physical/empirical world' kan jedhuudha. Addunyaa fiizikaalaa kan qoratu Saayinsii Uumamaati; falaasamni dhimmoota addunyaa fiizikaalaa OL TA'AN (beyond the physical world) qorata!",
+          "am": "🪤 የመምህሩ ወጥመድ (TEACHER TRAP)፦ በ2014 የሐረማያ ፈተና ወረቀት ላይ ተማሪው Eን መርጦ ነጥብ አጥቷል! ምክንያቱም 'Searching for truth' ፍልስፍና ይመስላል። ወጥመዱ ግን 'physical/empirical world' የሚለው ቃል ነው። ግዙፉን/ቁሳዊውን ዓለም የሚያጠናው የተፈጥሮ ሳይንስ ሲሆን፣ ፍልስፍና የሚያጠናው ከቁሳዊው ዓለም ባሻገር ያሉ (beyond the physical world) ጉዳዮችን ነው!"
+        }
+      },
+      {
+        "question_id": "HU_MID_2014_Q14",
+        "exam_source_badge": "📝 Haramaya Midterm Exam (2014, Q14)",
+        "question_text": "Which of the following questions are epistemological rather than metaphysical questions?",
+        "options": [
+          "A. How are real things and imaginary things different? What distinguishes reality from appearance?",
+          "B. How is the existence of an individual thing different from the existence of the totality of all things?",
+          "C. Are human beings free? Does God exist? Is there an afterlife?",
+          "D. What does it mean to know something? How is knowledge different from opinion?",
+          "E. What is beauty? Is it subjective/objective?"
+        ],
+        "correct_index": 3,
+        "trap_analysis": {
+          "en": "🪤 TEACHER TRAP DETECTED: Choice A ('distinguishes reality from appearance') is placed first to trap students who think 'imaginary/appearance' is Epistemology. In Module Lesson 3.1 (Page 20), Reality vs. Appearance is explicitly METAPHYSICS! B is Ontology (Metaphysics), C is Anthropology/Theology (Metaphysics), and E is Aesthetics (Axiology). Choice D ('know / knowledge vs. opinion') is 100% Epistemology!",
+          "om": "🪤 KIYYOO BARSIISAA (TEACHER TRAP): Filannoon A ('distinguishes reality from appearance') barattoota dogoggorsuuf jalqaba irratti kaa'ame. Moojulii Fuula 20 irratti Reality vs. Appearance gaaffii METAPHYSICS ti! B'n Ontology dha, C'n Anthropology/Theology dha, E'n immoo Aesthetics dha. Filannoon D ('know / knowledge vs. opinion') deebii sirrii Epistemology ti!",
+          "am": "🪤 የመምህሩ ወጥመድ (TEACHER TRAP)፦ ምርጫ A ('distinguishes reality from appearance') ተማሪዎችን ለማሳሳት መጀመሪያ ላይ ተቀምጧል። በሞጁሉ ገጽ 20 ላይ Reality vs. Appearance የMETAPHYSICS ጥያቄ ነው! B የOntology፣ C የAnthropology/Theology፣ E ደግሞ የAesthetics ጥያቄ ነው። ምርጫ D ('ማወቅ / እውቀትና አስተያየት') ትክክለኛው የEpistemology ጥያቄ ነው!"
+        }
+      },
+      {
+        "question_id": "HU_TEST1_Q26",
+        "exam_source_badge": "📝 Haramaya Chapter 1 Test (Q26)",
+        "question_text": "Which of the following questions CANNOT be categorized under 'Political Philosophy'?",
+        "options": [
+          "A. Does society exist? If it does, how does it come to existence?",
+          "B. What is the purpose of government?",
+          "C. What makes an action/judgment just/unjust?",
+          "D. Why do we honor and obey moral rules?"
+        ],
+        "correct_index": 3,
+        "trap_analysis": {
+          "en": "🪤 TEACHER TRAP DETECTED: Both Ethics and Political Philosophy belong to Axiology, so students mix them up. Choices A, B, and C are copied word-for-word from Social/Political Philosophy (Page 30). Choice D ('Why we honor and obey moral rules?') is copied word-for-word from ETHICS (Page 28)!",
+          "om": "🪤 KIYYOO BARSIISAA (TEACHER TRAP): Ethics fi Political Philosophy lamaanuu Axiology jalatti waan argamaniif barattoonni walitti maku. A, B fi C'n kallattiin Social/Political Philosophy (Fuula 30) keessaa fudhataman. Filannoon D ('Why we honor and obey moral rules?') garuu kallattiin ETHICS (Fuula 28) keessaa fudhatame!",
+          "am": "🪤 የመምህሩ ወጥመድ (TEACHER TRAP)፦ Ethics እና Political Philosophy ሁለቱም በAxiology ስር ስለሚገኙ ተማሪዎች ያምታቷቸዋል። ምርጫ A፣ B እና C ቃል በቃል ከSocial/Political Philosophy (ገጽ 30) የተወሰዱ ሲሆኑ፣ ምርጫ D ('Why we honor and obey moral rules?') ግን ከETHICS (ገጽ 28) የተወሰደ ነው!"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "PHIL 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 5: Logical Reasoning and Fallacies",
+      "om": "Boqonnaa 5: Xiinxala Loojikii fi Dogoggora Falmii (Fallacies)",
+      "am": "ምዕራፍ 5፡ ሎጂካዊ አስተሳሰብ እና የሙግት ግድፈቶች (Fallacies)"
+    },
+    "mission": {
+      "en": "Master the #1 highest-weighted Final Exam chapter authored by HMU's Mr. Zelalem Mamo: distinguish Formal vs. Informal fallacies and instantly spot all 22 Informal Fallacies across Fallacies of Relevance (8), Weak Induction (6), Presumption (4), Ambiguity (2), and Grammatical Analogy (2).",
+      "om": "Boqonnaa qormaata Final Yuunivarsiitii Haramaayaa irratti qabxii guddaa qabatuu fi Obbo Zalaalam Maammootiin qophaa'e kana injifadhu: Formal fi Informal Fallacies addaan baasuu, akkasumas Informal Fallacies 22n (Relevance 8, Weak Induction 6, Presumption 4, Ambiguity 2, fi Grammatical Analogy 2) sekondii keessatti adda baasuu.",
+      "am": "በሐረማያ ዩኒቨርሲቲ ፋይናል ፈተና ከፍተኛውን ነጥብ የሚይዘውንና በአቶ ዘላለም ማሞ የተዘጋጀውን ምዕራፍ ይቆጣጠሩ፦ Formal እና Informal Fallaciesን መለየት፣ እንዲሁም 22ቱን Informal Fallacies (Relevance 8፣ Weak Induction 6፣ Presumption 4፣ Ambiguity 2 እና Grammatical Analogy 2) ወዲያውኑ መለየት።"
+    },
+    "root_foundation": {
+      "en": "In Chapter 2, we learned how a healthy argument works. In Chapter 5, we study 'logical pathology'—how arguments go wrong through trickery, emotional manipulation, or structural defects. A fallacy is NOT a simple factual error; it is a defect in an argument (either in its deductive form or in its content/context) that deceives people into thinking the conclusion is supported when it actually isn't. On Haramaya Final Exams, 40% to 50% of all questions give you a short passage and ask: 'Which fallacy is committed?'",
+      "om": "Boqonnaa 2 keessatti falmiin fayyaaleyyiin akkamiin akka ijaaramu baranneerra. Boqonnaa 5 keessatti immoo 'dhukkuba falmii' (Fallacies)—akkamiin falmiin tokko sossobbaa miiraa, jal'ina yaadaa ykn dogoggora caasaatiin nama gowwoomsu qoranna. Fallacy jechuun dogoggora odeeffannoo (factual error) qofa osoo hin taane, hanqina falmii keessatti argamuudha. Qormaata Final Haramaayaa irratti gaaffileen 40%–50% hima gabaabaa kennanii 'Fallacy kamtu hojjetame?' jedhanii gaafatu!",
+      "am": "በምዕራፍ 2 ጤናማ ሙግት እንዴት እንደሚገነባ ተምረናል። በምዕራፍ 5 ደግሞ የሙግት እንከኖችን (Fallacies)—ሙግቶች እንዴት በስሜት ማታለያ ወይም በቅርጽ ስህተት ሰዎችን እንደሚያሳስቱ እናጠናለን። ፋላሲ (Fallacy) ተራ የመረጃ ስህተት ሳይሆን በሙግቱ አስተሳሰብ ውስጥ የሚገኝ ጉድለት ነው። በሐረማያ ፋይናል ፈተና ከ40%–50% የሚሆኑት ጥያቄዎች ምንባብ ሰጥተው 'የትኛው ፋላሲ ተፈጸመ?' ብለው ይጠይቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🎭",
+        "title_en": "1. Fallacy in General: Meaning & Formal vs. Informal Fallacies",
+        "title_om": "1. Maalummaa Fallacy: Formal vs. Informal Fallacies",
+        "title_am": "1. የፋላሲ ምንነት፦ ፎርማል እና ኢንፎርማል ፋላሲዎች"
+      },
+      {
+        "icon": "🎯",
+        "title_en": "2. Fallacies of Relevance (8 Fallacies: Force, Pity, People, Person, Accident, Straw Man, Missing Point, Red Herring)",
+        "title_om": "2. Fallacies of Relevance (8: Humna, Gara-laafina, Jamaa, Nama Xureessuu, Accident, Straw Man, Missing Point, Red Herring)",
+        "title_am": "2. የተዛማጅነት ግድፈቶች (8ቱ የFallacies of Relevance)"
+      },
+      {
+        "icon": "🎲",
+        "title_en": "3. Fallacies of Weak Induction (6 Fallacies: Authority, Ignorance, Hasty Gen., False Cause, Slippery Slope, Weak Analogy)",
+        "title_om": "3. Fallacies of Weak Induction (6: Authority, Ignorance, Hasty Gen., False Cause, Slippery Slope, Weak Analogy)",
+        "title_am": "3. የደካማ ኢንዳክሽን ግድፈቶች (6ቱ የFallacies of Weak Induction)"
+      },
+      {
+        "icon": "🪤",
+        "title_en": "4. Fallacies of Presumption (4 Fallacies: Begging Question, Complex Question, False Dichotomy, Suppressed Evidence)",
+        "title_om": "4. Fallacies of Presumption (4: Begging Question, Complex Question, False Dichotomy, Suppressed Evidence)",
+        "title_am": "4. የቅድመ-ግምት ግድፈቶች (4ቱ የFallacies of Presumption)"
+      },
+      {
+        "icon": "🔀",
+        "title_en": "5. Fallacies of Ambiguity (Equivocation, Amphiboly) & Grammatical Analogy (Composition, Division)",
+        "title_om": "5. Fallacies of Ambiguity (Equivocation, Amphiboly) fi Grammatical Analogy (Composition, Division)",
+        "title_am": "5. የድርብ ትርጉም (Ambiguity) እና የሰዋስው ተመሳሳይነት (Grammatical Analogy) ግድፈቶች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2022 COC Entrance Q30)",
+      "question": {
+        "en": "Read Question 30 from the 2022 Haramaya University Natural Science Entrance (COC) Exam: 'Susan advocates the legalization of cocaine. But I cannot agree with any position based on the assumption that cocaine is good for you and that a society of drug addicts can flourish. So, I disagree with Susan.' What kind of fallacy is committed?",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa bara 2022 Gaaffii 30 dubbisi: 'Suuzaan kookeeyiniin seera qabeessa akka ta'u falmiti. Garuu ani yaada kookeeyiniin fayyaaf gaariidha, akkasumas hawaasni araadaan guutame ni guddata jedhu kamiyyuu fudhachuu hin danda'u. Kanaafuu, yaada Suuzaan nan morma.' Fallacy kamtu hojjetame?",
+        "am": "በ2022 የሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ጥያቄ 30 ላይ የወጣውን ይህን ጥያቄ አንብብ፦ 'ሱዛን ኮኬይን ሕጋዊ እንዲሆን ትከራከራለች። ነገር ግን ኮኬይን ለጤና ጥሩ ነው እና የሱሰኞች ማኅበረሰብ ይበለጽጋል በሚል ግምት ላይ የተመሠረተን ማንኛውንም አቋም አልቀበልም። ስለዚህ ከሱዛን ጋር አልስማማም።' የተፈጸመው ፋላሲ ምንድን ነው?"
+      },
+      "options": [
+        "A) Straw man",
+        "B) Red herring",
+        "C) Composition",
+        "D) False dichotomy"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A (Straw man)! Notice how the speaker took Susan's actual argument (legalizing cocaine, perhaps to reduce gang crime) and distorted/exaggerated it into an absurd, easy-to-knock-down 'straw man' ('cocaine is good for you and a society of addicts can flourish'), then knocked down that fake version! That is the classic Straw Man fallacy!",
+        "om": "✅ Deebii Sirrii: A (Straw man)! Dubbataan sun falmii Suuzaan isa dhugaa jal'isee gara yaada gowwummaa salphaatti rukutamuu danda'uutti ('kookeeyiniin namaaf gaariidha, hawaasni araadaa ni guddata') jijjiiruun rukkute! Falmii morkataa jal'isanii salphaatti diiguun STRAW MAN fallacy jedhama!",
+        "am": "✅ ትክክለኛ መልስ፡ A (Straw man)! ተናጋሪው የሱዛንን ትክክለኛ ሐሳብ አዛብቶና አጋንኖ በቀላሉ ሊመታ ወደሚችል ደካማ ሐሳብ ('ኮኬይን ለሰው ጥሩ ነው እና የሱሰኞች ማኅበረሰብ ይበለጽጋል') በመቀየር ውድቅ አደረገው! የተቃዋሚን ሐሳብ አዛብቶ ማቅረብ STRAW MAN ይባላል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "ch5_l1",
+        "title": {
+          "en": "Lesson 1: Fallacy in General — Meaning & Formal vs. Informal Fallacies",
+          "om": "Barnoota 1: Maalummaa Fallacy — Formal vs. Informal Fallacies",
+          "am": "ትምህርት 1፡ የፋላሲ ምንነት — ፎርማል እና ኢንፎርማል ፋላሲዎች"
+        },
+        "real_life_hook": {
+          "en": "⚡ Factual Error vs. Fallacy: If someone says 'Haramaya University is in Gondar,' that is a simple factual error, NOT a fallacy! A fallacy can ONLY occur inside an ARGUMENT where there is a defective inferential link between premises and a conclusion.",
+          "om": "⚡ Dogoggora Odeeffannoo vs. Fallacy: Namni tokko 'Yuunivarsiitiin Haramaayaa Gondar keessa jira' yoo jedhe, kun dogoggora odeeffannoo (factual error) ti malee fallacy MITI! Fallacy'n kan uumamu FALMII (argument) keessatti qofa yoo hariiroon ragaa fi xumuraa hanqina qabaatedha.",
+          "am": "⚡ የመረጃ ስህተት እና ፋላሲ፦ አንድ ሰው 'ሐረማያ ዩኒቨርሲቲ ጎንደር ውስጥ ይገኛል' ቢል፣ ይህ ተራ የመረጃ ስህተት እንጂ ፋላሲ አይደለም! ፋላሲ የሚፈጠረው በሙግት (Argument) ውስጥ በመነሻና በመደምደሚያው መካከል የአስተሳሰብ ጉድለት ሲኖር ብቻ ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🎭 What is a Fallacy?",
+            "en": "• Etymology: Derived from the Latin word 'fallacia', which means 'deception' or 'trick'.\n• Logical Definition: A fallacy is a defect in an argument (other than merely having false premises) that consists in something that causes the argument to be invalid, weak, or unsound/uncogent, yet often appears psychologically persuasive.\n• Intentional vs. Unintentional: If committed unintentionally (due to carelessness), it is a blunder/mistake; if committed intentionally to deceive or manipulate an opponent, it is called SOPHISTRY.",
+            "om": "• Madda Jechaa: Jecha Laatinii 'fallacia' jedhu irraa dhufe; hiikni isaas 'gowwoomsaa' ykn 'shira' jechuudha.\n• Hiika Loojikii: Fallacy jechuun hanqina ykn mudaa falmii keessatti argamu (ragaa sobaa qabaachuu irraa kan hafe) kan falmicha invalid ykn weak taasisu, garuu kan nama amansiisu fakkaatudha.\n• Sophistry: Namni tokko beekaa (ta'e jedhee) nama gowwoomsuuf fallacy yoo fayyadame 'Sophistry' jedhama.",
+            "am": "• ሥርወ-ቃል፦ 'Fallacia' ከሚለው የላቲን ቃል የመጣ ሲሆን ትርጉሙም 'ማታለል' ማለት ነው።\n• ሎጂካዊ ትርጉም፦ ፋላሲ ማለት (ከሐሰት መነሻ ውጭ) በሙግት ውስጥ የሚገኝና ሙግቱን ደካማ ወይም ተቀባይነት የሌለው የሚያደርግ የአስተሳሰብ እንከን ነው።\n• Sophistry፦ ሰውን ለማታለል ሆን ተብሎ የሚፈጸም ፋላሲ 'Sophistry' ይባላል።"
+          },
+          {
+            "badge": "🏛️ Formal Fallacies vs. Informal Fallacies",
+            "en": "1. Formal Fallacies:\n  • Found ONLY in DEDUCTIVE arguments that have an identifiable invalid form/structure (e.g., Categorical, Hypothetical, or Disjunctive syllogisms).\n  • Can be detected simply by inspecting the abstract FORM/STRUCTURE of the argument (replacing statements with letters like A and B).\n  • Classic Examples (seen in HU Midterms!): Affirming the Consequent ('If A then B; B; Therefore A' — 2014 Q13) and Denying the Antecedent ('If A then B; Not A; Therefore Not B' — 2016 Q13).\n2. Informal Fallacies:\n  • Can be detected ONLY by analyzing the CONTENT, meaning of language, and context of the argument (cannot be spotted just by looking at letter symbols).\n  • Grouped into 5 major categories (22 fallacies total): (1) Relevance [8], (2) Weak Induction [6], (3) Presumption [4], (4) Ambiguity [2], and (5) Grammatical Analogy [2].",
+            "om": "1. Formal Fallacies:\n  • Falmii DEDUCTIVE qofa keessatti uumamu.\n  • Qabiyyee osoo hin ilaalin CAASAA (form/structure) falmichaa qofa ilaaluun adda baafamu.\n  • Fakkeenya Qormaata HU: Affirming the Consequent ('If A then B; B; Therefore A' — 2014 Q13) fi Denying the Antecedent ('If A then B; Not A; Therefore Not B' — 2016 Q13).\n2. Informal Fallacies:\n  • QABIYYEE (content), hiika jechootaa fi haala (context) falmichaa xiinxaluu qofaan adda baafamu.\n  • Garee Gurguddoo 5 (Waliigala 22) qabu: (1) Relevance [8], (2) Weak Induction [6], (3) Presumption [4], (4) Ambiguity [2], fi (5) Grammatical Analogy [2].",
+            "am": "1. Formal Fallacies (የቅርጽ ግድፈቶች)፦\n  • በዲዳክቲቭ (Deductive) ሙግቶች ውስጥ ብቻ ይገኛሉ።\n  • ይዘቱን ሳይመለከቱ የሙግቱን ቅርጽ (structure) ብቻ በማየት ይለያሉ።\n  • ምሳሌ፦ Affirming the Consequent (2014 Q13) እና Denying the Antecedent (2016 Q13)።\n2. Informal Fallacies (የይዘት ግድፈቶች)፦\n  • የሚለዩት የሙግቱን ይዘት (content)፣ የቃላቱን ትርጉምና ዐውድ በመመርመር ብቻ ነው።\n  • በ5 ዋና ምድቦች (በአጠቃላይ 22 ፋላሲዎች) ይከፈላሉ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Rule: If you can replace the sentences with 'If P then Q; Q; therefore P' and immediately see the error without knowing what P and Q mean, it is a FORMAL fallacy! If you have to read the actual words and emotions to see the trick, it is an INFORMAL fallacy!",
+          "om": "🦅 Seera Qormaataa Risaa: Himoota qubee 'P' fi 'Q' bakka buustee dogoggora isaa yoo argite FORMAL fallacy dha! Jechootaa fi qabiyyee isaa dubbisuun dirqama yoo ta'e INFORMAL fallacy dha!",
+          "am": "🦅 የንስር ሕግ፦ ዓረፍተ ነገሮቹን በ'P' እና 'Q' ተክተህ ስህተቱን ማየት ከቻልክ FORMAL ፋላሲ ነው! ትርጉሙንና ይዘቱን ማንበብ የግድ ከሆነ ግን INFORMAL ፋላሲ ነው!"
+        }
+      },
+      {
+        "lesson_id": "ch5_l2",
+        "title": {
+          "en": "Lesson 2: Fallacies of Relevance (All 8 Fallacies)",
+          "om": "Barnoota 2: Fallacies of Relevance (Dogoggora Hidhata Dhabuu 8n)",
+          "am": "ትምህርት 2፡ የተዛማጅነት ግድፈቶች (8ቱ የFallacies of Relevance)"
+        },
+        "real_life_hook": {
+          "en": "🎪 The Football Team Trap (HU 2021 COC Entrance Q15): 'The school needs a football team... If you want to fit in around here, you'll see this issue the way the rest of us do.' Notice how the premises have ZERO logical relevance to whether the school can afford or needs a team—they only appeal to your fear of being left out! Welcome to Fallacies of Relevance!",
+          "om": "🎪 Kiyyoo Garee Kubbaa Miilaa (Qormaata HU COC 2021 Q15): 'Manni barumsaa keenya garee kubbaa miilaa barbaada... Yoo nu waliinjiraachuu feete, akkuma keenya yaadi.' Ragaan dhiyaate dhimma kubbaa miilaa waliin hidhata loojikii (logical relevance) tokko illee hin qabu—fedhii jamaa keessatti fudhatama argachuu qofa kakaasa! Kun Fallacies of Relevance jedhama!",
+          "am": "🎪 የእግር ኳስ ቡድኑ ወጥመድ (የ2021 COC Q15)፦ 'ትምህርት ቤቱ የእግር ኳስ ቡድን ያስፈልገዋል... እዚህ ከእኛ ጋር ተስማምተህ መኖር ከፈለግክ እንደ እኛው አስብ።' የቀረበው ምክንያት ከጉዳዩ ጋር ምንም ሎጂካዊ ተዛማጅነት (relevance) የለውም፤ በስሜት ብቻ ያስፈራራል። ይህ Fallacies of Relevance ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔥 Group A (Emotional Appeals): Force, Pity, People & Against the Person",
+            "en": "In Fallacies of Relevance, the premises are logically IRRELEVANT to the conclusion, but psychologically relevant (appealing to emotion):\n1. Appeal to Force (Argumentum ad Baculum — 'Appeal to the Stick'): Arguer threatens physical or psychological harm to force acceptance ('Agree with my policy or you are fired!').\n2. Appeal to Pity (Argumentum ad Misericordiam): Attempts to support a conclusion merely by evoking pity/sympathy from the listener ('Give me an A on this course; if I fail, my parents will disown me!'). Note: If the premise is logically relevant to sympathy (e.g., charity appeal for famine victims), it is NOT a fallacy.\n3. Appeal to the People (Argumentum ad Populum): Uses the desire to be loved, esteemed, or accepted by others:\n  • Direct Approach: Mob mentality—exciting a crowd emotionally (political rallies, demagogues).\n  • Indirect Approach (3 Varieties): (a) Bandwagon ('Everyone does it/buys it, or fit in with the rest of us' — 2021 COC Q15!), (b) Appeal to Vanity (associating a product with someone admired/famous), (c) Appeal to Snobbery ('Only the elite select few drive this luxury car').\n4. Argument Against the Person (Argumentum ad Hominem): Always involves TWO arguers—Person B attacks Person A personally instead of addressing A's argument (3 Varieties):\n  • Ad Hominem Abusive: Direct verbal abuse/insult ('His economic plan is trash because he is an ugly fool').\n  • Ad Hominem Circumstantial: Discrediting the opponent's argument by pointing to their personal circumstances/job ('Of course she supports tax cuts, she is a millionaire').\n  • Tu Quoque ('You Also' / 'Look Who's Talking'): Accusing the opponent of hypocrisy ('You tell me to stop smoking, yet you smoke a pack a day!').",
+            "om": "Fallacies of Relevance keessatti ragaawwan xumura waliin hidhata loojikii HIN qaban (hidhata miiraa/xiin-sammuu qofa qabu):\n1. Appeal to Force (Ad Baculum): Doorsisa foonii ykn xiin-sammuu fayyadamuu ('Yaada koo fudhadhu, ta'uu baannaan hojiirraa ari'amta').\n2. Appeal to Pity (Ad Misericordiam): Gara-laafina (sympathy) qofa kakaasuun xumura mirkaneessuu ('Qabxii A naaf kenni, yoon kufe maatiin koo na ari'a').\n3. Appeal to the People (Ad Populum): Fedhii jaallatamuu fi jamaatti makamuutti fayyadamuu:\n  • Direct Approach: Waraana jechaatiin miira tuuta/jamaa kakaasuu (mob mentality).\n  • Indirect Approach (Gosa 3): (a) Bandwagon ('Namni hundi ni fayyadama / nu fakkaadhu' — 2021 COC Q15!), (b) Appeal to Vanity (beeksisa nama beekamaan walqabsiisuu), (c) Appeal to Snobbery ('Warra filatamoo fi sooressa qofatu kana bitata').\n4. Argument Against the Person (Ad Hominem): Namoota LAMA gidduutti uumama—falmii dhiisee NAMA falmii dhiyeesse sana rukuta (Gosa 3):\n  • Ad Hominem Abusive: Arrabsoo kallattii.\n  • Ad Hominem Circumstantial: Haala jireenyaa/hojii namichaa tuttuquu.\n  • Tu Quoque ('Atis akkasuma!'): Fakkeessummaan himachuu ('Ofii keetii sijaaraa xuuxaa akkamiin dhiisi naan jetta?').",
+            "am": "በFallacies of Relevance ውስጥ መነሻዎቹ ከመደምደሚያው ጋር ሎጂካዊ ተዛማጅነት የላቸውም፦\n1. Appeal to Force (Ad Baculum)፦ አካላዊ ወይም ሥነ-ልቦናዊ ማስፈራሪያ መጠቀም።\n2. Appeal to Pity (Ad Misericordiam)፦ ርኅራኄንና ሐዘኔታን ብቻ በመቀስቀስ ለማሳመን መሞከር።\n3. Appeal to the People (Ad Populum)፦ በሰዎች ዘንድ ተቀባይነት የማግኘት ፍላጎትን መጠቀም፦\n  • Direct Approach፦ የተሰበሰበ ሕዝብን ስሜት መቀስቀስ (Mob mentality)።\n  • Indirect Approach (3 ዓይነቶች)፦ (a) Bandwagon ('ሁሉም ሰው ያደርገዋል/ከእኛ ጋር ተመሳሰል' — 2021 COC Q15!)፣ (b) Appeal to Vanity (ከዝነኛ ሰው ጋር ማያያዝ)፣ (c) Appeal to Snobbery ('ለተመረጡ ልሂቃን ብቻ የተዘጋጀ')።\n4. Argument Against the Person (Ad Hominem)፦ ሐሳቡን ትቶ ሐሳብ አቅራቢውን ግለሰብ ማጥቃት (3 ዓይነቶች)፦\n  • Ad Hominem Abusive፦ በቀጥታ መሳደብ/ማዋረድ።\n  • Ad Hominem Circumstantial፦ የሰውየውን የግል ሁኔታ/ጥቅም መጥቀስ።\n  • Tu Quoque ('አንተስ ብትሆን!')፦ 'ራስህ እያደረግከው እንዴት እኔን ትከለክላለህ?' ማለት።"
+          },
+          {
+            "badge": "🎯 Group B (Distortion & Distraction): Accident, Straw Man, Missing the Point & Red Herring",
+            "en": "5. Accident: Applying a GENERAL rule to a SPECIFIC atypical case where the rule was never intended to apply (e.g., 'Freedom of speech is a constitutional right; therefore, people should be free to shout FIRE in a crowded theater' or 'Property should be returned to its owner; therefore you must return a gun to a raging drunk owner').\n6. Straw Man (HU 2022 COC Q30!): Distorting, exaggerating, or misrepresenting an opponent's argument to make it look extreme/absurd (a 'straw man'), knocking down that fake argument, and concluding the real argument was defeated.\n7. Missing the Point (Ignoratio Elenchi — 'Ignorance of the Refutation'): The premises clearly point toward one specific logical conclusion, but the arguer ignorantly draws a COMPLETELY DIFFERENT (often extreme) conclusion! (e.g., 'Crimes of theft and robbery have increased 20% this year; therefore, we must immediately reinstate the death penalty for all thieves' instead of 'we need better policing').\n8. Red Herring: The arguer diverts the listener's attention by changing the subject to a subtly related but different topic, and finishes without ever returning to the original issue (named after dragging smelly smoked fish across a trail to throw hunting dogs off the scent!).",
+            "om": "5. Accident: Seera WALIIGALAA (general rule) fudhatanii haala addaa (specific exception) seerichi hin ilaallanne irratti hojiirra oolchuu (fkn: 'Qabeenyi abbaa qabeenyaatiif deebi'uu qaba; kanaafuu nama machaa'ee nama ajjeesuuf jedhuuf qawwee isaa deebisiif').\n6. Straw Man (Qormaata HU COC 2022 Q30!): Falmii morkataa jal'isanii ykn arbeessanii bifa dadhabaa (straw man) erga taasisanii booda, yaada sobaa sana rukutanii falmii isa dhugaa mo'anneera jechuu.\n7. Missing the Point (Ignoratio Elenchi): Ragaawwan xumura tokko osoo agarsiisanii, falmataan garuu xumura BIRAATTI (kan ragichi hin deeggarretti) utaala! (fkn: 'Hanni dabaleera; kanaafuu hattuu hunda ajjeesuu qabna').\n8. Red Herring: Xiyyeeffannoo dhaggeeffataa hatuuf jecha mata-duree marii gara mata-duree biraa (kan xiqqoo walitti dhiyaatu)tti jijjiiruun dhimma isa jalqabaa irraanfachiisuu.",
+            "am": "5. Accident፦ አንድን አጠቃላይ ሕግ (general rule) ሕጉ በማይሠራበት ልዩ ሁኔታ (specific exception) ላይ ተግባራዊ ማድረግ።\n6. Straw Man (የ2022 COC Q30!)፦ የተቃዋሚን ሙግት አዛብቶና አጋንኖ በቀላሉ የሚመታ ደካማ ሐሳብ ከፈጠሩ በኋላ እሱን በመምታት የመጀመሪያውን ሐሳብ እንደረቱ ማስመሰል።\n7. Missing the Point (Ignoratio Elenchi)፦ መነሻዎቹ ወደ አንድ ግልጽ መደምደሚያ እያመለከቱ ተናጋሪው ግን ፍጹም የተለየ መደምደሚያ ላይ ሲደርስ!\n8. Red Herring፦ የአድማጩን ትኩረት ለማስቀየር ርዕሱን ወደ ሌላ ተቀራራቢ ጉዳይ በመቀየር የመጀመሪያውን ነጥብ ማስረሳት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Big-3 Distinction (Guaranteed Exam Question!):\n• STRAW MAN = Distorts ANOTHER person's argument.\n• RED HERRING = Changes the SUBJECT to distract the audience.\n• MISSING THE POINT = Uses good premises, but jumps to the WRONG conclusion on the same topic!",
+          "om": "🦅 Garaagarummaa Gurguddoo 3n (Qormaata Irratti Yeroo Hunda Dhufa!):\n• STRAW MAN = Falmii NAMA BIRAA jal'isa.\n• RED HERRING = MATA-DUREE (subject) jijjiira.\n• MISSING THE POINT = Mata-duree hin jijjiiru, garuu XUMURA (conclusion) dogoggoraatti utaala!",
+          "am": "🦅 የ3ቱ ዋና ልዩነት (የፈተና ጥያቄ!)፦\n• STRAW MAN = የሌላን ሰው ሙግት ያዛባል።\n• RED HERRING = ትኩረት ለማስቀየር ርዕሱን (subject) ይቀይራል።\n• MISSING THE POINT = ርዕሱን ሳይቀይር የተሳሳተ መደምደሚያ ላይ ይደርሳል!"
+        }
+      },
+      {
+        "lesson_id": "ch5_l3",
+        "title": {
+          "en": "Lesson 3: Fallacies of Weak Induction (All 6 Fallacies)",
+          "om": "Barnoota 3: Fallacies of Weak Induction (Dogoggora Induction Laafaa 6n)",
+          "am": "ትምህርት 3፡ የደካማ ኢንዳክሽን ግድፈቶች (6ቱ የFallacies of Weak Induction)"
+        },
+        "real_life_hook": {
+          "en": "🐈‍⬛ The Black Cat Superstition: 'A black cat crossed my path this morning, and two hours later I failed my quiz! Therefore, the black cat caused me to fail!' The premises aren't completely irrelevant, they just provide terribly WEAK probabilistic support! That's False Cause (Post hoc) inside Fallacies of Weak Induction.",
+          "om": "🐈‍⬛ Adurree Gurraacha: 'Ganama kana adurreen gurraachi karaa koo qaxxaamure, sa'aatii lama booda immoo qormaata kufe! Kanaafuu, adurrichatu na kufsiise!' Kun False Cause (Post hoc) jedhama—garee Fallacies of Weak Induction jalatti argama.",
+          "am": "🐈‍⬛ የጥቁር ድመት አጉል እምነት፦ 'ዛሬ ጠዋት ጥቁር ድመት መንገዴን አቋረጠች፣ ከሁለት ሰዓት በኋላ ፈተና ወደቅኩ! ስለዚህ ያስወደቀችኝ ጥቁሯ ድመት ናት!' ይህ False Cause (Post hoc) የሚባል የFallacies of Weak Induction ምሳሌ ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🎲 1. Unqualified Authority, 2. Ignorance & 3. Hasty Generalization",
+            "en": "In Fallacies of Weak Induction, the premises are somewhat relevant to the conclusion, but the probabilistic connection is too WEAK to support the conclusion:\n1. Appeal to Unqualified Authority (Argumentum ad Verecundiam): Citing an authority or witness who lacks legitimate expertise because they are (a) in the wrong field (e.g., quoting a famous football player on nuclear physics or medical surgery), (b) biased/paid, (c) have a poor memory/perception, or (d) quoting anunnamed rumor.\n2. Appeal to Ignorance (Argumentum ad Ignorantiam): Arguing that a claim is true simply because it has never been proven false, OR false simply because it has never been proven true ('Nobody has ever proven that ghosts don't exist; therefore, ghosts exist!').\n  • ⚠️ TWO EXCEPTIONS where Appeal to Ignorance is NOT a fallacy: (1) Courtroom Presumption of Innocence ('Innocent until proven guilty'), and (2) Qualified Scientific Investigation (when a team of qualified scientists searches thoroughly for something that would be detectable if it existed—like looking for fleas on a dog or weapons of mass destruction—and finds nothing).\n3. Hasty Generalization (Converse Accident!): Drawing a general conclusion about a whole population from a sample that is too small or unrepresentative (not randomly selected). Notice: It is the exact opposite of Accident (Accident goes General -> Atypical Specific; Hasty Generalization goes Atypical Specific -> General!).",
+            "om": "Fallacies of Weak Induction keessatti ragaan xumuraaf hidhata xiqqoo qabaatus, xumuricha deeggaruuf BAAY'EE LAAFAA (weak) dha:\n1. Appeal to Unqualified Authority (Ad Verecundiam): Nama ogummaa dhimmichaa hin qabne (fkn: taphataa kubbaa miilaa waa'ee yaala fayyaa irratti) ykn nama loogii qabu akka ragaatti dhiyeessuu.\n2. Appeal to Ignorance (Ad Ignorantiam): 'Wanti kun soba ta'uun isaa hin mirkanoofne, kanaafuu dhugaadha' (ykn faallaa isaa) jechuun falmuu.\n  • ⚠️ HAALA ADDA BA'U LAMA (Kan Fallacy Hin Taane): (1) Mana Murtiitti 'Namni tokko hanga yakki isaa irratti mirkanaa'utti qulqulluudha' (Presumption of Innocence), fi (2) Qorannoo Saayinsii Gahaan erga gaggeeffamee booda wanti barbaadame dhibuu.\n3. Hasty Generalization (Converse Accident!): Iddattoo (sample) baay'ee xiqqoo ykn bakka hin buune irraa ka'uun waa'ee garee guutuu xumura kennuu. Kun faallaa Accident ti (Accident = Waliigala -> Dhuunfaa; Hasty Generalization = Dhuunfaa -> Waliigala!).",
+            "am": "በFallacies of Weak Induction ውስጥ መነሻዎቹ መደምደሚያውን ለመደገፍ በጣም ደካማ ናቸው፦\n1. Appeal to Unqualified Authority (Ad Verecundiam)፦ በዘርፉ እውቀት የሌለውን ሰው (ለምሳሌ የእግር ኳስ ተጫዋችን ስለ ሕክምና) ወይም ወገንተኛ የሆነን ምስክር መጥቀስ።\n2. Appeal to Ignorance (Ad Ignorantiam)፦ 'ሐሰት መሆኑ ስላልተረጋገጠ እውነት ነው' (ወይም 'እውነት መሆኑ ስላልተረጋገጠ ሐሰት ነው') ብሎ መከራከር።\n  • ⚠️ ፋላሲ የማይሆንባቸው 2 ልዩ ሁኔታዎች፦ (1) በፍርድ ቤት ወንጀለኛ መሆኑ እስካልተረጋገጠ ድረስ ነፃ ነው የሚለው መርህ፣ እና (2) ብቁ ሳይንቲስቶች ጥልቅ ምርመራ አድርገው ምንም ሳያገኙ ሲቀሩ።\n3. Hasty Generalization (Converse Accident!)፦ በጣም አነስተኛ ከሆነ ናሙና (sample) ተነስቶ ስለ አጠቃላይ ወገኑ መደምደም። ይህ የAccident ተቃራኒ ነው!"
+          },
+          {
+            "badge": "⛓️ 4. False Cause (3 Varieties), 5. Slippery Slope & 6. Weak Analogy",
+            "en": "4. False Cause: Imagining a causal link between A and B when no real causal link exists (3 Varieties):\n  • Post hoc ergo propter hoc ('After this, therefore on account of this'): Assuming that just because Event A happened chronologically BEFORE Event B, A caused B (superstitions, black cat).\n  • Non causa pro causa ('Not the cause for the cause'): Mistaking what is not the cause for the cause when two events occur at the same time (or confusing the effect for the cause).\n  • Oversimplified Cause: A multitude of causes is responsible for a complex effect, but the arguer selects just ONE minor factor and represents it as if it were the SOLE cause ('Violent video games are the sole cause of crime').\n5. Slippery Slope: Concluding that a harmless first step will inevitably trigger a catastrophic chain reaction of disasters without providing evidence that the chain reaction will actually happen.\n6. Weak Analogy: Comparing two things that are NOT relevantly similar in the respects that matter to the conclusion.",
+            "om": "4. False Cause: Wantoota hariiroo sababaa fi bu'aa hin qabne walitti hidhuu (Gosa 3):\n  • Post hoc ergo propter hoc ('Kana booda, kanaafuu sababa kanaatiin'): Wanti A dura uumamee B'n itti aanee waan uumame qofaaf A'tu B fide jechuu.\n  • Non causa pro causa: Waan sababa hin taane akka sababaatti fudhachuu (wanta altokkotti uumame).\n  • Oversimplified Cause: Bu'aa sababoota hedduurraa dhufe tokko sababa TOKKO QOFAAN uumame jedhanii dhiyeessuu.\n5. Slippery Slope: Tarkaanfiin jalqabaa tokko ragaa tokko malee balaa wal-xaxaa fi kufaatii dhumaa fida jedhanii sodaachisuu.\n6. Weak Analogy: Wantoota lama kan amala ijoo irratti wal-hin-fakkaanne walbira qabuun xumura irra ga'uu.",
+            "am": "4. False Cause፦ የምክንያትና ውጤት ግንኙነት በሌላቸው ነገሮች መካከል ግንኙነት እንዳለ አድርጎ ማቅረብ (3 ዓይነቶች)፦\n  • Post hoc ergo propter hoc፦ A ከB ቀድሞ ስለተከሰተ ብቻ A የB መንስኤ ነው ማለት።\n  • Non causa pro causa፦ በተመሳሳይ ጊዜ የተከሰቱ ነገሮችን መንስኤ አድርጎ መውሰድ።\n  • Oversimplified Cause፦ ብዙ መንስኤዎች ላሉት ውስብስብ ችግር አንድ ነጠላ ምክንያት ብቻ መጥቀስ።\n5. Slippery Slope፦ አንድ የመጀመሪያ እርምጃ ያለ ምንም ማስረጃ ተከታታይ ጥፋቶችን አስከትሎ ወደ ታላቅ አደጋ ያደርሳል ብሎ መከራከር።\n6. Weak Analogy፦ በዋና ባህሪያቸው የማይመሳሰሉ ሁለት ነገሮችን በማነጻጸር መደምደም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize that HASTY GENERALIZATION is also called CONVERSE ACCIDENT! And remember the 2 exceptions to Appeal to Ignorance: Courtroom Innocence and Qualified Scientific Search!",
+          "om": "🦅 Furtuu Qormaataa Risaa: Maqaan biraa HASTY GENERALIZATION 'CONVERSE ACCIDENT' jedhama! Akkasumas Appeal to Ignorance keessatti Manni Murtii fi Qorannoon Saayinsii fallacy MITI!",
+          "am": "🦅 የፈተና ቁልፍ፦ የHASTY GENERALIZATION ሌላኛው ስም 'CONVERSE ACCIDENT' መሆኑን አትርሳ! እንዲሁም የፍርድ ቤት ነፃነት ግምትና ብቁ ሳይንሳዊ ምርመራ Appeal to Ignorance አይደሉም!"
+        }
+      },
+      {
+        "lesson_id": "ch5_l4",
+        "title": {
+          "en": "Lesson 4: Fallacies of Presumption (All 4 Fallacies)",
+          "om": "Barnoota 4: Fallacies of Presumption (Dogoggora Tilmaama Sobaa 4n)",
+          "am": "ትምህርት 4፡ የቅድመ-ግምት ግድፈቶች (4ቱ የFallacies of Presumption)"
+        },
+        "real_life_hook": {
+          "en": "🪤 The Loaded Question Trap: Suppose someone asks you in front of your classmates: 'Have you stopped cheating on your Logic exams?' If you say 'Yes,' you admit you used to cheat! If you say 'No,' you admit you are still cheating! That two-questions-in-one trick is the Complex Question fallacy!",
+          "om": "🪤 Kiyyoo Gaaffii Dachaa: Namni tokko barattoota duratti 'Qormaata Loojikii irratti hatuu dhiisteettaa?' jedhee yoo si gaafate: 'Eeyyee' yoo jette duraan akkahattu amanta; 'Lakki' yoo jette immoo ammas hataa akka jirtu amanta! Gaaffiin lama tokko keessatti dhokate kun Complex Question fallacy jedhama!",
+          "am": "🪤 የተጠመደ ጥያቄ፦ አንድ ሰው በጓደኞችህ ፊት 'በሎጂክ ፈተና ላይ መኮረጅህን አቁመሃል?' ብሎ ቢጠይቅህ፦ 'አዎ' ብትል ቀድሞ ትኮርጅ እንደነበር ታምናለህ፤ 'አይ' ብትል ደግሞ አሁንም እየኮረጅክ መሆኑን ታምናለህ! ይህ Complex Question ፋላሲ ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔄 1. Begging the Question & 2. Complex Question",
+            "en": "In Fallacies of Presumption, the premises presume what they purport to prove:\n1. Begging the Question (Petitio Principii — 'Request for the Source'): The arguer creates the illusion that inadequate premises support the conclusion by (a) leaving out a shaky key premise, (b) restating the conclusion in slightly different words as the premise ('Capital punishment is justified for crimes of murder because it is quite legitimate to execute someone who kills'), or (c) reasoning in a closed circle (A proves B, B proves C, C proves A).\n  • ⚠️ Crucial Note: Begging the Question is a VALID deductive argument (since P -> P is formally valid!), why is it still a fallacy? Because it fails to provide independent evidence for a controversial conclusion!\n2. Complex Question: Asking two (or more) questions disguised as a single question, where the first hidden question is presupposed to have already been answered in a trapping way ('Have you stopped cheating on exams?', 'Where did you hide the money you stole?').",
+            "om": "Fallacies of Presumption keessatti ragaan wanta mirkaneessuuf ka'e sana dursa akka waan mirkanaa'etti fudhata:\n1. Begging the Question (Petitio Principii / Circular Reasoning): Xumuruma falmichaa jecha biraatiin irra deebi'anii akka ragaatti dhiyeessuu (fkn: 'Ajjeechaaf adabbiin du'aa sirriidha, sababiin isaas nama lubbuu baase ajjeesuun haqa qabeessa').\n  • ⚠️ Hubachiisa Qormaataa: Begging the Question caasaan isaa Deductive VALID dha (P -> P)! Garuu ragaa haaraa waan hin dhiyeessineef Informal Fallacy dha.\n2. Complex Question: Gaaffii lama akka gaaffii tokkootti walitti makanii gaafachuu ('Maallaqa hatte sana eessa dhoksite?', 'Qormaata hatuu dhiisteettaa?').",
+            "am": "በFallacies of Presumption ውስጥ መነሻዎቹ ሊያረጋግጡት የተነሱትን ነገር አስቀድመው እንደተረጋገጠ አድርገው ይወስዳሉ፦\n1. Begging the Question (Petitio Principii / Circular Reasoning)፦ መደምደሚያውን በሌላ ተመሳሳይ ቃላት በመድገም እንደ መነሻ ማቅረብ ወይም በክብ መከራከር።\n  • ⚠️ ወሳኝ ማስታወሻ፦ Begging the Question በቅርጹ VALID ዲዳክቲቭ ሙግት ቢሆንም፣ አዲስ ማስረጃ ስለማያቀርብ Informal Fallacy ነው!\n2. Complex Question፦ ሁለት ጥያቄዎችን እንደ አንድ ጥያቄ አድርጎ በመጠየቅ መልስ ሰጪውን ማጥመድ ('የሰረቅከውን ገንዘብ የት ደበቅከው?')።"
+          },
+          {
+            "badge": "⚖️ 3. False Dichotomy & 4. Suppressed Evidence",
+            "en": "3. False Dichotomy (False Bifurcation / 'Either-Or' Fallacy): A disjunctive ('Either A or B') argument where the arguer presents two extreme alternatives as if they were the ONLY two possibilities (jointly exhaustive) when in reality a third middle option exists, and then eliminates the undesirable one ('Either you buy me a new iPhone, or you don't love me at all!').\n4. Suppressed Evidence: The arguer deliberately ignores or hides a crucial piece of known evidence that outweighs the presented premises and would force a completely different conclusion (e.g., a car salesperson praising a car's shiny paint while hiding the fact that its engine is cracked; violates the Total Evidence Requirement of Cogency!).",
+            "om": "3. False Dichotomy ('Either-Or' Fallacy): Filannoowwan hedduun osoo jiranii filannoo LAMA QOFA ('Either A or B') akka waan jiruutti dhiyeessanii, isa tokko balleessuun isa kaan dirqisiisuu ('Yookiin iPhone haaraa naaf bitta, yookiin immoo na hin jaallattu!').\n4. Suppressed Evidence: Ragaa murteessaa kan xumura falmichaa guutummaatti jijjiiruu danda'u beekaa dhoksuu (fkn: konkolaataa motora cabaa qabu halluu isaa qofa faarsanii gurguruuf yaaluu).",
+            "am": "3. False Dichotomy ('Either-Or' Fallacy)፦ ብዙ አማራጮች እያሉ ሁለት አማራጮች ብቻ ('ወይ A ወይ B') እንዳሉ አድርጎ በማቅረብ አንዱን ውድቅ ማድረግ።\n4. Suppressed Evidence፦ መደምደሚያውን ሙሉ በሙሉ የሚቀይር ወሳኝ ማስረጃን ሆን ብሎ መደበቅ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap: Both Begging the Question and False Dichotomy are formally VALID deductive structures! They are fallacies because their premises are presumptuous or false!",
+          "om": "🦅 Kiyyoo Qormaataa Risaa: Begging the Question fi False Dichotomy lamaanuu caasaan isaanii Deductive VALID dha! Sababni isaan fallacy ta'aniif ragaan isaanii soba ykn tilmaama ragaa hin qabne waan ta'eefi!",
+          "am": "🦅 የፈተና ወጥመድ፦ Begging the Question እና False Dichotomy በቅርጻቸው VALID ዲዳክቲቭ ሙግቶች ናቸው! ፋላሲ የሚሆኑት መነሻቸው የተሳሳተ ግምት ስለያዘ ነው!"
+        }
+      },
+      {
+        "lesson_id": "ch5_l5",
+        "title": {
+          "en": "Lesson 5: Fallacies of Ambiguity & Grammatical Analogy",
+          "om": "Barnoota 5: Fallacies of Ambiguity fi Grammatical Analogy",
+          "am": "ትምህርት 5፡ የድርብ ትርጉም (Ambiguity) እና የሰዋስው ተመሳሳይነት (Grammatical Analogy) ግድፈቶች"
+        },
+        "real_life_hook": {
+          "en": "🧱 Atoms vs. Humans: 'Every atom in this desk is invisible to the naked eye. Therefore, this desk is invisible to the naked eye!' Moving illegitimately from the parts (atoms) to the whole (desk) is the fallacy of Composition! Reversing it (Whole -> Parts) is Division!",
+          "om": "🧱 Atoomii vs. Minjaala: 'Atoomiin minjaala kana keessa jiru hundi ijaan hin mul'atu. Kanaafuu, minjaalli kun ijaan hin mul'atu!' Amala kutaalee xixiqqoo (parts) irraa gara guutummaa (whole)tti dogoggoraan ce'uun Composition jedhama! Guutummaa irraa gara kutaaleetti ce'uun immoo Division jedhama!",
+          "am": "🧱 አቶም እና ጠረጴዛ፦ 'በዚህ ጠረጴዛ ውስጥ ያለ እያንዳንዱ አቶም በዓይን አይታይም። ስለዚህ ይህ ጠረጴዛ በዓይን አይታይም!' የክፍሎችን (parts) ባህሪ በስህተት ለአጠቃላዩ (whole) መስጠት Composition ይባላል! ከአጠቃላዩ ወደ ክፍሎቹ መውረድ ደግሞ Division ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔀 5.1 Fallacies of Ambiguity: Equivocation vs. Amphiboly",
+            "en": "1. Equivocation: The conclusion of an argument depends on the fact that a SINGLE word or phrase is used in two different senses (lexical ambiguity) within the argument.\n  • Classic Examples (from Chapter 3!): 'Some triangles are obtuse; whatever is obtuse is ignorant; therefore some triangles are ignorant' ('obtuse' shifts from >90° angle to mentally slow); or 'Pride is a deadly sin' (2016 Q2); or 'Alice is crazy' (2014 Q4).\n2. Amphiboly: The arguer misinterprets a statement that is syntactically/grammatically ambiguous (due to a dangling modifier, bad punctuation, or ambiguous pronoun reference) and draws a conclusion based on that faulty interpretation.\n  • Classic Examples: 'The tour guide said that standing by the monument, the palace could easily be seen...' or 'I phoned the museum and the curator said picture taking is permitted...' (typically someone ELSE's ambiguous sentence misinterpreted by the arguer!).",
+            "om": "1. Equivocation: Jechi ykn gaaleen TOKKO falmii tokko keessatti hiika adda addaa lamaan yoo tajaajile (lexical ambiguity).\n  • Fakkeenya: 'Pride' (kabaja hojii vs. cubbuu), 'Crazy' (nama bashannansiisaa vs. dhukkubsataa sammuu), 'Obtuse' (kofa >90° vs. doofaa).\n2. Amphiboly: Himni caasluga (grammar/syntax) bitaacha'aa qabu tokko dogoggoraan hiikamee xumurri yoo irraa fudhatame (yeroo baay'ee hima namni biraa dubbate dogoggoraan hiikkachuu!).",
+            "am": "1. Equivocation፦ በአንድ ሙግት ውስጥ አንድ ቃል ወይም ሐረግ በሁለት የተለያዩ ትርጉሞች (lexical ambiguity) ሲውል (ለምሳሌ፦ 'pride', 'crazy', 'obtuse')።\n2. Amphiboly፦ በሰዋስው አወቃቀር (syntax/grammar) ችግር ምክንያት ሁለት ትርጉም የሚሰጥን ዓረፍተ ነገር በተሳሳተ መንገድ በመተርጎም መደምደሚያ ላይ መድረስ።"
+          },
+          {
+            "badge": "🧩 5.2 Fallacies of Grammatical Analogy: Composition vs. Division",
+            "en": "1. Composition (Parts ➔ Whole): The conclusion depends on the erroneous transference of an attribute from the PARTS of something onto the WHOLE.\n  • Examples: 'Each player on this all-star football team is the best in the league; therefore, this team is the best team in the league' (ignores teamwork!) or 'Sodium and chlorine are poisonous elements; therefore table salt (NaCl) is poisonous.'\n  • ⚠️ Exception (Collective vs. Distributive Predication): Moving from individual members to a class COLLECTIVELY is Composition ('Each flea weighs almost nothing -> all fleas in the world together weigh almost nothing'), whereas moving from every member to the class DISTRIBUTIVELY is Inductive Generalization!\n2. Division (Whole ➔ Parts): The exact reverse of Composition—erroneously transferring an attribute from a WHOLE (or class) onto its PARTS (or individual members).\n  • Examples: 'Haramaya University is a 70-year-old prestigious institution; therefore, every freshman dormitory building at Haramaya is 70 years old' or 'Water (H2O) extinguishes fire; therefore hydrogen and oxygen each extinguish fire.'",
+            "om": "1. Composition (Kutaalee [Parts] ➔ Guutummaa [Whole]): Amala kutaalee xixiqqoo (parts) dogoggoraan gara waan guutuu (whole)tti dabarsuu.\n  • Fakkeenya: 'Taphataan garee kanaa tokko tokkoon isaa ciccimaadha; kanaafuu gareen kun garee cimaadha' ykn 'Soodiyamii fi Kilooriiniin summiidha; kanaafuu ashaboon nyaataa (NaCl) summiidha.'\n2. Division (Guutummaa [Whole] ➔ Kutaalee [Parts]): Faallaa Composition ti—amala waan guutuu (whole) tokkoo dogoggoraan gara kutaalee isaa xixiqqoo (parts)tti dabarsuu.\n  • Fakkeenya: 'Bishaan (H2O) ibidda dhaamsa; kanaafuu Haayidiroojinii fi Oksijiiniin tokko tokkoon isaanii ibidda ni dhaamsu.'",
+            "am": "1. Composition (ከክፍሎች [Parts] ➔ ወደ አጠቃላዩ [Whole])፦ የነጠላ ክፍሎችን ባህሪ በስህተት ለአጠቃላዩ ነገር መስጠት።\n  • ምሳሌ፦ 'ሶዲየም እና ክሎሪን መርዛማ ናቸው፤ ስለዚህ የምግብ ጨው (NaCl) መርዛማ ነው።'\n2. Division (ከአጠቃላዩ [Whole] ➔ ወደ ክፍሎቹ [Parts])፦ የComposition ተቃራኒ—የአጠቃላዩን ነገር ባህሪ በስህተት ለነጠላ ክፍሎቹ መስጠት።\n  • ምሳሌ፦ 'ውኃ (H2O) እሳት ያጠፋል፤ ስለዚህ ሃይድሮጅን እና ኦክስጅን በተናጠል እሳት ያጠፋሉ።'"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Master Matrix for Lesson 5:\n• Single Word shifts meaning = EQUIVOCATION.\n• Bad Grammar/Sentence structure misinterpreted = AMPHIBOLY.\n• Parts -> Whole = COMPOSITION.\n• Whole -> Parts = DIVISION.",
+          "om": "🦅 Furtuu Barnoota 5ffaa:\n• Jechi tokko hiika lamaan = EQUIVOCATION.\n• Himni caasluga jal'aa qabu = AMPHIBOLY.\n• Kutaalee (Parts) -> Guutummaa (Whole) = COMPOSITION.\n• Guutummaa (Whole) -> Kutaalee (Parts) = DIVISION.",
+          "am": "🦅 የትምህርት 5 ቁልፍ፦\n• አንድ ቃል በሁለት ትርጉም = EQUIVOCATION.\n• የዓረፍተ ነገር ሰዋስው መዛባት = AMPHIBOLY.\n• ከክፍሎች (Parts) -> ወደ አጠቃላዩ (Whole) = COMPOSITION.\n• ከአጠቃላዩ (Whole) -> ወደ ክፍሎቹ (Parts) = DIVISION."
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "ch5_m1",
+        "claim": {
+          "en": "Myth #1: 'Straw Man, Red Herring, and Missing the Point are all the exact same fallacy.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Straw Man, Red Herring fi Missing the Point hundinuu fallacy tokkuma.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'Straw Man፣ Red Herring እና Missing the Point ሦስቱም አንድ ዓይነት ፋላሲ ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): They are distinct! (1) Straw Man always involves TWO people and distorts the first person's argument. (2) Red Herring changes the TOPIC/SUBJECT to distract the listener. (3) Missing the Point stays on the same topic, but draws a conclusion that is completely different from what the premises logically point to!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Garaagarummaa ifaa qabu! (1) Straw Man falmii nama biraa jal'isa. (2) Red Herring mata-duree (topic) jijjiira. (3) Missing the Point mata-duree hin jijjiiru, garuu xumura ragichi hin deeggarretti utaala!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ (1) Straw Man የሌላን ሰው ሙግት ያዛባል። (2) Red Herring ርዕሱን ይቀይራል። (3) Missing the Point ርዕሱን ሳይቀይር መነሻዎቹ ወደማያመለክቱት የተሳሳተ መደምደሚያ ይዘላል!"
+        }
+      },
+      {
+        "id": "ch5_m2",
+        "claim": {
+          "en": "Myth #2: 'Composition and Hasty Generalization are identical because both go from small to large.'",
+          "om": "Hubannoo Dogoggoraa #2: 'Composition fi Hasty Generalization lamaanuu xiqqaa irraa gara guddaatti waan deemaniif tokkuma.'",
+          "am": "የተሳሳተ ግንዛቤ #2፡ 'Composition እና Hasty Generalization ሁለቱም ከትንሽ ወደ ትልቅ ስለሚሄዱ አንድ ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Hasty Generalization goes from a small sample of members to ALL members DISTRIBUTIVELY ('This one sheep is white -> every sheep is white'). Composition goes from the PARTS to the WHOLE COLLECTIVELY ('Each sheep weighs less than 50 kg -> the whole flock of 10,000 sheep together weighs less than 50 kg')!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Hasty Generalization iddattoo xiqqoo irraa gara miseensota hundaa tokko tokkoon (distributively) deema. Composition garuu kutaalee (parts) irraa gara qaama guutuu (whole collectively)tti deema!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Hasty Generalization ከጥቂት ናሙና ወደ እያንዳንዱ አባል (distributively) ይሄዳል። Composition ግን ከክፍሎቹ (parts) ወደ አጠቃላይ አካሉ (whole collectively) ይሄዳል!"
+        }
+      },
+      {
+        "id": "ch5_m3",
+        "claim": {
+          "en": "Myth #3: 'Every argument that says \"we have found no evidence of X, therefore X does not exist\" commits the fallacy of Appeal to Ignorance.'",
+          "om": "Hubannoo Dogoggoraa #3: 'Falmiin \"ragaan X hin argamne, kanaafuu X hin jiru\" jedhu hundi Appeal to Ignorance hojjeta.'",
+          "am": "የተሳሳተ ግንዛቤ #3፡ '\"ስለ X ምንም ማስረጃ አልተገኘም፣ ስለዚህ X የለም\" የሚል ማንኛውም ሙግት Appeal to Ignorance ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Remember the 2 Exceptions! If a qualified team conducts a thorough, careful investigation where X WOULD have been detected if it existed (e.g., searching a dog thoroughly for fleas), concluding X isn't there is a strong inductive inference, NOT Appeal to Ignorance! The second exception is the courtroom rule: 'Innocent until proven guilty.'",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Haala addaa 2n yaadadhu! (1) Ogeeyyiin qorannoo gadi fagoo gaggeessanii wanti barbaadame sun yoo dhibe fallacy MITI. (2) Mana murtiitti 'hanga yakki irratti mirkanaa'utti qulqulluudha' jechuunis fallacy MITI!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ 2ቱን ልዩ ሁኔታዎች አስታውስ! (1) ብቁ ባለሙያዎች ጥልቅ ምርመራ አድርገው ነገሩ ካልተገኘ ፋላሲ አይደለም። (2) በፍርድ ቤት ወንጀለኛነቱ እስካልተረጋገጠ ነፃ ነው የሚለውም ፋላሲ አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Accident vs. Hasty Generalization",
+        "prompt": {
+          "en": "Why is Hasty Generalization called 'Converse Accident'? State the direction of reasoning for each.",
+          "om": "Hasty Generalization maaliif 'Converse Accident' jedhama? Kallattii lamaan isaanii ibsi.",
+          "am": "Hasty Generalization ለምን 'Converse Accident' ተባለ? የሁለቱንም አቅጣጫ ግለጽ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Accident moves from a GENERAL rule and misapplies it to an atypical SPECIFIC case (General -> Atypical Specific). Hasty Generalization (Converse Accident) moves in the exact reverse direction: from an atypical SPECIFIC sample to a GENERAL rule (Atypical Specific -> General)!",
+          "om": "✅ Accident seera WALIIGALAA (General) fudhatee haala addaa DHUUNFAA (Atypical Specific) irratti dogoggoraan hojiirra oolcha. Hasty Generalization (Converse Accident) immoo faallaa isaa: iddattoo DHUUNFAA xiqqoo irraa gara seera WALIIGALAATTI utaala!",
+          "am": "✅ Accident ከአጠቃላይ ሕግ (General) ተነስቶ በማይመለከተው ልዩ ሁኔታ (Atypical Specific) ላይ ይተገብራል። Hasty Generalization (Converse Accident) ደግሞ በተቃራኒው ከጥቂት የተለየ ናሙና (Specific) ተነስቶ ወደ አጠቃላይ ድምዳሜ (General) ይዘላል!"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: The 3 Varieties of Ad Hominem",
+        "prompt": {
+          "en": "Name and distinguish the 3 forms of Argument Against the Person (Ad Hominem).",
+          "om": "Gosoota Argument Against the Person (Ad Hominem) 3n maqaa dhahiitii garaagarummaa isaanii ibsi.",
+          "am": "የArgument Against the Person (Ad Hominem) 3 ዓይነቶችን ጥቀስና ልዩነታቸውን አስረዳ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Ad Hominem Abusive: Directly insulting the person's character/intelligence. (2) Ad Hominem Circumstantial: Attacking the person's job, group, or self-interest ('You only say that because you're a priest/politician'). (3) Tu Quoque ('You too'): Dismissing their argument by accusing them of doing the same thing (hypocrisy).",
+          "om": "✅ (1) Ad Hominem Abusive: Kallattiin namicha arrabsuu. (2) Ad Hominem Circumstantial: Hojii ykn faayidaa namichaa tuttuquu. (3) Tu Quoque ('Atis akkasuma'): 'Ofii keetii osoo hojjettuu akkamiin na gorsita?' jechuun fakkeessummaan himachuu.",
+          "am": "✅ (1) Ad Hominem Abusive፦ ግለሰቡን በቀጥታ መሳደብ። (2) Ad Hominem Circumstantial፦ የሰውየውን ሥራ ወይም የግል ጥቅም መጥቀስ። (3) Tu Quoque ('አንተስ ብትሆን')፦ ሰውየውን በግብዝነት መክሰስ።"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #3: Equivocation vs. Amphiboly",
+        "prompt": {
+          "en": "Both Equivocation and Amphiboly are Fallacies of Ambiguity. How do you tell them apart on an exam?",
+          "om": "Equivocation fi Amphiboly lamaanuu Fallacies of Ambiguity jalatti argamu. Qormaata irratti akkamiin addaan baasta?",
+          "am": "Equivocation እና Amphiboly ሁለቱም የAmbiguity ፋላሲዎች ናቸው። በፈተና ላይ እንዴት ትለያቸዋለህ?"
+        },
+        "ideal_answer": {
+          "en": "✅ Equivocation turns on the double meaning of a SINGLE word or phrase ('pride', 'crazy', 'obtuse', 'bank'). Amphiboly turns on the clumsy GRAMMAR/SYNTAX of an entire sentence (dangling modifiers or unclear pronouns like 'they' or 'it') usually spoken by someone else and misinterpreted by the arguer.",
+          "om": "✅ Equivocation hiika lama kan JECHA TOKKOO ('pride', 'crazy', 'bank') irratti hundaa'a. Amphiboly immoo dogoggora CAASLUGAA (grammar/syntax) hima guutuu tokkoo irratti hundaa'a.",
+          "am": "✅ Equivocation በአንድ ነጠላ ቃል ('pride', 'crazy', 'bank') ሁለት ትርጉም ላይ ይመሠረታል። Amphiboly ግን በሙሉ ዓረፍተ ነገር የሰዋስው አወቃቀር (grammar/syntax) ብዥታ ላይ ይመሠረታል።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "chapter": {
+    "chapter_number": 7,
+    "course_code": "ANTH 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 7: Indigenous Knowledge Systems (IKS)",
+      "om": "Yuunitii 7: Sirna Beekumsa Aadaa (IKS)",
+      "am": "ዩኒት 7፡ አገር በቀል የዕውቀት ሥርዓቶች (IKS)"
+    },
+    "mission": {
+      "en": "Master the definition of Indigenous Knowledge, how it is transmitted (orally, imitation, demonstration), its importance in cost-effective sustainable development, and the threats it faces from modernization and industrialization.",
+      "om": "Hiika Beekumsa Aadaa, akkamitti akka darbu (afaaniin, ilaaluun), faayidaa isaa misooma itti fufiinsa qabuuf, fi balaa ammayyummaa irraa isa mudatu sirriitti hubadhu.",
+      "am": "የአገር በቀል ዕውቀትን ትርጉም፣ እንዴት እንደሚተላለፍ (በቃል፣ በማየት)፣ ለዘላቂ ልማት ያለውን ወጪ-ቆጣቢ ጠቀሜታ፣ እና ከዘመናዊነትና ኢንዱስትሪ መስፋፋት የሚገጥመውን አደጋ በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Haramaya Final Exams test how IKS is distinguished from other knowledge (it is rooted within cultural traditions and transmitted through imitation/demonstration) and its role in development (providing cost-effective and sustainable mechanisms for poverty reduction).",
+      "om": "Qormaanni Final Haramaayaa akkamitti IKS beekumsa biroo irraa akka adda ta'e (aadaa keessatti hundeeffamee, afaaniin/ilaaluun darba) fi faayidaa isaa misoomaaf (baasii xiqqaadhaan hiyyummaa hir'isuu) gaafata.",
+      "am": "የሐረማያ ፋይናል ፈተና IKS ከሌሎች ዕውቀቶች እንዴት እንደሚለይ (በባሕል ውስጥ የዳበረ እና በማየት/በተግባር የሚተላለፍ መሆኑን) እና ለልማት ያለውን ጠቀሜታ (ለድህነት ቅነሳ ወጪ-ቆጣቢና ዘላቂ መፍትሔ መስጠቱን) ይጠይቃል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🧠",
+        "title_en": "1. Indigenous Knowledge: Definition, Transmission & Role in Development",
+        "title_om": "1. Beekumsa Aadaa: Hiika, Akkamitti Akka Darbu fi Gahee Misooma Keessatti",
+        "title_am": "1. አገር በቀል ዕውቀት፦ ትርጉም፣ መተላለፊያ መንገዶች እና በልማት ውስጥ ያለው ሚና"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test",
+      "question": {
+        "en": "How do indigenous knowledge systems contribute to development?",
+        "om": "Sirnoonni beekumsa aadaa misoomaaf akkamitti gumaachu?",
+        "am": "አገር በቀል የዕውቀት ሥርዓቶች ለልማት እንዴት አስተዋጽኦ ያደርጋሉ?"
+      },
+      "options": [
+        "A) It provides locally irrelevant solutions for the community",
+        "B) It provides low-cost approaches with backward and inefficient development programs.",
+        "C) It helps to identify cost-effective and sustainable mechanisms for poverty reduction.",
+        "D) Indigenous knowledge has no relation with social and economic development."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! Indigenous knowledge provides culturally appropriate, cost-effective, and sustainable mechanisms for poverty reduction and development (Source 1759 Q18 = C).",
+        "om": "✅ Deebii Sirrii: C! Beekumsi aadaa mala baasii xiqqaadhaan itti fufiinsa qabuun hiyyummaa hir'isuuf gargaara.",
+        "am": "✅ ትክክለኛ መልስ፡ C! አገር በቀል ዕውቀት ለድህነት ቅነሳና ለልማት ወጪ-ቆጣቢና ዘላቂ መፍትሔዎችን ይሰጣል።"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "anth_ch7_l1",
+        "title": {
+          "en": "Lesson 1: Indigenous Knowledge Systems (IKS)",
+          "om": "Barnoota 1: Sirna Beekumsa Aadaa (IKS)",
+          "am": "ትምህርት 1፡ አገር በቀል የዕውቀት ሥርዓቶች (IKS)"
+        },
+        "real_life_hook": {
+          "en": "Long before modern science, local communities developed complex knowledge systems about medicine, agriculture, and ecology. This Indigenous Knowledge is passed down orally and through practice.",
+          "om": "Saayinsii ammayyaa dura, hawaasni naannoo beekumsa wal-xaxaa waa'ee qorichaa, qonnaa fi uumamaa qabu ture. Beekumsi aadaa kun afaanii fi shaakalaan dhalootaa dhalootatti darba.",
+          "am": "ከዘመናዊ ሳይንስ ከረጅም ጊዜ በፊት፣ የአካባቢ ማኅበረሰቦች ስለ ሕክምና፣ ግብርና እና ሥነ-ምህዳር ጥልቅ ዕውቀት አዳብረዋል። ይህ አገር በቀል ዕውቀት በቃልና በተግባር ከትውልድ ትውልድ ይተላለፋል።"
+        },
+        "key_points": [
+          {
+            "badge": "🧠 7.1-7.5 Characteristics and Erosion of IKS",
+            "en": "• **What is IK?** Indigenous knowledge is rooted within the cultural traditions of the community, transmitted orally, through imitation and demonstration (Source 1759 Q17 = D).\n• **Role in Development:** It is highly valuable because it identifies cost-effective, sustainable, and locally appropriate mechanisms for poverty reduction and agriculture.\n• **Erosion of IKS:** The spread of modernization and industrialization severely threatens the preservation and continued development of indigenous knowledge systems (Source 1756 T/F Q2 = True).",
+            "om": "• **IK Maali?** Beekumsa aadaa hawaasaa keessatti hundeeffame, afaaniin ykn ilaaluun dhalootatti darbu.\n• **Misooma Keessatti:** Baasii xiqqaadhaan hiyyummaa hir'isuuf tooftaa itti fufiinsa qabu kenna.\n• **Balaa IKS:** Babal'inni ammayyummaa fi industirii beekumsa aadaa badiisaaf saaxila.",
+            "am": "• **IKS ምንድን ነው?** በማኅበረሰቡ ባሕል ውስጥ የዳበረ፣ በቃልና በማየት/በተግባር የሚተላለፍ ዕውቀት ነው።\n• **በልማት ውስጥ ያለው ሚና፦** ለድህነት ቅነሳ ወጪ-ቆጣቢና ዘላቂ መፍትሔዎችን ይሰጣል።\n• **የIKS መጥፋት፦** የዘመናዊነትና የኢንዱስትሪ መስፋፋት አገር በቀል ዕውቀቶችን አደጋ ላይ ይጥላቸዋል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "Remember that Indigenous peoples possess a total sum of knowledge and skills that distinguish them, but 'indigenous' is a cultural/historical concept, NOT a biological one!",
+          "om": "Ummanni aadaa beekumsa fi dandeettii adda isaan taasisan qabu, garuu 'indigenous' yaada aadaa/seenaati malee kan baayoloojii miti!",
+          "am": "አገር በቀል (Indigenous) ሕዝቦች የሚለዩአቸው ዕውቀትና ክህሎት አላቸው፤ ነገር ግን 'አገር በቀል' የሚለው ጽንሰ-ሐሳብ ባህላዊ/ታሪካዊ እንጂ ባዮሎጂካዊ አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Definition & Transmission of IKS)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) Define Indigenous Knowledge Systems (IKS). (2) How is indigenous knowledge traditionally transmitted across generations?",
+          "om": "(1) Beekumsa Aadaa (IKS) jechuun maal? (2) Beekumsi kun dhaloota irraa dhalootatti akkamitti darba?",
+          "am": "(1) አገር በቀል የዕውቀት ሥርዓት (IKS) ምን እንደሆነ ግለጽ። (2) አገር በቀል ዕውቀት ከትውልድ ወደ ትውልድ በባህላዊ መንገድ የሚተላለፈው እንዴት ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **IKS:** The unique, traditional, local knowledge existing within and developed around the specific conditions of women and men indigenous to a geographic area.\n(2) Transmitted **orally**, through demonstration, imitation, folklore, and active daily practice.",
+          "om": "✅ (1) **IKS:** Beekumsa naannoo fi aadaa uummata tokkoo kan haala qabatamaa naannoo irratti hundaa'e.\n(2) **Afaaniin**, gochaan agarsiisuun, fi sheekkoon darba.",
+          "am": "✅ (1) **IKS፦** በአንድ የተወሰነ አካባቢ በሚኖሩ ሰዎች ዘንድ የተፈጠረና የዳበረ ልዩ፣ ባህላዊና አካባቢያዊ የዕውቀት ሥርዓት።\n(2) **በቃል**፣ በተግባር በማሳየት፣ በመተግበር እና በባህላዊ ተረቶች ይተላለፋል።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Why Scientists Value IKS)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a classmate why agricultural researchers in Ethiopia are documenting traditional terracing (*Konso*) and seed selection practices.",
+          "om": "Qorattoonni qonnaa maaliif daagaa Konso fi filannoo sanyii aadaa qoratu?",
+          "am": "የግብርና ተመራማሪዎች የኮንሶን እርከን ሥራና ባህላዊ የዘር አመራረጥ ዘዴዎችን ለምን እንደሚያጠኑ ለክፍል ጓደኛህ አስረዳ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Because IKS practices like Konso terracing have proven resilient against soil erosion and drought for centuries without expensive machinery or chemicals, offering sustainable ecological solutions.",
+          "om": "✅ Daagaan Konso lafti akka hin dhiqamne fi hongee dandamachuuf jaarraawwan hedduuf milkaa'ina waan agarsiiseef qorattoonni irraa baratu.",
+          "am": "✅ የኮንሶ እርከን ሥራ ለዘመናት የአፈር መሸርሸርንና ድርቅን በዘላቂነት በመከላከል ረገድ ከፍተኛ ውጤት ያስመዘገበ ተፈጥሮአዊ ጥበብ በመሆኑ ነው።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Combating IKS Erosion)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Identify 3 major factors causing the erosion of indigenous knowledge systems in Ethiopia today and propose 2 preservation strategies.",
+          "om": "Sababoota 3n beekumsi aadaa akka badu taasisan eerii furmaata 2 kenni.",
+          "am": "በኢትዮጵያ ውስጥ ለአገር በቀል ዕውቀት መጥፋት ምክንያት የሆኑ 3 ምክንያቶችን በመጥቀስ 2 የመፍትሔ ሐሳቦችን አቅርብ።"
+        },
+        "ideal_answer": {
+          "en": "✅ **Factors:** (1) Rapid urban sprawl, (2) Lack of written documentation as elders pass away, (3) Formal education stigmatizing local traditions.\n**Strategies:** (1) Digital documentation of herbal medicine and folklore, (2) Integrating community elders into school curriculum.",
+          "om": "✅ **Sababoota:** (1) Babal'ina magaalaa, (2) Barreeffamaan dhabamuu, (3) Barnootni ammayyaa aadaa tuffachuu.\n**Furmaata:** (1) Beekumsa qoricha aadaa galmeessuu, (2) Barnoota idilee keessatti jaarsolii hirmaachisuu.",
+          "am": "✅ **ምክንያቶች፦** (1) ፈጣን የከተሞች መስፋፋት፣ (2) ሽማግሌዎች ሲሞቱ ዕውቀቱ በጽሑፍ አለመሰነዱ፣ (3) ዘመናዊ ትምህርት ባህልን ማጣጣሉ።\n**መፍትሔዎች፦** (1) የባህል ሕክምናዎችንና ዕውቀቶችን በዲጂታል መዝግቦ መያዝ፣ (2) የሀገር ሽማግሌዎችን በትምህርት ሥርዓት ውስጥ ማሳተፍ።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "anth_ch7_m1",
+        "claim": {
+          "en": "Myth #1: The concept of \"Indigenous\" is a biological and genetic categorization of human populations.",
+          "om": "Hubannoo Dogoggoraa #1: Yaad-rimeen \"Indigenous\" ramaddii baayoloojii fi dhiiga sanyiitiin murtaa'a.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ \"አገር በቀል\" (Indigenous) የሚለው ጽንሰ-ሐሳብ በሰው ልጅ ባዮሎጂያዊና ጀነቲካዊ ምደባ ላይ የተመሠረተ ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Direct exam priority from Haramaya exams! \"Indigenous\" is a cultural and historical concept, NOT a biological one. It refers to historical continuity, attachment to ancestral land, and distinct social institutions.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Haramaayaa irraa! \"Indigenous\" yaad-rimee aadaa fi seenaati malee kan baayoloojii miti. Qubsuma lafa abbootii fi sirna hawaasaa irratti hundaa'a.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሐረማያ ፈተና ዋና ቁልፍ! \"አገር በቀል\" የሚለው ቃል ባህላዊና ታሪካዊ ጽንሰ-ሐሳብ እንጂ ባዮሎጂያዊ አይደለም። ከትውልድ መሬትና ከማኅበራዊ ተቋማት ጋር ያለውን ታሪካዊ ቀጣይነት ያመለክታል።"
+        }
+      },
+      {
+        "id": "anth_ch7_m2",
+        "claim": {
+          "en": "Myth #2: Indigenous Knowledge Systems (IKS) are superstitious and provide no empirical value for modern development.",
+          "om": "Hubannoo Dogoggoraa #2: Beekumsi aadaa (IKS) amantii bu'uura hin qabne waan ta'eef misooma ammayyaatiif faayidaa hin qabu.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ አገር በቀል የዕውቀት ሥርዓቶች (IKS) አጉል እምነቶች ስለሆኑ ለዘመናዊ ልማት ምንም ዓይነት ተግባራዊ ፋይዳ የላቸውም።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): IKS is highly cost-effective, environmentally sustainable, and empirically tested over centuries. International organizations now combine IKS with scientific techniques for soil conservation, herbal medicine, and seed preservation.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): IKS baasii xiqqaan, naannoo osoo hin miadhin kan hojjetuudha. Qorannoon ammayyaa qoricha aadaa fi eegumsa biyyoo keessatti IKS fayyadama.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ አገር በቀል ዕውቀት በዘመናት የተፈተነ፣ አነስተኛ ወጪ የሚጠይቅና ለአካባቢ ጥበቃ ተስማሚ ነው። ዛሬ በዘመናዊ አፈር ጥበቃና ባህላዊ ሕክምና ውስጥ ከሳይንስ ጋር ተቀናጅቶ ጥቅም ላይ ይውላል።"
+        }
+      },
+      {
+        "id": "anth_ch7_m3",
+        "claim": {
+          "en": "Myth #3: Rapid globalization, industrialization, and formal education naturally preserve and strengthen indigenous knowledge systems.",
+          "om": "Hubannoo Dogoggoraa #3: Babal'inni induustrii fi barnoota ammayyaa beekumsa aadaa (IKS) ni eega, ni cimsa.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ የኢንዱስትሪ መስፋፋት፣ ግሎባላይዜሽንና ዘመናዊ ትምህርት አገር በቀል ዕውቀትን በተፈጥሮ ይጠብቃሉ እንዲሁም ያጠናክራሉ።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Uncritical globalization and standardized education often devalue local oral heritage, leading to rapid erosion of traditional ecological and medical wisdom as elders pass away without documentation.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Babal'inni ammayyaa beekumsa aadaa afaaniin darbu daran miidha; jaarsoliin beekumsa qaban osoo hin barreeffamin yoo du'an beekumsi sun ni bada.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ያልተጠና ግሎባላይዜሽንና ዘመናዊነት የአገር በቀል ዕውቀት ዋነኛ ጠንቆች ናቸው፤ ሽማግሌዎች የያዙት የቃል ዕውቀት ሳይሰነድ ሲቀር ዕውቀቱ አብሮ ይከስማል።"
+        }
+      }
+    ]
+  }
+}

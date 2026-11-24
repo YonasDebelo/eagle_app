@@ -1,0 +1,228 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 2: The Geology of Ethiopia and the Horn",
+      "om": "Boqonnaa 2: Ji'ooloojii Itoophiyaa fi Gaafa Afrikaa (Geology of Ethiopia & the Horn)",
+      "am": "ምዕራፍ 2፡ የኢትዮጵያና የአፍሪካ ቀንድ ጂኦሎጂ (Geology of Ethiopia & the Horn)"
+    },
+    "mission": {
+      "en": "Master Indirect Geological Clues (Geophysics, Geochemistry, Geochronology), Alfred Wegener's Continental Drift Theory (4 Evidences), Endogenic vs. Exogenic Forces, the Geological Time Scale (Eon > Era > Period > Epoch), Relative vs. Radiometric Half-Life Dating (Carbon-14 vs. Potassium-Argon), the 4 Geological Eras of Ethiopia (Precambrian, Paleozoic, Mesozoic, Cenozoic), Quaternary Deposits, and Ethiopia's 3 Greenstone Mineral Belts.",
+      "om": "Mala Ji'ooloojii (Geophysics, Geochemistry, Geochronology), Continental Drift Theory Alfred Wegener (Ragaawwan 4n), Humnoota Endogenic vs. Exogenic, Geological Time Scale (Eon > Era > Period > Epoch), Herrega Half-Life (Carbon-14 vs. Potassium-Argon), Jaarraawwan Ji'ooloojii 4n (Precambrian, Paleozoic, Mesozoic, Cenozoic), Quaternary Deposits fi Greenstone Belts 3n sirriitti hubadhu.",
+      "am": "የጂኦሎጂ ጥናት ዘዴዎችን፣ የአልፍሬድ ቬጀነርን የአህጉራት መንሸራተት ንድፈ-ሐሳብ (4ቱ ማስረጃዎች)፣ ውስጣዊና ውጫዊ ኃይሎችን (Endogenic vs. Exogenic)፣ የጂኦሎጂ የጊዜ ሰሌዳን፣ የዕድሜ መለኪያ ዘዴዎችን (Half-life ስሌት)፣ 4ቱን የጂኦሎጂ ዘመናት (Precambrian, Paleozoic, Mesozoic, Cenozoic) እና 3ቱን የማዕድን ቀበቶዎች (Greenstone belts) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 2 is the #1 heaviest chapter on the Haramaya University Geography Midterm Exam (accounting for 45% to 55% of all questions)! Every HU Midterm tests the Radiometric Half-Life calculation, Endogenic vs. Exogenic odd-one-out, the 4 Eras (Precambrian Basement/Metallic rocks, Paleozoic Denudation where rocks are rare, Mesozoic Adigrat/Hintalo/Upper Sandstone age & thickness, and Cenozoic Uplifting/Trap Lava/Rift Valley/Quaternary Deposits), and the 3 Greenstone Belts (like Yubdo Platinum)!",
+      "om": "Boqonnaan 2 qormaata Mid Ji'ograafii Yuunivarsiitii Haramaayaa keessaa %45 hanga %55 qabata! Herrega Half-life, garaagarummaa Endogenic fi Exogenic, Jaarraawwan 4n (Precambrian, Paleozoic, Mesozoic, Cenozoic), Adigrat vs. Upper Sandstone, fi Yubdo Platinum qormaata hunda irratti deddeebi'anii dhufu!",
+      "am": "ምዕራፍ 2 በሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ሚድ ፈተና ከ45% እስከ 55% የሚሆነውን ድርሻ የሚይዝ ዋነኛ ምዕራፍ ነው! የHalf-life ስሌት፣ የEndogenic እና Exogenic ልዩነት፣ 4ቱ ዘመናት፣ የአዲግራትና የላይኛው አሸዋ ድንጋይ ዕድሜና ውፍረት፣ እንዲሁም የዩብዶ ፕላቲነም በየዓመቱ የሚጠየቁ ናቸው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌋",
+        "title_en": "1. Geology Clues, Wegener's Continental Drift (4 Evidences) & Endogenic vs. Exogenic Forces",
+        "title_om": "1. Ji'ooloojii, Continental Drift (Ragaa 4n) fi Endogenic vs. Exogenic Forces",
+        "title_am": "1. ጂኦሎጂ፣ የአህጉራት መንሸራተት (4 ማስረጃዎች) እና Endogenic vs. Exogenic ኃይሎች"
+      },
+      {
+        "icon": "⏳",
+        "title_en": "2. Geological Time Scale (Eon > Era > Period > Epoch) & Radiometric Half-Life Math",
+        "title_om": "2. Geological Time Scale (Eon > Era > Period > Epoch) fi Herrega Half-Life",
+        "title_am": "2. የጂኦሎጂ የጊዜ ሰሌዳ እና የሬዲዮሜትሪክ Half-Life ስሌት"
+      },
+      {
+        "icon": "🪨",
+        "title_en": "3. Precambrian (Basement/25%), Paleozoic (Denudation) & Mesozoic (3 Sedimentary Layers/25%)",
+        "title_om": "3. Precambrian (25%), Paleozoic (Denudation) fi Mesozoic (Baqqaana 3n / 25%)",
+        "title_am": "3. ፕሪካምብሪያን (25%)፣ ፓሊዮዞይክ (Denudation) እና ሜሶዞይክ (3ቱ ደለል አለቶች / 25%)"
+      },
+      {
+        "icon": "💎",
+        "title_en": "4. Cenozoic Era (50%: Uplift, Rift Valley, Quaternary Deposits) & 3 Greenstone Mineral Belts",
+        "title_om": "4. Cenozoic Era (50%: Uplift, Rift Valley, Deposits) fi Greenstone Belts 3n",
+        "title_am": "4. ሴኖዞይክ ዘመን (50%፦ Uplift, Rift Valley, Deposits) እና 3ቱ የማዕድን ቀበቶዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Midterm 1 Q1 — Half-Life Calculation!)",
+      "question": {
+        "en": "On the Haramaya University Geography Midterm Exam (Part III, Question 1), a calculation problem asked: 'Assume that a rock is formed with 3,000 atoms of a radioactive parent element, but has only 375 radioactive parent atoms today. If the half-life is 1,000,000 years, how old is the rock?'",
+        "om": "Qormaata Mid Ji'ograafii Yuunivarsiitii Haramaayaa (Kutaa III, Gaaffii 1) irratti: 'Dhagaan tokko yeroo uumamu atoomota 3,000 qaba ture; har'a garuu atoomota 375 qofatu keessatti hafe. Half-life elementichaa waggaa 1,000,000 yoo ta'e, umuriin dhagaa kanaa waggaa meeqa?'",
+        "am": "በሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ሚድ ፈተና (ክፍል 3፣ ጥያቄ 1) ላይ፦ 'አንድ አለት ሲፈጠር 3,000 የሬዲዮአክቲቭ አቶሞች ነበሩት፤ ዛሬ ግን 375 አቶሞች ብቻ ቀርተውታል። የንጥረ ነገሩ ግማሽ ዕድሜ (half-life) 1,000,000 ዓመት ከሆነ፣ የአለቱ ዕድሜ ስንት ዓመት ነው?'"
+      },
+      "options": [
+        "A) 1,000,000 years",
+        "B) 2,000,000 years",
+        "C) 3,000,000 years",
+        "D) 4,000,000 years"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (3,000,000 years — Official HU Answer Key = C)! Here is the 10-second Eagle step-by-step:\n• Start = 3,000 atoms\n• After 1st half-life: 3,000 ÷ 2 = 1,500 atoms\n• After 2nd half-life: 1,500 ÷ 2 = 750 atoms\n• After 3rd half-life: 750 ÷ 2 = 375 atoms!\nThat is **3 half-lives** × 1,000,000 years = **3,000,000 years**!",
+        "om": "✅ Deebii Sirrii: C (Waggaa 3,000,000)! Adeemsa salphaa:\n• Jalqaba = 3,000\n• Half-life 1ffaa: 3,000 ÷ 2 = 1,500\n• Half-life 2ffaa: 1,500 ÷ 2 = 750\n• Half-life 3ffaa: 750 ÷ 2 = 375!\nKanaafuu **Half-life 3** × waggaa 1,000,000 = **Waggaa 3,000,000**!",
+        "am": "✅ ትክክለኛ መልስ፡ C (3,000,000 ዓመታት)! ቀላል ስሌት፦\n• መጀመሪያ = 3,000 አቶሞች\n• ከ1ኛው half-life በኋላ፦ 3,000 ÷ 2 = 1,500\n• ከ2ኛው half-life በኋላ፦ 1,500 ÷ 2 = 750\n• ከ3ኛው half-life በኋላ፦ 750 ÷ 2 = 375!\nስለዚህ **3 half-lives** × 1,000,000 ዓመት = **3,000,000 ዓመታት**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch2_l1",
+        "title": {
+          "en": "Lesson 1: Geology Clues, Continental Drift & Endogenic vs. Exogenic Forces",
+          "om": "Barnoota 1: Ji'ooloojii, Continental Drift fi Humnoota Endogenic vs. Exogenic",
+          "am": "ትምህርት 1፡ ጂኦሎጂ፣ የአህጉራት መንሸራተት እና ውስጣዊና ውጫዊ ኃይሎች"
+        },
+        "real_life_hook": {
+          "en": "🧩 Identify the Odd One Out (HU Midterm 1 Q16 & Midterm 2 Q15): On Midterm 1 Q16, the options were: *A. Weathering, B. Degradation, C. Faulting, D. Deposition*. On Midterm 2 Q15, the options were: *A. Erosion, B. Orogenesis, C. Mass transportation, D. Weathering*. Why are **Faulting** and **Orogenesis** the odd ones out? Because they are **Endogenic (Internal) forces**, whereas Weathering, Erosion, Mass transfer, and Deposition are **Exogenic (External/Geomorphic) forces**!",
+          "om": "🧩 Kamtu Adda? (Qormaata Mid HU 1 Q16 fi Mid 2 Q15): *Weathering, Erosion, Mass transfer, fi Deposition* humnoota ALAA (**Exogenic / Geomorphic processes**) yoo ta'an, *Volcanism, Folding, Faulting, Orogenesis, fi Epeirogenesis* immoo humnoota KEESSOO (**Endogenic processes**) dha!",
+          "am": "🧩 ልዩ የሆነውን ለይ! (የሚድ ፈተና 1 Q16 እና ሚድ 2 Q15)፦ *Weathering, Erosion, Mass transfer እና Deposition* ውጫዊ ኃይሎች (**Exogenic / Geomorphic processes**) ሲሆኑ፣ *Volcanism, Folding, Faulting, Orogenesis እና Epeirogenesis* ግን ውስጣዊ ኃይሎች (**Endogenic processes**) ናቸው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌍 2.1 Geology Indirect Clues & Alfred Wegener's Continental Drift Theory",
+            "en": "• Focus of Geology (HU Mid 1 Q4 = All of the above!): Earth science studying the evolution of the Earth, the materials of which it is made, and the processes acting upon them (events in the remote past and features far beneath the surface).\n• 3 Indirect Methods in Geology (Page 12):\n  1. Geophysics: Studying earthquake (seismic) waves that penetrate deep beneath the surface.\n  2. Geochemistry: Analyzing detailed chemical composition of rocks to find their origin.\n  3. Geochronology: Finding the ages of rocks using radioactive elements.\n• Continental Drift Theory (Proposed by **Australian Climatologist Alfred Wegener**):\n  - All continents were once bunched into a single supercontinent called **Pangaea** ➔ split into **Gondwanaland** (which **Africa** was part of — HU Mid 3 T/F Q3!) and **Laurasia**.\n  - Wegener's 4 Principal Evidences (HU Mid 2 Q14):\n    1. Fit of the continents: Opposing coastlines fit together like a puzzle.\n    2. Match of mountain belts and rock types: Reassembling Pangaea aligns mountains in West Africa, North America, Greenland, and Western Europe.\n    3. Distribution of fossils: Linked patterns of plant and animal fossils across separate continents.\n    4. Paleoclimates: Rocks formed 200 million years ago in India, Australia, South America, and southern Africa all show evidence of continental glaciation.",
+            "om": "• Mala Kallattii Hin Taane 3n (Indirect Clues): **Geophysics** (dhimbiilaa kirkira lafaa / earthquake waves), **Geochemistry** (qabiyyee keemikaalaa dhagaa), fi **Geochronology** (umurii dhagaa safaruu).\n• Continental Drift Theory (**Alfred Wegener** — qorataa qilleensaa Awustiraaliyaa):\n  - Ardiileen dur ardii guddoo tokko (**Pangaea**) turan ➔ gara **Gondwanaland** (kan **Afrikaan** keessatti argamtu!) fi **Laurasia**tti qoodaman.\n  - Ragaawwan Wegener 4n: (1) Fit of the continents, (2) Match of mountain belts & rock types, (3) Distribution of fossils, (4) Paleoclimates.",
+            "am": "• 3ቱ ቀጥተኛ ያልሆኑ የጂኦሎጂ ጥናት ዘዴዎች፦ **Geophysics** (የመሬት መንቀጥቀጥ ሞገዶችን ማጥናት)፣ **Geochemistry** (የአለቶችን ኬሚካላዊ ይዘት መመርመር) እና **Geochronology** (በሬዲዮአክቲቭ ንጥረ ነገሮች የአለቶችን ዕድሜ ማወቅ)።\n• የአህጉራት መንሸራተት ንድፈ-ሐሳብ (**አልፍሬድ ቬጀነር** — አውስትራሊያዊ የአየር ንብረት ተመራማሪ)፦\n  - አህጉራት በሙሉ **Pangaea** የሚባል አንድ ግዙፍ አህጉር ነበሩ ➔ ወደ **Gondwanaland** (**አፍሪካ** የምትገኝበት!) እና **Laurasia** ተከፈሉ።\n  - 4ቱ የቬጀነር ማስረጃዎች፦ (1) የአህጉራት ቅርጽ መገጣጠም (Fit of continents)፣ (2) የተራራ ሰንሰለቶችና የአለት ዓይነቶች መመሳሰል፣ (3) የቅሪተ አካላት ስርጭት (Fossils) እና (4) የጥንት የአየር ንብረት ማስረጃ (Paleoclimates)።"
+          },
+          {
+            "badge": "🌋 2.2 Endogenic (Internal) vs. Exogenic (External / Geomorphic) Processes",
+            "en": "• 1. Internal Processes (Endogenic Forces — Build Structural & Volcanic Landforms):\n  - Volcanic activity (volcanism).\n  - Tectonic processes:\n    • Folding (bending of rock layers).\n    • Faulting (fracturing/cracking — responsible for the formation of the **Rift Valley**! HU Mid 3 Q8).\n    • Orogenesis (mountain building).\n    • Epeirogenesis (slow rising and sinking of the landmass).\n• 2. External Processes (Exogenic / Geomorphic Processes — Modify, Roughen & Lower Landforms):\n  - Weathering, Mass transfer (mass wasting/transportation), Erosion, and Deposition (degradation & aggradation).\n  - ⚠️ HU Midterm 3 T/F Q7 Trap: 'Weathering is an internal process' = **FALSE!** Weathering is an **EXTERNAL (Exogenic)** process!",
+            "om": "• 1. Endogenic (Internal) Processes (Teessuma lafaa ijaaru):\n  - Volcanism, Folding, **Faulting** (Sulula Qiinxamaa / Rift Valley kan uume!), **Orogenesis** (gaara ijaaruu), fi **Epeirogenesis** (suuta ol-ka'uu fi gadi-lixuu lafaa).\n• 2. Exogenic (External / Geomorphic) Processes (Teessuma lafaa diigu/sirreessu):\n  - **Weathering, Mass transfer, Erosion, fi Deposition**.",
+            "am": "• 1. Endogenic (ውስጣዊ) ሂደቶች (መልክዓ ምድርን ይገነባሉ)፦\n  - እሳተ ገሞራ (Volcanism)፣ መታጠፍ (Folding)፣ መሰንጠቅ (**Faulting** — **ስምጥ ሸለቆን/Rift Valley** የፈጠረ!)፣ **Orogenesis** (ተራራ መፈጠር) እና **Epeirogenesis** (የመሬት ቀስ ብሎ መውጣትና መስጠም)።\n• 2. Exogenic (ውጫዊ / Geomorphic) ሂደቶች፦\n  - **Weathering, Mass transfer, Erosion እና Deposition**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice the module's exact wording on Page 13 (tested on HU Midterm 3 Q18): *'The external (exogenic) processes are geomorphic processes.'* While endogenic forces build mountains/plateaus, **Epeirogenesis** specifically occurred during the **Mesozoic Era** (and Cenozoic uplift), and **Faulting** formed the **Rift Valley**!",
+          "om": "🦅 Furtuu Qormaataa: **Faulting** = Rift Valley uume | **Orogenesis** = Precambrian | **Denudation** = Paleozoic | **Epeirogenesis** = Mesozoic!",
+          "am": "🦅 የፈተና ቁልፍ፦ **Faulting** = ስምጥ ሸለቆን ፈጠረ | **Orogenesis** = Precambrian | **Denudation** = Paleozoic | **Epeirogenesis** = Mesozoic!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch2_l2",
+        "title": {
+          "en": "Lesson 2: Geological Time Scale & Age Dating Techniques (Relative vs. Absolute)",
+          "om": "Barnoota 2: Geological Time Scale fi Mala Umurii Dhagaa Safaruu",
+          "am": "ትምህርት 2፡ የጂኦሎጂ የጊዜ ሰሌዳ እና የአለቶች ዕድሜ መለኪያ ዘዴዎች"
+        },
+        "real_life_hook": {
+          "en": "⏳ Potassium-Argon vs. Carbon-14 (HU Midterm 1 Fill-in Q5 & Midterm 3 Q16): On Haramaya Midterm 1, Fill-in-the-blank Q5 asked: *'______ is the best technique to determine the age of minerals/rocks.'* Official HU Answer Key: **Potassium-Argon technique** (because Potassium-40 is abundant in rock minerals like micas, feldspars, and hornblendes)! And why does Potassium-Argon fail if a rock is heated above **125°C (257°F)**? Because argon gas leaks out, resetting the clock to the last heating episode!",
+          "om": "⏳ Potassium-Argon vs. Carbon-14 (Qormaata Mid HU 1 Q5): Umurii albuudaa fi dhagaa (minerals/rocks) safaruuf malli filatamaan **Potassium-Argon technique** dha! Garuu dhagichi ho'a **125°C (257°F)** ol yoo qunname gaasiin Argon waan keessaa bahuuf (leakage) dogoggora uuma!",
+          "am": "⏳ ፖታሲየም-አርጎን እና ካርቦን-14 (የሚድ ፈተና 1 Q5)፦ የአለቶችንና የማዕድናትን ዕድሜ ለመለካት ምርጡ ዘዴ **Potassium-Argon technique** ነው! ነገር ግን አለቱ ከ**125°C (257°F)** በላይ ሙቀት ካገኘው አርጎን ስለሚወጣ (leakage) የመጨረሻውን የሙቀት ጊዜ ብቻ ያሳያል!"
+        },
+        "key_points": [
+          {
+            "badge": "⏳ 2.3 The Geological Time Scale (Earth Age, Earliest Life & 4 Time Units)",
+            "en": "• Earth's Age vs. Earliest Life (HU Midterm 2 Q16!):\n  - Earth formed: approximately **4.5 billion years ago**.\n  - Earliest forms of life originated: approximately **3.5 billion years ago**.\n• The 4 Time Units (From LONGEST to SHORTEST — HU Midterm 2 Q17!):\n  👉 **Eon ➔ Era ➔ Period ➔ Epoch** (Eon is the largest unit; Epoch is the smallest unit!).\n• The 4 Eras & Their Life Forms:\n  1. Precambrian Era (4.5 billion – 600 million years ago): Covers **5/6th (83%)** of Earth's history; span before complex life.\n  2. Paleozoic Era (600 – 225 million years ago — 'Ancient Life'): **Age of Invertebrates** (fish and first land animals/forests; Permian saw greatest extinction).\n  3. Mesozoic Era (225 – 70 million years ago — 'Middle Life'): **Age of Reptiles** (Dinosaurs & birds; divided into **Triassic, Jurassic, and Cretaceous** periods — on HU Mid 1 Q6, 'Tertiary' is the odd one out because Tertiary belongs to Cenozoic!).\n  4. Cenozoic Era (70 million years ago – Present — 'Recent Life'): **Age of Mammals** (divided into **Tertiary** and **Quaternary** periods).",
+            "om": "• Umurii Lafaa vs. Jalqaba Lubbuu (Mid 2 Q16):\n  - Lafti kan uumamte: waggaa **biliyoona 4.5 (4.5 billion)** dura.\n  - Lubbuun jalqabaa (earliest life): waggaa **biliyoona 3.5 (3.5 billion)** dura.\n• Tartiiba Yeroo DHEERAA irraa gara GABAABAATTI (Mid 2 Q17):\n  👉 **Eon ➔ Era ➔ Period ➔ Epoch**.\n• Jaarraawwan (Eras) 4n:\n  1. **Precambrian**: Seenaa lafaa keessaa **5/6ffaa** qabata.\n  2. **Paleozoic** ('Ancient Life'): Bara lafee-dhabeeyyii (**Age of Invertebrates**).\n  3. **Mesozoic** ('Middle Life'): Bara munyuuqtootaa (**Age of Reptiles** / Dinosaurs). Kutaalee 3: **Triassic, Jurassic, Cretaceous** (Mid 1 Q6 irratti 'Tertiary' adda!).\n  4. **Cenozoic** ('Recent Life'): Bara hoosiftootaa (**Age of Mammals**). Kutaalee 2: **Tertiary fi Quaternary**.",
+            "am": "• የምድር ዕድሜ እና የሕይወት መጀመሪያ (Mid 2 Q16)፦\n  - ምድር የተፈጠረችው፦ ከ**4.5 ቢሊዮን ዓመታት** በፊት።\n  - የመጀመሪያዎቹ ሕያዋን ፍጡራን የታዩት፦ ከ**3.5 ቢሊዮን ዓመታት** በፊት።\n• ከረጅሙ ወደ አጭሩ የጊዜ ቅደም ተከተል (Mid 2 Q17)፦\n  👉 **Eon ➔ Era ➔ Period ➔ Epoch**።\n• 4ቱ ዘመናት (Eras)፦\n  1. **Precambrian**፦ የምድርን ታሪክ **5/6ኛ** ይሸፍናል።\n  2. **Paleozoic** ('ጥንታዊ ሕይወት')፦ **Age of Invertebrates**።\n  3. **Mesozoic** ('መካከለኛ ሕይወት')፦ **Age of Reptiles** (ዳይኖሰሮች)። በ3 ወቅቶች (Periods) ይከፈላል፦ **Triassic, Jurassic, Cretaceous** (በMid 1 Q6 ላይ 'Tertiary' ልዩ ነው!)።\n  4. **Cenozoic** ('የቅርብ ጊዜ ሕይወት')፦ **Age of Mammals** (በ**Tertiary** እና **Quaternary** ይከፈላል)።"
+          },
+          {
+            "badge": "☢️ Relative Dating vs. Absolute (Radiometric) Dating",
+            "en": "• 1. Relative Dating (Gives comparative age — which rock is older/younger, NOT exact numbers — HU Mid 3 Q16!):\n  - Method 1: Index fossils unique to a specific geologic period.\n  - Method 2: Law of Superposition ('What is on top of the older rocks?' — younger rock layers sit on top of older rock layers).\n• 2. Absolute / Radiometric Dating (Discovered in 1896 — gives exact age in numbers using half-life decay):\n  - Formula: Remaining fraction after $n$ half-lives = $(1/2)^n$. Age = $n \\times \\text{Half-Life}$.\n  - Technique A: **Carbon-14** (Half-life = **5,730 years**; used for organic remains).\n  - Technique B: **Potassium-Argon (K-40)** (Used widely for dating rocks/minerals because K-40 is abundant in micas, feldspars, and hornblendes. Problem: Argon gas leaks if rock is heated above **125°C / 257°F**).",
+            "om": "• 1. Relative Dating: Dhagaa kamtu angafa/quxisuudha (comparative age) jedha malee lakkoofsa hin kennu (Mid 3 Q16!).\n• 2. Absolute / Radiometric Dating (1896): Lakkoofsaan umurii sirrii kenna:\n  - **Carbon-14**: Half-life = **waggaa 5,730**.\n  - **Potassium-Argon**: Dhagaa fi albuuda (micas, feldspars, hornblendes) safaruuf filatamaadha (ho'a **125°C** olitti Argon ni baqata).",
+            "am": "• 1. Relative Dating፦ የትኛው አለት እንደሚበልጥ ወይም እንደሚያንስ በንጽጽር (comparative age) ያሳያል እንጂ በቁጥር አይገልጽም (Mid 3 Q16!)።\n• 2. Absolute / Radiometric Dating (1896)፦ በHalf-life አማካኝነት ትክክለኛውን ዕድሜ በቁጥር ይሰጣል፦\n  - **Carbon-14**፦ ግማሽ ዕድሜው **5,730 ዓመት** ነው።\n  - **Potassium-Argon**፦ አለቶችንና ማዕድናትን ለመለካት ምርጡ ዘዴ ነው (ከ**125°C** በላይ ሙቀት ካገኘው ግን አርጎን ይወጣል)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Look at HU Midterm 3 Q16: *'Which is INCORRECT about absolute dating?'* ➔ *'C. It is a method used to date comparative age of rocks and fossils.'* Comparative age is **Relative Dating**, NOT Absolute Dating!",
+          "om": "🦅 Furtuu Qormaataa (Mid 3 Q16): 'Comparative age' kan safaru **Relative Dating** dha malee Absolute Dating miti!",
+          "am": "🦅 የፈተና ቁልፍ (Mid 3 Q16)፦ 'Comparative age' (ንጽጽራዊ ዕድሜ) የሚለካው **Relative Dating** እንጂ Absolute Dating አይደለም!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch2_l3",
+        "title": {
+          "en": "Lesson 3: Precambrian, Paleozoic & Mesozoic Eras in Ethiopia",
+          "om": "Barnoota 3: Jaarraawwan Precambrian, Paleozoic fi Mesozoic Itoophiyaa Keessatti",
+          "am": "ትምህርት 3፡ የፕሪካምብሪያን፣ የፓሊዮዞይክ እና የሜሶዞይክ ዘመናት በኢትዮጵያ"
+        },
+        "real_life_hook": {
+          "en": "🪨 Two Guaranteed HU Midterm Traps (Adigrat vs. Hintalo vs. Upper Sandstone & Precambrian Outcrops):\n1. **HU Midterm 1 Q15:** Why is *'B. Hintalo limestone is formed by the regression of the sea'* FALSE? Because **Adigrat sandstone** and **Hintalo limestone** were formed during the **TRANSGRESSION (invasion)** of the sea, while **Upper sandstone** was formed during the **REGRESSION (retreat)** of the sea!\n2. **HU Midterm 3 Q15:** Where are Precambrian basement rocks NOT exposed? **Ogaden lowlands** (Ogaden is covered by Mesozoic marine sediments)!",
+          "om": "🪨 Kiyyoo Qormaata Mid HU Lama:\n1. **Mid 1 Q15**: **Adigrat sandstone** fi **Hintalo limestone** yeroo galaanni lafa liqimsu (**Transgression**) uumaman; **Upper sandstone** immoo yeroo galaanni duubatti deebi'u (**Regression**) uumame! Kanaafuu 'Hintalo limestone regression'dhaan uumame' kan jedhu **SOBA**!\n2. **Mid 3 Q15**: Dhagaan Precambrian eessatti mul'ataa MITI? **Ogaden lowlands** (Ogaden dhagaa Mesozoic tiin uwwifame)!",
+          "am": "🪨 ሁለት የማይቀሩ የሚድ ፈተና ወጥመዶች፦\n1. **Mid 1 Q15**፦ **Adigrat sandstone** እና **Hintalo limestone** የተፈጠሩት ባሕሩ ወደ የብስ ሲገባ (**Transgression**) ሲሆን፣ **Upper sandstone** ደግሞ ባሕሩ ሲያፈገፍግ (**Regression**) ነው! ስለዚህ 'Hintalo limestone በRegression ተፈጠረ' የሚለው **ሐሰት** ነው!\n2. **Mid 3 Q15**፦ የፕሪካምብሪያን አለቶች የማይታዩት የት ነው? **በኦጋዴን ዝቅተኛ ቦታዎች (Ogaden lowlands)**!"
+        },
+        "key_points": [
+          {
+            "badge": "⛰️ 2.4.1 Precambrian Era (4.5B–600M yrs) & 2.4.2 Paleozoic Era (600M–225M yrs)",
+            "en": "• 1. Precambrian Era (Covers 5/6th of Earth's history; rocks cover **25%** of Ethiopia's surface):\n  - Major Geologic Event: **Orogenesis** (intense folding + intrusive igneous activity) forming gigantic mountain ranges, followed by long periods of denudation that reduced them to near-level (peneplained) surfaces.\n  - Rock Type: **Crystalline Basement Complex Rocks** (metamorphic rocks formed by heat/pressure) — host Ethiopia's **METALLIC MINERALS** (gold, platinum, tantalum — HU Mid 3 Q11!).\n  - Where Exposed in Ethiopia (25% of land — HU Mid 2 Q19 & Mid 3 Q15):\n    • North: Western lowlands, northern and central Tigray.\n    • West: Gambella, Benishangul-Gumuz (Metekel and Asossa), western Gojjam, western Wellega, Illuababora, Abay gorge.\n    • South: Guji, southern Omo, parts of southern Bale and Borena.\n    • East: Eastern Hararghe. (NOT in Ogaden lowlands!).\n• 2. Paleozoic Era (Lasted 375 million years):\n  - Major Geologic Process: **Intense and prolonged Denudation (erosion)** of the gigantic Precambrian mountains, reducing them to an undulating **peneplained surface** with residual features called **inselbergs**.\n  - ⚠️ HU Midterm 1 T/F Q4 & Midterm 2 Q21: Because sediments were transported outside Ethiopia (southward to Africa and eastward to the sea), **rock formation in Ethiopia is RARELY observed during the Paleozoic Era**!",
+            "om": "• 1. Precambrian Era (Uwwisa lafa Itoophiyaa **25%**):\n  - Taatee Ijoo: **Orogenesis** (intense folding + intrusive igneous activity) ➔ gaarreen gurguddoo uume.\n  - Gosa Dhagaa: **Crystalline Basement Complex (Metamorphic) Rocks** — madda **Albuudota Sibiilaa (Metallic Minerals)** Itoophiyaati!\n  - Iddoo itti mul'atu: Tigray, Metekel, Asossa, Wellega, Illuababora, Abay gorge, Guji, South Omo, Bale, Borena, fi Eastern Hararghe (Ogaden keessa HIN jiru!).\n• 2. Paleozoic Era:\n  - Taatee Ijoo: **Denudation & Peneplanation** (gaarreen Precambrian haramanii lafa diriiraa fi **inselbergs** uuman).\n  - ⚠️ Qormaata Mid 1 T/F Q4 & Mid 2 Q21: Itoophiyaa keessatti bara **Paleozoic** dhagaan haaraan hin uumamne jechuun ni danda'ama (**rocks are rare**)!",
+            "am": "• 1. Precambrian Era (የኢትዮጵያን **25%** መሬት ይሸፍናል)፦\n  - ዋና ክስተት፦ **Orogenesis** (ከፍተኛ መታጠፍና ውስጣዊ የእሳተ ገሞራ እንቅስቃሴ)።\n  - የአለት ዓይነት፦ **Crystalline Basement Complex (Metamorphic) Rocks** — የኢትዮጵያ **የብረታ ብረት ማዕድናት (Metallic Minerals)** መገኛ ነው!\n  - የሚታይባቸው ቦታዎች፦ ትግራይ፣ መተከል፣ አሶሳ፣ ወለጋ፣ ኢሉአባቦራ፣ ዓባይ ሸለቆ፣ ጉጂ፣ ደቡብ ኦሞ፣ ባሌ፣ ቦረና እና ምሥራቅ ሐረርጌ (በኦጋዴን ግን አይገኝም!)።\n• 2. Paleozoic Era፦\n  - ዋና ክስተት፦ **Denudation & Peneplanation** (የፕሪካምብሪያን ተራሮች ተሸርሽረው ሜዳማ መሬትና **inselbergs** ተፈጠሩ)።\n  - ⚠️ የሚድ ፈተና ወጥመድ፦ በኢትዮጵያ ውስጥ በ**Paleozoic** ዘመን የተፈጠሩ አለቶች እጅግ ብርቅ (rare) ናቸው!"
+          },
+          {
+            "badge": "🌊 2.4.3 Mesozoic Era (225M–70M yrs): Epeirogenesis & The 3 Sedimentary Layers",
+            "en": "• Major Geologic Process: Alternate slow sinking and rising of the landmass (**Epeirogenesis** — HU Mid 1 Q14 Trap! Slow rising/sinking is Mesozoic, NOT Precambrian!), tilting the land eastward (lower in SE, higher in NW).\n• Phase 1 — Subsidence & Sea Transgression (Late Triassic to Jurassic): Land sank slowly ➔ sea invaded from Somalia/Ogaden northwestward ➔ deposited sand first, then mud/shale, gypsum, and lime (from decaying marine life — giving Mesozoic rocks the greatest potential for **OIL AND GAS deposits**!).\n• Phase 2 — Uplift & Sea Regression (Upper Jurassic to Cretaceous): Land rose slowly ➔ sea retreated southeastward ➔ deposited clay, silt, gypsum, shale, and upper sands.\n• The 3 Major Mesozoic Sedimentary Layers (Cover **25%** of Ethiopia; from BOTTOM/Oldest to TOP/Youngest):\n  1. **Adigrat (Lower) Sandstone** (Bottom — formed during sea transgression).\n  2. **Hintalo Limestone** (Middle — formed during deep sea stay/transgression).\n  3. **Upper Sandstone** (Top — laid over Hintalo limestone during sea regression).\n• 🚨 High-Yield Age & Thickness Rule (HU Midterm 1 Q15!):\n  - **Adigrat Sandstone:** **OLDER and THICKER in the Southeast**, and becomes younger and thinner northwestward (because the sea invaded from the SE first!).\n  - **Upper Sandstone:** **THICKER and YOUNGER (Upper Cretaceous) in the Southeast**, while in the Northwest it is **OLDER and THINNER** (because the sea retreated from the NW first and stayed longest in the SE!).",
+            "om": "• Taatee Ijoo Mesozoic: **Epeirogenesis** (suuta gadi-lixuu fi ol-ka'uu lafaa — Mid 1 Q14!).\n• Baqqaana Dhagaa Sedimentary 3n (Uwwisa lafaa **25%**; madda **Boba'aa fi Gaasii / Oil & Gas**):\n  1. **Adigrat (Lower) Sandstone** (Jala — yeroo galaanni seenu / Transgression uumame).\n  2. **Hintalo Limestone** (Gidduu — Transgression keessa uumame).\n  3. **Upper Sandstone** (Irra — yeroo galaanni deebi'u / Regression uumame).\n• 🚨 Seera Umurii fi Furdiinaa (Mid 1 Q15!):\n  - **Adigrat Sandstone**: Kibba-Baha (Southeast) irratti **HANGAFA (Older) fi FURDAA (Thicker)** dha!\n  - **Upper Sandstone**: Kibba-Baha (Southeast) irratti **QUXISUU (Younger) fi FURDAA (Thicker)** dha; Kaaba-Dhiha (Northwest) irratti immoo **HANGAFA (Older) fi QALLAA (Thinner)** dha!",
+            "am": "• የሜሶዞይክ ዋና ክስተት፦ **Epeirogenesis** (የመሬት ቀስ ብሎ መስጠምና መውጣት — Mid 1 Q14!)።\n• 3ቱ የሜሶዞይክ ደለል አለቶች (የኢትዮጵያን **25%** ይሸፍናሉ፤ የ**ነዳጅና የተፈጥሮ ጋዝ** መገኛ ናቸው)፦\n  1. **Adigrat (Lower) Sandstone** (ከታች — ባሕሩ ሲገባ / Transgression የተፈጠረ)።\n  2. **Hintalo Limestone** (መካከል — በTransgression የተፈጠረ)።\n  3. **Upper Sandstone** (ከላይ — ባሕሩ ሲያፈገፍግ / Regression የተፈጠረ)።\n• 🚨 የዕድሜና የውፍረት ወርቃማ ሕግ (Mid 1 Q15!)፦\n  - **Adigrat Sandstone**፦ በደቡብ ምሥራቅ (Southeast) **ትልቅ/ጥንታዊ (Older) እና ወፍራም (Thicker)** ነው!\n  - **Upper Sandstone**፦ በደቡብ ምሥራቅ (Southeast) **ወጣት (Younger) እና ወፍራም (Thicker)** ሲሆን፣ በሰሜን ምዕራብ (Northwest) ግን **ጥንታዊ (Older) እና ቀጭን (Thinner)** ነው!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice that BOTH sandstones (Adigrat and Upper) are **THICKER in the Southeast** (because the sea stayed longest in the SE), but their ages flip: in the Southeast, **Adigrat is OLDER** whereas **Upper Sandstone is YOUNGER**!",
+          "om": "🦅 Furtuu Qormaataa: Dhagaan lamaanuu (Adigrat fi Upper Sandstone) Kibba-Baha (Southeast) irratti **FURDAA (Thicker)** dha; garuu Southeast irratti **Adigrat = OLDER**, **Upper Sandstone = YOUNGER**!",
+          "am": "🦅 የፈተና ቁልፍ፦ ሁለቱም የአሸዋ ድንጋዮች በደቡብ ምሥራቅ (Southeast) **ወፍራም (Thicker)** ናቸው፤ ነገር ግን በደቡብ ምሥራቅ **Adigrat = OLDER (ጥንታዊ)** ሲሆን **Upper Sandstone = YOUNGER (ወጣት)** ነው!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch2_l4",
+        "title": {
+          "en": "Lesson 4: Cenozoic Era (50% of Ethiopia) & The 3 Greenstone Mineral Belts",
+          "om": "Barnoota 4: Jaarraa Cenozoic (50%) fi Greenstone Mineral Belts 3n",
+          "am": "ትምህርት 4፡ የሴኖዞይክ ዘመን (50%) እና 3ቱ የማዕድን ቀበቶዎች (Greenstone Belts)"
+        },
+        "real_life_hook": {
+          "en": "🏆 4 Direct Haramaya Midterm Questions From This Lesson:\n1. **Midterm 1 T/F Q3:** *'The whole Arabo-Ethiopian landmass was pushed up in blocks as one mass and the greatest uplift occurred in central Ethiopia during the Mesozoic era.'* ➔ **FALSE!** That massive uplift (up to 2,000m during the Eocene epoch) happened in the **CENOZOIC Era (Tertiary Period)**, not Mesozoic!\n2. **Midterm 1 Fill-in Q2:** Recent volcanic activities after the formation of the Rift Valley = **Quaternary Volcanism (Aden Volcanics)**!\n3. **Midterm 1 Q9:** *'Glacio-fluvial deposits — deposition on sea-invaded area'* is **FALSE** (Glacio-fluvial is on high mountains like Bale and Kaka; sea-invaded is Coastal/Marine!).\n4. **Midterm 1 Q20:** Where is the **Yubdo Platinum mine** found? **C. The Western and South-western greenstone belt**!",
+          "om": "🏆 Gaaffilee Qormaata Mid HU 4 Barnoota Kana Keessaa Ba'an:\n1. **Mid 1 T/F Q3**: Ol-ka'iinsi guddaan lafa Arabo-Ethiopian (hanga 2,000m) kan uumame bara **CENOZOIC (Tertiary)** keessa malee Mesozoic miti (FALSE)!\n2. **Mid 1 Fill-in Q2**: Dhohinsi volkaanoo dhihoo erga Rift Valley uumamee booda ta'e = **Quaternary Volcanism (Aden Volcanics)**!\n3. **Mid 1 Q9**: Glacio-fluvial deposits gaarreen gurguddoo (Bale & Kaka) irratti argama malee qarqara galaanaa miti!\n4. **Mid 1 Q20**: **Yubdo Platinum mine** eessatti argama? **C. The Western and South-western greenstone belt**!",
+          "am": "🏆 ከዚህ ትምህርት በቀጥታ የወጡ 4 የሐረማያ ሚድ ፈተና ጥያቄዎች፦\n1. **Mid 1 T/F Q3**፦ የአረቦ-ኢትዮጵያ መሬት ከፍተኛ መነሳት (እስከ 2,000 ሜትር) የተከሰተው በ**CENOZOIC (Tertiary)** ዘመን እንጂ በMesozoic አይደለም (ሐሰት)!\n2. **Mid 1 Fill-in Q2**፦ ከስምጥ ሸለቆ መፈጠር በኋላ የተካሄደ የቅርብ ጊዜ እሳተ ገሞራ = **Quaternary Volcanism (Aden Volcanics)**!\n3. **Mid 1 Q9**፦ Glacio-fluvial deposits በከፍተኛ ተራሮች (ባሌና ካካ) ላይ እንጂ በባሕር ዳርቻ አይገኝም!\n4. **Mid 1 Q20**፦ የ**ዩብዶ ፕላቲነም (Yubdo Platinum)** ማዕድን የት ይገኛል? **C. The Western and South-western greenstone belt**!"
+        },
+        "key_points": [
+          {
+            "badge": "🌋 2.4.4 Cenozoic Era (70M yrs – Present; Covers 50% of Ethiopia): 3 Major Events",
+            "en": "• Event A — Uplifting of the Arabo-Ethiopian Landmass & Outpouring of Trap Series Lava (Tertiary Period):\n  - Pushed up in blocks as one mass (greatest uplift in **Central Ethiopia**, reaching **2,000m** during the **Eocene epoch**).\n  - Fractures poured out immense floods of basaltic lava (**Trappean / Trap Series lava**, over 1,000m thick in North Central Highlands) BEFORE the Rift Valley was formed.\n• Event B — Formation of the Rift Valley (Tertiary Period — Plate Tectonics):\n  - Lateral movement of the crust in opposite directions produced **tensional forces** ➔ parallel fractures (**faults**) ➔ central block collapsed.\n  - Began in Late Oligocene/Miocene (Red Sea trough), with major African Rift & Gulf of Aden rifting in the **Miocene Epoch**.\n  - Length: Great East African Rift = **7,200 km** total (Palestine-Jordan to Malawi-Mozambique), **5,600 km** in Africa, and **1,700 km** in Eritrea & Ethiopia. Widest part = **Afar Triangle** (200–300 km wide, Kobar Sink at **-125m**).\n  - 4 Structural Effects of the Rift Valley (HU Mid 1 Q17 Trap!):\n    1. Divides the Ethiopian Plateau into two.\n    2. Separates the Arabian landmass from the African landmass.\n    3. Causes the formation of the Dead Sea, Red Sea, and Gulf of Aden troughs.\n    4. Creates basins/fault depressions for Rift Valley lakes.\n    (⚠️ It did NOT separate Africa from South America — that was Mesozoic continental drift!).\n• Event C — Quaternary Volcanism (Aden Volcanics) & Quaternary Deposition (Pluvial Rains):\n  - **Aden Volcanics**: Recent volcanic activities AFTER the Rift Valley formed (limited to Rift Valley floor & south of Lake Tana). Includes active volcanoes (**Erta Ale** = most active in Ethiopia, Dubi, Afrera) and semi-dormant cones (Fantale, Boseti-Gouda, Aletu, Chebbi).\n  - **5 Types of Quaternary Deposits** (HU Mid 1 Q9 & Mid 3 Q23–24):\n    a) **Lacustrine deposits**: On former lakebeds and swampy depressions.\n    b) **Fluvial deposits**: On the banks of rivers and floodplains.\n    c) **Glacio-fluvial deposits**: On high mountains such as **Bale and Kaka Mountains**.\n    d) **Aeolian deposits**: Windblown deposits.\n    e) **Coastal and marine deposits**: On sea-invaded and sea-covered places.",
+            "om": "• Taateewwan Cenozoic 3n (Uwwisa lafa Itoophiyaa **50%**):\n  1. **Uplifting & Trap Series Lava** (Tertiary — Eocene epoch keessa Central Ethiopia hanga 2,000m ol-ka'e; Trap lava uume).\n  2. **Formation of the Rift Valley** (Tensional forces + Faulting; dheerinni 7,200 km [Afrikaa 5,600 km; Itoophiyaa fi Ertiraa 1,700 km]).\n     - ⚠️ Mid 1 Q17: Rift Valley Afrikaa fi Arabiyaa addaan baase malee Afrikaa fi Ameerikaa Kibbaa (South America) addaan HIN baasne!\n  3. **Quaternary Volcanism (Aden Series — Erta Ale)** fi **Quaternary Deposits 5n**:\n     - **Lacustrine** (lafa haroo durii), **Fluvial** (qarqara lagaa), **Glacio-fluvial** (gaarreen Bale fi Kaka), **Aeolian** (bubbee/windblown), fi **Coastal/Marine** (qarqara galaanaa).",
+            "am": "• የሴኖዞይክ 3ቱ ዋና ክስተቶች (የኢትዮጵያን **50%** መሬት ይሸፍናል)፦\n  1. **የአረቦ-ኢትዮጵያ መሬት መነሳትና የTrappean ላቫ መፍሰስ** (በEocene ወቅት በመካከለኛው ኢትዮጵያ እስከ 2,000 ሜትር ተነሳ)።\n  2. **የስምጥ ሸለቆ መፈጠር (Rift Valley)** (በTensional ኃይሎችና በFaulting፤ አጠቃላይ ርዝመቱ 7,200 ኪ.ሜ [በአፍሪካ 5,600 ኪ.ሜ፣ በኢትዮጵያና ኤርትራ 1,700 ኪ.ሜ])።\n     - ⚠️ Mid 1 Q17 ወጥመድ፦ ስምጥ ሸለቆ አፍሪካንና ዓረብን ለየ እንጂ አፍሪካን ከደቡብ አሜሪካ አልለየም!\n  3. **Quaternary Volcanism (Aden Series — ኤርታ አሌ)** እና **5ቱ የQuaternary ክምችቶች**፦\n     - **Lacustrine** (በቀድሞ ሐይቆች ወለል)፣ **Fluvial** (በወንዝ ዳርቻ)፣ **Glacio-fluvial** (በባሌና ካካ ከፍተኛ ተራሮች)፣ **Aeolian** (በነፋስ የተጓጓዘ) እና **Coastal/Marine** (በባሕር ዳርቻ)።"
+          },
+          {
+            "badge": "💎 2.5 Rock & Mineral Resources and The 3 Greenstone Belts (Page 25–28)",
+            "en": "• Key Mineral Facts:\n  - **Gold:** Mined from Benishangul-Gumuz (Metekel) and Adola (primary mines: **Lega-dembi**, Sakoro, Dermi-dama).\n  - **Platinum:** **Yubdo area in Wellega** is the ONLY active Ethiopian Platinum mine!\n  - **Tantalum:** **Kenticha Tantalum mine** in Adola (southern Ethiopia, >17,000 metric tons).\n  - **Lignite (Coal):** Nedjo (Wellega) and Chilga (Gonder) inter-bedded between Trappean lava.\n  - **Gemstones (Quality Opal):** Wadla and Dalanta woredas (North Wello).\n  - **Potash:** Danakil (Dallol Depression) in Afar.\n• The 3 Major Greenstone Belts of Ethiopia (Page 28 — HU Midterm 1 Q20!):\n  1. **The Western and South-western Greenstone Belt:** Hosts **Yubdo Platinum**, primary gold (Dul, Tulu-Kape, Oda-Godere, Akobo), Bikilal/Chago iron deposits, and Benishangul-Gumuz marble.\n  2. **The Southern Greenstone Belt (Adola Belt):** Hosts **Lega-dembi & Sakaro primary gold**, **Kenticha & Meleka columbo-tantalite (tantalum)**, and Adola nickel.\n  3. **The Northern Greenstone Belt (Tigray):** Hosts primary gold of Terakemti, Adi-Zeresenay, Nirague, and base metals of Terer and Tsehafiemba.",
+            "om": "• Albuudota Ijoo fi **Greenstone Belts 3n** (Mid 1 Q20!):\n  1. **Western & South-western Greenstone Belt**: **Yubdo Platinum (Wellega)**, warqii (Tulu-Kape, Dul, Akobo), fi sibiila Bikilal.\n  2. **Southern Greenstone Belt (Adola Belt)**: Warqii **Lega-dembi fi Sakaro**, fi Tantalum **Kenticha**.\n  3. **Northern Greenstone Belt (Tigray)**: Warqii Terakemti, Adi-Zeresenay fi Nirague.",
+            "am": "• ዋና ዋና ማዕድናት እና **3ቱ የGreenstone ቀበቶዎች** (Mid 1 Q20!)፦\n  1. **Western & South-western Greenstone Belt**፦ **የዩብዶ ፕላቲነም (Yubdo Platinum - ወለጋ)**፣ የቱሉ ካፔና አኮቦ ወርቅ፣ የቢቂላል ብረት።\n  2. **Southern Greenstone Belt (Adola Belt)**፦ የ**ለገደምቢና ሳካሮ ወርቅ**፣ የ**ቀንቲቻ ታንታለም (Kenticha Tantalum)**።\n  3. **Northern Greenstone Belt (Tigray)**፦ የተራከምቲ እና ዓዲ ዘርአሰናይ ወርቅ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Chronology Key (HU Midterm 1 Q7): Order of formation in Ethiopia from OLDEST to YOUNGEST:\n1. **Crystalline basement rocks** (Precambrian - 25%)\n2. **Sandstones & Limestones** (Mesozoic - 25%)\n3. **Trap Series Lava & Rift Valley** (Cenozoic Tertiary)\n4. **Rivers, Lakes & Aden Volcanics** (Cenozoic Quaternary — occurred LATER than all others, making **C. Rivers and lakes** / **A. Rift Valley** the most recent on Midterm 1 Q7)!",
+          "om": "🦅 Tartiiba Uumamaa (Hangafa irraa gara Quxisuutti — Mid 1 Q7):\n1. Crystalline rocks (Precambrian) ➔ 2. Sandstones & Limestones (Mesozoic) ➔ 3. Trap Lava & Rift Valley (Tertiary) ➔ 4. Rivers, Lakes & Aden Volcanics (Quaternary)!",
+          "am": "🦅 የአፈጣጠር ቅደም ተከተል (ከጥንታዊው ወደ ቅርቡ — Mid 1 Q7)፦\n1. Crystalline rocks (Precambrian) ➔ 2. Sandstones & Limestones (Mesozoic) ➔ 3. Trap Lava & Rift Valley (Tertiary) ➔ 4. Rivers, Lakes & Aden Volcanics (Quaternary)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch2_m1",
+        "claim": {
+          "en": "Myth #1: 'The Paleozoic Era was responsible for the formation of major rocks in Ethiopia.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Jaarraan Paleozoic uumama dhagaa gurguddoo Itoophiyaatiif sababa ture.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የፓሊዮዞይክ ዘመን በኢትዮጵያ ውስጥ ለዋና ዋና አለቶች መፈጠር ምክንያት ነበር።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Tested directly on Haramaya Midterm 1 True/False Question 4 and Midterm 2 Question 21! The Paleozoic Era was dominated by intense **denudation (erosion)** where sediments were carried outside Ethiopia; therefore, **rocks belonging to the Paleozoic Era are RARE in Ethiopia**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Mid HU 1 T/F Q4 fi Mid 2 Q21 irratti gaafatameera! Bara Paleozoic hojii **denudation (harama lafaa)** qofatu ture; kanaafuu Itoophiyaa keessatti dhagaan bara Paleozoic **baay'ee xiqqaadha (rare)**!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሐረማያ ሚድ ፈተና 1 T/F Q4 እና ሚድ 2 Q21 ላይ የተጠየቀ ወጥመድ ነው! የፓሊዮዞይክ ዘመን የመሸርሸር (**denudation**) ዘመን ስለነበር በኢትዮጵያ ውስጥ የዚህ ዘመን አለቶች **እጅግ ብርቅ (rare)** ናቸው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Rock Coverage Percentages & Era Matching",
+        "prompt": {
+          "en": "What percentage of Ethiopia's landmass is covered by surface exposures of (1) Precambrian rocks, (2) Mesozoic sedimentary rocks, and (3) Cenozoic rocks?",
+          "om": "Fuula lafa Itoophiyaa keessaa dhibbeentaan (%) meeqatu (1) dhagaa Precambrian, (2) dhagaa Mesozoic, fi (3) dhagaa Cenozoic tiin uwwifame?",
+          "am": "ከኢትዮጵያ የመሬት ገጽ ውስጥ ምን ያህል መቶኛው (%) (1) በPrecambrian፣ (2) በMesozoic እና (3) በCenozoic አለቶች ተሸፍኗል?"
+        },
+        "ideal_answer": {
+          "en": "✅ • **Precambrian Basement Rocks:** **25%**\n• **Mesozoic Sedimentary Rocks:** **25%**\n• **Cenozoic Rocks (Volcanics & Quaternary Deposits):** **50%**",
+          "om": "✅ • **Precambrian Rocks:** **25%**\n• **Mesozoic Sedimentary Rocks:** **25%**\n• **Cenozoic Rocks:** **50%**",
+          "am": "✅ • **Precambrian አለቶች፦** **25%**\n• **Mesozoic ደለል አለቶች፦** **25%**\n• **Cenozoic አለቶች፦** **50%**"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

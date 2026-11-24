@@ -1,0 +1,196 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 6: Psychological Disorders and Treatment Techniques",
+      "om": "Boqonnaa 6: Dhibeewwan Xiin-Sammuu fi Maloota Yaalaa (Psychological Disorders & Treatment)",
+      "am": "ምዕራፍ 6፡ የሥነ-ልቦና ቀውሶች እና የሕክምና ዘዴዎች (Psychological Disorders & Treatment)"
+    },
+    "mission": {
+      "en": "Master the 3 Criteria of Psychological Disorders (Abnormality, Maladaptiveness, Personal Distress), Biological (Dopamine & Schizophrenia) and Psychological Perspectives on Causes (Psychoanalytic, Learning, Cognitive), the 3 Major Disorder Categories (Mood Disorders, Anxiety Disorders, Personality Disorders), and Psychotherapy Approaches (Cognitive, Behavioral, Dynamic, Eclectic/Integrationist) & Modalities (Individual, Group, Couple/Family).",
+      "om": "Ulaagaalee Dhibee Xiin-Sammuu 3n (Abnormality, Maladaptiveness, Personal Distress), Sababoota Baayoloojikaalaa (Dopamine/Schizophrenia) fi Saayikooloojikaalaa, Gosoota Dhibee 3n (Mood, Anxiety, Personality Disorders), fi Maloota Yaalaa (Psychotherapy Approaches & Modalities) sirriitti hubadhu.",
+      "am": "የሥነ-ልቦና ቀውስ 3ቱን መስፈርቶች (Abnormality, Maladaptiveness, Personal Distress)፣ ስነ-ሕይወታዊ (Dopamine/Schizophrenia) እና ሥነ-ልቦናዊ መንስኤዎችን፣ 3ቱን ዋና የሕመም ዓይነቶች (Mood, Anxiety, Personality Disorders) እና የሳይኮቴራፒ የሕክምና ዘዴዎችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 6 kicks off the Haramaya University Final Exam scope (Chapters 6–10) and is heavily tested on the HU Natural Science COC Entrance Exam! Psychopathology is the scientific study of psychological disorders—including their symptoms, etiology (causes), and treatment. Understanding when everyday stress crosses the line into a diagnosable disorder—and which therapy works best for depression vs. phobias—is the core of this unit.",
+      "om": "Boqonnaan 6 jalqaba qormaata Final (Boqonnaa 6–10) fi madda gaaffilee COC Yuunivarsiitii Haramaayaati! Psychopathology'n qo'annoo saayinsaawaa mallattoo, sababa (etiology) fi yaala dhibeewwan xiin-sammuuti.",
+      "am": "ምዕራፍ 6 የሐረማያ ዩኒቨርሲቲ የፋይናል ፈተና (ምዕራፍ 6–10) መጀመሪያና የCOC ፈተና ዋነኛ ምንጭ ነው! ሳይኮፓቶሎጂ (Psychopathology) የሥነ-ልቦና ቀውሶችን ምልክቶች፣ መንስኤዎች (etiology) እና ሕክምና የሚያጠና ዘርፍ ነው።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "⚖️",
+        "title_en": "1. Nature & 3 Criteria of Psychological Disorders (Abnormality, Maladaptiveness, Personal Distress)",
+        "title_om": "1. Ulaagaalee Dhibee Xiin-Sammuu 3n (Abnormality, Maladaptiveness, Personal Distress)",
+        "title_am": "1. የሥነ-ልቦና ቀውስ 3ቱ መስፈርቶች (Abnormality, Maladaptiveness, Personal Distress)"
+      },
+      {
+        "icon": "🧬",
+        "title_en": "2. Causes: Biological (Dopamine) & Psychological (Psychoanalytic, Learning, Cognitive)",
+        "title_om": "2. Sababoota: Biological (Dopamine) fi Psychological (Psychoanalytic, Learning, Cognitive)",
+        "title_am": "2. መንስኤዎች፦ Biological (Dopamine) እና Psychological (Psychoanalytic, Learning, Cognitive)"
+      },
+      {
+        "icon": "🌧️",
+        "title_en": "3. Types: Mood (Bipolar/Dysthymia/Cyclothymia), Anxiety & Personality Disorders",
+        "title_om": "3. Gosoota: Mood, Anxiety fi Personality Disorders",
+        "title_am": "3. የሕመም ዓይነቶች፦ Mood, Anxiety እና Personality Disorders"
+      },
+      {
+        "icon": "🩺",
+        "title_en": "4. Psychotherapy: 4 Core Components, 3 Approaches (Eclectic) & Modalities",
+        "title_om": "4. Yaala Xiin-Sammuu (Psychotherapy): Approaches fi Modalities",
+        "title_am": "4. የሥነ-ልቦና ሕክምና (Psychotherapy)፦ Approaches እና Modalities"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2021 COC Entrance Q21)",
+      "question": {
+        "en": "On the 2021 Haramaya University Natural Science Entrance (COC) Exam, Question 21 asked: 'Which one of the following is NOT a symptom of Generalized Anxiety Disorder (GAD)?'",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa bara 2021 Gaaffii 21 irratti: 'Kanneen armaan gadii keessaa mallattoo Generalized Anxiety Disorder (GAD) kan HIN TAANE kami?' jedhamee gaafatame.",
+        "am": "በ2021 የሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ጥያቄ 21 ላይ፦ 'ከሚከተሉት ውስጥ የGeneralized Anxiety Disorder (GAD) ምልክት ያልሆነው የቱ ነው?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) Excessive, ongoing worry and tension that is out of proportion to the situation.",
+        "B) Restlessness, muscle tension, and difficulty concentrating.",
+        "C) Experiencing calm, relaxed, and well-proportioned emotional responses to daily life.",
+        "D) Anxiety significant enough to disrupt everyday occupational and social functioning."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! In Section 6.3 (Page 66), Anxiety Disorders involve excessive fear or worry that is (1) out of proportion to the situation or age-inappropriate, and (2) hinders the ability to function normally in school, work, or relationships!",
+        "om": "✅ Deebii Sirrii: C! Fuula 66 irratti Anxiety Disorders sodaa ykn dhiphina garmalee kan haala jiru waliin hin madaallee fi hojii/barnoota guyyuu nama jalaa danqudha!",
+        "am": "✅ ትክክለኛ መልስ፡ C! በገጽ 66 መሠረት የጭንቀት ቀውሶች (Anxiety Disorders) ከሁኔታው ጋር የማይመጣጠን ከፍተኛ ፍርሃትና ጭንቀት የሚያስከትሉና የዕለት ተዕለት ኑሮን የሚያስተጓጉሉ ናቸው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch6_l1",
+        "title": {
+          "en": "Lesson 1: The 3 Criteria & Causes of Psychological Disorders",
+          "om": "Barnoota 1: Ulaagaalee 3n fi Sababoota Dhibee Xiin-Sammuu",
+          "am": "ትምህርት 1፡ የሥነ-ልቦና ቀውስ 3ቱ መስፈርቶች እና መንስኤዎች"
+        },
+        "real_life_hook": {
+          "en": "🧪 Why Is Dopamine Linked to Schizophrenia? (Module Page 63): Under the **Biological Perspective**, researchers discovered that an OVERACTIVITY of the brain neurotransmitter **dopamine** (caused by an overabundance of dopamine receptors) is directly linked to the bizarre symptoms of **schizophrenia**!",
+          "om": "🧪 Dopamine fi Schizophrenia (Fuula 63): Ilaalcha **Biological Perspective** jalatti, keemikaalli sammuu (neurotransmitter) **dopamine** jedhamu garmalee baay'achuun (overactivity) mallattoolee **schizophrenia** waliin kallattiin walqabata!",
+          "am": "🧪 ዶፓሚን እና ስኪዞፈሪንያ (ገጽ 63)፦ በ**Biological Perspective** መሠረት፣ በአእምሮ ውስጥ **ዶፓሚን (dopamine)** የተባለው ኬሚካል ከመጠን በላይ መብዛት (overactivity) ከ**ስኪዞፈሪንያ (schizophrenia)** ምልክቶች ጋር በቀጥታ ይያያዛል!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 6.1 The 3 Main Criteria for Determining a Psychological Disorder",
+            "en": "• ⚠️ Golden Rule: No single criterion alone is sufficient—context must always be considered!\n1. Abnormality: Behavior that deviates from the behavior of the 'typical' person (the cultural norm/standard, which can be qualitative or quantitative). Context matters!\n2. Maladaptiveness: Behavior that seriously disrupts a person's social, academic, personal, or occupational day-to-day functioning.\n3. Personal Distress: Subjective feelings of anxiety, depression, tension, hopelessness, and self-defeating thoughts. (Not sufficient alone because some disordered individuals do not feel distressed by their own behavior).",
+            "om": "• ⚠️ Seera Ijoo: Ulaagaan tokko qofti gahaa miti—haalli (context) inni keessatti uumame ilaalamuu qaba!\n1. Abnormality: Amala seera, duudhaa fi barmaata (norm) hawaasaa irraa maqe.\n2. Maladaptiveness: Amala jireenya hawaasummaa, barnootaa fi hojii guyyuu nama sanaa jeequ/danqu.\n3. Personal Distress: Miira dhiphinaa, gaddaa, abdii kutachuu fi yaada of-miidhuu nama sana keessatti dhaga'amu.",
+            "am": "• ⚠️ ወሳኝ ሕግ፦ አንድ መስፈርት ብቻውን በቂ አይደለም—ዐውዱ (context) መታየት አለበት!\n1. Abnormality፦ ከማኅበረሰቡ መደበኛ ባህልና ደንብ (norm) ያፈነገጠ ባህሪ።\n2. Maladaptiveness፦ የሰውየውን ማኅበራዊ፣ ትምህርታዊና የሥራ ሕይወት ክፉኛ የሚያስተጓጉል ባህሪ።\n3. Personal Distress፦ በግለሰቡ ውስጥ የሚሰማ ከፍተኛ የጭንቀት፣ የድብርትና የተስፋ መቁረጥ ስሜት።"
+          },
+          {
+            "badge": "🧬 6.2 Causes of Psychological Disorders (Biological vs. 3 Psychological Perspectives)",
+            "en": "• 1. Biological Perspective:\n  - Abnormalities in brain chemicals called NEUROTRANSMITTERS contribute to disorders.\n  - Exam Favorite: OVERACTIVITY of the neurotransmitter DOPAMINE (overabundance of dopamine receptors) is linked to SCHIZOPHRENIA!\n• 2. Psychological Perspectives (3 Views):\n  - (A) Psychoanalytic Perspective (Freud): Abnormal behavior is caused by the EGO'S INABILITY to manage conflict between the opposing demands of the Id (especially childhood sexual impulses) and the Superego (society's morality).\n  - (B) Learning Perspective: Disorders arise from inadequate or inappropriate LEARNING (acquired through classical/operant conditioning or modeling).\n  - (C) Cognitive Perspective: Self-defeating thoughts and disturbed internal dialogue lead to negative emotions and self-destructive behaviors.",
+            "om": "• 1. Biological Perspective: Rakkoo keemikaalota sammuu (neurotransmitters)—keessattuu baay'achuu DOPAMINE kan dhibee SCHIZOPHRENIA fidu!\n• 2. Psychological Perspectives (3):\n  - (A) Psychoanalytic (Freud): Dadhabina EGO walitti bu'iinsa Id fi Superego (keessattuu fedhii ijoollummaa) tasgabbeessuu dhabuu.\n  - (B) Learning Perspective: Barachuu dogoggoraa (inadequate/inappropriate learning) irraa dhufa.\n  - (C) Cognitive Perspective: Yaada of-pilaasuu (self-defeating thoughts) fi haasaa keessoo (internal dialogue) jeeqamaa irraa madda.",
+            "am": "• 1. Biological Perspective፦ የአእምሮ ኬሚካሎች (neurotransmitters) መዛባት—በተለይ የDOPAMINE ከመጠን በላይ መብዛት ለSCHIZOPHRENIA መንስኤ ይሆናል!\n• 2. Psychological Perspectives (3)፦\n  - (A) Psychoanalytic (ፍሮይድ)፦ EGO በId እና በSuperego መካከል ያለውን ግጭት መቆጣጠር ሲያቅተው ይፈጠራል።\n  - (B) Learning Perspective፦ ከተሳሳተ መማር (inappropriate learning) ይመነጫል።\n  - (C) Cognitive Perspective፦ ከተዛባ አስተሳሰብና ራስን ከሚጎዳ ውስጣዊ ንግግር (self-defeating thoughts) ይመነጫል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Overactivity of **Dopamine** = **Schizophrenia** (Biological) | Ego failing to manage Id vs. Superego = **Psychoanalytic** | Self-defeating internal dialogue = **Cognitive**!",
+          "om": "🦅 Furtuu Qormaataa: Baay'achuu **Dopamine** = **Schizophrenia** | Dadhabina Ego = **Psychoanalytic** | Self-defeating thoughts = **Cognitive**!",
+          "am": "🦅 የፈተና ቁልፍ፦ የ**Dopamine** መብዛት = **Schizophrenia** | የEgo ድክመት = **Psychoanalytic** | Self-defeating thoughts = **Cognitive**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch6_l2",
+        "title": {
+          "en": "Lesson 2: Types of Psychological Disorders (Mood, Anxiety & Personality Disorders)",
+          "om": "Barnoota 2: Gosoota Dhibee Xiin-Sammuu (Mood, Anxiety fi Personality Disorders)",
+          "am": "ትምህርት 2፡ የሥነ-ልቦና ቀውስ ዓይነቶች (Mood, Anxiety እና Personality Disorders)"
+        },
+        "real_life_hook": {
+          "en": "🎢 Dysthymia vs. Cyclothymia (Module Page 65): Students always confuse these two on Final Exams! **Major Depression** is severe sadness/inactivity, while **Dysthymic Disorder** is a lesser (milder) form of major depression. **Bipolar Disorder** cycles between depression and mania, while **Cyclothymic Disorder** is a lesser (milder) form of bipolar disorder!",
+          "om": "🎢 Dysthymia vs. Cyclothymia (Fuula 65): Qormaata Final irratti barattoonni lamaan kana walitti maku! **Dysthymic Disorder** bifa salphaa (lesser form) **Major Depression** yoo ta'u, **Cyclothymic Disorder** immoo bifa salphaa (lesser form) **Bipolar Disorder** (gaddaa fi mania gidduu naanna'uu) ti!",
+          "am": "🎢 Dysthymia እና Cyclothymia (ገጽ 65)፦ በፋይናል ፈተና ላይ ተማሪዎች እነዚህን ሁለቱን ያምታታሉ! **Dysthymic Disorder** የከባድ ድብርት (Major Depression) ቀለል ያለ ዓይነት ሲሆን፣ **Cyclothymic Disorder** ደግሞ የBipolar Disorder (በድብርትና በከፍተኛ ፈንጠዝያ/mania መካከል መፈራረቅ) ቀለል ያለ ዓይነት ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌧️ 6.3.1 Mood Disorders & 6.3.2 Anxiety Disorders",
+            "en": "• Definition of Psychopathology: The study of psychological disorders, including their symptoms, etiology (causes), and treatment (also refers to the manifestation of a disorder).\n• 1. Mood Disorders (Serious changes in mood disrupting life):\n  - Major Depressive Disorder: Overall feelings of desperation, extreme sadness, emptiness, and inactivity.\n  - Dysthymic Disorder: A lesser (milder, chronic) form of major depression.\n  - Mania / Hypomania: Excessively elevated, euphoric, or irritable mood.\n  - Bipolar Mood Disorder: Cycling/alternating between depressed and manic moods.\n  - Cyclothymic Disorder: A lesser (milder) form of bipolar disorder.\n• 2. Anxiety Disorders (Most common mental disorders — affect ~30% of adults!):\n  - Diagnosis Rule: Fear/anxiety must be (1) out of proportion to the situation or age-inappropriate, and (2) hinder normal functioning.\n  - Includes 7 Specific Disorders (Page 66): Panic Disorder, Agoraphobia, Specific Phobias, Social Phobia, Obsessive-Compulsive Disorder (OCD), Posttraumatic Stress Disorder (PTSD — triggered by a traumatic event), and Generalized Anxiety Disorder (GAD).",
+            "om": "• Psychopathology: Qo'annoo mallattoo, sababa (etiology) fi yaala dhibee xiin-sammuu.\n• 1. Mood Disorders:\n  - Depressive Disorder (abdii kutachuu fi gadda cimaa) vs. **Dysthymic Disorder** (bifa salphaa major depression).\n  - Bipolar Disorder (depression fi mania gidduu deddeebi'uu) vs. **Cyclothymic Disorder** (bifa salphaa bipolar disorder).\n• 2. Anxiety Disorders (Dhibee baay'ee baramaa — %30 ga'eeyyii miidha!):\n  - Gosoota 7: Panic Disorder, Agoraphobia, Specific Phobias, Social Phobia, OCD, PTSD (taatee suukanneessaa booda), fi Generalized Anxiety Disorder (GAD).",
+            "am": "• Psychopathology፦ የሥነ-ልቦና ቀውሶችን ምልክት፣ መንስኤ (etiology) እና ሕክምና የሚያጠና ዘርፍ።\n• 1. Mood Disorders (የስሜት መዛባት ቀውሶች)፦\n  - Major Depression (ከባድ ድብርት) እና **Dysthymic Disorder** (ቀለል ያለ የድብርት ዓይነት)።\n  - Bipolar Disorder (በድብርትና በmania መካከል መፈራረቅ) እና **Cyclothymic Disorder** (ቀለል ያለ የBipolar ዓይነት)።\n• 2. Anxiety Disorders (ከሁሉም በላይ የተለመደ — 30% አዋቂዎችን ያጠቃል!)፦\n  - 7 ዓይነቶች፦ Panic Disorder, Agoraphobia, Specific Phobias, Social Phobia, OCD, PTSD እና Generalized Anxiety Disorder (GAD)።"
+          },
+          {
+            "badge": "🎭 6.3.3 Personality Disorders",
+            "en": "• Definition: A type of mental disorder characterized by a RIGID, INFLEXIBLE, and longstanding unhealthy pattern of thinking, feeling, and behaving that is significantly different from the person's culture and causes distress or negative consequences in relating to people.\n• Examples (Around 9 Types): Paranoid personality disorder, Schizoid personality disorder, Antisocial personality disorder, etc.",
+            "om": "• 3. Personality Disorders: Haala yaadaa, miiraa fi amala GOGAA (rigid and inflexible) yeroo dheeraaf turuu fi aadaa hawaasaa irraa adda ta'een hariiroo namootaa miidhu (Paranoid, Schizoid, Antisocial, kkf).",
+            "am": "• 3. Personality Disorders (የስብዕና ቀውሶች)፦ ለረጅም ጊዜ የቆየ፣ ግትር (rigid and inflexible) እና ከባህሉ ያፈነገጠ የአስተሳሰብና የባህሪ ንድፍ ሲሆን ከሰዎች ጋር ያለውን ግንኙነት ያበላሻል (ለምሳሌ፦ Paranoid, Schizoid, Antisocial)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Lesser form of Major Depression = **Dysthymic Disorder**.\n• Lesser form of Bipolar Disorder = **Cyclothymic Disorder**.\n• Rigid, longstanding inflexible pattern conflicting with culture = **Personality Disorder**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Bifa salphaa Major Depression = **Dysthymic**.\n• Bifa salphaa Bipolar = **Cyclothymic**.\n• Amala gogaa (rigid/inflexible) = **Personality Disorder**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• የMajor Depression ቀለል ያለ ዓይነት = **Dysthymic**።\n• የBipolar ቀለል ያለ ዓይነት = **Cyclothymic**።\n• ግትርና የማይለወጥ (rigid/inflexible) የባህሪ ንድፍ = **Personality Disorder**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch6_l3",
+        "title": {
+          "en": "Lesson 3: Treatment Techniques (Psychotherapy Approaches & Modalities)",
+          "om": "Barnoota 3: Maloota Yaalaa (Psychotherapy Approaches & Modalities)",
+          "am": "ትምህርት 3፡ የሕክምና ዘዴዎች (Psychotherapy Approaches & Modalities)"
+        },
+        "real_life_hook": {
+          "en": "🩺 Which Therapy Works Best for Depression vs. Phobias? (Module Page 68): Research shows that **Cognitive approaches** work best for most types of **DEPRESSION**, while **Behavioral treatments** work best for **PHOBIAS**! And professionals who combine multiple approaches are called **Eclectic / Integrationists**!",
+          "om": "🩺 Yaala Kamtu Depression fi Phobia'f Caalaatti Hojjeta? (Fuula 68): **Cognitive approach** dhibee **DEPRESSION** yaaluuf caalaatti bu'a-qabeessa yoo ta'u, **Behavioral treatment** immoo **PHOBIAS** (sodaa) yaaluuf caalaatti hojjeta! Ogeeyyiin maloota garaagaraa walitti makuun yaalan **Eclectic / Integrationists** jedhamu!",
+          "am": "🩺 ለድብርት (Depression) እና ለፎቢያ (Phobia) የትኛው ሕክምና ይሻላል? (ገጽ 68)፦ ለ**ድብርት (Depression)** የ**Cognitive** ሕክምና የተሻለ ውጤት ሲያስገኝ፣ ለ**ፎቢያ (Phobias)** ደግሞ የ**Behavioral** ሕክምና ይበልጥ ውጤታማ ነው! የተለያዩ ዘዴዎችን አቀናጅተው የሚጠቀሙ ባለሙያዎች **Eclectic / Integrationists** ይባላሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "🤝 6.4 The 4 Core Components of Psychotherapy & Therapist Qualities",
+            "en": "• 4 Core Components of Psychotherapy (Page 67):\n  1. A positive, healthy relationship between a client/patient and a trained psychotherapist.\n  2. Recognizable mental health issues, whether diagnosable or not.\n  3. Agreement on the basic goals of treatment.\n  4. Working together as a team to achieve these goals.\n• Essential Therapist Requirements: First and foremost is **EMPATHY** (understanding the client's feelings, thoughts, and behaviors), followed by being **NON-JUDGMENTAL**, experienced, and adequately trained.",
+            "om": "• Kutaalee Bu'uuraa Psychotherapy 4n (Fuula 67):\n  1. Hariiroo gaarii fi fayya-qabeessa yaalamaa fi ogeessa leenjii qabu gidduu jiru.\n  2. Rakkoo fayyaa sammuu beekamaa.\n  3. Kaayyoo bu'uuraa yaalichaa irratti waliigaluu.\n  4. Galma sana bira ga'uuf akka gareetti (team) waliin hojjechuu.\n• Amaloota Ogeessaa: Inni jalqabaa fi murteessaan **EMPATHY** (miira yaalamaa hubachuu) fi **NON-JUDGMENTAL** (namaitti murteessuu dhiisuu) dha.",
+            "am": "• 4ቱ የሳይኮቴራፒ መሠረታዊ አካላት (ገጽ 67)፦\n  1. በታካሚውና በባለሙያው መካከል ያለ ጤናማ ግንኙነት።\n  2. የሚታወቅ የአእምሮ ጤና ችግር መኖር።\n  3. በሕክምናው መሠረታዊ ግቦች ላይ መስማማት።\n  4. ግቦቹን ለማሳካት እንደ ቡድን አብሮ መሥራት።\n• የባለሙያው ዋነኛ መስፈርቶች፦ ከሁሉም በፊት **EMPATHY** (የታካሚውን ስሜት መረዳት) እና **NON-JUDGMENTAL** (አለመፍረድ) ናቸው።"
+          },
+          {
+            "badge": "🧭 3 Treatment Approaches vs. 3 Treatment Modalities",
+            "en": "• Treatment Approaches (Theoretical Angle):\n  1. Cognitive Approach: Views difficulties as arising from irrational/faulty thinking. 👉 Works best with **DEPRESSION**!\n  2. Behavioral Approach: Views problems as learned behaviors maintained by reinforcement. 👉 Works best with **PHOBIAS**!\n  3. Dynamic / Psychodynamic Approach: Stems from Freud; looks at unconscious motives and early childhood issues.\n  4. Eclectic / Integrationists: Most modern mental health professionals combine multiple approaches depending on the client!\n• Treatment Modalities (Format of Delivery — Page 68–69):\n  1. Individual Therapy: One-on-one relationship between client and therapist (#1 most utilized).\n  2. Group Therapy: 3–4 up to 15–20 clients with similar issues meeting with 1 or 2 therapists (#2 most utilized—fulfills the need to belong, feel understood, and see hope).\n  3. Couple or Family Therapy: Smaller groups centered around healing relationship dynamics, communication training, and mutual respect.\n  (Note: Modalities are often combined sequentially—e.g., Individual therapy first for severe depression/social anxiety, then transferring to Group therapy to practice social skills!).",
+            "om": "• Treatment Approaches:\n  1. Cognitive Approach (yaada dogoggoraa sirreessuu) ➔ **DEPRESSION** yaaluuf caalaatti hojjeta!\n  2. Behavioral Approach (amala baratame jijjiiruu) ➔ **PHOBIAS** yaaluuf caalaatti hojjeta!\n  3. Dynamic / Psychodynamic (unconscious fi ijoollummaa).\n  4. Eclectic / Integrationists: Ogeeyyii maloota garaagaraa walitti makuun fayyadaman.\n• Treatment Modalities (Bifa Dhiyeessii):\n  1. Individual Therapy (1-on-1 — sadarkaa 1ffaa irratti fayyatama).\n  2. Group Therapy (namoota 3–20 rakkoo walfakkaataa qaban — sadarkaa 2ffaa irratti fayyatama).\n  3. Couple or Family Therapy (jaalalleewwan ykn maatii).",
+            "am": "• Treatment Approaches (የሕክምና አቅጣጫዎች)፦\n  1. Cognitive Approach ➔ ለ**ድብርት (DEPRESSION)** ይበልጥ ውጤታማ ነው!\n  2. Behavioral Approach ➔ ለ**ፎቢያ (PHOBIAS)** ይበልጥ ውጤታማ ነው!\n  3. Dynamic / Psychodynamic (በድብቁ አእምሮና በልጅነት ላይ ያተኩራል)።\n  4. Eclectic / Integrationists፦ የተለያዩ የሕክምና ዘዴዎችን አቀናጅተው የሚጠቀሙ ባለሙያዎች።\n• Treatment Modalities (የሕክምና አሰጣጥ ቅርጾች)፦\n  1. Individual Therapy (አንድ ለአንድ — በ1ኛ ደረጃ የሚዘወተር)።\n  2. Group Therapy (ከ3–20 ተመሳሳይ ችግር ያለባቸው ሰዎች በጋራ — በ2ኛ ደረጃ የሚዘወተር)።\n  3. Couple or Family Therapy (የጥንዶች ወይም የቤተሰብ ሕክምና)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Don't confuse **Approaches** (Cognitive, Behavioral, Dynamic, Eclectic) with **Modalities** (Individual, Group, Couple/Family)!",
+          "om": "🦅 Furtuu Qormaataa: **Approaches** (Cognitive, Behavioral, Dynamic) fi **Modalities** (Individual, Group, Family) walitti hin makin!",
+          "am": "🦅 የፈተና ቁልፍ፦ **Approaches** (Cognitive, Behavioral, Dynamic) እና **Modalities** (Individual, Group, Family) እንዳይምታቱብህ!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch6_m1",
+        "claim": {
+          "en": "Myth #1: 'Exhibiting culturally abnormal behavior is always sufficient by itself to diagnose a person with a psychological disorder.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Amalli barmaata hawaasaa irraa maqe (abnormal behavior) qofti nama tokko dhibee sammuu qabaachuuf gahaadha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ከማኅበረሰቡ የተለየ ባህሪ (abnormal behavior) ማሳየት ብቻውን የአእምሮ ቀውስ መኖሩን ለማረጋገጥ በቂ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 62 explicitly warns: 'Only abnormal behavior CANNOT be sufficient for the diagnosis of psychological problem. Hence, we need to consider the context in which a person's behavior happens,' alongside maladaptiveness and personal distress!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 62 ifatti: 'Abnormal behavior qofti dhibee xiin-sammuu murteessuuf gahaa MITI; haala (context), maladaptiveness fi personal distress waliin ilaalamuu qaba!' jedha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ገጽ 62 በግልጽ እንዳስቀመጠው Abnormal behavior ብቻውን በቂ አይደለም፤ ባህሪው የተከሰተበት ዐውድ (context)፣ Maladaptiveness እና Personal Distress አብረው መታየት አለባቸው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Depression vs. Phobia & Eclectic Therapists",
+        "prompt": {
+          "en": "(1) Which psychotherapy approach works best for Depression? (2) Which works best for Phobias? (3) What do we call therapists who combine multiple approaches?",
+          "om": "(1) Yaala kamtu Depression'f caalaatti hojjeta? (2) Kamtu Phobia'f caalaatti hojjeta? (3) Ogeeyyiin maloota hedduu walitti makan maal jedhamu?",
+          "am": "(1) ለDepression የትኛው ሕክምና ይሻላል? (2) ለPhobia የትኛው ይሻላል? (3) የተለያዩ ዘዴዎችን አቀናጅተው የሚጠቀሙ ባለሙያዎች ማን ይባላሉ?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Depression = **Cognitive approach**.\n(2) Phobias = **Behavioral approach**.\n(3) Combining approaches = **Eclectic (Integrationists)**.",
+          "om": "✅ (1) Depression = **Cognitive approach**.\n(2) Phobias = **Behavioral approach**.\n(3) Walitti makuu = **Eclectic (Integrationists)**.",
+          "am": "✅ (1) ለDepression = **Cognitive approach**።\n(2) ለPhobias = **Behavioral approach**።\n(3) ዘዴዎችን የሚያቀናጁ = **Eclectic (Integrationists)**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

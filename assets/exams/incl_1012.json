@@ -1,0 +1,945 @@
+{
+  "course_code": "SNIE 1012",
+  "chapters": {
+    "1": [
+      {
+        "id": "incl_ch1_hu_q1_impairment_vs_disability",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q10, Q12, Q28; Session 2 Q4)",
+        "q": "According to the MoSHE Inclusiveness module and Haramaya HULMS exams, which of the following statements accurately differentiates \"Impairment\" from \"Disability\"?",
+        "options": [
+          "A. Impairment is any loss or abnormality of physiological, psychological, or anatomical structure or function (a condition in which the body exists but does not function), whereas Disability is a complex, dynamic, multidimensional interaction between body impairments and societal or environmental barriers",
+          "B. Disability is purely an anatomical tissue injury, while impairment is exclusively a societal stereotype",
+          "C. An impairment inevitably and automatically leads to experiencing disability regardless of whether societal and physical barriers are removed",
+          "D. Impairment refers only to emotional disorders, whereas disability refers only to visual loss"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Impairment vs. Disability Concept (HULMS Session 1 Q10, Q12, Q28; Session 2 Q4): Impairment is any loss or abnormality of physiological, psychological, or anatomical structure or function—a condition in which the body exists but does not function properly (Session 1 Q28 = a; Session 2 Q4 incorrectly attributed this definition to disability, making the statement FALSE!). Disability is complex, dynamic, multidimensional, and contested (Session 1 Q12 = c). Crucially, if societal, attitudinal, and environmental barriers are systematically addressed, having an impairment does NOT necessarily lead to experiencing disability (Session 1 Q10 = True)!",
+        "exp_om": "Deebii Sirrii: A! Garaagarummaa Impairment fi Disability (HULMS Session 1 Q10, Q12, Q28; Session 2 Q4): Impairment jechuun miidhama ykn hir'ina caasaa qaamaa, xiinsammuu ykn fiiziyooloojii dha (haala qaamni jiru garuu dalagaa isaa hin raawwanne - Session 1 Q28 = a). Disability garuu wal-nyaatinsa miidhama qaamaa fi gufuuwwan hawaasaa/naannoo gidduutti uumamu dha. Gufuuwwan hawaasaa fi naannoo yoo furaman, namni miidhama qaamaa (impairment) qabu hundi disability keessa hin galu (Session 1 Q10 = Dhugaa)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የImpairment እና Disability ልዩነት (HULMS Session 1 Q10, Q12, Q28; Session 2 Q4)፦ Impairment ማለት ማንኛውም የፊዚዮሎጂ፣ የስነ-ልቦና ወይም የአካል መዋቅር መጉደል ወይም አለመስራት ነው (ሰውነት ያለ ነገር ግን በአግባቡ የማይሰራ - Session 1 Q28 = a፤ Session 2 Q4 ይሄንን ለDisability ሰጥቶ ስለጠየቀ ሐሰት/False ነው)። Disability ደግሞ ውስብስብ፣ ተለዋዋጭና ዘርፈ-ብዙ ሲሆን (Session 1 Q12 = c)፣ በማኅበራዊና አካባቢያዊ እንቅፋቶች ምክንያት የሚፈጠር ነው። የማኅበረሰብና የአካባቢ መሰናክሎች ከተወገዱ፣ impairment መኖሩ ወደ disability አያመራም (Session 1 Q10 = True)!"
+      },
+      {
+        "id": "incl_ch1_hu_q2_medical_vs_social_model",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q24; Session 2 Q1, Q28)",
+        "q": "In the study of disability paradigms, which of the following views is a defining characteristic of the Medical Model rather than the Social Model of disability?",
+        "options": [
+          "A. It views the person with a disability as faulty, defective, and needing medical cure or rehabilitation to \"fit in\" while society and its environments remain unchanged",
+          "B. It identifies systemic, environmental, and attitudinal barriers as the primary causes of disability",
+          "C. It demands that society evolve and restructure its institutions to accommodate all individuals",
+          "D. It defines disability as an outcome of socio-political oppression and institutional exclusion"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Medical Model vs. Social Model (HULMS Session 1 Q24; Session 2 Q1, Q28): The Medical model views disability as an individual pathology or tragedy—the person is faulty and must be fixed or rehabilitated to fit into existing social arrangements while society remains completely unchanged (Session 1 Q24 = d; Session 2 Q28: \"Society evolves\" is NOT related to the medical model!). In contrast, the Social model asserts that people are disabled by barriers in society (inaccessible infrastructure, negative attitudes, discriminatory policies) rather than their bodies, demanding that society evolve (Session 2 Q1 = False).",
+        "exp_om": "Deebii Sirrii: A! Medical Model vs. Social Model (HULMS Session 1 Q24; Session 2 Q1, Q28): Medical model nama miidhama qabu akka waan rakkoon isa keessa jiruutti ilaala; namichi fayyee hawaasa keessa akka of madaqsu (fit in) barbaada malee hawaasni akka jijjiiramu hin barbaadu (Session 1 Q24 = d; Session 2 Q28: \"Society evolves\" kan jedhu Medical model wajjin wal hin qabatu!). Social model garuu rakkoon kan uumamu gufuuwwan naannoo fi ilaalcha hawaasaatiin waan ta'eef, hawaasatu jijjiiramuu fi gufuuwwan kuffisuu qaba jedha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሜዲካል እና የሶሻል ሞዴል ልዩነት (HULMS Session 1 Q24; Session 2 Q1, Q28)፦ የሜዲካል ሞዴል (Medical Model) አካል ጉዳተኝነትን የግለሰቡ ጉድለት ወይም በሽታ አድርጎ ስለሚመለከት፣ ማኅበረሰቡ ምንም ሳይለወጥ ግለሰቡ ብቻ ታክሞ ወይም ተስተካክሎ ከነባሩ ሁኔታ ጋር እንዲላመድ (\"fit in\") ይጠብቃል (Session 1 Q24 = d፤ በSession 2 Q28 ላይ \"Society evolves\" የሚለው ከሜዲካል ሞዴል ጋር የማይገናኝ ተብሎ ተመልሷል!)። የሶሻል ሞዴል (Social Model) ግን ችግሩ ያለው በማኅበረሰቡ እንቅፋቶችና አመለካከቶች ላይ በመሆኑ ማኅበረሰቡ መለወጥ አለበት ይላል።"
+      },
+      {
+        "id": "incl_ch1_hu_q3_environmental_vs_genetic_causes",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q2, Q23, Q25)",
+        "q": "Which of the following is classified as a Genetic Cause of disability rather than an environmental risk factor?",
+        "options": [
+          "A. Ingestion of lead, industrial toxins, and chemical pollutants during pregnancy",
+          "B. Abuse of narcotic drugs, tobacco, and alcohol by an expectant mother",
+          "C. Severe maternal malnutrition and lack of essential micronutrients during gestation",
+          "D. Abnormalities in genes, chromosomal aberrations, and genetic inheritance (such as Trisomy 21 / Down syndrome)"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Environmental vs. Genetic Causes of Disability (HULMS Session 1 Q2, Q23, Q25): Ingestion of lead, prescription drug misuse, maternal infections, and gestational malnutrition are Environmental causes. In contrast, abnormalities in genes and genetic inheritance (Session 1 Q2 = d) are Genetic causes, responsible for chromosomal conditions like Down syndrome (Trisomy 21) and fragile X syndrome (Session 1 Q23 = c). Note that \"Least restrictive environment\" (Session 1 Q25 = a) is an educational placement principle, NOT a cause of disability!",
+        "exp_om": "Deebii Sirrii: D! Sababoota Jiiniitiksii fi Naannoo (HULMS Session 1 Q2, Q23, Q25): Summii liidii (lead) fudhachuu, qoricha seeraan ala fayyadamuu fi hanqinni soorataa sababoota naannooti (environmental causes). Hanqinni jiinii fi dhaala dhiigaa (abnormalities in genes and genetic inheritance) garuu sababa jiiniitiksiiti (Session 1 Q2 = d), kan akka Down syndrome fidu (Session 1 Q23 = c). \"Least restrictive environment\" (Session 1 Q25 = a) seer-luga barnootaa malee sababa miidhamaa miti!",
+        "exp_am": "ትክክለኛ መልስ፡ D! የዘረ-መል (Genetic) እና የአካባቢ መንስኤዎች (HULMS Session 1 Q2, Q23, Q25)፦ የእርሳስ (Lead) መመረዝ፣ የመድኃኒት አላግባብ መጠቀም እና የተመጣጠነ ምግብ እጥረት የአካባቢ መንስኤዎች (Environmental) ናቸው። የጂን እና የክሮሞዞም መዛባት (Abnormalities in genes and genetic inheritance) ግን የዘረ-መል (Genetic) መንስኤ ሲሆን እንደ ዳውን ሲንድሮም (Down syndrome) ላሉ ችግሮች ያጋልጣል (Session 1 Q2 = d, Q23 = c)። \"Least restrictive environment\" ደግሞ አካታች የትምህርት አቀራረብ እንጂ የአካል ጉዳት መንስኤ አይደለም (Session 1 Q25 = a)!"
+      },
+      {
+        "id": "incl_ch1_hu_q4_visual_hearing_impairments",
+        "filter": "TF",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q17; Session 2 Q12, Q24)",
+        "q": "Which of the following statements concerning sensory impairments (visual and hearing) is TRUE according to Haramaya HULMS examinations?",
+        "options": [
+          "A. Deaf individuals have severe difficulty understanding speech even with hearing aids, but can successfully communicate using sign language",
+          "B. The term \"low vision\" refers to total blindness that cannot be corrected with spectacles",
+          "C. Blindness refers strictly to mild, temporary visual fatigue that resolves naturally without corrective lenses",
+          "D. Persons who are hard of hearing are entirely incapable of processing sound with assistive hearing aids"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Visual & Hearing Impairments (HULMS Session 1 Q17; Session 2 Q12, Q24): Deaf individuals have significant difficulty understanding speech even with amplified hearing aids, but can communicate fluently and effectively using Sign Language (Session 2 Q12 = True). Regarding visual impairment: \"The term low vision is used for moderately impaired vision\" (Session 1 Q17 = d), whereas Blindness typically refers to severe vision loss not correctable with eyeglasses or contact lenses (Session 2 Q24 falsely defined low vision as total uncorrectable blindness -> False!).",
+        "exp_om": "Deebii Sirrii: A! Miidhama Argituu fi Dhagahuu (HULMS Session 1 Q17; Session 2 Q12, Q24): Namoonni gurri isaanii duude (Deaf) meeshaa dhageettiitiin illee dubbii dhagahuuf kan rakkatan ta'us, afaan mallattootiin (sign language) sirriitti qunnamtii gaggeessuu danda'u (Session 2 Q12 = Dhugaa). \"Low vision\" jechuun hir'ina argituu giddu-galeessaa dha (Session 1 Q17 = d); jaamummaan (blindness) garuu ija sirumaa huccuu ykn dhangala'aa kireemiitiin sirreeffamuu hin dandeenye dha (Session 2 Q24 = Sobaa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዕይታ እና የመስማት እክሎች (HULMS Session 1 Q17; Session 2 Q12, Q24)፦ መስማት የተሳናቸው (Deaf) ግለሰቦች በመስሚያ መርጃ መሣሪያም ጭምር ንግግርን ለመረዳት ቢቸገሩም፣ የምልክት ቋንቋን (Sign Language) በመጠቀም ውጤታማ ተግባቦት ማድረግ ይችላሉ (Session 2 Q12 = True)። \"Low vision\" ማለት መካከለኛ የዕይታ ውስንነት ሲሆን (Session 1 Q17 = d)፣ ሙሉ በሙሉ በመነፅር የማይስተካከል እክል ግን ዕውርነት (Blindness) ይባላል (Session 2 Q24 = False)!"
+      },
+      {
+        "id": "incl_ch1_hu_q5_sld_definition_exclusion_clause",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q5, Q19)",
+        "q": "According to the MoSHE Inclusiveness module, Specific Learning Disability (SLD) is defined as a disorder in one or more basic psychological processes, but its statutory Exclusionary Clause dictates that SLD does NOT include learning problems primarily resulting from:",
+        "options": [
+          "A. Visual, hearing, or motor disabilities, intellectual disability, emotional disturbance, or environmental disadvantage",
+          "B. Neurological differences in spoken and written processing",
+          "C. Difficulty with listening, speaking, reading, writing, spelling, or arithmetic calculations",
+          "D. Dysfunctional perceptual-motor integration in typical learners"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Specific Learning Disability (SLD) Definition & Exclusion Clause (HULMS Session 1 Q5, Q19): SLD is a disorder in one or more of the basic psychological processes involved in understanding or using spoken or written language (Session 1 Q5 = b). Crucially, the federal and MoSHE Exclusion Clause stipulates that SLD does NOT include learning problems that are primarily the result of visual, hearing, or motor impairments, intellectual disability, emotional disturbance, or environmental, cultural, or economic disadvantage (Session 1 Q19 falsely claimed SLD includes these -> False!).",
+        "exp_om": "Deebii Sirrii: A! Hiika SLD fi Seera Qoodinsaa (Exclusion Clause) (HULMS Session 1 Q5, Q19): SLD jechuun miidhama adeemsa xiinsammuu bu'uuraa afaan dubbatamu ykn barreeffamu hubachuu fi fayyadamuu keessatti mul'atu dha (Session 1 Q5 = b). Haa ta'u malee, seerri qoodinsaa (exclusion clause) akka jedhutti, rakkoon barumsaa sababa miidhama argituu, dhageettii, miidhama qaamaa, ykn miidhama sammuutiin dhufe SLD keessatti HIN hammatamu (Session 1 Q19 = Sobaa)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የልዩ የመማር እክል (SLD) ትርጓሜ እና ገላላይ ደንብ (Exclusion Clause) (HULMS Session 1 Q5, Q19)፦ SLD የንግግር ወይም የጽሑፍ ቋንቋን ለመረዳትና ለመጠቀም በሚያስፈልጉ መሠረታዊ የስነ-ልቦና ሂደቶች ውስጥ የሚፈጠር እክል ነው (Session 1 Q5 = b)። ነገር ግን ገላላዩ ደንብ (Exclusion clause) እንደሚያስረዳው በዋናነት ከዕይታ፣ ከመስማት፣ ከአካል ወይም ከአእምሮ እድገት ውስንነት የመነጩ የመማር ችግሮች በSLD ሥር አይካተቱም (Session 1 Q19 = False)!"
+      },
+      {
+        "id": "incl_ch1_hu_q6_auditory_vs_language_processing_disorder",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q4, Q22)",
+        "q": "Which disorder adversely affects how ALL sound traveling unimpeded through the ear is processed, recognized, and interpreted by the brain, despite the individual having normal auditory acuity?",
+        "options": [
+          "A. Expressive Language Impairment (ELI)",
+          "B. Language Processing Disorder (LPD)",
+          "C. Non-Verbal Learning Disability (NVLD)",
+          "D. Central Auditory Processing Disorder (APD)"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Auditory Processing Disorder (APD) vs. Language Processing Disorder (LPD) (HULMS Session 1 Q4, Q22): Central Auditory Processing Disorder (APD) affects how ALL sound traveling unimpeded through the ear is processed or interpreted by the brain (Session 1 Q4 = d, Q22 = d). Individuals with APD do not have physical hearing loss; rather, their brain cannot smoothly interpret auditory signals. In contrast, Language Processing Disorder (LPD) is a specific sub-category that affects only expressive and/or receptive processing of linguistic/language sounds.",
+        "exp_om": "Deebii Sirrii: D! APD fi LPD (HULMS Session 1 Q4, Q22): Central Auditory Processing Disorder (APD) jechuun sagaleen kamiyyuu osoo gurraan hin cufamin darbee sammuu bira gahee akkamitti akka hiikamu kan miidhu dha (Session 1 Q4 = d, Q22 = d). Dhageettiin gurraa nagaa ta'us sammuun sagalee adda baasuu dadhaba. LPD garuu sagaleewwan afaanii (language sounds) qofa irratti xiyyeeffata.",
+        "exp_am": "ትክክለኛ መልስ፡ D! APD ከ LPD ልዩነት (HULMS Session 1 Q4, Q22)፦ የመስማት ችሎታ ጤነኛ ሆኖ ሳለ፣ በጆሮ ውስጥ ያለምንም እንቅፋት የሚጓዘውን ማንኛውንም ድምፅ (ALL sound) አእምሮ የመተርጎም እና የመረዳት ችግር Central Auditory Processing Disorder (APD) ይባላል (Session 1 Q4 = d, Q22 = d)። በሌላ በኩል LPD የቋንቋ ድምፆችን ብቻ የመረዳት እክል ነው።"
+      },
+      {
+        "id": "incl_ch1_hu_q7_dyscalculia_dysgraphia_dyslexia",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q2, Q11, Q20)",
+        "q": "Match the specific learning disability to its core clinical presentation: (1) Dyscalculia, (2) Dysgraphia, and (3) Dyslexia.",
+        "options": [
+          "A. (1) Reading fluency and word decoding; (2) Arithmetic calculations; (3) Motor handwriting",
+          "B. (1) Mathematics and number facts; (2) Handwriting and fine motor skills; (3) Reading decoding, spelling, and fluency",
+          "C. (1) Social perception; (2) Balance and gross motor coordination; (3) Receptive vocabulary",
+          "D. (1) Spatial navigation; (2) Musical pitch discrimination; (3) Memory retention"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Dyscalculia, Dysgraphia & Dyslexia (HULMS Session 2 Q2, Q11, Q20): Dyscalculia is the mathematics/number-related learning disability characterized by difficulty grasping number concepts, formulas, and arithmetic calculations (Session 2 Q2 = b). Dysgraphia affects handwriting ability, spelling coherence, and fine motor writing skills (Session 2 Q20 = a). Dyslexia impacts reading fluency, phonological decoding, word recognition, and reading comprehension (Session 2 Q11 = b).",
+        "exp_om": "Deebii Sirrii: B! Dyscalculia, Dysgraphia fi Dyslexia (HULMS Session 2 Q2, Q11, Q20): Dyscalculia rakkoo herreegaa fi lakkoofsotaati (Session 2 Q2 = b); Dysgraphia rakkoo harkaatiin barreessuu fi qubee qajeelchuuti (Session 2 Q20 = a); Dyslexia immoo rakkoo dubbisuu, sagalee fi qubee wal-bira qabanii jecha uumuuti (Session 2 Q11 = b).",
+        "exp_am": "ትክክለኛ መልስ፡ B! ዲካልኩሊያ፣ ዲስግራፊያ እና ዲስሌክሲያ (HULMS Session 2 Q2, Q11, Q20)፦ Dyscalculia የቁጥርና የሂሳብ ስሌት የመማር እክል ነው (Session 2 Q2 = b)፤ Dysgraphia የእጅ ጽሑፍና የጣት ቅንጅት እክል ነው (Session 2 Q20 = a)፤ Dyslexia ደግሞ የንባብ ቅልጥፍና፣ የቃላት አወቃቀርና ፊደላትን የመለየት እክል ነው (Session 2 Q11 = b)።"
+      },
+      {
+        "id": "incl_ch1_hu_q8_speech_articulation_vs_fluency",
+        "filter": "TF",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q3, Q17)",
+        "q": "Speech impairments characterized by errors in producing speech sounds—including omissions, substitutions, additions, or distortions due to anatomical, motor, or physiological limitations—are classified as:",
+        "options": [
+          "A. Voice pitch disorders",
+          "B. Fluency rhythm disorders",
+          "C. Semantic processing disorders",
+          "D. Articulation speech disorders"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Speech Impairments: Articulation vs. Fluency vs. Voice (HULMS Session 2 Q3, Q17): Articulation disorders are errors in producing speech sounds—specifically omissions (leaving out sounds), substitutions (replacing one sound with another), additions, and distortions due to physical or physiological limitations (Session 2 Q3 = d; Session 2 Q17 falsely labeled articulation sound errors as \"Fluency disorders\", making it FALSE!). Fluency disorders refer to disruptions in rhythm and flow, such as stuttering or cluttering.",
+        "exp_om": "Deebii Sirrii: D! Rakkoo Dubbii (Articulation vs. Fluency) (HULMS Session 2 Q3, Q17): Rakkoon sagalee dubbii uumuu keessatti mul'atu—sagalee dhiisuu (omission), bakka buusuu (substitution), ykn micciiruu (distortion)—Articulation disorder jedhama (Session 2 Q3 = d; Session 2 Q17 kun \"Fluency disorder\" jedhee waan gaafateef Sobaa dha!). Fluency disorder jechuun ariitii fi rigata dubbii (stuttering/ingiggi'uu) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ D! የአንደበት/የንግግር እክሎች (Articulation vs. Fluency) (HULMS Session 2 Q3, Q17)፦ የድምፅ አወጣጥ ስህተቶች ማለትም ድምፅን መዝለል (omission)፣ መተካት (substitution)፣ ወይም ማዛባት (distortion) Articulation disorder ይባላሉ (Session 2 Q3 = d፤ በSession 2 Q17 ላይ ይሄንን Fluency disorder ብሎ ስለጠየቀ ሐሰት/False ነው!)። Fluency disorder ማለት የንግግር ፍሰትና ሪትም መቆራረጥ (እንደ መንተባት/stuttering) ነው።"
+      },
+      {
+        "id": "incl_ch1_hu_q9_language_semantic_disorders",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q6; Session 2 Q9)",
+        "q": "A learner who demonstrates poor vocabulary development, uses words inappropriately in conversational contexts, and consistently fails to comprehend the meanings of spoken words is exhibiting:",
+        "options": [
+          "A. A Syntactic language disorder",
+          "B. A Morphological word-ending disorder",
+          "C. A Semantic language disorder",
+          "D. A Phonological sound-system disorder"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Language Impairments: Semantic Disorders (HULMS Session 1 Q6; Session 2 Q9): Semantic disorders are characterized by poor vocabulary development, inappropriate use of word meanings, and inability to comprehend word meanings in context (Session 1 Q6 = b; Session 2 Q9 = c). In contrast, Syntax governs grammatical rules and word order; Morphology governs internal word structures (prefixes/suffixes); Phonology governs speech sounds; and Pragmatics governs social communicative rules.",
+        "exp_om": "Deebii Sirrii: C! Miidhama Afaanii: Semantic Disorders (HULMS Session 1 Q6; Session 2 Q9): Rakkoon seera hiika jechootaa (Semantic disorder) kan mul'atu yoo barataan jechoota muraasa beeku, hiika jechootaa sirriitti hin fayyadamne, fi hiika jecha dubbatamuu hubachuu dadhabu dha (Session 1 Q6 = b; Session 2 Q9 = c). Syntax seera ijaarsa himaati; Morphology caasaa jechaati; Phonology sagalee afaaniiti.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የቋንቋ እክል፡ ሴማንቲክ (Semantic Disorders) (HULMS Session 1 Q6; Session 2 Q9)፦ ደካማ የቃላት ዕውቀት፣ የቃላትን ፍቺ አላግባብ መጠቀም እና የቃላትን ትርጉም በሚገባ ያለመረዳት ችግር ሴማንቲክ እክል (Semantic disorder) ይባላል (Session 1 Q6 = b; Session 2 Q9 = c)። ሲንታክስ (Syntax) የዓረፍተ-ነገር ሰዋሰዋዊ አወቃቀር ሲሆን፤ ሞርፎሎጂ (Morphology) የቃላት ቅንብር፤ ፎኖሎጂ (Phonology) ደግሞ የድምፅ ሥርዓት ነው።"
+      },
+      {
+        "id": "incl_ch1_hu_q10_autism_spectrum_disorder_onset",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q15; Session 2 Q23)",
+        "q": "According to the diagnostic definitions tested in Haramaya HULMS, Autism Spectrum Disorder is a developmental disability that is evident:",
+        "options": [
+          "A. Exclusively after puberty during adolescence",
+          "B. Between the ages of 7 and 12 during upper elementary school",
+          "C. Exclusively in adulthood following vocational stress",
+          "D. Before the age of three, significantly affecting verbal and non-verbal communication and social interaction"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Autism Spectrum Disorder (HULMS Session 1 Q15; Session 2 Q23): Autism is a developmental disability generally evident before the age of three (Session 1 Q15 = d; Session 2 Q23 = d). It significantly affects verbal and nonverbal communication, social interaction, and educational performance, frequently accompanied by engagement in repetitive activities and stereotyped movements.",
+        "exp_om": "Deebii Sirrii: D! Autism Spectrum Disorder (HULMS Session 1 Q15; Session 2 Q23): Ootiizimiin (Autism) miidhama guddinaa kan umurii waggaa sadii dura (before age three) mul'atu dha (Session 1 Q15 = d; Session 2 Q23 = d). Kunis qunnamtii afaanii fi kan afaaniin alaa, walitti-dhufeenya hawaasummaa, fi amala deddeebisanii raawwachuu irratti dhiibbaa guddaa qaba.",
+        "exp_am": "ትክክለኛ መልስ፡ D! ኦቲዝም (Autism Spectrum Disorder) (HULMS Session 1 Q15; Session 2 Q23)፦ ኦቲዝም ዕድሜ ከሦስት ዓመት በፊት (before age 3) የሚከሰት የእድገት ውስንነት ነው (Session 1 Q15 = d; Session 2 Q23 = d)። በቃላትና በምልክት ተግባቦት፣ በማኅበራዊ መስተጋብር እና ተደጋጋሚ እንቅስቃሴዎችን በማሳየት ረገድ ከፍተኛ ተፅዕኖ ያሳድራል።"
+      },
+      {
+        "id": "incl_ch1_hu_q11_ebd_externalizing_vs_internalizing",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q14, Q16, Q20; Session 2 Q10, Q19, Q21)",
+        "q": "Under Kauffman's dimensions of Emotional and Behavioral Disorders (EBD), which of the following is classified as an Externalizing behavior rather than an internalizing behavior?",
+        "options": [
+          "A. Chronic anxiety and pervasive fearfulness",
+          "B. Social withdrawal and depression",
+          "C. Persistent irresponsibility, aggression, defiance, and acting out",
+          "D. Feelings of inadequacy and somatic tension"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Emotional and Behavioral Disorders (EBD): Externalizing vs. Internalizing (HULMS Session 1 Q14, Q16, Q20; Session 2 Q10, Q19, Q21): Under Kauffman's classification, \"Irresponsibility\" (Session 1 Q14 = c), aggression, and non-compliance are Externalizing behaviors (acting outwardly against the environment). Anxiety, depression, social withdrawal, and feelings of inadequacy are Internalizing behaviors (directed inwardly; Session 2 Q21: \"Feelings of adequacy\" is the exception!). Individuals with Attention problems act impulsively without anticipating consequences (Session 1 Q16 = a). Crucially, \"Sub-average intellectual functioning\" is NOT a cause of EBD (Session 2 Q19 = c)!",
+        "exp_om": "Deebii Sirrii: C! EBD: Externalizing fi Internalizing (HULMS Session 1 Q14, Q16, Q20; Session 2 Q10, Q19, Q21): Amalloota EBD keessatti, \"Ittigaafatamummaa dhabuu\" (Irresponsibility - Session 1 Q14 = c), loluu, fi seera cabsuun Externalizing (gara alaatti kan calaqqisan) jedhamu. Yaaddoo, dhiphina, fi of tuffachuun immoo Internalizing (keessatti kan ukkaamaman) dha. Qorannoo Session 2 Q19 irratti \"Sub-average intellectual functioning\" sababa EBD miti (c)!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የስሜትና ባህሪ እክሎች (Externalizing vs. Internalizing) (HULMS Session 1 Q14, Q16, Q20; Session 2 Q10, Q19, Q21)፦ በካውፍማን ምደባ መሠረት ኃላፊነት አለመሰማት (Irresponsibility - Session 1 Q14 = c)፣ ጠበኝነት እና ሕግ መጣስ Externalizing (ወደ ውጭ የሚገለጡ) ባህሪያት ናቸው። ጭንቀት፣ ድብርት እና ማግለል ደግሞ Internalizing ናቸው። በSession 2 Q19 መሠረት ዝቅተኛ የአእምሮ ብቃት (Sub-average intellectual functioning) ለEBD መንስኤ አይደለም (c)!"
+      },
+      {
+        "id": "incl_ch1_hu_q12_intellectual_disability_vulnerability",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q3, Q11, Q26; Session 2 Q5, Q7, Q22)",
+        "q": "Which of the following clinical statements accurately characterizes Intellectual Disability and Vulnerability according to Haramaya HULMS exams?",
+        "options": [
+          "A. Intellectual disability originates before age 18 and is characterized by significant limitations in intellectual functioning and adaptive behavior, often exhibiting outer-directed behavior, while vulnerability is part of being human",
+          "B. Intellectual disability is an acquired adult neurosis caused strictly by workplace stress",
+          "C. Muscular dystrophy is an intellectual disability that occurs exclusively in elderly females",
+          "D. Vulnerability is a pathological defect restricted exclusively to persons with severe limb paralysis"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Intellectual Disability, Muscular Dystrophy & Vulnerability (HULMS Session 1 Q3, Q11, Q26; Session 2 Q5, Q7, Q22): Intellectual disability originates before age 18, characterized by significant limitations both in intellectual functioning (IQ score below 70-75) and in adaptive behavior covering conceptual, social, and practical skills (Session 1 Q26 = a; Session 2 Q7 = b), with learners often exhibiting outer-directed behavior due to repeated failure (Session 2 Q22 = True). Muscular dystrophy is an inherited musculoskeletal condition mainly in males where muscles weaken (Session 1 Q11 = b). Vulnerability is part of being human (Session 1 Q3 = c)!",
+        "exp_om": "Deebii Sirrii: A! Miidhama Sammuu fi Saaxilamummaa (HULMS Session 1 Q3, Q11, Q26; Session 2 Q5, Q7, Q22): Miidhamni sammuu (Intellectual disability) umurii 18 dura kan mul'atu ta'ee, hojii sammuu (IQ 70-75 gadi) fi dandeettii madaqiinsaa (adaptive behavior) irratti hanqina fida (Session 1 Q26 = a; Session 2 Q7 = b). Muscular dystrophy dhibee maashaa dhiira irratti dhaalmaan mul'atu dha (Session 1 Q11 = b). Saaxilamummaan (Vulnerability) qaama ilma namaa ta'uuti (Session 1 Q3 = c)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአእምሮ እድገት ውስንነት እና ተጋላጭነት (HULMS Session 1 Q3, Q11, Q26; Session 2 Q5, Q7, Q22)፦ የአእምሮ እድገት ውስንነት (Intellectual disability) ከ18 ዓመት ዕድሜ በፊት የሚጀምር ሆኖ፣ በአእምሮ የማሰብ ብቃት (IQ ከ70-75 በታች) እና በተላማጅ ባህሪ (adaptive behavior) ላይ ከፍተኛ ገደብ የሚያስከትል ነው (Session 1 Q26 = a; Session 2 Q7 = b; Session 2 Q22 = True)። መስኩላር ዲስትሮፊ በወንዶች ላይ በዘር የሚተላለፍ የጡንቻ መዛል ሲሆን (Session 1 Q11 = b)፤ ተጋላጭነት (Vulnerability) ደግሞ የሰው ልጅ ተፈጥሮ አንዱ አካል ነው (Session 1 Q3 = c)!"
+      }
+    ],
+    "2": [
+      {
+        "id": "incl_ch2_hu_q1_core_concept_human_right",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q8, Q13, Q29; Session 2 Q18, Q25)",
+        "q": "According to the MoSHE Inclusiveness module and Haramaya HULMS exams, how is the core concept of \"Inclusion\" fundamentally conceptualized?",
+        "options": [
+          "A. As an optional educational charity program strictly reserved for students with sensory impairments",
+          "B. As a segregated classroom track that keeps learners with special needs isolated from general peers",
+          "C. As a universal human right that creates an environment where everyone feels valued, respected, and able to participate fully, extending beyond special educational needs to address the diversity of ALL persons",
+          "D. As a medical rehabilitation service that aims to alter the physical anatomy of learners"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Core Concept & Human Right of Inclusion (HULMS Session 1 Q8, Q13, Q29; Session 2 Q18, Q25): Inclusion is recognized as a universal human right (Session 1 Q8 = c) and creates an environment where everyone feels valued, respected, and empowered to participate fully (Session 2 Q18 = c). Inclusion goes far beyond merely fulfilling the learning needs of students with SEN—it actively addresses the diversity of needs of ALL learners (Session 1 Q13 = b; Session 1 Q29 and Session 2 Q25 falsely restricted inclusion to SEN only, making them FALSE!).",
+        "exp_om": "Deebii Sirrii: C! Yaad-rimee Bu'uuraa Hunda-Hammatoo (HULMS Session 1 Q8, Q13, Q29; Session 2 Q18, Q25): Hunda-hammatummaan (Inclusion) mirga namoomaa addunyaalessaa dha (Session 1 Q8 = c). Bakka namni hundi kabajamu, bakka bu'iinsa argatu, fi guutummaatti hirmaatu uuma (Session 2 Q18 = c). Hunda-hammatummaan barattoota fedhii addaa qaban qofaaf osoo hin taane, daa'imman fi namoota hunda hammata (Session 1 Q13 = b; Session 1 Q29 fi Session 2 Q25 = Sobaa)!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአካታችነት መሠረታዊ ጽንሰ-ሐሳብ እና ሰብአዊ መብት (HULMS Session 1 Q8, Q13, Q29; Session 2 Q18, Q25)፦ አካታችነት ዓለም አቀፋዊ ሰብአዊ መብት ነው (Session 1 Q8 = c)፤ ሁሉም ሰው ዋጋ የተሰጠው፣ የተከበረና ሙሉ በሙሉ የሚሳተፍበትን ምቹ ሁኔታ ይፈጥራል (Session 2 Q18 = c)። አካታችነት ልዩ ፍላጎት ላላቸው (SEN) ተማሪዎች ብቻ ሳይሆን የሁሉንም ሰዎች ልዩነትና ፍላጎት የሚያስተናግድ ነው (Session 1 Q13 = b; Session 1 Q29 እና Session 2 Q25 = False)!"
+      },
+      {
+        "id": "incl_ch2_hu_q2_unesco_principle_process",
+        "filter": "TF",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q7)",
+        "q": "\"Inclusion is a dynamic, ongoing, and never-ending process of searching for better ways of responding to diversity.\" This foundational UNESCO statement is:",
+        "options": [
+          "A. True — it reflects the primary UNESCO principle that inclusion is a continuous evolutionary journey rather than a one-time static event",
+          "B. False — UNESCO defines inclusion as a static bureaucratic procedure completed upon student admission",
+          "C. False — inclusion is an exclusive medical therapy restricted to specialized rehabilitation clinics",
+          "D. False — UNESCO asserts that inclusion must terminate once physical wheelchair ramps are installed"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! UNESCO Principle #1: Inclusion is a Process (HULMS Session 1 Q7): UNESCO establishes four core elements of inclusion: (1) Inclusion is a process—an endless search to find better ways of responding to diversity (Session 1 Q7 = True); (2) Inclusion is concerned with the identification and removal of barriers; (3) Inclusion is about the presence, participation, and achievement of all students; (4) Inclusion involves a particular emphasis on groups of learners who may be at risk of marginalization, exclusion, or underachievement.",
+        "exp_om": "Deebii Sirrii: A! Qajeeltoo UNESCO: Hunda-hammatummaan Adeemsa (HULMS Session 1 Q7): Qajeeltoon UNESCO inni jalqabaa akka ibsutti, hunda-hammatummaan adeemsa itti-fufiinsa qabu (ongoing process) kan garaagarummaa keessummeessuuf yeroo hunda tooftaa fooyya'aa barbaadu dha malee gocha guyyaa tokkoo miti (Session 1 Q7 = Dhugaa)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የUNESCO መርህ፡ አካታችነት ሂደት ነው (HULMS Session 1 Q7)፦ የዩኔስኮ የመጀመርያው መሠረታዊ መርህ እንደሚያረጋግጠው አካታችነት ተለዋዋጭና የማያቋርጥ ሂደት (ongoing process) እንጂ በአንድ ወቅት ተጠናቆ የሚቆም ድርጊት አይደለም (Session 1 Q7 = True)። እንቅፋቶችን ማስወገድ፣ የሁሉንም ተሳትፎና ውጤታማነት ማረጋገጥን ያካትታል።"
+      },
+      {
+        "id": "incl_ch2_hu_q3_features_of_inclusive_environment_1",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q1, Q9, Q30)",
+        "q": "Which of the following is a primary characteristic feature of an authentic inclusive environment according to Haramaya HULMS exams?",
+        "options": [
+          "A. Requiring all learners to conform to a standardized, rigid, single teaching style",
+          "B. Relying exclusively on costly imported international technologies without community input",
+          "C. Segregating vulnerable students into specialized evening classes",
+          "D. Recognizing and actively responding to the diverse needs of individuals, promoting pro-social activities, and heavily utilizing locally available resources"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Features of an Inclusive Environment I (HULMS Session 1 Q1, Q9, Q30): An inclusive environment is characterized by: recognizing and responding to the diverse needs of individuals (Session 1 Q1 = d); actively promoting pro-social activities and collaboration (Session 1 Q9 = b); restructuring cultures, policies, and practices; and drawing heavily upon locally available resources and community networks (Session 1 Q30 = b).",
+        "exp_om": "Deebii Sirrii: D! Amaloota Naannoo Hunda-Hammatoo I (HULMS Session 1 Q1, Q9, Q30): Naannoon hunda-hammatoo fedhiiwwan adda addaa hubachuun deebii kenna (Session 1 Q1 = d), gochoota wal-gargaarsaa (pro-social activities) jajjabeessa (Session 1 Q9 = b), fi qabeenya naannoo jirutti (locally available resources) bal'inaan fayyadama (Session 1 Q30 = b).",
+        "exp_am": "ትክክለኛ መልስ፡ D! የአካታች አካባቢ መገለጫዎች I (HULMS Session 1 Q1, Q9, Q30)፦ አካታች አካባቢ የተማሪዎችን ልዩ ልዩ ፍላጎቶች በመረዳት ምላሽ ይሰጣል (Session 1 Q1 = d)፤ ማኅበራዊ ትብብርን (pro-social activities) ያበረታታል (Session 1 Q9 = b)፤ እንዲሁም በአካባቢ የሚገኙ ሀብቶችን (locally available resources) በአግባቡ ይጠቀማል (Session 1 Q30 = b)።"
+      },
+      {
+        "id": "incl_ch2_hu_q4_features_of_inclusive_environment_2",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q6, Q16)",
+        "q": "Which of the following is NOT a feature of an inclusive environment?",
+        "options": [
+          "A. Ensuring respect, human dignity, and non-discrimination across all settings",
+          "B. Meeting universal design and physical accessibility standards",
+          "C. Overlooking systematic barriers to participation and ignoring exclusionary pressures",
+          "D. Providing reasonable accommodations willingly, proactively, and collaboratively"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Features of an Inclusive Environment II (HULMS Session 2 Q6, Q16): An inclusive environment upholds respect and human dignity, meets universal physical accessibility standards, and proactively provides individualized accommodations. \"Systematic barriers to participation\" (Session 2 Q6 = b) and \"Overlooking barriers to participation and exclusionary pressures\" (Session 2 Q16 = b) are the direct opposites of inclusion—an inclusive environment identifies and eliminates barriers, never overlooks them!",
+        "exp_om": "Deebii Sirrii: C! Amaloota Naannoo Hunda-Hammatoo II (HULMS Session 2 Q6, Q16): Naannoon hunda-hammatoo kabaja namaa eega, gufuuwwan qoratee kuffisa malee matumaa gufuuwwan hirmaannaa fi dhiibbaalee loogii hin dagatu (hin bira darbu)! \"Overlook barriers to participation\" (Session 2 Q16 = b) fi \"Systematic barriers to participation\" (Session 2 Q6 = b) amala hunda-hammatummaa miti.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአካታች አካባቢ መገለጫዎች II (HULMS Session 2 Q6, Q16)፦ አካታች አካባቢ የሰውን ክብር ይጠብቃል፣ እንቅፋቶችን በንቃት ይለያል እንዲሁም ያስወግዳል። \"የተሳትፎ እንቅፋቶችን እና የማግለል ጫናዎችን ቸል ማለት / መመልከት\" (Overlook barriers - Session 2 Q16 = b, Q6 = b) የአካታችነት መገለጫ ፈፅሞ ሊሆን አይችልም!"
+      },
+      {
+        "id": "incl_ch2_hu_q5_components_of_inclusion_concepts",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q30)",
+        "q": "In the structured breakdown of the components of inclusion (Module Chapter 2), which of the following falls under \"Concepts About Diversity and Discrimination\" rather than \"Concepts About Learners\"?",
+        "options": [
+          "A. It prepares learners for an inclusive society that respects and values difference",
+          "B. Learning begins at birth and continues throughout life",
+          "C. All children have a right to education within their local community",
+          "D. Education is a fundamental human right for every individual child"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Components of Inclusion: Learners vs. Diversity (HULMS Session 2 Q30): Under Component 1 (Concepts about learners): education is a fundamental human right; learning begins at birth and continues throughout life; and all children have a right to education in their community. In contrast, \"It prepares learners for an inclusive society that respects and values difference\" (Session 2 Q30 = a) belongs to Component 3 (Concepts about diversity and discrimination)!",
+        "exp_om": "Deebii Sirrii: A! Qaamolee Hiika Hunda-Hammatummaa (HULMS Session 2 Q30): Qabxiileen akka: Barnoonni mirga bu'uuraati, barumsi dhalootaan eegalee jireenya guutuu itti fufa, fi daa'imman hundi naannoo isaaniitti barachuuf mirga qabu jedhan \"Concepts about learners\" jalatti ramadamu. Garuu \"Barattoota hawaasa garaagarummaa kabajuuf qopheessa\" kan jedhu \"Concepts about diversity and discrimination\" jalatti ramadama (Session 2 Q30 = a)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአካታችነት አካላት ምደባ (HULMS Session 2 Q30)፦ ትምህርት ሰብአዊ መብት መሆኑ፣ ትምህርት ከውልደት ጀምሮ እስከ ዕድሜ ፍፃሜ የሚቀጥል መሆኑ እና ልጆች በአካባቢያቸው የመማር መብት እንዳላቸው የሚያትቱት \"Concepts about learners\" ሥር ናቸው። \"ተማሪዎችን ልዩነትን ለሚያከብር ማኅበረሰብ ያዘጋጃል\" የሚለው ግን \"Concepts about diversity and discrimination\" ሥር ይመደባል (Session 2 Q30 = a)።"
+      },
+      {
+        "id": "incl_ch2_hu_q6_mcleskey_waldron_practices",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q29)",
+        "q": "According to McLeskey & Waldron's classic framework for inclusive school practices tested in Haramaya HULMS, which of the following is an authentic inclusive classroom practice?",
+        "options": [
+          "A. Each student is placed in an age-appropriate general education classroom in their neighborhood school",
+          "B. Placing all students with physical or sensory disabilities in a designated isolated classroom",
+          "C. Deliberately slowing down instruction for the entire class to the lowest pace",
+          "D. Requiring special education teachers to teach all subjects without general education teacher collaboration"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! McLeskey & Waldron's Inclusive Practices (HULMS Session 2 Q29): In inclusive school practice, \"Each student is in an age-appropriate general education classroom\" (Session 2 Q29 = a). Restricting students with disabilities to designated isolated rooms or slowing down the curriculum for everyone are outdated, non-inclusive practices. Inclusion ensures age-appropriate general class placement with differentiated support.",
+        "exp_om": "Deebii Sirrii: A! Shaakala Daree Hunda-Hammatoo (McLeskey & Waldron) (HULMS Session 2 Q29): Akka McLeskey & Waldron'tti, shaakalli daree hunda-hammatoo dhugaa: \"Barataan hundi daree barnoota waliigalaa umurii isaatiin wal-gitu keessa ta'uu qaba\" kan jedhu dha (Session 2 Q29 = a). Barattoota fedhii addaa daree addaatti geessuun hunda-hammatummaa miti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የክፍል ውስጥ አካታች አሰራር (McLeskey & Waldron) (HULMS Session 2 Q29)፦ በማክሌስኪ እና ዋልድረን መርህ መሠረት ትክክለኛ አካታች የትምህርት አሰራር የሚባለው \"እያንዳንዱ ተማሪ ከዕድሜው ጋር በሚመጥን መደበኛ የመማሪያ ክፍል ውስጥ መመደብ\" ነው (Session 2 Q29 = a)። ተማሪዎችን በልዩ ክፍል ማግለል ከአካታችነት ጋር ይቃረናል።"
+      },
+      {
+        "id": "incl_ch2_hu_q7_educational_foundation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q27)",
+        "q": "Under the Educational Foundations for Inclusion (Module Chapter 2, Page 32), which of the following rationales directly justifies inclusive education?",
+        "options": [
+          "A. It completely eliminates the necessity for curriculum adaptation and assessments",
+          "B. It guarantees that all students attain identical academic exam scores",
+          "C. It decreases student dropouts and grade repetitions while fostering academic and social competence",
+          "D. It replaces formal schooling with unstructured peer interactions"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Educational Foundation for Inclusion (HULMS Session 1 Q27): Under the Educational Foundation table (MoSHE Module Page 32), inclusive education develops teaching methodologies that respond to individual differences, benefiting all children. Crucially, it directly \"Decreases dropouts and repetitions\" (Session 1 Q27 = c), while enabling children with and without SEN to achieve higher academic, psychological, and social development.",
+        "exp_om": "Deebii Sirrii: C! Bu'uura Barnootaa Hunda-Hammatummaa (HULMS Session 1 Q27): Bu'uura barnootaa (Educational foundation) keessatti, barnoonni hunda-hammatoo akka kutaatti hafuu fi barnoota addaan kutuu hir'isuun (decreases dropouts and repetitions) beekama (Session 1 Q27 = c). Akkasumas mala barsiisummaa fooyyessuun dandeettii barattoota hundaa cimsa.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአካታችነት የትምህርት መሠረት (Educational Foundation) (HULMS Session 1 Q27)፦ በሞጁሉ ገጽ 32 የትምህርት መሠረት ሰንጠረዥ ላይ እንደተመለከተው፣ አካታች ትምህርት የማስተማር ዘዴዎችን በማሻሻል የተማሪዎችን የክፍል ድግግሞሽ እና ትምህርት የማቋረጥ ምጣኔን ይቀንሳል (\"Decreases dropouts and repetitions\" - Session 1 Q27 = c)።"
+      },
+      {
+        "id": "incl_ch2_hu_q8_social_foundation",
+        "filter": "TF",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q8, Q26)",
+        "q": "\"Only inclusion has the potential to reduce fear and to build friendship, respect, and mutual understanding between people with and without disabilities.\" This statement describes which foundation of inclusion?",
+        "options": [
+          "A. The Political-Administrative Foundation",
+          "B. The Social Foundation",
+          "C. The Technological Foundation",
+          "D. The Demographic Foundation"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Social Foundation for Inclusion (HULMS Session 2 Q8, Q26): \"Only inclusion has the potential to reduce fear and to build friendship, respect, and understanding between people with and without disabilities\" (Session 2 Q8 = True; Session 2 Q26 = b). Segregated education fosters stigma, ignorance, and fear, whereas inclusive education builds social cohesion, empathy, and mutual appreciation of human diversity.",
+        "exp_om": "Deebii Sirrii: B! Bu'uura Hawaasummaa Hunda-Hammatummaa (HULMS Session 2 Q8, Q26): \"Hunda-hammatummaa qofatu sodaa hir'isuun michummaa, kabaja, fi wal-hubannaa namoota miidhama qabanii fi hin qabne gidduutti ijaaruuf dandeettii qaba\" kan jedhu bu'uura hawaasummaa (Social Foundation) dha (Session 2 Q8 = Dhugaa; Session 2 Q26 = b).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአካታችነት ማኅበራዊ መሠረት (Social Foundation) (HULMS Session 2 Q8, Q26)፦ \"ፍርሃትን በመቀነስ በአካል ጉዳተኞች እና ጉዳቱ በሌለባቸው ሰዎች መካከል ወዳጅነትን፣ መከባበርንና መግባባትን የመገንባት አቅም ያለው አካታችነት ብቻ ነው\" የሚለው አገላለጽ የአካታችነትን ማኅበራዊ መሠረት (Social Foundation) ይገልጻል (Session 2 Q8 = True; Session 2 Q26 = b)።"
+      },
+      {
+        "id": "incl_ch2_hu_q9_economic_foundation",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q21)",
+        "q": "Regarding the Economic Foundation of inclusive education, which of the following assertions is WRONG?",
+        "options": [
+          "A. Establishing and maintaining inclusive community schools is far more cost-effective than building separate specialized institutions across a nation",
+          "B. Inclusive education is economically cost-ineffective and creates an unsustainable financial drain on national budgets compared to segregated schools",
+          "C. Educating all children together reduces duplicative administrative overhead and costly institutional infrastructures",
+          "D. Providing inclusive education enables persons with disabilities to become productive, tax-paying economic contributors"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Economic Foundation for Inclusion (HULMS Session 1 Q21): Inclusive education is substantially MORE cost-effective than creating an elite network of segregated special schools with duplicate administrative, transport, and boarding facilities. Therefore, asserting that inclusive education \"Is cost ineffective\" (Session 1 Q21 = b) is completely WRONG! Educating all children in local schools maximizes resource efficiency and produces independent, productive citizens.",
+        "exp_om": "Deebii Sirrii: B! Bu'uura Diinagdee Hunda-Hammatummaa (HULMS Session 1 Q21): Barnoonni hunda-hammatoo manneen barnootaa addaa (special schools) baasii guddaa gaafatan ijaaruu mannaa baasii daran qusataadha (more cost-effective). Kanaafuu \"Barnoonni hunda-hammatoo baasii hedduu qabaata (cost-ineffective)\" kan jedhu soba (Session 1 Q21 = b)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአካታችነት ኢኮኖሚያዊ መሠረት (HULMS Session 1 Q21)፦ አካታች ትምህርት ልዩ ትምህርት ቤቶችን ለብቻ ከመክፈት አንጻር እጅግ ወጪ ቆጣቢና ውጤታማ ነው (more cost-effective)። ስለዚህ አካታች ትምህርት \"ወጪ ቆጣቢ አይደለም (cost ineffective)\" የሚለው አባባል ፍፁም ስህተት ነው (Session 1 Q21 = b)!"
+      },
+      {
+        "id": "incl_ch2_hu_q10_foundations_inclusive_society",
+        "filter": "MID_2016",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q27)",
+        "q": "Which of the following is recognized as a vital foundation for building an inclusive democratic society?",
+        "options": [
+          "A. Mandating identical cultural conformity and penalizing diversity",
+          "B. Formation of mutual understanding, empathy, and active appreciation of diversity",
+          "C. Restricting civic voting rights to economically affluent citizens",
+          "D. Enforcing institutional segregation across public utilities"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Foundations for Building Inclusive Society (HULMS Session 2 Q27): The MoSHE Inclusiveness module emphasizes that the core foundation for building an inclusive society is the \"Formation of mutual understanding and appreciation of diversity\" (Session 2 Q27 = b), alongside dismantling structural inequalities, promoting social justice, and guaranteeing universal participation.",
+        "exp_om": "Deebii Sirrii: B! Hawaasa Hunda-Hammatoo Ijaaruu (HULMS Session 2 Q27): Hawaasa hunda-hammatoo fi dimookiraatawaa ijaaruuf bu'uurri guddaan: \"Wal-hubannaa uumuu fi garaagarummaa kabajuu\" (Formation of mutual understanding and appreciation of diversity) dha (Session 2 Q27 = b).",
+        "exp_am": "ትክክለኛ መልስ፡ B! አካታች ማኅበረሰብን የመገንባት መሠረቶች (HULMS Session 2 Q27)፦ አካታች ማኅበረሰብን ለመገንባት መሠረታዊው ምሰሶ \"የጋራ መግባባትን መፍጠር እና ልዩነትን ማድነቅ\" (Formation of mutual understanding and appreciation of diversity) ነው (Session 2 Q27 = b)።"
+      },
+      {
+        "id": "incl_ch2_hu_q11_benefits_sen_vs_without_sen",
+        "filter": "MID_2018",
+        "source": "🏛️ HU HULMS Midterm (Session 1 Q18; Session 2 Q14)",
+        "q": "Which of the following is specifically a developmental benefit of inclusion for students WITH special educational needs (SEN), rather than for students without SEN?",
+        "options": [
+          "A. Playing the leadership role of a \"special buddy\"",
+          "B. Developing increased comfort and confidence in interacting with peers with limitations",
+          "C. Developing greater appreciation and empathy for human differences",
+          "D. Having opportunities to observe, model, and imitate socially acceptable behaviors from general education peers"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Benefits for Students WITH SEN vs. WITHOUT SEN & Ultimate Goal (HULMS Session 1 Q18; Session 2 Q14): Playing the role of \"special buddy\", reduced prejudice, and increased appreciation of diversity are benefits for students WITHOUT SEN. In contrast, \"Observing and imitating socially acceptable behaviors\" (Session 1 Q18 = d), expanded communication opportunities, and natural friendship networks are benefits for students WITH SEN. The ultimate goal of inclusion is \"To create schools where everyone belongs\" (Session 2 Q14 = b)!",
+        "exp_om": "Deebii Sirrii: D! Bu'aa Hunda-Hammatummaa (SEN vs. Non-SEN) (HULMS Session 1 Q18; Session 2 Q14): Gahee \"special buddy\" taphachuu fi garaagarummaa dinqisiifachuun bu'aa barattoota fedhii addaa HIN qabneeti. \"Amaloota hawaasummaa sirrii ta'an barattoota biroo irraa arguun fakkeenya godhachuu\" (Observe and imitate) garuu bu'aa barattoota fedhii addaa QABANIITI (Session 1 Q18 = d). Kaayyoon dhumaa hunda-hammatummaa immoo manneen barnootaa hundi isaaniiyyuu keessatti walqixa hammannaa qaban uumuu dha (Session 2 Q14 = b)!",
+        "exp_am": "ትክክለኛ መልስ፡ D! የአካታችነት ጥቅሞች (ልዩ ፍላጎት ላላቸው እና ለሌላቸው) (HULMS Session 1 Q18; Session 2 Q14)፦ \"Special buddy\" መሆንና ልዩነትን ማድነቅ ልዩ ፍላጎት ለሌላቸው ተማሪዎች የሚገኝ ጥቅም ነው። \"ተቀባይነት ያላቸውን ማኅበራዊ ባህሪያት ከእኩዮች ማየትና መኮረጅ\" (Observe and imitate - Session 1 Q18 = d) ግን ልዩ ፍላጎት ላላቸው (SEN) ተማሪዎች የሚገኝ ቀጥተኛ ጥቅም ነው። የአካታችነት የመጨረሻ ግብ ሁሉም ሰው ባለቤት የሚሆንበትን ትምህርት ቤት መፍጠር ነው (Session 2 Q14 = b)!"
+      },
+      {
+        "id": "incl_ch2_hu_q12_barriers_to_inclusion_globalization",
+        "filter": "TF",
+        "source": "🏛️ HU HULMS Midterm (Session 2 Q13, Q15)",
+        "q": "Which of the following statements regarding barriers to inclusion and globalization is TRUE according to Haramaya HULMS exams?",
+        "options": [
+          "A. Unfettered globalization and fierce market competition can create a serious barrier to inclusion by prioritizing aggressive individualism over social solidarity and equity",
+          "B. Adequate educational resources and accessible environments are classified as major barriers to inclusive education",
+          "C. Teacher expertise and collaborative pedagogical skills hinder inclusive practices",
+          "D. Positive community attitudes toward disability prevent inclusive policy development"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Barriers to Inclusion & Globalization (HULMS Session 2 Q13, Q15): Globalization and market-driven educational policies can act as barriers to inclusion by emphasizing hyper-competition, league ranking, and individualism over collaborative learning and equity (Session 2 Q15 = True). Conversely, \"Adequate resources and accessibility of social and physical environments\" (Session 2 Q13 = d) is an ENABLER, NOT a barrier! True barriers include negative attitudes, rigid curricula, and lack of trained personnel.",
+        "exp_om": "Deebii Sirrii: A! Gufuuwwan Hunda-Hammatummaa fi Globalization (HULMS Session 2 Q13, Q15): Babal'inni daldala addunyaa (globalization) fi dorgommiin qofaa irratti xiyyeeffachuun hunda-hammatummaaf gufuu ta'uu danda'a (Session 2 Q15 = Dhugaa). \"Adequate resources and accessibility\" (Session 2 Q13 = d) qabeenya mijataa malee gufuu miti! Gufuuwwan dhugaa ilaalcha badaa, leenjii dhabuu, fi sirna barnootaa jabaataa dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአካታችነት እንቅፋቶች እና ግሎባላይዜሽን (HULMS Session 2 Q13, Q15)፦ ከልክ ያለፈ ግሎባላይዜሽንና የገበያ ፉክክር ከትብብርና እኩልነት ይልቅ ግለሰባዊ ውድድርን በማስቀደም ለአካታችነት እንቅፋት ሊሆኑ ይችላሉ (Session 2 Q15 = True)። \"በቂ ሀብትና አካባቢያዊ ተደራሽነት\" (Session 2 Q13 = d) ለአካታችነት አጋዥ እንጂ እንቅፋት አይደለም! ዋና ዋና እንቅፋቶች አሉታዊ አመለካከት፣ ያልሰለጠነ የሰው ኃይል እና የማይተጣጠፍ ስርዓተ-ትምህርት ናቸው።"
+      }
+    ],
+    "3": [
+      {
+        "id": "incl_ch3_hu_q1_five_person_related_factors",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q1, Q2, MCQ Q17; Final 2 T/F Q1, Q2, MCQ Q1)",
+        "q": "According to the MoSHE module and Haramaya Final Exams, which of the following is one of the 5 Person-Related Factors determining the subjective impact of disability on an individual?",
+        "options": [
+          "A. Geological composition of surrounding soil minerals",
+          "B. Political party affiliation of regional governors",
+          "C. Individual's current life circumstances (presence of personal support at home, economic status, education level, and quality of friendships)",
+          "D. National satellite telecommunication frequencies"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! The 5 Person-Related Factors Determining Disability Impact (HU Final 1 T/F Q1, Q2, MCQ Q17; Final 2 T/F Q1, Q2, MCQ Q1): The 5 factors are: (1) Nature of the disability (congenital vs. acquired); (2) Individual's personality; (3) Meaning of the disability to the individual; (4) Individual's current life circumstances (support at home, economic independence, educational level, and friendships — Final 1 Q17 = E); and (5) Individual's support system (Final 2 MCQ Q1 = D). Crucially, people lead productive, fulfilling lives by focusing on their abilities rather than their disabilities (Final 2 T/F Q1 = False)!",
+        "exp_om": "Deebii Sirrii: C! Wantoota Dhuunfaa Dhiibbaa Miidhamaa Murteessan 5 (HU Final Exam 1 & 2): Wantoonni 5n dhiibbaa miidhamaa murteessan: (1) Amala miidhamaa (dhalootaan moo booda dhufe); (2) Eenyummaa/amala namichaa (personality); (3) Hiika miidhamichi nama sanaaf qabu; (4) Haala jireenya yeroo ammaa (gargaarsa manaa, sadarkaa diinagdee, barumsa, fi hiriyaa - Final 1 Q17 = E); fi (5) Sirna deeggarsa naannoo (Final 2 MCQ Q1 = D). Namoonni dandeettii isaanii irratti yoo xiyyeeffatan jireenya gaarii jiraatu (Final 2 T/F Q1 = Sobaa)!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአካል ጉዳትን ተፅዕኖ የሚወስኑ 5ቱ ግለሰባዊ ሁኔታዎች (HU Final 1 & 2): 5ቱ ወሳኝ ምክንያቶች፦ (1) የአካል ጉዳቱ ተፈጥሮ (የተወለዱበት ወይስ በኋላ የመጣ)፤ (2) የግለሰቡ ስብዕና፤ (3) ጉዳቱ ለግለሰቡ ያለው ትርጉም፤ (4) የግለሰቡ ወቅታዊ የሕይወት ሁኔታ (የቤት ውስጥ ድጋፍ፣ የኢኮኖሚ አቅም፣ የትምህርት ደረጃ፣ ጓደኝነት - Final 1 Q17 = E)፤ እና (5) የግለሰቡ የድጋፍ ሥርዓት (Final 2 MCQ Q1 = D) ናቸው። ሰዎች በጉዳታቸው ሳይሆን በችሎታቸው ላይ ሲያተኩሩ ውጤታማ ሕይወት ይመራሉ (Final 2 T/F Q1 = False)!"
+      },
+      {
+        "id": "incl_ch3_hu_q2_restricted_environments_vs_impairments",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q4; Final 2 MCQ Q3)",
+        "q": "Which of the following statements regarding restricted environments and Activities of Daily Living (ADLs) is TRUE according to Haramaya Final Exams?",
+        "options": [
+          "A. Most exclusion experienced by persons with disabilities from public services is primarily due to restricted and inaccessible environments, rather than their impairments",
+          "B. Physical impairment in itself automatically makes participation in civic society impossible regardless of environmental adaptations",
+          "C. Inaccessible environments never restrict basic activities of daily living like movement or communication",
+          "D. Persons with disabilities are excluded solely due to their biological chromosomes"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Restricted Environments vs. Impairments & ADLs (HU Final 1 T/F Q4; Final 2 MCQ Q3): Most of the exclusion experienced by PWDs from public services, education, and employment is due to restricted physical, systemic, and attitudinal environments, NOT their impairments (Final 1 T/F Q4 = True). When environments are inaccessible, disabilities and vulnerabilities can severely limit Activities of Daily Living (ADLs) such as communication, movement, eating, and hygiene (Final 2 MCQ Q3 = E).",
+        "exp_om": "Deebii Sirrii: A! Naannoo Cufamaa fi ADL (HU Final 1 T/F Q4; Final 2 MCQ Q3): Qoodamuu fi hafamuu namoonni miidhama qaban tajaajila mootummaa fi hawaasaa irraa qaban irra caalaan kan dhufu gufuuwwan naannoo irraayi malee miidhama qaamaa isaanii irraa miti (Final 1 T/F Q4 = Dhugaa). Naannoon yoo hin mijoofne, dalagaalee guyyuu (ADLs) kan akka socho'uu fi qunnamtii irratti dhiibbaa uuma (Final 2 MCQ Q3 = E).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ገዳቢ አካባቢዎች እና የዕለት ተዕለት ክንዋኔዎች (HU Final 1 T/F Q4; Final 2 MCQ Q3)፦ አካል ጉዳተኞች ከመንግሥትና ማኅበራዊ አገልግሎቶች የሚገለሉት በዋናነት ከተደራሽነት ጉድለትና ገዳቢ አካባቢዎች የተነሳ እንጂ ከአካል ጉዳታቸው የተነሳ አይደለም (Final 1 T/F Q4 = True)። አካባቢው ተደራሽ ካልሆነ ግን እንደ መግባባት፣ መንቀሳቀስና የመሳሰሉ የዕለት ተዕለት ተግባራትን (ADLs) ይገድባል (Final 2 MCQ Q3 = E)።"
+      },
+      {
+        "id": "incl_ch3_hu_q3_bronfenbrenner_macrosystem",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 2 MCQ Q2)",
+        "q": "Within Bronfenbrenner's ecological systems model applied to inclusive community rehabilitation, which of the following is positioned at the Macrosystem level?",
+        "options": [
+          "A. National employment legislation and federal disability protection policy",
+          "B. The immediate classroom interactions between a student and their teacher",
+          "C. The home living room interactions between siblings",
+          "D. The relationship between a neighborhood clinic and local parent-teacher associations"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Microsystem, Mesosystem & Macrosystem (HU Final 2 MCQ Q2): In the socio-ecological model: the Microsystem is the immediate localized setting (home, classroom, neighborhood); the Mesosystem represents linkages between microsystems (interactions across town or school-family); and the Macrosystem represents overarching broad cultural values, socio-economic structures, and national policies, such as \"Employment policy at national level\" (Final 2 MCQ Q2 = A).",
+        "exp_om": "Deebii Sirrii: A! Sadarkaa Macrosystem (HU Final 2 MCQ Q2): Sirna ikooloojii keessatti: Microsystem naannoo dhiyoo (mana, daree); Mesosystem walitti-dhufeenya naannoolee dhiyoo (mana fi mana barumsaa); Macrosystem immoo heera, seera fi imaammata bioolessaa kan akka \"Employment policy at national level\" ti (Final 2 MCQ Q2 = A).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማክሮ ሲስተም (Macrosystem) ደረጃ (HU Final 2 MCQ Q2)፦ በሥነ-ምህዳራዊ ሞዴል መሠረት ማይክሮ ሲስተም የቅርብ አካባቢ (ቤት፣ ክፍል) ሲሆን፤ ሜሶ ሲስተም የቅርብ አካባቢዎች ግንኙነት ነው፤ ማክሮ ሲስተም (Macrosystem) ደግሞ አጠቃላይ የባህል እሴቶች እና እንደ \"ሀገራዊ የሥራ ስምሪት ፖሊሲ\" (Employment policy at national level) ያሉ ሀገራዊ ሕጎችን ያካትታል (Final 2 MCQ Q2 = A)።"
+      },
+      {
+        "id": "incl_ch3_hu_q4_poverty_and_benefit_trap",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q5, Q7; Final 1 Q18)",
+        "q": "How does a poorly designed disability compensation or welfare program inadvertently trigger the \"Benefit Trap\"?",
+        "options": [
+          "A. By providing free vocational training to all applicants",
+          "B. By creating conditions where obtaining employment results in the abrupt loss of crucial health insurance and disability subsidies, thereby penalizing work participation",
+          "C. By requiring beneficiaries to invest in municipal treasury bonds",
+          "D. By forcing employers to double the salaries of all workers"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Economic Factors, Poverty & The Benefit Trap (HU Final 1 T/F Q5, Q7; Final 1 Q18): Disability is both a cause and a consequence of poverty (Final 1 T/F Q5 = True). However, disability benefit systems can create a \"benefit trap\" that actively discourages PWDs from entering the labor market because earning wages causes immediate disqualification from essential medical coverage and disability stipends (Final 1 T/F Q7 falsely denied this -> False!). Political systems create handicapping conditions by enacting such inappropriate laws (Final 1 Q18 = D).",
+        "exp_om": "Deebii Sirrii: B! Hiyyummaa fi Kiyyoo Faayidaa (Benefit Trap) (HU Final 1 T/F Q5, Q7; Final 1 Q18): Miidhamni qaamaa hiyyummaaf sababa fi bu'aa dha (Final 1 T/F Q5 = Dhugaa). Haa ta'u malee, sirnoonni deeggarsaa tokko tokko \"Benefit Trap\" uumu; namni miidhama qabu tokko hojii yoo seene inshuraansii fayyaa fi deeggarsa waan dhabuuf hojii akka hin hojjenne isa dhowwa (Final 1 T/F Q7 = Sobaa!). Seeronni mootummaa dogoggora ta'an danqaa uumu (Final 1 Q18 = D).",
+        "exp_am": "ትክክለኛ መልስ፡ B! ድህነት እና የጥቅማጥቅም ወጥመድ (Benefit Trap) (HU Final 1 T/F Q5, Q7; Final 1 Q18)፦ የአካል ጉዳተኝነት የድህነት መንስኤም ውጤትም ነው (Final 1 T/F Q5 = True)። ነገር ግን ያልተስተካከሉ የድጋፍ ሥርዓቶች ወደ ሥራ የገቡ አካል ጉዳተኞች የሕክምና መድህንና ድጎማቸውን እንዲያጡ ስለሚያደርጉ ሰዎች በሥራ እንዳይሰማሩ የሚያግድ \"Benefit Trap\" ይፈጥራሉ (Final 1 T/F Q7 = False!)። ተገቢ ያልሆኑ ፖሊሲዎች ተጨማሪ እንቅፋት ይፈጥራሉ (Final 1 Q18 = D)።"
+      },
+      {
+        "id": "incl_ch3_hu_q5_self_efficacy_and_psychological_control",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q3, MCQ Q19, Q20; Final 2 MCQ Q4)",
+        "q": "According to psychological research on disability adjustment tested in Haramaya Final Exams, how does an individual with High Self-Efficacy respond to challenging tasks and barriers?",
+        "options": [
+          "A. S/he works slower and passively waits for external charitable assistance",
+          "B. S/he fixates entirely on bodily functional limitations and surrenders agency",
+          "C. S/he exerts greater effort, works harder (not slower), remains optimistic under stress, and actively devises strategies to minimize disability impact",
+          "D. S/he avoids using assistive devices due to fear of stigma"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Self-Efficacy Beliefs & Psychological Control (HU Final 1 T/F Q3, MCQ Q19, Q20; Final 2 MCQ Q4): Self-efficacy is an individual's belief in their ability to achieve desired outcomes. A person with high self-efficacy stays positive under stress, works HARDER (never slower!) at tasks, actively exerts effort to minimize disability impact, and realistically evaluates abilities without fixating on limitations (Final 1 Q19 = C, Q20 = E; Final 2 Q4 = E). Internal locus of control and self-efficacy are central to psychological resilience.",
+        "exp_om": "Deebii Sirrii: C! Amantaa Of-Dandeettii (Self-Efficacy) (HU Final 1 T/F Q3, MCQ Q19, Q20; Final 2 MCQ Q4): Self-efficacy jechuun amantaa namni tokko galma barbaade bira gahuuf of irratti qabu dha. Namni self-efficacy olaanaa qabu yeroo dhiphinaa tasgabbaa'a, cimsee fi jabaatee hojjeta (sussukee hin hojjetu!), fi dhiibbaa miidhamaa hir'isuuf tooftaalee uuma (Final 1 Q19 = C, Q20 = E; Final 2 Q4 = E).",
+        "exp_am": "ትክክለኛ መልስ፡ C! ራስን የመቻል እምነት (Self-Efficacy) (HU Final 1 T/F Q3, MCQ Q19, Q20; Final 2 MCQ Q4)፦ Self-efficacy ማለት አንድ ሰው ውጤታማ ለመሆን በራሱ ችሎታ ላይ ያለው ጽኑ እምነት ነው። ከፍተኛ self-efficacy ያለው ሰው በውጥረት ወቅት አዎንታዊ ሆኖ ይቀጥላል፣ በርትቶ ይሰራል (ስንፍና አያሳይም)፣ እንዲሁም የአካል ጉዳትን ተፅዕኖ ለመቀነስ ከፍተኛ ጥረት ያደርጋል (Final 1 Q19 = C, Q20 = E; Final 2 Q4 = E)።"
+      },
+      {
+        "id": "incl_ch3_hu_q6_family_enabling_vs_disabling_role",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Q21, Q27; Final 2 Q20)",
+        "q": "While families represent the primary source of support for persons with disabilities, which of the following parental behaviors serves as a DISABLING role rather than an enabling one?",
+        "options": [
+          "A. Overprotecting the child, making all choices for them, and insulating them from community social interaction",
+          "B. Encouraging autonomous mobility and functional independent living",
+          "C. Facilitating access to assistive technology and inclusive schooling",
+          "D. Collaborating with local community rehabilitation workers and peer mentors"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Enabling vs. Disabling Role of the Family (HU Final 1 Q21, Q27; Final 2 Q20): Family members are the primary source of support in the immediate environment (Final 1 Q21 = B) and can act as either an enabling or a disabling factor (stating family is neither enabling nor disabling on Final 2 Q20 = C is false!). \"Overprotecting their child\" (Final 1 Q27 = A) by infantilizing them and restricting social interactions is a disabling role that stifles self-determination and creates learned helplessness.",
+        "exp_om": "Deebii Sirrii: A! Gahee Maatii (Enabling vs. Disabling) (HU Final 1 Q21, Q27; Final 2 Q20): Maatiin madda deeggarsaa isa jalqabaati (Final 1 Q21 = B). Haa ta'u malee maatiin dandeessisaa (enabling) ykn danqaa (disabling) ta'uu danda'a. Daa'ima isaanii garmalee mararfachuun (overprotecting - Final 1 Q27 = A) fi wanta hunda isaaniif murteessuun daa'imni akka of hin dandeenye waan godhuuf gahee danqaadha (disabling role)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቤተሰብ ሚና (አጋዥ ወይስ አሰናካይ) (HU Final 1 Q21, Q27; Final 2 Q20)፦ ቤተሰብ ቀዳሚው የድጋፍ ምንጭ ነው (Final 1 Q21 = B)። ነገር ግን ቤተሰብ አጋዥ (enabling) ወይም አሰናካይ (disabling) ሊሆን ይችላል። ልጆችን ከልክ በላይ በማቀፍና በማስጨነቅ (overprotecting - Final 1 Q27 = A) ከማኅበረሰቡ ማራቅና ራስን የመቻል እድል መንሳት አሰናካይ (disabling) ተግባር ነው!"
+      },
+      {
+        "id": "incl_ch3_hu_q7_disability_inclusion_differentiated_services",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 Q22, Q24, Q29; Final 2 T/F Q3, MCQ Q5, Q6)",
+        "q": "Which of the following principles accurately captures the essence of Disability Inclusion and Differentiated Services?",
+        "options": [
+          "A. Inclusion demands a rigid one-size-fits-all approach where all learners receive identical instructional delivery",
+          "B. Inclusion requires persons with disabilities to adapt their bodies entirely to fit rigid institutional settings",
+          "C. Inclusion involves providing differentiated services and personalized accommodations so all individuals participate equitably in everyday community roles",
+          "D. True inclusion aims to reduce the independence of persons with disabilities to keep them under professional supervision"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Disability Inclusion & Differentiated Services (HU Final 1 Q22, Q24, Q29; Final 2 T/F Q3, MCQ Q5, Q6): Including PWDs in everyday activities and roles is Disability inclusion (Final 2 Q5 = B). True inclusion strictly requires differentiated services rather than a uniform one-size-fits-all approach (Final 2 T/F Q3 = True). Excluding PWDs decreases participation (Final 1 Q24 = C) and intensifies marginalization (Final 2 Q6 = E). Assertions like \"Reducing independence\" (Final 1 Q22 = C) and \"Making PWDs adapt themselves to the work/school environment\" (Final 1 Q29 = C) violate the foundational tenets of inclusion!",
+        "exp_om": "Deebii Sirrii: C! Hunda-Hammatummaa fi Tajaajila Adda-Baafame (Differentiated Services) (HU Final Exam 1 & 2): Hunda-hammatummaan namoota miidhama qaban gochoota guyyaa hunda keessatti akka qooda fudhatan taasisuu dha (Final 2 Q5 = B). Tajaajilli hundaaf tokko ta'e osoo hin taane tajaajila fedhii dhuunfaatiin wal-madaale (differentiated services) barbaada (Final 2 T/F Q3 = Dhugaa). \"Of-dandeettii hir'isuu\" fi \"namoota miidhama qaban akka dareetti of madaqsan dirqisiisuun\" faallaa hunda-hammatummaati (Final 1 Q22 = C, Q29 = C).",
+        "exp_am": "ትክክለኛ መልስ፡ C! አካታችነት እና የተለየ አቀራረብ (Differentiated Services) (HU Final Exam 1 & 2)፦ አካል ጉዳተኞችን በዕለት ተዕለት እንቅስቃሴዎች ውስጥ ማሳተፍ አካታችነት ይባላል (Final 2 Q5 = B)። አካታችነት አንድ ዓይነት ወጥ አካሄድን ሳይሆን እንደየተማሪው ፍላጎት የተበጀ አገልግሎት (Differentiated services) መስጠትን ይጠይቃል (Final 2 T/F Q3 = True)። ነፃነትን መቀነስና አካል ጉዳተኞች ብቻቸውን እንዲላመዱ ማስገደድ ከአካታችነት ጋር ይቃረናል (Final 1 Q22 = C, Q29 = C)።"
+      },
+      {
+        "id": "incl_ch3_hu_q8_prevention_levels_primary_secondary_tertiary",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q6, MCQ Q25; Final 2 T/F Q4, MCQ Q16)",
+        "q": "Implementing neonatal hearing screenings and developmental health checks immediately following birth to detect impairments early and initiate prompt intervention illustrates which level of prevention?",
+        "options": [
+          "A. Primordial prevention",
+          "B. Secondary prevention (Early Intervention)",
+          "C. Tertiary prevention (Rehabilitation)",
+          "D. Quaternary prevention"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Primary, Secondary & Tertiary Prevention (HU Final 1 T/F Q6, MCQ Q25; Final 2 T/F Q4, MCQ Q16): Primary prevention avoids or removes the cause of a health problem before it arises (e.g., vaccination, iodized salt, road safety—crucial for national public health, making Final 1 T/F Q6 and Final 2 T/F Q4 FALSE!). Secondary prevention identifies a disabling condition early immediately following detection to halt or reduce its long-term progression (Final 1 Q25 = B; Final 2 Q16 = B). Tertiary prevention focuses on rehabilitating established permanent conditions.",
+        "exp_om": "Deebii Sirrii: B! Sadarkaalee Ittisaa (Primary, Secondary, Tertiary) (HU Final Exam 1 & 2): Ittisni sadarkaa lammaffaa (Secondary prevention) miidhamni tokko erga uumamee booda dafee akka adda ba'u fi deeggarsi jalqabaa akka kennamu gochuun dhiibbaa yeroo dheeraa hir'isa (Final 1 Q25 = B; Final 2 Q16 = B). Primary prevention osoo dhibeen hin uumamin dura ittisuu dha (tallaallii, nyaata madaalawaa); Tertiary immoo deebisanii dhaabuu (rehabilitation) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የመከላከያ ደረጃዎች (Secondary Prevention) (HU Final Exam 1 & 2)፦ ችግሩ ከተከሰተ በኋላ ወዲያውኑ በመለየት ዘላቂ ጉዳት እንዳያመጣ ቀድሞ እርዳታ መስጠት ሁለተኛ ደረጃ መከላከል (Secondary prevention / Early Intervention) ይባላል (Final 1 Q25 = B; Final 2 Q16 = B)። አንደኛ ደረጃ (Primary) በሽታው ሳይከሰት በክትባትና በምግብ መከላከል ሲሆን፤ ሦስተኛ ደረጃ (Tertiary) መልሶ ማቋቋም (Rehabilitation) ነው።"
+      },
+      {
+        "id": "incl_ch3_hu_q9_twin_track_approach",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 Short Answer Q37; Final 2 T/F Q6)",
+        "q": "The \"Twin-Track Approach\" to inclusive development requires international and national organizations to concurrently implement:",
+        "options": [
+          "A. Constructing two parallel educational networks—one segregated for PWDs and one for non-disabled students",
+          "B. Mainstreaming disability inclusion across all general development programs, while simultaneously providing targeted disability-specific support and accommodations",
+          "C. Operating two distinct shifts of school hours divided strictly along gender lines",
+          "D. Dividing government ministries into biological and social branches"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Twin-Track Approach (HU Final 1 Short Answer Q37; Final 2 T/F Q6): The Twin-Track Approach is an internationally endorsed strategy that operates along two parallel tracks: Track 1 ensures that all mainstream programs, public infrastructure, and legislation are inherently accessible and inclusive to all citizens; Track 2 delivers targeted, specialized services and assistive technologies tailored directly to the specific functional needs of persons with disabilities (Final 2 T/F Q6 = True).",
+        "exp_om": "Deebii Sirrii: B! Tooftaa Sarara-Lamaa (Twin-Track Approach) (HU Final 1 Q37; Final 2 T/F Q6): Tooftaan Twin-Track Approach jedhamu sarara lamaan deema: Sarara 1ffaan sagantaaleen misoomaa fi tajaajiloonni waliigalaa hundi akka hunda-hammatoo ta'an gochuu dha; Sarara 2ffaan immoo deeggarsa addaa fi meeshaalee gargaarsaa kallattiin namoota miidhama qabaniif dhiyeessuu dha (Final 2 T/F Q6 = Dhugaa).",
+        "exp_am": "ትክክለኛ መልስ፡ B! ባለሁለት-መስመር አካሄድ (Twin-Track Approach) (HU Final 1 Q37; Final 2 T/F Q6)፦ Twin-Track Approach በሁለት አቅጣጫ በአንድነት የሚሰራ ነው፦ አንደኛው መስመር ሁሉም መደበኛ ልማቶች፣ ሕጎችና አገልግሎቶች አካታች እንዲሆኑ ማድረግ ሲሆን፤ ሁለተኛው መስመር ደግሞ ለአካል ጉዳተኞች ዒላማ ያደረገ ልዩ ድጋፍና የመርጃ መሣሪያዎችን ማቅረብ ነው (Final 2 T/F Q6 = True)።"
+      },
+      {
+        "id": "incl_ch3_hu_q10_cbr_principles_and_objectives",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Q28; Final 2 T/F Q5, Q12, MCQ Q8, Q9, Q10)",
+        "q": "Which of the following statements regarding Community-Based Rehabilitation (CBR) is accurate according to Haramaya Final Exams?",
+        "options": [
+          "A. CBR is a centralized, urban hospital program designed exclusively for affluent industrialized nations",
+          "B. CBR reinforces traditional community stigmas and promotes the institutionalization of PWDs into specialized asylums",
+          "C. CBR was initiated for developing countries with high disability prevalence and limited economic resources, operating in, for, and by the community to empower PWDs and challenge negative social barriers",
+          "D. CBR is exclusively an emergency food relief initiative that excludes families and local leaders"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Community-Based Rehabilitation (CBR) (HU Final 1 Q28; Final 2 T/F Q5, Q12, MCQ Q8, Q9, Q10): CBR was originally initiated for developing countries confronting high disability numbers and acute resource constraints (Final 2 T/F Q12 = True). It is implemented in, for, and by the community (Final 2 T/F Q5 = True), actively promoting multi-sectoral collaboration between leaders, PWDs, and families (Final 1 Q28 = A). CBR empowers PWDs to maximize their abilities and contribute actively to society (Final 2 Q10 = A), while aggressively challenging and dismantling negative views and barriers (Final 2 Q9 = C).",
+        "exp_om": "Deebii Sirrii: C! CBR (Community-Based Rehabilitation) (HU Final Exam 1 & 2): CBR'n kan eegalame biyyoota guddachaa jiran keessatti miidhama bal'aa fi hanqina diinagdee jiru furuufi (Final 2 T/F Q12 = Dhugaa). Hawaasa keessatti, hawaasaan, fi hawaasaaf gaggeeffama (Final 2 T/F Q5 = Dhugaa). Hoggantoota, namoota miidhama qaban, fi maatii hirmaachisa (Final 1 Q28 = A). Dandeettii isaanii gabbisuun gufuuwwan hawaasaa caccabsa (Final 2 Q9 = C, Q10 = A).",
+        "exp_am": "ትክክለኛ መልስ፡ C! በማኅበረሰብ አቀፍ መልሶ ማቋቋም (CBR) (HU Final Exam 1 & 2)፦ CBR በታዳጊ ሀገራት ያሉ በርካታ የአካል ጉዳተኞችን ፍላጎት በውስን ሀብት ለማሟላት የተጀመረ ነው (Final 2 T/F Q12 = True)። በማኅበረሰቡ ውስጥ፣ ለማኅበረሰቡና በማኅበረሰቡ የሚተገበር ነው (Final 2 T/F Q5 = True)። አካል ጉዳተኞችን በማብቃት ማኅበራዊ አመለካከቶችንና እንቅፋቶችን ይሰብራል (Final 1 Q28 = A; Final 2 Q9 = C, Q10 = A)።"
+      },
+      {
+        "id": "incl_ch3_hu_q11_employment_barriers_and_gender_disparities",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q10; Final 2 T/F Q7, Q8, Q9)",
+        "q": "Regarding labor market barriers and employment of persons with disabilities, which of the following is TRUE according to Haramaya Final Exams?",
+        "options": [
+          "A. Women with disabilities face double discrimination (based on both gender and disability), resulting in significantly lower employment opportunities compared to men with disabilities",
+          "B. Persons with disabilities have substantially higher employment rates than the general population",
+          "C. Negative employer attitudes and workplace discrimination have been completely eliminated worldwide",
+          "D. Information and Communication Technology (ICT) plays no meaningful role in facilitating independent living or remote work for PWDs"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! ICT, Assistive Technology & Employment Barriers (HU Final 1 T/F Q10; Final 2 T/F Q7, Q8, Q9): Persons with disabilities have significantly lower employment rates than non-disabled peers (Final 1 T/F Q10 = True), largely caused by negative employer attitudes and systemic discrimination (Final 2 T/F Q8 = True). Women with disabilities experience compounded \"double discrimination\" on grounds of both gender and disability, giving them FEWER (not more!) labor market opportunities than men with disabilities (Final 2 T/F Q9 falsely claimed they have more -> False!). ICT plays a profound role in independent living (Final 2 T/F Q7 = False).",
+        "exp_om": "Deebii Sirrii: A! Qormaata Hojii fi Dhiibbaa Saalaa (HU Final Exam 1 & 2): Namoonni miidhama qaban carraa hojii xiqqaa qabu (Final 1 T/F Q10 = Dhugaa), ilaalchi qacartootaa fi loogiin gufuu guddaadha (Final 2 T/F Q8 = Dhugaa). Dubartoonni miidhama qaban loogii dachaa (double discrimination: saalaa fi miidhama qaamaa) waan qabaniif dhiirota miidhama qaban caalaa carraa hojii xiqqaa qabu (Final 2 T/F Q9 = Sobaa!). ICT'n jireenya of-dandeessisuuf daran murteessaadha (Final 2 T/F Q7 = Sobaa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሥራ እንቅፋቶችና የሥርዓተ-ፆታ ተፅዕኖ (HU Final Exam 1 & 2)፦ አካል ጉዳተኞች ዝቅተኛ የሥራ ዕድል አላቸው (Final 1 T/F Q10 = True)፤ የአሰሪዎች አሉታዊ አመለካከት ትልቅ እንቅፋት ነው (Final 2 T/F Q8 = True)። ሴት አካል ጉዳተኞች በፆታቸውም በጉዳታቸውም ድርብ መድልዎ (Double discrimination) ስለሚደርስባቸው ከወንድ አካል ጉዳተኞች በእጅጉ ያነሰ የሥራ ዕድል አላቸው (Final 2 T/F Q9 = False!)። የመረጃና መገናኛ ቴክኖሎጂ (ICT) ለነፃ ኑሮ እጅግ ወሳኝ ነው (Final 2 T/F Q7 = False)።"
+      },
+      {
+        "id": "incl_ch3_hu_q12_quota_systems_and_employment_strategies",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Q31; Final 2 T/F Q10, Short Answer Q2)",
+        "q": "A statutory employment mandate requiring enterprises or government departments to ensure that at least a specified percentage (e.g., 2% to 5%) of their workforce consists of qualified persons with disabilities is termed:",
+        "options": [
+          "A. A Sheltered Segregation Protocol",
+          "B. A Legislative Quota System",
+          "C. A Voluntary Charity Benchmark",
+          "D. A Compulsory Retirement Clause"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Strategies to Improve Employment: Quota Systems & Flexible Work (HU Final 1 Q31; Final 2 T/F Q10, Short Answer Q2): Requiring a designated percentage of public and private workforce positions (such as South Africa's 2% mandate) to be filled by persons with disabilities is a Legislative Quota System (Final 1 Q31 = B). When combined with flexible work schedules, anti-discrimination laws, wage subsidies, and job coaches in supported employment, quota systems effectively dismantle employment barriers for PWDs (Final 2 T/F Q10 = True).",
+        "exp_om": "Deebii Sirrii: B! Sirna Qoodaa (Quota System) (HU Final 1 Q31; Final 2 T/F Q10): Seerri mootummaa dhaabbileen qacaran harka dhibbatti hanga tokko (fkn %2-%5) namoota miidhama qaban akka qacaran dirqisiisu \"Quota System\" jedhama (Final 1 Q31 = B). Yeroo hojii madaqsuu, seera loogii dhowwu, fi gargaarsa leenjii wajjin yoo dhufe carraa hojii daran bal'isa (Final 2 T/F Q10 = Dhugaa).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኮታ አሰራር ሥርዓት (Legislative Quota System) (HU Final 1 Q31; Final 2 T/F Q10)፦ ተቋማት ከሠራተኞቻቸው ውስጥ የተወሰነውን መቶኛ (ለምሳሌ 2% ወይም 5%) ለአካል ጉዳተኞች እንዲመድቡ በሕግ የሚያስገድደው አሰራር የኮታ ሥርዓት (Quota System) ይባላል (Final 1 Q31 = B)። ከተለዋዋጭ የሥራ ሰዓት፣ ከፀረ-መድልዎ ሕጎችና ከደመወዝ ድጎማ ጋር ሲጣመር የአካል ጉዳተኞችን የሥራ ዕድል በእጅጉ ያሰፋል (Final 2 T/F Q10 = True)።"
+      }
+    ],
+    "4": [
+      {
+        "id": "incl_ch4_hu_q1_core_definition_and_values",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 T/F Q9, MCQ Q35; Final 2 MCQ Q12)",
+        "q": "Which of the following statements correctly articulates the core definition and foundational values of an \"Inclusive Culture\" according to Haramaya University Final Exams?",
+        "options": [
+          "A. It requires minority individuals to abandon their distinct identities and assimilate completely into the dominant culture",
+          "B. It involves the full and successful integration of diverse people into a culture of partnership, resting on the three core values of Representation, Receptivity, and Fairness",
+          "C. It focuses solely on token employment quotas without modifying institutional practices or communication policies",
+          "D. It restricts decision-making powers strictly to tenured senior organizational executives"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Core Definition & 3 Foundational Values of Inclusive Culture (HU Final 1 T/F Q9, MCQ Q35; Final 2 MCQ Q12): An inclusive culture involves the full and successful integration of diverse individuals into a culture of partnership (Final 1 T/F Q9 = True). It rests upon three foundational core values: (1) Representation (presence of diverse people across all levels), (2) Receptivity (openness to diverse perspectives and contributions), and (3) Fairness (equitable treatment, non-discrimination, and just procedures — Final 1 Q35 = E; Final 2 Q12 = D). It never forces assimilation (Final 1 Q32 = D)!",
+        "exp_om": "Deebii Sirrii: B! Hiikaa fi Safartuulee Bu'uuraa Aadaa Hammataa (HU Final Exam 1 & 2): Aadaan hammataan namoota garaa garaa guutummaatti fi haala milkaa'ina qabuun walitti fiduu fi aadaa tumsaa uumuu of keessatti qabata (Final 1 T/F Q9 = Dhugaa). Safartuulee bu'uuraa sadii irratti hundaa'a: (1) Bakka-bu'iinsa (Representation), (2) Fudhatamummaa (Receptivity), fi (3) Haqummaa/Wal-qixxummaa (Fairness - Final 1 Q35 = E, Final 2 Q12 = D). Garaagarummaa akka qabeenyaatti ilaala malee akka baqan hin dirqisiisu (Final 1 Q32 = D)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአካታች ባሕል ትርጉምና 3ቱ መሠረታዊ እሴቶች (HU Final Exam 1 & 2)፦ አካታች ባሕል ልዩ ልዩ ሰዎችን በሙሉነትና በስኬታማነት ማቀናጀትንና የትብብር ባሕልን መፍጠርን ያካትታል (Final 1 T/F Q9 = True)። በ3 መሠረታዊ እሴቶች ላይ የተመሠረተ ነው፦ (1) ውክልና (Representation)፣ (2) ተቀባይነት (Receptivity)፣ እና (3) ፍትሐዊነት (Fairness - Final 1 Q35 = E; Final 2 Q12 = D)። አናሳ ቡድኖች በዋናው ባህል ውስጥ እንዲሟሙና ማንነታቸውን እንዲያጡ በጭራሽ አያስገድድም (Final 1 Q32 = D)።"
+      },
+      {
+        "id": "incl_ch4_hu_q2_dimensions_of_inclusive_culture",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Short Answer Q39; Final 2 MCQ Q13)",
+        "q": "In the Haramaya University examination on the 3 core dimensions of an inclusive culture in educational and workplace environments, which dimension specifically encompasses eliminating physical barriers, adapting instructional technologies, and designing spaces accessible to everyone from the outset?",
+        "options": [
+          "A. Universal Design and Accessibility",
+          "B. Punitive Segregation and Disciplinary Sanctions",
+          "C. Competitive Monopolization Protocol",
+          "D. Unilateral Top-Down Assimilation"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Three Dimensions of Inclusive Culture (HU Final 1 Short Answer Q39; Final 2 MCQ Q13): The three interdependent dimensions of an inclusive culture are: (1) Universal Design (proactively designing products, curricula, and physical spaces usable by all people without subsequent adaptation — Final 2 MCQ Q13 = A); (2) Recruitment, Training, and Advancement (fair hiring, equal career progression, and inclusive mentoring); and (3) Workplace Accommodations & Justice (providing assistive tools, flexible schedules, and procedural/interactional fairness).",
+        "exp_om": "Deebii Sirrii: A! Kallattiiwwan Aadaa Hammataa Sadan (HU Final 1 Q39; Final 2 Q13): Kallattiiwwan aadaa hammataa sadan: (1) Universal Design (dizayinii naannoo fi meeshaalee hundaaf mijatu dursanii uumuu - Final 2 Q13 = A); (2) Qaxarrii, Leenjii fi Sadarkaa Guddisuu (Recruitment, Training & Advancement); fi (3) Haala Hojii Mijeessuu (Workplace Accommodations) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! 3ቱ የአካታች ባሕል ገጽታዎች (HU Final 1 Q39; Final 2 Q13)፦ 3ቱ ገጽታዎች፦ (1) ሁለንተናዊ ንድፍ (Universal Design - አካባቢን፣ ምርቶችንና ሥርዓተ-ትምህርትን መጀመሪያውኑ ለሁሉም በሚመች መልኩ ማዘጋጀት - Final 2 Q13 = A)፤ (2) ቅጥር፣ ሥልጠና እና የደረጃ ዕድገት (Recruitment, Training & Advancement)፤ እና (3) የሥራ ቦታ ምቹ ሁኔታዎችን ማመቻቸት (Workplace Accommodations) ናቸው።"
+      },
+      {
+        "id": "incl_ch4_hu_q3_accessible_recruitment_practices",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 Q36; Final 2 Q19)",
+        "q": "Which of the following recruitment mechanisms FAILS to ensure the inclusion of persons with disabilities, as explicitly highlighted in Haramaya Final Exams?",
+        "options": [
+          "A. Distributing vacancy advertisements through accessible digital screen-reader compatible portals and audio broadcasts",
+          "B. Partnering with disabled persons organizations (DPOs) to circulate employment opportunities",
+          "C. Announcing job vacancies exclusively through printed posters and newspapers in normal font sizes",
+          "D. Providing reasonable accommodations during the interview and competency assessment stages"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Inclusive Recruitment Traps (HU Final 1 Q36; Final 2 Q19): Announcing job vacancies solely through printed flyers or newspapers with standard/normal font sizes inherently discriminates against and excludes visually impaired persons and Braille users (Final 1 Q36 = C; Final 2 Q19 = C). Truly inclusive recruitment utilizes multi-modal channels (accessible websites, audio announcements, large print, Braille, and collaboration with DPOs).",
+        "exp_om": "Deebii Sirrii: C! Gufuu Qaxarrii Hammataa (HU Final 1 Q36; Final 2 Q19): Beeksisa hojii waraqaa irratti barreeffama afaan/qubee idilee (normal font) qofaan baasuun namoota ijaan hin argine (visually impaired) waan qooduuf adeemsa hammattummaa mirkaneessuu MITI (Final 1 Q36 = C; Final 2 Q19 = C). Karaa sagalee, qubee guddaa, fi teeknooloojii gargaaruun beeksisuun barbaachisaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የቅጥር አሠራር ወጥመድ (HU Final 1 Q36; Final 2 Q19)፦ የሥራ ክፍት ቦታዎችን በመደበኛ የፊደል መጠን (normal font) በወረቀት ጋዜጣ ላይ ብቻ ማውጣት ማየት የተሳናቸውን ሰዎች ስለሚያገል አካታች የቅጥር አሠራር አይደለም (Final 1 Q36 = C; Final 2 Q19 = C)። አካታች አሠራር በድምፅ፣ በብሬል፣ በዲጂታልና በዲፒኦዎች በኩል ማሳወቅን ይጠይቃል።"
+      },
+      {
+        "id": "incl_ch4_hu_q4_seven_pillars_of_inclusion",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 Q34; Final 2 Q15)",
+        "q": "Which of the following is NOT one of the celebrated \"Seven Pillars of Inclusion\" formulated for building inclusive communities and organizations?",
+        "options": [
+          "A. Access and Attitude",
+          "B. Employment",
+          "C. Choice and Partnership",
+          "D. Communication, Policy, and Opportunity"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Seven Pillars of Inclusion (HU Final 1 Q34; Final 2 Q15): The Seven Pillars of Inclusion are: (1) Access, (2) Attitude, (3) Choice, (4) Partnership, (5) Communication, (6) Policy, and (7) Opportunity. \"Employment\" is a socio-economic outcome, NOT one of the Seven Pillars! In both Haramaya Final Exams (Final 1 Q34 = B; Final 2 Q15 = A/B), \"Employment\" is the exact trick distractor tested!",
+        "exp_om": "Deebii Sirrii: B! Utubaalee Hammattummaa 7n (HU Final 1 Q34; Final 2 Q15): Utubaaleen hammattummaa torban: (1) Access (Dhaqqabamummaa), (2) Attitude (Ilaalcha), (3) Choice (Filannoo), (4) Partnership (Michummaa/Tumsa), (5) Communication (Qunnamtii), (6) Policy (Imaammata), fi (7) Opportunity (Carraa) dha. \"Employment\" (Hojii) utubaalee 7n keessatti hin lakkaa'amu; qormaata irratti kiyyoo ta'ee dhufa (Final 1 Q34 = B; Final 2 Q15 = A)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 7ቱ የአካታችነት ምሰሶዎች (HU Final 1 Q34; Final 2 Q15)፦ 7ቱ ምሰሶዎች፦ (1) Access (ተደራሽነት)፣ (2) Attitude (አመለካከት)፣ (3) Choice (ምርጫ)፣ (4) Partnership (አጋርነት)፣ (5) Communication (መግባባት)፣ (6) Policy (ፖሊሲ) እና (7) Opportunity (ዕድል) ናቸው። \"Employment\" (የሥራ ስምሪት) ከ7ቱ ምሰሶዎች ውስጥ አይካተትም! በሁለቱም የሐረማያ ፈተናዎች ላይ የተጠየቀ ዋና ወጥመድ ነው (Final 1 Q34 = B; Final 2 Q15 = A)።"
+      },
+      {
+        "id": "incl_ch4_hu_q5_inclusive_leadership_behaviors",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam & MoSHE Module Chapter 4",
+        "q": "Research on inclusive leadership identifies four key behaviors that cultivate psychological safety and belonging across diverse workforces. These four behaviors are:",
+        "options": [
+          "A. Authoritarianism, Secrecy, Nepotism, and Rigidity",
+          "B. Empowerment, Accountability, Courage, and Humility",
+          "C. Centralization, Surveillance, Paternalism, and Conformity",
+          "D. Passive-Aggressiveness, Ambiguity, Avoidance, and Favoritism"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 4 Key Inclusive Leadership Behaviors (MoSHE Chapter 4): Inclusive leaders excel across 4 defining behaviors: (1) Empowerment (enabling direct reports to develop, excel, and lead autonomously); (2) Accountability (holding team members and themselves strictly responsible for outcomes); (3) Courage (taking personal risks and standing up for principles of equity); and (4) Humility (admitting mistakes, learning from diverse colleagues, and overcoming personal blind spots).",
+        "exp_om": "Deebii Sirrii: B! Amaloota Hoggansa Hammataa 4n: Hoggantoonni hammatoon amaloota bu'uuraa 4n beekamu: (1) Aangessuu (Empowerment - hojjettoonni akka guddatan dandeessisuu); (2) Itti-gaafatamummaa (Accountability); (3) Gootummaa (Courage - mirgaaf falmuu fi balaa fudhachuu); fi (4) Gad-of-qabummaa (Humility - dogoggora ofii amanuu fi warra kaan irraa barachuu).",
+        "exp_am": "ትክክለኛ መልስ፡ B! 4ቱ የአካታች አመራር ባሕሪያት፦ አካታች መሪዎች በ4 ወሳኝ ባሕሪያት ይገለጻሉ፦ (1) ማብቃት (Empowerment - ተከታዮች እንዲያድጉና በራሳቸው እንዲመሩ ማድረግ)፤ (2) ተጠያቂነት (Accountability)፤ (3) ድፍረት (Courage - ለእኩልነት መቆምና አደጋዎችን መጋፈጥ)፤ እና (4) ትህትና (Humility - ስህተትን አምኖ መቀበልና ከሌሎች መማር)።"
+      },
+      {
+        "id": "incl_ch4_hu_q6_inclusive_community_characteristics",
+        "filter": "COMPREHENSIVE",
+        "source": "🎓 HU Final Exam (Final 1 Q26, Q32)",
+        "q": "Which of the following is a fundamental characteristic of an \"Inclusive Community\", and what common misconception does it firmly reject?",
+        "options": [
+          "A. It forces cultural minorities to discard their vernacular languages and blend indistinguishably into the majority culture",
+          "B. It segregates public spaces into distinct zones based on physical mobility criteria",
+          "C. It actively engages all citizens in open decision-making processes that affect their lives, recognizing that diversity is an asset rather than demanding assimilation",
+          "D. It restricts public welfare benefits exclusively to lifelong home-owning residents"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Characteristics of Inclusive Communities (HU Final 1 Q26, Q32): An inclusive community is integrative and participatory: it engages all citizens in decision-making that affects their lives (Final 1 Q26 = D). Crucially, an inclusive community values diversity as a strength and DOES NOT expect or require minorities to melt, blend, or assimilate into the dominant culture (Final 1 Q32 = D falsely claimed an inclusive community requires minorities to melt into the dominant culture -> False!).",
+        "exp_om": "Deebii Sirrii: C! Amaloota Hawaasa Hammataa (HU Final 1 Q26, Q32): Hawaasni hammataan murtee jireenya isaanii tuqu hunda keessatti lammiilee hunda hirmaachisa (Final 1 Q26 = D). Akkasumas garaagarummaa ni kabaja malee namoonni xiqqaan aadaa warra baay'ee keessatti akka baqan (melt/assimilate) hin dirqisiisu (Final 1 Q32 = D)!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአካታች ማኅበረሰብ መለያዎች (HU Final 1 Q26, Q32)፦ አካታች ማኅበረሰብ ሁሉንም ዜጎች በሕይወታቸው ላይ ተፅዕኖ በሚያሳድሩ የውሳኔ አሰጣጥ ሂደቶች ውስጥ በንቃት ያሳትፋል (Final 1 Q26 = D)። ከዚህም በተጨማሪ ብዝኃነትን ያከብራል እንጂ አናሳ ቡድኖች በዋናው ባህል ውስጥ እንዲሟሙና እንዲዋጡ (melt/assimilate) አይገፋፋም (Final 1 Q32 = D)!"
+      },
+      {
+        "id": "incl_ch4_hu_q7_inclusive_organization_culture",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 Q26; MoSHE Module Chapter 4)",
+        "q": "An inclusive organization is distinguished by which of the following cultural and structural attributes?",
+        "options": [
+          "A. It operates through closed-door informal executive networks and rewards unearned privilege over merit",
+          "B. It accepts diversity as a natural way of life, operates transparently, eliminates systemic barriers, and values earned privilege over unearned inherited privilege",
+          "C. It evaluates employee competence solely on biological demographic markers",
+          "D. It maintains rigid hierarchical communication protocols where subordinates cannot question leadership decisions"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Characteristics of an Inclusive Organization (MoSHE Chapter 4): An inclusive organization: (1) Accepts diversity as an everyday way of life; (2) Promotes transparency in all decisions; (3) Systematically eliminates institutional barriers; and (4) Upholds equity by valuing earned privilege (competence, dedication, merit) rather than unearned privilege (nepotism, social pedigree, or background). It fosters mutual respect, trust, and shared leadership.",
+        "exp_om": "Deebii Sirrii: B! Amaloota Dhaabbata Hammataa: Dhaabbanni hammataan: (1) Garaagarummaa akka aadaa fi jireenya idileetti fudhata; (2) Hojiin isaa iftoomina qaba; (3) Gufuuwwan dhaabbatummaa ni balleessa; fi (4) Qooda bu'uura dhalootaa (unearned privilege) kabajuu, carraaqqii fi dandeettii dhugaa (earned privilege) iddoo guddaa kennaaf.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአካታች ድርጅት መለያዎች፦ አካታች ድርጅት፦ (1) ብዝኃነትን እንደ ተፈጥሯዊ የሕይወት ጎዳና ይቀበላል፤ (2) ውሳኔዎቹ ግልፅነት የተሞላባቸው ናቸው፤ (3) ተቋማዊ እንቅፋቶችን ያስወግዳል፤ እና (4) በዘርና በዝምድና ከሚገኝ ያልደከሙበት ዕድል (unearned privilege) ይልቅ በችሎታና በሥራ የሚገኝን ዕድል (earned privilege) ያከብራል።"
+      },
+      {
+        "id": "incl_ch4_hu_q8_indigenous_inclusion_continuum",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 2 MCQ Q14)",
+        "q": "According to the Haramaya University Final Examination, \"Indigenous Inclusion\" is defined as:",
+        "options": [
+          "A. Relocating indigenous populations into specialized rural reservation territories",
+          "B. An organizational state embraced as a cultural norm with enterprise-wide strategies that invite the full participation of indigenous people across all levels",
+          "C. An annual ceremonial dance performance that excludes indigenous persons from permanent governance boards",
+          "D. Restricting indigenous youth from learning modern educational and technological skills"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Indigenous Inclusion Definition (HU Final 2 MCQ Q14): In Haramaya University Final 2 MCQ Q14 (Source 1218), Indigenous Inclusion is defined as: \"an organizational state that is embraced as a cultural norm, with enterprise-wide strategies that invite the full participation of indigenous people\" (Option B is 100% verbatim correct). It progresses across the Inclusion Continuum from exclusion to symbolic tokenism to genuine organizational integration.",
+        "exp_om": "Deebii Sirrii: B! Hiika Indigenous Inclusion (HU Final 2 MCQ Q14): Qormaata Final Haramaayaa (Final 2 MCQ Q14) irratti: \"Indigenous Inclusion\" jechuun: \"Haala dhaabbanni tokko aadaa isaatti madaqsee, tarsiimoo guutuu dhaabbatichaa keessatti hirmaannaa guutuu uummata dhalattootaa (indigenous people) mirkaneessudha\" (Filannoo B). Sadarkaalee continuum keessa darbuun hammattummaa dhugaa uuma.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአገር በቀል አካታችነት ትርጉም (HU Final 2 MCQ Q14)፦ በሐረማያ ፋይናል ፈተና (Final 2 MCQ Q14) መሠረት Indigenous Inclusion ማለት፦ \"አንድ ድርጅት እንደ ባህል አድርጎ የተቀበለው፣ እና አገር በቀል ማኅበረሰቦችን በሁሉም የሥራ እርከኖች ሙሉ ተሳትፎ እንዲኖራቸው የሚጋብዝ አጠቃላይ ስትራቴጂ ያለው ቁመና ነው\" (Option B ቃል በቃል ትክክል ነው)።"
+      }
+    ],
+    "5": [
+      {
+        "id": "incl_ch5_hu_q1_inclusion_for_peace_and_horizontal_inequalities",
+        "filter": "MID_2018",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 5",
+        "q": "How does educational exclusion contribute to violent conflict and social instability according to the peace and conflict framework in SNIE 1012?",
+        "options": [
+          "A. By causing atmospheric climatic shifts in rural agricultural basins",
+          "B. Through horizontal inequalities where systematic disparities in educational access and resources align with ethnic or regional identities, undermining social cohesion and mobilizing grievance",
+          "C. By eliminating linguistic variations across school textbooks",
+          "D. By accelerating digital literacy among secondary school graduates"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Inclusion for Peace & Horizontal Inequalities (MoSHE Chapter 5): Inclusion for peace is the creation of mutual understanding, trust, and shared harmony among diverse social groups. \"Horizontal inequalities\" — systematic disparities in economic, educational, and political resources that run between cultural or ethnic groups — severely undermine social cohesion. When educational deprivation aligns with group identity, grievances are easily mobilized into violent grievance and civil unrest.",
+        "exp_om": "Deebii Sirrii: B! Hammattummaa Nagaaf fi Wal-qixxummaa Dhabuu (Horizontal Inequalities): Hammattummaan nagaaf hubannoo waloo fi waldanda'uu uumuu dha. Wal-qixxummaan dhabamuun barnootaa (horizontal inequalities) yeroo saba ykn naannoo wajjin wal-qabatu, wal-amantaa hawaasaa diiga; mufannaa fi walitti bu'iinsa uuma.",
+        "exp_am": "ትክክለኛ መልስ፡ B! አካታችነት ለሰላም እና አግድም አለመመጣጠን (Horizontal Inequalities)፦ አካታችነት ለሰላም ሲባል በተለያዩ ቡድኖች መካከል የጋራ መግባባትና ስምምነትን መፍጠር ነው፤ በትምህርት ዕድል ላይ የሚታይ አግድም አለመመጣጠን (Horizontal inequality) ከብሔርና ከማንነት ጋር ሲያያዝ ማኅበራዊ ትስስርን ያፈርሳል፣ ለግጭትና ብጥብጥም መነሻ ይሆናል።"
+      },
+      {
+        "id": "incl_ch5_hu_q2_sustaining_peace_pillars",
+        "filter": "MID_2016",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 5",
+        "q": "Sustaining long-term peace in multicultural societies requires which combination of fundamental structural actions?",
+        "options": [
+          "A. Suppressing regional minority customs and suspending parliamentary judicial review",
+          "B. Reaffirming universal human rights, strengthening social resilience through equitable public services, and empowering an active civil society",
+          "C. Limiting tertiary educational enrollment solely to metropolitan capital city residents",
+          "D. Establishing centralized state media monopolies that silence alternative perspectives"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Sustaining Peace Framework (MoSHE Chapter 5): Sustaining peace is not merely the absence of active war (negative peace), but building positive structural peace. This requires: (1) Reaffirming human rights and the rule of law; (2) Fostering social resilience through fair, inclusive public institutions; and (3) Protecting civic space and supporting civil society organizations that bridge ethnic and social divides.",
+        "exp_om": "Deebii Sirrii: B! Nagaa Itti-fufiinsa Qabu Mirkaneessuu: Nagaa waaraa ijaaruun waraana dhabuu qofa osoo hin taane, mirga namoomaa kabajuu, dhaabbilee mootummaa haqa-qabeessa gochuu, fi hawaasa siivilii hirmaachisuu barbaada.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ዘላቂ ሰላምን ማስቀጠል፦ ዘላቂ ሰላምን መገንባት ጦርነት አለመኖሩን ብቻ ሳይሆን አወንታዊ ሰላምን መገንባትን ይጠይቃል፤ ይህም ሰብዓዊ መብቶችን በማረጋገጥ፣ ፍትሐዊና አካታች ተቋማትን በማጠናከር እና የሲቪል ማኅበራትን በማብቃት ይሳካል።"
+      },
+      {
+        "id": "incl_ch5_hu_q3_inclusion_for_democracy_democratic_schools",
+        "filter": "COMPREHENSIVE",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 5",
+        "q": "In the context of \"Inclusion for Democracy\", what characterizes a genuine \"Democratic School\" and inclusive classroom?",
+        "options": [
+          "A. The teacher exercises absolute autocratic control and forbids students from questioning course content",
+          "B. Democracy is treated both as an educational goal and an active method of instruction, where students are respected as active co-creators of knowledge rather than passive consumers",
+          "C. Only students with the highest academic test scores are granted the right to speak or vote on classroom rules",
+          "D. Curriculum is restricted strictly to standardized test drills without social or ethical inquiry"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Inclusion for Democracy & Democratic Schools (MoSHE Chapter 5): Inclusive education views democracy not merely as a theoretical political topic, but as both the GOAL and the METHOD of schooling. Democratic schools cultivate active citizenship by treating students as co-creators of learning, engaging them in participatory dialogue, respecting diverse viewpoints, and embedding human rights into everyday classroom governance.",
+        "exp_om": "Deebii Sirrii: B! Hammattummaa Dimokraasiif fi Manneen Barnootaa Dimokraatawaa: Dimokraasiin barnoota keessatti galma qofa osoo hin taane, tooftaa baruu-barsiisuuti. Barattoonni akka beekumsa uumaniitti hirmaatanii, yaada isaanii bilisaan ibsatu, mirgi isaaniis daree keessatti kabajama.",
+        "exp_am": "ትክክለኛ መልስ፡ B! አካታችነት ለዲሞክራሲና ዲሞክራሲያዊ ትምህርት ቤቶች፦ አካታች ትምህርት ዲሞክራሲን እንደ ግብ ብቻ ሳይሆን እንደ ማስተማሪያ ዘዴም (method of instruction) ይጠቀምበታል፤ ተማሪዎች የእውቀት ተገብሮ ተቀባዮች ሳይሆኑ አብረው እውቀትን የሚገነቡ አጋሮች ተደርገው ይወሰዳሉ።"
+      },
+      {
+        "id": "incl_ch5_hu_q4_inclusion_for_development_and_social_benefits",
+        "filter": "TF",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 5",
+        "q": "How does social inclusion drive sustainable economic and human development according to the MoSHE inclusiveness curriculum?",
+        "options": [
+          "A. By concentrating all municipal capital investments in high-income industrial sectors",
+          "B. By ensuring equitable distribution of social and material resources, which enhances individual capabilities, strengthens social cohesion, and activates latent human capital",
+          "C. By replacing domestic labor forces entirely with automated robotics",
+          "D. By privatizing all primary healthcare facilities and schools"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Inclusion for Development (MoSHE Chapter 5): Genuine development is multidimensional, requiring equitable distribution of both social benefits (education, healthcare, civil rights) and material benefits (income, infrastructure, assets). Social inclusion expands people's substantive capabilities (Amartya Sen), reinforces solidarity, and enables marginalized groups to contribute to and benefit from national prosperity.",
+        "exp_om": "Deebii Sirrii: B! Hammattummaa Misoomaaf: Misooma jechuun qabeenya horachuu qofa miti; tajaajila hawaasummaa fi qabeenya diinagdee wal-qixa qooduudha. Kunis dandeettii namootaa gabbisee guddina biyyaaf akka gumaachan taasisa.",
+        "exp_am": "ትክክለኛ መልስ፡ B! አካታችነት ለልማት፦ እውነተኛ ልማት ሁለንተናዊ ነው፤ ማኅበራዊና ቁሳዊ ጥቅሞች በፍትሐዊነት ሲዳረሱ የሰዎችን አቅም ያሳድጋል፣ ማኅበራዊ ትስስርን ያጠናክራል፣ የተገለሉ ወገኖችም ለሀገር ሁለንተናዊ ዕድገት አስተዋጽኦ እንዲያደርጉ ያስችላል።"
+      },
+      {
+        "id": "incl_ch5_hu_q5_valuing_diversity_vs_conflict_triggers",
+        "filter": "MID_2018",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 5",
+        "q": "Regarding ethnic, religious, and gender diversity in modern pluralistic societies, what does the SNIE 1012 curriculum identify as the true root cause of communal conflict?",
+        "options": [
+          "A. The mere existence of multiple ethnic languages and biological differences",
+          "B. Disrespect, poor communication, institutional discrimination, and prejudice — not diversity itself",
+          "C. The presence of international trade agreements",
+          "D. Geographic elevation variations across mountainous regions"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Valuing Diversity vs. Root Causes of Conflict (MoSHE Chapter 5): Diversity itself (ethnic, cultural, religious, gender) does NOT cause conflict. Rather, conflict is triggered by disrespect, systemic exclusion, prejudice, stereotyping, and lack of dialogue. When institutions actively value and accommodate diversity, diverse perspectives fuel creative problem-solving, social solidarity, and economic innovation.",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaa Kabajuu fi Madda Walitti Bu'iinsaa: Garaagarummaan sabaa, amantii, fi saalaa mataan isaa sababa walitti bu'iinsaa miti. Walitti bu'iinsi kan dhufu tuffii, loogii dhaabbatummaa, fi wal-dhagahuu dhabuu irraayyi. Garaagarummaan yoo kabajame kalaqa fi guddina fida.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ብዝኃነትን ማክበር እና የግጭት መንስኤዎች፦ የብሔር፣ የሃይማኖትና የጾታ ብዝኃነት በራሱ የግጭት መንስኤ አይደለም፤ ግጭት የሚፈጠረው ከአለመከባበር፣ ከተቋማዊ መድልዎ፣ ከጥላቻና ከመግባባት እጦት ነው፤ ብዝኃነት በአግባቡ ሲስተናገድ ግን ለፈጠራና ለዕድገት መሠረት ይሆናል።"
+      },
+      {
+        "id": "incl_ch5_hu_q6_gender_diversity_and_intersectional_empowerment",
+        "filter": "TF",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 5",
+        "q": "Inclusion strategies addressing gender diversity emphasize which of the following principles to dismantle historical disparities?",
+        "options": [
+          "A. Treating gender as a secondary trivial concern that resolves automatically without institutional intervention",
+          "B. Implementing proactive gender-responsive policies, eliminating gender-based violence, and addressing intersectional vulnerabilities faced by women with disabilities",
+          "C. Excluding women from leadership positions in community development councils",
+          "D. Assigning vocational paths strictly according to traditional patriarchal stereotypes"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Gender Diversity & Intersectional Inclusion (MoSHE Chapter 5): Gender inclusion demands proactive structural reform: dismantling patriarchal barriers, enforcing equal pay and leadership representation, eradicating gender-based violence, and addressing intersectionality (where gender disparities intersect with disability, poverty, and ethnicity).",
+        "exp_om": "Deebii Sirrii: B! Hammattummaa Saalaa fi Dhiibbaalee Dachaa: Hammattummaan saalaa dhiibbaa aadaa caccabsuu, kaffaltii fi hoggansa wal-qixa mirkaneessuu, fi miidhaa saalaa balleessuu gaafata; keessattuu dubartoota miidhama qaban deeggaruun murteessaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሥርዓተ-ፆታ አካታችነት፦ የሥርዓተ-ፆታ አካታችነት ተቋማዊ ለውጥን ይሻል፦ የአመራርና የደመወዝ እኩልነትን ማረጋገጥ፣ ፆታዊ ጥቃቶችን ማስወገድ እና አካል ጉዳተኛ ሴቶች የሚደርስባቸውን ድርብ ጫና መፍታት ወሳኝ ነው።"
+      }
+    ],
+    "6": [
+      {
+        "id": "incl_ch6_hu_q1_udhr_1948_article_26",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 Matching Q11; Final 2 Matching Q2)",
+        "q": "Under the Universal Declaration of Human Rights (UDHR 1948), what does Article 26 specifically mandate regarding educational rights and human personality?",
+        "options": [
+          "A. Basic education is an optional commercial privilege granted only upon payment of private tuition",
+          "B. Everyone has the right to education, which shall be free and compulsory at least in the elementary and fundamental stages, directed to the full development of the human personality",
+          "C. Children with special needs must be educated in isolated institutional asylums away from society",
+          "D. Educational curricula must be strictly determined by military defense commanders"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! UDHR 1948 Article 26 (HU Final 1 Matching Q11; Final 2 Matching Q2): Article 26 of the Universal Declaration of Human Rights (1948) establishes that education is a fundamental human right: it shall be free and compulsory at the elementary and foundational stages, and directed toward the full development of the human personality and strengthening respect for human rights and freedoms (Final 1 Matching Q11 = A/B; Final 2 Matching Q2 = B).",
+        "exp_om": "Deebii Sirrii: B! UDHR 1948 Kewwata 26 (HU Final Exam 1 & 2 Matching): Kewwanni 26 Labsii Mirga Namoomaa Idil-Addunyaa (1948) akka jedhutti: Namni hundi mirga barnootaa qaba; barnoonni sadarkaa duraa bilisa fi dirqama ta'uu qaba, akkasumas bilchina guutuu namummaaf kan qophaa'u ta'uu qaba (Final 1 Q11, Final 2 Q2).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሰብዓዊ መብቶች ዓለም አቀፍ ድንጋጌ (UDHR 1948) አንቀጽ 26፦ ማንኛውም ሰው የመማር መብት አለው፤ የመሠረታዊ ደረጃ ትምህርት ነፃና ግዴታ መሆን አለበት፣ እንዲሁም የሰውን ልጅ ሁለንተናዊ ስብዕና ለማጎልበት ያለመ መሆን ይገባዋል (Final 1 Q11; Final 2 Q2)።"
+      },
+      {
+        "id": "incl_ch6_hu_q2_un_crc_1989_articles",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Matching Q12; Final 2 Matching Q4)",
+        "q": "In the UN Convention on the Rights of the Child (UN CRC 1989), which article explicitly recognizes that a mentally or physically disabled child should enjoy a full and decent life in conditions ensuring dignity and active participation?",
+        "options": [
+          "A. Article 1",
+          "B. Article 23 (with Articles 28 & 29 establishing holistic development of the child's personality)",
+          "C. Article 99",
+          "D. Article 400"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! UN CRC 1989 Articles 23, 28 & 29 (HU Final 1 Matching Q12; Final 2 Matching Q4): Article 23 was the first international treaty article explicitly affirming that children with disabilities have the right to special care, education, and full social integration in conditions ensuring dignity and self-reliance. Articles 28 & 29 mandate free primary education directed toward the holistic development of the child's personality, talents, and mental and physical abilities (Final 1 Q12 = C; Final 2 Q4 = C)!",
+        "exp_om": "Deebii Sirrii: B! UN CRC 1989 Kewwata 23, 28 fi 29: Kewwanni 23 daa'imman miidhama qaban jireenya kabaja qabu fi guutuu akka jiraatan mirkaneessa. Kewwanni 28 fi 29 immoo barnoota sadarkaa tokkoffaa bilisa ta'ee fi bilchina sammuu, qaamaa fi dandeettii daa'imaaf oolu mirkaneessu (Final 1 Q12 = C, Final 2 Q4 = C).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የተባበሩት መንግሥታት የሕፃናት መብቶች ስምምነት (UN CRC 1989) አንቀጽ 23፣ 28 እና 29፦ አንቀጽ 23 አካል ወይም አዕምሮ ጉዳተኛ ሕፃናት ክብራቸው ተጠብቆና በራስ መተማመን ኖሯቸው ሙሉና የተሟላ ሕይወት እንዲመሩ ይደነግጋል፤ አንቀጽ 28 እና 29 ደግሞ የሕፃኑን ሁለንተናዊ ስብዕናና ተሰጥኦ የሚያጎለብት ትምህርት እንዲያገኙ ያረጋግጣሉ (Final 1 Q12 = C; Final 2 Q4 = C)።"
+      },
+      {
+        "id": "incl_ch6_hu_q3_jomtien_1990_world_declaration",
+        "filter": "COMPREHENSIVE",
+        "source": "🎓 HU Final Exam (Final 1 Matching Q13)",
+        "q": "The World Declaration on Education for All adopted at Jomtien, Thailand (1990) made which historic policy advancement regarding learners with special needs?",
+        "options": [
+          "A. It recommended that all disabled learners be removed from general education and placed in segregated residential institutions",
+          "B. It proclaimed Article 3(5), mandating that the learning needs of the disabled demand special attention and that steps must be taken to provide equal access to education as an integral part of the education system",
+          "C. It abolished public funding for teacher training programs",
+          "D. It banned the use of sign language in public schools"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Jomtien World Declaration on EFA (1990) Article 3 (HU Final 1 Matching Q13): Jomtien 1990 launched the global \"Education for All\" (EFA) movement. Article 3 specifically mandated that the learning needs of disabled persons demand special attention, requiring concrete steps to ensure equal access to education for every category of disabled persons as an integral part of the general education system (Final 1 Matching Q13 = C/B).",
+        "exp_om": "Deebii Sirrii: B! Labsii Jomtien 1990 (Barnoota Hundaaf - EFA): Labsiin Jomtien (Thailand, 1990) fedhiin barumsaa namoota miidhama qabanii xiyyeeffannoo addaa akka barbaaduu fi qaama sirna barnootaa idilee ta'ee dhihaachuu akka qabu murteessee (Final 1 Matching Q13).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የጆምቲን ዓለም አቀፍ የትምህርት ለሁሉም ድንጋጌ (1990) አንቀጽ 3፦ የጆምቲን ጉባኤ የአካል ጉዳተኞች የትምህርት ፍላጎት ልዩ ትኩረት የሚሻና አጠቃላይ የትምህርት ሥርዓቱ ዋና አካል ተደርጎ እኩል ዕድል ሊሰጠው እንደሚገባ በይፋ አውጇል (Final 1 Matching Q13)።"
+      },
+      {
+        "id": "incl_ch6_hu_q4_standard_rules_1993_rule_6",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Matching Q14; Final 2 Matching Q3)",
+        "q": "In the UN Standard Rules on the Equalization of Opportunities for Persons with Disabilities (1993), what does Rule 6 explicitly govern?",
+        "options": [
+          "A. International space exploration treaties",
+          "B. Education: affirming that States should recognize the principle of equal primary, secondary, and tertiary educational opportunities for children, youth, and adults with disabilities in integrated settings",
+          "C. Maritime customs inspections",
+          "D. Mandatory institutionalization in psychiatric sanitariums"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Standard Rules 1993: Rule 6 on Education (HU Final 1 Matching Q14; Final 2 Matching Q3): The UN Standard Rules on Equalization of Opportunities (1993) consist of 22 rules governing all aspects of the rights of PWDs (Final 1 Q14 = E; Final 2 Q3 = E). Rule 6 explicitly focuses on Education, requiring States to take responsibility for the education of persons with disabilities in the general school system and provide interpreter and support services!",
+        "exp_om": "Deebii Sirrii: B! Standard Rules 1993: Qajeelfama 6ffaa (HU Final 1 Q14; Final 2 Q3): Seeronni Standard Rules 1993 mirga namoota miidhama qabanii guutummaatti qajeelchu (Final 1 Q14 = E, Final 2 Q3 = E). Qajeelfamni 6ffaa immoo Barnoota irratti xiyyeeffachuun mootummoonni itti-gaafatamummaa fudhatanii manneen barnootaa idilee keessatti barattoota miidhama qaban akka barsiisan dirqisiisa.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የተመድ ስታንዳርድ ሩልስ (1993) ሕግ 6፦ ስታንዳርድ ሩልስ የአካል ጉዳተኞችን መብት በሁሉም ዘርፍ የሚዳስሱ 22 ሕጎች ሲሆኑ (Final 1 Q14 = E; Final 2 Q3 = E)፤ ሕግ 6 ደግሞ በትምህርት ላይ ያተኮረ ነው፤ መንግሥታት አካል ጉዳተኞችን በመደበኛ ት/ቤቶች ውስጥ በእኩልነት የማስተማር ኃላፊነት እንዳለባቸው ይደነግጋል።"
+      },
+      {
+        "id": "incl_ch6_hu_q5_salamanca_statement_1994",
+        "filter": "MID_2018",
+        "source": "🎓 HU Final Exam (Final 1 Matching Q15; Final 2 Matching Q5)",
+        "q": "The UNESCO Salamanca Statement and Framework for Action (1994) is universally recognized as the landmark international policy instrument for which revolutionary principle?",
+        "options": [
+          "A. That special schools should remain permanently segregated and receive all educational funding",
+          "B. That regular schools with an inclusive orientation are the most effective means of combating discriminatory attitudes, creating welcoming communities, and achieving education for all",
+          "C. That disabled children should be exempted from school attendance",
+          "D. That standardized IQ testing should determine admission to primary education"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Salamanca Statement & Framework for Action 1994 (HU Final 1 Matching Q15; Final 2 Matching Q5): Salamanca (Spain, 1994) is the defining landmark document that launched modern Inclusive Education! It proclaimed that every child has a fundamental right to learn, and that \"regular schools with this inclusive orientation are the most effective means of combating discriminatory attitudes, creating welcoming communities, building an inclusive society and achieving education for all\" (Final 1 Matching Q15 = B; Final 2 Matching Q5 = C).",
+        "exp_om": "Deebii Sirrii: B! Labsii Saalamaankaa (Salamanca Statement 1994): Saalamaankaan sanada bu'uuraa barnoota hunda-hammataa idil-addunyaa ti! Manneen barnootaa idilee kan ilaalcha hammataa qaban loogii balleessuu, hawaasa simataa ta'e ijaaruu, fi barnoota hundaaf mirkaneessuuf filannoo isa duraati jedhee labse (Final 1 Q15 = B, Final 2 Q5 = C).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሳላማንካ ድንጋጌ (Salamanca Statement 1994)፦ ሳላማንካ ለአካታች ትምህርት ታላቁ ዓለም አቀፍ ታሪካዊ ሰነድ ነው! አካታች አመለካከት ያላቸው መደበኛ ትምህርት ቤቶች አድሏዊ አመለካከቶችን ለመዋጋት፣ እንግዳ ተቀባይ ማኅበረሰብን ለመገንባትና ትምህርትን ለሁሉም ለማዳረስ ከሁሉ የተሻሉ አማራጮች መሆናቸውን አውጇል (Final 1 Q15 = B; Final 2 Q5 = C)።"
+      },
+      {
+        "id": "incl_ch6_hu_q6_dakar_framework_for_action_2000",
+        "filter": "MID_2016",
+        "source": "🎓 HU Final Exam (Final 1 Matching Q16; Final 2 Matching Q1)",
+        "q": "What was the primary historical mandate and achievement of the World Education Forum held in Dakar, Senegal (2000)?",
+        "options": [
+          "A. It repealed the Universal Declaration of Human Rights",
+          "B. It provided a renewed collective commitment to achieving the Education for All (EFA) goals by 2015, ensuring marginalized and vulnerable children are not left behind",
+          "C. It privatized public primary schools across Africa",
+          "D. It banned non-governmental organizations from funding educational initiatives"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Dakar Framework for Action 2000 (HU Final 1 Matching Q16; Final 2 Matching Q1): The Dakar World Education Forum (Senegal, 2000) was the collective reaffirmation and renewed commitment of 164 governments to achieve Education for All (EFA) by 2015, explicitly emphasizing girls, disadvantaged children, and learners with special needs (Final 1 Matching Q16 = D; Final 2 Matching Q1 = D: \"Renewed commitment to the achievement of Education for All goals\").",
+        "exp_om": "Deebii Sirrii: B! Walgahii Dakar 2000 (Dakar World Education Forum): Walgahiin Dakar (Senegal, 2000) waadaa barnoota hundaaf (EFA) haareffachuun daa'imman hiyyeeyyii fi miidhama qaban akka hin dagatamne kan mirkaneessiteedha (Final 1 Q16 = D, Final 2 Q1 = D: \"Renewed commitment to the achievement of Education for All goals\").",
+        "exp_am": "ትክክለኛ መልስ፡ B! የዳካር የትምህርት ፎረም (2000)፦ የዳካር የትምህርት ጉባኤ (ሴኔጋል፣ 2000) መንግሥታት የትምህርት ለሁሉም (EFA) ግቦችን ለማሳካት ቃላቸውን ያደሱበትና አካል ጉዳተኞችና ተጋላጭ ሕፃናት ወደ ኋላ እንዳይቀሩ ያረጋገጡበት ጉባኤ ነው (Final 1 Q16 = D; Final 2 Q1 = D)።"
+      },
+      {
+        "id": "incl_ch6_hu_q7_un_crpd_2006_article_28",
+        "filter": "COMPREHENSIVE",
+        "source": "🎓 HU Exam Bank & MoSHE Chapter 6",
+        "q": "The UN Convention on the Rights of Persons with Disabilities (UN CRPD 2006) is a legally binding international human rights treaty. Which article specifically establishes the right of PWDs to an adequate standard of living and social protection?",
+        "options": [
+          "A. Article 3",
+          "B. Article 28 (Adequate standard of living and social protection)",
+          "C. Article 75",
+          "D. Article 100"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! UN CRPD 2006 Landmark Treaty & Article 28 (MoSHE Chapter 6): Adopted in 2006, the UN CRPD is the first legally binding comprehensive human rights convention of the 21st century. Article 24 establishes inclusive education at all levels; Article 27 guarantees equal work and employment; and Article 28 establishes the right of persons with disabilities to an adequate standard of living for themselves and their families (including food, clothing, clean water, and housing) and social protection.",
+        "exp_om": "Deebii Sirrii: B! UN CRPD 2006 fi Kewwata 28: Kominikeeshiniin CRPD seera dirqisiisaa idil-addunyaati. Kewwanni 24 barnoota hammataa; Kewwanni 27 hojii fi qaxarrii; Kewwanni 28 immoo sadarkaa jireenyaa madaalawaa (nyaata, uffata, bishaan, mana) fi eegumsa hawaasummaa argachuu mirkaneessa.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የተመድ የአካል ጉዳተኞች መብቶች ኮንቬንሽን (UN CRPD 2006) እና አንቀጽ 28፦ CRPD አስገዳጅ ዓለም አቀፍ የሰብዓዊ መብት ስምምነት ነው፤ አንቀጽ 24 አካታች ትምህርትን፣ አንቀጽ 27 የሥራ ዕድልን ሲደነግጉ፤ አንቀጽ 28 ደግሞ አካል ጉዳተኞችና ቤተሰቦቻቸው በቂ የኑሮ ደረጃ (ምግብ፣ ልብስ፣ ንፁህ ውኃ፣ መጠለያ) እና ማኅበራዊ ጥበቃ የማግኘት መብታቸውን ያረጋግጣል።"
+      },
+      {
+        "id": "incl_ch6_hu_q8_ethiopian_legal_frameworks_and_missing_policy",
+        "filter": "TF",
+        "source": "🎓 HU Final Exam (Final 1 Q33; Final 2 T/F Q11, Q18)",
+        "q": "Regarding disability legal instruments and policies in Ethiopia, which of the following statements is TRUE according to both Haramaya University Final Examination papers?",
+        "options": [
+          "A. Ethiopia had zero legal documents addressing disability prior to the year 2010",
+          "B. Ethiopia has signed international conventions and contains constitutional provisions (1995 FDRE Constitution Art. 41), but HAS NOT YET formulated a standalone National Disability Policy",
+          "C. The Ethiopian Constitution strictly prohibits allocating public resources for the rehabilitation of persons with disabilities",
+          "D. Ethiopia formulated a standalone National Disability Policy in 1960 that replaced all other proclamations"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Ethiopian Legal Frameworks & The Missing Standalone Policy (HU Final 1 Q33; Final 2 T/F Q11, Q18): Ethiopia possessed disability-related legislation well before 1971 (Final 2 T/F Q18 = False to claim it had none before 1971). The 1995 FDRE Constitution Article 41(5) commits the State to allocate resources for the rehabilitation and assistance of persons with physical and mental disabilities. HOWEVER, as repeatedly tested on HU finals (Final 1 Q33 = C; Final 2 T/F Q11 = False): Ethiopia HAS NOT YET formulated or implemented a single standalone \"National Disability Policy\"!",
+        "exp_om": "Deebii Sirrii: B! Seerota Itoophiyaa fi Imaammata Dhabame (HU Final 1 Q33; Final 2 T/F Q11, Q18): Itoophiyaan bara 1971 dura seerota miidhama qaamaa qabdi ture (Final 2 T/F Q18). Heera mootummaa 1995 Kewwata 41(5) keessatti mootummaan miidhamtootaaf baajata akka ramadu kaa'eera. Haa ta'u malee, qormaata Haramaayaa irratti irra deddeebi'amee kan gaafatamu: Itoophiyaan imaammata qeenxee miidhama qaamaa irratti xiyyeeffate (**National Disability Policy**) amma dura hin baafne (Final 1 Q33 = C, Final 2 T/F Q11 = Sobaa)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢትዮጵያ ሕጎችና ያልወጣው ፖሊሲ (HU Final 1 Q33; Final 2 T/F Q11, Q18)፦ ኢትዮጵያ ከ1971 በፊትም ከአካል ጉዳት ጋር የተያያዙ ሕጎች ነበሯት (Final 2 T/F Q18)፤ የ1995ቱ የኢፌዲሪ ሕገ-መንግሥት አንቀጽ 41(5) መንግሥት ለአካል ጉዳተኞች መልሶ ማቋቋሚያና ድጋፍ ሀብት እንዲመድብ ያዛል። ነገር ግን በሐረማያ ፋይናል ፈተና ላይ ደጋግሞ እንደተጠየቀው፦ ኢትዮጵያ ራሱን የቻለ ብሔራዊ የአካል ጉዳተኞች ፖሊሲ (**National Disability Policy**) እስካሁን አላወጣችም (Final 1 Q33 = C; Final 2 T/F Q11 = False)!"
+      }
+    ]
+  }
+}

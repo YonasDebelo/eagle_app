@@ -1,0 +1,2093 @@
+{
+  "course_code": "PHIL 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "ch1_2018_q5",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q5)",
+        "q": "A researcher claims that knowledge is impossible because human senses and reason are unreliable. This illustrates that his epistemological position is:",
+        "options": [
+          "A. Skepticism",
+          "B. Intuitionism",
+          "C. Subjectivism",
+          "D. Rationalism",
+          "E. Empiricism"
+        ],
+        "ans": 0,
+        "exp_en": "A (Skepticism) is correct! Skepticism is the epistemological view claiming that humans cannot acquire reliable knowledge because both senses and reason are unreliable.",
+        "exp_om": "A (Skepticism) sirriidha! Ilaalchi miirri fi sababni namaa amanamoo waan hin taaneef beekumsi dhugaan hin argamu jedhu Skepticism jedhama.",
+        "exp_am": "ትክክለኛው መልስ A (Skepticism) ነው! የሰው የስሜት ሕዋሳትና ምክንያት አስተማማኝ ስላልሆኑ እውነተኛ ዕውቀት ማግኘት አይቻልም የሚለው አቋም Skepticism ይባላል።"
+      },
+      {
+        "id": "ch1_2018_q10",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q10)",
+        "q": "A citizen says: \"Beauty is subjective, depending on individual feelings.\" This claim belongs to which branch of philosophy?",
+        "options": [
+          "A. Aesthetics",
+          "B. Logic",
+          "C. Metaphysics",
+          "D. Epistemology",
+          "E. Ethics"
+        ],
+        "ans": 0,
+        "exp_en": "A (Aesthetics) is correct! Under Axiology, Aesthetics is the branch of philosophy that studies beauty, art, and sensory/emotional values.",
+        "exp_om": "A (Aesthetics) sirriidha! Dameen falaasamaa waa'ee miidhaginaa (beauty) fi aartii qoratu Aesthetics jedhama.",
+        "exp_am": "ትክክለኛው መልስ A (Aesthetics) ነው! ስለ ውበት (beauty) እና ኪነ-ጥበብ የሚያጠናው የፍልስፍና ዘርፍ Aesthetics ይባላል።"
+      },
+      {
+        "id": "ch1_2018_q14",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q14)",
+        "q": "Metaphysics asks questions such as \"What is reality?\" and \"What is time?\" Which of the following illustrates the ontological aspect of metaphysics?",
+        "options": [
+          "A. Examining the origin of the universe",
+          "B. Exploring whether human actions are free or determined",
+          "C. Investigating whether God exists",
+          "D. It studies the origin, nature and purpose of man",
+          "E. Studying whether reality is composed of matter, spirit, or both"
+        ],
+        "ans": 4,
+        "exp_en": "E is correct! (A) is Cosmological, (B) and (D) are Anthropological, (C) is Theological, while (E) studying the ultimate nature of being/existence—whether reality is matter, spirit, or both—is the Ontological aspect of Metaphysics!",
+        "exp_om": "E'n sirriidha! (A) Cosmological, (B) fi (D) Anthropological, (C) Theological yoo ta'an, (E) dhugaan (reality) maaterii, hafuura moo lamaanuu irraa ijaarame kan jedhu Ontological aspect dha!",
+        "exp_am": "ትክክለኛው መልስ E ነው! (A) Cosmological፣ (B) እና (D) Anthropological፣ (C) Theological ሲሆኑ፣ (E) እውነታ ከቁስ፣ ከመንፈስ ወይስ ከሁለቱም የተሠራ ነው የሚለው የMetaphysics ኦንቶሎጂካል (Ontological) ገጽታ ነው!"
+      },
+      {
+        "id": "ch1_2018_q30",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q30)",
+        "q": "Which one of the following branches of philosophy is asking general and foundational questions concerning society, state and government?",
+        "options": [
+          "A. Philosophy of Law",
+          "B. Social and political philosophy",
+          "C. Logic",
+          "D. Aesthetics",
+          "E. Philosophy of Anthropology"
+        ],
+        "ans": 1,
+        "exp_en": "B (Social and political philosophy) is correct! Under Axiology, Social and Political Philosophy investigates the value judgments operating in civil society, state, and government.",
+        "exp_om": "B (Social and political philosophy) sirriidha! Dameen waa'ee hawaasaa, mootummaa fi bulchiinsaa irratti gaaffilee bu'uuraa kaasu Social and Political Philosophy dha.",
+        "exp_am": "ትክክለኛው መልስ B (Social and political philosophy) ነው! ስለ ማኅበረሰብ፣ መንግሥትና አስተዳደር መሠረታዊ ጥያቄዎችን የሚያነሳው ዘርፍ Social and Political Philosophy ነው።"
+      },
+      {
+        "id": "ch1_q1",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q5)",
+        "q": "Which of the following statements is true about meta-ethics?",
+        "options": [
+          "A. It aims at constructing moral rules and principles.",
+          "B. It puts into practice moral principles and theories to solve real life moral problems.",
+          "C. It studies the fairness of resource distribution.",
+          "D. It studies the foundation of morality and the meaning of ethical terms.",
+          "E. It studies the nature, purpose and basis of power."
+        ],
+        "ans": 3,
+        "exp_en": "D is correct! In the MoSHE Module (Chapter 1, Lesson 4.1), Normative Ethics constructs moral rules (A), Applied Ethics applies them to specific problems like abortion/euthanasia (B), while Meta-ethics investigates the foundation of morality and the meaning of ethical terms.",
+        "exp_om": "Deebiin sirriin D dha! Normative Ethics seera naamusa ijaara (A), Applied Ethics immoo rakkoo qabatamaa furuuf hojiirra oolcha (B). Meta-ethics garuu bu'uura naamusaa fi hiika jechoota naamusaa qorata.",
+        "exp_am": "ትክክለኛው መልስ D ነው! ኖርማቲቭ ኤቲክስ የሞራል ሕጎችን ይደነግጋል (A)፣ አፕላይድ ኤቲክስ ደግሞ በተግባር ላይ ያውላል (B)። ሜታ-ኤቲክስ ግን የሞራልን መሠረትና የቃላቱን ትርጉም ያጠናል።"
+      },
+      {
+        "id": "ch1_q2",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q10)",
+        "q": "Which one of the following is NOT a basic feature of philosophy?",
+        "options": [
+          "A. Philosophy deeply reflects on different kinds of ideas and beliefs.",
+          "B. Philosophy criticizes and points out some defects in the beliefs and conceptions of society.",
+          "C. Clarification of language could be considered as one area of philosophy.",
+          "D. Philosophy aims at developing rational understanding about nature.",
+          "E. Philosophy encourages the emotional part of human nature rather than the rational part."
+        ],
+        "ans": 4,
+        "exp_en": "E is NOT a feature of philosophy. Philosophy is fundamentally a rational and critical enterprise that relies on reason, analysis, and logical reflection rather than raw emotion.",
+        "exp_om": "Deebiin E amala falaasamaa MITI. Falaasamni hojii sababaa fi xiinxala sammuu (rational enterprise) irratti hundaa'edha malee miira (emotion) kan jajjabeessu miti.",
+        "exp_am": "መልሱ E ነው። ፍልስፍና በምክንያታዊነትና በጥልቅ አስተሳሰብ (rationality) ላይ የተመሠረተ እንጂ ስሜታዊነትን (emotion) የሚያበረታታ አይደለም።"
+      },
+      {
+        "id": "ch1_q3",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q5)",
+        "q": "Philosophy as a field of study CANNOT be described as:",
+        "options": [
+          "A. A study of all things in their ultimate reasons, causes and principles.",
+          "B. A critical and rational examination of concepts and clarification of meaning.",
+          "C. Seeking understanding about the nature of the universe as a whole.",
+          "D. Searching for truth about the physical/empirical world.",
+          "E. It uses the method of logical reasoning."
+        ],
+        "ans": 3,
+        "exp_en": "⚠️ High-Yield HU Trap! Many students wrongly pick E, but philosophy DOES use logical reasoning! D is correct because searching for truth about the specific physical/empirical world is the task of particular natural sciences (Physics, Chemistry, Biology), whereas philosophy deals with universal issues.",
+        "exp_om": "⚠️ Kiyyoo Qormaataa HU! Barattoonni hedduun E filatu, garuu falaasamni mala loojikii ni fayyadama! Deebiin sirriin D dha—sababiin isaas addunyaa fiizikaalaa/empirical qorachuun hojii saayinsii uumamaati (Physics, Biology) malee kan falaasamaa miti.",
+        "exp_am": "⚠️ የፈተና ወጥመድ! ብዙ ተማሪዎች Eን ይመርጣሉ ነገር ግን ፍልስፍና ሎጂካዊ አስተሳሰብን ይጠቀማል! ትክክለኛው መልስ D ነው፤ ምክንያቱም ግዙፉን/ተጨባጩን ዓለም (physical/empirical world) በተናጠል ማጥናት የተፈጥሮ ሳይንስ (ፊዚክስ፣ ኬሚስትሪ) ሥራ ነው።"
+      },
+      {
+        "id": "ch1_q4",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q14)",
+        "q": "Which of the following questions are epistemological rather than metaphysical questions?",
+        "options": [
+          "A. How are real things and imaginary things different? What distinguishes reality from appearance?",
+          "B. How is the existence of an individual thing different from the existence of the totality of all things?",
+          "C. Are human beings free? Does God exist? Is there an afterlife?",
+          "D. What does it mean to know something? How is knowledge different from belief or opinion?",
+          "E. What is beauty? Is it subjective or objective?"
+        ],
+        "ans": 3,
+        "exp_en": "D is correct! Epistemology is the theory of knowledge (\"What does it mean to know?\"). Options A, B, and C ask about reality, existence, God, and free will (Metaphysics), while E asks about beauty (Aesthetics/Axiology).",
+        "exp_om": "D'n sirriidha! Ippisteemooloojiin qorannoo beekumsaati (\"Beekuu jechuun maal jechuudha?\"). Filannoowwan A, B, fi C waa'ee dhugaa dhumaa fi jireenyaa (Metaphysics) gaafatu; E immoo waa'ee miidhaginaa (Aesthetics) gaafata.",
+        "exp_am": "ትክክለኛው መልስ D ነው! ኢፒስቴሞሎጂ ስለ ዕውቀት ምንነትና ከእምነት/አስተያየት እንዴት እንደሚለይ ያጠናል። A፣ B እና C የሜታፊዚክስ ጥያቄዎች ሲሆኑ E ደግሞ የሥነ-ውበት (Aesthetics) ጥያቄ ነው።"
+      },
+      {
+        "id": "ch1_q5",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2021 • Q11)",
+        "q": "Which one of the following is NOT the benefit of learning philosophy?",
+        "options": [
+          "A. Rigidity.",
+          "B. Open-mindedness.",
+          "C. Reasonableness.",
+          "D. Critical reflection.",
+          "E. Flexibility."
+        ],
+        "ans": 0,
+        "exp_en": "A (Rigidity) is NOT a benefit of philosophy. In Lesson 5 of Chapter 1, philosophy frees us from dogmatism and rigidity by cultivating flexibility, tolerance, open-mindedness, and critical reflection.",
+        "exp_om": "A (Rigidity / Gogaansa yaadaa) faayidaa falaasamaa MITI. Falaasamni sammuu banaa (open-mindedness), jijjiiramummaa (flexibility) fi xiinxala bilisaa nu gonfachiisa.",
+        "exp_am": "A (Rigidity / ግትርነት) የፍልስፍና ጥቅም አይደለም። ፍልስፍና ግትርነትን በማስወገድ ክፍት አእምሮን (open-mindedness) እና ምክንያታዊነትን ያዳብራል።"
+      },
+      {
+        "id": "ch1_q6",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2022 • Q26)",
+        "q": "What is scepticism?",
+        "options": [
+          "A. It doubts the existence or possibility of reliable knowledge.",
+          "B. It applies moral principles to moral problems.",
+          "C. It argues that authority is the only source of knowledge.",
+          "D. It is a philosophical view which assumes that knowledge could be acquired through sense organs.",
+          "E. It states that knowledge could be acquired through intellect."
+        ],
+        "ans": 0,
+        "exp_en": "A is correct! In Epistemology (Chapter 1, Lesson 3.2), Skepticism claims that people cannot acquire reliable knowledge and that any search for absolute truth is in vain (e.g., Gorgias). (D is Empiricism; E is Rationalism).",
+        "exp_om": "A'n sirriidha! Ippisteemooloojii keessatti Skepticism jechuun ilaalcha namni beekumsa amanamaa argachuu hin danda'u jedhee shakkudha. (D'n Empiricism dha; E'n Rationalism dha).",
+        "exp_am": "ትክክለኛው መልስ A ነው! በኢፒስቴሞሎጂ ውስጥ ስኬፕቲሲዝም (Skepticism) አስተማማኝ ዕውቀት ማግኘት መቻሉን የሚጠራጠር አመለካከት ነው።"
+      },
+      {
+        "id": "ch1_q7",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2016 E.C. • Q24 T/F)",
+        "q": "TRUE or FALSE: According to revelation, the true source of knowledge is reason, and the human mind is much enough to discover invisible components of the universe.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Claiming that reason/human mind is the source of knowledge is RATIONALISM. Revelation presupposes a transcendent supernatural reality (God's communication) accepted by faith.",
+        "exp_om": "FALSE (Soba)! Maddi beekumsaa sababa sammuuti kan jedhu RATIONALISM dha. Revelation immoo mul'ata Waaqayyoo kan amantiidhaan fudhatamu ibsa.",
+        "exp_am": "FALSE (ሐሰት)! የዕውቀት ምንጭ የሰው አእምሮ/ምክንያት ነው የሚለው ራሽናሊዝም (Rationalism) ነው። ሪቬሌሽን (Revelation) ግን በእምነት የሚቀበሉት መለኮታዊ መገለጥን ያመለክታል።"
+      },
+      {
+        "id": "ch1_q8",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2014 E.C. • Q30 T/F)",
+        "q": "TRUE or FALSE: As philosophy is defined as a critical enterprise, it has to do with engaging in reflective and rational thinking.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 0,
+        "exp_en": "TRUE! Philosophy is a rational and critical enterprise that formulates and answers fundamental questions through intensive application of reason and reflection.",
+        "exp_om": "TRUE (Dhugaa)! Falaasamni hojii xiinxalaa fi sababa sammuu (reflective and rational thinking) irratti hundaa'edha.",
+        "exp_am": "TRUE (እውነት)! ፍልስፍና በጥልቅ ነጸብራቅና በምክንያታዊ አስተሳሰብ (reflective and rational thinking) ላይ የተመሠረተ ዘርፍ ነው።"
+      }
+    ],
+    "2": [
+      {
+        "id": "ch2_2018_q1",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q1 • HULMS Key Alert!)",
+        "q": "\"Authoritarian states are characterized by strong central governments that fairly stringently limit the range of political activity. More often than not, they are one-party states, which means that only one party, that which supports the government, is allowed to engage in political activity. Free discussion and association are strictly curtailed in these systems. Anyone who might dare to criticize the government or to express ideas that are not in conformity with its policies can be severely punished, even by death.\" What type of passage is it?",
+        "options": [
+          "A. Report",
+          "B. Exposition",
+          "C. Explanation",
+          "D. Argument",
+          "E. Illustration"
+        ],
+        "ans": 2,
+        "exp_en": "🚨 HULMS EXAM KEY ALERT: C (Explanation) is the official HULMS answer key! Even though Hurley classifies this passage as a non-argumentative report/exposition, the Haramaya HULMS system grades \"Explanation\" (because of \"which means that...\") as the 1.00/1.00 answer!",
+        "exp_om": "🚨 OF-EEGGANNOO HULMS: C (Explanation) deebii sirrii HULMS irratti galmaa'edha! Qormaata kompiitaraa HULMS irratti gaaffiin kun yoo dhufe \"Explanation\" filadhu!",
+        "exp_am": "🚨 የHULMS ፈተና ማስጠንቀቂያ፦ በሐረማያ HULMS ሲስተም ላይ ትክክለኛው መልስ ተብሎ የተሞላው C (Explanation) ነው!"
+      },
+      {
+        "id": "ch2_2018_q2",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q2)",
+        "q": "What is the reasoning in the following argument? \"The Supreme Court has ruled that freedom of expression is protected unless it directly incites violence. The Supreme Court is the highest legal authority in the country. Therefore, freedom of expression is protected unless the expression directly incites violence.\"",
+        "options": [
+          "A. Argument from analogy",
+          "B. Argument based on sign",
+          "C. Causal inference",
+          "D. Argument from authority",
+          "E. Inductive generalization"
+        ],
+        "ans": 3,
+        "exp_en": "D (Argument from authority) is correct! The conclusion rests directly on the ruling of an institutional authority (\"The Supreme Court is the highest legal authority\").",
+        "exp_om": "D (Argument from authority) sirriidha! Xumurichi murtii qaama aangoo seeraa olaanaa qabuu (\"Supreme Court\") irratti hundaa'a.",
+        "exp_am": "ትክክለኛው መልስ D (Argument from authority) ነው! መደምደሚያው የተመሠረተው በከፍተኛው የሕግ አካል (Supreme Court) ውሳኔ ላይ ነው።"
+      },
+      {
+        "id": "ch2_2018_q6",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q6)",
+        "q": "\"If Oumer is a smoker, then he might be vulnerable to lung cancer. Therefore, since Oumer is not a smoker, it follows that he might not be vulnerable to lung cancer.\" This argument form is:",
+        "options": [
+          "A. Invalid",
+          "B. Sound",
+          "C. Strong",
+          "D. Cogent",
+          "E. Valid"
+        ],
+        "ans": 0,
+        "exp_en": "A (Invalid) is correct! The structure is: \"If S then L; Not S; Therefore Not L\" (Denying the Antecedent). Oumer could still be vulnerable to lung cancer from air pollution or genetics even if he doesn't smoke!",
+        "exp_om": "A (Invalid) sirriidha! Caasaan \"If A then B; Not A; Therefore Not B\" jedhu Denying the Antecedent waan ta'eef yeroo hunda INVALID dha!",
+        "exp_am": "ትክክለኛው መልስ A (Invalid) ነው! \"If A then B; Not A; Therefore Not B\" (Denying the Antecedent) ምንጊዜም INVALID ነው!"
+      },
+      {
+        "id": "ch2_2018_q7",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q7)",
+        "q": "\"Measurements from various coastal cities show rising sea levels over the past decade. Data from additional coastal areas confirm similar increases. Thus, sea levels worldwide are likely continuing to rise.\" This argument is:",
+        "options": [
+          "A. Argument from analogy",
+          "B. Inductive generalization",
+          "C. Argument from authority",
+          "D. Prediction",
+          "E. Argument from sign"
+        ],
+        "ans": 1,
+        "exp_en": "B (Inductive generalization) is correct! It takes a sample of measurements from various coastal cities and generalizes to the whole population (\"sea levels worldwide\").",
+        "exp_om": "B (Inductive generalization) sirriidha! Iddattoo magaalota qarqara galaanaa muraasa irraa ka'uun waa'ee addunyaa guutuu (\"worldwide\") xumura kenne.",
+        "exp_am": "ትክክለኛው መልስ B (Inductive generalization) ነው! ከተወሰኑ የባሕር ዳርቻ ከተሞች ናሙና ተነስቶ ስለ ዓለም አቀፍ የባሕር ከፍታ ይደመድማል።"
+      },
+      {
+        "id": "ch2_2018_q11",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q11)",
+        "q": "\"All existentialists discuss about human freedom. The professor discusses about human freedom. Therefore, the professor is an existentialist.\" This argument is:",
+        "options": [
+          "A. Cogent",
+          "B. Uncogent",
+          "C. Sound",
+          "D. Valid",
+          "E. Invalid"
+        ],
+        "ans": 4,
+        "exp_en": "E (Invalid) is correct! Just because all existentialists discuss human freedom does not mean ONLY existentialists discuss human freedom—a political scientist or lawyer also discusses human freedom without being an existentialist!",
+        "exp_om": "E (Invalid) sirriidha! Piroofeesarichi existentialist osoo hin taane nama seeraa ykn siyaasaa waa'ee bilisummaa dubbatu ta'uu danda'a; kanaafuu INVALID dha.",
+        "exp_am": "ትክክለኛው መልስ E (Invalid) ነው! ሁሉም ኤግዚስቴንሻሊስቶች ስለ ነፃነት ቢናገሩም፣ ስለ ነፃነት የሚናገር ሁሉ ግን ኤግዚስቴንሻሊስት አይደለም፤ ስለዚህ INVALID ነው።"
+      },
+      {
+        "id": "ch2_2018_q12",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q12)",
+        "q": "How do you evaluate the following argument? \"Almost all species with similar bone structures to Species A evolved from a common ancestor. Species A has a bone structure identical to those species. Therefore, Species A probably evolved from the same common ancestor.\"",
+        "options": [
+          "A. Valid but sound",
+          "B. Invalid and unsound",
+          "C. Strong and inductive",
+          "D. Valid but unsound",
+          "E. Invalid and sound"
+        ],
+        "ans": 2,
+        "exp_en": "C (Strong and inductive) is correct! Look at the keywords \"Almost all\" and \"probably\"—that makes it Inductive, and because \"almost all\" (>90%) share the common ancestor, it is Strong!",
+        "exp_om": "C (Strong and inductive) sirriidha! Jechoota \"Almost all\" fi \"probably\" jedhan waan qabuuf Inductive fi Strong dha!",
+        "exp_am": "ትክክለኛው መልስ C (Strong and inductive) ነው! \"Almost all\" እና \"probably\" የሚሉ ቃላት ስላሉት Inductive እና Strong ነው!"
+      },
+      {
+        "id": "ch2_2018_q15",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q15)",
+        "q": "Which of the following arguments is unsound but valid?",
+        "options": [
+          "A. If it rains, then the streets get wet. It is not raining. Therefore, the streets are not wet.",
+          "B. All Ethiopians are Muslim. All Kenyans are Muslims. Therefore, all Kenyans are Ethiopians.",
+          "C. Some mammals are cats. All cats are mammals. Therefore, some mammals are cats.",
+          "D. All squares have four sides. This figure is four sided. Therefore, it is square.",
+          "E. All birds can fly. Penguins are birds. Therefore, penguins can fly."
+        ],
+        "ans": 4,
+        "exp_en": "E is correct! \"All birds can fly; Penguins are birds; Therefore penguins can fly\" has a 100% VALID deductive structure (All B are F; P are B; Therefore P are F), but Premise 1 (\"All birds can fly\") is false in reality, making it Valid but UNSOUND! (A, B, and D are all Invalid!).",
+        "exp_om": "E'n sirriidha! Caasaan \"All B are F; P are B; Therefore P are F\" 100% VALID dha; garuu ragaan 1ffaan (\"All birds can fly\") soba waan ta'eef UNSOUND dha!",
+        "exp_am": "ትክክለኛው መልስ E ነው! ቅርጹ 100% VALID ሲሆን፣ አንደኛው መነሻ (\"ሁሉም ወፎች ይበራሉ\") ግን ሐሰት ስለሆነ UNSOUND ነው!"
+      },
+      {
+        "id": "ch2_2018_q16",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q16)",
+        "q": "What is the nature of the following argument? \"The defendant's threat was followed immediately by the victim's decision to flee the scene. Threats of immediate harm typically cause a reasonable person to flee. Therefore, the defendant's threat caused the victim's flight.\"",
+        "options": [
+          "A. Argument based on sign",
+          "B. Prediction",
+          "C. Analogy",
+          "D. Causal inference",
+          "E. Argument from authority"
+        ],
+        "ans": 3,
+        "exp_en": "D (Causal inference) is correct! The conclusion explicitly states that the threat CAUSED the victim's flight (inferring from an effect back to its cause).",
+        "exp_om": "D (Causal inference) sirriidha! Xumurichi doorsisichi baqachuu miidhamaa sanaaf SABABA ta'uu (\"caused\") mirkaneessa.",
+        "exp_am": "ትክክለኛው መልስ D (Causal inference) ነው! መደምደሚያው ማስፈራሪያው ለመሸሹ መንስኤ (\"caused\") መሆኑን ይገልጻል።"
+      },
+      {
+        "id": "ch2_2018_q17",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q17)",
+        "q": "Which one of the following statements is false?",
+        "options": [
+          "A. Every statement has a truth value.",
+          "B. A sound argument must be valid.",
+          "C. There are varying degrees of validity.",
+          "D. All arguments make inferential claims.",
+          "E. Valid argument must have good reasoning."
+        ],
+        "ans": 2,
+        "exp_en": "C (\"There are varying degrees of validity\") is FALSE and therefore the correct answer! Unlike inductive strength (which comes in degrees of more or less probable), deductive VALIDITY is all-or-nothing—an argument cannot be \"partially valid\"!",
+        "exp_om": "C (\"There are varying degrees of validity\") SOBA (kanaafuu deebii sirriidha)! Validity'n sadarkaa xiqqaa fi guddaa (degrees) hin qabu—falmiin tokko Valid dha ykn Invalid dha!",
+        "exp_am": "ትክክለኛው መልስ C ነው! Validity እንደ Strength የተለያየ ደረጃ (degrees) የለውም—አንድ ሙግት ወይ ሙሉ በሙሉ Valid ነው ወይም Invalid ነው!"
+      },
+      {
+        "id": "ch2_2018_q18",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q18)",
+        "q": "How do you evaluate the following argument? \"Every person who appears at a crime scene is guilty of the crime. The witness appeared at the crime scene. Therefore, the witness is guilty of the crime.\"",
+        "options": [
+          "A. Weak",
+          "B. Strong",
+          "C. Invalid",
+          "D. Valid",
+          "E. Cogent"
+        ],
+        "ans": 3,
+        "exp_en": "D (Valid) is correct! It is a Categorical Syllogism (\"All A are G; W is A; Therefore W is G\"). Even though Premise 1 is false in real life (making it Unsound), its deductive structure is 100% VALID!",
+        "exp_om": "D (Valid) sirriidha! Ragaan 1ffaan soba ta'us (Unsound), caasaan isaa (\"All A are G; W is A; Therefore W is G\") 100% VALID dha!",
+        "exp_am": "ትክክለኛው መልስ D (Valid) ነው! አንደኛው መነሻ በገሃዱ ዓለም ሐሰት ቢሆንም፣ ቅርጹ ግን 100% VALID ነው!"
+      },
+      {
+        "id": "ch2_2018_q20",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q20)",
+        "q": "\"Suppose that I have received 300 birr from Mr. Kebede, 600 birr from Mr. Alemu and 900 birr from Mr. Abdi. It follows that the total amount of money I have collected from the three individuals is 1800 birr.\" This is a typical example of an argument based on:",
+        "options": [
+          "A. Categorical syllogism",
+          "B. Disjunctive syllogism",
+          "C. Argument based on mathematics",
+          "D. Hypothetical syllogism",
+          "E. Argument from definition"
+        ],
+        "ans": 2,
+        "exp_en": "C (Argument based on mathematics) is correct! The conclusion (300 + 600 + 900 = 1800 birr) depends entirely on pure arithmetic calculation.",
+        "exp_om": "C (Argument based on mathematics) sirriidha! Xumurichi (300 + 600 + 900 = 1800) herrega qulqulluu irratti hundaa'a.",
+        "exp_am": "ትክክለኛው መልስ C (Argument based on mathematics) ነው! መደምደሚያው (300 + 600 + 900 = 1800) በንጹሕ የሒሳብ ስሌት ላይ የተመሠረተ ነው።"
+      },
+      {
+        "id": "ch2_2018_q21",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q21)",
+        "q": "What kind of argument is this? \"Consumer demand for online shopping has steadily increased over the past decade. Retail companies are investing heavily in digital platforms and delivery infrastructure. Therefore, e-commerce will likely surpass traditional retail sales in many countries within the next ten years.\"",
+        "options": [
+          "A. Causal inference",
+          "B. Argument from analogy",
+          "C. Prediction",
+          "D. Argument from authority",
+          "E. Argument based on sign"
+        ],
+        "ans": 2,
+        "exp_en": "C (Prediction) is correct! It uses past/present trends (\"over the past decade\", \"are investing\") to forecast a future event (\"will likely surpass... within the next ten years\").",
+        "exp_om": "C (Prediction) sirriidha! Haala darbee fi ammaa irraa ka'uun waan gara fuulduraatti (\"within the next ten years\") uumamu tilmaama.",
+        "exp_am": "ትክክለኛው መልስ C (Prediction) ነው! ያለፈውንና የአሁኑን ሁኔታ መነሻ በማድረግ በሚቀጥሉት አሥር ዓመታት የሚፈጠረውን ይተነብያል።"
+      },
+      {
+        "id": "ch2_2018_q22",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q22)",
+        "q": "\"An economy functions through the interactions of producers, consumers, and markets. A living ecosystem functions through interactions among plants, animals, and their environment. Therefore, an economy is like an ecosystem, since both depend on balanced interactions to remain stable.\" This is:",
+        "options": [
+          "A. Argument based on sign",
+          "B. Argument from analogy",
+          "C. Prediction",
+          "D. Inductive generalization",
+          "E. Argument from authority"
+        ],
+        "ans": 1,
+        "exp_en": "B (Argument from analogy) is correct! It explicitly compares the similarities between an economy and a living ecosystem (\"an economy is like an ecosystem\").",
+        "exp_om": "B (Argument from analogy) sirriidha! Diinagdee (economy) fi sirna ikolojii (ecosystem) walbira qabuun falma.",
+        "exp_am": "ትክክለኛው መልስ B (Argument from analogy) ነው! ኢኮኖሚንና ሥነ-ምኅዳርን (ecosystem) በማነጻጸር የሚቀርብ ሙግት ነው።"
+      },
+      {
+        "id": "ch2_2018_q24",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q24)",
+        "q": "\"I know for sure that it would be wrong to raise dogs in horrible conditions where they suffer for their entire lives. But, it is also known that pigs are just as smart as dogs, and capable of the same wide range of emotions, and feel pain and suffering in the same way that dogs do. So, it is probably also wrong to raise pigs in horrible conditions that exist in factory farms.\" This passage is an example of an argument based on:",
+        "options": [
+          "A. Argument from analogy",
+          "B. Categorical Syllogism",
+          "C. Prediction",
+          "D. Disjunctive Syllogism",
+          "E. Hypothetical Syllogism"
+        ],
+        "ans": 0,
+        "exp_en": "A (Argument from analogy) is correct! It compares dogs and pigs (sharing intelligence, emotions, and pain) to conclude that what is wrong for dogs is probably also wrong for pigs.",
+        "exp_om": "A (Argument from analogy) sirriidha! Sarootaa fi boyyee (pigs) amala isaanii walbira qabuun xumura irra ga'a.",
+        "exp_am": "ትክክለኛው መልስ A (Argument from analogy) ነው! በውሾችና በአሳማዎች መካከል ያለውን ተመሳሳይነት በማነጻጸር መደምደሚያ ላይ ይደርሳል።"
+      },
+      {
+        "id": "ch2_2018_q25",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q25)",
+        "q": "Which of the following is true?",
+        "options": [
+          "A. Arguments must always claim to prove something.",
+          "B. An argument must always have a premise indicator and a conclusion indicator.",
+          "C. An argument must always have at least two premises and one conclusion.",
+          "D. All passages are argumentative passages.",
+          "E. It is necessary that an argument must present actual evidence or true reason for it to be considered as argument."
+        ],
+        "ans": 0,
+        "exp_en": "A (\"Arguments must always claim to prove something\" — the inferential claim) is correct! (B is false because many arguments have no indicator words; C is false because an argument can have just ONE premise; E is false because bad/fallacious arguments with false premises are still arguments!).",
+        "exp_om": "A (\"Arguments must always claim to prove something\") sirriidha! Falmiin tokko agarsiiftuu dhabuu danda'a (B soba), ragaa tokko qofa qabaachuu danda'a (C soba), ykn ragaa sobaa qabaachuu danda'a (E soba); garuu yeroo hunda waan tokko mirkaneessuuf himata (inferential claim) qabaachuu qaba!",
+        "exp_am": "ትክክለኛው መልስ A ነው! ማንኛውም ሙግት አንድን ነገር ለማረጋገጥ መሞከር (inferential claim) አለበት! (ያለ ጠቋሚ ቃል ወይም በአንድ መነሻ ብቻ ሙግት መሥራት ይቻላል)።"
+      },
+      {
+        "id": "ch2_2018_q26",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q26)",
+        "q": "A professor states: \"Either the power failed or the server malfunctioned. The power did not fail. Therefore, the server malfunctioned.\" Which logical structure does this argument follow?",
+        "options": [
+          "A. Argument from definition",
+          "B. Categorical syllogism",
+          "C. Hypothetical syllogism",
+          "D. Argument based on mathematics",
+          "E. Disjunctive syllogism"
+        ],
+        "ans": 4,
+        "exp_en": "E (Disjunctive syllogism) is correct! Any deductive argument built on an \"Either... or...\" statement is a Disjunctive Syllogism.",
+        "exp_om": "E (Disjunctive syllogism) sirriidha! Falmiin hima \"Either... or...\" jedhu irratti ijaarame Disjunctive Syllogism jedhama.",
+        "exp_am": "ትክክለኛው መልስ E (Disjunctive syllogism) ነው! በ\"Either... or...\" ላይ የተመሠረተ ዲዳክቲቭ ሙግት Disjunctive Syllogism ይባላል።"
+      },
+      {
+        "id": "ch2_2018_q27",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q27)",
+        "q": "What kind of passage is this? \"Acids are substances that release hydrogen ions when dissolved in water. Their strength is determined by how completely they dissociate into ions. Strong acids, such as hydrochloric acid, dissociate fully, while weak acids only partially separate. The pH scale is used to measure acidity, with lower values indicating stronger acids. Understanding acid strength is crucial in predicting chemical reactions and behavior in solution.\"",
+        "options": [
+          "A. Argument",
+          "B. Explanation",
+          "C. Illustration",
+          "D. Exposition",
+          "E. Report"
+        ],
+        "ans": 3,
+        "exp_en": "D (Exposition / Expository passage) is correct! It begins with a topic sentence defining acids and then elaborates and develops that topic without trying to prove a controversial claim.",
+        "exp_om": "D (Exposition) sirriidha! Hima ijoo waa'ee asiidii ibsuun jalqabee, dhimma sana bal'inaan ibsa (expository passage).",
+        "exp_am": "ትክክለኛው መልስ D (Exposition) ነው! ስለ አሲድ በዋና ዓረፍተ ነገር ጀምሮ ርዕሱን በዝርዝር የሚያብራራ ገለጻ (Expository passage) ነው።"
+      },
+      {
+        "id": "ch2_q1",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q1)",
+        "q": "Which of the following factors do NOT influence the question if an argument is inductive or deductive?",
+        "options": [
+          "A. The presence of special indicator words.",
+          "B. The actual strength of the inferential link between premises and conclusion.",
+          "C. The form of the argumentation the arguer uses.",
+          "D. The nature of the words used in the argument.",
+          "E. None."
+        ],
+        "ans": 3,
+        "exp_en": "D is correct! In the MoSHE Module (Ch. 2, Lesson 3.3), the 3 criteria for distinguishing deductive and inductive arguments are: (1) Special indicator words, (2) Actual strength of the inferential link, and (3) Character/form of argumentation. \"The nature of the words\" (D) is NOT one of them!",
+        "exp_om": "D'n sirriidha! Ulaagaaleen falmii Deductive fi Inductive addaan baasan 3n: (1) Special indicator words, (2) Humna walitti dhufeenya ragaa fi xumuraa (inferential link), fi (3) Boca falmii (form of argumentation) dha. D'n ulaagaa miti!",
+        "exp_am": "ትክክለኛው መልስ D ነው! ዲዳክቲቭና ኢንዳክቲቭ ሙግቶችን የምንለይባቸው 3 መስፈርቶች፦ (1) ልዩ ጠቋሚ ቃላት (A)፣ (2) የመነሻና መደምደሚያ ትስስር ጥንካሬ (B)፣ እና (3) የሙግቱ ቅርጽ (C) ናቸው። D ግን አይደለም!"
+      },
+      {
+        "id": "ch2_q2",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q4)",
+        "q": "A cogent inductive argument is one in which:",
+        "options": [
+          "A. The premises make the conclusion probable and all premises are true.",
+          "B. The premises make the conclusion certain and all premises are true.",
+          "C. The premises make the conclusion impossible and all premises are true.",
+          "D. The premises make the conclusion improbable and all premises are true.",
+          "E. All."
+        ],
+        "ans": 0,
+        "exp_en": "A is correct! Cogent Argument = Strong Inductive Argument (premises make the conclusion probable) + All True Premises. (Option B describes a Sound deductive argument).",
+        "exp_om": "A'n sirriidha! Cogent = Falmii Inductive Strong ta'e (ragaan xumura carraa olaanaan dhugaa taasisa) + Ragaawwan Hundi Dhugaa ta'an. (B'n Sound deductive ibsa).",
+        "exp_am": "ትክክለኛው መልስ A ነው! ኮጀንት (Cogent) ሙግት ማለት ጠንካራ (Strong - መደምደሚያውን probable የሚያደርግ) ኢንዳክቲቭ ሙግት ሆኖ ሁሉም መነሻዎቹ እውነት የሆኑበት ነው።"
+      },
+      {
+        "id": "ch2_q3",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q6)",
+        "q": "\"Africans are honest, since they are truthful.\" What kind of deduction is it?",
+        "options": [
+          "A. Categorical syllogism.",
+          "B. Hypothetical syllogism.",
+          "C. Reasoning from mathematics.",
+          "D. Reasoning from definition.",
+          "E. Disjunctive syllogism."
+        ],
+        "ans": 3,
+        "exp_en": "D is correct! The conclusion (\"Africans are honest\") follows necessarily from the very definition of the word \"truthful\" in the premise.",
+        "exp_om": "D'n sirriidha! Xumurri (\"Africans are honest\") hiika jecha \"truthful\" jedhu irraa kallattiin waan dhufeef Reasoning from definition jedhama.",
+        "exp_am": "ትክክለኛው መልስ D ነው! መደምደሚያው (\"honest\") በመነሻው ውስጥ ካለው \"truthful\" ከሚለው ቃል ትርጉም በቀጥታ ስለሚገኝ Reasoning from definition ይባላል።"
+      },
+      {
+        "id": "ch2_q4",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q7)",
+        "q": "What is the nature of this argument? \"All animals are mammals. All dogs are animals. So, all dogs are mammals.\"",
+        "options": [
+          "A. Valid.",
+          "B. Invalid.",
+          "C. Sound.",
+          "D. Unsound.",
+          "E. Cogent."
+        ],
+        "ans": 0,
+        "exp_en": "A (Valid) is the official HU Answer Key! If we assume the premises are true, the conclusion follows with 100% strict necessity (All A are B; All C are A; So All C are B). (Note: Factually P1 is false since birds/fish are animals, making it Valid but Unsound—on HU Mid 2016, the key specifically marks A. Valid).",
+        "exp_om": "Deebiin furtuu qormaataa HU A (Valid) dha! Caasaan isaa (All A are B; All C are A; So All C are B) 100% Valid dha.",
+        "exp_am": "በሐረማያ ዩኒቨርሲቲ የመልስ መስጫ መሠረት መልሱ A (Valid) ነው! የሙግቱ ቅርጽ (All A are B; All C are A; So All C are B) 100% Valid ነው።"
+      },
+      {
+        "id": "ch2_q5",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q11)",
+        "q": "\"Either I will visit Lake Haramaya or Lake Tana next year. I have abandoned visiting Lake Tana. Thus, I will visit Lake Haramaya.\" What kind of reasoning is used in the above argument?",
+        "options": [
+          "A. Prediction.",
+          "B. Analogy.",
+          "C. Disjunctive syllogism.",
+          "D. Argument based on mathematics.",
+          "E. Reasoning from definition."
+        ],
+        "ans": 2,
+        "exp_en": "C is correct! Even though it mentions \"next year\", the structure is strictly an \"Either... or...\" statement where one option is eliminated, which is a Deductive Disjunctive Syllogism!",
+        "exp_om": "C'n sirriidha! Jechi \"next year\" jedhu keessa jiraatus, caasaan isaa hima \"Either... or...\" waan ta'eef Disjunctive Syllogism (Deductive) dha!",
+        "exp_am": "ትክክለኛው መልስ C ነው! ምንም እንኳን \"next year\" የሚል ቃል ቢኖረውም፣ የሙግቱ ቅርጽ \"Either... or...\" ስለሆነ Disjunctive Syllogism (ዲዳክቲቭ) ነው!"
+      },
+      {
+        "id": "ch2_q6",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q13)",
+        "q": "What is the nature of the following reasoning? \"If Chaltu is a wife, then she is a woman. But Chaltu is not a wife. Thus, she is not a woman.\"",
+        "options": [
+          "A. Strong.",
+          "B. Weak.",
+          "C. Valid.",
+          "D. Invalid.",
+          "E. Sound."
+        ],
+        "ans": 3,
+        "exp_en": "D (Invalid) is correct! Both premises can be true (Chaltu is an unmarried woman) while the conclusion (\"she is not a woman\") is FALSE! A deductive argument with True Premises and a False Conclusion is ALWAYS Invalid (Fallacy of Denying the Antecedent).",
+        "exp_om": "D (Invalid) sirriidha! Caaltuun dubartii hin heerumin yoo taate ragaawwan lamaanuu dhugaa ta'anii xumurri (\"dubartii miti\") soba ta'a! Kanaafuu Invalid dha.",
+        "exp_am": "ትክክለኛው መልስ D (Invalid) ነው! ጫልቱ ያላገባች ሴት ከሆነች መነሻዎቹ እውነት ሆነው መደምደሚያው (\"ሴት አይደለችም\") ሐሰት ይሆናል። ስለዚህ Invalid ነው።"
+      },
+      {
+        "id": "ch2_q7",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q14)",
+        "q": "\"All or nearly all lemons tested are sour. Thus, the next lemon you will test is sour.\" What kind of probabilistic reasoning is this?",
+        "options": [
+          "A. Inductive generalization.",
+          "B. Prediction.",
+          "C. A and B.",
+          "D. Argument from authority.",
+          "E. Analogical reasoning."
+        ],
+        "ans": 1,
+        "exp_en": "B (Prediction) is correct! Look closely at the conclusion: \"the NEXT lemon you will test is sour.\" Because it projects past observations onto a single future event (just like the Module's \"the next emerald to be found will be green\"), the HU answer key marks B (Prediction).",
+        "exp_om": "B (Prediction) sirriidha! Xumura isaa ilaali: \"the NEXT lemon you will test...\" Wanta garaagarummaa yeroo gara fuulduraatti tahu tokko waan raaguuf Prediction dha.",
+        "exp_am": "ትክክለኛው መልስ B (Prediction) ነው! መደምደሚያው \"ቀጥሎ የምትቀምሰው ሎሚ...\" (the next lemon you will test) ስለሚል ወደፊት ስለሚፈጸም ነጠላ ክስተት የሚተነብይ Prediction ነው።"
+      },
+      {
+        "id": "ch2_q8",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q15)",
+        "q": "\"According to Flew's Dictionary of Philosophy, the British philosopher Bertrand Russell died in 1970. So, Bertrand Russell died in 1970.\" What kind of reasoning is used in this argument?",
+        "options": [
+          "A. Argument based on sign.",
+          "B. Causal inference.",
+          "C. Argument from authority.",
+          "D. Prediction.",
+          "E. Inductive generalization."
+        ],
+        "ans": 2,
+        "exp_en": "C is correct! The conclusion rests upon citing a reference work or expert source (\"According to Flew's Dictionary of Philosophy\"), which makes it an inductive Argument from Authority.",
+        "exp_om": "C'n sirriidha! Xumurri isaa kitaaba wabii (\"According to Flew's Dictionary...\") waabeffachuun waan dhiyaateef Argument from Authority dha.",
+        "exp_am": "ትክክለኛው መልስ C ነው! መደምደሚያው የተመሠረተው በታወቀ የመዝገበ-ቃላት ምንጭ (\"According to Flew's Dictionary...\") ላይ ስለሆነ Argument from Authority ነው።"
+      },
+      {
+        "id": "ch2_q9",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q16)",
+        "q": "\"Whole numbers can be represented as fractions. Thus 2 can be represented as 8/4, 5 can be represented as 15/3 and 9 can be represented by 27/3.\" What kind of passage is this?",
+        "options": [
+          "A. Report.",
+          "B. Exposition.",
+          "C. Explanation.",
+          "D. Argument.",
+          "E. Illustration."
+        ],
+        "ans": 4,
+        "exp_en": "E (Illustration) is correct! Even though it uses the word \"Thus\", it is not proving that whole numbers can be represented as fractions—it is simply giving mathematical examples to show HOW it is done.",
+        "exp_om": "E (Illustration) sirriidha! Jechi \"Thus\" jedhu keessa jiraatus, fakkeenya kennuudhaan AKKAMIIN akka hojjetamu agarsiisa malee falmii miti.",
+        "exp_am": "ትክክለኛው መልስ E (Illustration) ነው! \"Thus\" የሚል ቃል ቢኖረውም፣ ሙሉ ቁጥሮች እንዴት በክፍልፋይ እንደሚጻፉ በምሳሌ ያሳያል እንጂ ሙግት አይደለም።"
+      },
+      {
+        "id": "ch2_q10",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q17)",
+        "q": "\"The dinosaurs became extinct because a large comet or asteroid struck the earth some 65 million years ago, lofting a cloud of dust into the sky and blocking sunlight...\" What kind of passage is it?",
+        "options": [
+          "A. Warning.",
+          "B. Piece of advice.",
+          "C. Argument.",
+          "D. Exposition.",
+          "E. Explanation."
+        ],
+        "ans": 4,
+        "exp_en": "E (Explanation) is correct! Everyone already accepts the fact that dinosaurs are extinct (the explanandum). The passage after \"because\" (the explanans) explains WHY they went extinct.",
+        "exp_om": "E (Explanation) sirriidha! Daayinoosaroonni dhumuu isaanii namuu dhugaa beekamaa (accepted fact) ta'etti fudhata; himichi MAALIIF akka dhuman ibsa.",
+        "exp_am": "ትክክለኛው መልስ E (Explanation) ነው! ዳይኖሰሮች መጥፋታቸው ሁሉም የሚቀበለው እውነታ (explanandum) ሲሆን፣ ምንባቡ ለምን እንደጠፉ ምክንያቱን ያብራራል።"
+      },
+      {
+        "id": "ch2_q11",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q18 & 2014 • Q7)",
+        "q": "\"Since the average American consumes 30 times the amount of the earth's resources as does the average Asian, Americans, taken as a group, are selfish. After all, excessive consumption is a form of greed. And greed is a selfish desire.\" What kind of passage is it, and what is its conclusion?",
+        "options": [
+          "A. Report — Conclusion: Greed is a selfish desire.",
+          "B. Argument — Conclusion: Americans, taken as a group, are selfish.",
+          "C. Explanation — Conclusion: Excessive consumption is a form of greed.",
+          "D. Illustration — Conclusion: The average American consumes 30 times the resources.",
+          "E. Exposition — No conclusion."
+        ],
+        "ans": 1,
+        "exp_en": "B is correct! Appeared on BOTH the 2014 E.C. (Q7) and 2016 E.C. (Q18) HU Midterms! It is an Argument using \"Since\" and \"After all\" to prove the controversial conclusion: \"Americans, taken as a group, are selfish.\"",
+        "exp_om": "B'n sirriidha! Qormaata Mid HU 2014 (Q7) fi 2016 (Q18) lamaanuu irratti dhufeera! Kun Falmii (Argument) yoo ta'u, xumurri (conclusion) isaa \"Americans, taken as a group, are selfish\" kan jedhudha.",
+        "exp_am": "ትክክለኛው መልስ B ነው! ይህ ጥያቄ በ2014 ዓ.ም (Q7) እና በ2016 ዓ.ም (Q18) የሐረማያ ሚድ ፈተናዎች ላይ ወጥቷል! ምንባቡ ሙግት (Argument) ሲሆን መደምደሚያውም \"Americans are selfish\" ነው።"
+      },
+      {
+        "id": "ch2_q12",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q6)",
+        "q": "\"Prime numbers are divisible only by themselves and one. For example, 3, 5, 7, and 11 are prime numbers.\" What kind of passage is it?",
+        "options": [
+          "A. Statement of belief.",
+          "B. Expository passage.",
+          "C. Illustration.",
+          "D. Argument.",
+          "E. Piece of advice."
+        ],
+        "ans": 2,
+        "exp_en": "C (Illustration) is correct! It uses \"For example, 3, 5, 7, and 11\" to illustrate what prime numbers are, without trying to prove a disputed claim.",
+        "exp_om": "C (Illustration) sirriidha! \"For example, 3, 5, 7, and 11\" jechuun lakkoofsi priimii maal akka ta'e fakkeenyaan agarsiisa.",
+        "exp_am": "ትክክለኛው መልስ C (Illustration) ነው! \"For example\" በማለት ፕራይም ቁጥሮችን በምሳሌ ያሳያል እንጂ ክርክር አያቀርብም።"
+      },
+      {
+        "id": "ch2_q13",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q8)",
+        "q": "\"The common assumption that welfare recipients like being on welfare is false. Does anyone like to be poor and unemployed? Does anyone like to be regarded as a parasite?\" Which one is the conclusion?",
+        "options": [
+          "A. Does anyone like to be poor and unemployed?",
+          "B. Does anyone like to be regarded as a parasite?",
+          "C. The common assumption that welfare recipients like being on welfare is false.",
+          "D. Does anyone like to be poor and unemployed, and does anyone like to be regarded as a parasite?",
+          "E. All."
+        ],
+        "ans": 2,
+        "exp_en": "C is correct! When an argument has no indicator words, the conclusion is often the very first statement stating the main point. The two rhetorical questions act as premises supporting C.",
+        "exp_om": "C'n sirriidha! Falmiin jecha agarsiiftuu (indicator word) hin qabne yeroo baay'ee hima jalqabaa irratti xumura (conclusion) isaa kaa'a.",
+        "exp_am": "ትክክለኛው መልስ C ነው! ጠቋሚ ቃላት በሌሉበት ሙግት ውስጥ ዋናው መደምደሚያ ብዙውን ጊዜ መጀመሪያ ላይ የሚገኘው ዓረፍተ ነገር ነው።"
+      },
+      {
+        "id": "ch2_q14",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q9)",
+        "q": "\"Be a doctor! You've got the talent. You would enjoy the work. You could help many people. And you could make a lot of money!\" Which one is the conclusion?",
+        "options": [
+          "A. You've got the talent.",
+          "B. You would enjoy the work.",
+          "C. You could help many people.",
+          "D. Be a doctor (You should be a doctor).",
+          "E. And you could make a lot of money!"
+        ],
+        "ans": 3,
+        "exp_en": "D (\"Be a doctor\") is the conclusion! All four other statements give reasons/evidence for why you should become a doctor.",
+        "exp_om": "D (\"Be a doctor\") xumura (conclusion) falmichaati! Himoonni hafan أربعةn maaliif doktora ta'uu akka qabdu ragaa dhiyeessu.",
+        "exp_am": "ትክክለኛው መልስ D (\"Be a doctor\") ነው! የተቀሩት አራቱ ዓረፍተ ነገሮች ለምን ዶክተር መሆን እንዳለብህ ምክንያት (premises) ያቀርባሉ።"
+      },
+      {
+        "id": "ch2_q15",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q11)",
+        "q": "\"God is omniscient. Hence, he knows everything.\" This argument is:",
+        "options": [
+          "A. Hypothetical syllogism.",
+          "B. Argument from definition.",
+          "C. Disjunctive syllogism.",
+          "D. Categorical syllogism.",
+          "E. Argument based on mathematics."
+        ],
+        "ans": 1,
+        "exp_en": "B is correct! By definition, \"omniscient\" means \"all-knowing\" (knows everything). Thus the conclusion follows necessarily by definition.",
+        "exp_om": "B'n sirriidha! Hiika jechaatiin \"omniscient\" jechuun \"hunda kan beeku\" jechuudha; kanaafuu Argument from definition dha.",
+        "exp_am": "ትክክለኛው መልስ B ነው! \"Omniscient\" ማለት በትርጉሙ \"ሁሉን አዋቂ\" ማለት ስለሆነ Argument from definition ነው።"
+      },
+      {
+        "id": "ch2_q16",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q12)",
+        "q": "Identify the form of the following deductive argument: \"Some illegal acts go unpunished. All blatantly wrong acts are punished. Therefore, some illegal acts are not blatantly wrong.\"",
+        "options": [
+          "A. Argument from definition.",
+          "B. Categorical Syllogism.",
+          "C. Hypothetical Syllogism.",
+          "D. Disjunctive Syllogism.",
+          "E. Prediction."
+        ],
+        "ans": 1,
+        "exp_en": "B (Categorical Syllogism) is correct! It is a two-premise deductive syllogism whose statements begin with the quantifiers \"Some\" and \"All\".",
+        "exp_om": "B (Categorical Syllogism) sirriidha! Ragaa lamaa fi xumura tokko kan qabuu fi jechoota \"Some\" fi \"All\" jedhaniin kan jalqabudha.",
+        "exp_am": "ትክክለኛው መልስ B (Categorical Syllogism) ነው! በ\"Some\" እና \"All\" የሚጀምሩ ሁለት መነሻዎችና አንድ መደምደሚያ ያለው ሲሎጂዝም ነው።"
+      },
+      {
+        "id": "ch2_q17",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q13)",
+        "q": "Which of the following correctly represents this argument? \"If the rain continues, there will be a real danger of floods. There will be a real danger of floods. Therefore, the rain will continue.\"",
+        "options": [
+          "A. Deductive, valid.",
+          "B. Deductive, invalid.",
+          "C. Inductive, strong.",
+          "D. Inductive, weak.",
+          "E. Deductive, sound."
+        ],
+        "ans": 1,
+        "exp_en": "B (Deductive, invalid) is correct! It has a Hypothetical Syllogism structure (If P then Q; Q; Therefore P), which commits the formal fallacy of Affirming the Consequent. Flood danger could happen because a dam broke even if the rain stops!",
+        "exp_om": "B (Deductive, invalid) sirriidha! Boca \"If P then Q; Q; Therefore P\" qaba. Balaan lolaa sababa hidhi bishaanii cabeen dhufuu waan danda'uuf roobni itti fufuu dhiisuu danda'a (Invalid).",
+        "exp_am": "ትክክለኛው መልስ B (Deductive, invalid) ነው! \"If P then Q; Q; Therefore P\" የሚል ቅርጽ ያለው ዲዳክቲቭ ሙግት ሲሆን፣ የጎርፍ አደጋው በሌላ ምክንያት ሊከሰት ስለሚችል Invalid ነው።"
+      },
+      {
+        "id": "ch2_q18",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q15)",
+        "q": "From the standpoint of logic, an argument is:",
+        "options": [
+          "A. A conflict/quarrel between two or more individuals.",
+          "B. A discourse designed to convince someone to accept the conclusion.",
+          "C. A set of statements, some of which are offered to justify others.",
+          "D. A set of compound statements to form a truth table.",
+          "E. A group of sentences that aim at elaborating a single idea."
+        ],
+        "ans": 2,
+        "exp_en": "⚠️ 2014 Student Paper Mistake Alert! The student picked B and lost a point! Psychological persuasion/convincing (B) is rhetoric, NOT logic. In logic (MoSHE Module Ch. 2, Lesson 1), an argument is strictly C: a group/set of statements, some of which (premises) are offered to justify/support another (conclusion).",
+        "exp_om": "⚠️ Kiyyoo Qormaataa 2014! Barataan B filatee qabxii dhabe! Nama amansiisuun (convincing) hojii rhetoric dha malee loojikii miti. Loojikii keessatti falmiin tuuta himootaa kan tokko isa kaaniif ragaa ta'ee dhiyaatudha (C).",
+        "exp_am": "⚠️ የ2014 ፈተና ወጥመድ! ተማሪው Bን መርጦ ተሳስቷል! ሰውን ማሳመን (convincing) የንግግር ጥበብ እንጂ የሎጂክ ትርጉም አይደለም። በሎጂክ ሙግት ማለት አንዱ ሌላውን ለማረጋገጥ የሚቀርብበት የዓረፍተ ነገሮች ስብስብ (C) ነው።"
+      },
+      {
+        "id": "ch2_q19",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q16)",
+        "q": "\"All sharks are birds. All birds are politicians. So, all sharks are politicians.\"",
+        "options": [
+          "A. Valid.",
+          "B. Invalid.",
+          "C. Sound.",
+          "D. Weak.",
+          "E. Strong."
+        ],
+        "ans": 0,
+        "exp_en": "A (Valid) is correct! Even though every statement is factually false (False Premises + False Conclusion), if we assume the premises are true, the conclusion MUST follow (All A are B; All B are C; So All A are C).",
+        "exp_om": "A (Valid) sirriidha! Himoonni keessa jiran hundi soba ta'anis (False Premises + False Conclusion), caasaan isaa 100% Valid dha.",
+        "exp_am": "ትክክለኛው መልስ A (Valid) ነው! ምንም እንኳን መነሻዎቹና መደምደሚያው በተጨባጭ ሐሰት ቢሆኑም፣ ቅርጹ ግን 100% Valid ነው።"
+      },
+      {
+        "id": "ch2_q20",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q17)",
+        "q": "\"This lovely china plate is similar in size, weight, and composition to the one I just dropped. The one I just dropped broke. So, if I drop this lovely china plate, it will break.\" What kind of inductive argument is this?",
+        "options": [
+          "A. Argument based on sign.",
+          "B. Inductive generalization.",
+          "C. Causal inference.",
+          "D. Argument from analogy.",
+          "E. Prediction."
+        ],
+        "ans": 3,
+        "exp_en": "D (Argument from analogy) is correct! It explicitly compares the similarity between two individual plates (\"similar in size, weight, and composition\") to infer that the second plate will behave like the first.",
+        "exp_om": "D (Argument from analogy) sirriidha! Walfakkeenya (\"similar in size, weight...\") saaniiwwan lamaanii walbira qabuun xumura irra ga'a.",
+        "exp_am": "ትክክለኛው መልስ D (Argument from analogy) ነው! በሁለቱ ሳህኖች መካከል ያለውን ተመሳሳይነት (\"similar in size, weight...\") በማነጻጸር መደምደሚያ ላይ ይደርሳል።"
+      },
+      {
+        "id": "ch2_q21",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q18)",
+        "q": "\"All humans are mortal. Socrates is a human. Hence, Socrates is mortal.\"",
+        "options": [
+          "A. Valid.",
+          "B. Invalid.",
+          "C. Sound.",
+          "D. Unsound.",
+          "E. Weak."
+        ],
+        "ans": 2,
+        "exp_en": "C (Sound) is the most complete answer! It is a Valid deductive categorical syllogism AND both of its premises are actually true in the real world (Valid + All True Premises = Sound).",
+        "exp_om": "C (Sound) deebii guutuudha! Caasaan isaa Valid dha, akkasumas ragaawwan isaa lamaanuu qabatamaan dhugaadha (Valid + All True Premises = Sound).",
+        "exp_am": "ትክክለኛውና ሙሉው መልስ C (Sound) ነው! ቅርጹ Valid ከመሆኑም በላይ ሁለቱም መነሻዎቹ በተጨባጭ እውነት ናቸው (Valid + All True Premises = Sound)።"
+      },
+      {
+        "id": "ch2_q22",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q19)",
+        "q": "\"All of the birds that have been observed (in the entire history of the world) can fly. Therefore, all birds can fly.\" What kind of argument is it?",
+        "options": [
+          "A. Prediction.",
+          "B. Argument from definition.",
+          "C. Inductive generalization.",
+          "D. Causal inference.",
+          "E. Authority."
+        ],
+        "ans": 2,
+        "exp_en": "⚠️ 2014 Student Paper Mistake Alert! The student picked A (Prediction) and got it marked wrong! Look at the conclusion: \"Therefore, ALL birds can fly.\" Reasoning from a sample of observed birds to the whole population (\"all birds\") is C: Inductive generalization!",
+        "exp_om": "⚠️ Dogoggora Waraqaa 2014! Barataan A (Prediction) filatee dogoggore! Xumurri isaa \"Therefore, ALL birds can fly\" jedha—iddattoo (sample) irraa gara guutummaa garee (\"all birds\")tti ce'uun Inductive generalization (C) dha!",
+        "exp_am": "⚠️ የ2014 ፈተና ወጥመድ! ተማሪው A (Prediction) ብሎ ተሳስቷል! መደምደሚያው \"ስለዚህ ሁሉም ወፎች (all birds) መብረር ይችላሉ\" ስለሚል ከናሙና ወደ አጠቃላይ ወገን የሚሸጋገር Inductive generalization (C) ነው!"
+      },
+      {
+        "id": "ch2_q23",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q20)",
+        "q": "\"U.S. food producers feed livestock 20 million tons of plant protein per year that could be consumed by humans, and the livestock yields only 2 million tons of protein.\" What kind of passage is it?",
+        "options": [
+          "A. Explanation.",
+          "B. Illustration.",
+          "C. Report.",
+          "D. Warning.",
+          "E. Conditional statement."
+        ],
+        "ans": 2,
+        "exp_en": "C (Report) is correct! It simply states factual information about agricultural protein production without claiming that one statement proves another.",
+        "exp_om": "C (Report) sirriidha! Odeeffannoo qabatamaa dhiyeessa malee himni tokko isa kaaniif ragaa ta'uu hin ibsu.",
+        "exp_am": "ትክክለኛው መልስ C (Report) ነው! ያለ ምንም ክርክር መረጃን ብቻ የሚያስተላልፍ ዘገባ (Report) ነው።"
+      },
+      {
+        "id": "ch2_q24",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2021 • Q12)",
+        "q": "What kind of passage is it? \"Water is a good solvent for many different substances, and it picks them up as it moves through the environment. For example, rain water flowing over and under the ground dissolves minerals such as limestone.\"",
+        "options": [
+          "A. Report.",
+          "B. Expository passage.",
+          "C. Explanatory passage.",
+          "D. Argumentative passage."
+        ],
+        "ans": 1,
+        "exp_en": "B (Expository passage) is correct! It starts with a topic sentence (\"Water is a good solvent...\") and elaborates/develops it using an example without trying to prove a controversial claim.",
+        "exp_om": "B (Expository passage) sirriidha! Hima ijoo (\"Water is a good solvent...\") jalqaba kaa'ee, fakkeenyaan bal'isee ibsa.",
+        "exp_am": "ትክክለኛው መልስ B (Expository passage) ነው! በዋና ዓረፍተ ነገር ጀምሮ ሐሳቡን የሚያብራራ ምንባብ ነው።"
+      },
+      {
+        "id": "ch2_q25",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2022 • Q27)",
+        "q": "What is inductive generalization?",
+        "options": [
+          "A. It reasons from sample to population.",
+          "B. It reasons from knowledge of the past into the future.",
+          "C. It accepts an idea as true simply because it is mentioned by a knowledgeable person.",
+          "D. It argues from symbols into things and situations.",
+          "E. It reasons from cause to effects and vice versa."
+        ],
+        "ans": 0,
+        "exp_en": "A is correct! Inductive generalization proceeds from knowledge of a selected sample to a claim about the whole group/population. (B is Prediction, C is Authority, D is Sign, E is Causal Inference).",
+        "exp_om": "A'n sirriidha! Inductive generalization beekumsa iddattoo (sample) irraa gara guutummaa jamaa (population)tti xumura argamsiisa.",
+        "exp_am": "ትክክለኛው መልስ A ነው! ኢንዳክቲቭ ጀነራላይዜሽን ከተመረጠ ናሙና (sample) በመነሳት ስለ አጠቃላይ ወገኑ (population) መደምደሚያ ላይ ይደርሳል።"
+      },
+      {
+        "id": "ch2_q26",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2016 E.C. • Q23 T/F)",
+        "q": "TRUE or FALSE: In an inferential claim, the arguer asserts that the presented evidences or reasons are true.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Asserting that the premises/evidences are true is the FACTUAL CLAIM. The INFERENTIAL CLAIM asserts that the conclusion follows from the premises!",
+        "exp_om": "FALSE (Soba)! Ragaan dhiyaate dhugaa ta'uu kan himu FACTUAL CLAIM dha. INFERENTIAL CLAIM immoo xumurri ragaa irraa hordofee dhufuu isaa ibsa!",
+        "exp_am": "FALSE (ሐሰት)! የቀረቡት ማስረጃዎች እውነት መሆናቸውን የሚገልጸው FACTUAL CLAIM ነው። INFERENTIAL CLAIM የሚገልጸው ግን መደምደሚያው ከመነሻው መገኘቱን ነው!"
+      },
+      {
+        "id": "ch2_q27",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2014 E.C. • Q26 T/F)",
+        "q": "TRUE or FALSE: \"Seeing that\", \"inasmuch as\", \"owing to\" and \"implies that\" are all premise indicators.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Classic HU Trap! \"Seeing that\", \"inasmuch as\", and \"owing to\" are premise indicators, but \"IMPLIES THAT\" is a CONCLUSION indicator!",
+        "exp_om": "FALSE (Soba)! Kiyyoo Qormaataa HU! \"Implies that\" kan jedhu agarsiiftuu XUMURAA (Conclusion indicator) dha malee Premise indicator miti!",
+        "exp_am": "FALSE (ሐሰት)! የፈተና ወጥመድ! \"Implies that\" መደምደሚያ ጠቋሚ (Conclusion indicator) እንጂ መነሻ ጠቋሚ (Premise indicator) አይደለም!"
+      }
+    ],
+    "3": [
+      {
+        "id": "ch3_2018_q3",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q3)",
+        "q": "What kind of definition is this? \"'Cardiology' comes from Greek kardia means heart and logos means study which literally translated as the study of the heart.\"",
+        "options": [
+          "A. Definition by genus and difference",
+          "B. Etymological definition",
+          "C. Enumerative definition",
+          "D. Subclass definition",
+          "E. Operational definition"
+        ],
+        "ans": 1,
+        "exp_en": "B (Etymological definition) is correct! It traces the word's ancestry/root words back to Greek (kardia + logos).",
+        "exp_om": "B (Etymological definition) sirriidha! Hidda jecha \"Cardiology\" jedhuu gara afaan Giriikiitti (kardia + logos) deebisee hiika.",
+        "exp_am": "ትክክለኛው መልስ B (Etymological definition) ነው! የቃሉን ሥርወ-ቃል ወደ ግሪክ (kardia + logos) በመመለስ ይተረጉማል።"
+      },
+      {
+        "id": "ch3_2018_q4",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q4)",
+        "q": "A court revises the definition of \"assault\" to make it legally clearer. This is an example of:",
+        "options": [
+          "A. Lexical definition",
+          "B. Persuasive definition",
+          "C. Precising definition",
+          "D. Theoretical definition",
+          "E. Stipulative definition"
+        ],
+        "ans": 2,
+        "exp_en": "C (Precising definition) is correct! Whenever a court, law, or scientific body sharpens a vague ordinary term (\"assault\", \"poor\", \"elderly\") to make a clear legal decision, it is a Précising definition.",
+        "exp_om": "C (Precising definition) sirriidha! Manni murtii jecha daangaan isaa hin ifne (\"assault\") murtoo seeraatiif jecha yeroo qulqulleessu Précising definition jedhama.",
+        "exp_am": "ትክክለኛው መልስ C (Precising definition) ነው! ፍርድ ቤት አንድን ብዥታ ያለው ቃል (\"assault\") ለሕግ ውሳኔ ግልጽ ሲያደርገው Précising definition ይባላል።"
+      },
+      {
+        "id": "ch3_2018_q8",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q8)",
+        "q": "What technique of definition is used to offer the following definition? \"In criminal procedure, the 'rights of the accused' include the right to counsel, the right to remain silent, the right to a fair trial, the right to be presumed innocent, and the right to appeal.\"",
+        "options": [
+          "A. Subclass definition",
+          "B. Operational definition",
+          "C. Demonstrative definition",
+          "D. Etymological definition",
+          "E. Enumerative definition"
+        ],
+        "ans": 4,
+        "exp_en": "E (Enumerative definition) is correct! It defines \"rights of the accused\" by listing the specific individual rights that belong to that class.",
+        "exp_om": "E (Enumerative definition) sirriidha! Mirgoota himatamaa tokko tokkoon maqaa dhahuun waan tarreesseef Enumerative definition dha.",
+        "exp_am": "ትክክለኛው መልስ E (Enumerative definition) ነው! የተከሳሽ መብቶችን አንድ በአንድ በስም ስለሚዘረዝር Enumerative ትርጉም ነው።"
+      },
+      {
+        "id": "ch3_2018_q9",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q9)",
+        "q": "What kind of definition is this? \"'Justice' means giving criminals the harsh punishment they truly deserve.\"",
+        "options": [
+          "A. Theoretical definition",
+          "B. Lexical definition",
+          "C. Persuasive definition",
+          "D. Precising definition",
+          "E. Stipulative definition"
+        ],
+        "ans": 2,
+        "exp_en": "C (Persuasive definition) is correct! It uses emotionally loaded, value-laden language (\"harsh punishment they truly deserve\") to influence attitudes toward punishment.",
+        "exp_om": "C (Persuasive definition) sirriidha! Jechoota miira kakaasan (\"harsh punishment they truly deserve\") fayyadamuun ilaalcha namaa jijjiiruuf yaala.",
+        "exp_am": "ትክክለኛው መልስ C (Persuasive definition) ነው! ስሜት ቀስቃሽ ቃላትን በመጠቀም አመለካከትን ለማሳመን የተሰጠ ትርጉም ነው።"
+      },
+      {
+        "id": "ch3_2018_q13",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q13)",
+        "q": "\"Smoker\" means a rude and disgusting individual who threatens the health and comfort of everyone in the nearby. Which one of the following is true about this definition?",
+        "options": [
+          "A. The definition is obscure.",
+          "B. It violates the rule that says a lexical definition should avoid affective terminology.",
+          "C. It does not indicate the context to which the word pertains.",
+          "D. It does not violate any of the eight rules for lexical definitions.",
+          "E. It is figurative."
+        ],
+        "ans": 1,
+        "exp_en": "B is correct! Calling a smoker \"a rude and disgusting individual\" uses emotionally biased/insulting language, violating Lexical Rule 7 (A lexical definition should avoid affective terminology)!",
+        "exp_om": "B'n sirriidha! Jechoota arrabsoo fi miira kakaasan (\"rude and disgusting\") fayyadamuun Seera Lexical 7ffaa (avoid affective terminology) cabsa!",
+        "exp_am": "ትክክለኛው መልስ B ነው! \"rude and disgusting\" የሚሉ ስሜታዊ ቃላትን መጠቀም 7ኛውን የሌክሲካል ትርጉም ሕግ (avoid affective terminology) ይጥሳል!"
+      },
+      {
+        "id": "ch3_2018_q19",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q19)",
+        "q": "A stipulative definition is NOT explained by one of the following statements:",
+        "options": [
+          "A. It helps to set up secret codes.",
+          "B. It cannot be evaluated as true or false.",
+          "C. It might involve coining a new word.",
+          "D. Useful to report a meaning a word already has in a language.",
+          "E. Assigning of meaning in stipulative definition is arbitrary."
+        ],
+        "ans": 3,
+        "exp_en": "D is correct! Reporting a meaning a word ALREADY has in a language is the function of a LEXICAL definition, NOT a Stipulative definition!",
+        "exp_om": "D'n sirriidha! Hiika jechi tokko duraan afaan keessatti qabu ibsuun hojii LEXICAL definition ti malee kan Stipulative miti!",
+        "exp_am": "ትክክለኛው መልስ D ነው! አንድ ቃል በቋንቋው ውስጥ ቀድሞ ያለውን ትርጉም መግለጽ የLEXICAL ትርጉም ተግባር እንጂ የStipulative አይደለም!"
+      },
+      {
+        "id": "ch3_2018_q23",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q23)",
+        "q": "Which of the following statements contains a vague expression or term?",
+        "options": [
+          "A. Kelbesa said that his apartment is located on Palm Street.",
+          "B. Mr. Kedir, my neighbor, is wealthy.",
+          "C. Yesterday, club Arsenal defeated Branford.",
+          "D. A stolen bicycle was found by man sleeping in the park.",
+          "E. Elias watched Helen throw ball through the window."
+        ],
+        "ans": 1,
+        "exp_en": "B (\"Mr. Kedir, my neighbor, is wealthy\") is correct! \"Wealthy\" (rich) is a classic VAGUE term with blurry borderline cases. (Notice the trap: D and E are AMBIGUOUS sentences, not vague!).",
+        "exp_om": "B (\"Mr. Kedir, my neighbor, is wealthy\") sirriidha! Jechi \"wealthy\" (sooressa) jedhu daangaa ifaa waan hin qabneef VAGUE dha. (D fi E himoota AMBIGUOUS dha malee vague miti!).",
+        "exp_am": "ትክክለኛው መልስ B (\"Mr. Kedir, my neighbor, is wealthy\") ነው! \"Wealthy\" (ሀብታም) ድንበሩ ያልለየ VAGUE ቃል ነው (D እና E ግን AMBIGUOUS ናቸው)።"
+      },
+      {
+        "id": "ch3_2018_q28",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q28)",
+        "q": "What is the technique used in the following definition? \"A 'smartphone' is a mobile phone with advanced computing capabilities and internet access.\"",
+        "options": [
+          "A. Genus and difference",
+          "B. Operational definition",
+          "C. Subclass definition",
+          "D. Enumerative definition",
+          "E. Etymological definition"
+        ],
+        "ans": 0,
+        "exp_en": "A (Genus and difference) is correct! \"Smartphone\" (Species) = \"mobile phone\" (Genus) + \"with advanced computing capabilities and internet access\" (Specific Difference)!",
+        "exp_om": "A (Genus and difference) sirriidha! \"Smartphone\" (Species) = \"mobile phone\" (Genus) + \"with advanced computing capabilities...\" (Specific Difference)!",
+        "exp_am": "ትክክለኛው መልስ A (Genus and difference) ነው! \"Smartphone\" (Species) = \"mobile phone\" (Genus) + \"with advanced computing capabilities...\" (Specific Difference)!"
+      },
+      {
+        "id": "ch3_2018_q29",
+        "filter": "MID_2018",
+        "source": "💻 HU HULMS Midterm (2018 E.C. • Q29)",
+        "q": "Which rule of lexical definition is violated by the following definition? \"'Women' means female.\"",
+        "options": [
+          "A. It is too narrow.",
+          "B. It is negative.",
+          "C. It uses affective terminology.",
+          "D. It does not conform to the standard of proper grammar.",
+          "E. It is too broad."
+        ],
+        "ans": 4,
+        "exp_en": "E (It is too broad) is correct! \"Women\" refers specifically to adult human females, whereas \"female\" includes infant girls and female animals (like female lions or cows)—so the definiens includes way too much (Too Broad)!",
+        "exp_om": "E (It is too broad — baay'ee bal'aadha) sirriidha! \"Women\" dubartoota ga'eeyyii ilma namaa qofa ibsa; \"female\" garuu daa'imman dubaraa fi bineeldota dhaltuu hundumaa waan dabalatuuf baay'ee bal'ateera (Too broad)!",
+        "exp_am": "ትክክለኛው መልስ E (It is too broad — ከመጠን በላይ ሰፊ ነው) ነው! \"Women\" ትልልቅ ሴት የሰው ልጆችን ብቻ ሲወክል፣ \"female\" ግን ሕፃናት ሴቶችንና እንስት እንስሳትን ሁሉ ስለሚያካትት ከመጠን በላይ ሰፊ (Too broad) ነው!"
+      },
+      {
+        "id": "ch3_q1",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q2)",
+        "q": "Which word in the following passage is ambiguous? \"John has a lot of pride in his work. He is already a superb craftsman, and he is constantly improving. But unfortunately, pride is one of the seven deadly sins. So, John is guilty of one of the seven deadly sins.\"",
+        "options": [
+          "A. Work.",
+          "B. Unfortunately.",
+          "C. Sins.",
+          "D. Craftsman.",
+          "E. Pride."
+        ],
+        "ans": 4,
+        "exp_en": "E (Pride) is correct! In the first sentence, \"pride\" means healthy self-respect and satisfaction in craftsmanship. In the third sentence, \"pride\" shifts meaning to arrogant vanity (one of the seven deadly sins).",
+        "exp_om": "E (Pride) sirriidha! Hima jalqabaa keessatti \"pride\" kabaja hojii ofii jechuudha; hima sadaffaa keessatti immoo of-tuulummaa/cubbuu (\"deadly sin\") jechuudha.",
+        "exp_am": "ትክክለኛው መልስ E (Pride) ነው! በመጀመሪያው ዓረፍተ ነገር \"pride\" በሥራ መኩራትን (ጥሩ ስሜትን) ሲገልጽ፣ በሦስተኛው ዓረፍተ ነገር ግን ትዕቢትን/ኃጢአትን ያመለክታል።"
+      },
+      {
+        "id": "ch3_q2",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q3)",
+        "q": "Which phrase in the following passage is interpreted ambiguously? \"I phoned the museum and the curator said that picture taking is permitted. So, when I visit the museum today, I should be allowed to take some of George's pictures home with me.\"",
+        "options": [
+          "A. \"Phoned the museum\"",
+          "B. \"The curator said\"",
+          "C. \"Taking is permitted\"",
+          "D. \"Picture taking\"",
+          "E. \"I phoned the museum\""
+        ],
+        "ans": 3,
+        "exp_en": "D (\"Picture taking\") is correct! The curator meant photographing exhibits with a camera, whereas the speaker ambiguously interpreted \"picture taking\" as physically removing paintings from the wall and taking them home!",
+        "exp_om": "D (\"Picture taking\") sirriidha! Hooggantichi muuziyamii kaameraadhaan suuraa kaafachuu jedhe; dubbataan garuu fakkiiwwan keenyan irraa buqqisee manatti fudhachuu jedhee hiikkate!",
+        "exp_am": "ትክክለኛው መልስ D (\"Picture taking\") ነው! የሙዚየሙ ኃላፊ በካሜራ ፎቶ ማንሳት ይቻላል ማለቱ ሲሆን፣ ተናጋሪው ግን ሥዕሎቹን ከግድግዳ ነቅሎ ወደ ቤት መውሰድ ብሎ በሁለት ትርጉም ተረድቶታል!"
+      },
+      {
+        "id": "ch3_q3",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q8)",
+        "q": "\"Professional\" means qualified persons like engineers, doctors, teachers, etc. What technique is used to offer the above definition?",
+        "options": [
+          "A. Operational definition.",
+          "B. Definition by genus and difference.",
+          "C. Enumerative definition.",
+          "D. Definition by sub-class.",
+          "E. Etymological definition."
+        ],
+        "ans": 3,
+        "exp_en": "D (Definition by sub-class) is correct! Look closely: \"engineers, doctors, teachers\" are whole groups/subclasses of professionals, NOT individual people's names (like Abebe or Chaltu). Naming groups/subclasses is Definition by Sub-class!",
+        "exp_om": "D (Definition by sub-class) sirriidha! \"Engineers, doctors, teachers\" maqaa gareewwanii (subclasses) ti malee maqaa nama dhuunfaa tokkoo miti!",
+        "exp_am": "ትክክለኛው መልስ D (Definition by sub-class) ነው! \"Engineers, doctors, teachers\" የሙያ ቡድኖች (ንዑስ ክፍሎች/subclasses) እንጂ የግለሰቦች ስም አይደሉም!"
+      },
+      {
+        "id": "ch3_q4",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q9)",
+        "q": "All are important rules for lexical definition EXCEPT:",
+        "options": [
+          "A. Definition should avoid mistakes in grammar.",
+          "B. One should offer the most important features of the word.",
+          "C. Definitions should not include too much or too little.",
+          "D. In lexical definition one should use clear language.",
+          "E. In lexical definition contexts are unnecessary."
+        ],
+        "ans": 4,
+        "exp_en": "E is false (and therefore the correct choice)! Rule 8 of Lexical Definitions in the MoSHE Module (Ch. 3, Lesson 5) explicitly states: \"A Lexical Definition SHOULD Indicate the Context to Which the Definiens Pertains\" (e.g., \"strike\" in baseball vs. bowling vs. fishing).",
+        "exp_om": "E'n soba (kanaafuu filannoo sirriidha)! Seerri 8ffaan Lexical Definition (Ch. 3, Lesson 5) hiikni jechaa galumsaa fi haala (context) isaa ibsuu QABA jedha.",
+        "exp_am": "ትክክለኛው ምርጫ E ነው! የሌክሲካል ትርጉም 8ኛው ሕግ (Rule 8) እንደሚገልጸው አንድ ትርጉም ቃሉ የሚውልበትን ዐውድ (context) ማመልከት አለበት።"
+      },
+      {
+        "id": "ch3_q5",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q12)",
+        "q": "\"Planet\" means such as Mercury, Venus, Earth, etc. This definition implies:",
+        "options": [
+          "A. Demonstrative definition.",
+          "B. Enumerative definition.",
+          "C. Sub-class definition.",
+          "D. Synonymous definition.",
+          "E. Etymological definition."
+        ],
+        "ans": 1,
+        "exp_en": "B (Enumerative definition) is correct! Mercury, Venus, and Earth are individual members of the class \"Planet\", so listing them individually is an Enumerative definition.",
+        "exp_om": "B (Enumerative definition) sirriidha! Mercury, Venus, fi Earth miseensota dhuunfaa garee \"Planet\" waan ta'aniif maqaa isaanii tarreessuun Enumerative definition jedhama.",
+        "exp_am": "ትክክለኛው መልስ B (Enumerative definition) ነው! ሜርኩሪ፣ ቬነስና መሬት የ\"ፕላኔት\" ግለሰባዊ አባላት ስለሆኑ እነሱን መዘርዘር Enumerative definition ይባላል።"
+      },
+      {
+        "id": "ch3_q6",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q19)",
+        "q": "What technique is used to obtain the following definition? \"Puppy\" means young dog.",
+        "options": [
+          "A. Operational definition.",
+          "B. Demonstrative definition.",
+          "C. Enumerative definition.",
+          "D. Definition by genus and difference.",
+          "E. Sub-class definition."
+        ],
+        "ans": 3,
+        "exp_en": "D (Definition by genus and difference) is correct! Here \"Puppy\" is the Species, \"dog\" is the larger Genus, and \"young\" is the Specific Difference that distinguishes puppies from adult dogs.",
+        "exp_om": "D (Definition by genus and difference) sirriidha! \"Puppy\" = Species, \"dog\" = Genus (garee bal'aa), \"young\" = Specific Difference (amala adda baasu).",
+        "exp_am": "ትክክለኛው መልስ D (Definition by genus and difference) ነው! \"Puppy\" (Species) = \"young\" (Specific Difference) + \"dog\" (Genus)።"
+      },
+      {
+        "id": "ch3_q7",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q20 & 2014 E.C. • Q1)",
+        "q": "\"Feline\" means tigers, panthers, lions, leopards and the like. What kind of definition is it?",
+        "options": [
+          "A. Ostensive / Operational definition.",
+          "B. Enumerative definition.",
+          "C. Sub-class definition.",
+          "D. Etymological definition.",
+          "E. Definition by genus and difference."
+        ],
+        "ans": 2,
+        "exp_en": "C (Sub-class definition) is correct! Appeared on BOTH the 2014 E.C. (Q1) and 2016 E.C. (Q20) HU Midterms! Tigers, panthers, lions, and leopards are subclasses (species groups) of the class Feline.",
+        "exp_om": "C (Sub-class definition) sirriidha! Qormaata Mid HU 2014 (Q1) fi 2016 (Q20) lamaanuu irratti dhufeera! Qeerransi, leenci fi kkf gareewwan xixiqqoo (subclasses) Feline jala jiraniidha.",
+        "exp_am": "ትክክለኛው መልስ C (Sub-class definition) ነው! በ2014 (Q1) እና በ2016 (Q20) የሐረማያ ሚድ ፈተናዎች ላይ በተደጋጋሚ ወጥቷል! ነብር፣ አንበሳ ወዘተ የFeline ንዑስ ቡድኖች (subclasses) ናቸው።"
+      },
+      {
+        "id": "ch3_q8",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q26 Matching)",
+        "q": "Identify the type of definition: 'Let us use the word \"grellow\" to mean the color of things that are either green or yellow.'",
+        "options": [
+          "A. Stipulative definition.",
+          "B. Lexical definition.",
+          "C. Précising definition.",
+          "D. Theoretical definition.",
+          "E. Persuasive definition."
+        ],
+        "ans": 0,
+        "exp_en": "A (Stipulative definition) is correct! It coins a brand-new word (\"grellow\") and assigns it a meaning for the very first time.",
+        "exp_om": "A (Stipulative definition) sirriidha! Jecha haaraa (\"grellow\") uumuudhaan yeroo jalqabaatiif hiika kennaaf.",
+        "exp_am": "ትክክለኛው መልስ A (Stipulative definition) ነው! \"Grellow\" የሚል አዲስ ቃል በመፍጠር ለመጀመሪያ ጊዜ ትርጉም ይሰጠዋል።"
+      },
+      {
+        "id": "ch3_q9",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 • Q27 & 2014 • Q2)",
+        "q": "Identify the type of definition: '\"Immanent\" means existing or remaining within, that is, inherent.'",
+        "options": [
+          "A. Stipulative definition.",
+          "B. Précising definition.",
+          "C. Lexical definition.",
+          "D. Theoretical definition.",
+          "E. Persuasive definition."
+        ],
+        "ans": 2,
+        "exp_en": "C (Lexical definition) is correct! Tested on BOTH the 2014 E.C. (Q2) and 2016 E.C. (Q27) HU Midterms! It simply reports the standard dictionary meaning that the word \"immanent\" already has in English.",
+        "exp_om": "C (Lexical definition) sirriidha! Qormaata 2014 (Q2) fi 2016 (Q27) lamaanuu irratti ba'eera! Hiika idilee jechi \"immanent\" kuusaa jechootaa (dictionary) keessatti qabu ibsa.",
+        "exp_am": "ትክክለኛው መልስ C (Lexical definition) ነው! በ2014 (Q2) እና በ2016 (Q27) የሐረማያ ሚድ ፈተናዎች ላይ ወጥቷል! \"Immanent\" የሚለው ቃል በመዝገበ-ቃላት ውስጥ ያለውን መደበኛ ትርጉም ይገልጻል።"
+      },
+      {
+        "id": "ch3_q10",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q28 Matching)",
+        "q": "Identify the type of definition: '\"Velocity\" means rate of motion in a particular direction.'",
+        "options": [
+          "A. Stipulative definition.",
+          "B. Lexical definition.",
+          "C. Précising definition.",
+          "D. Theoretical definition.",
+          "E. Persuasive definition."
+        ],
+        "ans": 2,
+        "exp_en": "C (Précising definition) is correct! In the official HU 2016 answer key (Q28 = E), \"velocity\" is matched to Précising definition because physics takes a general motion concept and specifies its exact scientific application (\"in a particular direction\").",
+        "exp_om": "C (Précising definition) sirriidha! Furtuu qormaataa HU 2016 irratti \"Velocity\" jecha saayinsii keessatti haala addaa fi sirriin hiikame (Précising definition) jalatti ramadame.",
+        "exp_am": "ትክክለኛው መልስ C (Précising definition) ነው! በ2016 የሐረማያ መልስ መስጫ መሠረት \"Velocity\" በሳይንስ ውስጥ በትክክለኛ ወሰን የተተረጎመ Précising definition ነው።"
+      },
+      {
+        "id": "ch3_q11",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q29 Matching)",
+        "q": "Identify the type of definition: '\"Gravity\" means a force that results from the universal attraction that every particle of matter has for every other particle, and which varies directly with the mass of the particles and inversely with the square of the distance between them.'",
+        "options": [
+          "A. Stipulative definition.",
+          "B. Lexical definition.",
+          "C. Précising definition.",
+          "D. Theoretical definition.",
+          "E. Persuasive definition."
+        ],
+        "ans": 3,
+        "exp_en": "D (Theoretical definition) is correct! It defines \"gravity\" by stating Newton's physical theory of universal gravitation, which entails deductive consequences and experiments.",
+        "exp_om": "D (Theoretical definition) sirriidha! Ti'oorii fiiziksii Niiwutan irratti hundaa'uun \"gravity\" waan hiikeef Theoretical definition jedhama.",
+        "exp_am": "ትክክለኛው መልስ D (Theoretical definition) ነው! በኒውተን የስበት ንድፈ-ሐሳብ (theory) ላይ ተመሥርቶ የተሰጠ ትርጉም ስለሆነ Theoretical definition ይባላል።"
+      },
+      {
+        "id": "ch3_q12",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm (2016 E.C. • Q30 Matching)",
+        "q": "Identify the type of definition: '\"Liberal\" means a genuine humanitarian committed to the goals of adequate housing and health care and of equal opportunity for all of our citizens.'",
+        "options": [
+          "A. Stipulative definition.",
+          "B. Lexical definition.",
+          "C. Précising definition.",
+          "D. Theoretical definition.",
+          "E. Persuasive definition."
+        ],
+        "ans": 4,
+        "exp_en": "E (Persuasive definition) is correct! It uses emotionally glowing, value-laden phrasing (\"genuine humanitarian\") to create a favorable attitude toward liberals.",
+        "exp_om": "E (Persuasive definition) sirriidha! Jechoota miira namaa kakaasan (\"genuine humanitarian\") fayyadamuun ilaalcha gaarii uumuuf kan dhiyaatedha.",
+        "exp_am": "ትክክለኛው መልስ E (Persuasive definition) ነው! ስሜት ቀስቃሽ ቃላትን (\"genuine humanitarian\") በመጠቀም አዎንታዊ አመለካከት ለመፍጠር የቀረበ ትርጉም ነው።"
+      },
+      {
+        "id": "ch3_q13",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q3)",
+        "q": "\"The elderly shall receive subsidized health care; 'the elderly' means citizens over 92 years of age.\" What kind of definition is it?",
+        "options": [
+          "A. Definition by genus and difference.",
+          "B. Operational definition.",
+          "C. Précising definition.",
+          "D. Persuasive definition.",
+          "E. Theoretical definition."
+        ],
+        "ans": 2,
+        "exp_en": "C (Précising definition) is correct! The ordinary word \"elderly\" is vague (where is the exact cutoff?). Establishing \"over 92 years of age\" removes borderline cases for a legal/policy context.",
+        "exp_om": "C (Précising definition) sirriidha! Jechi \"elderly\" (manguddoo) jedhu vague dha; \"waggaa 92 ol\" jechuun seeraaf akka ta'utti daangaa ifaa kaa'a.",
+        "exp_am": "ትክክለኛው መልስ C (Précising definition) ነው! \"Elderly\" (አረጋውያን) የሚለው ቃል ድንበሩ ያልለየ (vague) ስለሆነ፣ ለሕግ አፈጻጸም ሲባል \"ከ92 ዓመት በላይ\" ብሎ መወሰን Précising definition ነው።"
+      },
+      {
+        "id": "ch3_q14",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q4)",
+        "q": "\"Alice is crazy. She'll do anything to get a laugh! Of course, if she is crazy, then she should be put in a mental hospital. So, Alice should be put in a mental hospital.\" Which word is ambiguous?",
+        "options": [
+          "A. Laugh.",
+          "B. Crazy.",
+          "C. Mental.",
+          "D. Anything.",
+          "E. Of course."
+        ],
+        "ans": 1,
+        "exp_en": "B (Crazy) is correct! First \"crazy\" is used to mean funny/silly/playful (\"do anything to get a laugh\"), and then it shifts to mean clinically mentally ill (\"put in a mental hospital\").",
+        "exp_om": "B (Crazy) sirriidha! Jalqaba \"crazy\" jechuun nama bashannansiisaa/taphataa jechuudha; itti aansuun immoo dhukkubsataa sammuu jechuutti jijjiirame.",
+        "exp_am": "ትክክለኛው መልስ B (Crazy) ነው! መጀመሪያ ላይ ቀልደኛ/ተጫዋች በሚል ትርጉም ገብቶ፣ በኋላ ግን የአእምሮ ሕመምተኛ ወደሚል ትርጉም ተቀይሯል።"
+      },
+      {
+        "id": "ch3_q15",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q10)",
+        "q": "\"The world is full of horror, shocking cruelty, grinding poverty, starvation, and debilitating illness. In short, we humans inhabit one gigantic disaster area...\" Which of the following words does NOT have emotive meaning?",
+        "options": [
+          "A. Horror.",
+          "B. Shocking cruelty.",
+          "C. Grinding poverty.",
+          "D. Starvation.",
+          "E. Humans."
+        ],
+        "ans": 4,
+        "exp_en": "E (Humans) is correct! \"Horror\", \"shocking cruelty\", \"grinding poverty\", and \"starvation\" carry strong negative emotive charge, while \"humans\" is a neutral cognitive term.",
+        "exp_om": "E (Humans) sirriidha! Jechootni A, B, C, fi D miira cimaa (emotive meaning) qabu; \"Humans\" garuu jecha cognitive miira irraa bilisa ta'edha.",
+        "exp_am": "ትክክለኛው መልስ E (Humans) ነው! A፣ B፣ C እና D ከባድ ስሜት ቀስቃሽ (emotive) ቃላት ሲሆኑ፣ \"Humans\" ግን ገለልተኛ መረጃ ሰጪ (cognitive) ቃል ነው።"
+      },
+      {
+        "id": "ch3_q16",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q21 Matching)",
+        "q": "Identify the definitional technique: '\"Demolish\" means destroy.'",
+        "options": [
+          "A. Definition by genus and difference.",
+          "B. Synonymous definition.",
+          "C. Etymological definition.",
+          "D. Definition by subclass.",
+          "E. Operational definition."
+        ],
+        "ans": 1,
+        "exp_en": "B (Synonymous definition) is correct! The definiens (\"destroy\") is a single word that connotes the exact same attributes as the definiendum (\"demolish\").",
+        "exp_om": "B (Synonymous definition) sirriidha! Jecha tokko qofaan (\"destroy\") hiika walfakkaataa kennuudha.",
+        "exp_am": "ትክክለኛው መልስ B (Synonymous definition) ነው! በአንድ ተመሳሳይ ቃል (\"destroy\") የተሰጠ ትርጉም ነው።"
+      },
+      {
+        "id": "ch3_q17",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q22 Matching)",
+        "q": "Identify the definitional technique: '\"Living thing\" means such as plants and animals.'",
+        "options": [
+          "A. Definition by genus and difference.",
+          "B. Synonymous definition.",
+          "C. Etymological definition.",
+          "D. Definition by subclass.",
+          "E. Enumerative definition."
+        ],
+        "ans": 3,
+        "exp_en": "D (Definition by subclass) is correct! \"Plants\" and \"animals\" are broad biological subclasses of living things, not individual names.",
+        "exp_om": "D (Definition by subclass) sirriidha! Biqilootaa fi bineeldonni gareewwan (subclasses) lubbu-qabeeyyii jala jiraniidha.",
+        "exp_am": "ትክክለኛው መልስ D (Definition by subclass) ነው! ዕፅዋትና እንስሳት የሕያዋን ፍጡራን ንዑስ ምድቦች (subclasses) ናቸው።"
+      },
+      {
+        "id": "ch3_q18",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q23 Matching)",
+        "q": "Identify the definitional technique: 'A substance is \"translucent\" if and only if when held up to a strong light some of the light comes through.'",
+        "options": [
+          "A. Definition by genus and difference.",
+          "B. Synonymous definition.",
+          "C. Demonstrative definition.",
+          "D. Enumerative definition.",
+          "E. Operational definition."
+        ],
+        "ans": 4,
+        "exp_en": "E (Operational definition) is correct! Look for the signature phrase \"if and only if\" paired with a physical test/experiment (\"when held up to a strong light...\").",
+        "exp_om": "E (Operational definition) sirriidha! Gaalee \"if and only if\" jedhuu fi adeemsa yaalii qabatamaa (\"when held up to a strong light...\") of keessaa qaba.",
+        "exp_am": "ትክክለኛው መልስ E (Operational definition) ነው! \"If and only if\" የሚለውን ሐረግ በመጠቀም ተግባራዊ የሙከራ ሂደትን ይገልጻል።"
+      },
+      {
+        "id": "ch3_q19",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q24 Matching)",
+        "q": "Identify the definitional technique: '\"Regional state\" means such as the state of Afar, the state of Harari, the state of Oromia, etc.'",
+        "options": [
+          "A. Definition by genus and difference.",
+          "B. Synonymous definition.",
+          "C. Definition by subclass.",
+          "D. Enumerative definition.",
+          "E. Operational definition."
+        ],
+        "ans": 3,
+        "exp_en": "D (Enumerative definition) is correct! Afar, Harari, and Oromia are individual members (proper names) of the class \"Regional state\".",
+        "exp_om": "D (Enumerative definition) sirriidha! Affaar, Hararii fi Oromiyaan maqaa miseensota dhuunfaa garee \"Regional state\" jedhuuti.",
+        "exp_am": "ትክክለኛው መልስ D (Enumerative definition) ነው! አፋር፣ ሐረሪ እና ኦሮሚያ የ\"ክልል\" (Regional state) ነጠላ አባላት ስም ዝርዝር ናቸው።"
+      },
+      {
+        "id": "ch3_q20",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm (2014 E.C. • Q25 Matching)",
+        "q": "Identify the definitional technique: '\"Angel\" is a word that originates from the Greek word angelos, which means messenger.'",
+        "options": [
+          "A. Definition by genus and difference.",
+          "B. Synonymous definition.",
+          "C. Etymological definition.",
+          "D. Definition by subclass.",
+          "E. Demonstrative definition."
+        ],
+        "ans": 2,
+        "exp_en": "C (Etymological definition) is correct! It defines the word by disclosing its historical root/ancestry in Greek (angelos).",
+        "exp_om": "C (Etymological definition) sirriidha! Madda seenaa jechichaa afaan Giriikii (angelos) keessatti ibsuun hiika.",
+        "exp_am": "ትክክለኛው መልስ C (Etymological definition) ነው! የቃሉን የታሪክ አመጣጥና የግሪክ ሥርወ-ቃል (angelos) በመጥቀስ ይተረጉማል።"
+      },
+      {
+        "id": "ch3_q21",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2021 • Q13)",
+        "q": "What kind of definition is it? '\"Tale\" is a word that derives from the Old English word talu, which means talk.'",
+        "options": [
+          "A. Etymological definition.",
+          "B. Enumerative definition.",
+          "C. Subclass definition.",
+          "D. Demonstrative definition.",
+          "E. Definition by genus and difference."
+        ],
+        "ans": 0,
+        "exp_en": "A (Etymological definition) is correct! Tracing \"tale\" back to its ancestral Old English root (talu) is an Etymological definition.",
+        "exp_om": "A (Etymological definition) sirriidha! Hidda jecha \"tale\" jedhuu gara Ingiliffa durii (talu)tti deebisee waan ibsuuf Etymological definition dha.",
+        "exp_am": "ትክክለኛው መልስ A (Etymological definition) ነው! የቃሉን ጥንታዊ የእንግሊዝኛ ሥርወ-ቃል (talu) በመጥቀስ የተሰጠ ትርጉም ነው።"
+      },
+      {
+        "id": "ch3_q22",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2022 • Q28)",
+        "q": "What is enumerative definition?",
+        "options": [
+          "A. It defines by listing individual members.",
+          "B. It defines by providing similar meaning.",
+          "C. It defines by referring to ancestral meaning.",
+          "D. It defines by showing/pointing to the object.",
+          "E. It defines by listing sub-classes."
+        ],
+        "ans": 0,
+        "exp_en": "A is correct! Enumerative definition assigns meaning by naming/listing individual members of the class. (B is Synonymous, C is Etymological, D is Demonstrative/Ostensive, E is Subclass).",
+        "exp_om": "A'n sirriidha! Enumerative definition miseensota dhuunfaa garee sanaa maqaa dhahuun (listing individual members) hiika kenna.",
+        "exp_am": "ትክክለኛው መልስ A ነው! ኢኑመሬቲቭ ትርጉም የአንድን ወገን ግለሰባዊ አባላት በስም በመዘርዘር ትርጉም ይሰጣል።"
+      },
+      {
+        "id": "ch3_q23",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2016 E.C. • Q21 T/F)",
+        "q": "TRUE or FALSE: Empty extension refers to meaning where currently there are no members, and an example of empty extension could be Red Fox.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! While the first half is true, Red Foxes are alive and exist today! Classic examples of empty (null) extension are \"unicorn\", \"currently living dodo bird\", or \"current King of France\".",
+        "exp_om": "FALSE (Soba)! Jeedaloon diimaan (Red Fox) ammas addunyaa irra ni jira! Fakkeenyi empty extension \"unicorn\" ykn \"dodo bird\" dha.",
+        "exp_am": "FALSE (ሐሰት)! ቀይ ቀበሮ (Red Fox) ዛሬም በሕይወት ያለ እንስሳ ስለሆነ Empty extension አይደለም! የEmpty extension ምሳሌዎች Unicorn ወይም Dodo bird ናቸው።"
+      },
+      {
+        "id": "ch3_q24",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2016 E.C. • Q22 T/F)",
+        "q": "TRUE or FALSE: \"African Students, Sub-Sahara African students, Ethiopian students, Haramaya town students.\" These series of terms are in order of increasing extension.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Look at the class size (extension): there are millions of African students, fewer Sub-Saharan students, fewer Ethiopian students, and even fewer Haramaya town students. The class size is shrinking, so this is DECREASING extension (and INCREASING intension)!",
+        "exp_om": "FALSE (Soba)! Baay'inni barattootaa Afrikaa irraa gara Haramaayaatti XINNAA deema; kanaafuu kun DECREASING extension (fi INCREASING intension) dha!",
+        "exp_am": "FALSE (ሐሰት)! ከአፍሪካ ተማሪዎች ወደ ሐረማያ ከተማ ተማሪዎች ስንሄድ የአባላቱ ቁጥር እየቀነሰ ስለሚሄድ ይህ DECREASING extension (እና INCREASING intension) ነው!"
+      },
+      {
+        "id": "ch3_q25",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2016 E.C. • Q25 T/F)",
+        "q": "TRUE or FALSE: Intensional and extensional meanings/definitions have an inverse relation.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 0,
+        "exp_en": "TRUE! As intension (specificity/attributes) increases, extension (number of class members) usually decreases, and vice versa.",
+        "exp_om": "TRUE (Dhugaa)! Intension fi Extension hariiroo faallaa (inverse relation) qabu—yeroo tokko dabalu inni kaan ni hir'ata.",
+        "exp_am": "TRUE (እውነት)! ኢንቴንሽን እና ኤክስቴንሽን ተቃራኒ ግንኙነት (inverse relation) አላቸው፤ አንዱ ሲጨምር ሌላኛው ይቀንሳል።"
+      },
+      {
+        "id": "ch3_q26",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2014 E.C. • Q27 T/F)",
+        "q": "TRUE or FALSE: Intensional meaning is determined by extensional meaning.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! It is the exact opposite: INTENSION determines EXTENSION! (The attributes of a term serve as the criterion for deciding what members belong to its class).",
+        "exp_om": "FALSE (Soba)! Faallaa isaati: INTENSION'tu EXTENSION murteessa! (Amalli jecha tokkoo miseensota garee sanaa murteessa).",
+        "exp_am": "FALSE (ሐሰት)! ተገልብጦ ነው የቀረበው፤ INTENSION የEXTENSIONን ምንነት ይወስናል እንጂ ኤክስቴንሽን ኢንቴንሽንን አይወስንም!"
+      },
+      {
+        "id": "ch3_q27",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2014 E.C. • Q28 T/F)",
+        "q": "TRUE or FALSE: A term is said to be vague if the term has more than one meaning in clearly distinct contexts.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Having more than one clearly distinct meaning is AMBIGUOUS. A term is VAGUE when it has blurry borderline cases where you cannot tell if it applies or not.",
+        "exp_om": "FALSE (Soba)! Hiika adda addaa lamaa fi isaa ol qabaachuun AMBIGUOUS jedhama. VAGUE jechuun kan daangaan isaa hin beekamne (blurry borderline cases) jechuudha.",
+        "exp_am": "FALSE (ሐሰት)! ከአንድ በላይ የተለያዩ ትርጉሞች መኖር AMBIGUOUS ይባላል። VAGUE ማለት ግን ድንበሩ የማይታወቅና ብዥታ ያለው ማለት ነው።"
+      },
+      {
+        "id": "ch3_q28",
+        "filter": "TF",
+        "source": "⚡ HU Midterm (2014 E.C. • Q29 T/F)",
+        "q": "TRUE or FALSE: Verbal disputes arise as a result of disputes over facts.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Disputes over facts are FACTUAL DISPUTES. VERBAL DISPUTES arise over the meaning of language (due to vagueness or ambiguity).",
+        "exp_om": "FALSE (Soba)! Wal-dhabdeen dhugaa qabatamaa irratti uumamu FACTUAL DISPUTE jedhama. VERBAL DISPUTE immoo hiika jechootaa (vagueness ykn ambiguity) irraa dhalata.",
+        "exp_am": "FALSE (ሐሰት)! በተጨባጭ እውነታዎች ላይ የሚነሳ ክርክር FACTUAL DISPUTE ይባላል። VERBAL DISPUTE የሚነሳው ግን በቃላት ትርጉም አለመግባባት ምክንያት ነው።"
+      }
+    ],
+    "4": [
+      {
+        "id": "ch4_q1",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2021 • Q14)",
+        "q": "Which one of the following do you think is NOT the essential feature of critical thinking?",
+        "options": [
+          "A. It requires skills in applying the methods and theories of critical thinking.",
+          "B. It is an active process in the sense that students are expected to be passive and depend on the guidance of their teacher.",
+          "C. It involves persistence and reflection in the sense that it demands serious consideration of viewpoints.",
+          "D. It is concerned with the grounds that lie behind most beliefs and convictions.",
+          "E. It involves methods of logical enquiry and reasoning."
+        ],
+        "ans": 1,
+        "exp_en": "B is NOT a feature of critical thinking (and is therefore the correct answer)! In Chapter 4, Lesson 1, John Dewey defines critical thinking as an ACTIVE process—directly contrasting it with passive learning where students depend on others.",
+        "exp_om": "Filannoon B amala critical thinking MITI (kanaafuu deebii sirriidha)! John Dewey critical thinking adeemsa DAMMAQAA (active process) jedhee hiike—barattoonni callisanii (passive) barsiisaa irratti hirkachuun faallaa critical thinking ti!",
+        "exp_am": "ምርጫ B የሂሳዊ አስተሳሰብ ባህሪ አይደለም (ስለዚህ ትክክለኛው መልስ ነው)! ጆን ዲዊ እንዳስቀመጠው ሂሳዊ አስተሳሰብ ንቁ ሂደት (active process) እንጂ ተማሪዎች በዝምታ (passive) በመምህራቸው ላይ ጥገኛ የሚሆኑበት አይደለም።"
+      },
+      {
+        "id": "ch4_q2",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2022 • Q29)",
+        "q": "In which barrier of critical thinking is conformism a part?",
+        "options": [
+          "A. Stereotype.",
+          "B. Relativism.",
+          "C. Wishful thinking.",
+          "D. Egocentrism.",
+          "E. Socio-centrism."
+        ],
+        "ans": 4,
+        "exp_en": "E (Socio-centrism) is correct! In Chapter 4, Lesson 5 (written by HMU's Mr. Zelalem Mamo), Sociocentrism has two main forms: (1) Group bias and (2) Conformism (our tendency to unthinkingly follow the crowd or authority).",
+        "exp_om": "E (Socio-centrism) sirriidha! Boqonnaa 4 Barnoota 5 keessatti Sociocentrism bifa lama qaba: (1) Group bias fi (2) Conformism (jamaa ykn abbaa aangoo osoo hin xiinxalin hordofuu).",
+        "exp_am": "ትክክለኛው መልስ E (Socio-centrism) ነው! በምዕራፍ 4 ትምህርት 5 መሠረት ሶሺዮሴንትሪዝም ሁለት ዋና ቅርጾች አሉት፦ (1) Group bias እና (2) Conformism (መንጋውን ወይም ባለሥልጣንን ሳያመዛዝኑ መከተል)።"
+      },
+      {
+        "id": "ch4_q3",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 1)",
+        "q": "Which philosopher defined critical thinking as \"reasonable, reflective thinking that is focused on deciding what to believe or do\"?",
+        "options": [
+          "A. John Dewey.",
+          "B. Edward Glaser.",
+          "C. Robert Ennis.",
+          "D. Richard Paul.",
+          "E. Michael Scriven."
+        ],
+        "ans": 2,
+        "exp_en": "C (Robert Ennis) is correct! Whenever you see \"focused on DECIDING what to believe or DO\", that is Robert Ennis's signature decision-making definition. (Dewey = active/persistent/grounds; Paul = thinking about one's thinking; Scriven = interpretation & evaluation).",
+        "exp_om": "C (Robert Ennis) sirriidha! Gaalee \"deciding what to believe or do\" (waan amanan ykn hojjetan murteessuu) yeroo argitu yeroo hunda Robert Ennis filadhu!",
+        "exp_am": "ትክክለኛው መልስ C (Robert Ennis) ነው! \"Deciding what to believe or do\" (ምን ማመን ወይም ማድረግ እንዳለብን መወሰን) የሚለው የሮበርት ኤኒስ ትርጉም መለያ ነው!"
+      },
+      {
+        "id": "ch4_q4",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 1)",
+        "q": "Which philosopher emphasized \"meta-cognition\" (thinking about one's thinking) by defining critical thinking as skillfully taking charge of the structures inherent in thinking and imposing intellectual standards upon them?",
+        "options": [
+          "A. John Dewey.",
+          "B. Richard Paul.",
+          "C. Robert Ennis.",
+          "D. Edward Glaser.",
+          "E. Bertrand Russell."
+        ],
+        "ans": 1,
+        "exp_en": "B (Richard Paul) is correct! Richard Paul associates critical thinking with reflecting on our own thoughts (\"meta-cognition\") and imposing intellectual standards upon them.",
+        "exp_om": "B (Richard Paul) sirriidha! Richard Paul critical thinking \"waa'ee yaada ofii yaaduu\" (meta-cognition) waliin walqabsiisa.",
+        "exp_am": "ትክክለኛው መልስ B (Richard Paul) ነው! ሪቻርድ ፖል ሂሳዊ አስተሳሰብን \"ስለ ራስ አስተሳሰብ ማሰብ\" (meta-cognition) ከሚለው ጽንሰ-ሐሳብ ጋር ያያይዘዋል።"
+      },
+      {
+        "id": "ch4_q5",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 2)",
+        "q": "Among the eight intellectual standards of critical thinking, which one is considered the \"gateway standard\" because we cannot determine whether a statement is accurate or relevant without it?",
+        "options": [
+          "A. Precision.",
+          "B. Consistency.",
+          "C. Clarity.",
+          "D. Completeness.",
+          "E. Fairness."
+        ],
+        "ans": 2,
+        "exp_en": "C (Clarity) is correct! The module explicitly states: \"Clarity is a gateway standard. If a statement is unclear, we cannot determine whether it is accurate or relevant.\"",
+        "exp_om": "C (Clarity / Iftoomina) sirriidha! Moojulichi \"Clarity is a gateway standard\" jedha—himni tokko ifaa ta'uu baannaan dhugummaa (accuracy) ykn hidhata (relevance) isaa madaaluun hin danda'amu.",
+        "exp_am": "ትክክለኛው መልስ C (Clarity / ግልጽነት) ነው! ሞጁሉ ግልጽነትን \"gateway standard\" (መግቢያ በር) ይለዋል፤ ምክንያቱም አንድ ዓረፍተ ነገር ግልጽ ካልሆነ እውነተኛነቱን ወይም ተዛማጅነቱን መመዘን አይቻልም።"
+      },
+      {
+        "id": "ch4_q6",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 2)",
+        "q": "A politician publicly speeches that \"family is much more important than making money,\" yet spends every waking hour chasing wealth and ignoring his family. What standard of critical thinking is violated, and what specific form does it take?",
+        "options": [
+          "A. Logical inconsistency.",
+          "B. Practical inconsistency.",
+          "C. Lack of precision.",
+          "D. Cultural relativism.",
+          "E. Conformism."
+        ],
+        "ans": 1,
+        "exp_en": "B (Practical inconsistency) is correct! Logical inconsistency is believing two contradictory statements at once, whereas Practical inconsistency is saying one thing and doing another (words conflicting with deeds).",
+        "exp_om": "B (Practical inconsistency) sirriidha! Afaaniin waan tokko dubbachaa gochaan immoo faallaa isaa hojjechuun Practical inconsistency jedhama.",
+        "exp_am": "ትክክለኛው መልስ B (Practical inconsistency) ነው! አንድ ነገር እየተናገሩ በተግባር ተቃራኒውን መፈጸም Practical inconsistency ይባላል።"
+      },
+      {
+        "id": "ch4_q7",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 3)",
+        "q": "Which principle of critical thinking requires that if a participant's argument is reformulated by an opponent, it should be carefully expressed in its STRONGEST possible version consistent with the original intention of the arguer?",
+        "options": [
+          "A. The Rebuttal Principle.",
+          "B. The Principle of Charity.",
+          "C. The Fallibility Principle.",
+          "D. The Acceptability Principle.",
+          "E. The Resolution Principle."
+        ],
+        "ans": 1,
+        "exp_en": "B (The Principle of Charity) is correct! Giving your opponent the benefit of the doubt and formulating their argument in its strongest possible version is the Principle of Charity.",
+        "exp_om": "B (The Principle of Charity) sirriidha! Falmii morkataa keetii yeroo irra deebitee ibsitu bifa isa CIMAA (strongest version) ta'een kaa'uun Principle of Charity jedhama.",
+        "exp_am": "ትክክለኛው መልስ B (The Principle of Charity) ነው! የተቃዋሚህን ሙግት ስትገልጽ በተቻለ መጠን በጠንካራው መልኩ ማቅረብ Principle of Charity ይባላል።"
+      },
+      {
+        "id": "ch4_q8",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 3)",
+        "q": "To ask others to accept your claim without any support, or to shift the burden of proof to them by suggesting that your position is true unless they can prove otherwise, is to commit which fallacy?",
+        "options": [
+          "A. Straw man.",
+          "B. Arguing from ignorance (Appeal to ignorance).",
+          "C. Red herring.",
+          "D. Hasty generalization.",
+          "E. Appeal to people."
+        ],
+        "ans": 1,
+        "exp_en": "B (Arguing from ignorance) is correct! Under the Burden of Proof Principle (Ch. 4, Lesson 3.2), shifting the burden of proof onto the listener commits the fallacy of arguing from ignorance.",
+        "exp_om": "B (Arguing from ignorance) sirriidha! Dirqama ragaa dhiyeessuu (Burden of Proof) nama biraatti dabarsee \"soba ta'uu isaa yoo mirkaneessite malee kan koo dhugaadha\" jechuun fallacy of arguing from ignorance dha.",
+        "exp_am": "ትክክለኛው መልስ B (Arguing from ignorance) ነው! ማስረጃ የማቅረብ ግዴታን (Burden of Proof) ወደ ሌላ ሰው በመግፋት \"ሐሰት መሆኑን ካላረጋገطክ የኔ እውነት ነው\" ማለት arguing from ignorance ይባላል።"
+      },
+      {
+        "id": "ch4_q9",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 5)",
+        "q": "Most doctors support legislation making it harder for them to be sued for malpractice, and most factory owners oppose laws requiring advance notice of plant closings. In critical thinking, this tendency to accept and defend beliefs that harmonize with one's personal benefit is called:",
+        "options": [
+          "A. Group bias (Sociocentrism).",
+          "B. Superiority bias (Egocentrism).",
+          "C. Self-interested thinking (Egocentrism).",
+          "D. Cultural moral relativism.",
+          "E. Stereotyping."
+        ],
+        "ans": 2,
+        "exp_en": "C (Self-interested thinking) is correct! It is the first major form of Egocentrism, where people reason \"this benefits me, therefore it must be good.\"",
+        "exp_om": "C (Self-interested thinking) sirriidha! Kun bifa Egocentrism isa jalqabaa yoo ta'u, yaada faayidaa dhuunfaa ofii deeggaru qofa fudhachuudha.",
+        "exp_am": "ትክክለኛው መልስ C (Self-interested thinking) ነው! ይህ የኢጎሴንትሪዝም አንደኛው መገለጫ ሲሆን ከግል ጥቅም ጋር የሚስማማን ሐሳብ ብቻ የመደገፍ ዝንባሌ ነው።"
+      },
+      {
+        "id": "ch4_q10",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final / HMU Module (Ch. 4 • Lesson 5)",
+        "q": "Suppose Abdella believes that abortion is wrong and Obang believes that abortion is not always wrong. According to which view is abortion wrong for Abdella and not always wrong for Obang (because moral truth is merely a matter of individual opinion)?",
+        "options": [
+          "A. Cultural moral relativism.",
+          "B. Moral subjectivism.",
+          "C. Sociocentrism.",
+          "D. Wishful thinking.",
+          "E. Dogmatism."
+        ],
+        "ans": 1,
+        "exp_en": "B (Moral subjectivism) is correct! When truth/morality is treated as a matter of INDIVIDUAL opinion (Abdella vs. Obang), it is Subjectivism / Moral Subjectivism. When it is treated as a matter of a SOCIETY's or CULTURE's opinion (Iran vs. France), it is Cultural Relativism.",
+        "exp_om": "B (Moral subjectivism) sirriidha! Dhugaan naamusaa yaada nama DHUUNFAA (Abdella vs. Obang) irratti hundaa'a kan jedhu Moral Subjectivism dha. Yaada hawaasaa/aadaa irratti hundaa'a kan jedhu immoo Cultural Moral Relativism dha.",
+        "exp_am": "ትክክለኛው መልስ B (Moral subjectivism) ነው! የሞራል እውነት በግለሰብ አስተያየት (አብደላ እና ኦባንግ) ይወሰናል የሚለው Moral Subjectivism ሲሆን፣ በማኅበረሰብ/ባህል ይወሰናል የሚለው ደግሞ Cultural Moral Relativism ነው።"
+      },
+      {
+        "id": "ch4_q11",
+        "filter": "TF",
+        "source": "⚡ HU Final / HMU Module Trap (Ch. 4 • T/F)",
+        "q": "TRUE or FALSE: Because deep disagreement exists across cultures regarding moral issues, Cultural Moral Relativism proves that there is no objective moral truth and always guarantees tolerance.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! In Lesson 5, the module proves both claims are false: (1) Deep disagreement about an issue (like religion or ethics) does NOT show that there is no objective truth, and (2) Cultural Moral Relativism fails to support tolerance because if you live in an intolerant society, relativism implies you must also be intolerant!",
+        "exp_om": "FALSE (Soba)! Moojulichi lamaanuu soba ta'uu mirkaneessa: (1) Wal-dhabdeen cimaan jiraachuun dhugaan qabatamaan (objective truth) hin jiru jechuu miti, (2) Hawaasa wal-danda'uu hin amanne keessa yoo jiraatte Cultural Relativism atis akka nama hin obsine si dirqisiisa!",
+        "exp_am": "FALSE (ሐሰት)! ሞጁሉ ሁለቱንም ውድቅ ያደርጋል፦ (1) የሐሳብ አለመግባባት መኖሩ ተጨባጭ እውነት የለም ማለት አይደለም፣ (2) የማይቻቻል ማኅበረሰብ ውስጥ ብትኖር Cultural Relativism አንተም እንዳትቻቻል ስለሚያዝ ሁሌ መቻቻልን አይደግፍም!"
+      },
+      {
+        "id": "ch4_q12",
+        "filter": "TF",
+        "source": "⚡ HU Final / HMU Module Trap (Ch. 4 • T/F)",
+        "q": "TRUE or FALSE: Stereotypes are warranted assumptions arrived at through deductive reasoning.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Stereotypes are UNWARRANTED assumptions (taken for granted without good reason) and are typically arrived at through HASTY GENERALIZATION (inductive reasoning from a tiny sample)!",
+        "exp_om": "FALSE (Soba)! Stereotypes tilmaama ragaa hin qabne (UNWARRANTED assumptions) kan HASTY GENERALIZATION (iddattoo xiqqoo irraa ariitiin xumura irra ga'uu) irraa dhalatudha!",
+        "exp_am": "FALSE (ሐሰት)! Stereotypes ያለ በቂ ምክንያት የሚወሰዱ የተሳሳቱ ግምቶች (UNWARRANTED assumptions) ሲሆኑ የሚመጡትም በችኮላ ከጥቂት ናሙና በሚደረግ ድምዳሜ (HASTY GENERALIZATION) ነው!"
+      }
+    ],
+    "5": [
+      {
+        "id": "ch5_q1",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2021 • Q15)",
+        "q": "What kind of fallacy is committed by the following argument? \"The school needs a football team. I hope you agree. One thing I can tell you for sure: If you want to fit in around here, you'll see this issue the way the rest of us do. And we all think the school needs a football team.\"",
+        "options": [
+          "A. Red herring.",
+          "B. Appeal to pity.",
+          "C. Appeal to force.",
+          "D. Appeal to people.",
+          "E. Accident."
+        ],
+        "ans": 3,
+        "exp_en": "D (Appeal to people — Argumentum ad Populum, specifically the Indirect Bandwagon approach) is correct! Look at the key phrase: \"If you want to fit in around here, you'll see this issue the way the rest of us do.\" It appeals to the listener's desire to belong and fit in with the crowd!",
+        "exp_om": "D (Appeal to people / Ad Populum — keessattuu Indirect Bandwagon approach) sirriidha! Gaalee \"If you want to fit in around here...\" jedhu ilaali—fedhii jamaa keessatti fudhatama argachuu fi garee fakkaachuutti fayyadama!",
+        "exp_am": "ትክክለኛው መልስ D (Appeal to people / Ad Populum — Bandwagon) ነው! \"If you want to fit in around here...\" የሚለው ሐረግ ከሌሎች ጋር የመመሳሰልና ተቀባይነት የማግኘት ፍላጎትን ይጠቀማል!"
+      },
+      {
+        "id": "ch5_q2",
+        "filter": "COC",
+        "source": "🎯 HU COC Entrance (2022 • Q30)",
+        "q": "\"Susan advocates the legalization of cocaine. But I cannot agree with any position based on the assumption that cocaine is good for you and that a society of drug addicts can flourish. So, I disagree with Susan.\" What kind of fallacy is it?",
+        "options": [
+          "A. Straw man.",
+          "B. Red-herring.",
+          "C. Composition.",
+          "D. False dichotomy.",
+          "E. Suppressed evidence."
+        ],
+        "ans": 0,
+        "exp_en": "A (Straw man) is correct! The speaker misrepresents Susan's actual position (legalizing cocaine) by exaggerating it into an absurd, easy-to-attack caricature (\"cocaine is good for you and a society of drug addicts can flourish\"), then rejects that fake version.",
+        "exp_om": "A (Straw man) sirriidha! Dubbataan sun yaada Suuzaan jal'isee gara yaada gowwummaa salphaatti rukutamuu danda'uutti (\"kookeeyiniin fayyaaf gaariidha...\") erga jijjiiree booda yaada sobaa sana diige!",
+        "exp_am": "ትክክለኛው መልስ A (Straw man) ነው! ተናጋሪው የሱዛንን ትክክለኛ አቋም አዛብቶና አጋንኖ በቀላሉ ሊመታ ወደሚችል ደካማ ሐሳብ በመቀየር ውድቅ አድርጎታል!"
+      },
+      {
+        "id": "ch5_q3",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam / Hurley Classic (Ch. 5 • Relevance)",
+        "q": "\"Professor Kebede argues that our university should raise tuition fees to improve laboratory facilities. But how can we listen to a man who was divorced twice and wears cheap shoes?\" Which fallacy is committed?",
+        "options": [
+          "A. Ad Hominem Circumstantial.",
+          "B. Ad Hominem Abusive.",
+          "C. Tu Quoque.",
+          "D. Straw Man.",
+          "E. Appeal to Unqualified Authority."
+        ],
+        "ans": 1,
+        "exp_en": "B (Ad Hominem Abusive) is correct! Instead of addressing Professor Kebede's argument about lab facilities, the speaker directly insults his personal life and appearance.",
+        "exp_om": "B (Ad Hominem Abusive) sirriidha! Falmii Piroofeesara Kabbadaa dhiisee jireenya dhuunfaa fi uffannaa isaa kallattiin arrabsa.",
+        "exp_am": "ትክክለኛው መልስ B (Ad Hominem Abusive) ነው! የፕሮፌሰር ከበደን ሐሳብ ትቶ የግል ሕይወቱንና አለባበሱን በቀጥታ ይሳደባል።"
+      },
+      {
+        "id": "ch5_q4",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam / Hurley Classic (Ch. 5 • Relevance)",
+        "q": "\"My doctor told me I must lose weight and stop eating fried food to avoid heart disease. Well, I certainly won't listen to him—he is at least 30 kilograms overweight himself!\" What fallacy is committed?",
+        "options": [
+          "A. Ad Hominem Abusive.",
+          "B. Ad Hominem Circumstantial.",
+          "C. Tu Quoque (\"You Also\").",
+          "D. Red Herring.",
+          "E. Accident."
+        ],
+        "ans": 2,
+        "exp_en": "C (Tu Quoque — \"You Also\" / \"Look Who's Talking\") is correct! The patient dismisses the doctor's medical argument by accusing the doctor of hypocrisy (not practicing what he preaches).",
+        "exp_om": "C (Tu Quoque — \"Atis akkasuma!\") sirriidha! Gorsa fayyaa doktorichaa fudhachuu diduuf \"ofii isaatiiyyuu furdaadha (waan jedhu hin hojjetu)\" jedhee himata.",
+        "exp_am": "ትክክለኛው መልስ C (Tu Quoque — \"አንተስ ብትሆን!\") ነው! የዶክተሩን ምክር ውድቅ ለማድረግ ዶክተሩ ራሱ ወፍራም መሆኑን (የሚናገረውን አለመተግበሩን) ይጠቅሳል።"
+      },
+      {
+        "id": "ch5_q5",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam / HMU Module (Ch. 5 • Relevance)",
+        "q": "\"Environmentalists claim that our factory is polluting the river with toxic chemicals. But think about how important rivers are in Ethiopian history! Rivers have inspired poets, musicians, and farmers for centuries, and the Abay river is the pride of our nation.\" Which fallacy is committed?",
+        "options": [
+          "A. Straw Man.",
+          "B. Missing the Point (Ignoratio Elenchi).",
+          "C. Red Herring.",
+          "D. Begging the Question.",
+          "E. Weak Analogy."
+        ],
+        "ans": 2,
+        "exp_en": "C (Red Herring) is correct! Notice how the speaker starts with the accusation of factory chemical pollution, then smoothly changes the subject to the poetic and historical beauty of rivers in Ethiopia, leaving the original pollution issue completely behind!",
+        "exp_om": "C (Red Herring) sirriidha! Dhimma faalamuu bishaanii (pollution) irraa ka'ee, xiyyeeffannoo dhaggeeffataa hatuuf gara seenaa fi miidhagina laggeen Itoophiyaatti mata-duree jijjiire!",
+        "exp_am": "ትክክለኛው መልስ C (Red Herring) ነው! ከፋብሪካው የውኃ ብክለት ክስ ተነስቶ የአድማጩን ትኩረት ለማስቀየር ወደ ወንዞች ታሪካዊና ግጥማዊ ውበት ርዕሱን ቀይሯል!"
+      },
+      {
+        "id": "ch5_q6",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam / HMU Module (Ch. 5 • Relevance)",
+        "q": "\"Grade inflation is a serious problem at our university today; too many students are receiving A's without mastering the course material. Therefore, the university should immediately abolish all A and B grades and give every student a C or lower!\" Which fallacy is committed?",
+        "options": [
+          "A. Red Herring.",
+          "B. Straw Man.",
+          "C. Missing the Point (Ignoratio Elenchi).",
+          "D. False Dichotomy.",
+          "E. Slippery Slope."
+        ],
+        "ans": 2,
+        "exp_en": "C (Missing the Point / Ignoratio Elenchi) is correct! The premise logically points toward a sensible conclusion (\"professors should grade more rigorously\"), but the arguer jumps to a completely different, extreme conclusion on the same topic (\"abolish all A and B grades\")!",
+        "exp_om": "C (Missing the Point / Ignoratio Elenchi) sirriidha! Ragaan dhiyaate \"madaalliin qormaataa cimsamuu qaba\" kan jedhu osoo agarsiisuu, falmataan garuu xumura biraa (\"qabxii A fi B guutummaatti haquu qabna\") jedhutti utaale!",
+        "exp_am": "ትክክለኛው መልስ C (Missing the Point / Ignoratio Elenchi) ነው! መነሻው \"ምዘናው መጠንከር አለበት\" ወደሚል መደምደሚያ እያመለከተ፣ ተናጋሪው ግን \"የA እና B ውጤቶች ሙሉ በሙሉ ይሰረዙ\" ወደሚል የተሳሳተ መደምደሚያ ዘሏል!"
+      },
+      {
+        "id": "ch5_q7",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam / HMU Module (Ch. 5 • Relevance vs. Weak Induction)",
+        "q": "Compare these two arguments:\n(1) \"Cutting people with knives is a crime. Surgeons cut people with knives. Therefore, surgeons are criminals.\"\n(2) \"I met two students from Dire Dawa today and both were studying Engineering. Therefore, all students from Dire Dawa study Engineering.\"\nWhich fallacies are committed in (1) and (2) respectively?",
+        "options": [
+          "A. (1) Hasty Generalization, (2) Accident.",
+          "B. (1) Accident, (2) Hasty Generalization (Converse Accident).",
+          "C. (1) Division, (2) Composition.",
+          "D. (1) Equivocation, (2) Weak Analogy.",
+          "E. (1) False Cause, (2) Slippery Slope."
+        ],
+        "ans": 1,
+        "exp_en": "B is correct! Argument (1) takes a general rule (\"cutting people with knives is a crime\") and applies it to an obvious specific exception (surgeons saving lives in an operating room) = ACCIDENT. Argument (2) takes a tiny sample of 2 people and generalizes to everyone = HASTY GENERALIZATION (Converse Accident)!",
+        "exp_om": "B'n sirriidha! Falmiin (1) seera waliigalaa fudhatee haala addaa (doktora yaala baqaqsanii hodhuu gaggeessu) irratti hojiirra oolche = ACCIDENT. Falmiin (2) immoo namoota 2 qofa irraa gara hundaatti ce'e = HASTY GENERALIZATION (Converse Accident)!",
+        "exp_am": "ትክክለኛው መልስ B ነው! ሙግት (1) አጠቃላይ ሕግን ወስዶ በማይመለከተው ልዩ ሁኔታ (የቀዶ ሕክምና ዶክተሮች) ላይ ተግብሯል = ACCIDENT። ሙግት (2) ደግሞ ከ2 ሰዎች ብቻ ተነስቶ ስለ ሁሉም ደምድሟል = HASTY GENERALIZATION (Converse Accident)!"
+      },
+      {
+        "id": "ch5_q8",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam / HMU Module (Ch. 5 • Weak Induction)",
+        "q": "\"Nobody has ever proven that extraterrestrial intelligent life does NOT exist in distant galaxies. Therefore, extraterrestrial intelligent life definitely exists.\" What fallacy is committed?",
+        "options": [
+          "A. Appeal to Unqualified Authority.",
+          "B. Appeal to Ignorance (Ad Ignorantiam).",
+          "C. Begging the Question.",
+          "D. Suppressed Evidence.",
+          "E. False Cause."
+        ],
+        "ans": 1,
+        "exp_en": "B (Appeal to Ignorance / Argumentum ad Ignorantiam) is correct! It argues that something must be true simply because nobody has proven it false.",
+        "exp_om": "B (Appeal to Ignorance / Ad Ignorantiam) sirriidha! Wanti tokko soba ta'uun isaa waan hin mirkanoofne qofaaf dhugaadha jedhee falma.",
+        "exp_am": "ትክክለኛው መልስ B (Appeal to Ignorance / Ad Ignorantiam) ነው! አንድ ነገር ሐሰት መሆኑ ስላልተረጋገጠ ብቻ እውነት ነው ብሎ ይከራከራል።"
+      },
+      {
+        "id": "ch5_q9",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam / HMU Module (Ch. 5 • Presumption)",
+        "q": "\"Either we ban all social media platforms in Ethiopia today, or every single university student will fail their courses and our nation will collapse. We cannot allow our nation to collapse. Therefore, we must ban all social media today.\" Which fallacy is committed?",
+        "options": [
+          "A. Complex Question.",
+          "B. Begging the Question.",
+          "C. False Dichotomy (False Dilemma).",
+          "D. Composition.",
+          "E. Amphiboly."
+        ],
+        "ans": 2,
+        "exp_en": "C (False Dichotomy / \"Either-Or\" fallacy) is correct! The arguer presents two extreme choices (\"Either ban all social media OR every student fails\") as if no middle ground exists (like time management or responsible use).",
+        "exp_om": "C (False Dichotomy / \"Either-Or\" fallacy) sirriidha! Filannoon giddu-galeessaa osoo jiruu, filannoo fiixee lama qofa (\"Yookiin miidiyaa hawaasaa cufna yookiin biyyi ni diigamti\") dhiyeesse.",
+        "exp_am": "ትክክለኛው መልስ C (False Dichotomy) ነው! መካከለኛ አማራጮች እያሉ ሁለት ጽንፈኛ አማራጮች ብቻ እንዳሉ አድርጎ በማቅረብ ያስገድዳል።"
+      },
+      {
+        "id": "ch5_q10",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam / HMU Module (Ch. 5 • Ambiguity vs. Grammar)",
+        "q": "Compare these two fallacious arguments:\n(1) \"Each atom in this chair is invisible to the naked eye. Therefore, this chair is invisible to the naked eye.\"\n(2) \"Haramaya University is an internationally famous institution. Therefore, every single janitor and freshman student at Haramaya University is internationally famous.\"\nWhich fallacies are committed in (1) and (2) respectively?",
+        "options": [
+          "A. (1) Division, (2) Composition.",
+          "B. (1) Composition, (2) Division.",
+          "C. (1) Equivocation, (2) Amphiboly.",
+          "D. (1) Hasty Generalization, (2) Accident.",
+          "E. (1) Begging the Question, (2) Complex Question."
+        ],
+        "ans": 1,
+        "exp_en": "B is correct! Argument (1) transfers an attribute from the PARTS (atoms) onto the WHOLE (chair) = COMPOSITION. Argument (2) transfers an attribute from the WHOLE (Haramaya University) onto its individual PARTS/members = DIVISION!",
+        "exp_om": "B'n sirriidha! Falmiin (1) amala kutaalee xixiqqoo (atoms) gara guutummaa (chair)tti dabarse = COMPOSITION. Falmiin (2) immoo amala dhaabbata guutuu (Haramaya University) gara miseensota dhuunfaatti dabarse = DIVISION!",
+        "exp_am": "ትክክለኛው መልስ B ነው! ሙግት (1) የክፍሎቹን (አቶሞች) ባህሪ ለአጠቃላዩ (ወንበሩ) ሰጥቷል = COMPOSITION። ሙግት (2) ደግሞ የአጠቃላዩን ተቋም ዝና ለእያንዳንዱ ግለሰብ ሰጥቷል = DIVISION!"
+      },
+      {
+        "id": "ch5_q11",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam Trap (Ch. 5 • T/F)",
+        "q": "TRUE or FALSE: Formal fallacies can occur in both deductive and inductive arguments, and can only be detected by examining the specific meaning and context of the words used.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! Formal fallacies occur ONLY in DEDUCTIVE arguments and are detected purely by inspecting the abstract FORM/STRUCTURE of the argument. It is INFORMAL fallacies that require examining the content, meaning, and context!",
+        "exp_om": "FALSE (Soba)! Formal fallacies falmii DEDUCTIVE keessatti QOFA uumamu, akkasumas caasaa (form) falmichaa qofa ilaaluun beekamu. Qabiyyee fi hiika jechootaa xiinxaluu kan gaafatu INFORMAL fallacies dha!",
+        "exp_am": "FALSE (ሐሰት)! Formal ፋላሲዎች የሚገኙት በዲዳክቲቭ (Deductive) ሙግቶች ውስጥ ብቻ ሲሆን የሚለዩትም ቅርጹን ብቻ በማየት ነው። ይዘቱንና ትርጉሙን መመርመር የሚጠይቁት INFORMAL ፋላሲዎች ናቸው!"
+      },
+      {
+        "id": "ch5_q12",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam Trap (Ch. 5 • T/F)",
+        "q": "TRUE or FALSE: Begging the Question (Petitio Principii) and False Dichotomy are formally valid deductive arguments, yet they are still informal fallacies of presumption.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 0,
+        "exp_en": "TRUE! Both Begging the Question (P, therefore P) and False Dichotomy (Either A or B; not B; therefore A) have 100% valid deductive forms! They are informal fallacies because their premises presume the conclusion or state a false \"either-or\" premise.",
+        "exp_om": "TRUE (Dhugaa)! Begging the Question (P -> P) fi False Dichotomy (Either A or B; Not B -> A) lamaanuu caasaan isaanii Deductive VALID dha! Garuu ragaan isaanii soba ykn xumuruma kan irra deebi'u waan ta'eef Informal Fallacies of Presumption jedhamu.",
+        "exp_am": "TRUE (እውነት)! Begging the Question እና False Dichotomy ሁለቱም በቅርጻቸው 100% VALID ዲዳክቲቭ ሙግቶች ናቸው! ፋላሲ የሚሆኑት መነሻቸው የተሳሳተ ግምት ስለያዘ ነው።"
+      }
+    ],
+    "6": [
+      {
+        "id": "ch6_q1",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Ch. 6 • Distribution)",
+        "q": "In which of the following standard-form categorical propositions are BOTH the subject term (S) and the predicate term (P) distributed?",
+        "options": [
+          "A. All S are P (A-proposition).",
+          "B. No S are P (E-proposition).",
+          "C. Some S are P (I-proposition).",
+          "D. Some S are not P (O-proposition).",
+          "E. Both A and E."
+        ],
+        "ans": 1,
+        "exp_en": "B (\"No S are P\" — E-proposition) is correct! Remember the S-B-N-P rule: A distributes Subject only (S), E distributes BOTH (B), I distributes Neither (N), and O distributes Predicate only (P).",
+        "exp_om": "B (\"No S are P\" — Hima E) sirriidha! Seera S-B-N-P yaadadhu: A = Subject qofa, E = Lamaanuu (Both S & P), I = Homaa (Neither), O = Predicate qofa.",
+        "exp_am": "ትክክለኛው መልስ B (\"No S are P\" — የE ዓረፍተ ነገር) ነው! የS-B-N-P ሕግን አስታውስ፦ A = Subject ብቻ፣ E = ሁለቱም (Both)፣ I = ምንም (Neither)፣ O = Predicate ብቻ።"
+      },
+      {
+        "id": "ch6_q2",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Ch. 6 • Distribution)",
+        "q": "What are the quality, quantity, and distributed term(s) of the proposition: \"Some African leaders are not corrupt politicians\"?",
+        "options": [
+          "A. Particular, Negative, and neither term is distributed.",
+          "B. Particular, Negative, and only \"African leaders\" is distributed.",
+          "C. Particular, Negative, and only \"corrupt politicians\" is distributed.",
+          "D. Universal, Negative, and both terms are distributed.",
+          "E. Particular, Affirmative, and only \"corrupt politicians\" is distributed."
+        ],
+        "ans": 2,
+        "exp_en": "C is correct! \"Some S are not P\" is a Particular Negative (O) proposition, which distributes ONLY its predicate term (\"corrupt politicians\").",
+        "exp_om": "C'n sirriidha! \"Some S are not P\" hima Particular Negative (O) waan ta'eef Predicate term (\"corrupt politicians\") QOFA distribute godha.",
+        "exp_am": "ትክክለኛው መልስ C ነው! \"Some S are not P\" Particular Negative (O) ዓረፍተ ነገር ስለሆነ Predicate (\"corrupt politicians\") ብቻ distribute ያደርጋል።"
+      },
+      {
+        "id": "ch6_q3",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Ch. 6 • Obversion)",
+        "q": "What is the logically equivalent OBVERSE of the statement: \"Some Haramaya students are not athletes\"?",
+        "options": [
+          "A. Some athletes are not Haramaya students.",
+          "B. No Haramaya students are non-athletes.",
+          "C. Some Haramaya students are non-athletes.",
+          "D. All Haramaya students are non-athletes.",
+          "E. Some non-athletes are not non-Haramaya students."
+        ],
+        "ans": 2,
+        "exp_en": "C (\"Some Haramaya students are non-athletes\") is correct! To form the Obverse of an O-proposition (\"Some S are not P\"): Step 1: Change the quality from negative to affirmative (\"are not\" -> \"are\"). Step 2: Negate the predicate (\"athletes\" -> \"non-athletes\"). Result: \"Some S are non-P\"!",
+        "exp_om": "C (\"Some Haramaya students are non-athletes\") sirriidha! Obverse hima O (\"Some S are not P\") hojjechuuf: (1) Quality negative irraa gara affirmative jijjiiri (\"are not\" -> \"are\"), (2) Predicate gara \"non-P\"tti jijjiiri -> \"Some S are non-P\"!",
+        "exp_am": "ትክክለኛው መልስ C (\"Some Haramaya students are non-athletes\") ነው! የOን Obverse ለመሥራት፦ (1) Qualityውን ከአሉታዊ ወደ አዎንታዊ ቀይር (\"are not\" -> \"are\")፣ (2) Predicateን ወደ \"non-P\" ቀይር -> \"Some S are non-P\"!"
+      },
+      {
+        "id": "ch6_q4",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam (Ch. 6 • Contraposition)",
+        "q": "Which of the following is the valid CONTRAPOSITIVE of the proposition: \"All mammals are warm-blooded animals\"?",
+        "options": [
+          "A. All warm-blooded animals are mammals.",
+          "B. No mammals are non-warm-blooded animals.",
+          "C. All non-warm-blooded animals are non-mammals.",
+          "D. All non-mammals are non-warm-blooded animals.",
+          "E. Some warm-blooded animals are mammals."
+        ],
+        "ans": 2,
+        "exp_en": "C (\"All non-warm-blooded animals are non-mammals\") is correct! For an A-proposition (\"All S are P\"), Contraposition switches S and P AND replaces both with their complements (\"All non-P are non-S\"), which is 100% valid and logically equivalent!",
+        "exp_om": "C (\"All non-warm-blooded animals are non-mammals\") sirriidha! Contraposition hima A (\"All S are P\") hojjechuuf S fi P bakka wal-jijjiirsiisuun lamaanuu gara \"non-P\" fi \"non-S\"tti jijjiirama (\"All non-P are non-S\").",
+        "exp_am": "ትክክለኛው መልስ C (\"All non-warm-blooded animals are non-mammals\") ነው! የ\"All S are P\" Contrapositive \"All non-P are non-S\" ሲሆን 100% Valid ነው!"
+      },
+      {
+        "id": "ch6_q5",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam (Ch. 6 • Traditional Square)",
+        "q": "Assuming the Traditional (Aristotelian) Square of Opposition, if the proposition \"No scientists are astrologers\" (E) is TRUE, what can we immediately infer about \"All scientists are astrologers\" (A), \"Some scientists are astrologers\" (I), and \"Some scientists are not astrologers\" (O)?",
+        "options": [
+          "A. A is False, I is False, and O is True.",
+          "B. A is True, I is False, and O is False.",
+          "C. A is Undetermined, I is False, and O is Undetermined.",
+          "D. A is False, I is True, and O is False.",
+          "E. A is False, I is Undetermined, and O is True."
+        ],
+        "ans": 0,
+        "exp_en": "A is correct! If E is True on the Traditional Square: (1) Its Contrary A cannot also be true -> A is FALSE; (2) Its Contradictory I has the opposite truth value -> I is FALSE; and (3) By Subalternation, truth flows downward from E to O -> O is TRUE!",
+        "exp_om": "A'n sirriidha! Traditional Square irratti E'n TRUE yoo ta'e: (1) Contrary isaa A'n FALSE ta'a; (2) Contradictory isaa I'n FALSE ta'a; (3) Subalternation'dhaan dhugaan E irraa gara O'tti waan gadi bu'uuf O'n TRUE ta'a!",
+        "exp_am": "ትክክለኛው መልስ A ነው! በTraditional Square ላይ E እውነት (True) ከሆነ፦ (1) Contrary የሆነው A ሐሰት (False) ይሆናል፤ (2) Contradictory የሆነው I ሐሰት (False) ይሆናል፤ (3) በSubalternation እውነት ከE ወደ O ስለሚወርድ O እውነት (True) ይሆናል!"
+      },
+      {
+        "id": "ch6_q6",
+        "filter": "COC",
+        "source": "🎯 HU Final & Exit COC (Ch. 6 • Existential Fallacy)",
+        "q": "Under the Modern (Boolean) Square of Opposition, arguing that \"All unicorns are one-horned mammals; therefore, some unicorns are one-horned mammals\" (inferring I from A) is invalid and commits which formal fallacy?",
+        "options": [
+          "A. Illicit Conversion.",
+          "B. Illicit Contraposition.",
+          "C. The Existential Fallacy.",
+          "D. Undistributed Middle.",
+          "E. Affirming the Consequent."
+        ],
+        "ans": 2,
+        "exp_en": "C (The Existential Fallacy) is correct! Under the Boolean standpoint, Universal propositions (A and E) have NO existential import, whereas Particular propositions (I and O) DO have existential import. Inferring a statement with existential import from one without it commits the Existential Fallacy!",
+        "exp_om": "C (The Existential Fallacy) sirriidha! Ilaalcha Boolean (Modern Square) jalatti himni Universal (A fi E) existential import hin qabu; kanaafuu A irraa gara I (kan existential import qabu)tti ce'uun Existential Fallacy jedhama!",
+        "exp_am": "ትክክለኛው መልስ C (The Existential Fallacy) ነው! በዘመናዊው (Boolean) አመለካከት Universal ዓረፍተ ነገሮች (A እና E) existential import ስለሌላቸው ከA ወደ I መሸጋገር Existential Fallacy ይባላል!"
+      },
+      {
+        "id": "ch6_q7",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam Trap (Ch. 6 • T/F)",
+        "q": "TRUE or FALSE: Conversion is a valid logical operation for all four types of standard-form categorical propositions (A, E, I, and O).",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 1,
+        "exp_en": "FALSE! It is OBVERSION that is valid for all four (A, E, I, O)! CONVERSION is valid ONLY for E and I propositions (and invalid for A and O)!",
+        "exp_om": "FALSE (Soba)! Himoota afuranuu (A, E, I, O) irratti kan hojjetu OBVERSION dha! CONVERSION kan hojjetu E fi I irratti QOFA!",
+        "exp_am": "FALSE (ሐሰት)! ለአራቱም (A, E, I, O) የሚሠራው OBVERSION ነው! CONVERSION የሚሠራው ግን ለE እና I ብቻ ነው!"
+      },
+      {
+        "id": "ch6_q8",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam Trap (Ch. 6 • T/F)",
+        "q": "TRUE or FALSE: On the Traditional Square of Opposition, Subcontrary propositions (I and O) cannot both be false, but they can both be true.",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "ans": 0,
+        "exp_en": "TRUE! Subcontraries (I and O at the bottom of the Traditional Square) cannot both be FALSE, though both can be true at the same time (e.g., \"Some students are athletes\" and \"Some students are not athletes\" are both true!).",
+        "exp_om": "TRUE (Dhugaa)! Subcontraries (I fi O) altokkotti SOBA (False) ta'uu hin danda'an; garuu lamaanuu altokkotti DHUGAA (True) ta'uu ni danda'u!",
+        "exp_am": "TRUE (እውነት)! Subcontraries (I እና O) ሁለቱም በአንድ ጊዜ ሐሰት (False) መሆን አይችሉም፤ ነገር ግን ሁለቱም በአንድ ጊዜ እውነት (True) መሆን ይችላሉ!"
+      }
+    ]
+  }
+}

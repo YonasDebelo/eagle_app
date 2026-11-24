@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "ECON 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 5: Market Structure (Perfect Competition, Monopoly, Monopolistic & Oligopoly)",
+      "om": "Boqonnaa 5: Caasaa Gabaa (Perfect Competition, Monopoly, Monopolistic & Oligopoly)",
+      "am": "ምዕራፍ 5፡ የገበያ መዋቅር (Perfect Competition, Monopoly, Monopolistic እና Oligopoly)"
+    },
+    "mission": {
+      "en": "Master Physical vs. Digital Markets, Perfectly Competitive Markets (6 Assumptions, Price Taker Horizontal Demand P = AR = MR = D_f, Profit Maximization MR = MC with Slope of MC > 0, Economic Profit P > AC, Normal Profit / Breakeven P = AC, Loss Minimization AVC < P < AC, Shutdown Point P = min AVC, and Short-Run Supply Curve), Pure Monopoly (Characteristics & 4 Sources of Monopoly Power), Monopolistic Competition (Real vs. Fancied Differentiation, Non-Price Competition), and Oligopoly / Duopoly (Interdependence).",
+      "om": "Gabaa Qaamaa vs. Dijitaalaa, Perfectly Competitive Market (Tilmaama 6n, Price Taker P = AR = MR = D_f, Profit Maximization MR = MC fi rising MC, Breakeven P = AC, Shutdown Point P = min AVC, fi Short-Run Supply Curve), Pure Monopoly (Amaloota fi Maddoota 4n), Monopolistic Competition (Real vs. Fancied Differentiation), fi Oligopoly / Duopoly (Interdependence) sirriitti hubadhu.",
+      "am": "አካላዊና ዲጂታል ገበያን፣ Perfectly Competitive Market (6ቱ ታሳቢዎች፣ Price Taker P = AR = MR = D_f፣ ትርፍ ማሳደጊያ MR = MC እና በማደግ ላይ ያለ MC፣ Breakeven P = AC፣ የመዝጊያ ነጥብ P = min AVC እና የአጭር ጊዜ Supply Curve)፣ Pure Monopoly (ባህሪያትና 4ቱ ምንጮች)፣ Monopolistic Competition (Real vs. Fancied Differentiation) እና Oligopoly / Duopoly (Interdependence) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Look at the two stamped Haramaya University Final Exam papers (Sources 1100–1109): 16 questions test Chapter 5! Both Final Exams include a 5-to-6-point Workout on Perfect Competition profit maximization and shutdown price (Exam 1 Part IV: TC = 3Q² + 7Q + 12, TR = 43Q; Exam 2 Q25: TC = (1/3)Q³ - 5Q² + 41Q + 100, P = 80), proving P = AR = MR = D_f (Exam 2 Q26), explaining profit/breakeven/loss/shutdown conditions (Exam 2 Q23), and comparing Perfect Competition, Monopolistic Competition, Oligopoly, and Monopoly (Exam 1 Q5, Q13, Q14, Q15, Q18; Exam 2 T/F Q1, Q3, MCQ Q8, Q9, Q19, Q20, Q21, Q22)!",
+      "om": "Waraqaa Qormaata Final Yuunivarsiitii Haramaayaa lamaan (Sources 1100–1109) irratti gaaffileen 16 Boqonnaa 5 irraa dhufan! Qormaanni lamaanuu Workout qabxii 5–6 Perfect Competition irratti qabu (Exam 1 Part IV: TC = 3Q² + 7Q + 12, TR = 43Q; Exam 2 Q25: TC = (1/3)Q³ - 5Q² + 41Q + 100, P = 80), mirkaneessa P = AR = MR = D_f (Exam 2 Q26), haala profit/breakeven/loss/shutdown (Exam 2 Q23), fi wal-bira qabiinsa gabaalee 4n (Exam 1 Q5, Q13, Q14, Q15, Q18; Exam 2 Q8, Q9, Q19, Q20, Q21, Q22)!",
+      "am": "በሁለቱም የሐረማያ ዩኒቨርሲቲ የፋይናል ፈተና ወረቀቶች (Sources 1100–1109) ላይ 16 ጥያቄዎች ከምዕራፍ 5 የወጡ ናቸው! ሁለቱም ፈተናዎች ከ5–6 ነጥብ የሚይዝ የPerfect Competition Workout አላቸው (Exam 1 Part IV: TC = 3Q² + 7Q + 12, TR = 43Q፤ Exam 2 Q25: TC = (1/3)Q³ - 5Q² + 41Q + 100, P = 80)፣ የP = AR = MR = D_f ማረጋገጫ (Exam 2 Q26)፣ የprofit/breakeven/loss/shutdown ሁኔታዎች (Exam 2 Q23) እና የ4ቱ ገበያዎች ንጽጽር በስፋት ተጠይቀዋል!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌾",
+        "title_en": "1. Perfect Competition: 6 Assumptions, Price Taker Demand (P = AR = MR = D_f) & Revenue",
+        "title_om": "1. Perfect Competition: Tilmaama 6n, Price Taker Demand (P = AR = MR = D_f) fi Galii",
+        "title_am": "1. ፍጹም ውድድር (Perfect Competition)፦ 6ቱ ታሳቢዎች፣ P = AR = MR = D_f እና ገቢ"
+      },
+      {
+        "icon": "📈",
+        "title_en": "2. Short-Run Equilibrium of a Competitive Firm: FOC (MR = MC), SOC, Profit/Loss & Shutdown Point (P = min AVC)",
+        "title_om": "2. Wal-qixxummaa Yeroo Gabaabaa: MR = MC, Profit/Loss, Breakeven fi Shutdown Point (P = min AVC)",
+        "title_am": "2. የአጭር ጊዜ ሚዛን፦ MR = MC, Profit/Loss, Breakeven እና የመዝጊያ ነጥብ (P = min AVC)"
+      },
+      {
+        "icon": "👑",
+        "title_en": "3. Pure Monopoly: 4 Characteristics, 4 Sources of Monopoly Power (Legal, Resource, Natural, Patent) & MR = MC",
+        "title_om": "3. Pure Monopoly: Amaloota 4n, Maddoota Monopoly 4n (Legal, Resource, Natural, Patent) fi MR = MC",
+        "title_am": "3. ሞኖፖሊ (Pure Monopoly)፦ 4ቱ ባህሪያት፣ 4ቱ የሞኖፖሊ ምንጮች እና MR = MC"
+      },
+      {
+        "icon": "🏢",
+        "title_en": "4. Monopolistic Competition (Differentiated Products) & Oligopoly / Duopoly (Interdependence)",
+        "title_om": "4. Monopolistic Competition (Oomishaalee Adda Ta'an) fi Oligopoly / Duopoly (Wal-irratti Hundaa'uu)",
+        "title_am": "4. Monopolistic Competition (የተለያዩ ምርቶች) እና Oligopoly / Duopoly (እርስ በርስ መደጋገፍ)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Stamped HU Final Exam 1 Part IV Workout, Source 1105!)",
+      "question": {
+        "en": "On the Haramaya University Final Exam (Part IV Workout, 5 Points — Source 1105), the exam asked: 'Suppose a perfectly competitive firm has total cost TC = 3Q² + 7Q + 12 and total revenue TR = 43Q. (A) Calculate the profit-maximizing level of output Q*. (B) Determine the magnitude of profit or loss.'",
+        "om": "Qormaata Final Yuunivarsiitii Haramaayaa (Kutaa IV Workout, Qabxii 5 — Source 1105) irratti: 'Dhaabbanni perfectly competitive tokko TC = 3Q² + 7Q + 12 fi TR = 43Q qaba. (A) Baay'ina oomishaa bu'aa ol-aanaa kennu Q* herregi. (B) Hanga bu'aa (profit) ykn kasaaraa (loss) barbaadi.'",
+        "am": "በሐረማያ ዩኒቨርሲቲ የፋይናል ፈተና (ክፍል IV Workout፣ 5 ነጥብ — Source 1105) ላይ፦ 'አንድ በPerfectly competitive ገበያ ውስጥ ያለ ድርጅት TC = 3Q² + 7Q + 12 እና TR = 43Q ቢኖረው፦ (A) ከፍተኛ ትርፍ የሚያስገኘውን የምርት መጠን Q* አስላ። (B) የትርፉን ወይም የኪሳራውን መጠን ወስን።'"
+      },
+      "options": [
+        "A) Q* = 5 units; Profit = 88 Birr",
+        "B) Q* = 6 units; Profit = 96 Birr",
+        "C) Q* = 6 units; Profit = 108 Birr",
+        "D) Q* = 7 units; Loss = -12 Birr"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B (Q* = 6 units; Profit = 96 Birr)! Here is the complete 5-point step-by-step solution:\n1. **Find MR and MC:**\n   • **MR = dTR / dQ = d(43Q) / dQ = 43** (which is also the market price P = 43).\n   • **MC = dTC / dQ = d(3Q² + 7Q + 12) / dQ = 6Q + 7**.\n2. **(A) Equate MR = MC (First-Order Condition):**\n   **6Q + 7 = 43  ⇒  6Q = 36  ⇒  Q* = 6 units**!\n   *(Second-Order Condition check: dMC/dQ = 6 > 0, so MC is rising!).*\n3. **(B) Calculate Maximum Profit (π = TR - TC at Q* = 6):**\n   • **TR(6) = 43 × 6 = 258 Birr**.\n   • **TC(6) = 3(6)² + 7(6) + 12 = 3(36) + 42 + 12 = 108 + 42 + 12 = 162 Birr**.\n   • **Profit π = 258 - 162 = +96 Birr (Positive Economic Profit)**!",
+        "om": "✅ Deebii Sirrii: B (Q* = 6 units; Profit = 96 Birr)! Furmaata qabxii 5 guutuu:\n1. **MR fi MC barbaadi:** **MR = dTR/dQ = 43**; **MC = dTC/dQ = 6Q + 7**.\n2. **(A) MR = MC wal-qixxeessi:** **6Q + 7 = 43 ⇒ 6Q = 36 ⇒ Q* = 6 units**! (Slope of MC = 6 > 0).\n3. **(B) Bu'aa (Profit π = TR - TC yeroo Q* = 6):**\n   • **TR(6) = 43 × 6 = 258 Birr**.\n   • **TC(6) = 3(36) + 7(6) + 12 = 162 Birr**.\n   • **Profit π = 258 - 162 = +96 Birr**!",
+        "am": "✅ ትክክለኛ መልስ፡ B (Q* = 6 አሃዶች፤ ትርፍ = 96 ብር)! ሙሉው የ5 ነጥብ መፍትሔ፦\n1. **MR እና MC ፈልግ፦** **MR = dTR/dQ = 43**፤ **MC = dTC/dQ = 6Q + 7**።\n2. **(A) MR = MC አቻችል፦** **6Q + 7 = 43 ⇒ 6Q = 36 ⇒ Q* = 6 አሃዶች**! (የMC ስሎፕ = 6 > 0)።\n3. **(B) ትርፍ (Profit π = TR - TC በQ* = 6 ላይ)፦**\n   • **TR(6) = 43 × 6 = 258 ብር**።\n   • **TC(6) = 3(36) + 7(6) + 12 = 162 ብር**።\n   • **ትርፍ π = 258 - 162 = +96 ብር**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "econ_ch5_l1",
+        "title": {
+          "en": "Lesson 1: Physical vs. Digital Markets & Perfect Competition Assumptions (P = AR = MR = D_f)",
+          "om": "Barnoota 1: Gabaa Qaamaa vs. Dijitaalaa fi Tilmaama Perfect Competition (P = AR = MR = D_f)",
+          "am": "ትምህርት 1፡ አካላዊና ዲጂታል ገበያ እና የPerfect Competition ታሳቢዎች (P = AR = MR = D_f)"
+        },
+        "real_life_hook": {
+          "en": "🌾 Solving 4 Stamped HU Final Exam Questions on Perfect Competition (Sources 1101, 1106, 1108 & 1109):\n1. **HU Exam 1 Q15 & Exam 2 T/F Q3:** What is the distinguishing characteristic of a perfectly competitive firm's demand curve? **A HORIZONTAL (perfectly elastic) demand curve** at the market price P_m (so Exam 2 T/F Q3 claiming it is downward-sloping is **FALSE**!)!\n2. **HU Exam 2 Q22 (Source 1108):** Why are perfectly competitive firms **price takers**? **Because many other firms produce identical (homogeneous) products (Answer = C)**!\n3. **HU Exam 1 Q13 (Source 1101):** How can a perfectly competitive firm increase its sales revenue (TR = P × Q)? Since price P is fixed by the market and the firm can sell any quantity at P, it increases sales revenue ** ONLY by INCREASING PRODUCTION / OUTPUT Q (Answer = C)** (it would lose all buyers if it raised P, and has no reason to lower P)!\n4. **HU Exam 2 Workout Q26 (Source 1109 — 1 Point Proof):** *Prove that P = AR = MR = D_f in a perfectly competitive market:*\n   • Since the firm is a price taker facing constant market price P, **TR = P · Q**.\n   • **AR = TR / Q = (P · Q) / Q = P** (which defines the firm's demand curve **D_f**).\n   • **MR = ΔTR / ΔQ = d(P · Q) / dQ = P** (because P is constant!).\n   • Therefore, **P = AR = MR = D_f**!",
+          "om": "🌾 Deebii Gaaffilee Qormaata Final HU 4 Perfect Competition Irratti (Sources 1101, 1106, 1108 & 1109):\n1. **Exam 1 Q15 & Exam 2 T/F Q3:** Demand curve dhaabbata perfectly competitive sarara **DALGEE (Horizontal line)** dha (downward sloping MITI — Exam 2 T/F Q3 = **False**!).\n2. **Exam 2 Q22:** Maaliif *price takers* ta'an? Sababa **dhaabbileen hedduun oomisha walfakkaataa (identical products) oomishaniif (C)**!\n3. **Exam 1 Q13:** Dhaabbanni perfectly competitive galii gurgurtaa (TR = P·Q) akkamitti dabala? **Oomisha (production Q) dabaluu QOFAAN (C)**!\n4. **Exam 2 Workout Q26 (Mirkaneessa P = AR = MR = D_f):** Gatiin P dhaabbataa waan ta'eef, **TR = P·Q** ➔ **AR = TR/Q = P = D_f** fi **MR = d(PQ)/dQ = P** ⇒ **P = AR = MR = D_f**!",
+          "am": "🌾 በPerfect Competition ላይ የወጡ 4 የሐረማያ ፋይናል ፈተና ጥያቄዎች መልስ (Sources 1101, 1106, 1108 & 1109)፦\n1. **Exam 1 Q15 & Exam 2 T/F Q3፦** የPerfectly competitive ድርጅት የፍላጎት መስመር (demand curve) **አግድም መስመር (Horizontal line)** ነው (ቁልቁል አይወርድም — Exam 2 T/F Q3 = **ሐሰት**!)።\n2. **Exam 2 Q22፦** ለምን *Price takers* ሆኑ? ምክንያቱም **ብዙ ድርጅቶች ተመሳሳይ (identical) ምርቶችን ስለሚያመርቱ (C)**!\n3. **Exam 1 Q13፦** አንድ የPerfectly competitive ድርጅት የሽያጭ ገቢውን (TR = P·Q) እንዴት ይጨምራል? **ምርቱን (production Q) በመጨመር ብቻ (C)**!\n4. **Exam 2 Workout Q26 (የP = AR = MR = D_f ማረጋገጫ)፦** ዋጋው P ቋሚ ስለሆነ **TR = P·Q** ➔ **AR = TR/Q = P = D_f** እና **MR = d(PQ)/dQ = P** ⇒ **P = AR = MR = D_f**!"
+        },
+        "key_points": [
+          {
+            "badge": "🌾 5.1–5.2.1 Physical vs. Digital Markets & The 6 Assumptions of Perfect Competition (Page 74–76)",
+            "en": "• **Market (AMA 1985 Definition — Page 74):** Physical place or digital space where goods, services, and ideas are exchanged to satisfy individual and organizational objectives.\n  - **Physical Market:** Buyers physically meet sellers face-to-face.\n  - **Digital Marketing:** Marketing via internet, mobile phones, and digital networks.\n• **The 6 Assumptions of a Perfectly Competitive Market (Page 75):**\n  1. **Very large number of buyers and sellers:** Each firm/buyer is so small relative to the market that no single participant can influence price (**everyone is a PRICE TAKER**!).\n  2. **Homogeneous (identical) product:** Products of all firms are **perfect substitutes** (zero product differentiation; e.g., agricultural commodities like wheat or teff).\n  3. **Perfect mobility of factors of production:** Labour, capital, and raw materials move freely from one firm/region to another.\n  4. **Free entry and exit:** Zero barriers to entry or exit.\n  5. **Perfect knowledge (full information):** All buyers and sellers know prevailing and future prices and availability.\n  6. **No government interference:** No discriminatory taxes, subsidies, or price controls (free enterprise).\n• **Revenue Relations for a Perfectly Competitive Firm (Page 76):**\n  - **Total Revenue:** **TR = P · Q** (upward-sloping straight line from the origin with constant slope P).\n  - **Average Revenue:** **AR = TR / Q = P**.\n  - **Marginal Revenue:** **MR = ΔTR / ΔQ = dTR / dQ = P**.\n  - **Horizontal Demand Curve Identity:** **P = AR = MR = D_f**!",
+            "om": "• **Tilmaama Perfectly Competitive Market 6n (Fuula 75)**:\n  1. **Baay'ina gurgurtootaa fi bittootaa guddaa** (hundi isaanii **Price Takers** dha!).\n  2. **Homogeneous (identical) product** (*perfect substitutes*, fkn: oomisha qonnaa).\n  3. **Perfect mobility of factors of production**.\n  4. **Free entry and exit** (seenuu fi ba'uun bilisa).\n  5. **Perfect knowledge** about market conditions.\n  6. **No government interference**.\n• **Hariiroo Galii (Fuula 76)**: **TR = P · Q** fi **P = AR = MR = D_f** (sarara dalgee / horizontal demand curve)!",
+            "am": "• **6ቱ የPerfectly Competitive Market ታሳቢዎች (ገጽ 75)**፦\n  1. **እጅግ ብዙ ሻጮችና ገዢዎች** (ሁሉም **ዋጋ ተቀባይ / Price Takers** ናቸው!)።\n  2. **ተመሳሳይ ምርት (Homogeneous / identical product)** (*perfect substitutes*፣ ለምሳሌ፦ የግብርና ምርቶች)።\n  3. **የማምረቻ ግብዓቶች ነፃ እንቅስቃሴ (Perfect mobility)**።\n  4. **ነፃ መግባትና መውጣት (Free entry and exit)**።\n  5. **ሙሉ የገበያ መረጃ (Perfect knowledge)**።\n  6. **የመንግሥት ጣልቃ ገብነት አለመኖር**።\n• **የገቢ ግንኙነቶች (ገጽ 76)**፦ **TR = P · Q** እና **P = AR = MR = D_f** (አግድም የፍላጎት መስመር)!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: While the **individual competitive firm's** demand curve is **horizontal** (perfectly elastic at P_m), the **MARKET (industry) demand curve** in perfect competition is still **downward-sloping** (Figure 5.1a vs. 5.1b, Page 76)!",
+          "om": "🦅 Furtuu Qormaataa (Fakkii 5.1, Fuula 76): Demand curve **dhaabbata dhuunfaa (firm)** *horizontal* dha; demand curve **gabaa waliigalaa (market/industry)** garuu *downward-sloping* dha!",
+          "am": "🦅 የፈተና ቁልፍ (ምስል 5.1፣ ገጽ 76)፦ የ**ነጠላ ድርጅቱ (firm)** የፍላጎት መስመር *አግድም (horizontal)* ሲሆን፣ የ**አጠቃላይ ገበያው (market/industry)** የፍላጎት መስመር ግን *ቁልቁል የሚወርድ (downward-sloping)* ነው!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch5_l2",
+        "title": {
+          "en": "Lesson 2: Short-Run Equilibrium of the Competitive Firm & Industry (Profit, Loss & Shutdown)",
+          "om": "Barnoota 2: Wal-qixxummaa Yeroo Gabaabaa (MR = MC, Profit, Loss, Breakeven & Shutdown)",
+          "am": "ትምህርት 2፡ የአጭር ጊዜ ሚዛን (MR = MC, Profit, Loss, Breakeven እና Shutdown)"
+        },
+        "real_life_hook": {
+          "en": "🏆 Solving Stamped HU Final Exam 2 Workout Q25 (Source 1109) & Module Review Workout Q5 (Page 86):\n1. **Stamped HU Final Exam 2 Workout Q25 (Source 1109):** A perfectly competitive firm has **TC = (1/3)Q³ - 5Q² + 41Q + 100** and market price **P = 80 Birr**:\n   • **(A) Profit-maximizing Q* and Profit:**\n     - Set **MC = Q² - 10Q + 41 = P = 80** ⇒ **Q² - 10Q - 39 = 0** ⇒ **(Q - 13)(Q + 3) = 0**!\n     - Since Q > 0 and slope of MC = 2(13) - 10 = 16 > 0, **Q* = 13 units**!\n     - **TR(13) = 80 × 13 = 1,040 Birr**.\n     - **TC(13) = (1/3)(2,197) - 5(169) + 41(13) + 100 = 732.33 - 845 + 533 + 100 = 520.33 Birr**.\n     - **Profit π = 1,040 - 520.33 = +519.67 Birr**!\n   • **(B) Shutdown Point & Minimum Price to Stay in Market:**\n     - **AVC = (1/3)Q² - 5Q + 41** ⇒ Set dAVC/dQ = (2/3)Q - 5 = 0 ⇒ **Q_sd = 7.5 units**.\n     - **Minimum price to stay in market = min AVC = (1/3)(7.5)² - 5(7.5) + 41 = 18.75 - 37.5 + 41 = 22.25 Birr**!\n   • **(C) Minimum value of MC:** Set dMC/dQ = 2Q - 10 = 0 ⇒ **Q = 5**, where **min MC = 5² - 10(5) + 41 = 16 Birr**!\n2. **Module Review Workout Q5 (Page 86):** Given **P = 4 Birr** and **TC = (1/3)Q³ - 5Q² + 20Q + 50**:\n   • **(a) Profit-maximizing output:** Set **MC = Q² - 10Q + 20 = 4** ⇒ **Q² - 10Q + 16 = 0** ⇒ **(Q - 8)(Q - 2) = 0**.\n   • Check Second-Order Condition (slope of MC = 2Q - 10 > 0): At Q = 2, slope = -6 < 0 (reject!); at **Q = 8**, slope = +6 > 0 ⇒ **Q* = 8 units**!\n   • **(b) Equilibrium Profit/Loss:** TR(8) = 4 × 8 = **32 Birr**; TC(8) = (512/3) - 320 + 160 + 50 = 170.67 - 110 = **60.67 Birr** ⇒ **π = 32 - 60.67 = -28.67 Birr (Loss of 28.67 Birr)**!\n   • **(c) Minimum price to stay in market (min AVC):** AVC = (1/3)Q² - 5Q + 20 ⇒ dAVC/dQ = (2/3)Q - 5 = 0 ⇒ **Q = 7.5**, giving **P_min = min AVC = 18.75 - 37.5 + 20 = 1.25 Birr** (since P = 4 > 1.25, the firm stays open in the short run to minimize losses!)!",
+          "om": "🏆 Furmaata Workout Qormaata Final HU 2 Q25 (Source 1109) fi Gilgaala Moojulii Q5 (Fuula 86):\n1. **Qormaata Final HU 2 Q25:** **TC = (1/3)Q³ - 5Q² + 41Q + 100**, **P = 80 Birr**:\n   • **(A) MC = P:** Q² - 10Q + 41 = 80 ⇒ Q² - 10Q - 39 = 0 ⇒ (Q - 13)(Q + 3) = 0 ⇒ **Q* = 13 units**! **TR = 1,040 Birr**, **TC = 520.33 Birr**, **Profit π = +519.67 Birr**!\n   • **(B) Shutdown Point (min AVC):** dAVC/dQ = (2/3)Q - 5 = 0 ⇒ **Q = 7.5**, **P_min = min AVC = 22.25 Birr**!\n   • **(C) Min MC:** dMC/dQ = 2Q - 10 = 0 ⇒ **Q = 5**, **min MC = 16 Birr**!\n2. **Gilgaala Moojulii Fuula 86 Q5:** **P = 4 Birr**, **TC = (1/3)Q³ - 5Q² + 20Q + 50**:\n   • **(a) MC = P:** Q² - 10Q + 20 = 4 ⇒ (Q - 8)(Q - 2) = 0. Yeroo Q = 2 slope MC = -6 < 0 (fudhatama hin qabu!); yeroo **Q = 8** slope MC = +6 > 0 ⇒ **Q* = 8 units**!\n   • **(b) Profit/Loss:** TR(8) = 32, TC(8) = 60.67 ⇒ **π = -28.67 Birr (Loss)**!\n   • **(c) Minimum Price (min AVC):** Q = 7.5 irratti **min AVC = 1.25 Birr**!",
+          "am": "🏆 የሐረማያ ፋይናል ፈተና 2 Workout Q25 (Source 1109) እና የሞጁሉ ክለሳ Q5 (ገጽ 86) መፍትሔ፦\n1. **የሐረማያ ፋይናል ፈተና 2 Q25፦** **TC = (1/3)Q³ - 5Q² + 41Q + 100**, **P = 80 ብር**፦\n   • **(A) MC = P፦** Q² - 10Q + 41 = 80 ⇒ Q² - 10Q - 39 = 0 ⇒ (Q - 13)(Q + 3) = 0 ⇒ **Q* = 13 አሃዶች**! **TR = 1,040 ብር**, **TC = 520.33 ብር**, **ትርፍ π = +519.67 ብር**!\n   • **(B) የመዝጊያ ነጥብ (Shutdown Point = min AVC)፦** dAVC/dQ = (2/3)Q - 5 = 0 ⇒ **Q = 7.5**, **P_min = min AVC = 22.25 ብር**!\n   • **(C) Min MC፦** dMC/dQ = 2Q - 10 = 0 ⇒ **Q = 5**, **min MC = 16 ብር**!\n2. **የሞጁሉ ገጽ 86 Q5፦** **P = 4 ብር**, **TC = (1/3)Q³ - 5Q² + 20Q + 50**፦\n   • **(a) MC = P፦** Q² - 10Q + 20 = 4 ⇒ (Q - 8)(Q - 2) = 0። በQ = 2 ላይ የMC ስሎፕ = -6 < 0 (አይሆንም!)፤ በ**Q = 8** ላይ የMC ስሎፕ = +6 > 0 ⇒ **Q* = 8 አሃዶች**!\n   • **(b) ትርፍ/ኪሳራ፦** TR(8) = 32, TC(8) = 60.67 ⇒ **π = -28.67 ብር (ኪሳራ)**!\n   • **(c) ዝቅተኛ ዋጋ (min AVC)፦** በQ = 7.5 ላይ **min AVC = 1.25 ብር**!"
+        },
+        "key_points": [
+          {
+            "badge": "📈 5.2.2–5.2.3 FOC & SOC for Profit Maximization and the 4 Short-Run Outcomes (Page 77–82)",
+            "en": "• **2 Conditions for Short-Run Profit Maximization (Marginal Approach — Page 77–78):**\n  1. **First-Order Condition (FOC):** **MR = MC** (and since MR = P in perfect competition, **P = MC**).\n  2. **Second-Order Condition (SOC):** **Slope of MC > Slope of MR** (for a competitive firm where slope of MR = 0, **dMC / dQ > 0 — MC must be RISING**!).\n• **The 4 Short-Run Profit/Loss Conditions at Equilibrium Q_e (Page 79–80 & Stamped HU Exam 2 Q21, Q23!):**\n  1. **Positive (Economic) Profit:** **P > AC** (TR > TC).\n  2. **Normal Profit (Zero Economic Profit / Break-Even Point):** **P = min AC** (TR = TC; covers all explicit and implicit costs).\n  3. **Loss-Minimizing Operation (Incurring a Loss but Staying Open):** **min AVC < P < AC** (The firm earns a negative profit [Exam 2 T/F Q1 = **False**!], but stays open in the short run because P covers all variable costs AVC plus part of fixed costs!).\n  4. **Shutdown Point:** **P = min AVC** (and if **P < min AVC**, the firm **closes/shuts down the business immediately** and suffers a loss equal to TFC — **Stamped HU Exam 2 Q21 = C**!).\n• **Short-Run Supply Curve of a Competitive Firm (Page 82):**\n  👉 The **rising portion of the firm's MC curve AT and ABOVE the minimum point of AVC (the shutdown point)**!",
+            "om": "• **Ulaagaalee Profit Maximization 2n (Fuula 77–78)**:\n  1. **First-Order Condition (FOC):** **MR = MC** (Perfect competition keessatti **P = MC**).\n  2. **Second-Order Condition (SOC):** **Slope of MC > Slope of MR** (**dMC/dQ > 0 — MC'n ol-ka'aa / rising ta'uu qaba**!).\n• **Haalota Yeroo Gabaabaa 4n (Fuula 79–80 & Qormaata Final HU 2 T/F Q1, Q21, Q23!):**\n  1. **Positive Economic Profit:** **P > AC**.\n  2. **Normal Profit (Zero Profit / Break-Even Point):** **P = AC**.\n  3. **Incurring Loss (Garuu oomisha itti fufa):** **min AVC < P < AC** (Exam 2 T/F Q1: yeroo AC > P ta'u dhaabbatichi *negative profit / loss* argata malee positive profit miti — **False**!).\n  4. **Shutdown Point:** **P = min AVC** (Yoo **P < min AVC** ta'e dhaabbatichi daldala ni cufa — **Exam 2 Q21 = C**!).\n• **Short-Run Supply Curve of a Firm (Fuula 82):** Kutaa **MC curve ol-ka'aa kan tuqaa min AVC (shutdown point) OLI jiru**!",
+            "am": "• **2ቱ የትርፍ ማሳደጊያ መስፈርቶች (ገጽ 77–78)**፦\n  1. **First-Order Condition (FOC)፦** **MR = MC** (በPerfect competition ውስጥ **P = MC**)።\n  2. **Second-Order Condition (SOC)፦** **የMC ስሎፕ > የMR ስሎፕ** (**dMC/dQ > 0 — MC በማደግ ላይ / rising መሆን አለበት**!)።\n• **4ቱ የአጭር ጊዜ ሁኔታዎች (ገጽ 79–80 & የሐረማያ ፋይናል ፈተና 2 T/F Q1, Q21, Q23!)፦**\n  1. **Positive Economic Profit፦** **P > AC**።\n  2. **Normal Profit (Zero Profit / Break-Even Point)፦** **P = AC**።\n  3. **ኪሳራ (Loss — ነገር ግን ማምረቱን ይቀጥላል)፦** **min AVC < P < AC** (Exam 2 T/F Q1፦ AC > P ሲሆን ድርጅቱ *ኪሳራ / negative profit* እንጂ ፖዘቲቭ ትርፍ አያገኝም — **ሐሰት**!)።\n  4. **የመዝጊያ ነጥብ (Shutdown Point)፦** **P = min AVC** (**P < min AVC** ከሆነ ድርጅቱ ሥራውን ወዲያውኑ ይዘጋል — **Exam 2 Q21 = C**!)።\n• **የድርጅቱ የአጭር ጊዜ Supply Curve (ገጽ 82)፦** **ከmin AVC (shutdown point) በላይ ያለው ወደ ላይ የሚወጣው የMC መስመር ክፍል**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Whenever solving **MC = P** for a cubic cost function (like $TC = \\frac{1}{3}Q^3 - 5Q^2 + 20Q + 50$) gives **two positive roots** (like $Q = 2$ and $Q = 8$), **ALWAYS pick the LARGER root ($Q = 8$)**! Why? Because a U-shaped quadratic MC curve is falling at the first intersection ($Q = 2$) and **rising ($dMC/dQ > 0$) at the second intersection ($Q = 8$)**!",
+          "om": "🦅 Tooftaa Salphaa: Hima cubic TC keessatti yeroo **MC = P** furamu deebii lama (fkn $Q = 2$ fi $Q = 8$) yoo kenne, yeroo hunda **lakkoofsa isa GUDDAA ($Q = 8$)** filadhu (sababiin isaas isa guddaa irratti MC'n ol-ka'aa / rising ta'a)!",
+          "am": "🦅 ፈጣን የፈተና ዘዴ፦ በCubic TC እኩልታ ውስጥ **MC = P** ሲፈታ ሁለት መልሶች (ለምሳሌ $Q = 2$ እና $Q = 8$) ከመጡ፣ ምንጊዜም **ትልቁን ቁጥር ($Q = 8$)** ምረጥ (ምክንያቱም MC ወደ ላይ የሚያድገው በትልቁ ቁጥር ላይ ስለሆነ)!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch5_l3",
+        "title": {
+          "en": "Lesson 3: Imperfect Competition (Monopoly, Monopolistic Competition & Oligopoly)",
+          "om": "Barnoota 3: Imperfect Competition (Monopoly, Monopolistic Competition fi Oligopoly)",
+          "am": "ትምህርት 3፡ Imperfect Competition (Monopoly, Monopolistic Competition እና Oligopoly)"
+        },
+        "real_life_hook": {
+          "en": "🏢 Answering All 8 Imperfect Market Structure Questions From the Stamped HU Final Exams (Sources 1100, 1101, 1102, 1106 & 1108):\n1. **HU Exam 1 Q5:** What is a common characteristic of BOTH Perfect Competition and Monopolistic Competition? **No barrier to entry / free entry and exit (Answer = C)**!\n2. **HU Exam 2 Q19:** What is the difference between Perfect Competition and Monopolistic Competition? **In perfect competition, firms produce identical goods, while in monopolistic competition, firms produce slightly different (differentiated) goods (Answer = B)**!\n3. **HU Exam 1 Q18:** Which is the most applicable / realistic type of market structure in the real world (retail clothing, shoes, soap, restaurants)? **Monopolistic competition (Answer = C)**!\n4. **HU Exam 2 Q8:** Identify the WRONG statement: **(B) 'Oligopoly is the market of a single seller'** is WRONG (a single seller is **Monopoly**; Oligopoly has **few dominant sellers**, and a 2-firm oligopoly is a **Duopoly**)! Note that **(C) 'There is no distinction between firm and industry under monopoly'** is TRUE!\n5. **HU Exam 2 Q9:** An oligopolistic industry is characterized by all of the following EXCEPT: **(A) 'Firms are independent'** is FALSE! The #1 distinguishing feature of oligopoly is **mutual INTERDEPENDENCE** among firms (Page 85)!\n6. **HU Exam 2 Q20:** For a monopoly firm, which equality is ALWAYS true at equilibrium? **Marginal Revenue = Marginal Cost (MR = MC — Answer = D)**! (Note: For a monopoly, P = AR > MR, so P = MR is FALSE!).",
+          "om": "🏢 Deebii Gaaffilee Qormaata Final HU 8 Imperfect Markets Irratti (Sources 1100–1108):\n1. **Exam 1 Q5:** Wanti Perfect Competition fi Monopolistic Competition wal-fakkeessu maali? **No barrier to entry / easy entry and exit (C)**!\n2. **Exam 2 Q19:** Garaagarummaan Perfect Competition fi Monopolistic Competition maali? Perfect competition oomisha **identical (homogeneous)** oomisha; Monopolistic competition immoo oomisha **differentiated (slightly different)** oomisha **(B)**!\n3. **Exam 1 Q18:** Addunyaa dhugaa keessatti caasaan gabaa baay'inaan mul'atu kami? **Monopolistic competition (C)**!\n4. **Exam 2 Q8:** Himni dogoggoraa kami? **'Oligopoly is the market of single seller' (B)** dogoggora (single seller = **Monopoly**; Monopoly keessatti *firm* fi *industry* tokko!).\n5. **Exam 2 Q9:** Amaloota Oligopoly kan HIN taane kami? **'Firms are independent' (A)** soba! Amalli addaa Oligopoly **interdependence (wal-irratti hundaa'uu)** dha!\n6. **Exam 2 Q20:** Monopoly keessatti wal-qixxummaa (equilibrium) irratti kamtu yeroo hunda dhugaadha? **Marginal Revenue = Marginal Cost (MR = MC — D)**!",
+          "am": "🏢 በImperfect Markets ላይ የወጡ 8 የሐረማያ ፋይናል ፈተና ጥያቄዎች መልስ (Sources 1100–1108)፦\n1. **Exam 1 Q5፦** የPerfect Competition እና Monopolistic Competition የጋራ ባህሪ ምንድን ነው? **ምንም የመግቢያ ገደብ አለመኖር / No barrier to entry (C)**!\n2. **Exam 2 Q19፦** የPerfect Competition እና Monopolistic Competition ልዩነት ምንድን ነው? በPerfect competition **ተመሳሳይ (identical)** ምርት ሲመረት፣ በMonopolistic competition ግን **የተለያዩ (slightly different/differentiated)** ምርቶች ይመረታሉ **(B)**!\n3. **Exam 1 Q18፦** በገሃዱ ዓለም በስፋት የሚታየው የገበያ መዋቅር የቱ ነው? **Monopolistic competition (C)**!\n4. **Exam 2 Q8፦** የተሳሳተው ዓረፍተ ነገር የቱ ነው? **'Oligopoly የአንድ ሻጭ ገበያ ነው' (B)** ስህተት ነው (አንድ ሻጭ = **Monopoly**፤ በሞኖፖሊ ውስጥ *firm* እና *industry* አንድ ናቸው!)።\n5. **Exam 2 Q9፦** የOligopoly ባህሪ ያልሆነው የቱ ነው? **'ድርጅቶቹ ራሳቸውን የቻሉ (independent) ናቸው' (A)** ሐሰት ነው! የOligopoly ዋነኛ መለያ **እርስ በርስ መደጋገፍ (interdependence)** ነው!\n6. **Exam 2 Q20፦** ለMonopoly ድርጅት በEquilibrium ላይ ምንጊዜም እውነት የሆነው የቱ ነው? **Marginal Revenue = Marginal Cost (MR = MC — D)**!"
+        },
+        "key_points": [
+          {
+            "badge": "👑 5.3–5.5 Pure Monopoly, Monopolistic Competition & Oligopoly Master Comparison (Page 83–85)",
+            "en": "• **1. Pure Monopoly (Page 83–84):**\n  - **4 Characteristics:** (1) **Single seller** (the firm and the industry are synonymous!); (2) **No close substitutes**; (3) **Price maker** (faces downward-sloping market demand curve; can change price by changing quantity supplied); (4) **Blocked entry**.\n  - **4 Sources of Monopoly Power (Barriers to Entry — Page 83–84):**\n    • (i) **Legal restriction:** Public/state monopolies created by law (postal, telecom, electricity, railways).\n    • (ii) **Control over key raw materials:** **Raw material monopoly** (e.g., ALCOA controlling bauxite for aluminum).\n    • (iii) **Efficiency / Economies of Scale:** A large plant producing at minimum cost undercuts rivals—called a **Natural Monopoly**!\n    • (iv) **Patent rights:** Exclusive government grant to use a new invention or production technique—called a **Patent Monopoly**.\n• **2. Monopolistically Competitive Market (Blend of Competition & Monopoly — Page 84):**\n  - **Characteristics:** (1) **Many sellers and buyers**; (2) **Differentiated product** (close substitutes; differentiation can be **real** [quality, materials, design] or **fancied/imaginary** [packaging, advertising, brand name]); (3) **Easy entry and exit** (no barriers); (4) **Non-price competition** (advertising, brand loyalty, customer service—incurring **selling costs**). *Examples:* Retail clothing, shoes, soap.\n  - *Competitive element:* Many firms + free entry/exit. *Monopoly element:* Product differentiation gives each firm a slightly downward-sloping demand curve and limited price control.\n• **3. Oligopoly Market (Page 85):**\n  - **Characteristics:** (1) **Few dominant firms**; (2) **Mutual interdependence** (#1 distinguishing feature!); (3) **Considerable entry barriers**; (4) Products may be **homogeneous (Pure Oligopoly, e.g., steel, cement)** or **differentiated (Differentiated Oligopoly, e.g., automobiles)**; (5) Lack of uniformity in firm size; (6) **Non-price competition** (firms avoid price wars).\n  - **Duopoly:** Special type of oligopoly with **exactly TWO firms** in the market!",
+            "om": "• **1. Pure Monopoly (Fuula 83–84)**:\n  - **Amaloota 4:** (1) **Single seller** (*firm = industry*), (2) **No close substitutes**, (3) **Price maker**, (4) **Blocked entry**.\n  - **Maddoota Monopoly 4n:** (i) **Legal restriction** (public utilities), (ii) **Control over key raw materials** (*raw material monopoly*, fkn: bauxite), (iii) **Efficiency / Economies of scale** (**Natural monopoly**!), (iv) **Patent rights** (*patent monopoly*).\n• **2. Monopolistic Competition (Fuula 84)**:\n  - **Many sellers**, **Differentiated products** (**real differentiation** = qulqullina; **fancied differentiation** = saamsaa/beeksisa), **Easy entry and exit**, fi **Non-price competition** (kophee, uffata, saamunaa).\n• **3. Oligopoly (Fuula 85)**:\n  - **Few dominant firms**, **Mutual interdependence** (amala addaa #1!), **Entry barriers**, **Pure oligopoly** (homogeneous, fkn: sibiila/steel) vs. **Differentiated oligopoly** (fkn: konkolaataa), fi **Duopoly** (dhaabbilee **2** qofa!).",
+            "am": "• **1. Pure Monopoly (ገጽ 83–84)**፦\n  - **4 ባህሪያት፦** (1) **አንድ ብቸኛ ሻጭ (Single seller)** (*firm = industry*)፣ (2) **የቅርብ ምትክ የሌለው ምርት**፣ (3) **ዋጋ አውጪ (Price maker)**፣ (4) **ዝግ መግቢያ (Blocked entry)**።\n  - **4ቱ የሞኖፖሊ ምንጮች፦** (i) **ሕጋዊ ገደብ (Legal restriction)**፣ (ii) **ቁልፍ ጥሬ ዕቃዎችን መቆጣጠር** (*raw material monopoly*፣ ለምሳሌ፦ ቦክሳይት)፣ (iii) **ብቃት / Economies of scale** (**Natural monopoly**!)፣ (iv) **የፈጠራ መብት (Patent rights)** (*patent monopoly*)።\n• **2. Monopolistic Competition (ገጽ 84)**፦\n  - **ብዙ ሻጮች**፣ **የተለያዩ ምርቶች (Differentiated products)** (**real differentiation** = የጥራት ልዩነት፤ **fancied differentiation** = የማሸጊያ/የማስታወቂያ ልዩነት)፣ **ቀላል መግባትና መውጣት**፣ እና **የዋጋ ያልሆነ ውድድር (Non-price competition)** (ጫማ፣ ልብስ፣ ሳሙና)።\n• **3. Oligopoly (ገጽ 85)**፦\n  - **ጥቂት ዋና ድርጅቶች (Few dominant firms)**፣ **እርስ በርስ መደጋገፍ (Mutual interdependence — #1 መለያ!)**፣ **የመግቢያ ገደቦች**፣ **Pure oligopoly** (ተመሳሳይ ምርት፣ ለምሳሌ፦ ብረት) እና **Differentiated oligopoly** (ለምሳሌ፦ ተሽከርካሪዎች)፤ **Duopoly** = **2 ድርጅቶች ብቻ** ያሉበት ኦሊጎፖሊ!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Page 85 Summary Table):\n• **Number of Firms:** Perfect Competition = **Large** | Monopolistic Competition = **Many** | Oligopoly = **Few** | Monopoly = **One (Single)**.\n• **Control Over Price:** Perfect Competition = **None (Price Taker)** | Monopolistic = **Some (narrow limits)** | Oligopoly = **Limited by mutual interdependence (unless colluding)** | Monopoly = **Significant (Price Maker)**!",
+          "om": "🦅 Gabatee Cuunfaa Fuula 85: Baay'ina Dhaabbilee: **Large** (Perfect) → **Many** (Monopolistic) → **Few** (Oligopoly) → **One** (Monopoly)!",
+          "am": "🦅 የገጽ 85 ማጠቃለያ ሰንጠረዥ፦ የድርጅቶች ብዛት፦ **Large** (Perfect) → **Many** (Monopolistic) → **Few** (Oligopoly) → **One** (Monopoly)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "econ_ch5_m1",
+        "claim": {
+          "en": "Myth #1: 'A perfectly competitive firm shuts down in the short run whenever market price P falls below Average Total Cost (AC), and for a monopoly firm at equilibrium, Price equals Marginal Cost (P = MC).'",
+          "om": "Hubannoo Dogoggoraa #1: 'Dhaabbanni perfectly competitive tokko yeroo gabaabaa keessatti gatiin P Average Total Cost (AC) gadi yoo ta'e battalumatti daldala cufa (shuts down); akkasumas Monopoly keessatti P = MC dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'አንድ የPerfectly competitive ድርጅት በአጭር ጊዜ ውስጥ የገበያ ዋጋ P ከAverage Total Cost (AC) በታች ከወረደ ወዲያውኑ ሥራውን ይዘጋል፤ እንዲሁም በMonopoly ውስጥ P = MC ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) Page 80 explicitly states: *'The firm will NOT stop production simply because AC exceeds price in the short run!'* If **min AVC < P < AC**, the firm continues producing to cover its variable costs and part of fixed costs; it shuts down ONLY when **P < min AVC**! (2) At equilibrium, **ALL firms** (both competitive and monopoly) equate **MR = MC**, NOT P = MC! Only in perfect competition does P = MR = MC; in monopoly, **P = AR > MR = MC**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Fuulli 80 ifatti: Yoo **min AVC < P < AC** ta'e dhaabbatichi kasaaraa xiqqeessuuf oomisha itti fufa; kan cufu yeroo **P < min AVC** ta'u qofaadha! (2) Monopoly keessatti **P = AR > MR = MC** dha (P = MC kan ta'u Perfect Competition qofa keessatti)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) ገጽ 80 በግልጽ እንደሚያስቀምጠው፦ **min AVC < P < AC** ከሆነ ድርጅቱ ኪሳራውን ለመቀነስ ማምረቱን ይቀጥላል፤ የሚዘጋው **P < min AVC** ሲሆን ብቻ ነው! (2) በMonopoly ውስጥ **P = AR > MR = MC** ነው (P = MC የሚሆነው በPerfect Competition ውስጥ ብቻ ነው)!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Shutdown Rule, Monopoly Sources & Oligopoly Feature",
+        "prompt": {
+          "en": "(1) State the FOC, SOC, breakeven condition, and shutdown point for a perfectly competitive firm. (2) List the 4 sources of monopoly power. (3) What is the #1 distinguishing feature of an oligopoly market?",
+          "om": "(1) Dhaabbata perfectly competitive'f FOC, SOC, breakeven fi shutdown point himi. (2) Maddoota monopoly 4n tarreessi. (3) Amalli addaa #1 Oligopoly maali?",
+          "am": "(1) ለPerfectly competitive ድርጅት FOC, SOC, Breakeven እና Shutdown point ጥቀስ። (2) 4ቱን የሞኖፖሊ ምንጮች ዘርዝር። (3) የOligopoly ዋነኛ መለያ ባህሪ ምንድን ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **FOC:** MR = MC (P = MC); **SOC:** MC is rising (dMC/dQ > 0); **Breakeven:** P = min AC; **Shutdown point:** P = min AVC (shut down if P < min AVC).\n(2) **Legal restrictions**, **control over key raw materials**, **efficiency / economies of scale (natural monopoly)**, and **patent rights**.\n(3) **Mutual interdependence** among the few dominant firms!",
+          "om": "✅ (1) **FOC:** MR = MC (P = MC); **SOC:** dMC/dQ > 0; **Breakeven:** P = min AC; **Shutdown point:** P = min AVC.\n(2) **Legal restriction**, **Control over raw materials**, **Economies of scale (Natural monopoly)**, fi **Patent rights**.\n(3) **Mutual interdependence**!",
+          "am": "✅ (1) **FOC፦** MR = MC (P = MC)፤ **SOC፦** dMC/dQ > 0፤ **Breakeven፦** P = min AC፤ **Shutdown point፦** P = min AVC።\n(2) **ሕጋዊ ገደብ**፣ **ቁልፍ ጥሬ ዕቃዎችን መቆጣጠር**፣ **Economies of scale (Natural monopoly)** እና **Patent rights**።\n(3) **እርስ በርስ መደጋገፍ (Mutual interdependence)**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

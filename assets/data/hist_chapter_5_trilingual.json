@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "HIST 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 5: Politics, Economy & Socio-Cultural Processes (Early 16th to End of 18th C.)",
+      "om": "Kutaa 5: Siyaasa, Dinagdee fi Hawaasummaa (Jalqaba Jaarraa 16ffaa hanga Dhuma Jaarraa 18ffaa)",
+      "am": "ክፍል 5፡ ፖለቲካዊ፣ ኢኮኖሚያዊ እና ማኅበራዊ ሂደቶች (ከ16ኛው ክ/ዘ መጀመሪያ እስከ 18ኛው ክ/ዘ መጨረሻ)"
+    },
+    "mission": {
+      "en": "Master the Wars between the Christian Kingdom and Adal under Imam Ahmad Gragn (Shimbra Kure 1529 to Woina-Dega 1543, Portuguese & Ottoman involvement), Jesuit Intervention & Religious Controversies (Oviedo, Paez, Mendez, Za-Dengel, Susenyos's 1632 abdication & Fasiledes's Closed-Door Policy), Population Movements (Afar, Somali, Argoba, and the Oromo Population Movement 1522-1618, Gadaa Grades, Guddifachaa & Moggaasaa), Southern/Western States (Gedeo, Sidama, Kambata, Hadiya, Konso, Harar, Kafa, Wolayta), the Gondarine Period (1636-1769), and Zemene Mesafint / Era of Princes (1769-1855) & Yejju Dynasty.",
+      "om": "Waraana Mootummaa Kiristaanaa fi Adal (Imam Ahmad Gragn: Shimbra Kure 1529 hanga Woina-Dega 1543), Giddu-galamummaa Jesuit (Susenyos fi Imaammata Balbala Cufaa Fasiledes), Sochii Ummataa (Afar, Somali, Argoba fi Oromoo 1522-1618, Sadarkaalee Gadaa, Guddifachaa fi Moggaasaa), Mootummoota Kibbaa fi Dhihaa (Kafa, Wolayta, Sidama, Harar), Bara Gondar (1636-1769), fi Zemene Mesafint (1769-1855) sirriitti hubadhu.",
+      "am": "የክርስቲያኑ መንግሥትና የአዳል ጦርነት (አህመድ ግራኝ፦ ከሽምብራ ኩሬ 1529 እስከ ወይና ደጋ 1543)፣ የኢየሱሳውያን (Jesuits) ጣልቃ ገብነት (ሱሰንዮስ እና የፋሲለደስ ዝግ በር ፖሊሲ)፣ የሕዝብ እንቅስቃሴዎች (አፋር፣ ሶማሊ፣ አርጎባ እና የኦሮሞ ሕዝብ እንቅስቃሴ 1522-1618፣ የገዳ እርከኖች፣ ጉዲፈቻ እና ሞጋሳ)፣ የደቡብና ምዕራብ መንግሥታት (ካፋ፣ ወላይታ፣ ሲዳማ፣ ሐረር)፣ የጎንደር ዘመን (1636-1769) እና ዘመነ መሳፍንትን (1769-1855) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Look at the Haramaya History Exam paper in Sources 1504-1513: Over 60% of the entire paper comes directly from Unit 5! Including the entire 10-question Matching section (Elleni, Libne Dingil, Bati Del Wanbera, Ze-Dingil, Seble-Wongel, Gelawdewos, Susenyos, Mintewab, Wubit Amito, Iyoas), Gadaa grades (Luba = Q20), Enarya/Kafa's Mikretcho council (Q4), Jesuit mission of 1557 (Q21), Susenyos's abdication in 1632 (Q17), Ras Mikael Sehul (Q22), and the features of Zemene Mesafint (Q16)!",
+      "om": "Waraqaa Qormaata Seenaa Yuunivarsiitii Haramaayaa (Sources 1504-1513) ilaali: Qormaaticha keessaa %60 ol kallattiin Kutaa 5 kana irraa ba'e! Kutaa Matching 1-10 guutuu (Elleni, Libne Dingil, Bati Del Wanbera, Ze-Dingil, Seble-Wongel, Gelawdewos, Susenyos, Mintewab, Wubit Amito, Iyoas), sadarkaa Luba (Q20), Mikretcho (Q4), Jesuit (Q21), Susenyos (Q17), Ras Mikael Sehul (Q22), fi Zemene Mesafint (Q16)!",
+      "am": "የሐረማያ ዩኒቨርሲቲ የታሪክ ፈተና ወረቀትን (Sources 1504-1513) ተመልከት፦ ከፈተናው ከ60% በላይ በቀጥታ ከክፍል 5 የወጣ ነው! ሙሉውን የ10 ጥያቄ ማዛመድ (እሌኒ፣ ልብነ ድንግል፣ ባቲ ድል ወምበራ፣ ዘድንግል፣ ሰብለ ወንጌል፣ ገላውዴዎስ፣ ሱሰንዮስ፣ ምንትዋብ፣ ውቢት አሚቶ፣ ኢዮአስ)፣ የሉባ እርከን (Q20)፣ ሚክሬቾ (Q4)፣ ኢየሱሳውያን (Q21)፣ የሱሰንዮስ ሥልጣን መልቀቅ (Q17)፣ ራስ ሚካኤል ስሁል (Q22) እና ዘመነ መሳፍንት (Q16)!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "⚔️",
+        "title_en": "1. Adal-Christian Wars (1529-1543), Jesuit Interlude & Fasiledes's Closed-Door Policy",
+        "title_om": "1. Waraana Adal fi Kiristaanaa (1529-1543), Jesuit fi Imaammata Balbala Cufaa Fasiledes",
+        "title_am": "1. የአዳልና የክርስቲያን ጦርነቶች (1529-1543)፣ ኢየሱሳውያን እና የፋሲለደስ ዝግ በር ፖሊሲ"
+      },
+      {
+        "icon": "🛡️",
+        "title_en": "2. Gadaa System (10 Grades, Luba) & Oromo Population Movement (1522-1618: Guddifachaa & Moggaasaa)",
+        "title_om": "2. Sirna Gadaa (Sadarkaalee 10n, Luba) fi Sochii Ummata Oromoo (1522-1618: Guddifachaa fi Moggaasaa)",
+        "title_am": "2. የገዳ ሥርዓት (10 እርከኖች፣ ሉባ) እና የኦሮሞ ሕዝብ እንቅስቃሴ (1522-1618፦ ጉዲፈቻ እና ሞጋሳ)"
+      },
+      {
+        "icon": "🏛️",
+        "title_en": "3. States in Southern, Western & Eastern Regions (Sidama, Kambata, Konso, Harar, Kafa, Wolayta)",
+        "title_om": "3. Mootummoota Kibbaa, Dhihaa fi Bahaa (Sidama, Kambata, Konso, Harar, Kafa, Wolayta)",
+        "title_am": "3. የደቡብ፣ ምዕራብና ምሥራቅ መንግሥታት (ሲዳማ፣ ከምባታ፣ ኮንሶ፣ ሐረር፣ ካፋ፣ ወላይታ)"
+      },
+      {
+        "icon": "🏰",
+        "title_en": "4. Gondarine Period (1636-1769), Zemene Mesafint (1769-1855) & The Yejju Dynasty",
+        "title_om": "4. Bara Gondar (1636-1769), Zemene Mesafint (1769-1855) fi Bulchiinsa Yejju",
+        "title_am": "4. የጎንደር ዘመን (1636-1769)፣ ዘመነ መሳፍንት (1769-1855) እና የየጁ ሥርወ-መንግሥት"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Exam Q17, Q20 & Q22, Sources 1506 & 1508!)",
+      "question": {
+        "en": "Solve these three verbatim Haramaya University History Exam questions:\n• Q17: Why did Emperor Susenyos abdicate his throne in favor of his son, Fasiladas, in 1632?\n• Q20: Which one of the following Gadaa grades consists of leaders of the Gadaa government?\n• Q22: Who was invited to come to Gondar from Tigray by Empress Mintewab to counter the growing power of the Wollo Oromo in the royal court?",
+        "om": "Gaaffilee Qormaata Seenaa Yuunivarsiitii Haramaayaa sadan kana furi:\n• Q17: Atse Susenyos bara 1632 maaliif aangoo isaa ilma isaa Fasiladas'f gadhiise?\n• Q20: Sadarkaalee Gadaa keessaa kamtu hoggantoota mootummaa Gadaa of keessaa qaba?\n• Q22: Humna Oromoo Walloo mana mootummaa Gondar keessatti cimaa dhufe mormuuf Itege Mintewab eenyuun Tigraay irraa waamte?",
+        "am": "ከሐረማያ ዩኒቨርሲቲ የታሪክ ፈተና የተወሰዱትን ሦስት ጥያቄዎች ፍታ፦\n• Q17፦ አፄ ሱሰንዮስ በ1632 ለምን ዙፋናቸውን ለልጃቸው ለፋሲለደስ ለቀቁ?\n• Q20፦ ከሚከተሉት የገዳ እርከኖች ውስጥ የገዳ መንግሥት መሪዎችን የያዘው የቱ ነው?\n• Q22፦ በጎንደር ቤተ-መንግሥት እያደገ የመጣውን የወሎ ኦሮሞ ኃይል ለመቋቋም እቴጌ ምንትዋብ ከትግራይ ማንን ጠሩ?"
+      },
+      "options": [
+        "A) Q17: Conflict between Susenyos and the Jesuits; Q20: Folle; Q22: Dejazmach Kassa Hailu",
+        "B) Q17: The existing controversies and bloody rebellions against his Catholic religious policy (A); Q20: Luba (B); Q22: Ras Mikael Sehul (B)!",
+        "C) Q17: His attempt to exercise democracy; Q20: Qondala; Q22: Ras Bitewoded Wolde Le'ul",
+        "D) Q17: To defeat Ahmad Gragn; Q20: Raba; Q22: Takla-Haymanot II"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Q17 (`A`):** Susenyos converted to Catholicism (1612) and declared it the state religion (1622) to consolidate power, NOT to defeat Ahmad Gragn (who died in 1543!). Afonso Mendez's radical Catholic reforms provoked massive peasant and noble rebellions, forcing Susenyos to abdicate in 1632 in favor of his son **Fasiledes**!\n2. **Q20 (`B — Luba`):** The 6th Gadaa grade (**Luba**, ages 41–48) is the ruling executive grade that leads the Gadaa government for 8 years!\n3. **Q22 (`B — Ras Mikael Sehul`):** After the death of her brother Ras Bitwaded Walda Le'ul (1767), Empress Mentewab invited **Ras Mikael Sehul** of Tigray to counter her daughter-in-law **Wubit Amito (Bersabeh)** and her Wallo Oromo relatives; Mikael Sehul then assassinated King **Iyoas** in 1769, triggering the **Zemene Mesafint**!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Q17 (`A`):** Susenyos amantii Kaatoolikii amantii mootummaa gochuun labsuu isaatiin fincilli guddaan waan ka'eef bara 1632 ilma isaa **Fasiledes**'f aangoo gadhiise!\n2. **Q20 (`B — Luba`):** Sadarkaan 6ffaa (**Luba**, waggaa 41–48) sadarkaa hoggantoota mootummaa Gadaati!\n3. **Q22 (`B — Ras Mikael Sehul`):** Itege Mintewab dhiibbaa **Wubit Amito** fi Oromoo Walloo ittisuuf **Ras Mikael Sehul** Tigraay irraa waamte; innis bara 1769 Mootii **Iyoas** ajjeesuun **Zemene Mesafint** jalqabsiise!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **Q17 (`A`)፦** ሱሰንዮስ ካቶሊክን የመንግሥት ሃይማኖት በማድረጉ የተነሳውን ከፍተኛ ሕዝባዊ አመጽና ደም መፋሰስ ለማስቆም በ1632 ዙፋኑን ለልጁ ለ**ፋሲለደስ** ለቀቀ!\n2. **Q20 (`B — Luba`)፦** 6ኛው የገዳ እርከን (**ሉባ / Luba**፣ ዕድሜ 41–48) የገዳ መንግሥት መሪዎች የሚገኙበት እርከን ነው!\n3. **Q22 (`B — Ras Mikael Sehul`)፦** እቴጌ ምንትዋብ የምራቷን የ**ውቢት አሚቶ (ቤርሳቤህ)** እና የወሎ ኦሮሞዎችን ተጽዕኖ ለመቋቋም **ራስ ሚካኤል ስሁልን** ከትግራይ ጠራች፤ እርሱም በ1769 ንጉሥ **ኢዮአስን** በመግደል **ዘመነ መሳፍንትን** አስጀመረ!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "hist_ch5_l1",
+        "title": {
+          "en": "Lesson 1: Adal-Christian Wars (1529-1543), Jesuit Intervention & Closed-Door Policy",
+          "om": "Barnoota 1: Waraana Adal fi Kiristaanaa (1529-1543), Jesuit fi Imaammata Balbala Cufaa",
+          "am": "ትምህርት 1፡ የአዳልና የክርስቲያን ጦርነቶች (1529-1543)፣ ኢየሱሳውያን እና የዝግ በር ፖሊሲ"
+        },
+        "real_life_hook": {
+          "en": "Every single figure in the 10-question Matching section of the Haramaya History Exam (Sources 1505 & 1510) comes from this lesson and Lesson 4! Let's master all 10 matches right now:\n1. **Elleni** ➔ **F** (Mother and regent of Libne Dingil who played a major role in medieval politics).\n2. **Libne Dingil** ➔ **I** (Defeated by Ahmad Gragn at the Battle of Shimbra Kure in 1529).\n3. **Bati Del Wanbera** ➔ **H** (Wife of Imam Ahmad and daughter of Emir Mahfuz who encouraged her husband to avenge her father's death).\n4. **Ze Dingil** ➔ **C** (The first Christian monarch who agreed to secretly convert to Catholicism, r. 1603-1604).\n5. **Seble-Wongel** ➔ **G** (Queen mother who advised Gelawdewos and the Portuguese to prepare and march to Woyna-Dega).\n6. **Gelawdewos** ➔ **J** (Killed in 1559 by the Sultanate of Adal led by Emir Nur ibn al-Waazir Mujahid; author of *Confession of Faith*).\n7. **Susenyos** ➔ **A** (Officially announced Catholicism as the state religion in Ethiopia in 1622).\n8. **Mintewab** ➔ **B** (Dominant woman in Gondarine court politics from 1728 to 1768).\n9. **Wubit Amito** ➔ **D** (Wife of Iyasu II representing the growing power of Wollo Oromo in the Gondarine court).\n10. **Iyoas** ➔ **E** (His assassination in 1769 by Ras Mikael Sehul marked the onset of Zemene Mesafint)!",
+          "om": "Gaaffileen Matching 1–10 Qormaata Seenaa Yuunivarsiitii Haramaayaa (Sources 1505 & 1510) hundi barnoota kana keessaa ba'an:\n1. **Elleni** ➔ **F** | 2. **Libne Dingil** ➔ **I** (Shimbra Kure 1529) | 3. **Bati Del Wanbera** ➔ **H** (haadha warraa Imam Ahmad, intala Mahfuz) | 4. **Ze Dingil** ➔ **C** (mootii jalqabaa dhoksaan Kaatoolikii fudhate) | 5. **Seble-Wongel** ➔ **G** (Woyna-Dega) | 6. **Gelawdewos** ➔ **J** (bara 1559 Amir Nur'n ajjeefame) | 7. **Susenyos** ➔ **A** (bara 1622 Kaatoolikii amantii mootummaa godhe) | 8. **Mintewab** ➔ **B** (1728-1768) | 9. **Wubit Amito** ➔ **D** (haadha warraa Iyasu II) | 10. **Iyoas** ➔ **E** (duuti isaa 1769 Zemene Mesafint jalqabsiise)!",
+          "am": "በሐረማያ የታሪክ ፈተና ላይ የወጡት 10ሩም የማዛመድ ጥያቄዎች (Sources 1505 & 1510) መልሶች፦\n1. **እሌኒ** ➔ **F** | 2. **ልብነ ድንግል** ➔ **I** (በ1529 በሽምብራ ኩሬ በአህመድ ግራኝ የተሸነፈ) | 3. **ባቲ ድል ወምበራ** ➔ **H** (የኢማም አህመድ ባለቤትና የማህፉዝ ልጅ) | 4. **ዘድንግል** ➔ **C** (በድብቅ ካቶሊክን የተቀበለ የመጀመሪያው ንጉሥ) | 5. **ሰብለ ወንጌል** ➔ **G** (ወይና ደጋ) | 6. **ገላውዴዎስ** ➔ **J** (በ1559 በአሚር ኑር የተገደለ) | 7. **ሱሰንዮስ** ➔ **A** (በ1622 ካቶሊክን የመንግሥት ሃይማኖት ያደረገ) | 8. **ምንትዋብ** ➔ **B** (1728-1768) | 9. **ውቢት አሚቶ** ➔ **D** (የኢያሱ 2ኛ ባለቤት) | 10. **ኢዮአስ** ➔ **E** (በ1769 መገደሉ የዘመነ መሳፍንት መጀመሪያ ሆነ)!"
+        },
+        "key_points": [
+          {
+            "badge": "⚔️ 5.1–5.2 Adal-Christian Wars (1529-1543) & The Jesuit Interlude (Pages 84–91)",
+            "en": "• **Imam Ahmad ibn Ibrahim al-Ghazi ('Gragn', 1506-1543):** United warring Afar, Somali, and Harari pastoralists experiencing demographic and grazing pressure with the ideological banner of Jihad. Refused tribute in 1527 and defeated **Emperor Lebne-Dengel (r. 1508-1540)** at the **Battle of Shimbra Kure (1529)** near Mojo due to superior mobility, unified command, and logistics (chronicled by Yemeni eyewitness **Shihab ad-Din** in *Futuh al-Habasha*).\n• **Portuguese & Ottoman Intervention:** In January 1541, **400 Portuguese matchlockmen** led by **Christopher da Gama** arrived to aid Lebne-Dengel's successor **Gelawdewos (r. 1540-1559)**; Christopher was defeated and beheaded at Wofla (Aug 1542) after Ottoman authorities sent Ahmad 200 musketeers and 10 cannons. Guided by Queen Mother **Seble-Wongel**, Gelawdewos defeated and killed Imam Ahmad at the **Battle of Woina-Dega (Feb 25, 1543)** near Lake Tana.\n• **Consequences of the War (HU Exam Q18 = A is FALSE!):** Both the Christian Kingdom and the Sultanate of Adal were **exhausted and weakened** (the Christian kingdom did NOT emerge stronger!), facilitating the rapid success of the Oromo population movement and cultural/ethnic interaction. In 1559, **Emir Nur ibn Mujahid** (who built the **Jegol wall** around Harar) killed Gelawdewos in battle.\n• **Jesuit Mission (1557-1632):** Led by Bishop **Andreas de Oviedo** (1557) to promote Catholic **Dyophysite** theology against EOC **Monophysite (Tewahedo)** doctrine. **Gelawdewos** refuted them in his *Confession of Faith*. Later, Spanish Jesuit **Pedro Paez** converted **Za-Dengel** (secretly) and **Susenyos (r. 1607-1632)** (publicly in 1612; state religion in 1622). **Afonso Mendez**'s harsh decrees triggered bloody peasant revolts, forcing Susenyos to abdicate in 1632.\n• **Emperor Fasiledes (r. 1632-1667):** Restored Orthodox Tewahedo, expelled the Jesuits, founded **Gondar (1636)**, and instituted the **'Closed-Door Policy'** (allying with Ottoman Pashas at Suakin and Massawa and Yemen to block Europeans until the 19th C., except French doctor **Charles Jacques Poncet** in 1700 and Scottish traveler **James Bruce** in 1769).",
+            "om": "• **Imam Ahmad Gragn (1529-1543):** Bara 1529 **Waraana Shimbra Kure** irratti Lebne-Dengel mo'ate (kitaaba *Futuh al-Habasha* kan **Shihab ad-Din** barreesse keessatti ibsame). Bara 1541 waraanni Portugal 400 **Christopher da Gama** dhaan durfamu dhufe; Gurraandhala 25, 1543 **Waraana Woina-Dega** irratti Gelawdewos Imam Ahmad ajjeese.\n• **Bu'aa Waraanaa (Q18 = A Soba):** Mootummaan Kiristaanaa fi Adal lamaanuu ni dadhaban; kunis sochii ummata Oromoof haala mijeesse.\n• **Jesuits fi Fasiledes:** **Gelawdewos** kitaaba *Confession of Faith* barreessee Jesuit morme. **Susenyos** bara 1622 Kaatoolikii amantii mootummaa godhe; fincila ummataatiin bara 1632 aangoo **Fasiledes**'f gadhiise. Fasiledes Jesuit ari'ee **Imaammata Balbala Cufaa (Closed-Door Policy)** hordofe.",
+            "am": "• **ኢማም አህመድ ኢብን ኢብራሂም ('ግራኝ'፣ 1529-1543)፦** በ1529 በ**ሽምብራ ኩሬ ጦርነት** ልብነ ድንግልን አሸነፈ (በየመናዊው **ሺሀብ አድ-ዲን** *ፉቱህ አል-ሀበሻ* ተመዝግቧል)። በ1541 በ**ክሪስቶፈር ዳ ጋማ** የተመሩ 400 የፖርቹጋል ወታደሮች መጡ፤ የካቲት 25, 1543 በ**ወይና ደጋ ጦርነት** ገላውዴዎስ ኢማም አህመድን አሸነፈ።\n• **የጦርነቱ ውጤቶች (Q18 = A ሐሰት ነው!)፦** የክርስቲያኑ መንግሥትም ሆነ የአዳል ሡልጣኔት ተዳከሙ፤ ይህም ለኦሮሞ ሕዝብ እንቅስቃሴ መሳካት ምቹ ሁኔታ ፈጠረ።\n• **ኢየሱሳውያን እና ፋሲለደስ፦** **ገላውዴዎስ** *አንቀጸ ሃይማኖት (Confession of Faith)* በተባለው ድርሰቱ ኢየሱሳውያንን ተከራከረ። **ሱሰንዮስ** በ1622 ካቶሊክን የመንግሥት ሃይማኖት አደረገ፤ በተነሳው አመጽ በ1632 ለልጁ ለ**ፋሲለደስ** ዙፋኑን ለቀቀ። ፋሲለደስ ኢየሱሳውያንን አባርሮ **የዝግ በር ፖሊሲ (Closed-Door Policy)** ተከተለ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Exam T/F Q5 & Q7, Source 1505): (1) *'The battle of Shimbra Kure was fought between Amde Tsiyon and Ahmad Gragn in 1329'* ➔ **FALSE** (fought between **Lebne-Dengel** and Ahmad Gragn in **1529**!); (2) *'Emperor Susenyos converted to Catholicism to secure arms to defeat Ahmad Gragn'* ➔ **FALSE** (Ahmad Gragn died in 1543, nearly 70 years before Susenyos converted in 1612!).",
+          "om": "🦅 Furtuu Qormaataa (Source 1505 T/F Q5 & Q7): (1) Waraanni Shimbra Kure bara **1529 Lebne-Dengel fi Ahmad Gragn** gidduutti geggeeffame (1329 Amde-Tsion miti ➔ **False**!); (2) Susenyos bara 1612 Kaatoolikii kan fudhate Ahmad Gragn (kan 1543 du'e!) mo'achuuf miti (➔ **False**!).",
+          "am": "🦅 የፈተና ቁልፍ (Source 1505 T/F Q5 & Q7)፦ (1) የሽምብራ ኩሬ ጦርነት የተካሄደው በ**1529 በልብነ ድንግል እና በአህመድ ግራኝ** መካከል ነው (በ1329 በዐምደ ጽዮን አይደለም ➔ **False**!)፤ (2) ሱሰንዮስ በ1612 ወደ ካቶሊክ የተቀየረው በ1543 የሞተውን አህመድ ግራኝን ለማሸነፍ አልነበረም (➔ **False**!)።"
+        }
+      },
+      {
+        "lesson_id": "hist_ch5_l2",
+        "title": {
+          "en": "Lesson 2: Gadaa System, Oromo Population Movement (1522-1618) & Southern/Western Polities",
+          "om": "Barnoota 2: Sirna Gadaa, Sochii Ummata Oromoo (1522-1618) fi Mootummoota Kibbaa/Dhihaa",
+          "am": "ትምህርት 2፡ የገዳ ሥርዓት፣ የኦሮሞ ሕዝብ እንቅስቃሴ (1522-1618) እና የደቡብ/ምዕራብ መንግሥታት"
+        },
+        "real_life_hook": {
+          "en": "Organized under the Booranaa and Bareentuu confederacies, the Oromo fought 12 आठ-year Buttaa wars between 1522 (Melba) and 1618 (Mudana). Two powerful indigenous adoption mechanisms—Guddifachaa (fostering a child) and Moggaasaa (adopting non-Oromo clans into the gosa with full equal rights)—drove deep ethnic and cultural integration across Ethiopia and the Horn.",
+          "om": "Konfedereeshinii Booranaa fi Bareentuu jalatti gurmaa'uun, Oromoon bara 1522 (Malbaa) hanga 1618 (Muudanaa) tti waraana Buttaa 12 (waggaa 8-8n) gaggeesse. Sirnoonni **Guddifachaa** fi **Moggaasaa** saboota biroo mirga guutuudhaan gosa Oromootti makuun wal-itti makamuu guddaa uuman.",
+          "am": "በቦረና እና በባሬንቱ ኮንፌደሬሽኖች ተደራጅተው ከ1522 (መልባ) እስከ 1618 (ሙደና) 12 የቡታ ዘመቻዎችን አካሄዱ። ሁለቱ ነባር የማዋሃጃ ሥርዓቶች—**ጉዲፈቻ** እና **ሞጋሳ** (ኦሮሞ ያልሆኑ ነገዶችን በሙሉ እኩል መብት ወደ ጎሳ የመቀላቀል ሥርዓት)—ሰፊ የሕዝቦች ውህደት ፈጠሩ።"
+        },
+        "key_points": [
+          {
+            "badge": "🛡️ 5.3–5.5 Gadaa Grades, Oromo Movement & Southern/Western States (Pages 94–115)",
+            "en": "• **Features of the Gadaa System (HU Exam Q19 = C & Q20 = B):** Characterized by **periodic 8-year succession, elective leadership, power sharing, and Qixxee (equality)** (NEVER 'leadership for life'!). Women protected their socio-economic rights through the **Siiqqee** institution. The 10 Age Grades (8 years each) are: (1) *Dabballee* (0-8), (2) *Gaammee* (9-16), (3) *Foollee* (17-24, military training), (4) *Qondaala* (25-32, warrior class), (5) *Raaba-Doorii* (33-40, marriage/preparation), (6) **Luba (41-48 — ruling executive leadership grade!)**, and (7-10) *Yuba I–IV* (49-80, senior advisors).\n• **Gadaa Officials:** **Abbaa Bokkuu / Abbaa Gadaa Fiixee** (Head of State/Executive), **Abbaa Caffee / Abbaa Dubbii** (Speaker), **Abbaa Seeraa** (Memorizer of laws), **Abbaa Alangaa** (Judge), **Abbaa Duulaa** (Army Commander), **Abbaa Sa'aa** (Economy), and **Abbaa Muudaa** (Spiritual father of anointment).\n• **Integration Mechanisms (HU Exam T/F Q10 = True):** **Guddifachaa** (child adoption with full birth rights) and **Moggaasaa** (oath-based incorporation of non-Oromo individuals/clans into the *gosa* by the *Abbaa Gadaa*).\n• **Southern, Eastern & Western Polities (Pages 104–115):**\n  - **Gedeo:** Traditional governance system called **Baalle** (7 grades, 10-year period).\n  - **Sidama:** King (**Mote**), council of elders (**Songo**), ritual leader of peace (**Woma**), generation-set system (**Luwa** — 5 grades of 8 years), and moral code (**Seera / Halale**).\n  - **Kambata:** Coalesced c. 1550-1570 around Mount Hambericho; ruled by a king and the 7-clan **Hambericho Council**.\n  - **Konso:** Famous for intensive **stone-terraced agriculture**, walled villages (*Karati, Turo, Takati*), village council (**Hayyota**), and generation sets (**Xhelta**).\n  - **Emirate of Harar:** Dynasty founded in 1647 by **Emir Ali ibn Da'ud** in cooperation with the Oromo; occupied by Egypt (1875-1885) and incorporated by Menelik II after the Battle of **Chalanqo (Jan 6, 1887)**.\n  - **Enarya & Kafa (HU Exam Q4 = D):** Ruled by a divine king (**Hinnare-tato** in Enarya; **Tato** in Kafa, Minjo dynasty centered at **Bonga**), where real power rested with a 7-member council of advisors called **Mikretcho** (Kafa also dug deep defensive trenches called **Kuripo**).\n  - **Wolayta:** Ruled by **Kawo** (king) with council **Ballimalla** under the **Wolayta-Malla** and **Tigre** dynasties until **Kawo Tona**'s defeat in 1894.",
+            "om": "• **Sirna Gadaa (Q19 = C, Q20 = B):** Waggaa 8-8n aangoo wal-harkaa fuudha (hoggansa umurii guutuu MITI!). Sadarkaan 6ffaan (**Luba**, waggaa 41-48) mootummaa Gadaa hooggana. Dubartoonni mirga isaanii dhaabbata **Siiqqee** tiin eeggatu.\n• **Guddifachaa fi Moggaasaa (T/F Q10 = True):** Saboota Oromoo hin taane mirga guutuudhaan gara gosaatti maku.\n• **Mootummoota Kibbaa fi Dhihaa:**\n  - **Gedeo:** Sirna **Baalle** | **Sidama:** Mootii (**Mote**), mana maree (**Songo**), abbaa nagaa (**Woma**), **Luwa** fi **Seera/Halale**.\n  - **Kambata:** **Hambericho Council** | **Konso:** Daagaa dhagaa (**terracing**), **Hayyota** fi **Xhelta**.\n  - **Emirate of Harar:** Bara 1647 **Emir Ali ibn Da'ud** hundeesse.\n  - **Enarya fi Kafa (Q4 = D):** Mootii (**Tato**), garuu aangoon dhugaa mana maree **Mikretcho** harka ture!\n  - **Wolayta:** Mootii (**Kawo**) fi hidda **Wolayta-Malla** fi **Tigre**.",
+            "am": "• **የገዳ ሥርዓት (Q19 = C, Q20 = B)፦** በየ8 ዓመቱ በምርጫ ሥልጣን የሚተላለፍበት ሥርዓት ነው (የዕድሜ ልክ አመራር አይደለም!)። 6ኛው እርከን (**ሉባ / Luba**፣ ዕድሜ 41-48) የገዳ መንግሥትን ይመራል። ሴቶች መብታቸውን በ**ሲቄ (Siiqqee)** ተቋም ያስከብራሉ።\n• **ጉዲፈቻ እና ሞጋሳ (T/F Q10 = True)፦** ኦሮሞ ያልሆኑ ማኅበረሰቦችን በሙሉ መብት ወደ ጎሳ የማዋሃጃ ሥርዓቶች።\n• **የደቡብና ምዕራብ መንግሥታት፦**\n  - **ጌዴኦ፦** **ባሌ (Baalle)** | **ሲዳማ፦** ንጉሥ (**Mote**)፣ የሽማግሌዎች ምክር ቤት (**Songo**)፣ የሰላምና የባሕል መሪ (**Woma**)፣ **ሉዋ (Luwa)** እና **ሴራ/ሀላሌ**።\n  - **ከምባታ፦** **የሀምበሪቾ ምክር ቤት** | **ኮንሶ፦** የድንጋይ እርከን ግብርና (**terracing**)፣ **ሀዮታ** እና **ኸልታ**።\n  - **የሐረር ኤሚሬት፦** በ1647 በ**አሚር አሊ ኢብን ዳውድ** ተመሠረተ።\n  - **ኢናርያ እና ካፋ (Q4 = D)፦** ንጉሡ (**Tato**) ሲሆን፣ እውነተኛው ሥልጣን ግን **ሚክሬቾ (Mikretcho)** በሚባለው ምክር ቤት እጅ ነበር!\n  - **ወላይታ፦** ንጉሡ (**Kawo**)፤ በ**ወላይታ-ማላ** እና **ትግሬ** ሥርወ-መንግሥታት ተመራ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Exam Q15, Source 1508): In early modern/medieval Ethiopia, the renowned rationalist philosophical work (*Hatata*) belongs to **Zara Ya'iqob** (the 17th-century philosopher of Aksum/Enfranz, NOT to be confused with the 15th-century Emperor Zara-Yaqob — Answer = **D. Zara Ya'iqob**!).",
+          "om": "🦅 Furtuu Qormaataa (Source 1508 Q15): Hojiin falaasamaa beekamaan (*Hatata*) kan falaasamaa jaarraa 17ffaa **Zara Ya'iqob (D)** ti!",
+          "am": "🦅 የፈተና ቁልፍ (Source 1508 Q15)፦ በኢትዮጵያ የታወቀው የፍልስፍና ሥራ (*ሐተታ*) የ17ኛው ክ/ዘመን ፈላስፋ የ**ዘርዓ ያዕቆብ (D)** ነው!"
+        }
+      },
+      {
+        "lesson_id": "hist_ch5_l3",
+        "title": {
+          "en": "Lesson 3: The Gondarine Period (1636-1769), Zemene Mesafint (1769-1855) & Yejju Dynasty",
+          "om": "Barnoota 3: Bara Gondar (1636-1769), Zemene Mesafint (1769-1855) fi Bulchiinsa Yejju",
+          "am": "ትምህርት 3፡ የጎንደር ዘመን (1636-1769)፣ ዘመነ መሳፍንት (1769-1855) እና የየጁ ሥርወ-መንግሥት"
+        },
+        "real_life_hook": {
+          "en": "Founded as a permanent capital by Emperor Fasiledes in 1636, Gondar reached its golden age under its first three emperors—Fasiledes, Yohannes I, and Iyasu I ('the Great')—before descending into 'Byzantine politics' (coups and poisonings) and finally collapsing into the Zemene Mesafint (1769-1855) when Ras Mikael Sehul assassinated King Iyoas.",
+          "om": "Bara 1636 Atse Fasiledes'n magaalaa guddittii dhaabbataa taatee kan hundeeffamte Gondar, mootota jalqabaa sadii (Fasiledes, Yohannes I, fi Iyasu I) jalatti sadarkaa olaanaarra geesse. Booda garuu shira siyaasaa ('Byzantine politics') keessa galtee, bara 1769 ajjeefamuu Iyoas booda gara Zemene Mesafint (1769-1855) tti kufte.",
+          "am": "በ1636 በአፄ ፋሲለደስ ቋሚ ዋና ከተማ ሆና የተቆረቆረችው ጎንደር፣ በመጀመሪያዎቹ ሦስት ነገሥታት (ፋሲለደስ፣ ዮሐንስ 1ኛ እና ኢያሱ 1ኛ 'ታላቁ') ዘመን ከፍተኛ የሥልጣኔ ደረጃ ላይ ደረሰች። በኋላ ግን በቤተ-መንግሥት ሴራ ('Byzantine politics') ተዳክማ፣ በ1769 በንጉሥ ኢዮአስ መገደል ወደ ዘመነ መሳፍንት (1769-1855) ገባች።"
+        },
+        "key_points": [
+          {
+            "badge": "🏰 5.6 Gondarine Reforms, Yejju Dynasty & Zemene Mesafint Features (Pages 117–123)",
+            "en": "• **Gondarine Golden Age (1636-1706):**\n  - **Fasiledes (r. 1632-1667):** Founded Gondar (1636), built Fasil Gemb, established a new royal prison at **Amba Wahni**, and enforced the Closed-Door Policy.\n  - **Yohannes I (r. 1667-1682):** Established **Addis Alem** as a separate residential quarter for Muslims and Beta Israel.\n  - **Iyasu I 'the Great' (r. 1682-1706):** Revised the *Fetha Negest*, reformed taxes/customs, introduced land measurement in Begemder, and was assassinated in 1706 by a faction led by his son Takla-Haymanot I—ushering in **'Byzantine politics'**.\n• **Empress Mentewab (1728-1768) & The Onset of Zemene Mesafint (1769):** Mentewab (who built **Qusquam Palace**) and her brother **Walda Le'ul** dominated the reigns of her son **Bakaffa's** heirs, **Iyasu II** and **Iyoas**. Challenged by Iyasu II's Wallo Oromo wife **Wubit Amito (Bersabeh)**, Mentewab summoned **Ras Mikael Sehul** of Tigray, who assassinated **Iyoas** in 1769.\n• **Yejju (Wara Sheh) Dynasty (1786-1853):** Founded by **Ali Gwangul (Ali I / Ali Talaq)** in 1786 with its capital at **Debre-Tabor**; reached its zenith under **Ras Gugsa Marso (r. 1803-1825)**, followed by Yimam, Marye, and **Ras Ali II (r. 1831-1853)**.\n• **Main Features of Zemene Mesafint (1769-1855 — HU Exam Short Answer Q1 & MCQ Q16):**\n  1. Collapse of effective central royal authority; Gondarine emperors remained **puppet kings** (the monarchy was NOT completely abolished — Q16 = C!).\n  2. Constant civil wars among regional warlords (Tigray, Simen, Begemder, Lasta, Yejju, Wallo, Gojjam; while Shawa remained largely autonomous) to become *Ras Bitwaded* (guardian of the puppet king).\n  3. Hegemony of the **Yejju Oromo lords** over northern Ethiopia from Debre-Tabor.\n  4. Sharp doctrinal divisions within the EOC: **Tewahedo / Karra** (one birth — Tigray & Lasta), **Qibat / Unction** (two births — Gojjam), and **Sost Lidet / Ye-Tsega Lij** (three births — Gondar & Shawa).\n  5. Economic stagnation, peasant impoverishment from plundering soldiers, and the **end of the Closed-Door Policy**.",
+            "om": "• **Mootota Gondar 3n Jalqabaa:** **Fasiledes** (magaalaa Gondar 1636 fi mana hidhaa **Amba Wahni** hundeesse), **Yohannes I** (kutaa **Addis Alem** Muslimootaaf kaa'e), fi **Iyasu I** (*Fetha Negest* fooyyesse).\n• **Bulchiinsa Yejju (1786-1853):** **Ali Gwangul (Ali I)** bara 1786 magaalaa **Debre-Tabor** irratti hundeesse; **Ras Gugsa Marso (1803-1825)** jalatti sadarkaa olaanaarra ga'e.\n• **Amaloota Ijoo Zemene Mesafint (1769-1855 — Q16 = C):**\n  1. Mootonni Gondar maqaa qofaan (**puppet kings**) turan (mootummaan giddu-galeessaa guutummaatti hin haqamne!).\n  2. Goototni naannoo aangoo *Ras Bitwaded* ta'uuf wal-waraanan.\n  3. Olaantummaa bulchitoota **Yejju**.\n  4. Qoqqoodinsa amantii EOC: **Tewahedo/Karra** (Tigray & Lasta), **Qibat** (Gojjam), fi **Sost Lidet / Ye-Tsega Lij** (Gondar & Shawa).",
+            "am": "• **የጎንደር የመጀመሪያዎቹ 3 ነገሥታት፦** **ፋሲለደስ** (ጎንደርን በ1636 እና የ**አምባ ወህኒ** እስር ቤትን መሠረተ)፣ **ዮሐንስ 1ኛ** (**አዲስ ዓለም** የተባለ የተለየ ሰፈር ለሙስሊሞች ወሰነ)፣ እና **ኢያሱ 1ኛ** (*ፍትሐ ነገሥት*ን አሻሻለ)።\n• **የየጁ (ወረሼህ) ሥርወ-መንግሥት (1786-1853)፦** በ1786 በ**አሊ ጓንጉል (አሊ ታላቁ)** ዋና ከተማውን **ደብረ ታቦር** አድርጎ ተመሠረተ፤ በ**ራስ ጉግሣ መርሶ (1803-1825)** ከፍተኛ ደረጃ ላይ ደረሰ።\n• **የዘመነ መሳፍንት ዋና ዋና ባህሪያት (1769-1855 — Q16 = C)፦**\n  1. የነገሥታቱ ሥልጣን ተዳክሞ በስም ብቻ (**አሻንጉሊት ነገሥታት**) ቀሩ (ማዕከላዊው መንግሥት ሙሉ በሙሉ አልጠፋም!)።\n  2. የየአካባቢው መሳፍንት *ራስ ቢትወደድ* ለመሆን የእርስ በርስ ጦርነት አካሄዱ።\n  3. የ**የጁ መሳፍንት** የበላይነት።\n  4. የቤተ-ክርስቲያን የዶግማ ክፍፍል፦ **ተዋሕዶ/ካራ** (ትግራይና ላስታ)፣ **ቅባት** (ጎጃም) እና **ሦስት ልደት / የጸጋ ልጅ** (ጎንደርና ሸዋ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Contrast the two royal prisons: **Amba-Gishen** (established c. 1300 by Widim-Ra'ad in Medieval Amhara/Wallo; destroyed in 1540 by Imam Ahmad) vs. **Amba Wahni** (established in the 1630s by Emperor Fasiledes during the Gondarine Period)!",
+          "om": "🦅 Furtuu Qormaataa: Manneen hidhaa moototaa lamaan adda baasi: **Amba-Gishen** (bara 1300 Widim-Ra'ad'n hundeeffame) vs. **Amba Wahni** (bara Gondar keessa Fasiledes'n hundeeffame)!",
+          "am": "🦅 የፈተና ቁልፍ፦ ሁለቱን የነገሥታት እስር ቤቶች ለይ፦ **አምባ ግሸን** (በ1300 በውድም ረዓድ የተቋቋመ) እና **አምባ ወህኒ** (በጎንደር ዘመን በፋሲለደስ የተቋቋመ)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "hist_ch5_m1",
+        "claim": {
+          "en": "Myth: 'After defeating Imam Ahmad at Woina-Dega in 1543, the Christian Kingdom emerged stronger than ever before, and the Gadaa system featured leadership for life.'",
+          "om": "Hubannoo Dogoggoraa: 'Waraana Woina-Dega (1543) booda Mootummaan Kiristaanaa duraanii caalaa cimee ba'e; akkasumas Sirni Gadaa hoggansa umurii guutuu qaba.'",
+          "am": "የተሳሳተ ግንዛቤ፡ 'ከ1543ቱ የወይና ደጋ ጦርነት በኋላ የክርስቲያኑ መንግሥት ከመቼውም ጊዜ በላይ ተጠናክሮ ወጣ፤ እንዲሁም የገዳ ሥርዓት የዕድሜ ልክ አመራር ነበረው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Tested directly on HU Exam Q18 & Q19 (Source 1508)! (1) Both the Christian Kingdom and Adal were completely exhausted by the war, which allowed the Oromo population movement to expand rapidly! (2) Gadaa leadership rotated strictly every **8 years** among elected **Luba** officials—never for life!",
+          "om": "🔥 KIYYOON DIIGAMEERA (Q18 = A, Q19 = C): (1) Waraana Ahmad Gragn booda Mootummaan Kiristaanaas ta'e Adal garmalee dadhaban! (2) Sirna Gadaa keessatti aangoon waggaa **8** qofaaf tura malee umurii guutuu miti!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (Q18 = A, Q19 = C)፦ (1) ከአህመድ ግራኝ ጦርነት በኋላ ሁለቱም ወገኖች በشدት ተዳከሙ! (2) በገዳ ሥርዓት የሥልጣን ዘመን **8 ዓመት** ብቻ ነው እንጂ የዕድሜ ልክ አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Gadaa, Gondar & Zemene Mesafint",
+        "prompt": {
+          "en": "(1) Which Gadaa grade holds executive power, and what are Guddifachaa and Moggaasaa? (2) Who founded the Yejju dynasty and where was its capital? (3) Name the 3 EOC doctrinal sects during Zemene Mesafint and their regional strongholds.",
+          "om": "(1) Sadarkaan Gadaa aangoo mootummaa qabatu kami? Guddifachaa fi Moggaasaa maali? (2) Bulchiinsa Yejju eenyutu hundeesse? Magaalaan guddittiin isaa hoo? (3) Gareewwan amantii EOC 3n bara Zemene Mesafint fi naannoo isaanii himi.",
+          "am": "(1) የገዳ መንግሥትን የሚመራው እርከን የቱ ነው? ጉዲፈቻ እና ሞጋሳስ ምንድን ናቸው? (2) የየጁን ሥርወ-መንግሥት ማን መሠረተ? ዋና ከተማውስ? (3) በዘመነ መሳፍንት የነበሩትን 3 የሃይማኖት ክፍፍሎችና አካባቢያቸውን ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Luba** (grade 6, ages 41-48); **Guddifachaa** = child adoption, **Moggaasaa** = clan/group adoption into the *gosa*.\n(2) **Ali Gwangul (Ali I)** in 1786; capital at **Debre-Tabor**.\n(3) **Tewahedo/Karra** (Tigray & Lasta), **Qibat** (Gojjam), and **Sost Lidet / Ye-Tsega Lij** (Gondar & Shawa).",
+          "om": "✅ (1) **Luba** (waggaa 41-48); **Guddifachaa** = ilmoo guddifachuu, **Moggaasaa** = gosa biraa gara gosa Oromootti makuu.\n(2) **Ali Gwangul (Ali I)** bara 1786; magaalaan **Debre-Tabor**.\n(3) **Tewahedo/Karra** (Tigray & Lasta), **Qibat** (Gojjam), fi **Sost Lidet / Ye-Tsega Lij** (Gondar & Shawa).",
+          "am": "✅ (1) **ሉባ (Luba)** (ዕድሜ 41-48)፤ **ጉዲፈቻ** = ልጅ ማሳደግ፣ **ሞጋሳ** = ነገድን ወደ ጎሳ መቀላቀል።\n(2) **አሊ ጓንጉል (አሊ 1ኛ)** በ1786፤ ዋና ከተማው **ደብረ ታቦር**።\n(3) **ተዋሕዶ/ካራ** (ትግራይና ላስታ)፣ **ቅባት** (ጎጃም) እና **ሦስት ልደት / የጸጋ ልጅ** (ጎንደርና ሸዋ)።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

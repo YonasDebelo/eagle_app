@@ -1,0 +1,204 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "PHYS 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 5: Oscillations, Waves and Optics",
+      "om": "Boqonnaa 5: Raafama, Dambalii fi Ooptiksii (Oscillations, Waves & Optics)",
+      "am": "ምዕራፍ 5፡ እርግብግቢት፣ ሞገዶች እና ኦፕቲክስ (Oscillations, Waves & Optics)"
+    },
+    "mission": {
+      "en": "Master Periodic vs. Oscillatory Motion, Simple Harmonic Motion (SHM: F_s = -kx, a = -ω²x, v_max = ωA, a_max = ω²A, E = ½kA²), the Simple Pendulum (T = 2π√(L/g)), Wave Characteristics (v = λf, Mechanical vs. Electromagnetic, Transverse vs. Longitudinal, Reflection, Refraction, Diffraction, Interference & Beats), Resonance, the Doppler Effect (f_o = f_s [(v ± v_o)/(v ∓ v_s)]), and Image Formation by Plane Mirrors and Thin Lenses (Convex vs. Concave Lenses, 1/s_o + 1/s_i = 1/f, m = h_i/h_o = s_i/s_o).",
+      "om": "Sochii Periodic vs. Oscillatory, Simple Harmonic Motion (SHM: F_s = -kx, a = -ω²x, v_max = ωA, a_max = ω²A, E = ½kA²), Simple Pendulum (T = 2π√(L/g)), Amaloota Dambalii (v = λf, Mechanical vs. EM, Transverse vs. Longitudinal), Resonance, Doppler Effect, fi Uumama Fakkii Daawwitii Diriiraa fi Leensii Qalloo (Convex vs. Concave, 1/s_o + 1/s_i = 1/f) sirriitti hubadhu.",
+      "am": "ፔሪዮዲክ እና ኦসিሌተሪ እንቅስቃሴን፣ Simple Harmonic Motion (SHM: F_s = -kx, a = -ω²x, v_max = ωA, a_max = ω²A, E = ½kA²)፣ ቀላል ፔንዱለምን (T = 2π√(L/g))፣ የሞገድ ባህሪያትን (v = λf, Mechanical vs. EM, Transverse vs. Longitudinal)፣ ሬዞናንስን፣ Doppler Effectን፣ እና በጠፍጣፋ መስታወትና በቀጭን ሌንሶች (Convex vs. Concave, 1/s_o + 1/s_i = 1/f) ምስል አፈጣጠርን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 5 is a guaranteed Final Exam favorite at Haramaya University! Every Final Exam tests extracting Amplitude A, angular frequency ω, frequency f, period T, v_max, and a_max from an SHM equation x(t) = A sin(ωt + φ), the 4 Simple Pendulum review questions on Page 118 (Moon gravity, temperature expansion of a pendulum clock rod, T vs. √L graph, and mass independence!), the beef-on-a-spring-scale activity (Page 105), Doppler Effect sign conventions, and Convex vs. Concave lens image tables!",
+      "om": "Boqonnaan 5 qormaata Final Yuunivarsiitii Haramaayaa irratti baay'ee jaallatama! Hima SHM x(t) = A sin(ωt + φ) irraa A, ω, f, T, v_max fi a_max baasuu, gaaffilee Simple Pendulum 4n Fuula 118 irraa (Ji'a irratti, ho'iyyaan dheerina pendulamii yoo dabale, giraafii T vs. √L, fi hanga/mass irratti hundaa'uu dhabuu!), Doppler Effect, fi gabatee fakkii Convex vs. Concave lens qormaata hunda irratti dhufu!",
+      "am": "ምዕራፍ 5 በሐረማያ ዩኒቨርሲቲ የፋይናል ፈተና ላይ በጣም ተወዳጅ ምዕራፍ ነው! ከSHM እኩልታ x(t) = A sin(ωt + φ) ውስጥ A, ω, f, T, v_max እና a_max ማውጣት፣ በገጽ 118 ላይ ያሉት 4 የSimple Pendulum ጥያቄዎች (በጨረቃ ላይ፣ በሙቀት መለጠጥ፣ የT እና √L ግራፍ፣ እና በመጠነ-ቁስ/mass ላይ አለመወሰኑ!)፣ Doppler Effect እና የConvex እና Concave ሌንሶች ምስል ሰንጠረዦች ሁልጊዜ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "弹簧",
+        "title_en": "1. Simple Harmonic Motion (SHM): Hooke's Law, x(t), v(t), a(t), v_max = ωA & a_max = ω²A",
+        "title_om": "1. Simple Harmonic Motion (SHM): Hooke's Law, x(t), v(t), a(t), v_max = ωA fi a_max = ω²A",
+        "title_am": "1. Simple Harmonic Motion (SHM)፦ Hooke's Law, x(t), v(t), a(t), v_max = ωA እና a_max = ω²A"
+      },
+      {
+        "icon": "⏱️",
+        "title_en": "2. The Simple Pendulum (T = 2π√(L/g)) & Energy Conservation in SHM (E = ½kA²)",
+        "title_om": "2. Simple Pendulum (T = 2π√(L/g)) fi Anniisaa SHM (E = ½kA²)",
+        "title_am": "2. ቀላል ፔንዱለም (T = 2π√(L/g)) እና የSHM ጉልበት ጥበቃ (E = ½kA²)"
+      },
+      {
+        "icon": "🌊",
+        "title_en": "3. Waves, Resonance & The Doppler Effect: Mechanical vs. EM, Transverse vs. Longitudinal",
+        "title_om": "3. Dambalii, Resonance fi Doppler Effect: Mechanical vs. EM, Transverse vs. Longitudinal",
+        "title_am": "3. ሞገዶች፣ ሬዞናንስ እና Doppler Effect፦ Mechanical vs. EM, Transverse vs. Longitudinal"
+      },
+      {
+        "icon": "🔍",
+        "title_en": "4. Geometric Optics: Plane Mirrors & Thin Lenses (Convex vs. Concave, 1/s_o + 1/s_i = 1/f)",
+        "title_om": "4. Ooptiksii: Daawwitii Diriiraa fi Leensii Qalloo (Convex vs. Concave, 1/s_o + 1/s_i = 1/f)",
+        "title_am": "4. ኦፕቲክስ፦ ጠፍጣፋ መስታወት እና ቀጭን ሌንሶች (Convex vs. Concave, 1/s_o + 1/s_i = 1/f)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Activity, Page 104 & Review Q4, Page 118!)",
+      "question": {
+        "en": "Part 1 (Page 104 Activity): For a simple harmonic oscillator, which pair of vector quantities CANNOT both point in the same direction at the same instant? (The position vector x⃗ is displacement from equilibrium.)\nPart 2 (Page 118 Q4): What is the effect of replacing the steel bob of a simple pendulum with a wooden ball, a lead ball, or a ping-pong ball of the same size (neglecting air resistance)?",
+        "om": "Kutaa 1 (Activity Fuula 104): Simple harmonic oscillator keessatti veektaroonni lama kamtu altokkotti kallattii WALFAKKAA irra taa'uu HIN dandeenye?\nKutaa 2 (Fuula 118 Q4): Kubbaa sibiilaa simple pendulum kubbaa mukaa ykn irsaasaa guddina walfakkaataa qabuun bakka buusuun period T irratti dhiibbaa maalii fida?",
+        "am": "ክፍል 1 (የገጽ 104 ተግባር)፦ በSimple harmonic oscillator ውስጥ በአንድ ጊዜ ወደ ተመሳሳይ አቅጣጫ ማመልከት የማይችሉት ሁለት ቬክተሮች የትኞቹ ናቸው?\nክፍል 2 (ገጽ 118 Q4)፦ የአንድን ቀላል ፔንዱለም የብረት ኳስ እኩል መጠን ባለው የእንጨት ወይም የእርሳስ ኳስ መተካት በፔሪዮዱ (T) ላይ ምን ለውጥ ያመጣል?"
+      },
+      "options": [
+        "A) Position and velocity cannot point in the same direction; heavier lead ball increases T.",
+        "B) Velocity and acceleration cannot point in the same direction; lighter wooden ball decreases T.",
+        "C) Position (displacement x⃗) and acceleration (a⃗) CANNOT point in the same direction (since a = -ω²x); and replacing the ball has NO effect on period T because T = 2π√(L/g) is independent of mass!",
+        "D) All pairs can point in the same direction; period T is proportional to mass m."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C!\n1. **Page 104 Activity:** In Simple Harmonic Motion, **a = -ω²x**! Because of the minus sign, acceleration **a⃗** is ALWAYS directed **opposite** to displacement **x⃗** (toward equilibrium), so **position and acceleration can NEVER point in the same direction**!\n2. **Page 118 Review Q4:** Since **T = 2π√(L / g)**, the period of a simple pendulum is **completely independent of the mass m** of the bob (in the absence of air resistance)! *(In real air, a very light ping-pong ball experiences noticeable air drag/buoyancy, slowing it down slightly, while lead, steel, and wood have virtually identical periods!).*",
+        "om": "✅ Deebii Sirrii: C!\n1. **Activity Fuula 104**: SHM keessatti **a = -ω²x** waan ta'eef, **position (x⃗) fi acceleration (a⃗) yeroo hunda kallattii FAALLAA** qabu—tasuma kallattii tokkotti hin qajeelan!\n2. **Fuula 118 Q4**: Foormulaa **T = 2π√(L / g)** keessatti hangi (**mass m**) waan hin jirreef, kubbaa sibiilaa, mukaa ykn irsaasaa jijjiiruun **period T irratti jijjiirama tokkollee HIN fidu**!",
+        "am": "✅ ትክክለኛ መልስ፡ C!\n1. **የገጽ 104 ተግባር**፦ በSHM ውስጥ **a = -ω²x** ስለሆነ፣ **አቀማመጥ (position x⃗) እና አክሰለሬሽን (a⃗) ምንጊዜም ተቃራኒ አቅጣጫ** አላቸው—በፍጹም ወደ አንድ አቅጣጫ አያመለክቱም!\n2. **ገጽ 118 Q4**፦ በቀመሩ **T = 2π√(L / g)** ውስጥ መጠነ-ቁስ (**mass m**) ስለሌለ፣ የኳሱን ክብደት መቀየር **በፔሪዮዱ T ላይ ምንም ለውጥ አያመጣም**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch5_l1",
+        "title": {
+          "en": "Lesson 1: Periodic & Oscillatory Motion and Simple Harmonic Motion (SHM)",
+          "om": "Barnoota 1: Sochii Periodic & Oscillatory fi Simple Harmonic Motion (SHM)",
+          "am": "ትምህርት 1፡ ፔሪዮዲክና ኦሲሌተሪ እንቅስቃሴ እና Simple Harmonic Motion (SHM)"
+        },
+        "real_life_hook": {
+          "en": "🥩 The Butcher's Beef on a Spring Scale (Module Activity, Page 105): A butcher throws a cut of beef on a spring scale which oscillates in SHM with period **T = 0.500 s** and amplitude **A = 2.00 cm = 0.020 m** (total path length = 4.00 cm). Find (a) frequency f, (b) a_max, (c) v_max, and (d) acceleration at x = 1.00 cm = 0.010 m:\n• **(a) Frequency:** **f = 1 / T = 1 / 0.500 = 2.00 Hz** (and **ω = 2πf = 4π rad/s ≈ 12.57 rad/s**).\n• **(b) Maximum Acceleration:** **a_max = ω²A = (4π)²(0.020) = 16π²(0.020) ≈ 3.16 m/s² (316 cm/s²)**.\n• **(c) Maximum Velocity:** **v_max = ωA = (4π)(0.020) ≈ 0.251 m/s (25.1 cm/s)**.\n• **(d) Acceleration at x = +0.010 m:** **a = -ω²x = -(4π)²(0.010) ≈ -1.58 m/s² (-158 cm/s²)**!",
+          "om": "🥩 Foon Madaallii Isipiriingii Irratti Raafamu (Activity Fuula 105): **T = 0.500 s** fi **A = 2.00 cm = 0.020 m** yoo ta'e:\n• **(a) f = 1 / T = 2.00 Hz** (fi **ω = 2πf = 4π rad/s ≈ 12.57 rad/s**).\n• **(b) a_max = ω²A = (4π)²(0.020) ≈ 3.16 m/s²**.\n• **(c) v_max = ωA = (4π)(0.020) ≈ 0.251 m/s**.\n• **(d) Yeroo x = 0.010 m:** **a = -ω²x ≈ -1.58 m/s²**!",
+          "am": "🥩 በስፕሪንግ ሚዛን ላይ የሚወዛወዝ ሥጋ (የገጽ 105 ተግባር)፦ **T = 0.500 s** እና **A = 2.00 cm = 0.020 m** ቢሆን፦\n• **(a) f = 1 / T = 2.00 Hz** (እና **ω = 2πf = 4π rad/s ≈ 12.57 rad/s**)።\n• **(b) a_max = ω²A = (4π)²(0.020) ≈ 3.16 m/s²**።\n• **(c) v_max = ωA = (4π)(0.020) ≈ 0.251 m/s**።\n• **(d) በx = 0.010 m ላይ፦** **a = -ω²x ≈ -1.58 m/s²**!"
+        },
+        "key_points": [
+          {
+            "badge": "🔄 5.1.1–5.1.2 Periodic vs. Oscillatory Motion & SHM Master Equations (Page 100–104)",
+            "en": "• **Periodic Motion vs. Oscillatory Motion (Page 100):**\n  - **Periodic Motion:** Any motion that repeats its path at regular time intervals (e.g., Earth orbiting the Sun is periodic, but NOT oscillatory/vibratory!).\n  - **Oscillatory Motion:** Back-and-forth (to-and-fro) periodic motion about a mean **equilibrium position** under a **restoring force**.\n  - *Linear oscillations:* Mass-spring, fluid in a U-tube, floating cylinder, guitar string. *Circular oscillations:* Simple pendulum, balance wheel of a clock.\n• **Period (T) & Frequency (f = 1 / T):** SI unit of frequency is **Hertz (Hz = s⁻¹ = cycles/s)**.\n  - *Heart Beat Example (Page 101):* 75 beats per minute (60 s) ⇒ **f = 75 / 60 = 1.25 Hz**, and **T = 1 / 1.25 = 0.8 s**!\n• **Simple Harmonic Motion (SHM — Page 101–103):**\n  - Oscillatory motion under a linear restoring force obeying **Hooke's Law: F_s = -kx**.\n  - By Newton's 2nd Law (ma = -kx):\n    **a = -(k / m)x = -ω²x**, where **ω = √(k / m) = 2πf = 2π / T**!\n  - **Period & Frequency of a Mass-Spring System:**\n    **T = 2π√(m / k)**   and   **f = (1 / 2π)√(k / m)**\n  - **3 Conditions & Characteristics of SHM (Page 102):** (1) Stable equilibrium position; (2) No energy dissipation (constant amplitude A); (3) Frequency and period are **independent of amplitude A**; (4) **a ∝ -x**.\n• **Displacement, Velocity & Acceleration in SHM (Page 103):**\n  - **x(t) = A sin(ωt + φ)** (or A cos(ωt + φ))\n  - **v(t) = ωA cos(ωt + φ)**  ⇒  **Maximum speed: v_max = ωA** (occurs at **equilibrium x = 0**, where a = 0!).\n  - **a(t) = -ω²A sin(ωt + φ) = -ω²x**  ⇒  **Maximum acceleration: a_max = ω²A** (occurs at the **turning points x = ±A**, where v = 0!).\n• **Worked Example (Page 103–104):** Given **x(t) = (4.00 m) cos(πt + π/4)**:\n  - Amplitude **A = 4.00 m**; angular frequency **ω = π rad/s** ⇒ **f = ω/(2π) = 0.500 Hz** and **T = 1/f = 2.00 s**!\n  - **v_max = ωA = 4.00π ≈ 12.6 m/s** and **a_max = ω²A = 4.00π² ≈ 39.5 m/s²**!",
+            "om": "• **Periodic vs. Oscillatory**: Sochiin lafti Aduu naanna'uu *periodic* dha garuu *oscillatory* miti! **Oscillatory motion** bakka wal-qixxummaa (equilibrium) irratti gara fuulduraa fi duubaatti (to and fro) humna deebisaa (*restoring force*) jalatti raafama.\n• **SHM (Hooke's Law: F_s = -kx)**:\n  - **a = -(k/m)x = -ω²x**, bakka **ω = √(k/m) = 2πf = 2π/T** fi **T = 2π√(m/k)**!\n  - **Equilibrium (x = 0) irratti:** **v = v_max = ωA** fi **a = 0**!\n  - **Fiixee (x = ±A) irratti:** **v = 0** fi **|a| = a_max = ω²A**!\n• **Fakkeenya Fuula 103**: x(t) = 4.00 cos(πt + π/4) ➔ **A = 4.00 m**, **ω = π rad/s**, **f = 0.5 Hz**, **T = 2.00 s**, **v_max = 4π ≈ 12.6 m/s**, fi **a_max = 4π² ≈ 39.5 m/s²**!",
+            "am": "• **Periodic እና Oscillatory**፦ መሬት በፀሐይ ዙሪያ መዞሯ *Periodic* እንጂ *Oscillatory* አይደለም! **Oscillatory motion** በሚዛን ነጥብ (equilibrium) ግራና ቀኝ በRestoring force የሚደረግ እርግብግቢት ነው።\n• **SHM (Hooke's Law: F_s = -kx)**፦\n  - **a = -(k/m)x = -ω²x**፣ እዚህ **ω = √(k/m) = 2πf = 2π/T** እና **T = 2π√(m/k)**!\n  - **በሚዛን ነጥብ (x = 0) ላይ፦** **v = v_max = ωA** እና **a = 0**!\n  - **በጫፎቹ (x = ±A) ላይ፦** **v = 0** እና **|a| = a_max = ω²A**!\n• **የገጽ 103 ምሳሌ**፦ x(t) = 4.00 cos(πt + π/4) ➔ **A = 4.00 m**, **ω = π rad/s**, **f = 0.5 Hz**, **T = 2.00 s**, **v_max = 4π ≈ 12.6 m/s** እና **a_max = 4π² ≈ 39.5 m/s²**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice that a **ball tossed back and forth between a parent and a child** is periodic over the same path, **but it is NOT Simple Harmonic Motion** because the force acting on it does not obey Hooke's Law F = -kx (Page 102)!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 102): Kubbaan maatii fi daa'ima gidduutti darbatamu *periodic* ta'us, seera Hooke (F = -kx) waan hin hordofneef **SHM MITI**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 102)፦ በወላጅና በልጅ መካከል የሚወረወር ኳስ ተደጋጋሚ ቢሆንም የHooke's Lawን (F = -kx) ስለማይከተል **SHM አይደለም**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch5_l2",
+        "title": {
+          "en": "Lesson 2: The Simple Pendulum (T = 2π√(L/g)) & Energy of SHM (E = ½kA²)",
+          "om": "Barnoota 2: Simple Pendulum (T = 2π√(L/g)) fi Anniisaa SHM (E = ½kA²)",
+          "am": "ትምህርት 2፡ ቀላል ፔንዱለም (T = 2π√(L/g)) እና የSHM ጉልበት (E = ½kA²)"
+        },
+        "real_life_hook": {
+          "en": "🕰️ Answering All 4 Chapter 5 Review Questions on the Simple Pendulum (Module Page 118):\n1. **Q1 (Pendulum on the Moon):** Since **T = 2π√(L / g)** and the Moon's gravity is smaller (**g_moon ≈ g_earth / 6**), the period **T INCREASES** by a factor of **√6 ≈ 2.45** (the pendulum swings slower on the Moon)!\n2. **Q2 (Temperature Effect on a Metal Pendulum Clock):** When temperature increases, the metal rod expands (**L increases**), so the period **T INCREASES**, causing the pendulum clock to swing slower and **lose time (run slow)**!\n3. **Q3 (Graph of T vs. √L):** Since **T = (2π / √g) · √L**, graphing T on the y-axis against **√L** on the x-axis produces a **straight line passing through the origin** with slope **m = 2π / √g**!\n4. **Q4 (Mass of the Bob):** Period **T is independent of mass m** (wood, steel, and lead bobs of the same length have the same period in vacuum)!",
+          "om": "🕰️ Deebii Gaaffilee Gilgaala Boqonnaa 5 (Fuula 118 Q1–Q4 — Qormaata Final Irratti Yeroo Hunda Dhufa!):\n1. **Q1 (Ji'a Irratti)**: Foormulaa **T = 2π√(L / g)** keessatti Ji'a irratti **g** waan xiqqaatuuf, **Period T NI DABALA** (suuta raafama)!\n2. **Q2 (Ho'iyyaan yoo Dabale)**: Ho'iyyaan yeroo dabalu uleen pendulamii ni dheerata (**L ni dabala**), kanaafuu **T ni dabala** ➔ sa'aatiin pendulamii **boodatti hafa (runs slow / loses time)**!\n3. **Q3 (Giraafii T vs. √L)**: **Sarara qajeelaa (straight line)** handhuura (0,0) keessa darbu kan slope **2π / √g** qabu uuma!\n4. **Q4 (Hanga m)**: Period T hanga (mass m) irratti **HIN hundaa'u**!",
+          "am": "🕰️ የምዕራፍ 5 ክለሳ ጥያቄዎች ሙሉ መልስ (ገጽ 118 Q1–Q4 — የፋይናል ፈተና ተወዳጅ ጥያቄዎች!)፦\n1. **Q1 (በጨረቃ ላይ)**፦ በ**T = 2π√(L / g)** መሠረት በጨረቃ ላይ ስበት (**g**) ስለሚቀንስ፣ **ፔሪዮዱ T ይጨምራል** (በዝግታ ይወዛወዛል)!\n2. **Q2 (የሙቀት መጠን ሲጨምር)**፦ ሙቀት ሲጨምር የፔንዱለሙ ዘንግ ስለሚረዝም (**L ይጨምራል**)፣ **T ይጨምራል** ➔ ሰዓቱ **ወደ ኋላ ይቀራል (runs slow / loses time)**!\n3. **Q3 (የT እና √L ግራፍ)**፦ በ(0,0) የሚያልፍና ስሎፑ **2π / √g** የሆነ **ቀጥታ መስመር (straight line)** ይፈጥራል!\n4. **Q4 (መጠነ-ቁስ m)**፦ ፔሪዮዱ T በመጠነ-ቁስ (mass m) ላይ **አይወሰንም**!"
+        },
+        "key_points": [
+          {
+            "badge": "⏱️ 5.2 The Simple Pendulum & Energy of a Simple Harmonic Oscillator (Page 104–106)",
+            "en": "• **Simple Pendulum (For Small Angles θ — Page 104–105):**\n  - Restoring component of gravity along the arc is **F_restore = -mg sin θ ≈ -mgθ = -(mg / L)s**.\n  - **Angular Frequency & Period:**\n    **ω = √(g / L)**   and   **T = 2π√(L / g)**\n  - **Key Facts:** T depends ONLY on the **length L** and **free-fall acceleration g**—it does **NOT depend on the mass m** or (for small angles) the **amplitude θ_max**! Geophysicists use simple pendulums to measure local variations in **g** when prospecting for oil or minerals (Page 105).\n• **Energy of a Simple Harmonic Oscillator (Page 105–106):**\n  - **Elastic Potential Energy:** **PE = ½kx²**\n  - **Kinetic Energy:** **KE = ½mv²**\n  - **Total Mechanical Energy (Constant in the absence of friction):**\n    **E = KE + PE = ½mv² + ½kx² = ½kA² = ½mω²A²**\n    *(Total energy E of SHM is **constant** and **proportional to the SQUARE of the amplitude: E ∝ A²**! So doubling the amplitude A quadruples the total energy to **4E**!).*",
+            "om": "• **Simple Pendulum (Kofa Xiqqaa θ'f — Fuula 104–105)**:\n  - **T = 2π√(L / g)** fi **ω = √(g / L)** (L fi g qofa irratti hundaa'a; **mass m fi amplitude irratti HIN hundaa'u**!).\n• **Anniisaa SHM (Fuula 105–106)**:\n  - **PE = ½kx²** | **KE = ½mv²**\n  - **Total Energy:** **E = PE + KE = ½kA² = ½mω²A² = constant**!\n  - Anniisaan SHM iskuweerii amplitude waliin wal-qabata (**E ∝ A²** — A'n dachaa 2 yoo ta'e E'n dachaa **4** ta'a!).",
+            "am": "• **ቀላል ፔንዱለም (ለትንሽ አንግል θ — ገጽ 104–105)**፦\n  - **T = 2π√(L / g)** እና **ω = √(g / L)** (በL እና g ላይ ብቻ ይወሰናል፤ **በmass m እና በamplitude ላይ አይወሰንም**!)።\n• **የSHM ጉልበት (ገጽ 105–106)**፦\n  - **PE = ½kx²** | **KE = ½mv²**\n  - **ጠቅላላ ጉልበት፦** **E = PE + KE = ½kA² = ½mω²A² = constant**!\n  - የSHM ጠቅላላ ጉልበት ከAmplitude ስኩዌር ጋር ቀጥተኛ ግንኙነት አለው (**E ∝ A²** — A በ2 እጥፍ ሲጨምር E በ**4 እጥፍ** ይጨምራል!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: At what displacement **x** in SHM is the Kinetic Energy equal to the Potential Energy (**KE = PE**)?\nSince PE = ½E ⇒ ½kx² = ½(½kA²) ⇒ x² = A² / 2 ⇒ **x = ±A / √2 ≈ ±0.707 A** (NOT at x = ½A, where PE is only ¼E and KE is ¾E!)!",
+          "om": "🦅 Furtuu Qormaataa: SHM keessatti yeroo **x = ½A** ta'u, **PE = ¼E** fi **KE = ¾E** dha! **KE = PE** kan ta'u immoo yeroo **x = ±A / √2** ta'udha!",
+          "am": "🦅 የፈተና ቁልፍ፦ በSHM ውስጥ **x = ½A** ሲሆን **PE = ¼E** እና **KE = ¾E** ነው! **KE = PE** የሚሆነው ደግሞ **x = ±A / √2** ሲሆን ነው!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch5_l3",
+        "title": {
+          "en": "Lesson 3: Waves, Resonance & The Doppler Effect",
+          "om": "Barnoota 3: Amaloota Dambalii, Resonance fi The Doppler Effect",
+          "am": "ትምህርት 3፡ የሞገድ ባህሪያት፣ ሬዞናንስ እና The Doppler Effect"
+        },
+        "real_life_hook": {
+          "en": "🚓 Mastering the Doppler Effect Sign Rule in 5 Seconds (Module Page 108–109):\n$$f_o = f_s \\left(\\frac{v \\pm v_o}{v \\mp v_s}\\right)$$\n• **Moving TOWARDS each other (Approaching — Upper Signs `+v_o` on top, `-v_s` on bottom):** Observed frequency **f_o INCREASES** (higher pitch, shorter wavelength)!\n• **Moving AWAY from each other (Receding — Lower Signs `-v_o` on top, `+v_s` on bottom):** Observed frequency **f_o DECREASES** (lower pitch, longer wavelength)!",
+          "om": "🚓 Seera Mallattoo Doppler Effect Sekondii 5 Keessatti (Fuula 108–109):\n**f_o = f_s [(v ± v_o) / (v ∓ v_s)]**\n• **Yeroo Walitti Dhiyaatan (Approaching — Mallattoo Gubbaa: `+v_o` irra, `-v_s` jala):** Frequency dhaga'amu **f_o NI DABALA** (wavelength ni gabaabbata)!\n• **Yeroo Walirraa Fagaatan (Receding — Mallattoo Jalaa: `-v_o` irra, `+v_s` jala):** Frequency dhaga'amu **f_o NI HIR'ATA** (wavelength ni dheerata)!",
+          "am": "🚓 የDoppler Effect የምልክት ሕግ በ5 ሰከንድ (ገጽ 108–109)፦\n**f_o = f_s [(v ± v_o) / (v ∓ v_s)]**\n• **ወደ አንድ ሲقራረቡ (Approaching — የላይኛው ምልክት፦ ከላይ `+v_o`፣ ከታች `-v_s`)፦** የሚሰማው ድግግሞሽ **f_o ይጨምራል** (የሞገድ ርዝመቱ ያጥራል)!\n• **ሲራራቁ (Receding — የታችኛው ምልክት፦ ከላይ `-v_o`፣ ከታች `+v_s`)፦** የሚሰማው ድግግሞሽ **f_o ይቀንሳል** (የሞገድ ርዝመቱ ይረዝማል)!"
+        },
+        "key_points": [
+          {
+            "badge": "🌊 5.3–5.5 Wave Types, Wave Speed (v = λf), Resonance, Doppler & 4 Wave Behaviors (Page 106–111)",
+            "en": "• **Fundamental Principle of Any Wave (Page 106):** A wave is a propagating disturbance that **transfers ENERGY and MOMENTUM through space WITHOUT transporting matter** (e.g., a floating leaf moves up and down as a water wave passes, with zero net displacement).\n• **Wave Speed Equation:** **v = λ · f = λ / T** (where **λ** is wavelength between consecutive in-phase points).\n• **2 Classifications of Waves (Page 107–108):**\n  1. **By Medium Requirement:**\n     • **Mechanical Waves:** Require a physical medium (water waves, sound waves, waves on a string, seismic waves).\n     • **Electromagnetic (EM) Waves:** Produced by accelerated charged particles; travel through **both vacuum AND material media** (light, radio, TV, microwaves, X-rays; speed in vacuum **c = 3.0 × 10⁸ m/s**).\n  2. **By Particle Oscillation Direction:**\n     • **Transverse Waves:** Particles oscillate **perpendicular (⊥)** to wave propagation (waves on strings, water waves, and **ALL electromagnetic waves**!).\n     • **Longitudinal Waves:** Particles oscillate **parallel (∥)** to wave propagation (**sound waves**!).\n• **5.4 Resonance (Page 108):** Dramatic **increase in amplitude** when a system is driven by a periodic external force whose frequency equals the **natural undamped frequency (resonant frequency)** of the system (e.g., pushing a child's swing at its natural frequency, musical instruments).\n• **4 Wave Phenomena (Page 110–111):**\n  1. **Reflection:** Bouncing back of a wave at a boundary.\n  2. **Refraction:** Change in direction of a wave passing from one medium to another due to its **change in speed** (e.g., ocean waves travel **faster in deep water than in shallow water**; sound waves travel **faster in warm air than in cold air**, which is why sound refracts downward over a cool lake at night and can be heard much farther!).\n  3. **Diffraction:** Spreading/bending of waves around obstacles or through openings (most pronounced when **wavelength λ is comparable to the size of the obstacle**).\n  4. **Interference & Beats:** Superposition of two or more waves (**constructive** when in phase, **destructive** when out of phase). Two waves of slightly different frequencies interfere to produce a pulsating loudness called **beats**!",
+            "om": "• **Hiika Dambalii (Wave — Fuula 106)**: Dambaliin **anniisaa fi momentum** dabarsa malee **maaterii bakkaa gara bakkaatti HIN geessu**!\n• **Foormulaa Saffisa Dambalii**: **v = λf = λ / T**.\n• **Gosoota Dambalii**:\n  - **Mechanical** (medium barbaada: sagalee/sound, bishaan, funyoo) vs. **Electromagnetic** (vacuum keessa c = 3.0 × 10⁸ m/s tiin deema: ifa, raadiyoo, X-ray).\n  - **Transverse** (⊥: funyoo, EM waves hunda) vs. **Longitudinal** (∥: **sound wave / dambalii sagalee**!).\n• **Resonance (Fuula 108)**: Yeroo frequency humna alaa **natural frequency** sirnichaa waliin wal-qixa ta'u **amplitude guddoo** uumamu.\n• **Refraction & Diffraction (Fuula 110)**: Bishaan gadi-fagoo keessatti dambaliin bishaanii caalaatti ariifata; qilleensa ho'aa keessattis sagaleen qilleensa qorraa caalaa ariifata!",
+            "am": "• **የሞገድ ትርጉም (ገጽ 106)**፦ ሞገድ **ጉልበትንና ሞመንተምን** ያስተላልፋል እንጂ **ቁስ አካልን (matter) ከቦታ ወደ ቦታ አያጓጉዝም**!\n• **የሞገድ ፍጥነት ቀመር**፦ **v = λf = λ / T**።\n• **የሞገድ ዓይነቶች**፦\n  - **Mechanical** (አካል/medium ይፈልጋል፦ ድምፅ፣ የውኃ ሞገድ) እና **Electromagnetic** (በቫክዩም ውስጥ በc = 3.0 × 10⁸ m/s ይጓዛል፦ ብርሃን፣ ሬዲዮ፣ X-ray)።\n  - **Transverse** (⊥፦ የገመድ ሞገድ፣ ሁሉም የEM ሞገዶች) እና **Longitudinal** (∥፦ **የድምፅ ሞገድ / sound wave**!)።\n• **ሬዞናንስ (Resonance — ገጽ 108)**፦ የውጭው ኃይል ድግግሞሽ ከሥርዓቱ የተፈጥሮ ድግግሞሽ (**natural frequency**) ጋር እኩል ሲሆን የሚፈጠር **ከፍተኛ የAmplitude ጭማሪ**።\n• **Refraction እና Diffraction (ገጽ 110)**፦ የውኃ ሞገድ ከጥልቀት-አልባ ውኃ ይልቅ **በጥልቅ ውኃ ውስጥ ይፈጥናል**፤ ድምፅ ደግሞ ከቀዝቃዛ አየር ይልቅ **በሞቃት አየር ውስጥ ይፈጥናል**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Does the Doppler Effect occur because the source *actually* changes the frequency it emits? **NO!** Page 108–109 stresses: *'The effect does NOT result because of an actual change in the frequency of the source'*—it is an apparent shift in the frequency received by the observer due to relative motion bunching up or stretching out the wavefronts!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 109): Doppler Effect keessatti frequency'n maddi (source) maddisiisu ofii isaatii HIN jijjiiramu!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 109)፦ በDoppler Effect ወቅት ምንጩ የሚያመነጨው ትክክለኛ ድግግሞሽ አይቀየርም!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch5_l4",
+        "title": {
+          "en": "Lesson 4: Image Formation by Plane Mirrors and Thin Lenses (Convex vs. Concave)",
+          "om": "Barnoota 4: Uumama Fakkii Daawwitii Diriiraa fi Leensii Qalloo (Convex vs. Concave)",
+          "am": "ትምህርት 4፡ በጠፍጣፋ መስታወት እና በቀጭን ሌንሶች (Convex vs. Concave) ምስል አፈጣጠር"
+        },
+        "real_life_hook": {
+          "en": "🔍 The 5-Second Convex vs. Concave Lens Exam Key (Tables 5.1 & 5.2, Pages 113–115):\n• **Plane Mirror:** Image is ALWAYS **virtual, erect (upright), same size as object (m = 1)**, and at the **same distance behind the mirror as the object is in front (s_i = s_o)**!\n• **Concave (Diverging) Lens:** Image is ALWAYS **virtual, erect (upright), and diminished (smaller than the object)**, located between F₁ and the optical center—for ALL object positions!\n• **Convex (Converging) Lens:** Forms a **REAL and INVERTED** image for all object distances **s_o > f** (diminished if s_o > 2f; **same size at s_o = 2f**; enlarged if f < s_o < 2f), and forms a **VIRTUAL, ERECT, and ENLARGED** image ONLY when the object is placed **inside the focal point (s_o < f, between F₁ and O)**!",
+          "om": "🔍 Furtuu Daawwitii Diriiraa, Concave Lens fi Convex Lens (Gabatee 5.1 & 5.2, Fuula 111–115):\n• **Plane Mirror (Daawwitii Diriiraa)**: Yeroo hunda fakkii **Virtual, Erect (qajeelaa), guddina wal-qixa (same size)** fi fageenya wal-qixa (**s_i = s_o**) uuma!\n• **Concave (Diverging) Lens**: Fageenya kamiyyuu irratti yeroo hunda fakkii **Virtual, Erect, fi Diminished (xinnaa)** uuma!\n• **Convex (Converging) Lens**:\n  - Yoo **s_o > f** ta'e: **Real fi Inverted** (s_o > 2f = diminished; **s_o = 2f = same size**; f < s_o < 2f = enlarged).\n  - Yoo **s_o < f (F₁ fi O gidduu)** ta'e QOFA: **Virtual, Erect, fi Enlarged (guddaa)** uuma!",
+          "am": "🔍 የጠፍጣፋ መስታወት፣ Concave Lens እና Convex Lens ፈጣን ቁልፍ (ሰንጠረዥ 5.1 & 5.2፣ ገጽ 111–115)፦\n• **ጠፍጣፋ መስታወት (Plane Mirror)**፦ ምንጊዜም **Virtual, Erect (ቀጥ ያለ), እኩል መጠን (same size)** እና በእኩል ርቀት (**s_i = s_o**) ላይ የሚገኝ ምስል ይፈጥራል!\n• **Concave (Diverging) Lens**፦ ለማንኛውም የአካል ርቀት ምንጊዜም **Virtual, Erect እና Diminished (ያነሰ)** ምስል ይፈጥራል!\n• **Convex (Converging) Lens**፦\n  - ለ**s_o > f**፦ **Real እና Inverted** (ለs_o > 2f = ያነሰ፤ **ለs_o = 2f = እኩል መጠን**፤ ለf < s_o < 2f = የጎላ/enlarged)።\n  - **s_o < f (በF₁ እና O መካከል)** ሲሆን ብቻ፦ **Virtual, Erect እና Enlarged (የጎላ)** ምስል ይፈጥራል!"
+        },
+        "key_points": [
+          {
+            "badge": "🔍 5.6 Thin Lens & Mirror Equations and Master Image Summary (Page 111–115)",
+            "en": "• **Convex (Converging) Lens:** Thickest at the center; converges parallel rays to a real focus (**f > 0**).\n• **Concave (Diverging) Lens:** Thinnest at the center; diverges parallel rays from a virtual focus (**f < 0**).\n• **Thin Lens & Mirror Equations (Equations 5.6.1 & 5.6.2, Page 113):**\n  **1 / s_o + 1 / s_i = 1 / f**   and   **Magnification: m = h_i / h_o = s_i / s_o** (or -s_i / s_o with sign convention).\n• **Table 5.1 — Complete Convex (Converging) Lens Image Table (Page 113–114):**\n  1. **Object at Infinity (∞):** Image at **F₂** | **Real & Inverted** | **Diminished (point)**.\n  2. **Object Beyond 2F₁ (s_o > 2f):** Image **between F₂ and 2F₂** | **Real & Inverted** | **Diminished**.\n  3. **Object at 2F₁ (s_o = 2f):** Image **at 2F₂** | **Real & Inverted** | **Same size (|m| = 1)**.\n  4. **Object Between F₁ and 2F₁ (f < s_o < 2f):** Image **beyond 2F₂** | **Real & Inverted** | **Enlarged**.\n  5. **Object at F₁ (s_o = f):** Image **at Infinity (∞)** | **Real & Inverted** | **Enlarged**.\n  6. **Object Between F₁ and Optical Center O (s_o < f):** Image **on the SAME side as object** | **Virtual & Erect** | **Enlarged** (magnifying glass!).",
+            "om": "• **Foormulaa Leensii fi Daawwitii (Fuula 113)**:\n  **1 / s_o + 1 / s_i = 1 / f**   fi   **Magnification: m = h_i / h_o = s_i / s_o**.\n• **Gabatee 5.1 — Convex Lens (6 Cases)**:\n  - Infinity ➔ At F₂ (Real, Inverted, Diminished)\n  - Beyond 2F₁ ➔ F₂ fi 2F₂ gidduu (Real, Inverted, Diminished)\n  - **At 2F₁ ➔ At 2F₂ (Real, Inverted, SAME SIZE!)**\n  - F₁ fi 2F₁ gidduu ➔ Beyond 2F₂ (Real, Inverted, Enlarged)\n  - At F₁ ➔ At Infinity\n  - **F₁ fi O gidduu (s_o < f) ➔ Gama object jiruun (Virtual, Erect, Enlarged!)**.",
+            "am": "• **የሌንስና የመስታወት ቀመሮች (ገጽ 113)**፦\n  **1 / s_o + 1 / s_i = 1 / f**   እና   **Magnification: m = h_i / h_o = s_i / s_o**።\n• **ሰንጠረዥ 5.1 — Convex Lens (6ቱ ሁኔታዎች)**፦\n  - በInfinity ➔ በF₂ ላይ (Real, Inverted, Diminished)\n  - ከ2F₁ በላይ ➔ በF₂ እና 2F₂ መካከል (Real, Inverted, Diminished)\n  - **በ2F₁ ላይ ➔ በ2F₂ ላይ (Real, Inverted, እኩል መጠን / SAME SIZE!)**\n  - በF₁ እና 2F₁ መካከል ➔ ከ2F₂ በላይ (Real, Inverted, Enlarged)\n  - በF₁ ላይ ➔ በInfinity\n  - **በF₁ እና O መካከል (s_o < f) ➔ አካሉ ባለበት በኩል (Virtual, Erect, Enlarged!)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice the typo in the paragraph at the bottom of Page 113 where the text says *'So in a concave lens, there is a possibility of getting a real as well as an inverted image'*—that sentence is describing the **CONVEX lens** right above Table 5.1! As Table 5.2 and Page 114 explicitly state: *'In case of the **concave lens**, the images formed are **ALWAYS erect, diminished and virtual images**!'*",
+          "om": "🦅 Furtuu Qormaataa (Fuula 114–115): **Concave lens** keessatti fakkiin uumamu **YEROO HUNDA Virtual, Erect, fi Diminished** dha!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 114–115)፦ በ**Concave lens** የሚፈጠረው ምስል **ምንጊዜም Virtual, Erect እና Diminished** ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch5_m1",
+        "claim": {
+          "en": "Myth #1: 'Doubling the mass of a simple pendulum bob doubles its period T, and doubling the amplitude of a mass-spring oscillator doubles its period.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Hanga (mass) kubbaa simple pendulum dachaa lama gochuun period T dachaa lama taasisa; akkasumas amplitude mass-spring dachaa lama gochuun period T dachaa lama taasisa.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የቀላል ፔንዱለምን ኳስ ክብደት (mass) በእጥፍ መጨመር ፔሪዮዱን T በእጥፍ ይጨምራል፤ እንዲሁም የስፕሪንግ Amplitude በእጥፍ ሲጨምር ፔሪዮዱ በእጥፍ ይጨምራል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) For a simple pendulum, **T = 2π√(L / g)** is **independent of mass m**! (2) In all Simple Harmonic Motion, **period T and frequency f are independent of amplitude A** (doubling A doubles v_max and quadruples total energy E = ½kA², but leaves T unchanged)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Simple pendulum keessatti **T = 2π√(L / g)** hanga **m** irratti HIN hundaa'u! (2) SHM keessatti **T fi f amplitude A irratti HIN hundaa'an**!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) ለቀላል ፔንዱለም **T = 2π√(L / g)** በመጠነ-ቁስ **m** ላይ አይወሰንም! (2) በማንኛውም SHM ውስጥ **T እና f በAmplitude A ላይ አይወሰኑም**!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: SHM Max Speed, Pendulum Period & Convex Lens",
+        "prompt": {
+          "en": "(1) State v_max and a_max for x(t) = A sin(ωt). (2) If the length L of a simple pendulum is quadrupled (4L), how does its period T change? (3) Where must an object be placed in front of a convex lens to form a real image of the exact same size?",
+          "om": "(1) x(t) = A sin(ωt) keessatti v_max fi a_max himi. (2) Dheerinni L simple pendulum dachaa 4 (4L) yoo ta'e, period T akkam ta'a? (3) Convex lens keessatti fakkii real guddina wal-qixa qabu argachuuf object eessa kaa'ama?",
+          "am": "(1) ለx(t) = A sin(ωt)፣ v_max እና a_max ጥቀስ። (2) የቀላል ፔንዱለም ርዝመት L በ4 እጥፍ (4L) ቢጨምር፣ ፔሪዮዱ T ምን ይሆናል? (3) በConvex lens እኩል መጠን ያለው Real ምስል ለማግኘት አካሉ የት መቀመጥ አለበት?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **v_max = ωA** (at x = 0) and **a_max = ω²A** (at x = ±A).\n(2) Since T = 2π√(L/g) ∝ √L, quadrupling L **DOUBLES the period (2T)**.\n(3) At **2F₁ (s_o = 2f)**, which forms a real, inverted, same-size image at **2F₂**!",
+          "om": "✅ (1) **v_max = ωA** fi **a_max = ω²A**.\n(2) **Dachaa 2 ta'a (2T)** (sababiin isaas T ∝ √L).\n(3) **2F₁ irratti (s_o = 2f)**!",
+          "am": "✅ (1) **v_max = ωA** እና **a_max = ω²A**።\n(2) **በ2 እጥፍ ይጨምራል (2T)** (ምክንያቱም T ∝ √L ስለሆነ)።\n(3) **በ2F₁ ላይ (s_o = 2f)**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

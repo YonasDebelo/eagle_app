@@ -1,0 +1,781 @@
+{
+  "course_code": "MATH 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "math_ch1_hu_q1_not_proposition",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q2",
+        "q": "Which one of the following sentences is NOT a proposition?",
+        "options": [
+          "A. 2 is the only even prime number.",
+          "B. Ostrich can run 20 km/hr.",
+          "C. 3 is the prime factor of 113.",
+          "D. You can ask any question."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! A proposition (statement) is a declarative sentence that is either true or false, but not both. \"You can ask any question\" is an imperative/directive sentence (an invitation or request), not a declarative sentence; thus it has no truth value and is NOT a proposition. (A is true; B is declarative with an empirical truth value; C is a declarative sentence that is false since 113 is prime).",
+        "exp_om": "Deebii Sirrii: D! Hiikaatiin, himni loojikii (proposition) hima labsii (declarative) dhugaa (True) yookiin soba (False) ta\\'uu danda\\'u qofaadha. \"You can ask any question\" (Gaaffii kamiyyuu gaafachuu dandeessa) hima ajajaa/affeerraa (imperative) malee labsii waan hin taaneef proposition miti! (A dhugaadha; B labsii dha; C labsii sobaa waan ta\\'eef proposition dha).",
+        "exp_am": "ትክክለኛ መልስ፡ D! በትርጓሜ መሠረት፣ ፕሮፖዚሽን ማለት ወይ እውነት (True) ወይም ሐሰት (False) ሊሆን የሚችል ገላጭ ዓረፍተ-ነገር (declarative sentence) ነው። \"You can ask any question\" (ማንኛውንም ጥያቄ መጠየቅ ትችላለህ) የትዕዛዝ/ግብዣ (imperative) ዓረፍተ-ነገር እንጂ ገላጭ ባለመሆኑ የእውነትነት ዋጋ የለውም፤ ስለዚህ ፕሮፖዚሽን አይደለም! (A እውነት ነው፤ B ገላጭ ነው፤ C 113 ፕራይም ቁጥር በመሆኑ ሐሰት የሆነ ገላጭ ፕሮፖዚሽን ነው)።"
+      },
+      {
+        "id": "math_ch1_hu_q2_negation_even",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2025 Tutorial Q5 & Q6 (Negation Traps)",
+        "q": "Which expression represents the universally correct logical negation of the proposition \"The number is even\"?",
+        "options": [
+          "A. The number is odd.",
+          "B. The number is not even.",
+          "C. The number is negative.",
+          "D. The number is a fraction."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In mathematics, unless the universe of discourse is explicitly restricted strictly to integers ℤ, numbers in ℝ such as 1.5, √3, or π are neither even nor odd! Parity is only defined on integers. Therefore, the universally valid logical negation of \"The number is even\" is \"The number is not even\", NOT \"The number is odd\" (which falsely presumes non-even real numbers must be odd integers).",
+        "exp_om": "Deebii Sirrii: B! Herrega keessatti, universal set gara lakkoofsota intijarii ℤtti yoo hin murtoofne, lakkoofsonni akka 1.5, √3, fi π guutuu (even) yookiin kophxeessa (odd) miti. Kanaafuu, faallaan loojikii sirriin hima \"The number is even\" jedhuu \"The number is not even\" qofa malee \"The number is odd\" jechuun dogoggora!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሂሳብ ውስጥ የቁጥሮች ዓውድ ወደ ሙሉ ቁጥሮች (ℤ) በግልጽ ካልተገደበ በስተቀር፣ እንደ 1.5፣ √3 ወይም π ያሉ ቁጥሮች ኢቭንም ኦድም አይደሉም። ስለዚህ \"The number is even\" (ቁጥሩ ኢቭን ነው) ለሚለው ዓረፍተ-ነገር ሁለንተናዊ ትክክለኛ የሎጂክ አሉታ \"The number is not even\" (ቁጥሩ ኢቭን አይደለም) የሚለው ብቻ ነው!"
+      },
+      {
+        "id": "math_ch1_hu_q3_conditional_deduction",
+        "filter": "MID_2014",
+        "source": "🏛️ HU 2025 Tutorial Q10 & Q13 (Implication Deduction)",
+        "q": "If the compound proposition (p ∨ ¬p) ⇒ [r ⇒ (q ∧ ¬q)] is True, which one of the following propositions MUST be True?",
+        "options": [
+          "A. r",
+          "B. ¬r",
+          "C. q",
+          "D. ¬p"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Step-by-step reduction: (1) (p ∨ ¬p) is a tautology, so its truth value is T. (2) (q ∧ ¬q) is a contradiction, so its truth value is F. (3) The whole conditional becomes: T ⇒ (r ⇒ F) ≡ T. (4) An implication with a True antecedent is True only when its consequent is True, so we must have (r ⇒ F) ≡ T. (5) The implication (r ⇒ F) is True only when r is False (since T ⇒ F ≡ F). (6) Because r ≡ F, its logical negation ¬r MUST be True (¬r ≡ T)!",
+        "exp_om": "Deebii Sirrii: B! Tartiiba loojikii: (1) (p ∨ ¬p) Tautology waan ta\\'eef T dha. (2) (q ∧ ¬q) Contradiction waan ta\\'eef F dha. (3) Himichi: T ⇒ (r ⇒ F) ≡ T ta\\'a. (4) Implication T ⇒ X dhugaa ta\\'uuf X dirqama T ta\\'uu qaba; kanaaf (r ⇒ F) ≡ T ta\\'a. (5) r ⇒ F dhugaa ta\\'uuf r dirqama F ta\\'uu qaba (T ⇒ F = F waan ta\\'eef). (6) r ≡ F waan ta\\'eef, faallaan isaa ¬r dirqama Dhugaa (T) ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የስሌት ቅደም ተከተል፦ (1) (p ∨ ¬p) ሁልጊዜ ታውቶሎጂ በመሆኑ ዋጋው T ነው። (2) (q ∧ ¬q) ሁልጊዜ ቅራኔ በመሆኑ ዋጋው F ነው። (3) ዓረፍተ ነገሩ T ⇒ (r ⇒ F) ≡ T ይሆናል። (4) T ⇒ X እውነት የሚሆነው X እውነት ሲሆን ብቻ ነው፤ ስለዚህ (r ⇒ F) ≡ T መሆን አለበት። (5) r ⇒ F እውነት ሊሆን የሚችለው ቀዳሚው r ሐሰት (F) ሲሆን ብቻ ነው (T ⇒ F ≡ F ስለሚሆን)። (6) r ≡ F ከሆነ ደግሞ አሉታው ¬r የግድ እውነት (True) መሆን አለበት!"
+      },
+      {
+        "id": "math_ch1_hu_q4_broken_promise",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2025 Tutorial Q14 (Broken Promise Conditional)",
+        "q": "A boy promises a girl, \"I will take you to the park on Monday if it is not raining.\" In which case has he BROKEN his promise?",
+        "options": [
+          "A. It rains on Monday and the boy takes her to the park.",
+          "B. It rains on Monday and the boy does not take her to the park.",
+          "C. It is not raining on Monday and the boy takes her to the park.",
+          "D. It is not raining on Monday and the boy does not take her to the park."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! \"p if q\" means conditional q ⇒ p (\"If it is not raining on Monday, then I will take you to the park\"). In formal logic, a conditional q ⇒ p is broken (evaluated to False) ONLY when the hypothesis is satisfied (q is True) but the conclusion fails (p is False), meaning T ⇒ F ≡ F. If it rains (q is False), the condition was not met, so the promise is vacuously not broken. Therefore, the promise is broken ONLY when it is NOT raining on Monday and yet the boy does NOT take her to the park!",
+        "exp_om": "Deebii Sirrii: D! \"p if q\" jechuun q ⇒ p (\"Wixata bokkaan yoo hin roobne, paarkii sin geessa\") jechuudha. Loojikii keessatti waadaan (q ⇒ p) kan cabu (False ta\\'u) yeroo ulaagaan guutamee (q = True) garuu waadaan hin eegamin (p = False) hafe qofaadha (T ⇒ F = F). Yoo bokkaan roobe (q = False), ulaagaan hin guutamne waan ta\\'eef waadichi hin cabsamin hafe jedhama. Kanaafuu, waadaa kan cabse yoo Wixata bokkaan hin roobne garuu paarkii ishee hin geessin hafe qofa!",
+        "exp_am": "ትክክለኛ መልስ፡ D! \"p if q\" የሚለው ዓረፍተ-ነገር ወደ ሎጂክ ሲቀየር q ⇒ p (\"ሰኞ ዝናብ ካልዘነበ ወደ ፓርክ እወስድሻለሁ\") ይሆናል። በሎጂክ ሕግ መሠረት፣ አንድ ቃል-ኪዳን (q ⇒ p) ፈረሰ (ሐሰት ሆነ) የሚባለው ቅድመ-ሁኔታው ተሟልቶ (q እውነት ሆኖ) ቃሉ ሳይጠበቅ ሲቀር (p ሐሰት ሲሆን) ብቻ ነው (T ⇒ F ≡ F)። ዝናብ ከዘነበ (q ሐሰት ከሆነ) ሁኔታው ባለመሟላቱ ቃሉ አልፈረሰም ይባላል። ስለዚህ ቃሉን የሰበረው ሰኞ ዕለት ዝናብ ሳይዘንብ ቀርቶ ወደ ፓርክ ሳይወስዳት ሲቀር ብቻ ነው!"
+      },
+      {
+        "id": "math_ch1_hu_q5_contrapositive_demorgan",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2022 Midterm Part III Q1 & Tutorial Q21",
+        "q": "What is the contrapositive of \"If it is not raining and not windy, then I will go running\"; and what is the inverse of p ⇒ ¬q?",
+        "options": [
+          "A. Contrapositive: \"If I do not go running, then it is raining or it is windy\"; Inverse of p ⇒ ¬q is ¬p ⇒ q.",
+          "B. Contrapositive: \"If I go running, then it is not raining and not windy\"; Inverse is q ⇒ ¬p.",
+          "C. Contrapositive: \"If it is raining or windy, then I will not go running\"; Inverse is ¬p ⇒ ¬q.",
+          "D. Contrapositive: \"If I do not go running, then it is raining and windy\"; Inverse is p ⇒ q."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Contrapositive and Inverse laws: (1) For implication P ⇒ Q, the contrapositive is ¬Q ⇒ ¬P. Here P = (¬r ∧ ¬w) and Q = g. The contrapositive is ¬g ⇒ ¬(¬r ∧ ¬w). By De Morgan\\'s Law, ¬(¬r ∧ ¬w) ≡ (¬¬r ∨ ¬¬w) ≡ (r ∨ w). Hence: \"If I do not go running, then it is raining OR it is windy\". (2) The inverse of any conditional A ⇒ B is formed by negating both sides: ¬A ⇒ ¬B. For p ⇒ ¬q, the inverse is ¬p ⇒ ¬(¬q), which simplifies by double negation to ¬p ⇒ q!",
+        "exp_om": "Deebii Sirrii: A! (1) Contrapositive hima P ⇒ Q jechuun ¬Q ⇒ ¬P dha. Asirratti P = (¬r ∧ ¬w) fi Q = g. Contrapositive isaa ¬g ⇒ ¬(¬r ∧ ¬w) ta\\'a. Seera De Morgan\\'s Law tiin: ¬(¬r ∧ ¬w) ≡ (r ∨ w) ta\\'a. Kanaafuu: \"If I do not go running, then it is raining or it is windy\" deebii sirriidha. (2) Inverse hima p ⇒ ¬q immoo gara lamaan faalleessuun ¬p ⇒ ¬(¬q) ≡ ¬p ⇒ q ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) የአንድ P ⇒ Q ኮንትራፖዚቲቭ (Contrapositive) የሚሆነው ¬Q ⇒ ¬P ነው። እዚህ ላይ P = (¬r ∧ ¬w) እና Q = g ናቸው። ስለዚህ ኮንትራፖዚቲቩ ¬g ⇒ ¬(¬r ∧ ¬w) ይሆናል። በዲ ሞርጋን ሕግ መሠረት ደግሞ ¬(¬r ∧ ¬w) ≡ (r ∨ w) ይሆናል። ስለዚህ ኮንትራፖዚቲቩ፦ \"እኔ ሩጫ የማልሄድ ከሆነ፣ እየዘነበ ነው ወይም ንፋስ አለ\" ይሆናል። (2) የ p ⇒ ¬q ኢንቨርስ (Inverse) ደግሞ ሁለቱንም በማስተባበል ¬p ⇒ ¬(¬q) ≡ ¬p ⇒ q ይሆናል!"
+      },
+      {
+        "id": "math_ch1_hu_q6_tf_tautology_contradiction",
+        "filter": "TF",
+        "source": "🏛️ HU 2022 Midterm Part I T/F Q5",
+        "q": "True or False: For any proposition p, the compound proposition ¬(¬p ∨ p) ⇒ (¬p ∨ p) is a contradiction.",
+        "options": [
+          "A. True — Because the antecedent is a negation of a tautology.",
+          "B. False — Because ¬(¬p ∨ p) ⇒ (¬p ∨ p) simplifies to F ⇒ T ≡ True, making it a TAUTOLOGY, not a contradiction!",
+          "C. True — Because any implication ending with disjunction is contradictory.",
+          "D. False — Because its truth value depends on the individual truth value of p."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (False)! Proof: For any proposition p, the disjunction (¬p ∨ p) is identically True (Tautology by the Law of Excluded Middle). Its negation ¬(¬p ∨ p) is therefore ¬(T) ≡ F. The full compound proposition is: F ⇒ T. In truth table logic, whenever the antecedent is False, the conditional is vacuously and unconditionally TRUE (F ⇒ T ≡ T)! Therefore, ¬(¬p ∨ p) ⇒ (¬p ∨ p) is a TAUTOLOGY (identically True), so claiming it is a contradiction is FALSE!",
+        "exp_om": "Deebii Sirrii: B (Soba/False)! Mirkaneessa: (¬p ∨ p) yeroo hunda Tautology (T) dha. Faallaan isaa ¬(¬p ∨ p) immoo ¬(T) ≡ F ta\\'a. Himichi guutuun: F ⇒ T ta\\'a. Loojikii keessatti jalqabni (antecedent) yoo F ta\\'e, bu\\'aan isaa yeroo hunda Dhugaa (T) ta\\'a (F ⇒ T = T)! Kanaafuu himichi TAUTOLOGY dha malee contradiction miti; kanaaf himni gaaffichaa SOBA (False) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B (ሐሰት/False)! ማረጋገጫ፦ ለማንኛውም ፕሮፖዚሽን (¬p ∨ p) ሁልጊዜ እውነት (Tautology) ነው። አሉታው ¬(¬p ∨ p) ደግሞ ¬(T) ≡ F ይሆናል። በዓረፍተ-ነገሩ ስንተካው F ⇒ T እናገኛለን። በኮንዲሽናል ሎጂክ መሠረት የመጀመሪያው ክፍል F ከሆነ ውጤቱ ምንጊዜም እውነት (T) ነው (F ⇒ T ≡ T)! ስለዚህ ይህ ዓረፍተ-ነገር ታውቶሎጂ እንጂ ቅራኔ (Contradiction) ስላልሆነ የተሰጠው አባባል ሐሰት (False) ነው!"
+      },
+      {
+        "id": "math_ch1_hu_q7_quantifiers_real_numbers",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q5",
+        "q": "Which one of the following quantified statements has a truth value of TRUE over the universal set ℝ of real numbers?",
+        "options": [
+          "A. (∀x ∈ ℝ)(∃y ∈ ℝ)(xy = 1)",
+          "B. (∃x ∈ ℝ)(∀y ∈ ℝ)(x + y = y)",
+          "C. (∀x ∈ ℝ)(x² > 0)",
+          "D. (∀x ∈ ℝ)(∃y ∈ ℝ)(x + y = 0 ∧ xy = 1)"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Evaluating truth values over ℝ: (1) In B, choosing x = 0 (the additive identity of ℝ), 0 + y = y holds for all y ∈ ℝ. Hence (∃x)(∀y)(x + y = y) is strictly TRUE! (2) A is FALSE because for x = 0, no real number y satisfies 0 · y = 1. (3) C is FALSE because for x = 0, 0² = 0 (not > 0). (4) D is FALSE because x + y = 0 implies y = -x, so xy = -x², which cannot equal 1 for any real number x (since -x² ≤ 0 for all x ∈ ℝ).",
+        "exp_om": "Deebii Sirrii: B! Tuuta lakkoofsota dhugaa ℝ keessatti: B yoo ilaalle, x = 0 (additive identity) yoo fudhanne, lakkoofsa dhugaa y kamiyyuuf 0 + y = y ta\\'a; kanaaf (∃x)(∀y)(x + y = y) DHUGAA (True) dha! A soba sababiin isaa yoo x = 0 ta\\'e lakkoofsi y 0 · y = 1 godhu hin jiru; C soba yoo x = 0 ta\\'e 0² > 0 miti; D immoo lakkoofsi x fi y kana lamaan guutu ℝ keessatti hin jiru.",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሪል ቁጥሮች ℝ ክልል ውስጥ፡ ለ B ምርጫ x = 0ን ብንወስድ ለማንኛውም y ∈ ℝ፣ 0 + y = y ሁልጊዜ እውነት ነው፤ ስለዚህ (∃x)(∀y)(x + y = y) እውነት (True) ነው! A ሐሰት ነው ምክንያቱም x = 0 ሲሆን 0 · y = 1 ሊያደርግ የሚችል ምንም y የለም፤ C ሐሰት ነው ምክንያቱም ለ x = 0፣ 0² > 0 አይደለም፤ Dም በሪል ቁጥሮች ውስጥ በአንድ ጊዜ ሊሳካ አይችልም።"
+      },
+      {
+        "id": "math_ch1_hu_q8_quantifier_negation_universe",
+        "filter": "MID_2014",
+        "source": "🏛️ HU 2022 Midterm Part II Q8 & Tutorial Q34",
+        "q": "Given that (∃x ∈ U)P(x) ≡ False on a non-empty universe U, which one of the following statements is NOT True (i.e. is False)?",
+        "options": [
+          "A. (∀x ∈ U)¬P(x) ≡ True",
+          "B. (∀x ∈ U)P(x) ≡ False",
+          "C. (∃x ∈ U)¬P(x) ≡ True",
+          "D. (∃x ∈ U)¬P(x) ≡ False"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Quantifier logic: (1) We are given (∃x ∈ U)P(x) ≡ F. By quantifier duality, negating both sides gives: ¬(∃x ∈ U)P(x) ≡ (∀x ∈ U)¬P(x) ≡ T. (2) This establishes that for every element x in U, P(x) is False, meaning ¬P(x) is True for all x ∈ U. (3) Since U is non-empty, if ¬P(x) holds for every element, then there certainly exists an element satisfying ¬P(x), so (∃x ∈ U)¬P(x) ≡ T. (4) Therefore, statement D stating (∃x ∈ U)¬P(x) ≡ F is completely FALSE (NOT True)!",
+        "exp_om": "Deebii Sirrii: D! Yoo (∃x ∈ U)P(x) ≡ F ta\\'e, faallaan isaa (∀x ∈ U)¬P(x) ≡ T ta\\'a. Kunis kan agarsiisu miseensa U hundaaf ¬P(x) dhugaa (True) ta\\'uu isaati. U\\'n duwwaa waan hin taaneef, miseensi ¬P(x) dhugaa godhu jira; kanaaf (∃x ∈ U)¬P(x) ≡ T ta\\'a. Kanaafuu, filannoon D (∃x ∈ U)¬P(x) ≡ F jedhu sirrii MITI (Soba dha)!",
+        "exp_am": "ትክክለኛ መልስ፡ D! (∃x ∈ U)P(x) ≡ F ከተሰጠን፣ አሉታው (∀x ∈ U)¬P(x) ≡ T ይሆናል። ይህ ማለት በስብስቡ U ውስጥ ላሉ ለማንኛውም x፣ ¬P(x) እውነት (True) ነው ማለት ነው! ስብስቡ ባዶ ስላልሆነ (non-empty)፣ ¬P(x) ለሁሉም እውነት ከሆነ ቢያንስ ለአንዱም እውነት መሆኑ አይቀሬ ነው፤ ስለዚህ (∃x ∈ U)¬P(x) ≡ T ነው። ስለሆነም (∃x ∈ U)¬P(x) ≡ F የሚለው የD ምርጫ በፍጹም እውነት አይደለም (ሐሰት ነው)!"
+      },
+      {
+        "id": "math_ch1_hu_q9_modus_tollens_deduction",
+        "filter": "COC",
+        "source": "🏛️ HU 2025 Tutorial Q38 & 2022 Midterm Workout Q1",
+        "q": "Given the premises (p ∨ q) ⇒ r and ¬r, which logical deduction is VALID; and what can be deduced from premises ¬p ∨ q, r ⇒ p, and r?",
+        "options": [
+          "A. From (p ∨ q) ⇒ r and ¬r, Modus Tollens yields ¬p ∧ ¬q; and from ¬p ∨ q, r ⇒ p, and r, Modus Ponens & Disjunctive Syllogism validly yield q.",
+          "B. From (p ∨ q) ⇒ r and ¬r, the valid deduction is p ∧ q.",
+          "C. The conclusion ¬p ∧ q is valid by Modus Ponens.",
+          "D. No conclusion can be drawn because disjunction cannot be negated."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inference Rules: (1) By Modus Tollens on (p ∨ q) ⇒ r and ¬r, we deduce ¬(p ∨ q). By De Morgan\\'s Law, ¬(p ∨ q) ≡ ¬p ∧ ¬q! (Hence concluding ¬p ∧ q is invalid). (2) For the second argument: Given r and r ⇒ p, Modus Ponens yields p. Then with p (which gives ¬¬p) and ¬p ∨ q, Disjunctive Syllogism validly yields q!",
+        "exp_om": "Deebii Sirrii: A! Ragaalee: (1) Seera Modus Tollens tiin: (p ∨ q) ⇒ r fi ¬r irraa ¬(p ∨ q) arganna. Seera De Morgan tiin immoo ¬(p ∨ q) ≡ ¬p ∧ ¬q ta\\'a! (Kanaaf ¬p ∧ q jedhanii murteessuun seeraan ala). (2) Falmii lammaffaa keessatti: r fi r ⇒ p irraa p arganna (Modus Ponens). Itti aansuun ¬p ∨ q fi p irraa q arganna (Disjunctive Syllogism)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማስረጃዎች ትንተና፦ (1) በሞደስ ቶለንስ ሕግ መሠረት፡ ከ(p ∨ q) ⇒ r እና ¬r በመነሳት ቀጥታ ¬(p ∨ q) ይገኛል። በዲ ሞርጋን ሕግ ደግሞ ¬(p ∨ q) ≡ ¬p ∧ ¬q ይሆናል! (ስለዚህ ¬p ∧ q የሚል ድምዳሜ ላይ መድረስ ልክ አይደለም)። (2) በሁለተኛው ሙግት፦ ከ r እና r ⇒ p በመነሳት p ይገኛል (Modus Ponens)፤ በመቀጠል ከ p እና ¬p ∨ q በመነሳት q ትክክለኛ ድምዳሜ ሆኖ ይወጣል (Disjunctive Syllogism)!"
+      },
+      {
+        "id": "math_ch1_hu_q10_power_set_elements",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q3 & Q4",
+        "q": "Which set contains EXACTLY 3 elements; and for any non-empty set A, which statement about its power set P(A) is FALSE?",
+        "options": [
+          "A. {a, b, c, d} contains 3 elements; and ∅ ∈ P(A) is False.",
+          "B. {{a, b, c}} contains 3 elements; and A ∈ P(A) is False.",
+          "C. {a, {a, {c, d}, {b}}, c} contains exactly 3 elements; and A ⊆ P(A) is FALSE in general.",
+          "D. {a, {b, c}} contains 3 elements; and ∅ ⊆ P(A) is False."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Set element counting & power set properties: (1) In {a, {a, {c, d}, {b}}, c}, the comma-separated elements are: (i) \"a\", (ii) \"{a, {c, d}, {b}}\" (a single nested set element), and (iii) \"c\", totaling exactly 3 elements! (2) For the power set P(A): ∅ ∈ P(A) is True (since ∅ ⊆ A); ∅ ⊆ P(A) is True (empty set is a subset of every set); and A ∈ P(A) is True (since A ⊆ A). But A ⊆ P(A) is FALSE in general (e.g. if A = {1}, P(A) = {∅, {1}}, where 1 ∈ A but 1 ∉ P(A))!",
+        "exp_om": "Deebii Sirrii: C! (1) Tuuta {a, {a, {c, d}, {b}}, c} keessatti miseensonni alaa: 1ffaa \"a\", 2ffaa tuuta \"{a, {c, d}, {b}}\" (akka miseensa tokkootti lakkaa\\'ama), fi 3ffaa \"c\" waan ta\\'aniif waliigala miseensota 3 qaba! (2) Waa\\'ee Power set P(A): ∅ ∈ P(A) dhugaadha, ∅ ⊆ P(A) dhugaadha, A ∈ P(A) dhugaadha. Garuu A ⊆ P(A) yeroo hunda sirrii MITI (fakkeenyaaf A = {1} yoo ta\\'e, 1 ∈ A garuu 1 ∉ P(A) waan ta\\'eef)!",
+        "exp_am": "ትክክለኛ መልስ፡ C! (1) በስብስብ {a, {a, {c, d}, {b}}, c} ውስጥ በነጠላ ሰረዝ የተለዩት ዋና ዋና አባላት፦ 1ኛ \"a\"፣ 2ኛ \"{a, {c, d}, {b}}\" (እንደ አንድ አባል የሚቆጠር) እና 3ኛ \"c\" ሲሆኑ በድምሩ ልክ 3 አባላት አሉት! (2) ስለ ፓወር ሴት P(A)፦ ∅ ∈ P(A) እውነት ነው፣ ∅ ⊆ P(A) እውነት ነው፣ A ∈ P(A) እውነት ነው። ነገር ግን A ⊆ P(A) በአጠቃላይ ሐሰት (FALSE) ነው (ለምሳሌ A = {1} ቢሆን፣ 1 የA አባል ነው እንጂ የP(A) አባል አይደለም)!"
+      },
+      {
+        "id": "math_ch1_hu_q11_proper_subsets_formula",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2025 Tutorial Q56 & Q57",
+        "q": "How many elements does set A contain if it has 254 non-empty proper subsets; and how many elements does set B contain if its power set P(B) has 14 non-empty proper subsets?",
+        "options": [
+          "A. Set A has n = 8 elements, and set B has n = 2 elements.",
+          "B. Set A has n = 7 elements, and set B has n = 4 elements.",
+          "C. Set A has n = 8 elements, and set B has n = 4 elements.",
+          "D. Set A has n = 254 elements, and set B has n = 14 elements."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Formula derivation: A set with n elements has 2^n total subsets, 2^n - 1 proper subsets, and 2^n - 2 non-empty proper subsets (excluding ∅ and the set itself). (1) For set A: 2^n - 2 = 254 ⇒ 2^n = 256 = 2^8 ⇒ n = 8 elements! (2) For set B: Let m = 2^k be the number of elements in power set P(B). The number of non-empty proper subsets of P(B) is 2^m - 2 = 14 ⇒ 2^m = 16 = 2^4 ⇒ m = 4. Since m = 2^k = 4 = 2^2, set B contains k = 2 elements!",
+        "exp_om": "Deebii Sirrii: A! Foormulaa: Tuunni miseensota n qabu subsets waliigalaa 2^n, proper subsets 2^n - 1, fi non-empty proper subsets 2^n - 2 qaba. (1) Tuuta A\\'f: 2^n - 2 = 254 ⇒ 2^n = 256 = 2^8 ⇒ n = 8 ta\\'a! (2) Tuuta B\\'f: Power set P(B) miseensota m = 2^k qaba. Subsets non-empty proper P(B) = 2^m - 2 = 14 ⇒ 2^m = 16 = 2^4 ⇒ m = 4. m = 2^k = 4 waan ta\\'eef, k = 2 ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቀመር ማብራሪያ፦ n አባላት ያሉት ስብስብ ጠቅላላ ንዑስ ስብስቦች 2^n፣ proper subsets 2^n - 1፣ እንዲሁም non-empty proper subsets 2^n - 2 አሉት። (1) ለስብስብ A፦ 2^n - 2 = 254 ⇒ 2^n = 256 = 2^8 ⇒ n = 8 አባላት አሉት! (2) ለስብስብ B፦ የP(B) አባላት ብዛት m = 2^k ቢሆን፣ non-empty proper subsets 2^m - 2 = 14 ⇒ 2^m = 16 = 2^4 ⇒ m = 4 ይሆናል። m = 2^k = 4 = 2^2 ስለሆነ የስብስብ B አባላት k = 2 ናቸው!"
+      },
+      {
+        "id": "math_ch1_hu_q12_symmetric_difference",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part I Q3, Part II Q6 & Tutorial Q46",
+        "q": "If the symmetric difference A Δ B = {1, 2, 3, 6} and intersection A ∩ B = {4, 5}, what is A ∪ B; and if n(A) = 7 with n(A \\ B) = 4, what is n(A ∩ B)?",
+        "options": [
+          "A. A ∪ B = {1, 2, 3, 4, 5, 6} and n(A ∩ B) = 3.",
+          "B. A ∪ B = {4, 5} and n(A ∩ B) = 11.",
+          "C. A ∪ B = {1, 2, 3, 6} and n(A ∩ B) = 4.",
+          "D. A ∪ B = {1, 2, 3, 4, 5, 6} and n(A ∩ B) = 11."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental set theorems: (1) By definition, symmetric difference A Δ B = (A ∪ B) \\\\ (A ∩ B). Since (A Δ B) and (A ∩ B) are disjoint, their union reconstructs the whole union: A ∪ B = (A Δ B) ∪ (A ∩ B) = {1, 2, 3, 6} ∪ {4, 5} = {1, 2, 3, 4, 5, 6}! (2) For cardinalities: n(A) = n(A \\\\ B) + n(A ∩ B) ⇒ 7 = 4 + n(A ∩ B) ⇒ n(A ∩ B) = 3 (exam options claiming 11 are traps adding instead of subtracting). Moreover, for any set A ⊂ U, A ∪ A^c = U, never A.",
+        "exp_om": "Deebii Sirrii: A! Seera Tuutaa: (1) Symmetric difference A Δ B = (A ∪ B) \\\\ (A ∩ B) dha. Kanaafuu A ∪ B = (A Δ B) ∪ (A ∩ B) = {1, 2, 3, 6} ∪ {4, 5} = {1, 2, 3, 4, 5, 6} ta\\'a! (2) Baay\\'ina miseensotaatiin: n(A) = n(A \\\\ B) + n(A ∩ B) ⇒ 7 = 4 + n(A ∩ B) ⇒ n(A ∩ B) = 3 ta\\'a (qormaata irratti 11 jedhanii kiyyoo qopheessu)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የስብስብ ሕጎች፦ (1) Symmetric difference A Δ B = (A ∪ B) \\\\ (A ∩ B) ነው። ስለዚህ A ∪ B = (A Δ B) ∪ (A ∩ B) = {1, 2, 3, 6} ∪ {4, 5} = {1, 2, 3, 4, 5, 6} ይሆናል! (2) የአባላት ብዛት ስሌት፦ n(A) = n(A \\\\ B) + n(A ∩ B) ⇒ 7 = 4 + n(A ∩ B) ⇒ n(A ∩ B) = 7 - 4 = 3 ይሆናል (በፈተና ላይ 11 የሚለው ወጥመድ ነው)! በተጨማሪም ለማንኛውም A ⊂ U፣ A ∪ A^c = U እንጂ A ሊሆን አይችልም።"
+      }
+    ],
+    "2": [
+      {
+        "id": "math_ch2_hu_q1_real_field_axioms",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q1",
+        "q": "Which statement is NOT always True about the system of real numbers ℝ?",
+        "options": [
+          "A. For any real numbers x and y, x + y = y + x (Commutativity of addition).",
+          "B. For every real number x, there exists an additive inverse -x such that x + (-x) = 0.",
+          "C. For any real numbers x, y, z, x(y + z) = xy + xz (Distributive property).",
+          "D. For every real number x, there exists a real number y such that xy = 1."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! In the field axioms of real numbers ℝ, a multiplicative inverse y (where xy = 1, i.e. y = 1/x) exists for every NON-ZERO real number x (x ≠ 0). The real number x = 0 has NO multiplicative inverse whatsoever, because 0 · y = 0 ≠ 1 for any real number y. Therefore, statement D is NOT always true!",
+        "exp_om": "Deebii Sirrii: D! Amaloota lakkoofsota dhugaa ℝ keessatti, inverse baay\\'isuu (xy = 1) kan qabu lakkoofsa zeeroo hin taane (x ≠ 0) qofaadha. x = 0 yoo ta\\'e lakkoofsi dhugaa y 0 · y = 1 godhu hin jiru. Kanaafuu himni D yeroo hunda dhugaa MITI!",
+        "exp_am": "ትክክለኛ መልስ፡ D! በሪል ቁጥሮች ℝ መስክ ሕጎች መሠረት የማባዛት ተገላቢጦሽ የሚኖረው ዜሮ ላልሆኑ (x ≠ 0) ሪል ቁጥሮች ብቻ ነው። ለ x = 0 ምንም አይነት 0 · y = 1 ሊያደርግ የሚችል ቁጥር በሪል ቁጥሮች ውስጥ የለም። ስለዚህ ዓረፍተ-ነገር D ሁልጊዜ እውነት አይደለም!"
+      },
+      {
+        "id": "math_ch2_hu_q2_closure_well_ordering",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2025 Tutorial Q5 & Q6",
+        "q": "Which subset of natural numbers ℕ is NOT closed under addition; and by the Well-Ordering Principle, what is true of every non-empty subset of ℕ?",
+        "options": [
+          "A. The set of even natural numbers is not closed; every subset of ℕ has an upper bound.",
+          "B. The set of prime numbers is NOT closed under addition (e.g. 3 + 5 = 8); and every non-empty subset of ℕ has a least (smallest) element.",
+          "C. The set of natural numbers greater than 10 is not closed; every subset of ℕ has an inverse.",
+          "D. The set of odd numbers is not closed; every non-empty subset of ℕ has a maximum."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Two key natural number properties: (1) A set is closed under addition if the sum of any two elements is always in the set. For the prime numbers P = {2, 3, 5, 7, 11...}, 3 ∈ P and 5 ∈ P, but their sum 3 + 5 = 8 is a composite number (8 ∉ P)! Hence prime numbers are NOT closed under addition. (2) The Well-Ordering Principle of ℕ states: \"Every non-empty subset S of ℕ contains a least (smallest) element\" (an axiom foundational to Mathematical Induction)!",
+        "exp_om": "Deebii Sirrii: B! (1) Tuunni tokko ida\\'uu jala jira (closed) kan jedhamu yoo ida\\'amni miseensota lamaa yeroo hunda tuuticha keessatti argamedha. Tuuta lakkoofsota kophxee (primes) keessatti 3 fi 5 kophxeedha, garuu 3 + 5 = 8 lakkoofsa dachaadha (composite)! Kanaaf ida\\'uu jala hin jiru. (2) Well-Ordering Principle: \"Tuunni lakkoofsota uumamaa ℕ duwwaa hin taane kamiyyuu miseensa hundarra xiqqaatu (least element) qaba\"!",
+        "exp_am": "ትክክለኛ መልስ፡ B! (1) አንድ ስብስብ በመደመር ዝግ ነው የሚባለው የማናቸውም ሁለት አባላቱ ድምር በስብስቡ ውስጥ ሲገኝ ነው። በፕራይም ቁጥሮች ውስጥ 3 እና 5 ፕራይም ሲሆኑ ድምራቸው 3 + 5 = 8 ግን ድብልቅ (composite) ቁጥር ነው፤ ስለዚህ ፕራይም ቁጥሮች በመደመር ዝግ አይደሉም። (2) የዌል-ኦርደሪንግ መርህ፦ \"ማንኛውም ባዶ ያልሆነ የℕ ንዑስ ስብስብ አነስተኛ (least) አባል አለው\" ይላል!"
+      },
+      {
+        "id": "math_ch2_hu_q3_gcf_lcm_prime_powers",
+        "filter": "MID_2014",
+        "source": "🏛️ HU 2025 Tutorial Q7 & Q8",
+        "q": "If x = a³b² and y = ab³ for distinct prime numbers a and b, what is GCF(x, y); and if u = ab² and v = a³b, what is LCM(u, v)?",
+        "options": [
+          "A. GCF(x, y) = ab² and LCM(u, v) = a³b².",
+          "B. GCF(x, y) = a³b³ and LCM(u, v) = ab.",
+          "C. GCF(x, y) = a²b and LCM(u, v) = a²b².",
+          "D. GCF(x, y) = ab and LCM(u, v) = a⁴b³."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Prime factorization rules: (1) The Greatest Common Factor (GCF) takes the MINIMUM exponent of each shared prime factor: GCF(a³b², ab³) = a^(min(3,1)) · b^(min(2,3)) = a¹b² = ab². (2) The Least Common Multiple (LCM) takes the MAXIMUM exponent of each prime factor: LCM(ab², a³b) = a^(max(1,3)) · b^(max(2,1)) = a³b². Therefore, GCF = ab² and LCM = a³b²!",
+        "exp_om": "Deebii Sirrii: A! Seera GCF fi LCM: (1) GCF\\'n koofisiyantii lakkoofsa kophxee (prime) hundarra xiqqaatu fudhata: GCF(a³b², ab³) = a¹b² = ab². (2) LCM\\'n koofisiyantii hundarra guddaatu fudhata: LCM(ab², a³b) = a³b². Kanaafuu, GCF = ab² fi LCM = a³b² deebii sirriidha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የGCF እና LCM ሕጎች፦ (1) ታላቁ የጋራ አካፋይ (GCF) የጋራ የሆኑትን ፕራይም ቁጥሮች ዝቅተኛውን ፓወር ይወስዳል፦ GCF(a³b², ab³) = a¹b² = ab²። (2) ትንሹ የጋራ ብዜት (LCM) ደግሞ ከፍተኛውን ፓወር ይወስዳል፦ LCM(ab², a³b) = a³b²። ስለዚህ GCF = ab² እና LCM = a³b² ትክክለኛ መልስ ነው!"
+      },
+      {
+        "id": "math_ch2_hu_q4_lcm_1_to_10_linear_comb",
+        "filter": "COC",
+        "source": "🏛️ HU 2025 Tutorial Q9 & Q10",
+        "q": "What is the least natural number divisible by all natural numbers from 1 to 10; and if GCF(65, 117) = 65m - 117, what is the value of m?",
+        "options": [
+          "A. LCM = 2520 and m = 2.",
+          "B. LCM = 5040 and m = 1.",
+          "C. LCM = 1260 and m = 3.",
+          "D. LCM = 360 and m = 4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Step-by-step solutions: (1) The least number divisible by 1 through 10 is LCM(1, 2, 3, 4, 5, 6, 7, 8, 9, 10). Finding highest prime powers: 2³ = 8, 3² = 9, 5¹ = 5, 7¹ = 7. LCM = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = 2520! (2) For GCF(65, 117): 65 = 5 × 13, 117 = 9 × 13 = 3² × 13. The common prime divisor is 13, so GCF(65, 117) = 13. Given 65m - 117 = 13 ⇒ 65m = 130 ⇒ m = 130 / 65 = 2!",
+        "exp_om": "Deebii Sirrii: A! (1) Lakkoofsi uumamaa 1 hanga 10 jiran hundaaf qoodamu LCM(1..10) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = 2520 dha. (2) GCF(65, 117) = 13 (sababiin 65 = 5×13 fi 117 = 9×13). Egaa 65m - 117 = 13 ⇒ 65m = 130 ⇒ m = 2 ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ከ 1 እስከ 10 ላሉ ቁጥሮች በሙሉ የሚካፈለው ትንሹ የተፈጥሮ ቁጥር LCM(1..10) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = 2520 ነው። (2) GCF(65, 117)፦ 65 = 5 × 13 እና 117 = 9 × 13 በመሆናቸው GCF = 13 ነው። ስለዚህ 65m - 117 = 13 ⇒ 65m = 130 ⇒ m = 130 / 65 = 2 ይሆናል!"
+      },
+      {
+        "id": "math_ch2_hu_q5_lcm_gcf_inequality",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q7 & Tutorial Q11",
+        "q": "Let a, b ∈ ℕ with LCM(a, b) = c and GCF(a, b) = d. Which one of the following statements is ALWAYS True?",
+        "options": [
+          "A. For any natural number m, if m is a factor of a and b, then m ≥ d.",
+          "B. The product of a and b is given by ab = c / d.",
+          "C. The least common multiple c is always strictly less than d.",
+          "D. For any natural number n, if a and b are factors of n, then c ≤ n."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Divisibility and extremal properties: (1) By definition, c = LCM(a, b) is the LEAST (smallest) common multiple of a and b. Thus, if n is ANY common multiple of a and b (i.e. a | n and b | n), then n must be greater than or equal to the least common multiple, so c ≤ n (and c | n)! (2) A is false because d is the GREATEST common factor, so any common factor m satisfies m ≤ d; B is false because ab = c · d; C is false because c ≥ d always).",
+        "exp_om": "Deebii Sirrii: D! Amaloota LCM fi GCF: c = LCM(a, b) jechuun baay\\'ataa waloo isa hundarra xiqqaatudha. Kanaafuu lakkoofsi n kamiyyuu yoo a fi b\\'n qoodame (common multiple ta\\'e), dirqama c ≤ n ta\\'uu qaba! (A soba d hundarra guddaa waan ta\\'eef m ≤ d; B soba ab = c · d waan ta\\'eef; C soba c ≥ d waan ta\\'eef).",
+        "exp_am": "ትክክለኛ መልስ፡ D! የLCM እና GCF ባህሪያት፦ c = LCM(a, b) ማለት የa እና b ትንሹ የጋራ ብዜት ነው። ስለዚህ n የa እና b የጋራ ብዜት ከሆነ፣ ከትንሹ የጋራ ብዜት እኩል ወይም መብለጥ አለበት፣ ማለትም c ≤ n (እና c | n)! (A ሐሰት ነው ምክንያቱም d ታላቁ አካፋይ ስለሆነ m ≤ d ነው፤ B ሐሰት ነው ab = c · d ስለሆነ፤ Cም ሐሰት ነው c ≥ d ስለሚሆን)።"
+      },
+      {
+        "id": "math_ch2_hu_q6_consecutive_odd_gcf",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2025 Tutorial Q12 & Q13",
+        "q": "Is the GCF of an even and an odd number always even or odd; and what is the LARGEST natural number that ALWAYS divides the sum of any pair of consecutive odd numbers?",
+        "options": [
+          "A. The GCF of an even and odd number is always odd; and the largest number dividing the sum of consecutive odd numbers is 4.",
+          "B. The GCF is always even; and the largest divisor is 2.",
+          "C. The GCF is always odd; and the largest divisor is 8.",
+          "D. The GCF is always 1; and the largest divisor is 6."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Mathematical proof: (1) Any odd number has only odd divisors (no factor of 2). Any common divisor of an even and an odd number must therefore be an odd number; hence GCF(even, odd) is ALWAYS ODD! (Claiming it is even is completely false). (2) Any two consecutive odd numbers can be written as (2m - 1) and (2m + 1) for m ∈ ℕ. Their sum is (2m - 1) + (2m + 1) = 4m. Since 4m is always divisible by 4, and for m = 1 the sum is 1 + 3 = 4, the largest natural number that ALWAYS divides the sum of ANY consecutive odd pair is precisely 4!",
+        "exp_om": "Deebii Sirrii: A! (1) Lakkoofsi kophxee (odd) qooddota kophxee qofa qaba (2 hin qabu). Kanaafuu GCF lakkoofsa guutuu (even) fi kophxee (odd) yeroo hunda KOPHXEE (odd) ta\\'a! (2) Lakkoofsonni kophxee walitti aanan (2m - 1) fi (2m + 1) yoo ta\\'an, ida\\'amni isaanii: (2m - 1) + (2m + 1) = 4m ta\\'a. 4m yeroo hunda 4\\'f qoodama; kanaaf lakkoofsi hundarra guddaan ida\\'ama isaanii qoodu 4 dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ኦድ ቁጥር የሚካፈለው ለኦድ ቁጥሮች ብቻ ነው (የ2 ብዜት የለውም)። ስለዚህ የአንድ ኢቭን እና ኦድ ቁጥር የጋራ አካፋይ ምንጊዜም ኦድ (ODD) ነው! (2) ተከታታይ ኦድ ቁጥሮች (2m - 1) እና (2m + 1) ተብለው ሊገለጹ ይችላሉ። ድምራቸው፦ (2m - 1) + (2m + 1) = 4m ይሆናል። 4m ምንጊዜም ለ4 ይካፈላል፤ ለምሳሌ 1 + 3 = 4 ነው። ስለዚህ ተከታታይ ኦድ ቁጥሮችን ምንጊዜም የሚያካፍለው ትልቁ ቁጥር 4 ነው!"
+      },
+      {
+        "id": "math_ch2_hu_q7_mathematical_induction",
+        "filter": "MID_2014",
+        "source": "🏛️ HU 2022 Midterm Part IV Q2",
+        "q": "In proving by Mathematical Induction that 1 + 3 + 5 + ... + (2n + 1) = (n + 1)² for all n ≥ 0, which statement accurately reflects the Base Step and Inductive Step?",
+        "options": [
+          "A. Base Step for n = 0 gives 1 = 1² = 1; Inductive Step assumes true for k, then adds (2k + 3) to (k + 1)² to obtain k² + 4k + 4 = (k + 2)², completing the proof.",
+          "B. Base Step is tested at n = 2; Inductive Step multiplies both sides by (k + 1).",
+          "C. Base Step is 0 = 0; Inductive Step substitutes n = k into 2n + 1 to get k².",
+          "D. Mathematical induction cannot be applied to sums of odd integers."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Complete induction proof: (1) Base Step (n = 0): LHS = 2(0) + 1 = 1, RHS = (0 + 1)² = 1. LHS = RHS, so true for n = 0! (2) Inductive Hypothesis: Assume true for n = k: 1 + 3 + ... + (2k + 1) = (k + 1)². (3) Inductive Step (n = k + 1): We must show sum up to (2(k + 1) + 1) = (2k + 3) equals ((k + 1) + 1)² = (k + 2)². Adding (2k + 3) to the assumed sum: [1 + 3 + ... + (2k + 1)] + (2k + 3) = (k + 1)² + (2k + 3) = k² + 2k + 1 + 2k + 3 = k² + 4k + 4 = (k + 2)². Proved!",
+        "exp_om": "Deebii Sirrii: A! Ragaa Mathematical Induction: (1) Base Step (n = 0): Bitaa = 2(0) + 1 = 1, Mirga = (0 + 1)² = 1. 1 = 1 waan ta\\'eef n = 0\\'f dhugaadha! (2) Inductive Step: n = k\\'f dhugaa jennee fudhanna: 1 + 3 + ... + (2k + 1) = (k + 1)². n = k + 1\\'f gara lamaanitti (2k + 3) idaana: (k + 1)² + (2k + 3) = k² + 4k + 4 = (k + 2)². Mirkanaa\\'eera!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሂሳብ ኢንዳክሽን ማረጋገጫ፦ (1) Base Step (n = 0)፦ ግራ = 2(0) + 1 = 1፣ ቀኝ = (0 + 1)² = 1። 1 = 1 ስለሆነ ለ n = 0 እውነት ነው! (2) Inductive Step፦ ለ n = k እውነት ነው ብለን እንነሳለን፡ 1 + 3 + ... + (2k + 1) = (k + 1)²። ለ n = k + 1 የሚቀጥለውን (2k + 3) ስንደምርበት፦ (k + 1)² + (2k + 3) = k² + 4k + 4 = (k + 2)² ይሆናል፤ ማረጋገጫው ተጠናቀቀ!"
+      },
+      {
+        "id": "math_ch2_hu_q8_repeating_decimal_fraction",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part III Q4",
+        "q": "Convert the repeating decimal 0.01252525... (0.0125 with digits 25 repeating indefinitely) into its simplified fractional form a/b:",
+        "options": [
+          "A. 124 / 9900 = 31 / 2475",
+          "B. 125 / 9999",
+          "C. 125 / 10000 = 1 / 80",
+          "D. 25 / 990 = 5 / 198"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Repeating decimal conversion formula: Let x = 0.01252525... Non-repeating digits k = 2 (\"01\"); repeating period p = 2 (\"25\"). Multiply by 10^(k+p) = 10⁴ = 10000: 10000x = 125.252525... Multiply by 10^k = 10² = 100: 100x = 1.252525... Subtract the two equations: 10000x - 100x = 125 - 1 ⇒ 9900x = 124 ⇒ x = 124 / 9900. Dividing both numerator and denominator by 4: 124 ÷ 4 = 31, and 9900 ÷ 4 = 2475. Hence x = 31 / 2475 (or 124 / 9900)!",
+        "exp_om": "Deebii Sirrii: A! Repeating decimal gara fraction\\'tti jijjiiruu: x = 0.01252525... haa jennu. Digit hin irra-deddeebine k = 2 (\"01\"); kan irra-deddeebiu p = 2 (\"25\"). 10000x = 125.2525... fi 100x = 1.2525... Walirraa yoo hir\\'ifnu: 9900x = 124 ⇒ x = 124 / 9900 ta\\'a. 4\\'f yoo hirame immoo 31 / 2475 ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ተደጋጋሚ አስርዮሽን ወደ ክፍልፋይ የመቀየር ስሌት፦ x = 0.01252525... ቢሆን፤ የማይደገሙት ዲጂቶች k = 2 (\"01\") ሲሆኑ የሚደገሙት p = 2 (\"25\") ናቸው። 10000x = 125.2525... እና 100x = 1.2525... ከቀነስን፦ 9900x = 124 ⇒ x = 124 / 9900 እናገኛለን። ሁለቱንም ለ4 ስናቃልል 31 / 2475 ይሆናል!"
+      },
+      {
+        "id": "math_ch2_hu_q9_closure_trap_rationals",
+        "filter": "MID_2018",
+        "source": "🏛️ Past HU Midterm Closure Trap (Source 546 Q4 & 558 Q5)",
+        "q": "Which statement regarding rational (ℚ) and irrational numbers is ALWAYS True?",
+        "options": [
+          "A. The sum of any two irrational numbers is always irrational.",
+          "B. The product of any two irrational numbers is always irrational.",
+          "C. The sum and product of any two rational numbers are always rational (ℚ is closed under addition and multiplication).",
+          "D. The quotient of two irrational numbers is always irrational."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Closure property analysis: (1) The set of rational numbers ℚ is a field, meaning it is strictly closed under addition and multiplication (the sum and product of any two rational numbers a/b and c/d is always rational). (2) Conversely, the irrational numbers are NOT closed: √2 + (-√2) = 0 ∈ ℚ (sum of irrationals can be rational); √2 × √2 = 2 ∈ ℚ (product of irrationals can be rational); and √8 / √2 = 2 ∈ ℚ (quotient of irrationals can be rational)!",
+        "exp_om": "Deebii Sirrii: C! Lakkoofsonni raashinaalaa ℚ ida\\'uu fi baay\\'isuu jala jiru (closed under addition & multiplication) - ida\\'amni fi baay\\'anni lakkoofsota raashinaalii yeroo hunda raashinaalii dha. Garuu lakkoofsonni irraashinaalii hin cufamne: fakkeenyaaf √2 + (-√2) = 0 (raashinaalii), √2 × √2 = 2 (raashinaalii), fi √8 / √2 = 2 (raashinaalii) ta\\'uu danda\\'u!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የራሽናል ቁጥሮች ℚ ስብስብ በመደመርና በማባዛት ዝግ ነው፤ የማናቸውም ሁለት ራሽናል ቁጥሮች ድምርና ብዜት ምንጊዜም ራሽናል ነው። በአንጻሩ ኢራሽናል ቁጥሮች ዝግ አይደሉም፡ √2 + (-√2) = 0 (ራሽናል)፣ √2 × √2 = 2 (ራሽናል)፣ እንዲሁም √8 / √2 = 2 (ራሽናል) ሊሆኑ ስለሚችሉ A፣ B እና D ሐሰት ናቸው!"
+      },
+      {
+        "id": "math_ch2_hu_q10_lub_glb_interval",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part III Q2",
+        "q": "For the set of real numbers S = {x ∈ ℝ : |x - 2| < 3}, what are its least upper bound (lub / supremum) and greatest lower bound (glb / infimum)?",
+        "options": [
+          "A. lub(S) = 5 and glb(S) = -1; neither bound belongs to set S.",
+          "B. lub(S) = 3 and glb(S) = -3; both belong to S.",
+          "C. lub(S) = 5 and glb(S) = 1; lub belongs to S.",
+          "D. lub(S) = ∞ and glb(S) = -∞; the set is unbounded."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Solving the inequality: |x - 2| < 3 ⇔ -3 < x - 2 < 3. Adding 2 to all parts yields: -1 < x < 5. Thus, S is the open interval (-1, 5). The set of upper bounds is [5, ∞), so the least upper bound (supremum) is lub(S) = 5. The set of lower bounds is (-∞, -1], so the greatest lower bound (infimum) is glb(S) = -1. Because the interval is strictly open, neither -1 nor 5 is an element of S!",
+        "exp_om": "Deebii Sirrii: A! Qixxee-dhabdummaa hiikuu: |x - 2| < 3 ⇔ -3 < x - 2 < 3. 2 yoo itti idaane: -1 < x < 5 ta\\'a. Kanaafuu S interval banaa (-1, 5) dha. Daangaan gubbaa inni hundarra xiqqaatu lub(S) = 5, daangaan jalaa inni hundarra guddaatu glb(S) = -1 dha. Interval banaa waan ta\\'eef lamaanuu tuuta S keessa hin jiran!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ኢኳሊቲውን ስንፈታ፦ |x - 2| < 3 ⇔ -3 < x - 2 < 3። 2 ስንደምርበት፦ -1 < x < 5 እናገኛለን። ስለዚህ S ክፍት ኢንተርቫል (-1, 5) ነው። ታላቁ የታችኛው ወሰን (glb / infimum) = -1 ሲሆን ትንሹ የላይኛው ወሰን (lub / supremum) = 5 ነው። ኢንተርቫሉ ክፍት በመሆኑ ሁለቱም ወሰኖች በስብስቡ S ውስጥ አይገኙም!"
+      },
+      {
+        "id": "math_ch2_hu_q11_sequence_lub_glb",
+        "filter": "COC",
+        "source": "🏛️ Past HU Midterm Sequence lub/glb (Source 540 Q5 & Source 542 Q3)",
+        "q": "For the set A = {1/n + 1 : n ∈ ℕ}, what are lub(A) and glb(A); and for B = {1/(1 - 2n) : n ∈ ℕ}, what are lub(B) and glb(B)?",
+        "options": [
+          "A. For A: lub = 2 and glb = 1; for B: lub = 0 and glb = -1.",
+          "B. For A: lub = 1 and glb = 0; for B: lub = 1 and glb = -1.",
+          "C. For A: lub = 2 and glb = 0; for B: lub = -1 and glb = -∞.",
+          "D. For A: lub = ∞ and glb = 1; for B: lub = 0 and glb = -2."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Bounds calculation: (1) For A = {1/n + 1 : n ∈ {1, 2, 3...}}: For n = 1, term is 1/1 + 1 = 2 (maximum). As n increases, 1/n decreases monotonically toward 0, so 1/n + 1 approaches 1 from above. Thus lub(A) = 2 and glb(A) = 1! (2) For B = {1/(1 - 2n) : n ∈ {1, 2, 3...}}: For n = 1, 1/(1 - 2) = -1. For n = 2, 1/(1 - 4) = -1/3. For n = 3, 1/(1 - 6) = -1/5. As n → ∞, 1/(1 - 2n) is negative and strictly increases toward 0. Thus the minimum is glb(B) = -1, and the supremum is lub(B) = 0!",
+        "exp_om": "Deebii Sirrii: A! (1) Tuuta A keessatti: n = 1 yoo ta\\'e 1/1 + 1 = 2 (olaanaa). n yeroo guddatu gara 1tti gadi xiqqaata; kanaaf lub(A) = 2 fi glb(A) = 1 ta\\'a! (2) Tuuta B keessatti: n = 1 yoo ta\\'e 1/(1 - 2) = -1 (gadaanaa). n yeroo guddatu -1/3, -1/5... ta\\'aa gara 0tti ol guddata; kanaaf glb(B) = -1 fi lub(B) = 0 ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለስብስብ A፦ n = 1 ሲሆን 1/1 + 1 = 2 (ከፍተኛ)፤ n እየጨመረ ሲሄድ 1/n ወደ 0 ስለሚጠጋ ውጤቱ ወደ 1 ይቀንሳል፤ ስለዚህ lub(A) = 2 እና glb(A) = 1 ይሆናል! (2) ለስብስብ B፦ n = 1 ሲሆን 1/(1 - 2) = -1 (ዝቅተኛ)፤ n እየጨመረ ሲሄድ -1/3፣ -1/5 እያለ ወደ 0 ያድጋል፤ ስለዚህ glb(B) = -1 እና lub(B) = 0 ይሆናል!"
+      },
+      {
+        "id": "math_ch2_hu_q12_complex_powers_polar",
+        "filter": "MID_2018",
+        "source": "🏛️ Past HU Midterm Complex Numbers (Source 550 Q3, Source 567 Q9 & Source 568 Q4)",
+        "q": "For the complex numbers: what is |(2 - i)/(3 + 4i)|; what is the exact value of (√3 + i)⁶; and what is the polar form of (1 + i√3)/(1 + i)?",
+        "options": [
+          "A. |(2 - i)/(3 + 4i)| = √5 / 5; (√3 + i)⁶ = -64; and polar form is √2(cos(π/12) + i sin(π/12)).",
+          "B. |(2 - i)/(3 + 4i)| = 1; (√3 + i)⁶ = 64; and polar form is 2(cos(π/6) + i sin(π/6)).",
+          "C. |(2 - i)/(3 + 4i)| = 5; (√3 + i)⁶ = -64i; and polar form is √2(cos(5π/12) + i sin(5π/12)).",
+          "D. |(2 - i)/(3 + 4i)| = √5 / 25; (√3 + i)⁶ = 64i; and polar form is cos(π/4) + i sin(π/4)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Comprehensive complex arithmetic: (1) Modulus quotient rule: |z₁/z₂| = |z₁|/|z₂| = |2 - i| / |3 + 4i| = √(2² + (-1)²) / √(3² + 4²) = √5 / √25 = √5 / 5. (Also (2-i)/(3+4i) = 2/25 - (11/25)i, so Im(z) = -11/25). (2) For (√3 + i)⁶: Modulus r = √(3 + 1) = 2, and argument θ = arctan(1/√3) = π/6. By De Moivre's Theorem: [2(cos(π/6) + i sin(π/6))]⁶ = 2⁶ [cos(6 × π/6) + i sin(6 × π/6)] = 64(cos π + i sin π) = 64(-1 + 0) = -64! (3) For (1 + i√3)/(1 + i): Numerator has r₁ = 2, θ₁ = π/3; denominator has r₂ = √2, θ₂ = π/4. Quotient has r = 2/√2 = √2, and θ = π/3 - π/4 = π/12, giving √2(cos(π/12) + i sin(π/12))!",
+        "exp_om": "Deebii Sirrii: A! (1) Modulus: |z₁/z₂| = |2 - i| / |3 + 4i| = √5 / √25 = √5 / 5. (2) (√3 + i)⁶: r = 2 fi θ = π/6 waan ta'eef, seera De Moivre tiin: 2⁶(cos(6 × π/6) + i sin(6 × π/6)) = 64(cos π + i sin π) = 64(-1) = -64 ta'a! (3) (1 + i√3)/(1 + i): r = 2/√2 = √2 fi θ = π/3 - π/4 = π/12 waan ta'eef, bifa polar tiin √2(cos(π/12) + i sin(π/12)) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ሞጁለስ፦ |2 - i| / |3 + 4i| = √5 / 5 ነው። (2) (√3 + i)⁶፦ r = 2 እና θ = π/6 በመሆናቸው በዲ ሞአቭር ቀመር መሠረት፡ 2⁶(cos π + i sin π) = 64(-1) = -64 ይሆናል! (3) (1 + i√3)/(1 + i)፦ የላይኛው r₁ = 2፣ θ₁ = π/3 ሲሆን የታችኛው r₂ = √2፣ θ₂ = π/4 ነው፤ ስለዚህ ሬሾው r = √2 እና θ = π/3 - π/4 = π/12 በመሆኑ በፖላር ፎርም √2(cos(π/12) + i sin(π/12)) ይሆናል!"
+      }
+    ],
+    "3": [
+      {
+        "id": "math_ch3_hu_q1_relation_inverse_domain_range",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Ex 3.6 (Source 551 T/F Q6)",
+        "q": "For a relation R from set A into set B, which statement is ALWAYS true; and for the relation R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11}, what is the domain of its inverse relation, Dom(R⁻¹)?",
+        "options": [
+          "A. Dom(R) ⊆ A, Range(R) ⊆ B; and Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5}.",
+          "B. Dom(R) = A, Range(R) = B; and Dom(R⁻¹) = {1, 3, 5, 7, 9}.",
+          "C. Dom(R) ⊆ B, Range(R) ⊆ A; and Dom(R⁻¹) = {0, 1, 2, 3, 4, 5}.",
+          "D. Dom(R⁻¹) = Dom(R) = {1, 2, 3, 4, 5, 7, 9}; and R is an equivalence relation."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) By definition of a relation R from A into B: R ⊆ A × B, so Dom(R) ⊆ A and Range(R) ⊆ B (the codomain). (2) For R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11}: since a, b ∈ ℕ = {1, 2, 3, ...}, solving for a gives a = 11 - 2b. Testing b ∈ ℕ: b = 1 ⇒ a = 9; b = 2 ⇒ a = 7; b = 3 ⇒ a = 5; b = 4 ⇒ a = 3; b = 5 ⇒ a = 1 (b = 6 yields a = -1 ∉ ℕ). Thus R = {(9,1), (7,2), (5,3), (3,4), (1,5)}. The inverse relation swaps each pair: R⁻¹ = {(1,9), (2,7), (3,5), (4,3), (5,1)}. Hence Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5} and Range(R⁻¹) = Dom(R) = {1, 3, 5, 7, 9}!",
+        "exp_om": "Deebii Sirrii: A! (1) Hiika hariiroo R tuuta A irraa gara B'tti: Dom(R) ⊆ A fi Range(R) ⊆ B ta'a. (2) R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11} keessatti: a, b ∈ ℕ waan ta'aniif b = 1, 2, 3, 4, 5 qofatu a = 9, 7, 5, 3, 1 kenna. Kanaafuu R = {(9,1), (7,2), (5,3), (3,4), (1,5)} ta'ee, Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5} ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ከA ወደ B ለሚደረግ ማንኛውም ዝምድና R፡ Dom(R) ⊆ A እና Range(R) ⊆ B ይሆናል። (2) R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11} ሲሆን a, b ∈ ℕ በመሆናቸው b = 1, 2, 3, 4, 5 ሲሆን a = 9, 7, 5, 3, 1 ይሆናል። ስለዚህ R = {(9,1), (7,2), (5,3), (3,4), (1,5)} ሲሆን፤ የተገላቢጦሹ ዝምድና Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5} ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q2_function_definition_test",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Ex 3.8 (Source 556 MCQ Q4)",
+        "q": "Let A = {1, 2} and B = {a, ∅, b}. Which of the following relations is a well-defined function from A into B?",
+        "options": [
+          "A. f₁ = {(1, a), (2, b), (1, ∅)}",
+          "B. f₂ = {(1, ∅), (2, b)}",
+          "C. f₃ = {(1, a)}",
+          "D. f₄ = {(a, 1), (b, 2)}"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Definition of a function f: A → B requires two strict conditions: (i) Dom(f) = A (every element of A must appear as a first coordinate); (ii) Each element in A maps to a unique element in B (no element in A can be paired with two different outputs). Here: In f₁, 1 is paired with both a and ∅ (violates uniqueness). In f₃, 2 ∈ A has no image (Dom(f₃) ≠ A). In f₄, the domain is {a, b} ⊆ B, so it is a relation from B to A. In f₂, Dom(f₂) = {1, 2} = A and each input has exactly one image (1 ↦ ∅ and 2 ↦ b). Hence f₂ is a well-defined function!",
+        "exp_om": "Deebii Sirrii: B! Faankishinii ta'uuf: (1) Miseensi A hundi fakkii qabaachuu qaba (Dom(f) = A); (2) Miseensi A tokko fakkii tokko qofa qabaachuu qaba. f₁ keessatti 1 fakkii lama qaba; f₃ keessatti 2 fakkii hin qabu; f₄ immoo B irraa gara A'tti dha. f₂ keessatti Dom(f₂) = {1, 2} = A fi miseensi hundi fakkii qeenxee qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ፈንክሽን ለመሆን፦ (1) እያንዳንዱ የA አባል ምስል ሊኖረው ይገባል (Dom(f) = A)፤ (2) አንድ የA አባል ከአንድ በላይ ምስል ሊኖረው አይችልም። f₁ ውስጥ 1 ሁለት ምስሎች (a እና ∅) አሉት፤ f₃ ውስጥ 2 ምስል የለውም፤ f₄ ደግሞ ከB ወደ A ነው። በf₂ ውስጥ ግን Dom(f₂) = {1, 2} = A ሆኖ እያንዳንዱ አባል አንድ ምስል ብቻ ስላለው f₂ ትክክለኛ ፈንክሽን ነው!"
+      },
+      {
+        "id": "math_ch3_hu_q3_domain_radical_quotient",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Ex 3.9 #3 & 3.11 #2",
+        "q": "What is the domain of y = √(3x - x²); and for f(x) = ⁴√(x + 1) and g(x) = √(9 - x²), what is the domain of (f / g)(x)?",
+        "options": [
+          "A. Dom(y) = [0, 3]; and Dom(f / g) = [-1, 3).",
+          "B. Dom(y) = (-∞, 0] ∪ [3, ∞); and Dom(f / g) = [-1, 3].",
+          "C. Dom(y) = [0, 3]; and Dom(f / g) = (-3, 3).",
+          "D. Dom(y) = (0, 3); and Dom(f / g) = [-1, ∞)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) For y = √(3x - x²): The radicand must be non-negative: 3x - x² ≥ 0 ⇔ x(3 - x) ≥ 0. The roots are x = 0 and x = 3. A sign chart reveals x(3 - x) ≥ 0 on [0, 3]. (2) For (f / g)(x) = ⁴√(x + 1) / √(9 - x²): The numerator requires x + 1 ≥ 0 ⇒ x ≥ -1. The denominator requires 9 - x² > 0 (strictly positive to avoid division by zero) ⇒ x² < 9 ⇒ -3 < x < 3. Taking the intersection: [-1, ∞) ∩ (-3, 3) = [-1, 3). Note: x = 3 is strictly excluded with a round parenthesis because g(3) = 0!",
+        "exp_om": "Deebii Sirrii: A! (1) y = √(3x - x²): 3x - x² ≥ 0 ⇒ x(3 - x) ≥ 0 ⇒ x ∈ [0, 3]. (2) (f / g)(x) = ⁴√(x + 1) / √(9 - x²): x + 1 ≥ 0 ⇒ x ≥ -1; denominator keessatti 9 - x² > 0 ⇒ -3 < x < 3. Wal-qaxxaamura isaanii: [-1, ∞) ∩ (-3, 3) = [-1, 3) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለy = √(3x - x²)፦ ከስኩዌር ሩት ውስጥ ያለው 3x - x² ≥ 0 ⇔ x(3 - x) ≥ 0 መሆን አለበት፤ ይህም x ∈ [0, 3] ይሆናል። (2) ለ(f / g)(x)፦ የf(x) ዶሜይን x + 1 ≥ 0 ⇒ x ≥ -1 ሲሆን፤ የታችኛው g(x) ዜሮ መሆን ስለሌለበት 9 - x² > 0 ⇒ -3 < x < 3 ይሆናል። የሁለቱ የጋራ መገናኛ [-1, ∞) ∩ (-3, 3) = [-1, 3) ይሆናል (x = 3 አይካተትም ምክንያቱም g(3) = 0 ስለሆነ)!"
+      },
+      {
+        "id": "math_ch3_hu_q4_composition_value_and_domain",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Workout (Source 557 Q3 & Module Ex 3.12 #4)",
+        "q": "Let f(x) = 6x / (x² - 9) and g(x) = √(3x). What is the exact value of (f ∘ g)(12), and what is the domain of (f ∘ g)(x)?",
+        "options": [
+          "A. (f ∘ g)(12) = 4/3; and Dom(f ∘ g) = [0, 3) ∪ (3, ∞).",
+          "B. (f ∘ g)(12) = 2; and Dom(f ∘ g) = [0, ∞).",
+          "C. (f ∘ g)(12) = 4/3; and Dom(f ∘ g) = ℝ \\ {3, -3}.",
+          "D. (f ∘ g)(12) = 36/27; and Dom(f ∘ g) = (3, ∞)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) Value: g(12) = √(3 × 12) = √36 = 6. Then (f ∘ g)(12) = f(g(12)) = f(6) = (6 × 6) / (6² - 9) = 36 / (36 - 9) = 36 / 27 = 4/3! (2) Domain: Dom(f ∘ g) = {x ∈ Dom(g) : g(x) ∈ Dom(f)}. Since g(x) = √(3x), we require 3x ≥ 0 ⇒ x ≥ 0. Next, f(g(x)) requires denominator (g(x))² - 9 ≠ 0 ⇒ (√(3x))² - 9 ≠ 0 ⇒ 3x - 9 ≠ 0 ⇒ x ≠ 3. Combining x ≥ 0 and x ≠ 3 yields Dom(f ∘ g) = [0, 3) ∪ (3, ∞)!",
+        "exp_om": "Deebii Sirrii: A! (1) g(12) = √(3 × 12) = 6. (f ∘ g)(12) = f(6) = 36 / (36 - 9) = 36/27 = 4/3. (2) Dom(f ∘ g): g(x) irraa 3x ≥ 0 ⇒ x ≥ 0. f(g(x)) irraa (√(3x))² - 9 ≠ 0 ⇒ 3x ≠ 9 ⇒ x ≠ 3. Kanaafuu Dom(f ∘ g) = [0, 3) ∪ (3, ∞) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) g(12) = √(3 × 12) = 6፤ (f ∘ g)(12) = f(6) = (6 × 6)/(6² - 9) = 36/27 = 4/3። (2) የf ∘ g ዶሜይን፦ ከg(x) አንጻር 3x ≥ 0 ⇒ x ≥ 0 ሲሆን፤ ከf(g(x)) አንጻር ደግሞ (√(3x))² - 9 ≠ 0 ⇒ 3x ≠ 9 ⇒ x ≠ 3 መሆን አለበት። ሁለቱን ስናጣምር Dom(f ∘ g) = [0, 3) ∪ (3, ∞) እናገኛለን!"
+      },
+      {
+        "id": "math_ch3_hu_q5_inverse_rational_and_exponential",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Ex 3.17 #2 & Ex 3.38 #2",
+        "q": "What is the inverse function f⁻¹(x) for the rational function f(x) = x / (x + 2); and what is g⁻¹(x) for the exponential function g(x) = eˣ + 1?",
+        "options": [
+          "A. f⁻¹(x) = 2x / (1 - x), x ≠ 1; and g⁻¹(x) = ln(x - 1), x > 1.",
+          "B. f⁻¹(x) = (x + 2) / x, x ≠ 0; and g⁻¹(x) = ln(x) + 1, x > 0.",
+          "C. f⁻¹(x) = 2x / (x - 1), x ≠ 1; and g⁻¹(x) = e⁻ˣ - 1.",
+          "D. f⁻¹(x) = (1 - x) / 2x; and g⁻¹(x) = ln(x + 1), x > -1."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inverse functions: (1) For f(x) = x / (x + 2): set y = x / (x + 2). Cross-multiplying: y(x + 2) = x ⇒ yx + 2y = x ⇒ 2y = x - yx = x(1 - y) ⇒ x = 2y / (1 - y). Interchanging variables gives f⁻¹(x) = 2x / (1 - x) for x ≠ 1. Note that Dom(f⁻¹) = Range(f) = ℝ \\ {1}. (2) For g(x) = eˣ + 1: since eˣ > 0 for all x ∈ ℝ, Range(g) = (1, ∞). Setting y = eˣ + 1 ⇒ y - 1 = eˣ ⇒ x = ln(y - 1). Swapping variables yields g⁻¹(x) = ln(x - 1) for x > 1!",
+        "exp_om": "Deebii Sirrii: A! (1) f(x) = x / (x + 2): y = x / (x + 2) ⇒ y(x + 2) = x ⇒ 2y = x(1 - y) ⇒ x = 2y / (1 - y). Kanaaf f⁻¹(x) = 2x / (1 - x) ta'a. (2) g(x) = eˣ + 1: y = eˣ + 1 ⇒ eˣ = y - 1 ⇒ x = ln(y - 1). Kanaaf g⁻¹(x) = ln(x - 1) (x > 1) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለf(x) = x / (x + 2)፦ y = x / (x + 2) ⇒ y(x + 2) = x ⇒ 2y = x(1 - y) ⇒ x = 2y / (1 - y)፤ ተለዋዋጮችን ስንቀያይር f⁻¹(x) = 2x / (1 - x) ይሆናል። (2) ለg(x) = eˣ + 1፦ y = eˣ + 1 ⇒ eˣ = y - 1 ⇒ x = ln(y - 1)፤ ተለዋዋጮችን ስንቀያይር g⁻¹(x) = ln(x - 1) (ለ x > 1) ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q6_polynomial_remainder_factor_theorem",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Module Ex 3.20 & Ex 3 Q9",
+        "q": "When the polynomial P(x) = x³ - x² + 3x - 1 is divided by (x - 2), what is the remainder; and for what value of k is (x - 1) a factor of Q(x) = 2x³ + kx² - 5x + 1?",
+        "options": [
+          "A. Remainder R = 9; and k = 2.",
+          "B. Remainder R = 5; and k = -2.",
+          "C. Remainder R = 9; and k = 3.",
+          "D. Remainder R = 11; and k = 1."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) By the Remainder Theorem, dividing P(x) by (x - c) yields remainder R = P(c). Here c = 2: P(2) = 2³ - 2² + 3(2) - 1 = 8 - 4 + 6 - 1 = 9! (2) By the Factor Theorem, (x - 1) is a factor of Q(x) if and only if Q(1) = 0: Q(1) = 2(1)³ + k(1)² - 5(1) + 1 = 0 ⇒ 2 + k - 5 + 1 = 0 ⇒ k - 2 = 0 ⇒ k = 2!",
+        "exp_om": "Deebii Sirrii: A! (1) Seera Haftee: P(x) yeroo (x - 2)'f hiramu haftee R = P(2) ta'a. P(2) = 8 - 4 + 6 - 1 = 9. (2) Seera Faaktaraa: (x - 1) faaktara ta'uuf Q(1) = 0 ta'uu qaba: 2(1)³ + k(1)² - 5(1) + 1 = 0 ⇒ k - 2 = 0 ⇒ k = 2 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) በሪሜንደር ቴዎረም መሠረት P(x) ለ (x - 2) ሲካፈል ቀሪው R = P(2) ነው፤ P(2) = 8 - 4 + 6 - 1 = 9። (2) በፋክተር ቴዎረም መሠረት (x - 1) የQ(x) ፋክተር የሚሆነው Q(1) = 0 ሲሆን ነው፤ 2(1)³ + k(1)² - 5(1) + 1 = 0 ⇒ k - 2 = 0 ⇒ k = 2 ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q7_conjugate_roots_theorem",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 3.23",
+        "q": "Given that 1 - √3 i is a complex zero of the polynomial r(x) = x⁴ + 2x³ - 9x² + 26x - 20 with real coefficients, what are all the zeros of r(x)?",
+        "options": [
+          "A. 1 - √3 i, 1 + √3 i, -5, and 1.",
+          "B. 1 - √3 i, -1 + √3 i, 5, and -1.",
+          "C. 1 - √3 i, 1 + √3 i, -4, and 2.",
+          "D. 1 - √3 i, 1 + √3 i, 5, and -4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Conjugate Roots Theorem: Since r(x) has real coefficients, complex zeros occur in conjugate pairs. Thus 1 + √3 i is also a zero. The quadratic factor formed by these two zeros is: [x - (1 - √3 i)][x - (1 + √3 i)] = ((x - 1) + √3 i)((x - 1) - √3 i) = (x - 1)² - 3i² = x² - 2x + 1 + 3 = x² - 2x + 4. Dividing r(x) by (x² - 2x + 4) via polynomial long division yields quotient x² + 4x - 5. Factoring: x² + 4x - 5 = (x + 5)(x - 1) = 0, giving real roots x = -5 and x = 1. Therefore, all 4 zeros are 1 - √3 i, 1 + √3 i, -5, and 1!",
+        "exp_om": "Deebii Sirrii: A! Seera koonjugaytii lakkoofsa wal-xaxaa: 1 - √3 i zeroo yoo ta'e, 1 + √3 i koonjugaytiin isaas zeroo dha. Kanaan baay'anni isaanii: (x - 1)² + 3 = x² - 2x + 4 ta'a. r(x) kanatti yoo hiramu: x² + 4x - 5 = (x + 5)(x - 1) = 0 argama. Kanaafuu zeroowwan afran: 1 ± √3 i, -5, fi 1 dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኮንጁጌት ሩትስ ቴዎረም፦ ፖሊኖሚያሉ የእውነተኛ ቁጥር ኮፊሸንቶች ስላሉት 1 - √3 i ዜሮ ከሆነ ኮንጁጌቱ 1 + √3 i የግድ ሌላኛው ዜሮ ነው፤ የእነዚህ ብዜት (x - 1)² + 3 = x² - 2x + 4 ይሆናል። ፖሊኖሚያሉን ለዚህ ኳድራቲክ ስናካፍል x² + 4x - 5 = (x + 5)(x - 1) እናገኛለን። ስለዚህ አራቱ ዜሮዎች 1 - √3 i፣ 1 + √3 i፣ -5 እና 1 ናቸው!"
+      },
+      {
+        "id": "math_ch3_hu_q8_rational_root_theorem",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Example 3.24",
+        "q": "According to the Rational Root Theorem and factoring, what are all the zeros of the polynomial p(x) = 2x³ + 3x² - 23x - 12?",
+        "options": [
+          "A. -1/2, -4, and 3.",
+          "B. 1/2, 4, and -3.",
+          "C. -2, -3, and 4.",
+          "D. -1/2, -3, and 4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! By the Rational Root Theorem, any rational zero p/q must have p dividing -12 and q dividing 2. Possible zeros include ±1, ±2, ±3, ±4, ±6, ±12, ±1/2, ±3/2. Testing x = 3: p(3) = 2(27) + 3(9) - 23(3) - 12 = 54 + 27 - 69 - 12 = 0. So (x - 3) is a factor. Dividing p(x) by (x - 3) gives quotient 2x² + 9x + 4. Factoring: 2x² + 9x + 4 = (2x + 1)(x + 4) = 0 ⇒ x = -1/2 or x = -4. Hence all three zeros are -1/2, -4, and 3!",
+        "exp_om": "Deebii Sirrii: A! Seera Raashinaal Ruut tiin: x = 3 yoo ta'e p(3) = 2(27) + 3(9) - 23(3) - 12 = 0 ta'a. (x - 3)'f yoo hiramu: 2x² + 9x + 4 = (2x + 1)(x + 4) = 0 ta'a. Kanaafuu zeroowwan: -1/2, -4, fi 3 dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በራሽናል ሩት ቴዎረም መሠረት x = 3 ስንሞክር p(3) = 2(27) + 3(9) - 23(3) - 12 = 0 ይሆናል። ለ (x - 3) ስናካፍል ድርሻው 2x² + 9x + 4 ሲሆን፤ ፋክተር ስናደርገው (2x + 1)(x + 4) = 0 በመሆኑ x = -1/2 እና x = -4 ይገኛሉ። ስለዚህ ዜሮዎቹ -1/2፣ -4 እና 3 ናቸው!"
+      },
+      {
+        "id": "math_ch3_hu_q9_rational_asymptotes_hole_trap",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 3.28b",
+        "q": "For the rational function g(x) = (x² + 3x + 2) / (x² - 1), what is its domain, and what are its vertical and horizontal asymptotes?",
+        "options": [
+          "A. Dom(g) = ℝ \\ {1, -1}; Hole at x = -1; Vertical Asymptote is ONLY x = 1; Horizontal Asymptote is y = 1.",
+          "B. Dom(g) = ℝ \\ {1, -1}; Vertical Asymptotes are x = 1 and x = -1; Horizontal Asymptote is y = 0.",
+          "C. Dom(g) = ℝ \\ {1}; Vertical Asymptote is x = 1; Horizontal Asymptote is y = 2.",
+          "D. Dom(g) = ℝ \\ {1, -1}; Vertical Asymptote is x = -1; Oblique Asymptote is y = x + 3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Step-by-step asymptote analysis: (1) Factoring: g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)]. The denominator is zero when x² - 1 = 0 ⇒ x = 1 or x = -1. Thus Dom(g) = ℝ \\ {1, -1}. (2) At x = -1: the factor (x + 1) cancels out from both numerator and denominator! When a zero of the denominator cancels, it produces a removable discontinuity (a HOLE) at (-1, -1/2), NOT a vertical asymptote! (3) At x = 1: the factor (x - 1) remains in the denominator, so x = 1 is the ONLY vertical asymptote. (4) Horizontal asymptote: both numerator and denominator have degree 2 (n = m = 2), so HA is y = 1/1 = 1!",
+        "exp_om": "Deebii Sirrii: A! (1) g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)]. Dom(g) = ℝ \\ {1, -1}. (2) x = -1 irratti: (x + 1) walirraa waan haqamuuf boolla (hole) ta'a malee vertical asymptote miti! (3) x = 1 qofatu Vertical Asymptote ta'a. (4) Degree n = m = 2 waan ta'eef, Horizontal Asymptote y = 1/1 = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)] ሲሆን፤ ታችኛው ዜሮ የሚሆነው በ1 እና -1 ስለሆነ Dom(g) = ℝ \\ {1, -1} ነው። (2) በ x = -1 ላይ፡ (x + 1) ከላይና ከታች ስለሚጣፋ ቀዳዳ (hole) እንጂ ቨርቲካል አሲምፕቶት አይሆንም! (3) በ x = 1 ላይ ግን ታችኛው ብቻ ዜሮ ስለሚሆን ብቸኛው ቨርቲካል አሲምፕቶት x = 1 ነው። (4) የላይኛውና የታችኛው ዲግሪ እኩል 2 ስለሆኑ ሆሪዞንታል አሲምፕቶቱ y = 1 ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q10_exponential_log_intercepts_asymptotes",
+        "filter": "TF",
+        "source": "🏛️ HU Final Exam & Module Ex 3.32c, 3.36 & Ex 3 Q20e",
+        "q": "Consider the functions y = -9⁻ˣ + 3 and f(x) = 1 + log₃(x - 2). Which statement regarding their domains, asymptotes, and intercepts is TRUE?",
+        "options": [
+          "A. For y = -9⁻ˣ + 3, Range is (-∞, 3), HA is y = 3, x-intercept is -1/2; for f(x), Dom is (2, ∞), VA is x = 2, x-intercept is 7/3; and log₅(log₃ 243) = 1.",
+          "B. For y = -9⁻ˣ + 3, Range is (3, ∞), HA is y = -3; for f(x), Dom is ℝ, VA is x = 0; and log₅(log₃ 243) = 5.",
+          "C. For y = -9⁻ˣ + 3, x-intercept is 1/2; for f(x), x-intercept is 5/3; and log₅(log₃ 243) = 0.",
+          "D. For y = -9⁻ˣ + 3, HA is y = 0; for f(x), HA is y = 1; and log₅(log₃ 243) = 3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Comprehensive evaluation: (1) For y = -9⁻ˣ + 3 = 3 - (1/9)ˣ: Since (1/9)ˣ > 0 for all x, y is strictly less than 3, so Range = (-∞, 3) and HA is y = 3. Finding x-intercept: set y = 0 ⇒ 9⁻ˣ = 3 ⇒ (3²)⁻ˣ = 3¹ ⇒ 3⁻²ˣ = 3¹ ⇒ -2x = 1 ⇒ x = -1/2! (2) For f(x) = 1 + log₃(x - 2): Domain requires x - 2 > 0 ⇒ x > 2, so Dom = (2, ∞) and VA is x = 2. Finding x-intercept: 1 + log₃(x - 2) = 0 ⇒ log₃(x - 2) = -1 ⇒ x - 2 = 3⁻¹ = 1/3 ⇒ x = 2 + 1/3 = 7/3! (3) For log₅(log₃ 243): 243 = 3⁵, so log₃ 243 = 5. Then log₅(5) = 1!",
+        "exp_om": "Deebii Sirrii: A! (1) y = -9⁻ˣ + 3: Range = (-∞, 3), HA y = 3 ta'a. x-intercept: 9⁻ˣ = 3 ⇒ 3⁻²ˣ = 3¹ ⇒ x = -1/2. (2) f(x) = 1 + log₃(x - 2): Dom = (2, ∞), VA x = 2. x-intercept: log₃(x - 2) = -1 ⇒ x - 2 = 1/3 ⇒ x = 7/3. (3) log₅(log₃ 243) = log₅(5) = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለ y = -9⁻ˣ + 3፦ ሬንጁ (-∞, 3) ሲሆን HA y = 3 ነው፤ x-intercept ለመፈለግ y = 0 ስንል፡ 9⁻ˣ = 3 ⇒ 3⁻²ˣ = 3¹ ⇒ x = -1/2። (2) ለ f(x) = 1 + log₃(x - 2)፦ ዶሜይኑ (2, ∞) ሲሆን VA x = 2 ነው፤ x-intercept ለመፈለግ f(x) = 0 ስንል፡ log₃(x - 2) = -1 ⇒ x - 2 = 1/3 ⇒ x = 7/3። (3) log₅(log₃ 243) = log₅(5) = 1 ይሆናል ምክንያቱም 3⁵ = 243 ስለሆነ!"
+      },
+      {
+        "id": "math_ch3_hu_q11_trig_amplitude_period_frequency",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 3.40",
+        "q": "For the trigonometric function y = 3 sin(2x - π) + 1, what are its amplitude, period, frequency, and phase shift?",
+        "options": [
+          "A. Amplitude = 3, Period = π, Frequency = 2 (cycles in [0, 2π]), and Phase Shift = π/2 to the right.",
+          "B. Amplitude = 1, Period = 2π, Frequency = 1, and Phase Shift = π.",
+          "C. Amplitude = 3, Period = 2π, Frequency = 2, and Phase Shift = -π/2.",
+          "D. Amplitude = 4, Period = π/2, Frequency = 4, and Phase Shift = π/4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! For y = A sin(Bx - C) + D: (1) Amplitude = |A| = |3| = 3. (2) Period T = 2π / B = 2π / 2 = π. (3) Frequency (number of full wave cycles in an interval of length 2π) = B = 2. (4) Phase Shift = C / B = π / 2 (positive, so shifted π/2 units to the right). Vertical shift is D = 1 upward. Range is [1 - 3, 1 + 3] = [-2, 4]!",
+        "exp_om": "Deebii Sirrii: A! y = A sin(Bx - C) + D tiif: (1) Amplitude = |A| = 3. (2) Period T = 2π / B = 2π / 2 = π. (3) Frequency = 2. (4) Phase shift = C / B = π / 2 (gara mirgaatti) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ለ y = A sin(Bx - C) + D፦ (1) አምፕሊቱድ = |A| = 3፤ (2) ፒሬድ T = 2π / B = 2π / 2 = π፤ (3) ፍሪኩዌንሲ = 2 (በ[0, 2π] ውስጥ 2 ሙሉ ሞገዶች)፤ (4) ፌዝ ሺፍት = C / B = π / 2 (ወደ ቀኝ) ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q12_hyperbolic_identities_and_values",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Section 3.5.4 & Ex 3 Q34",
+        "q": "Which statement regarding hyperbolic functions is TRUE; and what are the exact values of sinh(ln 2) and cosh(-ln 3)?",
+        "options": [
+          "A. cosh x is even with Range [1, ∞); sinh x is odd with Range ℝ; cosh²x - sinh²x = 1; sinh(ln 2) = 3/4; and cosh(-ln 3) = 5/3.",
+          "B. cosh x is odd with Range ℝ; sinh x is even with Range [0, ∞); cosh²x + sinh²x = 1; sinh(ln 2) = 1; and cosh(-ln 3) = 4/3.",
+          "C. cosh x is even with Range ℝ; sinh(ln 2) = 5/4; and cosh(-ln 3) = -5/3.",
+          "D. sinh x has Range [1, ∞); cosh²x - sinh²x = -1; sinh(ln 2) = 3/2; and cosh(-ln 3) = 10/3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Hyperbolic properties and values: (1) Definitions: cosh x = (eˣ + e⁻ˣ)/2 and sinh x = (eˣ - e⁻ˣ)/2. (2) Symmetries: cosh(-x) = cosh x (even function), Range = [1, ∞); sinh(-x) = -sinh x (odd function), Range = ℝ. Fundamental identity is cosh²x - sinh²x = 1. (3) Value of sinh(ln 2) = (e^(ln 2) - e^(-ln 2)) / 2 = (2 - 1/2) / 2 = (3/2) / 2 = 3/4! (4) Value of cosh(-ln 3) = cosh(ln 3) = (e^(ln 3) + e^(-ln 3)) / 2 = (3 + 1/3) / 2 = (10/3) / 2 = 5/3!",
+        "exp_om": "Deebii Sirrii: A! (1) cosh x = (eˣ + e⁻ˣ)/2 (even, Range [1, ∞)); sinh x = (eˣ - e⁻ˣ)/2 (odd, Range ℝ). Seerri bu'uuraa: cosh²x - sinh²x = 1 dha. (2) sinh(ln 2) = (2 - 1/2) / 2 = (3/2) / 2 = 3/4. (3) cosh(-ln 3) = cosh(ln 3) = (3 + 1/3) / 2 = (10/3) / 2 = 5/3 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) cosh x = (eˣ + e⁻ˣ)/2 ኢቭን (even) ፈንክሽን ሲሆን ሬንጁ [1, ∞) ነው፤ sinh x = (eˣ - e⁻ˣ)/2 ኦድ (odd) ሲሆን ሬንጁ ℝ ነው፤ መሠረታዊው ቀመር cosh²x - sinh²x = 1 ነው። (2) sinh(ln 2) = (2 - 1/2)/2 = 3/4፤ (3) cosh(-ln 3) = cosh(ln 3) = (3 + 1/3)/2 = 5/3 ይሆናል!"
+      }
+    ],
+    "4": [
+      {
+        "id": "math_ch4_hu_q1_division_point_ratio",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 4.2",
+        "q": "What are the coordinates of the point R(x₀, y₀) that divides the directed line segment from P(-3, 3) to Q(7, 8) in the ratio |PR| : |RQ| = 2 : 3?",
+        "options": [
+          "A. R(1, 5)",
+          "B. R(2, 6)",
+          "C. R(3, 5)",
+          "D. R(1, 4)"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Division point formula: If R divides PQ internally such that |PR|/|RQ| = r = m/n = 2/3: x₀ = (n·x₁ + m·x₂) / (m + n) = (3(-3) + 2(7)) / (2 + 3) = (-9 + 14) / 5 = 5 / 5 = 1. Similarly, y₀ = (n·y₁ + m·y₂) / (m + n) = (3(3) + 2(8)) / (2 + 3) = (9 + 16) / 5 = 25 / 5 = 5. Therefore, the division point is R(1, 5)!",
+        "exp_om": "Deebii Sirrii: A! Qajeelfama qabxii qoodaa (Division point): x₀ = (3(-3) + 2(7)) / 5 = 5 / 5 = 1 fi y₀ = (3(3) + 2(8)) / 5 = 25 / 5 = 5 ta'a. Kanaafuu qabxiin R(1, 5) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመስመር ከፋይ ነጥብ ቀመር፦ x₀ = (3(-3) + 2(7)) / 5 = 5/5 = 1 እና y₀ = (3(3) + 2(8)) / 5 = 25/5 = 5 ይሆናል። ስለዚህ ነጥቡ R(1, 5) ነው!"
+      },
+      {
+        "id": "math_ch4_hu_q2_angle_inclination_parallel_lines",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 4.3 & 4.4",
+        "q": "What is the equation of the line passing through (3, -2) with angle of inclination θ = 135°; and what is the equation of the line passing through (3, 2) parallel to 2x + 3y + 5 = 0?",
+        "options": [
+          "A. y = -x + 1 (or x + y - 1 = 0); and 2x + 3y = 12.",
+          "B. y = x - 5; and 3x - 2y = 5.",
+          "C. y = -x - 1; and 2x + 3y = 5.",
+          "D. y = -x + 1; and 3x + 2y = 13."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) Slope from angle of inclination: m = tan(θ) = tan(135°) = -1. Using point-slope form with (x₁, y₁) = (3, -2): y - (-2) = -1(x - 3) ⇒ y + 2 = -x + 3 ⇒ y = -x + 1 (or x + y - 1 = 0). (2) Parallel line has identical slope: The line 2x + 3y + 5 = 0 has slope m = -2/3. Any parallel line has equation 2x + 3y = C. Substituting point (3, 2): 2(3) + 3(2) = 6 + 6 = 12. Thus the parallel line is 2x + 3y = 12!",
+        "exp_om": "Deebii Sirrii: A! (1) Slope hallayyaa: m = tan(135°) = -1. y - (-2) = -1(x - 3) ⇒ y = -x + 1. (2) Sarara parallel: 2x + 3y = C; qabxii (3, 2) bakka buufnaan: 2(3) + 3(2) = 12. Kanaafuu 2x + 3y = 12 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ስሎፕ፦ m = tan(135°) = -1፤ በነጥብ (3, -2) ሲያልፍ፡ y - (-2) = -1(x - 3) ⇒ y = -x + 1 ይሆናል። (2) ትይዩ መስመር፦ ከ2x + 3y + 5 = 0 ጋር ትይዩ የሆነ መስመር 2x + 3y = C ቅርጽ አለው፤ (3, 2)ን ስንተካ 2(3) + 3(2) = 12 ስለሆነ መስመሩ 2x + 3y = 12 ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q3_distance_point_to_line",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Theorem 4.2 & Example 4.6",
+        "q": "What is the perpendicular distance d from the point P(6, 4) to the line 3x + 2y - 13 = 0?",
+        "options": [
+          "A. d = √13",
+          "B. d = 13",
+          "C. d = 2√13",
+          "D. d = √13 / 13"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Point-to-line distance formula: d = |A·x₀ + B·y₀ + C| / √(A² + B²). Here A = 3, B = 2, C = -13, and (x₀, y₀) = (6, 4). Calculating: d = |3(6) + 2(4) - 13| / √(3² + 2²) = |18 + 8 - 13| / √(9 + 4) = |13| / √13 = 13 / √13 = √13 units!",
+        "exp_om": "Deebii Sirrii: A! Seera fageenya qabxii irraa gara sararaatti: d = |A·x₀ + B·y₀ + C| / √(A² + B²). d = |3(6) + 2(4) - 13| / √(3² + 2²) = 13 / √13 = √13 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ከነጥብ ወደ መስመር ያለው ርቀት ቀመር፦ d = |Ax₀ + By₀ + C| / √(A² + B²). d = |3(6) + 2(4) - 13| / √(3² + 2²) = 13 / √13 = √13 ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q4_circle_completing_square_test",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 4.11",
+        "q": "What are the center and radius of the circle x² + y² + 2x - 6y + 7 = 0; and what does the equation represent if +7 is replaced by +10 or +11?",
+        "options": [
+          "A. Center (-1, 3) and radius r = √3; with +10 it represents a point-circle (-1, 3), and with +11 it has no real locus (empty set).",
+          "B. Center (1, -3) and radius r = 3; with +10 it represents a parabola.",
+          "C. Center (-1, 3) and radius r = 7; with +10 it represents an ellipse.",
+          "D. Center (2, -6) and radius r = √13; with +10 it represents a line."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Completing the square: (x² + 2x + 1) + (y² - 6y + 9) = -7 + 1 + 9 ⇒ (x + 1)² + (y - 3)² = 3. Standard circle equation (x - h)² + (y - k)² = r² gives Center C(h, k) = (-1, 3) and radius r = √3. The test quantity is D² + E² - 4F = 2² + (-6)² - 4F = 4 + 36 - 4F = 40 - 4F: (1) When F = 7: 40 - 28 = 12 > 0 (real circle with r = (1/2)√12 = √3); (2) When F = 10: 40 - 40 = 0 (point-circle at (-1, 3)); (3) When F = 11: 40 - 44 = -4 < 0 (no real points / empty locus)!",
+        "exp_om": "Deebii Sirrii: A! Completing square: (x + 1)² + (y - 3)² = 3. Wiirtuun (-1, 3) fi raadiyaasiin r = √3 dha. Qorannoo D² + E² - 4F tiin: F = 7 yoo ta'e geengoo (r = √3); F = 10 yoo ta'e qabxii qofa (-1, 3); F = 11 yoo ta'e bakka dhabeessa (empty set) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ስኩዌሩን ስናሟላ፦ (x + 1)² + (y - 3)² = 3፤ ማዕከሉ (-1, 3) እና ራዲየሱ r = √3 ነው። በ D² + E² - 4F መሠረት፡ F = 7 ሲሆን ክበብ (r = √3)፤ F = 10 ሲሆን ነጥብ (-1, 3)፤ F = 11 ሲሆን ደግሞ ባዶ ስብስብ (ምንም ነጥብ የሌለው) ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q5_circle_tangent_x_axis",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Example 4.12",
+        "q": "What is the equation of the circle tangent to the x-axis at (6, 0) whose center lies on the line x - 2y = 0?",
+        "options": [
+          "A. (x - 6)² + (y - 3)² = 9",
+          "B. (x - 6)² + (y - 3)² = 3",
+          "C. (x - 3)² + (y - 6)² = 36",
+          "D. (x - 6)² + y² = 36"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Geometric reasoning: Since the circle is tangent to the x-axis at (6, 0), the radius line to the point of tangency is perpendicular to the x-axis (vertical line x = 6). Hence, the center must have x-coordinate h = 6. Since the center lies on x - 2y = 0: substitute h = 6 ⇒ 6 - 2k = 0 ⇒ 2k = 6 ⇒ k = 3. The distance from center (6, 3) to the x-axis is r = |k| = 3. Thus the equation is (x - 6)² + (y - 3)² = r² = 3² = 9!",
+        "exp_om": "Deebii Sirrii: A! Geengoon sarara x irratti qabxii (6, 0) irratti waan tuquuf, wiirtuun isaa x = 6 ta'a. Wiirtuun sarara x - 2y = 0 irratti waan jiruuf: 6 - 2k = 0 ⇒ k = 3. Raadiyaasiin r = |3| = 3. Kanaafuu (x - 6)² + (y - 3)² = 9 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ክበቡ የx-ዘንግን በ(6, 0) ስለሚነካ የማዕከሉ የx-ዋጋ h = 6 መሆን አለበት። ማዕከሉ በመስመር x - 2y = 0 ላይ ስላለ፡ 6 - 2k = 0 ⇒ k = 3 ይሆናል። ራዲየሱ r = |k| = 3 በመሆኑ የክበቡ ቀመር (x - 6)² + (y - 3)² = 9 ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q6_circle_tangent_diagonal_line",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 4.13",
+        "q": "Suppose the line y = x is tangent to a circle at P(2, 2) and the center C(h, 0) lies on the x-axis. What are the center, radius, and equation of the circle?",
+        "options": [
+          "A. Center (4, 0), radius r = √8 = 2√2, and equation (x - 4)² + y² = 8.",
+          "B. Center (2, 0), radius r = 2, and equation (x - 2)² + y² = 4.",
+          "C. Center (3, 0), radius r = √5, and equation (x - 3)² + y² = 5.",
+          "D. Center (0, 4), radius r = 4, and equation x² + (y - 4)² = 16."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Tangent & radius perpendicularity: The tangent line y = x has slope m₁ = 1. The radius line CP joining center C(h, 0) to point of tangency P(2, 2) is perpendicular to the tangent line, so its slope is m₂ = -1/m₁ = -1. Calculating slope of CP: (2 - 0) / (2 - h) = -1 ⇒ 2 = -(2 - h) ⇒ 2 = h - 2 ⇒ h = 4. Thus the center is C(4, 0). The radius squared is r² = |CP|² = (2 - 4)² + (2 - 0)² = (-2)² + 2² = 4 + 4 = 8. Hence the equation is (x - 4)² + y² = 8!",
+        "exp_om": "Deebii Sirrii: A! Sararri tangentii y = x slope 1 qaba. Raadiyaasiin CP tangenticha wajjin perpendicular waan ta'eef slope -1 qaba: (2 - 0)/(2 - h) = -1 ⇒ h = 4. Wiirtuun C(4, 0) ta'a. r² = (2 - 4)² + 2² = 8. Kanaafuu (x - 4)² + y² = 8 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የታንጀንቱ መስመር y = x ስሎፕ 1 በመሆኑ፤ ከማዕከሉ C(h, 0) ወደ ታንጀንቱ ነጥብ P(2, 2) የሚሰመረው ራዲየስ ስሎፕ -1 መሆን አለበት፡ (2 - 0)/(2 - h) = -1 ⇒ h = 4። ስለዚህ ማዕከሉ C(4, 0) ሲሆን፤ r² = (2 - 4)² + 2² = 8 ስለሆነ ቀመሩ (x - 4)² + y² = 8 ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q7_parabola_latus_rectum_endpoints",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 4.15",
+        "q": "A parabola opens upward and the endpoints of its latus rectum are A(-4, 1) and B(2, 1). What are its focus, vertex, directrix, and equation?",
+        "options": [
+          "A. Focus (-1, 1), Vertex (-1, -1/2), Directrix y = -2, and equation (x + 1)² = 6(y + 1/2).",
+          "B. Focus (-1, 1), Vertex (-1, 0), Directrix y = -1, and equation (x + 1)² = 4y.",
+          "C. Focus (0, 1), Vertex (0, -1), Directrix y = -3, and equation x² = 8(y + 1).",
+          "D. Focus (-1, 1), Vertex (-1, 5/2), Directrix y = 4, and equation (x + 1)² = -6(y - 5/2)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Parabola anatomy from latus rectum: (1) The focus F is the midpoint of the latus rectum AB: F = ((-4 + 2)/2, (1 + 1)/2) = (-1, 1). (2) The focal width (length of latus rectum) is |2 - (-4)| = 6. Since focal width is 4p, we have 4p = 6 ⇒ p = 3/2. (3) Because the parabola opens upward, the vertex V lies p units below the focus: V = (h, k - p) = (-1, 1 - 3/2) = (-1, -1/2). (4) The directrix lies p units below the vertex: y = -1/2 - 3/2 = -2. (5) The standard equation opening upward is (x - h)² = 4p(y - k) ⇒ (x + 1)² = 6(y + 1/2)!",
+        "exp_om": "Deebii Sirrii: A! (1) Focus F qabxii walakkaa AB: F = (-1, 1). (2) Dheerinni latus rectum 4p = 2 - (-4) = 6 ⇒ p = 3/2. (3) Ol waan banamuuf Vertex F gadi p=3/2 irratti argama: V = (-1, 1 - 3/2) = (-1, -1/2). (4) Directrix: y = -1/2 - 3/2 = -2. (5) Walqixxoon: (x + 1)² = 6(y + 1/2) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ፎከሱ F የላተስ ሬክተሙ AB መካከለኛ ነጥብ ነው፡ F = (-1, 1)። (2) የላተስ ሬክተሙ ርዝመት 4p = 2 - (-4) = 6 ⇒ p = 3/2። (3) ፓራቦላው ወደ ላይ ስለሚከፈት ቨርቴክሱ V ከፎከሱ በታች በp ርቀት ይገኛል፡ V = (-1, 1 - 3/2) = (-1, -1/2)። (4) ዳይሬክትሪክሱ y = -1/2 - 3/2 = -2 ሲሆን፤ ቀመሩ (x + 1)² = 6(y + 1/2) ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q8_shifted_horizontal_parabola",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Example 4.17",
+        "q": "For the parabola y² + 4y + 8x - 4 = 0, what are its vertex, focus, directrix, and opening direction?",
+        "options": [
+          "A. Vertex V(1, -2), Focus F(-1, -2), Directrix x = 3, and opens to the left.",
+          "B. Vertex V(-1, 2), Focus F(1, 2), Directrix x = -3, and opens to the right.",
+          "C. Vertex V(1, -2), Focus F(3, -2), Directrix x = -1, and opens to the right.",
+          "D. Vertex V(-2, 1), Focus F(-2, -1), Directrix y = 3, and opens downward."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Completing the square for y: (y² + 4y + 4) = -8x + 4 + 4 ⇒ (y + 2)² = -8x + 8 = -8(x - 1). This is in the standard form (y - k)² = -4p(x - h): (1) Vertex V(h, k) = (1, -2). (2) 4p = 8 ⇒ p = 2. Since the x-term has a negative coefficient, the parabola opens to the LEFT. (3) Focus lies p units to the left of the vertex: F(h - p, k) = (1 - 2, -2) = (-1, -2). (4) Directrix is vertical, p units to the right of the vertex: x = h + p = 1 + 2 = 3!",
+        "exp_om": "Deebii Sirrii: A! Completing square: (y + 2)² = -8(x - 1). (1) Vertex V = (1, -2). (2) 4p = 8 ⇒ p = 2; mallattoo negaatiivii waan qabuuf gara bitaatti banama. (3) Focus: F(1 - 2, -2) = (-1, -2). (4) Directrix: x = 1 + 2 = 3 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ስኩዌሩን ስናሟላ፦ (y + 2)² = -8(x - 1)፤ (1) ቨርቴክስ V = (1, -2)፤ (2) 4p = 8 ⇒ p = 2 ሲሆን ከኔጌቲቭ ምልክቱ የተነሳ ወደ ግራ ይከፈታል፤ (3) ፎከሱ ከቨርቴክሱ በስተግራ ይገኛል፡ F(1 - 2, -2) = (-1, -2)፤ (4) ዳይሬክትሪክሱ x = 1 + 2 = 3 ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q9_ellipse_vertices_eccentricity",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 4.19",
+        "q": "An ellipse has vertices at (-3, 4) and (7, 4) and eccentricity e = 0.6. What is the standard equation of the ellipse?",
+        "options": [
+          "A. (x - 2)² / 25 + (y - 4)² / 16 = 1",
+          "B. (x - 2)² / 16 + (y - 4)² / 25 = 1",
+          "C. (x + 2)² / 25 + (y + 4)² / 9 = 1",
+          "D. (x - 2)² / 100 + (y - 4)² / 64 = 1"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ellipse derivation: (1) The major axis is horizontal along y = 4. Center C is the midpoint of the vertices: C = ((-3 + 7)/2, 4) = (2, 4). (2) Length of major axis: 2a = 7 - (-3) = 10 ⇒ a = 5 ⇒ a² = 25. (3) Eccentricity: e = c / a ⇒ 0.6 = c / 5 ⇒ c = 3 ⇒ c² = 9. (4) Minor axis relationship: b² = a² - c² = 25 - 9 = 16 ⇒ b = 4. (5) Standard equation for horizontal ellipse: (x - h)²/a² + (y - k)²/b² = 1 ⇒ (x - 2)²/25 + (y - 4)²/16 = 1!",
+        "exp_om": "Deebii Sirrii: A! (1) Wiirtuun walakkaa vertexootaa: C = (2, 4). (2) 2a = 7 - (-3) = 10 ⇒ a = 5 ⇒ a² = 25. (3) e = c / a ⇒ 0.6 = c / 5 ⇒ c = 3. (4) b² = a² - c² = 25 - 9 = 16. (5) Walqixxoon elipsii: (x - 2)²/25 + (y - 4)²/16 = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ማዕከሉ የቨርቴክሶቹ መካከለኛ ነጥብ ነው፡ C = (2, 4)፤ (2) 2a = 7 - (-3) = 10 ⇒ a = 5 ⇒ a² = 25፤ (3) ኤክሴንትሪሲቲ e = c / a ⇒ 0.6 = c / 5 ⇒ c = 3፤ (4) b² = a² - c² = 25 - 9 = 16፤ (5) ስለዚህ የኤሊፕሱ ቀመር (x - 2)²/25 + (y - 4)²/16 = 1 ይሆናል!"
+      },
+      {
+        "id": "math_ch4_hu_q10_shifted_vertical_ellipse",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Example 4.20",
+        "q": "For the ellipse 4x² + y² + 8x = 0, what are its center, vertices, and foci?",
+        "options": [
+          "A. Center (-1, 0), Vertices (-1, ±2), and Foci (-1, ±√3).",
+          "B. Center (1, 0), Vertices (1, ±2), and Foci (1, ±√3).",
+          "C. Center (-1, 0), Vertices (-1 ± 2, 0), and Foci (-1 ± √3, 0).",
+          "D. Center (0, -1), Vertices (0, -1 ± 2), and Foci (0, -1 ± 1)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Completing the square for x: 4(x² + 2x + 1) + y² = 4 ⇒ 4(x + 1)² + y² = 4. Dividing by 4: (x + 1)²/1 + y²/4 = 1. (1) Center is C(h, k) = (-1, 0). (2) The larger denominator is under y, so this is a vertical ellipse with a² = 4 ⇒ a = 2, and b² = 1 ⇒ b = 1. (3) Focal distance: c² = a² - b² = 4 - 1 = 3 ⇒ c = √3. (4) Vertices lie a = 2 units above and below the center along the vertical major axis: V(-1, 0 ± 2) = (-1, ±2). (5) Foci lie c = √3 units above and below the center: F(-1, 0 ± √3) = (-1, ±√3)!",
+        "exp_om": "Deebii Sirrii: A! Completing square: 4(x + 1)² + y² = 4 ⇒ (x + 1)²/1 + y²/4 = 1. (1) Wiirtuu C = (-1, 0). (2) a² = 4 ⇒ a = 2 (vertical ellipse). b² = 1 ⇒ b = 1. (3) c² = 4 - 1 = 3 ⇒ c = √3. (4) Vertices: (-1, ±2); Foci: (-1, ±√3) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ስኩዌሩን ስናሟላ፦ 4(x + 1)² + y² = 4 ⇒ (x + 1)²/1 + y²/4 = 1፤ (1) ማዕከሉ C(-1, 0) ነው፤ (2) ትልቁ ዋጋ ከy ስር በመሆኑ ቨርቲካል ኤሊፕስ ነው (a = 2, b = 1)፤ (3) c = √(4 - 1) = √3፤ (4) ቨርቴክሶቹ (-1, ±2) ሲሆኑ ፎከሶቹ (-1, ±√3) ይሆናሉ!"
+      },
+      {
+        "id": "math_ch4_hu_q11_hyperbola_vertices_asymptotes",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Module Example 4.21 & 4.22",
+        "q": "A hyperbola centered at the origin has vertices at (0, ±1) and asymptote y = 2x. What are its standard equation, value of b, and foci?",
+        "options": [
+          "A. Equation y² - 4x² = 1, b = 1/2, and foci (0, ±√5 / 2).",
+          "B. Equation x² - y²/4 = 1, b = 2, and foci (±√5, 0).",
+          "C. Equation y² - x²/4 = 1, b = 2, and foci (0, ±√5).",
+          "D. Equation 4y² - x² = 1, b = 1, and foci (0, ±√17 / 2)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Hyperbola anatomy: (1) The vertices (0, 1) and (0, -1) lie on the y-axis, so the transverse axis is vertical. Thus the standard form is y²/a² - x²/b² = 1, with a = 1. (2) For a vertical hyperbola centered at (0, 0), the asymptotes are y = ±(a/b)x. Comparing with y = 2x gives a/b = 2 ⇒ 1/b = 2 ⇒ b = 1/2 ⇒ b² = 1/4. (3) Standard equation: y²/1 - x²/(1/4) = 1 ⇒ y² - 4x² = 1! (4) Focal relationship for hyperbola: c² = a² + b² = 1 + 1/4 = 5/4 ⇒ c = √5/2. The foci are F(0, ±c) = (0, ±√5/2)!",
+        "exp_om": "Deebii Sirrii: A! (1) Vertices (0, ±1) y-axis irratti waan jiraniif vertical hyperbola dha: y²/a² - x²/b² = 1, a = 1. (2) Asymptote: y = (a/b)x ⇒ a/b = 2 ⇒ 1/b = 2 ⇒ b = 1/2. (3) Walqixxoon: y² - 4x² = 1. (4) c² = a² + b² = 1 + 1/4 = 5/4 ⇒ c = √5/2. Foci: (0, ±√5/2) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ቨርቴክሶቹ (0, ±1) በy-ዘንግ ላይ በመሆናቸው ቨርቲካል ሃይፐርቦላ ነው (a = 1)፤ (2) አሲምፕቶቱ y = (a/b)x በመሆኑ a/b = 2 ⇒ 1/b = 2 ⇒ b = 1/2፤ (3) ቀመሩ y²/1 - x²/(1/4) = 1 ⇒ y² - 4x² = 1 ይሆናል፤ (4) c² = a² + b² = 1 + 1/4 = 5/4 ⇒ c = √5/2 በመሆኑ ፎከሶቹ (0, ±√5/2) ይሆናሉ!"
+      },
+      {
+        "id": "math_ch4_hu_q12_shifted_hyperbola_completing_square",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 4.24",
+        "q": "For the hyperbola 9x² - 4y² - 72x + 8y + 176 = 0, what are its center, vertices, foci, and equations of asymptotes?",
+        "options": [
+          "A. Center (4, 1); Vertices (4, -2) and (4, 4); Foci (4, 1 ± √13); Asymptotes y - 1 = ±(3/2)(x - 4).",
+          "B. Center (-4, -1); Vertices (-4, ±3); Foci (-4, ±√13); Asymptotes y = ±(2/3)x.",
+          "C. Center (4, 1); Vertices (1, 1) and (7, 1); Foci (4 ± √13, 1); Asymptotes y - 1 = ±(2/3)(x - 4).",
+          "D. Center (4, -1); Vertices (4, 2) and (4, -4); Foci (4, -1 ± 5); Asymptotes y + 1 = ±(3/2)(x - 4)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Completing the square for x and y: 9(x² - 8x + 16) - 4(y² - 2y + 1) = -176 + 9(16) - 4(1) ⇒ 9(x - 4)² - 4(y - 1)² = -176 + 144 - 4 = -36. Dividing both sides by -36: (y - 1)²/9 - (x - 4)²/4 = 1. (1) Center C(h, k) = (4, 1). (2) Positive term is with y, so this is a vertical hyperbola with a² = 9 ⇒ a = 3, and b² = 4 ⇒ b = 2. (3) Vertices lie a = 3 units above and below center: V(4, 1 ± 3) ⇒ (4, 4) and (4, -2). (4) c² = a² + b² = 9 + 4 = 13 ⇒ c = √13. Foci are F(4, 1 ± √13). (5) Asymptotes: y - k = ±(a/b)(x - h) ⇒ y - 1 = ±(3/2)(x - 4)!",
+        "exp_om": "Deebii Sirrii: A! Completing square: 9(x - 4)² - 4(y - 1)² = -36 ⇒ (y - 1)²/9 - (x - 4)²/4 = 1. (1) Wiirtuu C = (4, 1). (2) a = 3, b = 2 (vertical hyperbola). (3) Vertices: (4, 1 ± 3) = (4, 4) fi (4, -2). (4) c = √13 waan ta'eef Foci: (4, 1 ± √13). (5) Asymptotes: y - 1 = ±(3/2)(x - 4) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ስኩዌሩን ስናሟላ፦ 9(x - 4)² - 4(y - 1)² = -36፤ በ-36 ስናካፍል፡ (y - 1)²/9 - (x - 4)²/4 = 1 ይሆናል፤ (1) ማዕከሉ C(4, 1) ነው፤ (2) a = 3, b = 2 በመሆኑ ቨርቲካል ሃይፐርቦላ ነው፤ (3) ቨርቴክሶቹ (4, 1 ± 3) ⇒ (4, 4) እና (4, -2) ናቸው፤ (4) c = √(9 + 4) = √13 ስለሆነ ፎከሶቹ (4, 1 ± √13) ናቸው፤ (5) የአሲምፕቶት ቀመሮች y - 1 = ±(3/2)(x - 4) ይሆናሉ!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "chapter": {
+    "chapter_number": 8,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 8: Economic Activities in Ethiopia",
+      "om": "Boqonnaa 8: Sochiiwwan Diinagdee Itoophiyaa Keessatti (Economic Activities)",
+      "am": "ምዕራፍ 8፡ የኢኮኖሚ እንቅስቃሴዎች በኢትዮጵያ (Economic Activities)"
+    },
+    "mission": {
+      "en": "Master the 5 Economic Sector Classifications (Primary, Secondary, Tertiary, Quaternary, Quinary), Mining (1.5% GDP, Lega-dembi Gold, Kenticha Tantalum [10% of world supply], Abijata Soda Ash, Calub/Hilala Gas [4.6 TCF]), Forestry (2.5% GDP) & Fishery (79% from Lakes), Agriculture (30–42% GDP, >90% foreign exchange, >80% livelihood, Meher [90–95%] vs. Belg [5–10%], 5 Farming Systems), Manufacturing (Cottage 'buda/faki' stigma, Food & Beverage dominance, Industrial Parks), and Services (Transport, Trade & Tourism).",
+      "om": "Ramaddii Sekteroota Diinagdee 5n (Primary, Secondary, Tertiary, Quaternary, Quinary), Albuuda (1.5% GDP, Warqii Lega-dembi, Tantalum Kenticha [10% addunyaa], Soda Ash Abijata, Gaasii Calub/Hilala [4.6 TCF]), Bosona (2.5% GDP), Qurxummii (79% haroowwan irraa), Qonna (30–42% GDP, >90% sharafa alaa, Meher [90–95%] vs. Belg [5–10%], Sirna Qonnaa 5n), Industirii (Cottage vs. Modern, Industrial Parks), fi Tajaajila (Geejjiba, Daldalaa fi Tuuriizimii) sirriitti hubadhu.",
+      "am": "5ቱን የኢኮኖሚ ዘርف ምድቦች (Primary, Secondary, Tertiary, Quaternary, Quinary)፣ ማዕድን (1.5% GDP፣ የለገደምቢ ወርቅ፣ የቀንቲቻ ታንታለም [ከዓለም 10%]፣ የአቢጃታ ሶዳ አሽ፣ የካሉብና ሂላላ ጋዝ [4.6 TCF])፣ ደን (2.5% GDP)፣ ዓሣ (79% ከሐይቆች)፣ ግብርና (30–42% GDP፣ >90% የውጭ ምንዛሪ፣ መኸር [90–95%] እና በልግ [5–10%]፣ 5ቱ የእርሻ ሥርዓቶች)፣ ኢንዱስትሪ (የጎጆ ኢንዱስትሪና የኢንዱስትሪ ፓርኮች) እና የአገልግሎት ዘርፍን (ትራንስፖርት፣ ንግድና ቱሪዝም) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 8 is the grand finale of Geography of Ethiopia and the Horn (GeES 1011) and is heavily tested on the Haramaya University Final Exam! Every Final Exam tests the exact GDP and export percentages across sectors, the 5 Farming Systems (especially Grain-Plough vs. Horticulture-Hoe vs. Shifting Cultivation), why traditional cottage industries remained static in Ethiopia, and the top export/import commodities and trade partners!",
+      "om": "Boqonnaan 8 xumura koorsii Geography of Ethiopia and the Horn (GeES 1011) yoo ta'u, qormaata Final Yuunivarsiitii Haramaayaa irratti gaaffilee hedduu qaba! Dhibbeentaa GDP sekterootaa, Sirna Qonnaa 5n (Grain-Plough vs. Horticulture-Hoe), sababa Cottage Industries hin guddanneef, fi daldala alaa/keessaa sirriitti qo'adhu!",
+      "am": "ምዕራፍ 8 የኢትዮጵያና የአፍሪካ ቀንድ ጂኦግራፊ (GeES 1011) ማጠቃለያ ሲሆን በሐረማያ ፋይናል ፈተና ላይ በስፋት ይጠየቃል! የዘርፎቹን የGDP ድርሻ፣ 5ቱን የእርሻ ሥርዓቶች፣ የጎጆ ኢንዱስትሪዎች ያላደጉበትን ምክንያት እና የወጪና ገቢ ንግድ መረጃዎችን በሚገባ ያዝ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "⛏️",
+        "title_en": "1. Economic Sectors (Primary–Tertiary) & Primary Activities: Mining, Forestry & Fishery",
+        "title_om": "1. Sekteroota Diinagdee fi Hojiilee Primary: Albuuda, Bosonaa fi Qurxummii",
+        "title_am": "1. የኢኮኖሚ ዘርፎች እና የመጀመሪያ ደረጃ ተግባራት፦ ማዕድን፣ ደን እና ዓሣ"
+      },
+      {
+        "icon": "🌾",
+        "title_en": "2. Agriculture in Ethiopia: Contributions, Meher vs. Belg, 5 Characteristics & 5 Farming Systems",
+        "title_om": "2. Qonna Itoophiyaa: Gumaacha, Meher vs. Belg, Amaloota 5n fi Sirna Qonnaa 5n",
+        "title_am": "2. ግብርና በኢትዮጵያ፦ አስተዋጽኦ፣ መኸርና በልግ፣ 5ቱ ባህሪያት እና 5ቱ የእርሻ ሥርዓቶች"
+      },
+      {
+        "icon": "🏭",
+        "title_en": "3. Manufacturing Industry: Cottage ('Buda/Faki' Stigma) vs. Modern, Spatial Distribution & Industrial Parks",
+        "title_om": "3. Industirii: Cottage vs. Modern, Faca'iinsa Bakkaa fi Paarkiiwwan Industirii",
+        "title_am": "3. የማኑፋክቸሪንግ ኢንዱስትሪ፦ የጎጆ ኢንዱስትሪ፣ ዘመናዊ ኢንዱስትሪ እና የኢንዱስትሪ ፓርኮች"
+      },
+      {
+        "icon": "✈️",
+        "title_en": "4. The Service Sector: 5 Transport Modes, Foreign Trade (Coffee/Asia) & Tourism Sites",
+        "title_om": "4. Sektera Tajaajilaa: Geejjiba 5n, Daldala Alaa (Buna/Eeshiyaa) fi Tuuriizimii",
+        "title_am": "4. የአገልግሎት ዘርፍ፦ 5ቱ የትራንስፖርት ዓይነቶች፣ የውጭ ንግድ እና ቱሪዝም"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final Exam Classic!)",
+      "question": {
+        "en": "Why have traditional cottage industries in Ethiopia (weaving, pottery, woodcarving, metalworks, leather/tanning) remained static with very little refinement throughout their long history (Module Page 146–147)?",
+        "om": "Industiriiwwan aadaa (cottage industries: wayyaa dhahuu, suphee, sibiila tumuu, gogaa) Itoophiyaa keessatti maaliif osoo hin fooyya'in (static ta'anii) baroota dheeraaf turan (Fuula 146–147)?",
+        "am": "በኢትዮጵያ ውስጥ ባህላዊ የጎጆ ኢንዱስትሪዎች (ሽመና፣ ሸክላ ሥራ፣ ብረታ ብረት፣ ቆዳ) ለዘመናት ሳይሻሻሉና ሳያድጉ (static ሆነው) የቆዩበት ዋነኛ ምክንያት ምንድን ነው (ገጽ 146–147)?"
+      },
+      "options": [
+        "A) Because Ethiopians never used woven clothes, clay pots, or metal tools.",
+        "B) Because the government banned all cottage industries in the 19th century.",
+        "C) Because of negative traditional social attitudes that despised artisans as low social caste and labeled them with pejoratives like 'buda' and 'faki'.",
+        "D) Because cottage industries require nuclear power plants to operate."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! On Module Page 146–147, the #1 factor retarding the development of cottage industries in Ethiopia was **negative traditional attitudes** toward artisans—treating them as a low social caste and giving them derogatory labels like *'buda'* and *'faki'*, which discouraged people from refining their crafts!",
+        "om": "✅ Deebii Sirrii: C! Fuula 146–147 irratti sababni guddaan industiriiwwan aadaa (cottage industries) akka hin guddanne gufachiise **ilaalcha boodatti-hafaa hawaasaa** kan ogeeyyii harkaa tuffachuun maqaa *'buudaa'* fi *'faaqii'* jedhu kennuufii ture!",
+        "am": "✅ ትክክለኛ መልስ፡ C! በሞጁሉ ገጽ 146–147 መሠረት የጎጆ ኢንዱስትሪዎች እንዳያድጉ ያደረገው ዋነኛ ምክንያት በማኅበረሰቡ ውስጥ የነበረው **አሉታዊ ባህላዊ አመለካከት** (ባለሙያዎቹን ዝቅ አድርጎ በማየት *'ቡዳ'* እና *'ፋቂ'* የሚሉ አንቋሻሽ ስሞችን መስጠት) ነበር!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch8_l1",
+        "title": {
+          "en": "Lesson 1: Economic Sectors & Primary Activities (Mining, Forestry & Fishery)",
+          "om": "Barnoota 1: Sekteroota Diinagdee fi Hojiilee Primary (Albuuda, Bosona, Qurxummii)",
+          "am": "ትምህርት 1፡ የኢኮኖሚ ዘርፎች እና የመጀመሪያ ደረጃ ተግባራት (ማዕድን፣ ደን እና ዓሣ)"
+        },
+        "real_life_hook": {
+          "en": "📱 Ethiopia Supplies 10% of the World's Tantalum for Smartphones! (Module Page 122): At the **Kenticha open-pit mine** in the Adola belt (Southern Ethiopia), Ethiopia produces **columbo-tantalite (tantalum)**—a critical mineral used to manufacture mobile phones, cameras, and computers—supplying **close to 10% of total World tantalum production**!",
+          "om": "📱 Itoophiyaan Tantalum Addunyaa Keessaa %10 Dhiyeessiti! (Fuula 122): Sulula Adoolaa (**Kenticha mine**) keessatti Itoophiyaan albuuda **Tantalum** (kan bilbila harkaa, kaameraa fi kompiitara hojjechuuf oolu) oomishuun **oomisha Tantalum addunyaa keessaa ~10%** dhiyeessiti!",
+          "am": "📱 ኢትዮጵያ ከዓለም የታንታለም ምርት 10% ታቀርባለች! (ገጽ 122)፦ በደቡብ ኢትዮጵያ አዶላ (**ቀንቲቻ ማዕድን ማውጫ**) የሚመረተው **ታንታለም (Tantalum)** ስማርት ስልኮችን፣ ካሜራዎችንና ኮምፒውተሮችን ለመሥራት የሚውል ሲሆን፣ ኢትዮጵያ **ከዓለም ምርት ወደ 10% የሚጠጋውን** ታቀርባለች!"
+        },
+        "key_points": [
+          {
+            "badge": "⛏️ 8.1 Economic Sectors & 8.2 Mining Activity in Ethiopia (1.5% of GDP)",
+            "en": "• Classification of Economic Sectors (Continuum of distance from nature — Page 120):\n  1. **Primary Sector:** Extracts/harvests raw materials from the Earth (agriculture, mining, forestry, fishing, grazing, hunting, quarrying).\n  2. **Secondary Sector:** Manufactures finished goods (all manufacturing industries and construction — adds value!).\n  3. **Tertiary Sector (Service Industry):** Retail/wholesale trade, transport, tourism, banking, insurance, healthcare, education, law (increasingly extended to **Quaternary** [information/R&D] and **Quinary** [high-level decision-making] sectors).\n• 8.2 Mining in Ethiopia:\n  - Contributes **only 1.5% of GDP** (maximum historical contribution = 6%; contributes **7–10% of total export foreign currency earnings** [~$135M/yr]).\n  - **Large-Scale Gold:** **Lega-dembi gold mine** in the Southern greenstone belt (reserve = 82 tons; output = 3.6 tons/yr; operated by Midroc Gold at Shakiso).\n  - **Tantalum:** **Kenticha mine** in Adola belt (>190 tons/yr; supplies **~10% of World tantalum** for electronics!).\n  - **Soda Ash:** Mined at **Lake Abijata** in the Rift Valley (~5,000 tons/yr for caustic soda, soap, and detergent factories).\n  - **Kaolin, Quartz & Feldspar:** Mined from **Adola belt** (used by Awash-Melkasa Aluminium Sulphate Factory & Tabor Ceramics in Hawassa).\n  - **Natural Gas:** **Calub, Hilala, and Genale gas fields** in the **Ogaden Basin** (assessed reserve = **4.6 Trillion Cubic Feet [TCF]**!).\n  - **Potash:** Dallol Depression in Afar (Allana Potash & Sainik Potash).",
+            "om": "• **Sekteroota Diinagdee**: **Primary** (qonna, albuuda, bosona, qurxummii), **Secondary** (warshaa/manufacturing & ijaarsa), **Tertiary** (tajaajila: daldala, geejjiba, tuuriizimii, baankii).\n• **Albuuda (Mining — 1.5% GDP; 7–10% sharafa alaa)**:\n  - **Warqii**: **Lega-dembi** (Southern greenstone belt — Midroc Gold).\n  - **Tantalum**: **Kenticha** (Adola — **10% oomisha addunyaa**!).\n  - **Soda Ash**: **Haroo Abijata** (warshaa saamunaa fi detergent'f oola).\n  - **Kaolin, Quartz & Feldspar**: Adola (Tabor Ceramics Hawassa & Awash-Melkasa).\n  - **Gaasii Uumamaa (Natural Gas)**: **Calub, Hilala fi Genale** (**Ogaden Basin — 4.6 TCF**!).",
+            "am": "• **የኢኮኖሚ ዘርፎች**፦ **Primary** (ግብርና፣ ማዕድን፣ ደን፣ ዓሣ)፣ **Secondary** (ማኑፋክቸሪንግና ግንባታ)፣ **Tertiary** (አገልግሎት፦ ንግድ፣ ትራንስፖርት፣ ቱሪዝም፣ ባንክ)።\n• **ማዕድን በኢትዮጵያ (1.5% GDP፤ 7–10% የውጭ ምንዛሪ)**፦\n  - **ወርቅ**፦ **ለገደምቢ** (በደቡብ ግሪንስቶን ቀበቶ — ሚድሮክ ወርቅ)።\n  - **ታንታለም**፦ **ቀንቲቻ** (አዶላ — **ከዓለም ምርት 10%**!)።\n  - **ሶዳ አሽ (Soda Ash)**፦ **አቢጃታ ሐይቅ** (ለሳሙናና ዲተርጀንት ፋብሪካዎች)።\n  - **ካኦሊን፣ ኳርትዝና ፌልድስፓር**፦ አዶላ (ለታቦር ሴራሚክስና አዋሽ መልካሳ)።\n  - **የተፈጥሮ ጋዝ**፦ **ካሉብ፣ ሂላላ እና ገናሌ** (**በኦጋዴን ተፋሰስ — 4.6 TCF**!)።"
+          },
+          {
+            "badge": "🌲 8.3 Forestry (2.5% GDP) & 🐟 8.4 Fishery (0.1% GDP; 79% From Lakes)",
+            "en": "• 8.3 Forestry in Ethiopia:\n  - Contributes **~2.5% of GDP** (mostly local domestic use: fuelwood, timber furniture, building/construction).\n  - **4 Reasons Commercial Forestry Is in Its Infancy (Page 126):** (1) Rapid deforestation, (2) Low demand for timber, (3) Lack of modern lumbering technology, and (4) Inaccessibility of natural forests.\n• 8.4 Fishery in Ethiopia:\n  - Contributes **0.1% of GDP**; **101 freshwater fish species** (**4 endemic**; 25 commercial species).\n  - **Main Fish Species:** **Tilapia (~50% of catch)**, **Catfish / Clarias (~22%)**, **Nile Perch (~9% — abundant in Lakes Chamo & Abaya)**, and *Barbus*.\n  - **Fishing Grounds:** **Lakes account for 79% of total yearly fish production** (led by **Lake Tana** [15,000 tons/yr potential in Table 8.1] and **Lake Abaya** [7,000 tons/yr]). Rivers (led by Baro) are mostly for local village consumption.\n  - **4 Reasons Local Fish Consumption Is Low in Ethiopia (Page 129):**\n    1. Fish is not integrated into the daily diet of most of the population.\n    2. **Religious influences** make fish demand strictly **seasonal** (fasting seasons).\n    3. Limited supply and high price.\n    4. Long distance from production sites to major settlements combined with **high perishability** (lack of cold chains).\n  - **Major Fishery Pollution Threats (Page 130):** Mineral (soda ash) extraction at **Lake Abijata**, **tannery effluents at Koka Reservoir**, **textile industry effluents at Hawassa and Arba Minch**, and the **Omo River dam** affecting anadromous fish migrating from Lake Turkana.",
+            "om": "• **Bosona (Forestry — 2.5% GDP)**: Sababa 4n daldalli bosonaa hin guddanne: (1) Mancaa'ina bosonaa, (2) Fedhiin xaawulaa xiqqaa ta'uu, (3) Teeknooloojii ammayyaa dhabuu, (4) Bosonni iddoo bira hin ga'amne jiraachuu.\n• **Qurxummii (Fishery — 0.1% GDP; gosoota 101 [4 endemic])**:\n  - Oomishni qurxummii **79% Haroowwan (Lakes)** irraa argama (**Tilapia = 50%**, Catfish = 22%, **Nile Perch = 9% [Chamo & Abaya]**).\n  - **Sababoota 4n Nyaanni Qurxummii Itoophiyaa Keessatti Xiqqaa Ta'eef (Fuula 129)**: (1) Nyaata guyyuu keessa jiraachuu dhabuu, (2) Waqtii soomaa (fasting seasons) qofa barbaadamuu, (3) Dhiyeessii xiqqaa fi gatii miyaa'aa, (4) Fageenyaa fi dafee tortoru (perishability).\n  - **Faalama Bishaanii (Fuula 130)**: Soda ash (Abijata), balfi warshaa gogaa/tannery (**Koka Reservoir**), fi warshaa huccuu/textile (**Hawassa fi Arba Minch**).",
+            "am": "• **ደን (Forestry — 2.5% GDP)**፦ የንግድ ደን ልማት ያላደገባቸው 4 ምክንያቶች፦ (1) ፈጣን የደን መጨፍጨፍ፣ (2) አነስተኛ የጣውላ ፍላጎት፣ (3) የዘመናዊ ቴክኖሎጂ እጥረት እና (4) የተፈጥሮ ደኖች ተደራሽ አለመሆን።\n• **ዓሣ (Fishery — 0.1% GDP፤ 101 ዝርያዎች [4 ብርቅዬ])**፦\n  - ከዓመታዊ የዓሣ ምርት **79% የሚገኘው ከሐይቆች (Lakes)** ነው (**ቲላፒያ/Tilapia = 50%**፣ ካትፊሽ = 22%፣ **ናይል ፐርች = 9% [ጫሞና አባያ]**)።\n  - **በኢትዮጵያ የዓሣ አጠቃቀም ዝቅተኛ የሆነባቸው 4 ምክንያቶች (ገጽ 129)**፦ (1) በዕለት ተዕለት የምግብ ባህል ውስጥ አለመካተቱ፣ (2) በሃይማኖታዊ የፆም ወቅቶች ብቻ ተፈላጊ መሆኑ፣ (3) የአቅርቦት እጥረትና የዋጋ ውድነት፣ (4) የምርት ቦታዎች ርቀትና የዓሣ በቀላሉ መበላሸት (perishability)።\n  - **የውኃ ብክለት ምንጮች (ገጽ 130)**፦ የአቢጃታ ሶዳ አሽ፣ የ**ቆቃ ግድብ የቆዳ ፋብሪካ (tannery) ፍሳሽ**፣ እና የ**ሐዋሳና አርባ ምንጭ የጨርቃጨርቅ (textile) ፋብሪካዎች ፍሳሽ**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the exact primary sector GDP shares:\n• **Mining** = **1.5% of GDP** (Kenticha = 10% world tantalum; Calub/Hilala = 4.6 TCF gas).\n• **Forestry** = **2.5% of GDP**.\n• **Fishery** = **0.1% of GDP** (**79% from Lakes**; **50% Tilapia**)!",
+          "om": "🦅 Dhibbeentaa GDP Sektera Primary:\n• **Mining** = **1.5% GDP** | **Forestry** = **2.5% GDP** | **Fishery** = **0.1% GDP** (**79% Lakes**, **50% Tilapia**)!",
+          "am": "🦅 የPrimary ዘርፎች የGDP ድርሻ፦\n• **ማዕድን** = **1.5% GDP** | **ደን** = **2.5% GDP** | **ዓሣ** = **0.1% GDP** (**79% ከሐይቆች**፣ **50% ቲላፒያ**)!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch8_l2",
+        "title": {
+          "en": "Lesson 2: Agriculture in Ethiopia (Contributions, Meher vs. Belg & The 5 Farming Systems)",
+          "om": "Barnoota 2: Qonna Itoophiyaa (Gumaacha, Meher vs. Belg fi Sirna Qonnaa 5n)",
+          "am": "ትምህርት 2፡ ግብርና በኢትዮጵያ (አስተዋጽኦ፣ መኸርና በልግ እና 5ቱ የእርሻ ሥርዓቶች)"
+        },
+        "real_life_hook": {
+          "en": "🌾 Meher vs. Belg & Highland Cattle vs. Lowland Camels (Module Pages 136–137):\n• **Meher** (harvested Sept–Feb) produces **90–95%** of Ethiopia's total cereal output, while **Belg** (harvested March–Aug) produces only **5–10%**!\n• Ethiopia ranks **1st in Africa and 10th in the World** in livestock (**30–35 million TLU**): **75% of cattle and sheep** are in the **Highlands**, whereas **70% of goats and 100% of camels** are in the **Lowlands**!",
+          "om": "🌾 Meher vs. Belg & Beeyladaa (Fuula 136–137):\n• Waqtiin **Meher** (Fulbaana–Guraandhala haamamu) oomisha midhaanii **90–95%** kenna; **Belg** (Bitootessa–Hagayya) immoo **5–10%** qofa kenna!\n• Baay'ina beeyladaatiin Itoophiyaan **Afrikaa keessaa 1ffaa, Addunyaa irraa 10ffaa** dha: **75% loonii fi hoolaa** Baddaatti argamu; **70% re'ee fi 100% gaalaa** immoo Gammoojjiitti argamu!",
+          "am": "🌾 መኸርና በልግ እንዲሁም የእንስሳት ሀብት (ገጽ 136–137)፦\n• የ**መኸር** ወቅት (ከመስከረም–የካቲት የሚሰበሰብ) ከጠቅላላው የእህል ምርት **90–95%** ሲያስገኝ፣ **በልግ** ግን **5–10%** ብቻ ያስገኛል!\n• በእንስሳት ብዛት ኢትዮጵያ **ከአፍሪካ 1ኛ፣ ከዓለም 10ኛ** ናት፦ **75% የዳልጋ ከብትና በግ** በደጋ ሲገኝ፣ **70% ፍየልና 100% ግመል** ደግሞ በቆላ ይገኛል!"
+        },
+        "key_points": [
+          {
+            "badge": "🌾 8.5.2 Contributions, Cropping Seasons & 5 Basic Characteristics of Ethiopian Agriculture",
+            "en": "• 4 Pillar Contributions of Agriculture ('Backbone of the Ethiopian Economy' — Page 133):\n  1. Accounts for **30–42% of GDP**.\n  2. Accounts for **more than 90% of foreign exchange earnings**.\n  3. Provides raw materials for processing industries.\n  4. Provides livelihood for **more than 80% of the Ethiopian population**.\n• Livestock Sector: **1st in Africa, 10th in the World** (30–35M TLU); contributes **30–35% of agricultural GDP** and **13–16% of overall GDP**; **hides and skins account for >95% of livestock export value** (while **90% of live animals exported** come from pastoral lowlands!).\n• Two Main Cropping Seasons (Page 136):\n  1. **Meher Season** (rain June–Oct; harvested **Sept–Feb**): Main season producing **90–95% of total cereal output**!\n  2. **Belg Season** (rain Feb–June; harvested **March–Aug**): Produces **5–10% of cereal output**.\n• 5 Basic Characteristics of Ethiopian Agriculture (Page 138–139):\n  1. **Subsistence Orientation:** Peasants retain **up to 80% of produce** for home consumption and seeds.\n  2. **Fragmentation of Farm Plots & Small Holdings:** Average **3–8 plots per household**; average landholding dropped to **0.28 ha/household** (<1 ha).\n  3. **Low Use of Inputs:** <60% use chemical fertilizers and only 10% use organic fertilizers.\n  4. **Susceptibility to Disasters:** Highly vulnerable to recurrent drought and soil degradation.\n  5. **Limited Irrigation & Dependence on Rain-Fed Agriculture:** **Over 98% of Ethiopian farmers rely on rain-fed agriculture** (only ~4.6% of the 3.5M ha major river basin irrigation potential is irrigated; western rain-fed expansion strip from Gambella to Humera is constrained by fragile soils and **trypanosomiasis / tsetse fly**).",
+            "om": "• **Gumaacha Qonnaa 4n (Fuula 133)**: **30–42% GDP**, **>90% sharafa alaa (foreign exchange)**, **>80% jireenya uummataa**, fi meeshaa dheedhii warshaaleef.\n• **Amaloota Qonna Itoophiyaa 5n (Fuula 138–139)**:\n  1. **Subsistence Orientation** (oomisha keessaa **hanga 80%** nyaata maatiitiif oola).\n  2. **Fragmentation & Small Holdings** (giddu-galeessaan **0.28 ha/maatiitti**).\n  3. **Low Use of Inputs** (xaa'oo fi sanyii filatamaa xiqqaa).\n  4. **Susceptibility to Disasters** (hongee/drought).\n  5. **Dependence on Rain-Fed Agriculture** (qotee-bulaan **>98%** rooba irratti hirkata!).",
+            "am": "• **የግብርና 4 ዋና አስተዋጽኦዎች (ገጽ 133)**፦ **30–42% GDP**፣ **ከ90% በላይ የውጭ ምንዛሪ**፣ **ከ80% በላይ የሕዝብ መተዳደሪያ** እና ለኢንዱስትሪ ጥሬ ዕቃ።\n• **5ቱ የኢትዮጵያ ግብርና ባህሪያት (ገጽ 138–139)**፦\n  1. **ለዕለት ጉርስ መዋሉ (Subsistence Orientation)** (እስከ **80% የሚሆነው ምርት** ለቤተሰብ ፍጆታ ይውላል)።\n  2. **የመሬት መበጣጠስና ማነስ** (አማካይ የመሬት ይዞታ ወደ **0.28 ሄክታር** ወርዷል)።\n  3. **ዝቅተኛ የግብዓት አጠቃቀም**።\n  4. **ለተፈጥሮ አደጋ (ድርቅ) ተጋላጭነት**።\n  5. **በዝናብ ላይ ጥገኛ መሆኑ** (**ከ98% በላይ** አርሶ አደሮች በዝናብ እርሻ ላይ ጥገኛ ናቸው!)።"
+          },
+          {
+            "badge": "🚜 8.5.3 The 5 Major Farming Systems of Ethiopia & 8.5.4 Major Problems",
+            "en": "1. **Highland Mixed Farming System (>1,500m — Dega & Weyna Dega; integrates crops + livestock):**\n   • **(A) Grain-Plough Complex:** Practiced in **Central and Northern highlands** (barley & wheat dominate in **Arsi and Bale**; **teff** dominates in **Shoa and Gojjam**). Uses oxen-drawn plough (ploughed 2–6 times), broadcasting seeds, and crop rotation. Problem: removing crop residues for feed and burning animal dung for fuel depletes soil organic matter.\n   • **(B) Horticulture-Hoe Complex:** Practiced in **high-rainfall humid Southern & Southwestern regions** (and **Eastern highlands of Hararghe**!). Cultivated with a **hoe (human power)**; intensive use of dung; **agro-forestry / multiple cropping** of **enset (false banana), coffee, chat**, fruits, sweet potatoes, and **maize** (major cereal of the region; **sorghum** intercropped with chat in Hararghe). Stall-feeding practiced due to land scarcity.\n2. **Lowland Mixed Agriculture (<1,500m; RF 450–800 mm):** Mountain foothills, Rift Valley, and northern Awash. Grows **drought-tolerant / early-maturing varieties** of sorghum, maize, wheat, teff, and lowland pulses alongside livestock.\n3. **Pastoral Complex (<500 mm rain):** Arid/semi-arid lowlands of **Afar, Somali, Borena, and South Omo/Turkana**. Raises almost 100% of camels, 3/4 of goats, and supplies **90% of live animal exports**.\n4. **Shifting Cultivation (Cut-and-Burn):** Plot is cleared, burned, and cultivated until natural fertility is exhausted, then abandoned. Practiced in **western and southwestern fringes (Benishangul-Gumuz, Gambella, and Southern Regions)** where population density is low and livestock rearing is limited by **tsetse fly (trypanosomiasis)**.\n5. **Commercial Agriculture:** Introduced in the **1960s** (Awash valley, Arsi, S. Shoa, Humera-Metema); nationalized into state farms in 1975; today includes private farms and large sugarcane plantations.\n• 8.5.4 Major Problems of Ethiopian Agriculture (Page 143–144): Land degradation, variable rainfall, land fragmentation, **land tenure insecurity**, backward technology, and poor rural infrastructure.",
+            "om": "• **Sirna Qonnaa Itoophiyaa Gurguddoo 5n (Fuula 139–143)**:\n  1. **Highland Mixed Farming (>1,500m — Kutaalee 2 qaba)**:\n     - **(A) Grain-Plough Complex**: Kaabaa fi Giddu-galeessa (**Arsi & Bale = garbuu fi qamadii**; **Shoa & Gojjam = xaafii/teff**; qotiyyoon qotama).\n     - **(B) Horticulture-Hoe Complex**: Kibba, Kibba-Dhihaa fi **Hararghe**! Qottoo/akaafaadhaan (**hoe**) hojjetama; **warqee (enset), buna, jimaa (chat)**, fi **boqqolloo (maize)** (Hararghe keessatti **bisingaa/sorghum fi jimaa** wal-keessa dhaabu / intercropping).\n  2. **Lowland Mixed Agriculture (<1,500m)**: Sulula Qiinxamaa fi Awash.\n  3. **Pastoral Complex (<500 mm)**: Afar, Somali, Borena, South Omo (beeylada lubbuun alatti ergamu **90%** dhiyeessa!).\n  4. **Shifting Cultivation (Cut-and-Burn)**: **Benishangul-Gumuz, Gambella fi SNNPR** keessatti (iddoo uummanni xiqqaa fi **tiitisa tsetse / trypanosomiasis** jirutti).\n  5. **Commercial Agriculture**: Bara **1960moota** keessa jalqabe (Awash, Arsi, Humera-Metema).",
+            "am": "• **5ቱ የኢትዮጵያ ዋና የእርሻ ሥርዓቶች (ገጽ 139–143)**፦\n  1. **የደጋ ቅይጥ እርሻ (Highland Mixed Farming >1,500m — 2 ክፍሎች አሉት)**፦\n     - **(A) Grain-Plough Complex**፦ በሰሜንና መካከለኛው ደጋ (**አርሲና ባሌ = ገብስና ስንዴ**፤ **ሸዋና ጎጃም = ጤፍ**፤ በበሬ ማረሻ ይታረሳል)።\n     - **(B) Horticulture-Hoe Complex**፦ በደቡብ፣ ደቡብ ምዕራብ እና **ምሥራቅ ሐረርጌ**! በመቆፈሪያ (**hoe**) ይከናወናል፤ **እንሰት፣ ቡና፣ ጫት** እና **በቆሎ (maize)** ይመረታሉ (በሐረርጌ **ማሽላ/sorghum ከጫት ጋር** ተቀላቅሎ ይዘራል)።\n  2. **የቆላ ቅይጥ እርሻ (Lowland Mixed Agriculture <1,500m)**፦ በስምጥ ሸለቆና አዋሽ።\n  3. **የአርብቶ አደር ሥርዓት (Pastoral Complex <500 mm)**፦ አፋር፣ ሶማሌ፣ ቦረና እና ደቡብ ኦሞ (ከቁም እንስሳት ኤክስፖርት **90%** ያቀርባል!)።\n  4. **Shifting Cultivation (መሬት እያቃጠሉና እየቀያየሩ ማረስ)**፦ በ**ቤኒሻንጉል ጉሙዝ፣ ጋምቤላና ደቡብ ክልል** ጠረፎች (የሕዝብ ጥግግት ዝቅተኛ በሆነበትና የ**ገንድ በሽታ/tsetse fly** ባለበት)።\n  5. **ዘመናዊ የንግድ እርሻ (Commercial Agriculture)**፦ በ**1960ዎቹ** የተጀመረ (አዋሽ፣ አርሲ፣ ሁመራ-መተማ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Major cereal crop in the **Horticulture-Hoe complex** = **Maize** (and **Sorghum** intercropped with chat in **Hararghe**).\n• Where is **Shifting Cultivation (cut-and-burn)** practiced in Ethiopia? **Benishangul-Gumuz, Gambella, and Southern Region fringes** (due to low population density and **tsetse fly / trypanosomiasis** limiting livestock)!",
+          "om": "🦅 Furtuu Qormaataa:\n• Midhaan biilaa ijoon **Horticulture-Hoe complex** keessatti = **Boqqolloo (Maize)** (Hararghe keessatti immoo **Bisingaa/Sorghum**).\n• **Shifting Cultivation** eessatti gaggeeffama? **Benishangul-Gumuz, Gambella fi SNNPR** (sababa **tsetse fly / trypanosomiasis** tiin)!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• በ**Horticulture-Hoe complex** ውስጥ ዋነኛው የእህል ሰብል = **በቆሎ (Maize)** (በሐረርጌ ደግሞ **ማሽላ/Sorghum**)።\n• **Shifting Cultivation** የሚካሄደው የት ነው? በ**ቤኒሻንጉል ጉሙዝ፣ ጋምቤላና ደቡብ ክልል ጠረፎች** (በ**tsetse fly / የገንድ በሽታ** ምክንያት)!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch8_l3",
+        "title": {
+          "en": "Lesson 3: Manufacturing Industry (Cottage vs. Modern, Spatial Distribution & Industrial Parks)",
+          "om": "Barnoota 3: Industirii Warshaa (Cottage vs. Modern, Faca'iinsa fi Industrial Parks)",
+          "am": "ትምህርት 3፡ የማኑፋክቸሪንግ ኢንዱስትሪ (የጎጆ፣ ዘመናዊ እና የኢንዱስትሪ ፓርኮች)"
+        },
+        "real_life_hook": {
+          "en": "🏭 Which Subsector Dominates Ethiopian Manufacturing, and Why Were Textiles/Leather/Agro-Processing Chosen for Industrial Parks? (Module Pages 146 & 150):\n1. **Food and Beverages** dominates Ethiopia's large and medium manufacturing value added (**~8 billion Birr**), followed by **Non-metallic minerals** (4.3B Birr) and **Metal & Engineering** (3.9B Birr)!\n2. In 2015–2020, **Agro-processing, Leather, and Textiles/Apparel** were designated top-priority for **Industrial Parks** for **3 reasons**: (i) strong backward linkage to agriculture (livestock/cotton), (ii) **labor-intensive** (absorbing rural labor), and (iii) high export potential with low entry barriers!",
+          "om": "🏭 Warshaa Kamtu Itoophiyaa Keessatti 1ffaa Dha? (Fuula 146 & 150):\n1. **Food and Beverages (Nyaataa fi Dhugaatii)** gatii dabaluun (value added) Itoophiyaa keessatti **1ffaa** dha!\n2. Paarkiiwwan Industiriitiif **Agro-processing, Leather, fi Textiles** sababa **3**'f filataman: (i) qonna waliin hidhata cimaa waan qabaniif, (ii) **humna namaa baay'ee waan qaxaraniif (labor-intensive)**, fi (iii) dandeettii ergii alaa (export) guddaa waan qabaniif!",
+          "am": "🏭 በኢትዮጵያ የማኑፋክቸሪንግ ዘርፍ ቀዳሚው የቱ ነው? (ገጽ 146 & 150)፦\n1. **የምግብና መጠጥ ኢንዱስትሪ (Food and Beverages)** በእሴት ጭማሪ **1ኛ** ነው!\n2. ለኢንዱስትሪ ፓርኮች **አግሮ-ፕሮሰሲንግ፣ ቆዳና ጨርቃጨርቅ** የተመረጡባቸው **3 ምክንያቶች**፦ (i) ከግብርና ጋር ጠንካራ ትስስር ስላላቸው፣ (ii) **ሰፊ የሰው ጉልበት ስለሚጠቀሙ (labor-intensive)** እና (iii) ከፍተኛ የኤክስፖርት አቅም ስላላቸው ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🏭 8.6.1–8.6.3 Cottage vs. Modern Manufacturing, GDP Share & Spatial Concentration",
+            "en": "• GDP Share: Overall **Industry** contributes **only 11.7% of GDP**, while **Manufacturing** alone contributes only **~4% to 4.9% of GDP** (contracted from 6.1% in 2000–04 to 4.0% in 2010–14).\n• Employment by Firm Size (2007/08): **Micro enterprises employ 51%**, **Large enterprises employ 39.7%**, Medium = 5.4%, Small = 3.9%.\n• Two Types of Industries in Ethiopia (Page 146–147):\n  1. **Traditional / Cottage Industries:** Weaving, woodcarving, pottery, metalworks, basketry. Remained **static** primarily due to **negative traditional attitudes** despising artisans as low social caste (*'buda'*, *'faki'*).\n  2. **Modern Manufacturing Industries:** Dominated by **light industries** producing consumer goods (food/beverages, textiles, tobacco); heavy capital-goods industries are very small. **Food and Beverages** is #1 in value added, followed by non-metallic minerals (cement) and metal/engineering.\n• Spatial Distribution of Manufacturing (Page 148–149):\n  - Heavily concentrated in a few towns due to **infrastructure, the Addis–Djibouti railway, proximity to Djibouti port, and social services**.\n  - **Addis Ababa** alone hosted **37% to 40.3%** of establishments (and ~48–52% when including surrounding Oromia towns within a 100 km radius: **Burayu, Sululta, Sebeta, Mojo, Bishoftu, Adama, Ambo**!).\n  - Regional ranking (2015/16): **1st Addis Ababa (37%) ➔ 2nd Oromia (>27%) ➔ 3rd Tigray (~14%)**.",
+            "om": "• **Gahee GDP (Fuula 147)**: **Industry = 11.7% GDP**; **Manufacturing qofti = ~4%–4.9% GDP**! Qacarrii hojii: **Micro enterprises = 51%**, Large = 39.7%.\n• **Gosoota Industirii 2n**: (1) **Cottage Industries** (sababa tuffii hawaasaa *'buda/faki'* jedhuun osoo hin guddatin hafan), (2) **Modern Manufacturing** (Light industries — **Food & Beverages** 1ffaa dha).\n• **Faca'iinsa Bakkaa**: **Finfinnee (Addis Ababa — 37%–40.3%)** fi magaalota Oromiyaa naannoo 100 km keessa jiran (**Burayu, Sebeta, Sululta, Mojo, Bishoftu, Adama**) keessatti kuufameera (sababa daandii baaburaa Addis-Djibouti fi bu'uuraalee misoomaatiin).",
+            "am": "• **የGDP ድርሻ (ገጽ 147)**፦ **አጠቃላይ ኢንዱስትሪ = 11.7% GDP**፤ **ማኑፋክቸሪንግ ብቻውን = ~4%–4.9% GDP**! የሥራ ዕድል፦ **ጥቃቅን (Micro) = 51%**፣ ከፍተኛ (Large) = 39.7%።\n• **2ቱ የኢንዱስትሪ ዓይነቶች**፦ (1) **የጎጆ ኢንዱስትሪ (Cottage)** (በ*'ቡዳ/ፋቂ'* የተሳሳተ ማኅበራዊ አመለካከት ምክንያት ሳያድግ የቆየ)፣ (2) **ዘመናዊ ማኑፋክቸሪንግ** (በቀላል ኢንዱስትሪዎች የተያዘ — **ምግብና መጠጥ** 1ኛ ነው)።\n• **ስርጭት**፦ በ**አዲስ አበባ (37%–40.3%)** እና በ100 ኪ.ሜ ዙሪያ በሚገኙ የኦሮሚያ ከተሞች (**ቡራዩ፣ ሰበታ፣ ሱሉልታ፣ ሞጆ፣ ቢሾፍቱ፣ አዳማ**) ተከማችቷል።"
+          },
+          {
+            "badge": "🏗️ 8.6.3–8.6.4 Industrial Parks (IPDC 2014) & Industrial Policy Eras (Page 150–153)",
+            "en": "• Industrial Parks Development Corporation (**IPDC**) established in **2014** (Proclamation 886/2015) via 3 mechanisms: (a) Federal/Regional government, (b) PPPs with IPDC, (c) Private developers.\n• Key Industrial Parks by Focus Sector (Table 8.6, Page 150–151):\n  - **Garment / Textile:** **Bole Lemi I & II** (Addis Ababa), **Hawassa** (SNNPR), **Mekelle** (Tigray), **Kombolcha & Bahir Dar** (Amhara), **Jimma** (Oromia).\n  - **Assembling, Garment & Food:** **Adama** (Oromia) and **Dire Dawa**.\n  - **Pharmaceutical & Medical Equipment:** **Kilinto Industrial Park** (Addis Ababa)!\n  - **Leather & Shoes:** **Modjo Leather City**, **Modjo George Shoe**, **Huajian Light Industry City** (Addis Ababa).\n  - **4 Regionally Developed Integrated Agro-Industrial Parks:** **Bure** (Amhara), **Bulbula** (Oromia), **Yirgalem** (SNNPR), and **Baeker** (Tigray)!\n  - **Private Parks:** **Eastern Industrial Park** (Dukem/Oromia), Huajian, Modjo George Shoe, Kingdom Linen (Dire Dawa).\n• **3 Historical Industrial Policy Eras of Ethiopia (Page 152 — High-Yield!):**\n  1. **Imperial Era (Early 1950s – 1974):** **Import-substitution and PRIVATE sector-led**.\n  2. **Derg Era (1974 – 1991):** **Import-substitution and STATE-led**.\n  3. **Post-1991 Era (1991 – Present):** **Export-oriented and PRIVATE sector-led**!",
+            "om": "• **Paarkiiwwan Industirii Ijoo (Gabatee 8.6, Fuula 150–151)**:\n  - **Garment**: Bole Lemi, Hawassa, Mekelle, Kombolcha, Jimma, Bahir Dar.\n  - **Pharmaceutical (Qorichaa)**: **Kilinto Industrial Park (Finfinnee)**!\n  - **Leather (Gogaa)**: **Modjo Leather City**.\n  - **Integrated Agro-Industrial Parks Naannolee 4n**: **Bure** (Amhara), **Bulbula** (Oromia), **Yirgalem** (SNNPR), fi **Baeker** (Tigray)!\n• **Jaarraawwan Imaammata Industirii Itoophiyaa 3n (Fuula 152)**:\n  1. **1950s – 1974 (Imperial)**: *Import-substitution & Private sector-led*.\n  2. **1974 – 1991 (Derg)**: *Import-substitution & State-led*.\n  3. **1991 – Ammaa**: *Export-oriented & Private sector-led*!",
+            "am": "• **ዋና ዋና የኢንዱስትሪ ፓርኮች (ሰንጠረዥ 8.6፣ ገጽ 150–151)**፦\n  - **ጨርቃጨርቅና አልባሳት (Garment)**፦ ቦሌ ለሚ፣ ሐዋሳ፣ መቐለ፣ ኮምቦልቻ፣ ጅማ፣ ባሕር ዳር።\n  - **የመድኃኒት (Pharmaceutical)**፦ **ቂሊንጦ ኢንዱስትሪ ፓርክ (አዲስ አበባ)**!\n  - **የቆዳ (Leather)**፦ **ሞጆ ሌዘር ሲቲ**።\n  - **4ቱ የክልሎች የተቀናጁ አግሮ-ኢንዱስትሪ ፓርኮች**፦ **ቡሬ** (አማራ)፣ **ቡልቡላ** (ኦሮሚያ)፣ **ይርጋዓለም** (ደቡብ) እና **ባዕከር** (ትግራይ)!\n• **3ቱ የኢትዮጵያ የኢንዱስትሪ ፖሊሲ ዘመናት (ገጽ 152)**፦\n  1. **1950ዎቹ – 1974 (ንጉሣዊ)**፦ *ገቢ ምርትን የሚተካና በግሉ ዘርፍ የሚመራ (Import-substitution & Private-led)*።\n  2. **1974 – 1991 (ደርግ)**፦ *ገቢ ምርትን የሚተካና በመንግሥት የሚመራ (Import-substitution & State-led)*።\n  3. **ከ1991 ወዲህ**፦ *ኤክስፖርት ተኮርና በግሉ ዘርፍ የሚመራ (Export-oriented & Private-led)*!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Which industrial park in Addis Ababa specializes in **Pharmaceuticals and Medical Equipment**? **Kilinto Industrial Park**! And what are the 4 Regional Integrated Agro-Industrial Parks? **Bure, Bulbula, Yirgalem, and Baeker**!",
+          "om": "🦅 Furtuu Qormaataa: Paarkiin qorichaa (**Pharmaceutical**) = **Kilinto Industrial Park**! Agro-Industrial Parks 4n = **Bure, Bulbula, Yirgalem, fi Baeker**!",
+          "am": "🦅 የፈተና ቁልፍ፦ በመድኃኒት ምርት (**Pharmaceutical**) የሚታወቀው = **ቂሊንጦ ኢንዱስትሪ ፓርክ**! 4ቱ የተቀናጁ አግሮ-ኢንዱስትሪ ፓርኮች = **ቡሬ፣ ቡልቡላ፣ ይርጋዓለም እና ባዕከር**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch8_l4",
+        "title": {
+          "en": "Lesson 4: The Service Sector (Transportation, Foreign Trade & Tourism)",
+          "om": "Barnoota 4: Sektera Tajaajilaa (Geejjiba, Daldala Alaa fi Tuuriizimii)",
+          "am": "ትምህርት 4፡ የአገልግሎት ዘርፍ (ትራንስፖርት፣ የውጭ ንግድ እና ቱሪዝም)"
+        },
+        "real_life_hook": {
+          "en": "🚂 Why Did the Italians Build Roads in Ethiopia, and How Long Is the New Addis–Djibouti Railway? (Module Pages 155–157):\n1. Modern road transport in Ethiopia was started by the **Italians** during their occupation primarily for **military movement purposes** (NOT economic integration), and later expanded in a **radial pattern** from Addis Ababa for **administrative integration**!\n2. The old meter-gauge railway (**1897–1917**) was **781 km** long, whereas the new standard-gauge **Addis Ababa–Djibouti Railway (inaugurated in 2018)** is **750 km** long (handling **>95% of Ethiopia's external trade**)! And the **Addis Ababa Light Rail Transit (AALRT)** is **31.6 km** long with **39 stations**!",
+          "om": "🚂 Daandii Konkolaataa fi Baabura Itoophiyaa (Fuula 155–157):\n1. Daandiin konkolaataa ammayyaa Xaaliyaanotaan kan jalqabame **sochii waraanaatiif (military movement)** ture; booda immoo Finfinnee irraa bifa **radial pattern** tiin **walitti hidhamiinsa bulchiinsaatiif (administrative integration)** ijaarame!\n2. Baaburti durii (1897–1917) **781 km** ture; baaburti haaraan **Addis–Djibouti (2018)** immoo **750 km** dha (daldala alaa Itoophiyaa **>95%** keessummeessa)! Baaburti salphaan Finfinnee (**AALRT**) immoo **31.6 km** (buufata **39**) qaba!",
+          "am": "🚂 የኢትዮጵያ የመንገድና የባቡር ትራንስፖርት (ገጽ 155–157)፦\n1. ዘመናዊ የመንገድ ትራንስፖርት በጣሊያን ወረራ ጊዜ የተጀመረው ለ**ወታደራዊ እንቅስቃሴ (military movement)** ሲሆን፣ በኋላም ከአዲስ አበባ በ**Radial pattern** የተዘረጋው ለ**አስተዳደራዊ ትስስር (administrative integration)** ነበር!\n2. የድሮው ባቡር (1897–1917) **781 ኪ.ሜ** የነበረ ሲሆን፣ አዲሱ የ**አዲስ አበባ-ጅቡቲ ባቡር (2018)** ግን **750 ኪ.ሜ** ነው (ከኢትዮጵያ የውጭ ንግድ **>95%** ያስተናግዳል)! የአዲስ አበባ ቀላል ባቡር (**AALRT**) ደግሞ **31.6 ኪ.ሜ** (39 ጣቢያዎች) ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🚛 8.7.2 The 5 Modes of Transportation in Ethiopia (Page 154–158)",
+            "en": "• Role: 'Lifeline or blood vessel of an economy' (enables division of labor, raw material procurement, market dispatch).\n• 5 Modes of Transport in Ethiopia:\n  a) **Traditional Transport:** Pack animals (donkeys, mules, horses, camels) and human portage.\n  b) **Road Transport (#1 mode for passengers & goods today):**\n     - Started by Italians for military movement; radial network from Addis Ababa built for administrative integration.\n     - Total road network rose from **37,018 km (2004/05)** to **126,773 km (2017/18)**.\n     - Road density: 1 km of road serves ~**66 km²** (115.2 km per 1,000 km²; only ~30% of the country is within 10 km of a road).\n  c) **Railway Transport (Best for transporting bulky products!):**\n     - Old meter-gauge Ethio-Djibouti railway (**1897–1917**): **781 km**, single-lane.\n     - New standard-gauge **Addis Ababa–Djibouti Railway (inaugurated 2018)**: **750 km** linking Addis Ababa to Port of Doraleh (**>95% of Ethiopia's trade** passes through Djibouti, accounting for **70%** of Djibouti port's activity).\n     - **Addis Ababa Light Rail Transit (AALRT):** First light rail in eastern & sub-Saharan Africa; **31.6 km** total length (N–S and E–W lines) with **39 stations** (~60,000 passengers/day).\n  d) **Waterways:** Seaways (Red Sea via Djibouti) & Inland waterways (only **Baro and Omo in their lower courses** are navigable rivers; Lakes **Tana and Abaya** have small-scale boat transport).\n  e) **Airways:** Fastest mode; overcomes rugged topography without track laying (served ~45 domestic cities via Ethiopian Airlines), though **expensive and cannot carry bulky goods**.",
+            "om": "• **Gosoota Geejjibaa 5n (Fuula 154–158)**:\n  a) **Traditional** (harree, gaangee, farda, gaala).\n  b) **Road Transport**: 2004/05tti **37,018 km** irraa 2017/18tti gara **126,773 km**tti guddate (1 km lafa 66 km² tajaajila).\n  c) **Railway** (meeshaalee ulfaatoo/bulky products fe'uuf filatamaadha!): Baabura durii (1897–1917 = **781 km**); Baabura haaraa (2018 = **750 km**; daldala Itoophiyaa **>95%** baata); **AALRT** (**31.6 km**, buufata **39**).\n  d) **Waterways**: Laggeen **Baro fi Omo** (kutaa gadii) fi Haroowwan **Tana fi Abaya**.\n  e) **Airways**: Isa ariifataa fi teessuma lafaa rakkisaa mo'atu; garuu **miyaa'aadha, meeshaa ulfaataa (bulky) hin fe'u**!",
+            "am": "• **5ቱ የትራንስፖርት ዓይነቶች (ገጽ 154–158)**፦\n  a) **ባህላዊ** (አህያ፣ በቅሎ፣ ፈረስ፣ ግመል)።\n  b) **የመንገድ ትራንስፖርት**፦ ከ37,018 ኪ.ሜ (2004/05) ወደ **126,773 ኪ.ሜ (2017/18)** አድጓል (1 ኪ.ሜ መንገድ ለ66 ካሬ ኪ.ሜ ያገለግላል)።\n  c) **የባቡር ትራንስፖርት** (ከባድና ግዙፍ ጭነቶችን/bulky products ለማጓጓዝ ምርጡ!)፦ የድሮው (1897–1917 = **781 ኪ.ሜ**)፤ አዲሱ (2018 = **750 ኪ.ሜ**፤ ከኢትዮጵያ ንግድ **>95%** ይይዛል)፤ **AALRT** (**31.6 ኪ.ሜ**፣ **39 ጣቢያዎች**)።\n  d) **የውኃ ትራንስፖርት**፦ **ባሮና ኦሞ** ወንዞች (በታችኛው ተፋሰሳቸው) እና **ጣናና አባያ** ሐይቆች።\n  e) **የአየር ትራንስፖርት**፦ ፈጣኑና ለወጣ ገባ መሬት ምቹ፤ ነገር ግን **ውድ ነው፣ ከባድ ጭነት (bulky) አይጭንም**!"
+          },
+          {
+            "badge": "🌐 8.7.3 Trade (Top Exports/Imports & Continents) & 8.7.4 Tourism in Ethiopia",
+            "en": "• Why Foreign Trade Happens (Page 159): Unequal distribution of resources across Earth's surface and limited international mobility of factors of production.\n• **Top Merchandise Exports of Ethiopia (2017/18 — Table 8.9, Page 160):**\n  1. **Coffee:** **#1 Export = 29.5%** (30.4% in 2016/17).\n  2. **Oilseeds:** **#2 Export = 14.9%**.\n  3. **Pulses:** **#3 Export = 9.5%**.\n  4. **Chat (Khat):** **#4 Export = 9.3%–9.5%** (followed by Cut Flowers = **8%**, Leather = 4.7%, Meat = 3.6%, Gold = 3.5%, Electricity = 3%).\n• **Geographic Direction of Ethiopia's Foreign Trade (2017/18 — Page 160–161):**\n  - **Export Destinations by Continent:** **1st Asia (39.8%) ➔ 2nd Europe (28.7%) ➔ 3rd Africa (20.9%) ➔ 4th USA (9.9%)**. Top 5 individual export partner countries (39% total): **China, USA, Netherlands, Saudi Arabia, and Djibouti**.\n  - **Imports by Origin Continent:** **1st Asia (64.2%!) ➔ 2nd Europe (19.3%) ➔ 3rd USA (9.4%)**. Top import source countries (51% total): **China (#1 by far!), USA, Japan, Italy, Saudi Arabia**.\n• 8.7.4 Tourism in Ethiopia (UNWTO Definition: traveling/staying outside usual environment for **not more than 1 consecutive year**):\n  - **3rd largest source of export revenue** after agriculture and industry (contributed **2.7% of GDP** and **2.4% of employment** [604,000 jobs] in 2017).\n  - **4 Historic Attraction Sites (Page 163–164):**\n    1. **Obelisk of Axum** (pre-Christ to 11th century AD; Queen of Sheba's Bath).\n    2. **Rock-Hewn Churches of Lalibela** (**11th century**; named the **8th Wonder of the World** by UNESCO!).\n    3. **Castles of Gondar** (**mid-17th century**).\n    4. **Walls of Harar (Jugol)** (**early 16th century**; **5 arched gates**; **4th holy city of Islam**).\n  - **4 Natural Attraction Sites:** **Blue Nile Falls (*Tississat* — 45m / 150ft drop)**, **Simien Mountains** (Ras Dashen 4,620m, Walia Ibex, Gelada), **Rift Valley Lakes** (Abijatta-Shalla, Nechisar, Mago, Omo), and **National Parks**.",
+            "om": "• **Meeshaalee Ergii Alaa (Exports) Itoophiyaa Tartiibaan (2017/18 — Gabatee 8.9, Fuula 160)**:\n  👉 **1ffaa Buna (Coffee = 29.5%) ➔ 2ffaa Midhaan Zayitaa (Oilseeds = 14.9%) ➔ 3ffaa Midhaan Dheedhii (Pulses = 9.5%) ➔ 4ffaa Jimaa (Chat = 9.3–9.5%) ➔ 5ffaa Abaabo (Flower = 8%)**!\n• **Kallattii Daldala Alaa Ardiileedhaan (Fuula 160–161)**:\n  - **Exports**: **1ffaa Asia (39.8%) ➔ 2ffaa Europe (28.7%) ➔ 3ffaa Africa (20.9%)**.\n  - **Imports (Meeshaa Galii)**: **1ffaa Asia (64.2% — China #1!) ➔ 2ffaa Europe (19.3%)**.\n• **Tuuriizimii (Tourism — madda sharafa alaa 3ffaa; 2.7% GDP)**:\n  - **Iddoowwan Seenaa 4n**: (1) **Siidaa Aksum**, (2) **Bataskaana Dhagaa Laalibalaa** (jaarraa 11ffaa — *8th Wonder of the World*!), (3) **Masaraa Gondar** (walakkaa jaarraa 17ffaa), (4) **Dallaa Harar (Jugol)** (jalqaba jaarraa 16ffaa, **karra/gates 5** qaba, **magaalaa qulqulluu Islaamaa 4ffaa**!).\n  - **Iddoowwan Uumamaa**: **Fincaa'aa Abbayyaa (*Tississat* — 45m/150ft)**, Gaarreen Simen, fi Haroowwan Rift Valley.",
+            "am": "• **የኢትዮጵያ ዋና ዋና የወጪ ንግድ ምርቶች (Exports 2017/18 — ሰንጠረዥ 8.9፣ ገጽ 160)**፦\n  👉 **1ኛ ቡና (Coffee = 29.5%) ➔ 2ኛ የቅባት እህሎች (Oilseeds = 14.9%) ➔ 3ኛ ጥራጥሬዎች (Pulses = 9.5%) ➔ 4ኛ ጫት (Chat = 9.3–9.5%) ➔ 5ኛ አበባ (Flower = 8%)**!\n• **የውጭ ንግድ አቅጣጫ በአህጉራት (ገጽ 160–161)**፦\n  - **ኤክስፖርት (Exports)**፦ **1ኛ እስያ (39.8%) ➔ 2ኛ አውሮፓ (28.7%) ➔ 3ኛ አፍሪካ (20.9%)**።\n  - **ኢምፖርት (Imports)**፦ **1ኛ እስያ (64.2% — ቻይና 1ኛ!) ➔ 2ኛ አውሮፓ (19.3%)**።\n• **ቱሪዝም (Tourism — 3ኛው የውጭ ምንዛሪ ምንጭ፤ 2.7% GDP)**፦\n  - **4ቱ ታሪካዊ መስህቦች**፦ (1) **የአክሱም ሐውልት**፣ (2) **የላሊበላ ውቅር አብያተ ክርስቲያናት** (11ኛው ክ/ዘመን — 8ኛው የዓለም አስደናቂ!)፣ (3) **የጎንደር አብያተ መንግሥታት** (17ኛው ክ/ዘመን አጋማሽ)፣ (4) **የሐረር ግንብ (ጁጎል)** (16ኛው ክ/ዘመን መጀመሪያ፣ **5 በሮች** ያሉት፣ **4ኛዋ የእስልምና ቅድስት ከተማ**!)።\n  - **ተፈጥሯዊ መስህቦች**፦ **የዓባይ ፏፏቴ (*ጭስ አባይ* — 45 ሜትር/150 ጫማ ከፍታ)**፣ ስሜን ተራሮች እና የስምጥ ሸለቆ ሐይቆች።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Top 4 Exports in order: **Coffee (29.5%) ➔ Oilseeds (14.9%) ➔ Pulses (9.5%) ➔ Chat (9.3%)**.\n• #1 Continent for BOTH Ethiopia's Exports (39.8%) and Imports (64.2%) = **Asia (led by China)**!\n• Century & Gates of the Walls of Harar = **Early 16th century, 5 arched gates, 4th holy city of Islam**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Exports 4n: **Buna (29.5%) ➔ Oilseeds (14.9%) ➔ Pulses (9.5%) ➔ Jimaa (9.3%)**.\n• Ardii 1ffaa Exports (39.8%) fi Imports (64.2%) = **Eeshiyaa (Asia — China)**!\n• Dallaa Harar = **Jalqaba jaarraa 16ffaa, Karra (Gates) 5, Magaalaa Qulqulluu Islaamaa 4ffaa**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• 4ቱ የወጪ ምርቶች፦ **ቡና (29.5%) ➔ የቅባት እህሎች (14.9%) ➔ ጥራጥሬ (9.5%) ➔ ጫት (9.3%)**።\n• በኤክስፖርትም (39.8%) በኢምፖርትም (64.2%) 1ኛ አህጉር = **እስያ (Asia — ቻይና)**!\n• የሐረር ግንብ = **16ኛው ክ/ዘመን መጀመሪያ፣ 5 በሮች፣ 4ኛዋ የእስልምና ቅድስት ከተማ**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch8_m1",
+        "claim": {
+          "en": "Myth #1: 'Europe is the #1 destination for Ethiopia's merchandise exports, and the Belg season produces the majority of Ethiopia's cereal output.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Meeshaaleen ergii alaa (exports) Itoophiyaa irra caalaan gara Awurooppaatti ergamu, waqtiin Belg immoo oomisha midhaanii Itoophiyaa irra caalaa kenna.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የኢትዮጵያ የወጪ ንግድ ምርቶች በአብዛኛው የሚላኩት ወደ አውሮፓ ሲሆን፣ የበልግ ወቅት ደግሞ አብዛኛውን የእህል ምርት ያስገኛል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Both claims are false! (1) **Asia (39.8%)** is the #1 destination for Ethiopia's exports, ahead of Europe (28.7%) and Africa (20.9%)! (2) The **Meher season** produces **90–95%** of Ethiopia's cereal output, while Belg produces only **5–10%**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Lamaanuu soba! (1) Ergii alaatiin **Eeshiyaan (Asia = 39.8%)** 1ffaa dha (Awurooppaa = 28.7%, Afrikaa = 20.9%)! (2) Waqtiin **Meher 90–95%** oomisha midhaanii kenna; Belg **5–10%** qofa kenna!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ሁለቱም ሐሰት ናቸው! (1) በኤክስፖርት መዳረሻነት **እስያ (39.8%)** 1ኛ ናት (አውሮፓ = 28.7%፣ አፍሪካ = 20.9%)! (2) የ**መኸር ወቅት 90–95%** የእህል ምርት ሲያስገኝ፣ በልግ ግን **5–10%** ብቻ ያስገኛል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Economic Sectors GDP & Export Ranking",
+        "prompt": {
+          "en": "(1) State the GDP contribution of Mining, Forestry, Fishery, Industry, and Agriculture in Ethiopia. (2) Rank Ethiopia's top 4 export commodities in order.",
+          "om": "(1) Gahee GDP Mining, Forestry, Fishery, Industry fi Agriculture himi. (2) Meeshaalee ergii alaa Itoophiyaa 4n tartiibaan himi.",
+          "am": "(1) የማዕድን፣ የደን፣ የዓሣ፣ የኢንዱስትሪና የግብርና የGDP ድርሻን ጥቀስ። (2) የኢትዮጵያን 4 ዋና የወጪ ምርቶች በቅደም ተከተል ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Fishery = 0.1%**, **Mining = 1.5%**, **Forestry = 2.5%**, **Industry = 11.7%** (Manufacturing = 4–4.9%), **Agriculture = 30–42%**.\n(2) **1. Coffee (29.5%) ➔ 2. Oilseeds (14.9%) ➔ 3. Pulses (9.5%) ➔ 4. Chat (9.3–9.5%)**.",
+          "om": "✅ (1) **Fishery = 0.1%**, **Mining = 1.5%**, **Forestry = 2.5%**, **Industry = 11.7%**, **Agriculture = 30–42%**.\n(2) **1. Buna (29.5%) ➔ 2. Oilseeds (14.9%) ➔ 3. Pulses (9.5%) ➔ 4. Jimaa (9.3–9.5%)**.",
+          "am": "✅ (1) **ዓሣ = 0.1%**፣ **ማዕድን = 1.5%**፣ **ደን = 2.5%**፣ **ኢንዱስትሪ = 11.7%**፣ **ግብርና = 30–42%**።\n(2) **1. ቡና (29.5%) ➔ 2. የቅባት እህሎች (14.9%) ➔ 3. ጥራጥሬ (9.5%) ➔ 4. ጫት (9.3–9.5%)**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

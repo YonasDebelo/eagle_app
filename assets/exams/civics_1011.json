@@ -1,0 +1,781 @@
+{
+  "course_code": "MCED 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "mced_ch1_hu_q1_minimalist_maximalist",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q15, Source 1328 & Module Page 10",
+        "q": "Which one of the following statements is INCORRECT regarding the Minimalist and Maximalist concepts of civic education?",
+        "options": [
+          "A. Stating that maximalist civic education is learning for classroom consumption is INCORRECT (Maximalist civics extends beyond the classroom to active, lifelong participatory democracy; minimal civics is restricted to classroom consumption).",
+          "B. Minimalist civic education tends to be content-led and teacher-based.",
+          "C. Maximalist civic education is comprised of knowledge, values, and participatory skills.",
+          "D. Minimalist civic education relies primarily on examination-based assessment."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Minimalist vs. Maximalist Civic Education (HU Exam 2 Q15, Source 1328 & Module Page 10): (1) Minimalist Civic Education: Characterized by content-led, teacher-centered, textbook-based instruction that is restricted to classroom consumption and examination-based assessment. (2) Maximalist Civic Education: Comprised of knowledge, values, and practical skills. It extends learning far beyond the curriculum to interactive discussion, debate, active community participation, and lifelong responsible democratic citizenship. Claiming that maximalist civic education is for classroom consumption is completely INCORRECT!",
+        "exp_om": "Deebii Sirrii: A! Barnoota Lammummaa Minimalist vs. Maximalist (HU Exam 2 Q15 & Fuula 10): (1) Minimalist: Barsiisaa irratti kan hundaa'e, qabiyyee qofa kan hordofu, fi daree qofa keessatti qormaataaf kan dhiyaatudha. (2) Maximalist: Beekumsa, safuu fi dandeettii of keessaa qaba; daree darbee jireenya guutuu keessatti hirmaannaa lammummaa qabatamaa uuma. 'Maximalist civic education daree qofaaf ta'a' jechuun DOGOGGORA!",
+        "exp_am": "ትክክለኛ መልስ፡ A! Minimalist vs. Maximalist የሥነ-ዜጋ ትምህርት (የሐረማያ ፈተና 2 Q15 እና ገጽ 10)፡ (1) Minimalist፡ በመምህር መሪነት፣ በመማሪያ መጽሐፍ ብቻ የተገደበ እና ለክፍል ፈተና ፍጆታ ብቻ የሚውል ነው። (2) Maximalist፡ ዕውቀት፣ እሴትና ተግባራዊ ክህሎትን ያካተተ ሲሆን ከክፍል ወጥቶ በሕይወት ዘመን ሙሉ ወደሚተገበር ንቁ ዲሞክራሲያዊ ተሳትፎ ያመራል። Maximalist ለክፍል ፍጆታ ብቻ ነው የሚለው አባባል በፍጹም ስህተት ነው!"
+      },
+      {
+        "id": "mced_ch1_hu_q2_patricks_definition",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam 2 Q12, Source 1328 & Patrick (1986)",
+        "q": "According to John Patrick (1986), what is the definitive core meaning of civic education in constitutional democracies?",
+        "options": [
+          "A. Civic education is the knowledge of the constitutions, principles, values, history, and application to contemporary life.",
+          "B. Civic education is solely memorizing penal codes and criminal sentencing guidelines.",
+          "C. Civic education is mandatory military training for civil servants.",
+          "D. Civic education is the theoretical study of ancient religious texts without modern application."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! John Patrick's Definition (HU Exam 2 Q12, Source 1328 & Patrick, 1986): Patrick definitively defined civic education as: 'the knowledge of the constitutions, principles, values, history, and application to contemporary life of a politically organized community.' It empowers citizens to understand their constitutional system and apply democratic principles to everyday civic challenges.",
+        "exp_om": "Deebii Sirrii: A! Hiika John Patrick (HU Exam 2 Q12): Patrick akka ibsetti barnootni lammummaa: 'Beekumsa heera mootummaa, qajeeltoowwan, safuu, seenaa fi hojiirra oolmaa jireenya ammayyaa' uummata siyaasaan gurmaa'ee ti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጆን ፓትሪክ ትርጉም (የሐረማያ ፈተና 2 Q12)፡ ፓትሪክ የሥነ-ዜጋ ትምህርትን ሲተረጉም፡ 'ስለ ሕገ-መንግሥቱ፣ መርሆዎች፣ እሴቶች፣ ታሪክ እና ለዘመናዊ ሕይወት ስላላቸው አተገባበር የሚሰጥ ዕውቀት' ብሎታል።"
+      },
+      {
+        "id": "mced_ch1_hu_q3_ethics_vs_morality",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 11–14 & HU Exam 2 Q3, Source 1327",
+        "q": "Which of the following correctly describes the conceptual relationship and distinction between Ethics and Morality?",
+        "options": [
+          "A. Morality refers to actual human conduct, lived values, and social praxis (what one does); whereas Ethics is moral philosophy—the theoretical study and philosophical inquiry into codes of conduct.",
+          "B. Morality is purely theoretical philosophy; whereas Ethics is lived daily praxis.",
+          "C. Morality is enforced only by criminal courts; whereas Ethics is enforced by the police force.",
+          "D. Both Ethics and Morality are identical terms with no philosophical distinction whatsoever."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ethics vs. Morality: Theory vs. Praxis (Module Page 11–14 & HU Exam 2 Q3, Source 1327): (1) Morality (from Latin 'moralitas' = manner, character): Pertains to actual human conduct, lived norms, and praxis—the shared standards of right and wrong actually practiced by individuals and groups. (2) Ethics (from Greek 'ethos' = character): Is moral philosophy—the formal, systematic, and theoretical inquiry into the foundations, justification, and analysis of moral codes. Mnemonic: Morality = Praxis; Ethics = Theory!",
+        "exp_om": "Deebii Sirrii: A! Ethics vs. Morality (Fuula 11–14 & HU Exam 2 Q3): (1) Morality: Amala qabatamaa, safuu, fi gocha dhala namaa (praxis) kan agarsiisudha. (2) Ethics: Falaasama naamusaa yoo ta'u qorannoo ti'oorii (theory) waa'ee seera amalaa qo'atudha. Morality = Gocha/Hojii; Ethics = Ti'oorii!",
+        "exp_am": "ትክክለኛ መልስ፡ A! Ethics vs. Morality (ገጽ 11–14 እና የሐረማያ ፈተና 2 Q3)፡ (1) Morality፡ የተጨባጭ ድርጊት፣ እሴትና የሕይወት ልምምድ (praxis) መገለጫ ነው። (2) Ethics፡ የሞራል ፍልስፍና ሲሆን የሥነ-ምግባር ደንቦችንና መርሆዎችን የሚመረምር ንድፈ-ሐሳባዊ ጥናት (theory) ነው። Morality = የተግባር ልምምድ፤ Ethics = ንድፈ-ሐሳባዊ ጥናት!"
+      },
+      {
+        "id": "mced_ch1_hu_q4_socrates_dictum",
+        "filter": "TF",
+        "source": "🏛️ Module Page 13 & Socrates in Plato's Republic",
+        "q": "In Plato's Republic, how did Socrates famously capture the profound practical scope and urgency of morality?",
+        "options": [
+          "A. \"We are discussing no small matter, but how we ought to live.\"",
+          "B. \"Morality is whatever the ruling monarch declares it to be.\"",
+          "C. \"Virtue is completely impossible in human civilization.\"",
+          "D. \"The end always justifies the means regardless of the consequences.\""
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Socrates' Dictum on Morality (Module Page 13): In Plato's Republic, Socrates declared: 'We are discussing no small matter, but how we ought to live.' This statement highlights that morality is not an idle intellectual game or abstract puzzle, but the fundamental guiding framework for human survival, flourishing, and justice.",
+        "exp_om": "Deebii Sirrii: A! Jecha Beekamaa Socrates (Fuula 13): Socrates kitaaba Plato 'Republic' keessatti akkana jedhe: 'Wanti nuti mari'achaa jirru dhimma salphaa miti, akkamitti jiraachuu akka qabnudha.' Kunis naamusni jireenya ilma namaaf bu'uura ta'uu agarsiisa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሶቅራጥስ ዝነኛ አባባል (ገጽ 13)፡ ሶቅራጥስ በፕሌቶ 'ሪፐብሊክ' መጽሐፍ ላይ እንዲህ ብሏል፡ 'እየተወያየን ያለነው ስለ ቀላል ጉዳይ አይደለም፤ እንዴት መኖር እንዳለብን ነው!' ይህም ሥነ-ምግባር ለሰው ልጅ ሕልውናና አኗኗር መሠረታዊ መሆኑን ያረጋግጣል።"
+      },
+      {
+        "id": "mced_ch1_hu_q5_ethics_and_law",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Page 15 & The 5 Disconnections",
+        "q": "Ethics and Law frequently overlap, but they are not identical. Which set of real-world scenarios correctly illustrates the divergence between ethics and legality?",
+        "options": [
+          "A. An action can be illegal but ethical (speeding in an emergency to save a dying patient); unethical but legal (lying on a personal promise); or laws themselves can be immoral (legalized chattel slavery in the 1800s).",
+          "B. All laws are automatically ethical, and whatever is legal is universally moral.",
+          "C. Ethics is always codified in statutes, while laws are purely informal customary beliefs.",
+          "D. The state enforces ethical beliefs through conscience, while the court enforces morality through public shame."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ethics and Law Distinctions (Module Page 15): The module outlines 5 critical disconnections: (1) An action can be illegal but ethical (e.g., exceeding the speed limit to rush a dying child to the ICU); (2) An action can be legal but unethical (e.g., breaking a solemn verbal promise or cheating on a friend); (3) Laws themselves can be profoundly immoral (e.g., Nazi Nuremberg race laws, apartheid, or slavery in the 1800s); (4) Law is enforced by state coercion (fines, imprisonment), while ethics is guided by conscience and social approval.",
+        "exp_om": "Deebii Sirrii: A! Garaagarummaa Seeraa fi Naamusaa (Fuula 15): (1) Gochi tokko seeraan alaa ta'ee naamusaan sirrii ta'uu danda'a (fkn: balaa lubbuu oolchuuf saffisuu); (2) Seera qabaatee naamus-dhabeessa ta'uu danda'a (fkn: waadaa nyaachuu); (3) Seeronni mataan isaanii gara-jabeessa ta'uu danda'u (fkn: seera garbummaa); (4) Seerri humna poolisiitiin dirqisiifama, naamusni sammuu fi qaanawaan to'atama.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሕግና የሥነ-ምግባር ልዩነቶች (ገጽ 15)፡ (1) አንድ ድርጊት ሕገ-ወጥ ሆኖ ሥነ-ምግባራዊ ሊሆን ይችላል (ለምሳሌ፡ የሞተን ሰው ለማዳን በፍጥነት ማሽከርከር)፤ (2) ሕጋዊ ሆኖ ኢ-ሞራላዊ ሊሆን ይችላል (ለምሳሌ፡ የገባውን ቃል ማፍረስ)፤ (3) ሕጎች ራሳቸው ኢ-ሞራላዊ ሊሆኑ ይችላሉ (ለምሳሌ፡ የባርነትና የአፓርታይድ ሕጎች)፤ (4) ሕግ በመንግሥት አስገዳጅ ኃይል ሲተገበር ሥነ-ምግባር ግን በሕሊና ይመራል።"
+      },
+      {
+        "id": "mced_ch1_hu_q6_civil_disobedience",
+        "filter": "COC",
+        "source": "🏛️ Module Page 15 & Civil Disobedience",
+        "q": "When enacted statutory laws are profoundly unjust, unethical, or violate fundamental human dignity, how does moral philosophy justify Civil Disobedience?",
+        "options": [
+          "A. Civil disobedience is morally and ethically justified as a conscientious, public, nonviolent breach of an immoral law to appeal to the community's sense of justice.",
+          "B. Citizens have an unconditional moral duty to obey any command of the state, even genocide.",
+          "C. Civil disobedience is strictly illegal under moral philosophy and leads to immediate excommunication.",
+          "D. Citizens should only protest laws that impose monetary taxes."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Civil Disobedience (Module Page 15): When positive law conflicts with fundamental moral principles (as with slavery, segregation, or authoritarian decrees), moral philosophy recognizes Civil Disobedience—a public, nonviolent, conscientious breach of law undertaken to appeal to the conscience of the majority and demand legislative reform.",
+        "exp_om": "Deebii Sirrii: A! Ajajamuu Diduu Nagaa (Civil Disobedience, Fuula 15): Yeroo seerri mootummaa safuu fi haqa sarbu, uummatni karaa nagaatiin, ifatti, seera sana mormuun haqni akka kabajamu gaafachuun naamusaan fudhatama qaba.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሕዝባዊ እምቢተኝነት (Civil Disobedience፣ ገጽ 15)፡ ሕጎች ኢ-ፍትሐዊና ሰብዓዊ ክብርን የሚጋፉ ሲሆኑ፣ ዜጎች ሰላማዊ በሆነና የኅብረተሰቡን ሕሊና በሚቀሰቅስ መንገድ ሕጉን ባለመቀበል እምቢተኝነት ማሳየት በሥነ-ምግባር ፍልስፍና ተቀባይነት አለው።"
+      },
+      {
+        "id": "mced_ch1_hu_q7_rights_and_duties",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 16–17 & Sastry et al. (2011)",
+        "q": "Why do political philosophers and constitutional scholars characterize Rights and Duties as \"two sides of the same coin\"?",
+        "options": [
+          "A. Because every individual right automatically imposes a correlative duty on fellow citizens and on the state to respect, protect, and fulfill that right.",
+          "B. Because citizens only receive rights after paying substantial monetary bribes to ministers.",
+          "C. Because duties belong exclusively to the poor, while rights belong exclusively to the wealthy.",
+          "D. Because an individual can exercise absolute rights without bearing any social or legal duties."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Rights and Duties Interplay (Module Page 16–17 & Sastry et al., 2011): Rights and duties are inextricably linked as two sides of the same coin: (1) One's right to live imposes a correlative duty on everyone else not to kill; (2) The right to healthcare imposes a duty on the individual to maintain healthy habits and on the state to provide medical infrastructure; (3) Without duties, rights become empty words.",
+        "exp_om": "Deebii Sirrii: A! Hariiroo Mirgaa fi Dirqamaa (Fuula 16–17): Mirgii fi dirqamni fuula saantima tokkooti: Mirgi ati qabdu hundi qaama biraa irratti dirqama kabajuu uuma. Mirgi lubbuun jiraachuu kee nama biraa irratti ajjeesuu dhabuu fida.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመብትና ግዴታ ቁርኝት (ገጽ 16–17)፡ መብትና ግዴታ የአንድ ሳንቲም ሁለት ገጽታዎች ናቸው፦ የአንድ ሰው የመኖር መብት በሌላው ሰው ላይ ያለመግደል ግዴታ ይጥላል፤ የመማር መብት በመንግሥት ላይ ትምህርት ቤት የመገንባት ግዴታ ይጥላል።"
+      },
+      {
+        "id": "mced_ch1_hu_q8_almond_verba",
+        "filter": "TF",
+        "source": "🏛️ Module Page 18 & HU Exam 2 Q4, Source 1327",
+        "q": "True or False (HU Exam 2 Q4): In a participant political culture, the role of citizens in the political sphere of their countries is insignificant.",
+        "options": [
+          "A. FALSE (In a participant political culture, citizens play an active, highly significant role in input decisions and governance; it is in Parochial culture where their role is insignificant!).",
+          "B. TRUE (Citizens have no political role whatsoever in participant democracy).",
+          "C. TRUE (Subject culture gives citizens higher input than participant culture).",
+          "D. TRUE (Almond and Verba proved that participation diminishes civic orientation)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Almond & Verba's 3 Political Cultures (Module Page 18 & HU Exam 2 Q4, Source 1327): FALSE! (1) Parochial Culture: Citizens have low cognitive awareness of the national system and their political role is insignificant. (2) Subject Culture: Citizens are aware of government outputs (laws, orders), but are passive and compliant with virtually no participatory inputs. (3) Participant Culture: Citizens possess high civic orientation and play an active, highly significant role in both political inputs (deliberation, voting, civic oversight) and outputs. Stating that their role is insignificant in a participant culture is completely FALSE!",
+        "exp_om": "Deebii Sirrii: A! Aadaa Siyaasaa Almond fi Verba (Fuula 18 & HU Exam 2 Q4): SOBA (FALSE)! Participant political culture keessatti lammileen gahee olaanaa fi hirmaannaa qabatamaa qabu; gaheen lammataa kan gatii hin qabne (insignificant) Parochial culture keessattidha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአልሞንድና ቨርባ የፖለቲካ ባሕሎች (ገጽ 18 እና የሐረማያ ፈተና 2 Q4)፡ ሐሰት (FALSE)! በParticipant political culture ውስጥ ዜጎች ከፍተኛና ንቁ ሚና አላቸው፤ የዜጎች ሚና ዋጋ የሚያጣውና ኢምንት የሚሆነው በParochial culture ውስጥ ነው!"
+      },
+      {
+        "id": "mced_ch1_hu_q9_active_citizenship",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 19 & Active Citizenship",
+        "q": "In modern democratic theory, why is Active Citizenship NOT restricted merely to casting a ballot in periodic general elections every five years?",
+        "options": [
+          "A. Active citizenship demands ongoing, ethically-driven participation in community deliberation, civil society oversight, accountability advocacy, and voluntary civic action.",
+          "B. Because voting in periodic elections is forbidden in true democracies.",
+          "C. Because active citizenship requires holding an armed military rank in the state armed forces.",
+          "D. Because the state requires citizens to delegate all political thinking to the executive branch."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Active Citizenship (Module Page 19): Casting a ballot every five years is passive minimalist participation. Robust democracy requires active citizenship—continual engagement in community deliberation, holding elected officials accountable, participating in public hearings, volunteering, and upholding civic responsibility between elections.",
+        "exp_om": "Deebii Sirrii: A! Hirmaannaa Lammummaa Qabatamaa (Fuula 19): Waggaa shaniin al tokko sagalee kennuun qofti ga'aa miti; lammummaan dhugaa yeroo hunda dhimma hawaasaa keessatti hirmaachuu, qabeenya uummataa eeguu, fi itti gaafatamummaa mootummaa hordofuu gaafata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ንቁ የዜግነት ተሳትፎ (ገጽ 19)፡ በየአምስት ዓመቱ ድምፅ መስጠት ብቻውን በቂ አይደለም፤ እውነተኛ ንቁ ዜግነት በየዕለቱ በማኅበረሰብ ጉዳዮች ላይ መሳተፍን፣ የመንግሥትን ተጠያቂነት ማረጋገጥንና ለፍትሕ መቆምን ይጠይቃል።"
+      },
+      {
+        "id": "mced_ch1_hu_q10_goals_of_civic_education",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q29, Source 1330 & Module Page 16–21",
+        "q": "Which of the following is/are recognized core goals of teaching Moral and Citizenship Education in Ethiopian higher educational institutions?",
+        "options": [
+          "A. All of the above: (1) Instilling citizens about their rights and duties, (2) Nurturing a participatory political culture, and (3) Equipping students with knowledge, skills, and positive work attitudes.",
+          "B. Instilling citizens about their rights and duties only.",
+          "C. Nurturing a participant political culture only.",
+          "D. Training citizens to obey state officials without questioning public policy."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Goals of Moral & Civic Education (HU Exam 2 Q29, Source 1330 & Module Page 16–21): The comprehensive objectives in higher education encompass: (1) Instilling rights and duties; (2) Fostering a participant political culture; (3) Inculcating knowledge, skills, and positive attitudes; (4) Creating intercultural inclusivity; and (5) Cultivating peace-building competencies. Therefore, 'All of the above' is the correct answer!",
+        "exp_om": "Deebii Sirrii: A! Kaayyoolee Barnoota Lammummaa (HU Exam 2 Q29 & Fuula 16–21): (1) Mirgaa fi dirqama hubachiisuu, (2) Aadaa hirmaannaa uumuu, fi (3) Beekumsa, dandeettii fi ilaalcha gaarii horachuu hunduu kaayyoolee bu'uuraati. HUNDI DEEBII SIRRIIDHA!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሥነ-ዜጋና ሥነ-ምግባር ትምህርት ዓላማዎች (የሐረማያ ፈተና 2 Q29 እና ገጽ 16–21)፡ (1) መብትና ግዴታን ማስተማር፣ (2) ተሳታፊ የፖለቲካ ባሕልን ማዳበር፣ እና (3) ዕውቀትን፣ ክህሎትንና አዎንታዊ አመለካከትን ማጎልበት ሁሉም ትክክለኛ ዓላማዎች ናቸው። ሁሉም መልስ ነው!"
+      },
+      {
+        "id": "mced_ch1_hu_q11_positive_work_attitude",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Page 19 & Counter-Production",
+        "q": "According to the higher education curriculum module (Page 19), what catastrophic consequence occurs when higher education produces skillful technical manpower that lacks positive, ethical work attitudes?",
+        "options": [
+          "A. Technical skill without ethical attitude results in counter-production—manifesting in corruption, bribery, embezzlement, absenteeism, and systemic abuse of power.",
+          "B. Technical skills automatically produce moral virtue without needing ethical instruction.",
+          "C. The economy grows three times faster because ethical constraints are removed.",
+          "D. Workplace production increases because workers avoid time-consuming ethical debates."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Counter-Production from Lack of Ethics (Module Page 19): The module warns: 'Skillful manpower without positive attitudes and ethical integrity results in counter-production.' Highly skilled engineers, physicians, or accountants who lack moral values turn their expertise into corrupt kickbacks, falsified ledgers, fraud, and theft.",
+        "exp_om": "Deebii Sirrii: A! Miidhaa Ilaalcha Gaarii Dhabuu (Fuula 19): Ogummaa qabaatanii naamusaa fi ilaalcha gaarii dhabuun gara badisaatti (counter-production) geessa. Kunis malaammaltummaa, saaminsa, fi aangoo seeraan ala fayyadamuu fida.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሥነ-ምግባር አመለካከት ማጣት የሚያስከትለው ጉዳት (ገጽ 19)፡ ሞጁሉ እንደሚያስጠነቅቀው፡ ከፍተኛ የሙያ ክህሎት እያለ መልካም የሥራ ሥነ-ምግባር ከሌለ ውጤቱ አጥፊ (counter-production) ይሆናል፤ ይህም ሙስናን፣ ጉቦንና የስልጣን አላግባብ መጠቀምን ያስከትላል።"
+      },
+      {
+        "id": "mced_ch1_hu_q12_aristotle_education",
+        "filter": "COC",
+        "source": "🏛️ Module Page 21 & Aristotle",
+        "q": "Aristotle's timeless pedagogical aphorism: \"Educating the mind without educating the heart is no education at all\" directly underpins which core objective of civic education?",
+        "options": [
+          "A. Holistic education requiring that intellectual competency and technical acumen must be paired with moral character, empathy, and ethical conscience.",
+          "B. The belief that formal university examinations should replace moral character.",
+          "C. The assertion that scientific facts are irrelevant to social and political life.",
+          "D. The doctrine that education is only intended for spiritual monks and hermits."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Aristotle on Holistic Education (Module Page 21): Aristotle's famous dictum underscores that academic intellectual training ('educating the mind') is utterly incomplete and dangerous unless accompanied by character education, ethical values, and civic empathy ('educating the heart').",
+        "exp_om": "Deebii Sirrii: A! Aristootil fi Barnoota Guutuu (Fuula 21): Aristootil: 'Sammuu qofa barsiisanii onnee osoo hin barsiisin hafuun gonkumaa barnoota hin ta'u' jedhe. Kunis dandeettii sammuu fi qulqullina naamusaa wal-bira qabuun barbaachisaa ta'uu agarsiisa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአርስቶትል አባባል (ገጽ 21)፡ አርስቶትል 'አእምሮን ብቻ አስተምሮ ልብን አለማስተማር ትምህርት አይደለም' ሲል የገለጸው የንድፈ-ሐሳብ ዕውቀት ከሞራልና ከሥነ-ምግባር እሴቶች ጋር ተጣምሮ መሄድ እንዳለበት ለማስገንዘብ ነው።"
+      }
+    ],
+    "2": [
+      {
+        "id": "mced_ch2_hu_q1_teleology_vs_deontology",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q27 & Q30, Source 1330 & Module Page 40–58",
+        "q": "What is the foundational meta-ethical distinction between Teleological (Consequentialist) and Deontological (Non-Consequentialist) ethical theories?",
+        "options": [
+          "A. Teleological ethics asserts that \"the end justifies the means\" (moral rightness depends on outcome/consequences); whereas Deontological ethics asserts that \"the means justifies the end\" (moral rightness depends on duty and adherence to universal moral principles).",
+          "B. Teleological ethics is based on divine commands; whereas Deontological ethics is based on personal feelings.",
+          "C. Teleological ethics considers motives alone; whereas Deontological ethics ignores duty completely.",
+          "D. Both theories reject the concept of moral rightness and view ethics as social fiction."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Teleology vs. Deontology (HU Exam 2 Q27 & Q30, Source 1330): (1) Teleology (from Greek 'telos' = end/goal): Asserts that an action's moral worth is determined entirely by its consequences ('the end justifies the means'). (2) Deontology (from Greek 'deon' = duty): Asserts that actions are intrinsically right or wrong based on moral duty and universal principles regardless of their consequences ('the means justifies the end').",
+        "exp_om": "Deebii Sirrii: A! Teleology vs. Deontology (HU Exam 2 Q27 & Q30): (1) Teleology: Bu'aa gochi tokko fidu irratti hundaa'a ('the end justifies the means'). (2) Deontology: Dirqama fi qajeelfama naamusaa eeguu irratti hundaa'a ('the means justifies the end').",
+        "exp_am": "ትክክለኛ መልስ፡ A! Teleology vs. Deontology (የሐረማያ ፈተና 2 Q27 & Q30)፡ (1) Teleology፡ አንድ ድርጊት ትክክል የሚሆነው በሚያስገኘው ውጤት ነው ('the end justifies the means')። (2) Deontology፡ አንድ ድርጊት ትክክል የሚሆነው የሞራል ግዴታንና መርህን በማክበር ነው ('the means justifies the end')።"
+      },
+      {
+        "id": "mced_ch2_hu_q2_consequentialist_falsehood",
+        "filter": "TF",
+        "source": "🏛️ HU Exam 2 T/F Q1, Source 1327 & Module Page 40",
+        "q": "True or False (HU Exam 2 T/F Q1): Consequentialist ethics determines the rightness or wrongness of human actions with reference to formal rules of conduct.",
+        "options": [
+          "A. FALSE (Consequentialist ethics evaluates actions based on their consequences/results; evaluating actions with reference to formal rules of conduct is the core definition of Deontological ethics!).",
+          "B. TRUE (Consequentialism is strictly defined by adherence to formal rules).",
+          "C. TRUE (Formal rules always determine the net consequence of an act).",
+          "D. TRUE (Utilitarianism and deontology both reject consequences)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Consequentialist Ethics Falsehood (HU Exam 2 T/F Q1, Source 1327): FALSE! Consequentialism evaluates actions solely by their outcomes and results. Determining rightness with reference to formal rules of conduct (such as Kant's Categorical Imperative or professional deontological codes) belongs exclusively to Deontological ethics!",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU T/F Q1: SOBA (FALSE)! Consequentialism bu'aa gochaa irratti hundaa'a malee seera qajeelfamaa (formal rules) irratti kan hundaa'u Deontology dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና 2 T/F Q1፡ ሐሰት (FALSE)! Consequentialism ድርጊቶችን የሚመዝነው በውጤታቸው ነው፤ መደበኛ የሥነ-ምግባር ሕጎችን (formal rules) መከተል የDeontology መገለጫ ነው!"
+      },
+      {
+        "id": "mced_ch2_hu_q3_egoism_and_altruism",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam 2 T/F Q2 & Q28, Sources 1327, 1330",
+        "q": "How are Psychological Egoism, Psychological Altruism (Butler), and Utilitarianism distinguished in moral psychology?",
+        "options": [
+          "A. Psychological Egoism holds humans are wired to act out of self-interest; Psychological Altruism holds humans can act out of genuine benevolence; and Utilitarianism considers the interests of all affected, whereas Ethical Egoism promotes only self-interest.",
+          "B. Ethical egoism requires sacrificing oneself for strangers; Utilitarianism promotes selfishness.",
+          "C. Psychological egoism is a normative prescription; Ethical egoism is a psychological description.",
+          "D. Altruism is exclusively concerned with maximizing financial profits for business corporations."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Egoism vs. Altruism (HU Exam 2 T/F Q2 & Q28, Sources 1327, 1330): (1) Psychological Egoism: Descriptive claim that humans are inherently driven by self-interest; (2) Psychological Altruism (Joseph Butler): Argues humans have instinctive benevolence to care for others; (3) Utilitarianism: Promotes the greatest happiness for the greatest number (impartial social welfare), contrasting with Ethical Egoism which prescribes pursuing only self-interest.",
+        "exp_om": "Deebii Sirrii: A! Egoism fi Altruism (HU Exam 2 Q28): Psychological Egoism namni ofittummaa qofaaf uumame jedha; Psychological Altruism garuu namni namoota biraaf yaaduu danda'a jedha; Utilitarianism immoo faayidaa nama hedduu calaqqisa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! Egoism እና Altruism (የሐረማያ ፈተና 2 Q28)፡ Psychological Egoism የሰው ልጅ የተፈጠረው ለራሱ ጥቅም ብቻ ነው ይላል፤ Psychological Altruism ግን የሰው ልጅ ለሌሎች የማሰብ ተፈጥሮ አለው ይላል፤ Utilitarianism የብዙኃኑን ደስታ ያስቀድማል።"
+      },
+      {
+        "id": "mced_ch2_hu_q4_bentham_vs_mill",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q20 & Q26, Sources 1329–1330",
+        "q": "How did John Stuart Mill's qualitative utilitarianism fundamentally depart from Jeremy Bentham's quantitative utilitarianism?",
+        "options": [
+          "A. Bentham argued that pleasures differ only in Quantity (calculated via the Hedonic Calculus); whereas J.S. Mill argued pleasures differ in Quality (\"It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied!\").",
+          "B. Bentham argued only intellectual pleasures count; Mill argued bodily pleasure is supreme.",
+          "C. Bentham rejected utility; Mill made pleasure illegal.",
+          "D. Both philosophers argued that animal sensory pleasure is superior to human philosophy."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Bentham vs. Mill (HU Exam 2 Q20 & Q26, Sources 1329–1330): Bentham was a quantitative utilitarian: 'Pushpin is as good as poetry' if it generates equal pleasure. J.S. Mill rejected this swine philosophy, arguing pleasures differ qualitatively: 'It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied!' Intellectual and moral pleasures are qualitatively superior to physical sensations.",
+        "exp_om": "Deebii Sirrii: A! Bentham vs. Mill (HU Exam 2 Q20 & Q26): Bentham gammachuun baay'ina (quantity) qofaan madaalama jedhe; Mill garuu qulqullina (quality) sammuu fi naamusaa irratti xiyyeeffate: 'Bohaartii booyyee guutuu ta'uurra nama sammuu qabu ta'anii dhiphachuu wayya!'",
+        "exp_am": "ትክክለኛ መልስ፡ A! ቤንታም vs. ሚል (የሐረማያ ፈተና 2 Q20 & Q26)፡ ቤንታም ደስታ በብዛት (quantity) ብቻ ይለካል ሲል፤ ሚል ግን ደስታ በጥራት (quality) እንደሚበላለጥ አስረድቷል፡ 'ደስተኛ አሳማ ከመሆን ይልቅ ደስተኛ ያልሆነ ሶቅራጥስ መሆን ይሻላል!'"
+      },
+      {
+        "id": "mced_ch2_hu_q5_hedonic_calculus_exception",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q18, Source 1329 & Module Page 45",
+        "q": "Jeremy Bentham's Hedonic Calculus computes the quantity of pleasure across 7 specific dimensions. Which of the following is NOT one of the 7 dimensions?",
+        "options": [
+          "A. Rude (Rude is NOT an element of Bentham's Hedonic Calculus; the 7 dimensions are Intensity, Duration, Certainty, Propinquity, Fecundity, Purity, and Extent!).",
+          "B. Intensity.",
+          "C. Propinquity (Remoteness/Nearness in time).",
+          "D. Fecundity (Chance of being followed by sensations of the same kind)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Bentham's Hedonic Calculus (HU Exam 2 Q18, Source 1329): Bentham's 7 dimensions are: (1) Intensity, (2) Duration, (3) Certainty or uncertainty, (4) Propinquity or remoteness, (5) Fecundity, (6) Purity, and (7) Extent. 'Rude' is completely unrelated and is NOT an aspect of the Hedonic Calculus!",
+        "exp_om": "Deebii Sirrii: A! Hedonic Calculus Bentham (HU Exam 2 Q18): Safartuuwwan 7n: Intensity, Duration, Certainty, Propinquity, Fecundity, Purity, fi Extent dha. 'Rude' kan jedhu keessa hin jiru!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቤንታም Hedonic Calculus (የሐረማያ ፈተና 2 Q18)፡ 7ቱ መስፈርቶች Intensity, Duration, Certainty, Propinquity, Fecundity, Purity, እና Extent ናቸው። 'Rude' የሚለው በፍጹም አይካተትም!"
+      },
+      {
+        "id": "mced_ch2_hu_q6_lower_vs_higher_pleasures",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Exam 2 Q19, Source 1329 & J.S. Mill",
+        "q": "In J.S. Mill's hierarchy of pleasures, how are Lower Pleasures distinguished from Higher Pleasures?",
+        "options": [
+          "A. Lower pleasures are bodily and sensuous (eating, drinking, physical indulgence); whereas Higher pleasures are intellectual, aesthetic, and moral (wisdom, scientific knowledge, art, and justice).",
+          "B. Lower pleasures are intellectual study; Higher pleasures are sleeping and gluttony.",
+          "C. Higher pleasures can be experienced by non-human animals; Lower pleasures are unique to humans.",
+          "D. Lower pleasures always produce higher moral virtue than philosophical reflection."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Mill's Higher vs. Lower Pleasures (HU Exam 2 Q19, Source 1329): J.S. Mill categorized: (1) Lower Pleasures: Bodily pleasures shared with animals (food, drink, physical relaxation); (2) Higher Pleasures: Intellectual, artistic, and moral pleasures distinct to rational human beings (intellect, friendship, reading, scientific discovery).",
+        "exp_om": "Deebii Sirrii: A! Gammachuu Olaanaa fi Gad-aanaa Mill (HU Exam 2 Q19): (1) Lower pleasures: Kan qaamaa fi foonii (nyaata, dhugaatii, rafuu); (2) Higher pleasures: Kan sammuu fi qalbii (ogummaa, beekumsa, aartii fi haqa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የከፍተኛና ዝቅተኛ ደስታዎች ልዩነት (የሐረማያ ፈተና 2 Q19)፡ (1) ዝቅተኛ ደስታዎች፡ የሥጋና የስሜት (መብላት፣ መጠጣት) ሲሆኑ፤ (2) ከፍተኛ ደስታዎች፡ የአእምሮና የዕውቀት (ጥበብ፣ ሳይንስ፣ ፍትሕ) ናቸው።"
+      },
+      {
+        "id": "mced_ch2_hu_q7_nuclear_missile_dilemma",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q21 & Q22, Source 1330 & Midterm Case",
+        "q": "Case Dilemma (HU Midterm Q21–22): A software engineer discovers a nuclear missile is mistakenly launching. She can hack the command network to abort it, but doing so violates her professional code of ethics against unauthorized system access. How would Deontologists and Utilitarians advise her?",
+        "options": [
+          "A. Deontologists advise her NOT to hack the system (duty to follow formal ethical rules regardless of consequences); Utilitarians advise her TO HACK the system (consequences of saving millions outweigh breaking the code).",
+          "B. Deontologists advise hacking the system; Utilitarians advise following rules unconditionally.",
+          "C. Both advise her to do nothing and abandon her post.",
+          "D. Utilitarians forbid hacking because the missile represents economic capital."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Software Engineer Dilemma (HU Exam 2 Q21–22, Source 1330): (1) Q21 (Deontology): Follows duty and the professional code regardless of outcomes—so deontologists advise NOT hacking! (2) Q22 (Utilitarianism): Looks at net utility—hacking the network saves millions of innocent lives from nuclear devastation, so utilitarians advise HACKING!",
+        "exp_om": "Deebii Sirrii: A! Gaaffii Software Engineer (HU Exam 2 Q21–22): (1) Deontologists: Seera ogummaa cabsuun dhorkaadha waan ta'eef akka hin hack goone gorsu; (2) Utilitarians: Lubbuu miiliyoonotaa oolchuun waan caaluuf akka hack gootu gorsu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሶፍትዌር መሃንዲስ አጣብቂኝ (የሐረማያ ፈተና 2 Q21–22)፡ (1) Deontologists፡ የሙያ ደንብን ማክበር ግዴታ ስለሆነ ሲስተሙን እንዳትጠልፍ (hack) ይመክራሉ፤ (2) Utilitarians፡ የሚሳኤሉ መተኮስ በሚሊዮን የሚቆጠሩ ሰዎችን ስለሚገድል ሲስተሙን እንድትጠልፍ ይመክራሉ!"
+      },
+      {
+        "id": "mced_ch2_hu_q8_ross_prima_facie_duties",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Exam 2 Q6–11, Source 1327 & W.D. Ross",
+        "q": "Which of the following pairs correctly matches one of W.D. Ross's 7 Prima Facie Duties with its moral obligation?",
+        "options": [
+          "A. Duty of Reparation = making up for past wrongful injuries inflicted on others; and Duty of Fidelity = keeping promises and telling the truth.",
+          "B. Duty of Non-Maleficence = promoting others' wealth through commercial gifts.",
+          "C. Duty of Gratitude = punishing criminals who violate state statutes.",
+          "D. Duty of Beneficence = strictly avoiding all contact with fellow citizens."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! W.D. Ross's 7 Prima Facie Duties (HU Exam 2 Q6–11, Source 1327): Ross's 7 duties are: (1) Fidelity (promise-keeping, truthfulness); (2) Reparation (compensating past wrongful harms); (3) Gratitude (thanking benefactors); (4) Justice (fair distribution according to merit); (5) Beneficence (improving others' condition); (6) Self-improvement; (7) Non-maleficence (not injuring others).",
+        "exp_om": "Deebii Sirrii: A! Dirqamoota Ross 7n (HU Exam 2 Q6–11): Reparation = Miidhaa kanaan dura geessisan beenyaa kaffaluu; Fidelity = Waadaa eeguu fi sobuu dhabuu; Gratitude = Galateeffachuu; Justice = Haqa eeguu; Non-maleficence = Nama miidhuu dhabuu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሮስ 7ቱ Prima Facie ግዴታዎች (የሐረማያ ፈተና 2 Q6–11)፡ Reparation = ላደረሱት ጉዳት ካሳ መክፈል፤ Fidelity = ቃል ኪዳንን ማክበርና እውነት መናገር፤ Gratitude = ባለውለታን ማመስገን፤ Non-maleficence = ሰውን አለመጉዳት።"
+      },
+      {
+        "id": "mced_ch2_hu_q9_kant_categorical_imperative",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Page 52–58 & HU Exam 2 Q17, Source 1329",
+        "q": "In Immanuel Kant's moral philosophy, what is the ONLY thing that can be conceived of as good without qualification, and what are the formulations of the Categorical Imperative?",
+        "options": [
+          "A. A Good Will is the only unqualified good; and the Categorical Imperative encompasses the Principle of Universality, Humanity as an End in Itself (never as a mere means), and the Kingdom of Ends (Autonomy).",
+          "B. Happiness is the only unqualified good; and the Categorical Imperative requires maximizing sensory pleasure.",
+          "C. Money is the only unqualified good; and the Categorical Imperative allows lying when convenient.",
+          "D. Physical courage is the only unqualified good, even when used by a criminal bank robber."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Kant's Good Will & Categorical Imperative (Module Page 52–58 & HU Exam 2 Q17, Source 1329): Kant argued that intelligence, courage, and wealth can all be turned to evil; only a 'Good Will' (acting purely out of duty) is good in itself without qualification. His Categorical Imperative contains: (1) Universality (act only on maxims you can will to become universal law); (2) Humanity as an End (never treat rational beings merely as a means); and (3) Autonomy.",
+        "exp_om": "Deebii Sirrii: A! Fedhii Gaarii Kant fi Categorical Imperative (Fuula 52–58): Kant akka jedhutti wanti ulaagaa malee gaarii ta'e 'Fedhii Gaarii' (Good Will) qofadha. Categorical Imperative immoo: Seera waliigalaa gochuu, dhala namaa meeshaa godhachuu dhabuu, fi Autonomy dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የካንት Good Will እና Categorical Imperative (ገጽ 52–58)፡ ካንት ያለምንም ቅድመ-ሁኔታ ጥሩ የሚባለው 'መልካም ፈቃድ' (Good Will) ብቻ ነው ብሏል፤ Categorical Imperative ደግሞ ድርጊትህ የዓለም አቀፍ ሕግ እንዲሆን መመኘትንና ሰውን ለመሣሪያነት ብቻ አለመጠቀምን ያዛል።"
+      },
+      {
+        "id": "mced_ch2_hu_q10_aristotle_golden_mean",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 62–67 & HU Exam 2 Q16, Q24",
+        "q": "According to Aristotle's Virtue Ethics and the Doctrine of the Mean (Golden Mean), what is virtue, and which of the following is a VICE rather than a virtue?",
+        "options": [
+          "A. Virtue is the golden mean between deficiency and excess (e.g., Courage is the mean between Cowardice and Foolhardiness); and Intemperance is an extreme VICE (deficiency of temperance).",
+          "B. Virtue is always the extreme maximum amount of any emotion; Cowardice is a virtue.",
+          "C. Virtue is following written state laws without personal emotion; Foolhardiness is a virtue.",
+          "D. Virtue is purely instrumental wealth; Aristotle rejected the concept of character."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Aristotle's Doctrine of the Mean (Module Page 62–67 & HU Exam 2 Q16, Q24): Aristotle held that virtue is the golden mean between two vices: deficiency and excess. Example: Courage is the mean between Cowardice (deficiency) and Foolhardiness (excess). Temperance is the cardinal virtue, while Intemperance is an extreme vice!",
+        "exp_om": "Deebii Sirrii: A! Aristootil fi Golden Mean (Fuula 62–67): Gootummaan safuu giddu-galeessaa (mean) kan sodaattummaa (cowardice) fi daangaa malee fiiguu (foolhardiness) gidduu jiruudha. Intemperance immoo amala badaa (vice) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአርስቶትል Golden Mean (ገጽ 62–67)፡ ጀግንነት በፍርሃት (cowardice) እና በግዴለሽነት (foolhardiness) መካከል ያለ መካከለኛ እሴት ነው፤ Intemperance (ራስን መግዛት ማጣት) ደግሞ ነውር/መጥፎ ልማድ (vice) ነው!"
+      },
+      {
+        "id": "mced_ch2_hu_q11_instrumental_vs_intrinsic",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 78–79 & Value Theory",
+        "q": "In value theory (axiology), how is an Instrumental Good distinguished from an Intrinsic Good?",
+        "options": [
+          "A. An Instrumental Good is valuable as a tool or means to obtain something else (e.g., money, medicine, transportation); whereas an Intrinsic Good is valuable for its own sake in itself (e.g., happiness, virtue, love, wisdom).",
+          "B. Instrumental goods are valuable for their own sake; Intrinsic goods are worthless paper currency.",
+          "C. Both terms refer only to physical tools used in factory production.",
+          "D. Intrinsic goods are temporary pleasures that diminish human well-being."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Instrumental vs. Intrinsic Good (Module Page 78–79): (1) Instrumental Good: Desirable as a means to achieve another end (e.g., money has value only because it purchases food, medicine, shelter); (2) Intrinsic Good: Valued for its own sake as an end in itself (e.g., health, happiness, virtue, truth).",
+        "exp_om": "Deebii Sirrii: A! Instrumental vs. Intrinsic Good (Fuula 78–79): (1) Instrumental: Wanta biraa argachuuf kan oolu (fkn: maallaqa, qoricha); (2) Intrinsic: Ofii isaatiif kan barbaadamu (fkn: gammachuu, fayyaa, ogummaa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! Instrumental vs. Intrinsic Good (ገጽ 78–79)፡ (1) Instrumental Good፡ ሌላ ነገር ለማግኘት የሚረዳ መሣሪያ ነው (ለምሳሌ፡ ገንዘብ፣ መድኃኒት)፤ (2) Intrinsic Good፡ ለራሱ ዋጋ ያለው ነው (ለምሳሌ፡ ደስታ፣ ፍቅር፣ ጥበብ)።"
+      },
+      {
+        "id": "mced_ch2_hu_q12_meta_ethics_cognitivism_emotivism",
+        "filter": "COC",
+        "source": "🏛️ Module Page 68–74 & A.J. Ayer",
+        "q": "In Meta-Ethics, what divides Cognitivism from A.J. Ayer's Non-Cognitivist Emotivism (the Boo/Hooray Theory)?",
+        "options": [
+          "A. Cognitivism holds moral judgments express cognitive beliefs that can be objectively true or false; Emotivism holds moral statements merely vent non-cognitive emotional feelings and attitudes (\"Stealing is bad\" = \"Boo to stealing!\"), which lack truth value.",
+          "B. Cognitivism denies truth exists; Emotivism claims moral statements are mathematical proofs.",
+          "C. Emotivism proves moral rules are universal divine commandments.",
+          "D. Both theories argue that moral language is identical to legal sentencing."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cognitivism vs. Emotivism (Module Page 68–74 & A.J. Ayer): (1) Cognitivism: Asserts moral statements express truth-evaluable beliefs about objective reality. (2) Emotivism (A.J. Ayer): Asserts moral judgments do not state facts at all, but merely express personal subjective emotions (the 'Boo/Hooray' theory). Saying 'Murder is wrong' is just saying 'Boo to murder!'—it cannot be true or false.",
+        "exp_om": "Deebii Sirrii: A! Cognitivism vs. Emotivism (Fuula 68–74): Cognitivism himni naamusaa dhugaa ykn soba ta'uu danda'a jedha; Emotivism (A.J. Ayer) garuu himni naamusaa miira jibbaa ykn jaalalaa agarsiisa malee dhugaa/soba hin qabu jedha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! Cognitivism vs. Emotivism (ገጽ 68–74)፡ Cognitivism የሞራል አባባሎች እውነት ወይም ሐሰት ሊሆኑ ይችላሉ ሲል፤ Emotivism (ኤ.ጄ. አየር) ግን የሞራል አባባሎች የግል ስሜትን መግለጫ እንጂ እውነት ወይም ሐሰት ሊባሉ አይችሉም ይላል።"
+      }
+    ],
+    "3": [
+      {
+        "id": "mced_ch3_hu_q1_elements_of_state",
+        "filter": "MID_2018",
+        "source": "🏛️ Montevideo Convention 1933 Art. 1 & AMU Exam Q2, Sources 1332, 1437–1439",
+        "q": "Under Article 1 of the 1933 Montevideo Convention on the Rights and Duties of States, what are the four essential criteria of statehood, and what does violating external independence violate?",
+        "options": [
+          "A. Defined territory, permanent population, effective government, and sovereignty; and violating a nation's external independence constitutes a direct violation of its State Sovereignty.",
+          "B. A single state religion, large army, gold reserves, and royal monarch.",
+          "C. High GDP, nuclear weapons, universal suffrage, and foreign debt.",
+          "D. Membership in NATO, common ethnic language, and ocean borders."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Essential Elements of State (Montevideo 1933 & AMU Exam Q2, Sources 1332, 1437–1439): Article 1 of the Montevideo Convention establishes 4 definitive criteria: (1) A defined territory; (2) A permanent population; (3) An effective government; and (4) Capacity to enter into relations with other states (Sovereignty). External independence is the core of state sovereignty; violating it is an attack on State Sovereignty. Modern international law also adds International Recognition.",
+        "exp_om": "Deebii Sirrii: A! Ulaagaalee Mootummaa (Montevideo 1933 & AMU Exam Q2): Ulaagaalee 4n: Daangaa beekamaa, uummata dhaabbataa, bulchiinsa gahumsa qabu, fi olaantummaa (sovereignty). Birmadummaa alaa sarbuun 'State Sovereignty' sarbuudha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመንግሥት መሠረታዊ አካላት (ሞንቴቪዲዮ 1933 እና የአርባምንጭ ፈተና Q2)፡ 4ቱ መመዘኛዎች፡ የታወቀ ወሰን፣ ቋሚ ሕዝብ፣ ውጤታማ አስተዳደር እና ሉዓላዊነት ናቸው። የአንድን አገር ውጫዊ ነፃነት መጋፋት የመንግሥትን ሉዓላዊነት (State Sovereignty) መጣስ ነው።"
+      },
+      {
+        "id": "mced_ch3_hu_q2_rival_theories_state",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 105–113 & HU Exam 1 Q10, Q11, Q13",
+        "q": "Which of the following correctly pairs one of the four rival theories of the state with its central thesis?",
+        "options": [
+          "A. Pluralist Theory = state as neutral umpire arbitrating between interest groups; Marxist Theory = state as instrument of class oppression; Leviathan Theory = state as self-serving monster; Patriarchal Theory = state as institution of male power.",
+          "B. Pluralist Theory = state as weapon of capitalist robbery; Marxist Theory = state as impartial referee.",
+          "C. Leviathan Theory = state as benevolent charity; Patriarchal Theory = state as neutral umpire.",
+          "D. All four theories assert that the state is an unneeded myth invented by lawyers."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 4 Rival Theories of State (Module Page 105–113 & HU Exam 1 Q10, Q11, Q13): (1) Pluralist Theory: Portrays the state as an honest broker and neutral referee arbitrating among competing interest groups; (2) Marxist Theory: Sees the state as an instrument of class oppression rooted in the economic infrastructure; (3) Leviathan Theory: Views the state as a self-serving, budget-maximizing bureaucratic monster; (4) Patriarchal Theory: Sees the state as an institutional instrument maintaining male domination.",
+        "exp_om": "Deebii Sirrii: A! Ti'ooriiwwan Mootummaa 4n (Fuula 105–113 & HU Exam 1 Q10, Q11, Q13): Pluralist = Mootummaa akka jaarsa qajeelaatti ilaala; Marxist = Meeshaa cunqursaatti ilaala; Leviathan = Monster ofiif jiraatutti ilaala; Patriarchal = Aangoo dhiiraa eegsisuutti ilaala.",
+        "exp_am": "ትክክለኛ መልስ፡ A! 4ቱ የመንግሥት ንድፈ-ሐሳቦች (ገጽ 105–113 እና የሐረማያ ፈተና 1)፡ Pluralist = መንግሥትን እንደ ገለልተኛ ዳኛ ይመለከታል፤ Marxist = የመደብ ጭቆና መሣሪያ አድርጎ ይመለከታል፤ Leviathan = ራሱን የሚያሰፋ አውሬ ያደርገዋል፤ Patriarchal = የወንዶችን የበላይነት አስጠባቂ ተቋም ያደርገዋል።"
+      },
+      {
+        "id": "mced_ch3_hu_q3_state_forms_minimal_state",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 113–118 & HU Exam 1 Q8, Q9",
+        "q": "What is the defined role of a Minimal State (the \"Night Watchman\" state), and why is the assertion that collectivized states minimize intervention FALSE?",
+        "options": [
+          "A. The Minimal State is strictly limited to domestic peacekeeping, contract enforcement, and border defense (intervening only when social order is breached); whereas Collectivized states control the entire economy, so claiming state intervention is minimal in them is completely FALSE!",
+          "B. The Minimal State nationalizes all private farmland and manufacturing factories.",
+          "C. The Minimal State provides free healthcare, university housing, and food vouchers to all citizens.",
+          "D. Collectivized states abolish the police force and allow free market competition."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Minimal State Form (Module Page 113–118 & HU Exam 1 Q8, Q9): Classical liberals champion the Minimal State as a 'night watchman' limited strictly to maintaining domestic peace, enforcing voluntary private contracts, and defending against external attack. Collectivized states (socialist command systems like the USSR) bring the entire economy under state planning; therefore, asserting that collectivized states have minimal intervention is totally FALSE!",
+        "exp_om": "Deebii Sirrii: A! Minimal State (Fuula 113–118 & HU Exam 1 Q8): Minimal State (eegduu halkanii) nageenya eeguu, daangaa eeguu fi waliigaltee kabachiisuu qofa irratti daanga'a. Mootummoonni Collectivized garuu dinagdee guutuu waan to'ataniif 'giddu-lixxummaan isaanii xiqqaadha' jechuun SOBA!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዝቅተኛ መንግሥት (Minimal State፣ ገጽ 113–118 እና የሐረማያ ፈተና 1)፡ Minimal State እንደ ምሽት ጠባቂ ሰላምን በማስከበር፣ ውሎችን በማስከበርና ድንበር በመጠበቅ ላይ ብቻ የተወሰነ ነው፤ Collectivized State ግን መላውን ኢኮኖሚ ስለሚቆጣጠር ጣልቃ ገብነቱ አነስተኛ ነው የሚለው አባባል ሐሰት ነው!"
+      },
+      {
+        "id": "mced_ch3_hu_q4_authority_vs_legitimacy",
+        "filter": "TF",
+        "source": "🏛️ Module Page 119–120 & Max Weber",
+        "q": "How are Political Authority and Political Legitimacy conceptually distinguished in political jurisprudence?",
+        "options": [
+          "A. Authority is legitimate power—the acknowledged constitutional right to rule; whereas Legitimacy is the popular belief, consent, and acceptance by the governed that the ruler's commands are rightful.",
+          "B. Authority is brute physical force; Legitimacy is having an army of foreign mercenaries.",
+          "C. Authority exists only in monarchies; Legitimacy exists only in direct city-state democracies.",
+          "D. Authority and legitimacy are synonyms for raw police coercion."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Authority vs. Legitimacy (Module Page 119–120): (1) Power is the ability to influence or force behavior; (2) Authority is legitimate power—power cloaked in acknowledged rightfulness (the right to command); (3) Legitimacy is the popular consent, moral approval, and willing acceptance from citizens that makes state power binding.",
+        "exp_om": "Deebii Sirrii: A! Authority vs. Legitimacy (Fuula 119–120): Authority'n aangoo seera qabeessa (right to rule) dha; Legitimacy'n immoo fudhatamaa fi jaalala uummataatiin fedhiidhaan seeraaf bitamuudha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሥልጣን እና ሕጋዊነት (ገጽ 119–120)፡ Authority ማለት በሕግ የታወቀ የማዘዝ መብት (ሕጋዊ ሥልጣን) ሲሆን፤ Legitimacy ደግሞ ሕዝቡ የመንግሥትን ትዕዛዝ በፈቃደኝነት የመቀበልና የማክበር ይሁንታ ነው።"
+      },
+      {
+        "id": "mced_ch3_hu_q5_hohfeld_four_rights",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 123–125 & HU Exam 1 Q7",
+        "q": "In Wesley Hohfeld's fundamental legal conceptions, which incident of rights establishes a correlative obligation (duty) on another person or the state to deliver goods or services?",
+        "options": [
+          "A. Claim Right (A claim right held by citizen A correlates directly with a duty on duty-bearer B to act or refrain; e.g., right to education imposes an obligation on the state).",
+          "B. Liberty Right (Privilege with no correlative duty on others).",
+          "C. Power Right (Ability to alter legal entitlements).",
+          "D. Immunity Right (Freedom from alteration of legal status)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Hohfeld's 4 Incidents of Rights (Module Page 123–125 & HU Exam 1 Q7): Hohfeld categorized: (1) Liberty (Privilege): Freedom to act without duties on others; (2) Claim Right: Strictly correlates with a duty in others (if you have a claim right, someone else has an enforceable duty); (3) Power Right: Legal ability to alter entitlements; (4) Immunity Right: Freedom from having legal entitlements altered by others.",
+        "exp_om": "Deebii Sirrii: A! Mirgoota Hohfeld 4n (Fuula 123–125 & HU Exam 1 Q7): Claim Right jechuun mirga nama biraa ykn mootummaa irratti dirqama fiduudha (fkn: mirga yaalamuu yoo qabaatte hospitaalli yaaluuf dirqama qaba).",
+        "exp_am": "ትክክለኛ መልስ፡ A! 4ቱ የሆህፌልድ የመብት ዓይነቶች (ገጽ 123–125 እና የሐረማያ ፈተና 1 Q7)፡ Claim Right በሌላ ሰው ወይም በመንግሥት ላይ ተጓዳኝ ግዴታ የሚጥል መብት ነው (ለምሳሌ፡ የትምህርት መብት በመንግሥት ላይ ትምህርት ቤት የመክፈት ግዴታ ይጥላል)።"
+      },
+      {
+        "id": "mced_ch3_hu_q6_citizenship_theories",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 126–138 & HU Exam 1 Q9, Q15, Q21",
+        "q": "Which of the following is TRUE regarding Communitarian Citizenship versus Liberal Citizenship?",
+        "options": [
+          "A. Communitarian citizenship prioritizes the community, shared cultural heritage, and the common good over unbridled individualism; claiming that communitarianism begins from individual self-interest is FALSE!",
+          "B. Liberal citizenship requires mandatory daily state service and outlaws private property.",
+          "C. Communitarian citizenship rejects community values in favor of solitary hermetic isolation.",
+          "D. Republican citizenship forbids citizens from participating in public elections."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Citizenship Theories (Module Page 126–138 & HU Exam 1 Q9, Q15, Q21): (1) Liberal Citizenship: Begins from the autonomous individual possessing universal negative rights in a minimal state; (2) Communitarian Citizenship: Emphasizes that identity is formed within a social community; it prioritizes shared moral traditions, belonging, and the common good. Stating that communitarian citizenship begins with individual self-interest is completely FALSE!",
+        "exp_om": "Deebii Sirrii: A! Ti'ooriiwwan Lammummaa (Fuula 126–138 & HU Exam 1): Communitarian citizenship hawaasummaa, aadaa fi faayidaa waliinii dursa kenna malee 'fedhii dhuunfaa irraa eegala' jechuun SOBA!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዜግነት ንድፈ-ሐሳቦች (ገጽ 126–138 እና የሐረማያ ፈተና 1)፡ የኮሚዩኒታሪያን ዜግነት ለማኅበረሰብ አንድነት፣ ለባሕልና ለጋራ ጥቅም ቅድሚያ ይሰጣል እንጂ ከግለሰብ የግል ፍላጎት ይነሳል የሚለው አባባል ሐሰት ነው!"
+      },
+      {
+        "id": "mced_ch3_hu_q7_jus_sanguinis_vs_jus_soli",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 138–140 & HU Exam 1 Q3",
+        "q": "Under Ethiopian nationality law (Proclamation No. 378/2003 and FDRE Constitution Article 6), what mode of acquiring citizenship by birth is recognized?",
+        "options": [
+          "A. Jus Sanguinis (right of blood / descent from an Ethiopian parent) ONLY; Jus Soli (citizenship by birthplace on soil) is NOT recognized as a mode of acquiring Ethiopian citizenship!",
+          "B. Jus Soli only; children born to Ethiopian parents abroad cannot acquire citizenship.",
+          "C. Both Jus Soli and Jus Sanguinis with equal application to all individuals.",
+          "D. Citizenship is granted only to individuals who purchase real estate in Addis Ababa."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Jus Sanguinis in Ethiopia (Module Page 138–140 & HU Exam 1 Q3): Under Article 6 of the FDRE Constitution and Section 3 of Proclamation No. 378/2003, Ethiopian nationality by birth is governed EXCLUSIVELY by Jus Sanguinis (the right of blood). A child acquires Ethiopian nationality if either parent is an Ethiopian national. Jus Soli (birthplace) is NOT a recognized mode of acquisition in Ethiopia!",
+        "exp_om": "Deebii Sirrii: A! Akkaataa Lammummaan Itoophiyaa Itti Argamu (Fuula 138–140 & HU Exam 1 Q3): Itoophiyaa keessatti lammummaan dhalootaan kan kennamu DHIIGAAN (Jus Sanguinis) qofa; lafaan (Jus Soli) lammummaan hin kennamu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢትዮጵያ ዜግነት በደም ብቻ (ገጽ 138–140 እና የሐረማያ ፈተና 1 Q3)፡ በኢፌዴሪ ሕገ-መንግሥት አንቀጽ 6 እና አዋጅ ቁጥር 378/1996 መሠረት የኢትዮጵያ ዜግነት በትውልድ የሚገኘው በደም/በትውልድ ሐረግ (Jus Sanguinis) ብቻ ነው፤ በቦታ (Jus Soli) ዜግነት አይሰጥም!"
+      },
+      {
+        "id": "mced_ch3_hu_q8_diplomats_children_trap",
+        "filter": "TF",
+        "source": "🏛️ Module Page 138 & HU Exam 1 T/F Q7",
+        "q": "True or False (HU Exam 1 T/F Q7): A child born in Addis Ababa to foreign accredited diplomatic parents acquires Ethiopian citizenship through place of birth.",
+        "options": [
+          "A. FALSE (Accredited foreign diplomats enjoy extraterritorial immunity, and Ethiopia does not practice Jus Soli; the child acquires their parents' nationality through Jus Sanguinis).",
+          "B. TRUE (Any child born within Ethiopian borders becomes an Ethiopian citizen).",
+          "C. TRUE (Diplomats' children receive dual citizenship automatically).",
+          "D. TRUE (Jus Soli applies exclusively to international diplomats)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Diplomats' Children Trap (Module Page 138 & HU Exam 1 T/F Q7): FALSE! (1) Ethiopia does not recognize Jus Soli; (2) Even in nations that recognize Jus Soli (like the USA), foreign accredited diplomatic missions enjoy extraterritoriality and sovereign immunity, so children born to foreign ambassadors do not acquire local citizenship by birthplace—they acquire their home nation's citizenship through Jus Sanguinis!",
+        "exp_om": "Deebii Sirrii: A! Daa'imman Dibloomaatotaa (Fuula 138 & HU Exam 1 T/F Q7): SOBA (FALSE)! Dibloomaatota biyya alaa eegumsa dibloomaasii waan qabaniif daa'imman isaanii lafa dhalootaatiin lammummaa Itoophiyaa hin argatan!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዲፕሎማቶች ልጆች የዜግነት ሁኔታ (ገጽ 138 እና የሐረማያ ፈተና 1 T/F Q7)፡ ሐሰት (FALSE)! የውጭ ዲፕሎማቶች በኢትዮጵያ ምድር ቢወልዱም ዲፕሎማሲያዊ ያለመከሰስ መብት ስላላቸው እና ኢትዮጵያ በቦታ (Jus Soli) ዜግነት ስለማትሰጥ ልጆቻቸው የኢትዮጵያን ዜግነት አያገኙም!"
+      },
+      {
+        "id": "mced_ch3_hu_q9_naturalization_ethiopia",
+        "filter": "MID_2014",
+        "source": "🏛️ Ethiopian Nationality Proclamation No. 378/2003, Art. 5–8",
+        "q": "Under Article 5 of Ethiopian Nationality Proclamation No. 378/2003, which of the following is NOT an ordinary prerequisite for a foreigner applying for naturalization?",
+        "options": [
+          "A. Being born physically on Ethiopian soil (Place of birth is NOT required for naturalization; requirements are age 18+, 4 years residence, lawful income, speaking an indigenous language, good character, and oath).",
+          "B. Reaching the age of majority (18 years) and being legally competent.",
+          "C. Having resided in Ethiopia for a total of at least 4 years preceding the submission of application.",
+          "D. Ability to communicate in any one of the indigenous languages of Ethiopia."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Naturalization Requirements (Proclamation No. 378/2003 Art. 5): An applicant must: (1) Reach the age of majority (18+); (2) Have resided in Ethiopia for at least 4 years; (3) Have a sufficient and lawful source of income; (4) Be able to communicate in any indigenous language of Ethiopia; (5) Have good character and no serious criminal record; (6) Renounce previous citizenship; (7) Take an oath of allegiance. Being born in Ethiopia is NOT a requirement!",
+        "exp_om": "Deebii Sirrii: A! Ulaagaalee Naturalization (Labsii 378/1996 Keeyyata 5): Ulaagaaleen: Waggaa 18 guutuu, waggaa 4 biyya keessa jiraachuu, afaan biyya keessaa beekuu, galii qabaachuu, seera kabajuudha. Lafa Itoophiyaa irratti dhalachuun ulaagaa miti!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዜግነት መስፈርቶች (አዋጅ ቁጥር 378/1996 አንቀጽ 5)፡ መስፈርቶቹ ዕድሜ 18 መሙላት፣ 4 ዓመት በኢትዮጵያ መኖር፣ የአገር በቀል ቋንቋ መቻል፣ ሕጋዊ ገቢና መልካም ፀባይ ናቸው። በኢትዮጵያ ምድር መወለድ መስፈርት አይደለም!"
+      },
+      {
+        "id": "mced_ch3_hu_q10_prohibition_dual_citizenship",
+        "filter": "COC",
+        "source": "🏛️ Proclamation No. 378/2003, Art. 20 & FDRE Nationality Law",
+        "q": "What is the legal consequence under Article 20 of Proclamation No. 378/2003 if an Ethiopian citizen voluntarily acquires another foreign nationality?",
+        "options": [
+          "A. The person automatically and immediately loses Ethiopian nationality (Dual citizenship is strictly prohibited in Ethiopia).",
+          "B. The person retains both nationalities with full voting rights in both countries.",
+          "C. The person is sentenced to 20 years of rigorous imprisonment in Ethiopia.",
+          "D. The person pays a nominal annual fee to maintain dual status."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Prohibition of Dual Citizenship (Proclamation No. 378/2003 Art. 20): Section 20 unequivocally decrees: 'Any Ethiopian who voluntarily acquires another nationality shall be deemed to have renounced his Ethiopian nationality.' Dual citizenship is strictly illegal under Ethiopian law.",
+        "exp_om": "Deebii Sirrii: A! Dhorkaa Lammummaa Dachaa (Labsii 378/1996 Keeyyata 20): Lammiin Itoophiyaa fedhii isaatiin lammummaa biyya biraa fudhate yeruma sana lammummaa Itoophiyaa dhaba (Dual citizenship dhorkaadha).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሁለት ዜግነት የተከለከለ መሆኑ (አዋጅ ቁጥር 378/1996 አንቀጽ 20)፡ ማንኛውም ኢትዮጵያዊ በፈቃዱ የሌላ አገር ዜግነት ከወሰደ ወዲያውኑ የኢትዮጵያ ዜግነቱን ያጣል፤ በኢትዮጵያ ሁለት ዜግነት መያዝ ፈጽሞ የተከለከለ ነው።"
+      },
+      {
+        "id": "mced_ch3_hu_q11_losing_citizenship_deprivation",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 143–145 & HU Exam 1 Fill-in Q1 & FDRE Art. 33",
+        "q": "What are the 4 recognized modes of losing citizenship globally, and which mode is strictly UNCONSTITUTIONAL under Article 33 of the FDRE Constitution?",
+        "options": [
+          "A. The 4 modes are Renunciation, Deprivation, Lapse, and Substitution; and Involuntary Deprivation is strictly PROHIBITED under FDRE Constitution Art. 33 (\"No Ethiopian citizen may be deprived of his or her nationality against their will\").",
+          "B. Voluntary Renunciation is prohibited; Deprivation is mandatory every 10 years.",
+          "C. Lapse is the only mode recognized in international human rights treaties.",
+          "D. Substitution occurs whenever a citizen travels abroad on a tourist visa."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 4 Modes of Losing Citizenship (Module Page 143–145 & FDRE Art. 33): (1) Renunciation: Voluntary formal surrender; (2) Deprivation: Involuntary state cancellation; (3) Lapse: Loss due to prolonged foreign residency beyond statutory limits (e.g. 7 years in India); (4) Substitution: Automatic loss through naturalization elsewhere. Under Article 33 of the FDRE Constitution, Deprivation is strictly prohibited!",
+        "exp_om": "Deebii Sirrii: A! Karaalee Lammummaan Dhabamu 4n (Fuula 143–145 & Heera Keeyyata 33): Renunciation, Deprivation, Lapse, fi Substitution dha. Itoophiyaa keessatti Keeyyata 33 jalatti lammummaa nama irraa mulquun (Deprivation) gonkumaa DHORKAADHA!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዜግነት የሚታጣባቸው 4ቱ መንገዶች (ገጽ 143–145 እና ሕገ-መንግሥት አንቀጽ 33)፡ Renunciation፣ Deprivation፣ Lapse እና Substitution ሲሆኑ፤ በኢፌዴሪ ሕገ-መንግሥት አንቀጽ 33 መሠረት ዜግነትን ያለፈቃድ መንጠቅ (Deprivation) በጥብቅ የተከለከለ ነው!"
+      },
+      {
+        "id": "mced_ch3_hu_q12_totalitarian_vs_constitutionalism",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 117, 158 & HU Exam 1 Fill-in Q4, Q5",
+        "q": "What terms define (1) a state that penetrates and exercises total control over every aspect of public and private human existence, versus (2) political governance where rulers act faithfully in obedience to constitutional law?",
+        "options": [
+          "A. (1) Totalitarian State, and (2) Constitutionalism.",
+          "B. (1) Minimal State, and (2) Anarcho-Capitalism.",
+          "C. (1) Social Democracy, and (2) Divine Right Monarchy.",
+          "D. (1) Collectivized State, and (2) Oligarchy."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Totalitarian State vs. Constitutionalism (Module Page 117, 158 & HU Exam 1): (1) Totalitarian State: An all-encompassing ideological state that abolishes the divide between state and civil society, exerting pervasive surveillance and control over all public and private life; (2) Constitutionalism: Governance according to constitutional principles that strictly limits government powers.",
+        "exp_om": "Deebii Sirrii: A! Totalitarian State vs. Constitutionalism (Fuula 117 & 158): (1) Totalitarian State jireenya ilma namaa hundumaa to'ata; (2) Constitutionalism mootummaan seera heeraatiin daanga'ee akka hojjetu taasisa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! Totalitarian State vs. Constitutionalism (ገጽ 117 እና 158)፡ (1) Totalitarian State መላውን የሰው ልጅ ሕይወት ሙሉ በሙሉ የሚቆጣጠር አምባገነን መንግሥት ነው፤ (2) Constitutionalism መንግሥት በሕገ-መንግሥቱ መሠረት በሕግ ተገድቦ እንዲገዛ የሚያደርግ ሥርዓት ነው።"
+      }
+    ],
+    "4": [
+      {
+        "id": "mced_ch4_hu_q1_peculiar_features_constitution",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 149–151 & HU Exam 1 Q12",
+        "q": "Which set of characteristics represents the peculiar features that elevate a Constitution above all ordinary statutory legislation?",
+        "options": [
+          "A. Generality (broad overarching framework), Permanency (enduring across regimes), Supremacy (mother of all laws; contradictory laws are null and void), and Allocation of governmental powers.",
+          "B. Specificity of parking fines, temporariness, and subservience to regional governors.",
+          "C. Flexibility to be altered by executive decree at any time without legislative review.",
+          "D. Complete lack of written codification and dependence on judicial moods."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Peculiar Features of a Constitution (Module Page 149–151 & HU Exam 1 Q12): Constitutions possess unique distinguishing attributes: (1) Generality: Sets out broad structural principles rather than minute details; (2) Permanence: Built to endure across generations and regimes; (3) Supremacy: Highest law of the land (all conflicting laws are unconstitutional and void); (4) Allocation of Powers among legislative, executive, and judicial branches.",
+        "exp_om": "Deebii Sirrii: A! Amaloota Addaa Heeraa (Fuula 149–151 & HU Exam 1 Q12): Waliigalummaa (Generality), Dhaabbatummaa (Permanence), Olaantummaa (Supremacy - seera hundaa ol ta'uu), fi Aangoo qooduu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሕገ-መንግሥት ልዩ ባህርያት (ገጽ 149–151 እና የሐረማያ ፈተና 1 Q12)፡ አጠቃላይነት (Generality)፣ ቋሚነት (Permanency)፣ የበላይነት (Supremacy - ከእርሱ ጋር የተጋጨ ሕግ ዋጋ ያጣል) እና የሥልጣን ክፍፍል ናቸው።"
+      },
+      {
+        "id": "mced_ch4_hu_q2_classifications_constitutions",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 153–158 & Comparative Constitutional Law",
+        "q": "How are Constitutions classified based on their documentation, amendment difficulty, and degree of actual practice?",
+        "options": [
+          "A. Written vs. Unwritten (UK, New Zealand); Rigid (demanding supermajority or referendum, e.g. USA, Ethiopia) vs. Flexible (simple legislative majority, e.g. UK); and Effective (constitutionalism practiced) vs. Nominal (paper facade without constitutionalism).",
+          "B. Rigid constitutions are unwritten; Flexible constitutions cannot be amended.",
+          "C. Nominal constitutions are effective democracies; Effective constitutions are military juntas.",
+          "D. All modern constitutions are flexible and unwritten."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Constitutional Classifications (Module Page 153–158): (1) Written/Codified vs. Unwritten/Uncodified (UK, Israel); (2) Rigid (difficult amendment procedures) vs. Flexible (amended like ordinary laws); (3) Effective (governments obey constitutional constraints) vs. Nominal (decorative text where rulers act with impunity).",
+        "exp_om": "Deebii Sirrii: A! Ramaddii Heerotaa (Fuula 153–158): Barreeffamaa vs. Kan Hin Barreeffamin (UK); Jabaa (Rigid) vs. Lallaafaa (Flexible); fi Hojii irra kan oolu (Effective) vs. Maqaa qofaa (Nominal).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሕገ-መንግሥታት ምደባ (ገጽ 153–158)፡ የተጻፈ እና ያልተጻፈ (እንግሊዝ)፤ ጠንካራ/Rigid (ለማሻሻል አስቸጋሪ) እና ልል/Flexible (በቀላሉ የሚሻሻል)፤ እንዲሁም ተፈጻሚ (Effective) እና የስም ብቻ (Nominal) ተብለው ይመደባሉ።"
+      },
+      {
+        "id": "mced_ch4_hu_q3_constitutionalism_vs_formal",
+        "filter": "TF",
+        "source": "🏛️ Module Page 158 & HU Exam 1 T/F Q5",
+        "q": "True or False (HU Exam 1 T/F Q5): A political system that possesses a formal written constitution inherently reflects and guarantees the practice of constitutionalism.",
+        "options": [
+          "A. FALSE (Having a written constitution does NOT guarantee constitutionalism; authoritarian regimes frequently possess formal \"nominal constitutions\" while violating citizen rights and ruling above the law!).",
+          "B. TRUE (Any country with a written text is automatically a constitutional democracy).",
+          "C. TRUE (Constitutionalism and formal constitutions are identical concepts).",
+          "D. TRUE (Dictatorships never draft written constitutions)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Constitutionalism Trap (Module Page 158 & HU Exam 1 T/F Q5): FALSE! A written constitution is merely a legal document. Constitutionalism, on the other hand, is the political philosophy and actual practice of limiting governmental power through the rule of law. A country can have a magnificent written constitution on paper with zero constitutionalism (a nominal constitution)!",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU T/F Q5: SOBA (FALSE)! Heera barreeffamaa qabaachuun qofti Constitutionalism hin mirkaneessu; mootummoonni abbaa irree heera bareedaa qabaatanii heera sana dhiitanii jiraachuu danda'u!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና 1 T/F Q5፡ ሐሰት (FALSE)! በወረቀት ላይ የተጻፈ ሕገ-መንግሥት መኖር ብቻውን ሕገ-መንግሥታዊነትን (Constitutionalism) አያረጋግጥም፤ አምባገነኖች ሕገ-መንግሥት እያላቸው በደፈናው ሊጥሱት ይችላሉ!"
+      },
+      {
+        "id": "mced_ch4_hu_q4_ethiopian_constitutions_1931_1955",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 158–163 & HU Exam 1 T/F Q1, Q4",
+        "q": "Which of the following is ACCURATE regarding Ethiopia's constitutional history under the 1931 and 1955 Constitutions?",
+        "options": [
+          "A. Ethiopia has had 4 written constitutions; the 1931 Constitution was the first written constitution, and the 1955 Revised Constitution was prompted by the UN federation of Eritrea with Ethiopia (True!).",
+          "B. Ethiopia has never had a written constitution in its history.",
+          "C. The 1931 Constitution abolished the imperial monarchy and established a socialist republic.",
+          "D. The 1955 Constitution was drafted to separate the Ethiopian Orthodox Church from the state."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 1931 & 1955 Constitutions (Module Page 158–163 & HU Exam 1 T/F Q1, Q4): (1) Ethiopia has had 4 written constitutions (1931, 1955, 1987, 1995); (2) The 1931 Constitution was the first written constitution in Ethiopian history; (3) The 1955 Constitution was revised primarily because the federation of Eritrea with Ethiopia under UN auspices required harmonizing imperial law with Eritrea's modern constitution.",
+        "exp_om": "Deebii Sirrii: A! Heerota Itoophiyaa 1931 fi 1955 (Fuula 158–163 & HU Exam 1): Itoophiyaan heerota barreeffamaa 4 qabdi; 1931 isa duraa yoo ta'u, 1955 immoo federeeshinii Eertiraa fi Itoophiyaa UN tiin hordofee fooyya'e.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ1923 እና 1948 ሕገ-መንግሥታት (ገጽ 158–163 እና የሐረማያ ፈተና 1)፡ ኢትዮጵያ 4 የጽሑፍ ሕገ-መንግሥታት አሏት፤ የ1923ቱ የመጀመሪያው ሲሆን የ1948ቱ የተሻሻለው የኤርትራ ከኢትዮጵያ ጋር በፌዴሬሽን መቀላቀልን ተከትሎ ነው!"
+      },
+      {
+        "id": "mced_ch4_hu_q5_pdre_1987_constitution",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Page 163–164 & HU Exam 1 Q8",
+        "q": "Which constitution was the FIRST in Ethiopian history to officially establish a secular socialist state, legally separating state and religion?",
+        "options": [
+          "A. The 1987 Constitution of the People's Democratic Republic of Ethiopia (PDRE / Derg).",
+          "B. The 1931 Imperial Constitution of Emperor Haile Selassie I.",
+          "C. The 1955 Revised Imperial Constitution.",
+          "D. The 13th-century Kebra Nagast."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 1987 PDRE Constitution (Module Page 163–164 & HU Exam 1 Q8): The 1987 Constitution of the PDRE (enacted by the Derg regime) was the first constitution in Ethiopian history to officially decree the separation of state and religion, establishing Ethiopia as a secular socialist republic.",
+        "exp_om": "Deebii Sirrii: A! Heera Dargii 1987 (Fuula 163–164 & HU Exam 1 Q8): Heera Mootummaa Dargii 1987 seenaa Itoophiyaa keessatti amantii fi mootummaa ifatti kan addaan baase isa jalqabaati.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ1979 የኢሕዲሪ (ደርግ) ሕገ-መንግሥት (ገጽ 163–164 እና የሐረማያ ፈተና 1 Q8)፡ የ1979 የደርግ ሕገ-መንግሥት በኢትዮጵያ ታሪክ ለመጀመሪያ ጊዜ መንግሥትና ሃይማኖትን በይፋ በሕግ የለየ ሕገ-መንግሥት ነው!"
+      },
+      {
+        "id": "mced_ch4_hu_q6_fdre_1995_popular_sovereignty",
+        "filter": "COC",
+        "source": "🏛️ Module Page 164–165 & HU Exam 1 Fill-in Q2 & FDRE Art. 8",
+        "q": "Under Article 8 of the 1995 FDRE Constitution, what fundamental constitutional principle declares where all sovereign power resides in the Federal Democratic Republic of Ethiopia?",
+        "options": [
+          "A. Popular Sovereignty: \"All sovereign power resides in the Nations, Nationalities and Peoples of Ethiopia.\"",
+          "B. Absolute Monarchy: Sovereign power resides in the hereditary Crown Prince.",
+          "C. Executive Supremacy: Sovereign power resides exclusively in the Prime Minister's Cabinet.",
+          "D. Judicial Aristocracy: Sovereign power resides in the Federal Supreme Court."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Popular Sovereignty in FDRE Constitution (Module Page 164–165 & FDRE Art. 8): Article 8(1) explicitly establishes Popular Sovereignty: 'All sovereign power resides in the Nations, Nationalities and Peoples of Ethiopia.' Their sovereignty is expressed through their elected representatives and direct democratic participation.",
+        "exp_om": "Deebii Sirrii: A! Olaantummaa Uummataa Heera FDRE Keeyyata 8: Aangoon olaanaa biyyattii Sabaa, Sab-lammoota fi Uummattoota Itoophiyaa harka jira (Popular Sovereignty).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሕዝቦች ሉዓላዊነት (የኢፌዴሪ ሕገ-መንግሥት አንቀጽ 8)፡ 'የኢትዮጵያ ሉዓላዊ ሥልጣን ባለቤቶች የኢትዮጵያ ብሔሮች፣ ብሔረሰቦችና ሕዝቦች ናቸው' በማለት Popular Sovereigntyን ደንግጓል።"
+      },
+      {
+        "id": "mced_ch4_hu_q7_principles_modern_democracy",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 168–174 & HU Exam 1 Q17, Q19",
+        "q": "Which statement accurately captures the core principles of Modern Democracy and the boundaries of liberty?",
+        "options": [
+          "A. Modern democracy requires Majority Rule combined with the inviolable Protection of Minority Rights; and individual liberty is bounded by the rule of law (liberty does NOT grant license to do whatever one wants!).",
+          "B. Modern democracy means the majority can vote to eliminate minority property and speech.",
+          "C. Individual liberty is absolute and exempt from any criminal or constitutional law.",
+          "D. Democracy forbids periodic elections to preserve permanent leadership stability."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Principles of Modern Democracy (Module Page 168–174 & HU Exam 1 Q17, Q19): (1) Majority Rule & Minority Rights: Democratic majorities make laws, but can never strip minority groups of fundamental rights (speech, religion, life); (2) Bounded Liberty: True civil liberty exists only under the law—liberty is not lawless license to do whatever one pleases.",
+        "exp_om": "Deebii Sirrii: A! Qajeeltoowwan Demokraasii (Fuula 168–174 & HU Exam 1): Sagalee caalmaa (majority rule) fi kabaja mirga muraasaa (minority rights); bilisummaan immoo daangaa seeraa qaba malee wanta fedhan hunda raawwachuu miti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዘመናዊ ዲሞክራሲ መርሆዎች (ገጽ 168–174 እና የሐረማያ ፈተና 1)፡ የአብላጫ ድምፅና የአናሳ መብቶች ጥበቃ ተጣምረው መሄድ አለባቸው፤ ነፃነትም በሕግ የተገደበ እንጂ የፈለጉትን የማድረግ ፍፁም ፈቃደኝነት አይደለም!"
+      },
+      {
+        "id": "mced_ch4_hu_q8_democratization_actors",
+        "filter": "MID_2016",
+        "source": "🏛️ Module Page 174–176 & HU Exam 1 Fill-in Q3",
+        "q": "What term describes the transition process from authoritarian to democratic rule, and who are the three primary institutional actors driving it?",
+        "options": [
+          "A. Democratization; and the primary institutional actors are Political Parties, Free & Independent Media, and Civic Society Organizations (CSOs).",
+          "B. Central Planning; and the actors are State Banks, Monopolies, and Secret Police.",
+          "C. Traditionalism; and the actors are Hereditary Nobles and Royal Guards.",
+          "D. Oligarchy; and the actors are Private Wealth Corporations."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Democratization & Actors (Module Page 174–176 & HU Exam 1 Fill-in Q3): Democratization is the historic transition from non-democratic regimes toward democratic consolidation. The three pillars and institutional actors are: (1) Political Parties, (2) Free, independent media, and (3) Civic Society Organizations (CSOs).",
+        "exp_om": "Deebii Sirrii: A! Ce'umsa Demokraasii (Fuula 174–176): Democratization adeemsa gara sirna demokraasiitti ce'uudha; qaamoleen bu'uuraa immoo Paartilee Siyaasaa, Miidiyaa Walabaa, fi Dhaabbilee Siiviikiiti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዲሞክራሲ ሽግግርና ተዋናዮች (ገጽ 174–176)፡ ከአምባገነንነት ወደ ዲሞክራሲ የመሸጋገር ሂደት Democratization ሲባል፤ ዋና ተዋናዮቹም የፖለቲካ ፓርቲዎች፣ ነፃ ሚዲያ እና የሲቪል ማኅበራት ናቸው።"
+      },
+      {
+        "id": "mced_ch4_hu_q9_vasak_three_generations_hr",
+        "filter": "MID_2018",
+        "source": "🏛️ Module Page 184–188 & HU Exam 1 T/F Q2, Q4, Q20",
+        "q": "How did Karel Vasak classify the 3 Generations of Human Rights, and which generation encompasses the right to work and protection against unemployment?",
+        "options": [
+          "A. 1st Gen = Liberty (Civil & Political); 2nd Gen = Equality (Socio-Economic & Cultural; including the right to work and protection against unemployment—True!); 3rd Gen = Fraternity (Solidarity rights to peace, development, clean environment).",
+          "B. 1st Gen = Environmental rights; 2nd Gen = Military draft; 3rd Gen = Freedom of speech.",
+          "C. The right to work is a 1st Gen civil liberty; freedom of speech is a 3rd Gen solidarity right.",
+          "D. All human rights belong strictly to 1st Generation individual privacy rights."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Karel Vasak's 3 Generations of HR (Module Page 184–188 & HU Exam 1 T/F Q2, Q4, Q20): Vasak modeled human rights on the French revolutionary ideals: (1) 1st Gen (Liberty): Civil and political rights (speech, life, vote); (2) 2nd Gen (Equality): Socio-economic and cultural rights (right to work, protection against unemployment, health, education—True!); (3) 3rd Gen (Fraternity): Collective solidarity rights (peace, environment, development).",
+        "exp_om": "Deebii Sirrii: A! Dhaloota Mirgoota Namoomaa 3n (Fuula 184–188 & HU Exam 1): (1) 1st Gen = Liberty (Mirga Siyaasaa); (2) 2nd Gen = Equality (Mirga Diinagdee fi Hawaasummaa - mirga hojii argachuu); (3) 3rd Gen = Fraternity (Mirga Gamtaa - nageenya, misooma).",
+        "exp_am": "ትክክለኛ መልስ፡ A! 3ቱ የካሬል ቫሳክ የሰብዓዊ መብት ትውልዶች (ገጽ 184–188 እና የሐረማያ ፈተና 1)፡ (1) 1ኛ ትውልድ = ነፃነት (ሲቪልና ፖለቲካ)፤ (2) 2ኛ ትውልድ = እኩልነት (ማኅበራዊና ኢኮኖሚ - የሥራ የማግኘት መብትን ጨምሮ)፤ (3) 3ኛ ትውልድ = ወንድማማችነት (የጋራ ሰላም፣ ልማትና አካባቢ ጥበቃ)።"
+      },
+      {
+        "id": "mced_ch4_hu_q10_purpose_of_derogation",
+        "filter": "MID_2014",
+        "source": "🏛️ Module Page 188 & HU Exam 1 Q14",
+        "q": "In international human rights law and constitutional jurisprudence, what is the legitimate purpose of Derogation during a state of emergency?",
+        "options": [
+          "A. Derogation allows the state exceptional, temporary, and strictly necessary suspension of certain human rights to protect national existence, state sovereignty, and public survival during declared crises.",
+          "B. Derogation allows ruling parties to permanently cancel all elections and ban opposition.",
+          "C. Derogation is designed to confiscate citizen bank accounts for executive luxury.",
+          "D. Derogation permits the military to execute political dissenters without trial."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Purpose of Derogation (Module Page 188 & HU Exam 1 Q14): Derogation is the lawful suspension of certain constitutional human rights during an officially proclaimed public emergency. Its sole legitimate objective is to preserve the life of the nation, safeguard state sovereignty, and restore public order so democratic rights can function again.",
+        "exp_om": "Deebii Sirrii: A! Kaayyoo Derogation (Fuula 188 & HU Exam 1 Q14): Yeroo balaan biyyaalessaa mudatu, mootummaan mirgoota tokko tokko yeroof daangessuun lubbuu uummataa fi birmadummaa biyyaa oolchuuf qofa kan ooludha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የድንገተኛ ጊዜ ገደብ (Derogation) ዓላማ (ገጽ 188 እና የሐረማያ ፈተና 1 Q14)፡ በአስቸኳይ ጊዜ አዋጅ ወቅት የተወሰኑ መብቶችን ለጊዜው ማገድ የሚፈቀደው የአገርን ህልውናና የሕዝብን ደህንነት ለመታደግ ብቻ ነው።"
+      },
+      {
+        "id": "mced_ch4_hu_q11_non_derogable_human_rights",
+        "filter": "TF",
+        "source": "🏛️ Module Page 189–190 & HU Exam 1 T/F Q6 & FDRE Art. 93(4)",
+        "q": "True or False (HU Exam 1 T/F Q6): During an officially proclaimed public emergency, all human rights without exception can be temporarily derogated and suspended.",
+        "options": [
+          "A. FALSE (Non-derogable human rights—including the right to life, freedom from torture, freedom from slavery/servitude, freedom of conscience/religion, and non-retroactivity of criminal law—CAN NEVER be suspended under any circumstances!).",
+          "B. TRUE (A state of emergency nullifies every single human right completely).",
+          "C. TRUE (The right to life can be freely suspended during foreign wars).",
+          "D. TRUE (Only property rights are non-derogable; life and freedom from torture are derogable)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Non-Derogable Rights (Module Page 189–190 & FDRE Art. 93(4)): FALSE! Non-derogable rights can NEVER be suspended under any emergency, war, or crisis. These include: (1) Right to life; (2) Freedom from torture, cruel or inhuman treatment; (3) Freedom from slavery and servitude; (4) Freedom of thought, conscience, and religion; (5) Principle of non-retroactivity in criminal law.",
+        "exp_om": "Deebii Sirrii: A! Mirgoota Hin Dhorkamne (Fuula 189–190 & Heera Keeyyata 93(4)): SOBA (FALSE)! Mirgoonni bu'uuraa akka lubbuun jiraachuu, reebicha/gidiraa dhabuu, garbummaa dhabuu, amantii/sammuu bilisaa labsii yeroo muddamaa keessattis GONKUMAA HIN DHORKAMAN!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማይጣሱ መብቶች (ገጽ 189–190 እና ሕገ-መንግሥት አንቀጽ 93(4))፡ ሐሰት (FALSE)! በአስቸኳይ ጊዜ አዋጅ ወቅት እንኳን የማይገፈፉ መብቶች (የሕይወት መብት፣ ከግርፋትና ባርነት ነፃ መሆን፣ የሕሊናና ሃይማኖት ነፃነት) በማናቸውም ሁኔታ አይታገዱም!"
+      },
+      {
+        "id": "mced_ch4_hu_q12_arba_minch_exam_code01",
+        "filter": "COC",
+        "source": "🏛️ Arba Minch Exam Code 01 (Sources 1332–1334, Q4, Q6, Q9, Q13, Q14)",
+        "q": "Based on verified Ethiopian University Exam Code 01: In a democracy, where does ultimate decision-making reside; what are periodic election intervals in Ethiopia; and which organ has law-making power?",
+        "options": [
+          "A. Ultimate decision-making resides in the Hands of the People; periodic elections occur at 5-year intervals; and the Legislative organ (House of Peoples' Representatives) possesses law-making power.",
+          "B. Ultimate decision-making resides in the Council of Ministers; elections occur every 15 years; and the Judiciary makes laws.",
+          "C. Decision-making resides in Military Generals; elections occur every 20 years; and Police make laws.",
+          "D. Ultimate decision-making resides in Foreign Donors; elections are forbidden; and the Executive has sole judicial power."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! University Exam Code 01 Essentials (Sources 1332–1334): (1) In a democracy, ultimate authority resides in the Hands of the People (Q4); (2) Periodic general elections are conducted at 5-year intervals (Q6); (3) The Legislative organ has sole law-making authority (Q9); (4) Ethiopia is a Federal Democratic state (Q13); (5) Rights and duties are inseparable (Q14).",
+        "exp_om": "Deebii Sirrii: A! Qormaata Koodii 01 (Sources 1332–1334): Murtoon dhumaa harka Uummataa jira; filannoon waggaa 5n geggeeffama; qaamni seera baasu immoo Mana Maree Bakka Bu'oota Uummataati (Legislative).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የፈተና ኮድ 01 ዋና ዋና ነጥቦች (Sources 1332–1334)፡ የመጨረሻ ውሳኔ ሰጪው ሕዝብ ነው፤ ምርጫ በየ5 ዓመቱ ይካሄዳል፤ ሕግ የማውጣት ሥልጣን ያለው የሕዝብ ተወካዮች ምክር ቤት (ሕግ አውጪው) ነው።"
+      }
+    ]
+  }
+}

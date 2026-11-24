@@ -1,0 +1,152 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "ANTH 1012",
+    "is_free_hook": true,
+    "title": {
+      "en": "Unit 1: Introducing Anthropology and Its Subject Matter",
+      "om": "Yuunitii 1: Seensa Antirooppooloojii fi Qabiyyee Qo'annoo Isaa",
+      "am": "ዩኒት 1፡ የአንትሮፖሎጂ መግቢያ እና የጥናት ይዘቱ"
+    },
+    "mission": {
+      "en": "Master the Etymology and Definition of Anthropology (anthropos + logos), Historical Development (Enlightenment, Darwinian Evolution & Colonialism), the 4 Major Sub-fields (Physical/Biological Anthropology [Paleoanthropology, Primatology, Human Genetics], Archaeological Anthropology [Artifacts vs. Features vs. Eco-facts], Linguistic Anthropology [Structural/Descriptive, Ethno-linguistics, Historical, Socio-linguistics], and Socio-Cultural Anthropology [Ethnography vs. Ethnology]), Unique Features of Anthropology (Broad Scope, Holistic, Comparative, Relativistic, Emic vs. Etic Perspectives, Qualitative Fieldwork), and the 4 Major Misconceptions about Anthropology.",
+      "om": "Hiikaa fiHidda Jecha Antirooppooloojii (anthropos + logos), Seenaa Guddina Isaa, Dameewwan Ijoo 4n (Physical/Biological [Paleoanthropology, Primatology, Genetics], Archaeology [Artifacts, Features, Eco-facts], Linguistic [Descriptive, Ethno-linguistics, Historical, Socio-linguistics], fi Socio-Cultural [Ethnography vs. Ethnology]), Amaloota Addaa Antirooppooloojii (Broad Scope, Holistic, Comparative, Relativistic, Emic vs. Etic, Qualitative), fi Hubannoo Dogoggoraa 4n sirriitti hubadhu.",
+      "am": "የአንትሮፖሎጂን ስርወ-ቃልና ትርጉም (anthropos + logos)፣ ታሪካዊ እድገቱን፣ 4ቱን ዋና ዋና ዘርፎች (Physical/Biological [Paleoanthropology, Primatology, Genetics]፣ Archaeology [Artifacts, Features, Eco-facts]፣ Linguistic [Descriptive, Ethno-linguistics, Historical, Socio-linguistics] እና Socio-Cultural [Ethnography vs. Ethnology])፣ ልዩ ባህሪያቱን (Broad Scope, Holistic, Comparative, Relativistic, Emic vs. Etic, Qualitative) እና 4ቱን የተሳሳቱ ግንዛቤዎች በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Look at the Haramaya University Midterm Exams in Sources 1687-1690, 1717-1725, and 1733-1735: Every single exam tests (1) Artifacts (portable: tools, coins, ornaments) vs. Features (non-portable: house foundations, steles, postholes) vs. Eco-facts (organic remains not made by humans: bones, seeds, soil), (2) Ethnography (fieldwork-based, descriptive, single community) vs. Ethnology (synthetic, comparative/cross-cultural, theory-building), (3) the 4 branches of Linguistic Anthropology (especially Socio-linguistics = variation within a given language), (4) Emic (insider's view) vs. Etic (outsider/observer's view), and (5) why 'quantitative methods' and 'preserving primitiveness in museums' are FALSE statements about anthropology!",
+      "om": "Waraqaa Qormaata Mid Yuunivarsiitii Haramaayaa (Sources 1687-1690, 1717-1725, 1733-1735) ilaali: Qormaanni HUNDI: (1) Artifacts (meeshaalee socho'an: tools, coins) vs. Features (kan hin sochoone: postholes, steles, buildings) vs. Eco-facts (haftee uumamaa: lafee, sanyii biqiltootaa), (2) Ethnography (descriptive, hawaasa tokko, dirree irratti) vs. Ethnology (comparative, synthetic), (3) Dameewwan Linguistic Anthropology 4n (Socio-linguistics = garaagarummaa afaan tokko keessaa), (4) Emic (ilaalcha keessaa / insider) vs. Etic (ilaalcha alaa), fi (5) Hubannoo dogoggoraa 4n kallattiin gaafata!",
+      "am": "የሐረማያ ዩኒቨርሲቲ ሚድ ፈተና ወረቀቶችን (Sources 1687-1690, 1717-1725, 1733-1735) ተመልከት፦ ሁሉም ፈተናዎች፦ (1) Artifacts (ተንቀሳቃሽ ቅሪቶች፦ መሣሪያዎች፣ ሳንቲሞች) vs. Features (የማይንቀሳቀሱ፦ የቤት መሠረት፣ ሐውልቶች፣ postholes) vs. Eco-facts (የተፈጥሮ ቅሪቶች፦ አጥንት፣ ዘር)፣ (2) Ethnography (ገላጭ፣ የአንድ ማኅበረሰብ የመስክ ጥናት) vs. Ethnology (አነጻጻሪ፣ ንድፈ-ሐሳብ ገንቢ)፣ (3) 4ቱን የLinguistic Anthropology ቅርንጫፎች (Socio-linguistics = በአንድ ቋንቋ ውስጥ ያለ ልዩነት)፣ (4) Emic (የውስጥ እይታ) vs. Etic (የውጭ እይታ) እና (5) 4ቱን የተሳሳቱ ግንዛቤዎች በቀጥታ ይጠይቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌍",
+        "title_en": "1. Etymology, Scope & Historical Development of Anthropology (19th-C. Enlightenment & Colonialism)",
+        "title_om": "1. Hidda Jechaa, Daangaa fi Seenaa Guddina Antirooppooloojii (Jaarraa 19ffaa)",
+        "title_am": "1. የአንትሮፖሎጂ ስርወ-ቃል፣ ወሰን እና ታሪካዊ እድገት (19ኛው ክፍለ ዘመን)"
+      },
+      {
+        "icon": "🦴",
+        "title_en": "2. Sub-fields I & II: Physical Anthropology (Paleo, Primatology, Genetics) & Archaeology (Artifacts, Features, Eco-facts)",
+        "title_om": "2. Dameewwan I & II: Physical Anthropology fi Archaeology (Artifacts, Features, Eco-facts)",
+        "title_am": "2. ዘርፎች I እና II፦ Physical Anthropology እና Archaeology (Artifacts, Features, Eco-facts)"
+      },
+      {
+        "icon": "🗣️",
+        "title_en": "3. Sub-fields III & IV: Linguistic (4 Branches) & Socio-Cultural Anthropology (Ethnography vs. Ethnology)",
+        "title_om": "3. Dameewwan III & IV: Linguistic (Damee 4) fi Socio-Cultural (Ethnography vs. Ethnology)",
+        "title_am": "3. ዘርፎች III እና IV፦ Linguistic (4 ቅርንጫፎች) እና Socio-Cultural (Ethnography vs. Ethnology)"
+      },
+      {
+        "icon": "🔍",
+        "title_en": "4. Unique Features (Holism, Emic vs. Etic, Qualitative) & The 4 Major Misconceptions",
+        "title_om": "4. Amaloota Addaa (Holism, Emic vs. Etic, Qualitative) fi Hubannoo Dogoggoraa 4n",
+        "title_am": "4. ልዩ ባህሪያት (Holism, Emic vs. Etic, Qualitative) እና 4ቱ የተሳሳቱ ግንዛቤዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Midterm Q2, Q10 & Q12, Sources 1688–1689 & 1718!)",
+      "question": {
+        "en": "Solve these three verbatim Haramaya University Midterm Exam questions:\n• Q1 (Source 1718 Q2): Which one of the following is ODD among archaeological remains? (A) Ornaments (B) Coins (C) Postholes (D) Tools\n• Q2 (Source 1688 Q10): Which branch of linguistic anthropology investigates linguistic variation within a given language?\n• Q3 (Source 1689 Q12): Which of the following is TRUE about ethnography and ethnology?",
+        "om": "Gaaffilee Qormaata Mid Yuunivarsiitii Haramaayaa sadan kana furi:\n• Q1 (Source 1718 Q2): Kanneen keessaa kamtu adda (ODD)? (A) Ornaments (B) Coins (C) Postholes (D) Tools\n• Q2 (Source 1688 Q10): Dameen linguistic anthropology garaagarummaa afaan tokko keessaa qoratu kami?\n• Q3 (Source 1689 Q12): Waa'ee ethnography fi ethnology kamtu DHUGAADHA?",
+        "am": "ከሐረማያ ዩኒቨርሲቲ ሚድ ፈተና የተወሰዱትን ሦስት ጥያቄዎች ፍታ፦\n• Q1 (Source 1718 Q2)፦ ከሚከተሉት ውስጥ ልዩ (ODD) የሆነው የቱ ነው? (A) Ornaments (B) Coins (C) Postholes (D) Tools\n• Q2 (Source 1688 Q10)፦ በአንድ ቋንቋ ውስጥ ያለውን የአነጋገር ልዩነት የሚያጠናው የLinguistic anthropology ቅርንጫፍ የቱ ነው?\n• Q3 (Source 1689 Q12)፦ ስለ Ethnography እና Ethnology እውነት የሆነው የቱ ነው?"
+      },
+      "options": [
+        "A) Q1: Coins; Q2: Descriptive Linguistics; Q3: Ethnology involves first-hand data collection.",
+        "B) Q1: Postholes (C — it is a non-portable Feature, while Ornaments, Coins, and Tools are portable Artifacts!); Q2: Socio-linguistics (B); Q3: Ethnography (the former) requires fieldwork and is usually descriptive (C)!",
+        "C) Q1: Tools; Q2: Historical Linguistics; Q3: Ethnography uses the data of ethnology for theory development.",
+        "D) Q1: Ornaments; Q2: Ethno-linguistics; Q3: Ethnology is community-specific."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Q1 (`C — Postholes`):** *Ornaments, Coins,* and *Tools* are portable **Artifacts** (can be removed from the site to the lab), whereas **Postholes** (like house foundations, fireplaces, and steles) are non-portable **Features**!\n2. **Q2 (`B — Socio-linguistics`):** **Socio-linguistics** investigates linguistic variation (dialects, accents, bilingualism, social class speech) *within a given language*!\n3. **Q3 (`C`):** **Ethnography** (the former) requires direct fieldwork and is descriptive and community-specific, whereas **Ethnology** (the latter) is synthetic, comparative/cross-cultural, and uses data collected by a series of researchers!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Q1 (`C — Postholes`):** *Ornaments, Coins,* fi *Tools* meeshaalee socho'an (**Artifacts**) yoo ta'an, **Postholes** (akkuma bu'uura manaa fi siidaa/steles) **Features** (kan iddoo irraa hin sochoone) dha!\n2. **Q2 (`B — Socio-linguistics`):** **Socio-linguistics** garaagarummaa afaan tokko keessaa (loqoda/dialects) qorata!\n3. **Q3 (`C`):** **Ethnography** dirree irratti geggeeffama, descriptive fi hawaasa tokko irratti xiyyeeffata; **Ethnology** immoo comparative fi synthetic dha!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **Q1 (`C — Postholes`)፦** *ጌጣጌጦች (Ornaments)፣ ሳንቲሞች (Coins)* እና *መሣሪያዎች (Tools)* ተንቀሳቃሽ **Artifacts** ሲሆኑ፣ **Postholes** (እንደ የቤት መሠረትና ሐውልቶች) ግን የማይንቀሳቀሱ **Features** ናቸው!\n2. **Q2 (`B — Socio-linguistics`)፦** **Socio-linguistics** በአንድ ቋንቋ ውስጥ ያለውን ልዩነት (ቀበሌኛ/dialects) ያጠናል!\n3. **Q3 (`C`)፦** **Ethnography** የመስክ ጥናት የሚጠይቅና ገላጭ (descriptive) ሲሆን፣ **Ethnology** ደግሞ አነጻጻሪ (comparative) እና ንድፈ-ሐሳብ ገንቢ ነው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "anth_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Etymology, Scope, Historical Development & The 4 Sub-fields of Anthropology",
+          "om": "Barnoota 1: Hidda Jechaa, Seenaa Guddinaa fi Dameewwan Antirooppooloojii 4n",
+          "am": "ትምህርት 1፡ የአንትሮፖሎጂ ስርወ-ቃል፣ ታሪካዊ እድገት እና 4ቱ ዋና ዘርፎች"
+        },
+        "real_life_hook": {
+          "en": "Derived from the Greek words 'anthropos' (human being/mankind) and 'logos' (reason/study/science), Anthropology is the broadest of all human sciences—studying humanity across all times (past, present, future) and all spaces (from the Arctic to the desert, from megacities to foraging bands). As Claude Lévi-Strauss put it, anthropology grasps humanity 'through its most diverse manifestations.'",
+          "om": "Jecha Giriikii 'anthropos' (ilma namaa) fi 'logos' (qo'annoo/saayinsii) irraa kan dhufe Antirooppooloojiin, saayinsii waa'ee namaa yeroo hundaa (darbe, ammaa, fuulduraa) fi bakka hundaa (Arctic hanga gammoojjiitti, magaalaa guddaa hanga baadiyyaatti) bifa bal'aan qoratudha.",
+          "am": "ከግሪኩ 'anthropos' (የሰው ልጅ) እና 'logos' (ጥናት/ሳይንስ) የመጣው አንትሮፖሎጂ፣ የሰውን ልጅ በሁሉም ጊዜያትና በሁሉም ቦታዎች (ከአርክቲክ እስከ በረሃ፣ ከትልልቅ ከተሞች እስከ ገጠር) በስፋት የሚያጠና ሳይንስ ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🌍 1.1–1.2 Historical Roots & The 4 Major Sub-fields of Anthropology (Pages 2–13)",
+            "en": "• **Two Kinds of Insight Offered by Anthropology (Page 3):** (1) Produces knowledge about actual **biological and cultural variations** in the world; (2) Offers **methods and theoretical perspectives** to explore, compare, and understand these varied expressions of the human condition.\n• **Historical Emergence (Pages 3–5 & HU Midterm T/F Q1, Source 1717):**\n  - Originated in four Western countries (**France, Great Britain, the USA, and Germany**).\n  - Emerged as a distinct academic discipline in the **mid-19th century** (NOT the 20th century — T/F Q1 on Source 1717 is **FALSE**!) out of the 18th-century **Enlightenment** and **Darwinian Theory of Evolution**, and grew into a profession in the **late 1870s** (initially in museums) driven by the expansion of **Western colonialism**.\n  - In **Ethiopia**, professional anthropologists began intensive studies in the **late 1950s**.\n• **Sub-field 1 — Physical / Biological Anthropology (Pages 7–8):**\n  - Closely related to biology; studies how culture and environment influence **human evolution** and **human genetics (contemporary biological variation)**.\n  - **3 Sources of Biological Variation (HU Midterm Part IV Q4, Source 1735):** The interrelated effects of **(1) Natural Selection**, **(2) Geographical Isolation**, and **(3) Hereditary/Genetic Mutations**.\n  - **Two Specialties of Human Evolution:**\n    1. **Paleoanthropology:** Studies human biological evolution through the analysis of **fossil remains** from prehistoric times (e.g., *Lucy/Dinkinesh*).\n    2. **Primatology:** Studies the anatomy and social behavior of **non-human primates** (gorillas, chimpanzees) to gain clues about human evolution *(Exam Trap on Source 1728 T/F Q2: Primatologists do NOT analyze human fossil remains—Paleoanthropologists do!)*. \n• **Sub-field 2 — Archaeological Anthropology (Pages 8–9):**\n  - Studies the ways of life of past peoples by excavating and analyzing **material culture** (physical remains):\n    1. **Artefacts:** Portable objects made and used by past peoples that **can be removed from the site** to the lab (*tools, ornaments, arrowheads, coins, pottery fragments*).\n    2. **Features:** Made or modified by past people, but **cannot be readily carried away from the site** (*house foundations, ancient buildings, fireplaces, steles, postholes*).\n    3. **Eco-facts:** Non-artefactual, **organic and environmental remains** NOT made by humans, but used by them (*soil, animal bones, plant seeds/pollen*).\n  - **Specialties:** **Prehistoric Archaeology** (from the first stone tools ~2.5 million years ago to 6,000 years ago, before writing) vs. **Historical Archaeology** (reconstructs cultures of people who used **writing** and about whom historical documents exist, from ~6,000 years ago — Source 1732 Fill-in Q1!).",
+            "om": "• **Seenaa Guddinaa (Fuula 3–5 & Source 1717 T/F Q1):** Jaarraa **19ffaa** keessa (jaarraa 20ffaa miti!) biyyoota 4 (**France, Great Britain, USA, fi Germany**) keessatti yaada *Enlightenment*, *Ti'oorii Evoluushinii Darwin*, fi babal'ina *koloneeffannaa* irraa dhalate.\n• **1. Physical / Biological Anthropology (Fuula 7–8):**\n  - Maddoota Garaagarummaa Baayoloojii 3n (Source 1735 Q4): **(1) Natural Selection, (2) Geographical Isolation, fi (3) Genetic Mutations**.\n  - **Paleoanthropology** (haftee fosiilii / lafee qorata) vs. **Primatology** (amala fi qaama bineensota fakkaattii namaa akka jaldeessaa/chimpanzee fi gorilla qorata) vs. **Human Genetics** (DNA/RNA fi garaagarummaa ammaa qorata).\n• **2. Archaeological Anthropology (Fuula 8–9):**\n  - **Artefacts:** Meeshaalee namni tolchee fayyadame kan **iddoo irraa kaafamuu danda'an** (*tools, coins, ornaments, pottery*).\n  - **Features:** Wanta namni tolche garuu kan **iddoo irraa socho'uu hin dandeenye** (*house foundations, buildings, fireplaces, steles, postholes*).\n  - **Eco-facts:** Haftee uumamaa kan namni hin tolchine (*soil, animal bones, plant seeds*).\n  - **Prehistoric Archaeology** (barreeffamaan dura, waggaa miliyoona 2.5 hanga 6,000 dura) vs. **Historical Archaeology** (ummata barreeffama fayyadame qorata).",
+            "am": "• **ታሪካዊ አመጣጥ (ገጽ 3–5 & Source 1717 T/F Q1)፦** በ**19ኛው ክፍለ ዘመን** አጋማሽ (በ20ኛው ክ/ዘ አይደለም!) በ4 ምዕራባውያን ሀገራት (**ፈረንሳይ፣ እንግሊዝ፣ አሜሪካ እና ጀርመን**) ከ*Enlightenment*፣ ከ*ዳርዊን የዝግመተ-ለውጥ ንድፈ-ሐሳብ* እና ከ*ቅኝ ግዛት መስፋፋት* ጋር ተያይዞ ተፈጠረ።\n• **1. Physical / Biological Anthropology (ገጽ 7–8)፦**\n  - 3ቱ የባዮሎጂካዊ ልዩነት ምንጮች (Source 1735 Q4)፦ **(1) Natural Selection፣ (2) Geographical Isolation እና (3) Genetic Mutations**።\n  - **Paleoanthropology** (ቅሪተ-አካላትን/fossils ያጠናል) vs. **Primatology** (እንደ ቺምፓንዚና ጎሪላ ያሉ ፕራይሜቶችን ያጠናል) vs. **Human Genetics** (የአሁኑን የሰው ልጅ አካላዊና የዘረ-መል ልዩነት ያጠናል)።\n• **2. Archaeological Anthropology (ገጽ 8–9)፦**\n  - **Artefacts፦** በሰዎች የተሠሩና **ከቦታው ተነስተው ወደ ላቦራቶሪ መወሰድ የሚችሉ** (*መሣሪያዎች፣ ሳንቲሞች፣ ጌጣጌጦች፣ የሸክላ ስብርባሪዎች*)።\n  - **Features፦** በሰዎች የተሠሩ ነገር ግን **ከቦታቸው ሊነሱ የማይችሉ** (*የቤት መሠረቶች፣ ጥንታዊ ሕንፃዎች፣ ምድጃዎች፣ ሐውልቶች/steles፣ postholes*)።\n  - **Eco-facts፦** በሰዎች ያልተሠሩ የተፈጥሮ ቅሪቶች (*አፈር፣ የእንስሳት አጥንት፣ የዕፅዋት ዘሮች*)።\n  - **Prehistoric Archaeology** (ከጽሑፍ መፈጠር በፊት) vs. **Historical Archaeology** (ጽሑፍን የተጠቀሙ ማኅበረሰቦችን የሚያጠና)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Source 1719 Q8 & Source 1725 Q15): *'All of the following are included in Archaeological Anthropological investigation EXCEPT:'* (A) Eco-fact (B) Artifact (C) Features (D) **Human relation** ➔ **Answer = D (Human relation)** (studied by Socio-cultural anthropology, whereas archaeology investigates material/physical remains)!",
+          "om": "🦅 Furtuu Qormaataa (Source 1719 Q8 & 1725 Q15): Qo'annoo Archaeology keessatti kan HIN hammatamne kami? ➔ **Human relation (C/D)** (Archaeology'n artifacts, features, fi eco-facts qorata)!",
+          "am": "🦅 የፈተና ቁልፍ (Source 1719 Q8 & 1725 Q15)፦ በArchaeology ጥናት ውስጥ የማይካተተው የቱ ነው? ➔ **Human relation (C/D)** (Archaeology የሚያጠናው artifacts, features እና eco-factsን ነው)!"
+        }
+      },
+      {
+        "lesson_id": "anth_ch1_l2",
+        "title": {
+          "en": "Lesson 2: Linguistic & Socio-Cultural Anthropology, Unique Features & The 4 Misconceptions",
+          "om": "Barnoota 2: Linguistic & Socio-Cultural Anthropology, Amaloota Addaa fi Hubannoo Dogoggoraa 4n",
+          "am": "ትምህርት 2፡ Linguistic እና Socio-Cultural Anthropology፣ ልዩ ባህሪያት እና 4ቱ የተሳሳቱ ግንዛቤዎች"
+        },
+        "real_life_hook": {
+          "en": "Look at the stamped Haramaya Department of Anthropology Matching section on Source 1733: It tests all 4 branches of Linguistic Anthropology alongside Ethnography and Ethnology in one single table! Let's lock in those exact distinctions plus the 4 misconceptions tested in Part IV of that same paper.",
+          "om": "Waraqaa chaappaa Muummee Antirooppooloojii Haramaayaa qabu (Source 1733) ilaali: Kutaa Matching irratti dameewwan Linguistic Anthropology 4n fi Ethnography vs. Ethnology walitti qabee gaafate! Kutaalee kanaa fi hubannoo dogoggoraa 4n (Part IV Q1) sirriitti haa qabannu.",
+          "am": "የሐረማያ አንትሮፖሎጂ ትምህርት ክፍል ማኅተም ያለበትን የፈተና ወረቀት (Source 1733) ተመልከት፦ በማዛመድ ክፍሉ ላይ 4ቱን የLinguistic Anthropology ቅርንጫፎች ከEthnography እና Ethnology ጋር አንድ ላይ ጠይቋል!"
+        },
+        "key_points": [
+          {
+            "badge": "🗣️ 1.2.3–1.4 Linguistic Branches, Ethnography vs. Ethnology, Unique Features & 4 Misconceptions (Pages 10–19)",
+            "en": "• **Sub-field 3 — Linguistic Anthropology & Its 4 Branches (Pages 10–11 & HU Midterm Matching, Source 1733):**\n  1. **Structural / Descriptive Linguistics:** Examines **sound systems, grammatical systems**, and meanings attached to words in specific languages; compiles dictionaries/grammars for unwritten languages (**Match 1 = C**).\n  2. **Historical Linguistics:** Deals with the emergence and divergence of languages over time; focuses on the **comparison and classification of different languages** to trace historical links (**Match 2 = F**).\n  3. **Ethno-linguistics (Cultural Linguistics):** Examines the **relationship between language and culture** (how vocabulary reflects cultural emphasis—like snow among the Inuit or cattle among the Maasai—and shapes worldview) (**Match 3 = A**).\n  4. **Socio-linguistics:** Investigates **linguistic variation within a given language** (regional dialects, accents, social class, bilingualism) (**Match 4 = E**).\n• **Sub-field 4 — Socio-Cultural Anthropology (Largest Sub-field! Pages 12–13):**\n  - **Ethnography** (Requires direct extended **fieldwork** [1–2 years], **often descriptive**, **group/community-specific** — **Match 5 = B**) vs. **Ethnology** (**Uses data collected by a series of researchers**, **usually synthetic**, **comparative/cross-cultural** to uncover general cultural rules and build theory — **Match 6 = D**).\n• **Unique (Basic) Features of Anthropology (Pages 14–15 & Sources 1688, 1718, 1724):**\n  1. **Broad Scope:** Interested in all human beings across all times and places (*'from genes to art styles'* — Source 1724 Q8 = **A**).\n  2. **Holistic Approach:** Looks at any phenomenon from multiple interconnected vantage points (biology, culture, history, language, economy).\n  3. **Comparative & Relativistic Approach:** Understands beliefs/practices within their own cultural context without subjective value judgments (*'Subjective judgment'* is ODD on Source 1718 Q4 = **D**!).\n  4. **Emic Perspective (Insider's View):** Prioritizes how local people themselves perceive and explain their world (vs. **Etic Perspective** = outsider/observer's scientific categories).\n  5. **Qualitative Research Method & Micro-Focus:** Relies on **qualitative** fieldwork (*participant observation, key informant interviews, focus-group discussions*) and **local/micro-social processes** (NEVER 'highly dependent on quantitative research' or 'macro-focus' — Sources 1687 T/F Q2, 1724 Q3 = **B**, 1737 Q9 = **B**!).\n• **The 4 Major Misconceptions About Anthropology (Pages 16–17 & Source 1735 Part IV Q1):**\n  1. *Misconception 1:* Anthropology is limited to studying **'primitive' / small-scale societies** (Refuted: studies advanced, complex industrial societies too).\n  2. *Misconception 2:* Anthropologists only study **rural people and rural areas** (Refuted: **Urban Anthropology** studies complex cities).\n  3. *Misconception 3:* Anthropology is only the study of **fossil evidence** of proto-humans like Lucy (Refuted: studies both biological AND living cultural diversity).\n  4. *Misconception 4:* Its purpose is to **preserve traditional/obsolete customs in museums** far from development (Refuted: empowers local communities in culturally appropriate development!).",
+            "om": "• **Dameewwan Linguistic Anthropology 4n (Fuula 10–11 & Source 1733 Matching):**\n  1. **Descriptive/Structural Linguistics:** Sagalee fi seerluga (*sound and grammatical systems*) qorata (**1 = C**).\n  2. **Historical Linguistics:** Afaanota garaagaraa wal-bira qabee ramada (**2 = F**).\n  3. **Ethno-linguistics:** Hariiroo afaanii fi aadaa qorata (**3 = A**).\n  4. **Socio-linguistics:** Garaagarummaa afaan tokko keessaa (*linguistic variation within a given language*) qorata (**4 = E**).\n• **Ethnography vs. Ethnology (Fuula 13):** **Ethnography** = dirree (*fieldwork*), *descriptive*, hawaasa tokko (*community-specific*); **Ethnology** = ragaa qorattoota hedduu fayyadama, *synthetic*, *comparative/cross-cultural*.\n• **Amaloota Addaa (Fuula 14–15):** *Broad scope*, *Holistic*, *Comparative*, *Relativistic*, **Emic perspective (ilaalcha keessaa / insider's view)**, **Qualitative research** (Quantitative MITI!), fi **Micro-focus** (Macro-focus MITI!).\n• **Hubannoo Dogoggoraa 4n (Fuula 16–17):** (1) Hawaasa 'primitive' qofa qorata, (2) Baadiyyaa qofa qorata, (3) Fosiilii (Lucy) qofa qorata, (4) Aadaa boodatti hafaa godambaa keessatti eeguuf qorata (Arfanuu SOBA!).",
+            "am": "• **4ቱ የLinguistic Anthropology ቅርንጫፎች (ገጽ 10–11 & Source 1733 Matching)፦**\n  1. **Descriptive/Structural Linguistics፦** የድምፅና የሰዋስው ሥርዓትን (*sound and grammatical systems*) ያጠናል (**1 = C**)።\n  2. **Historical Linguistics፦** የተለያዩ ቋንቋዎችን ያነጻጽራል፣ ይመድባል (**2 = F**)።\n  3. **Ethno-linguistics፦** በቋንቋና በባሕል መካከል ያለውን ግንኙነት ያጠናል (**3 = A**)።\n  4. **Socio-linguistics፦** በአንድ ቋንቋ ውስጥ ያለውን የአነጋገር ልዩነት (*linguistic variation within a given language*) ያጠናል (**4 = E**)።\n• **Ethnography እና Ethnology (ገጽ 13)፦** **Ethnography** = የመስክ ጥናት (*fieldwork*)፣ ገላጭ (*descriptive*)፣ በአንድ ማኅበረሰብ ላይ ያተኮረ፤ **Ethnology** = የብዙ ተመራማሪዎችን መረጃ የሚጠቀም፣ *synthetic*፣ አነጻጻሪ (*comparative/cross-cultural*)።\n• **ልዩ ባህሪያት (ገጽ 14–15)፦** *Broad scope*፣ *Holistic*፣ *Comparative*፣ *Relativistic*፣ **Emic perspective (የውስጥ/የማኅበረሰቡ እይታ)**፣ **Qualitative ምርምር** (Quantitative አይደለም!)፣ እና **Micro-focus** (Macro-focus አይደለም!)።\n• **4ቱ የተሳሳቱ ግንዛቤዎች (ገጽ 16–17)፦** (1) 'ኋላ ቀር' ማኅበረሰቦችን ብቻ ያጠናል፣ (2) ገጠርን ብቻ ያጠናል፣ (3) ቅሪተ-አካልን (ሉሲን) ብቻ ያጠናል፣ (4) ባሕልን ከዕድገት አርቆ በሙዚየም ለመጠበቅ ያጠናል (አራቱም ሐሰት ናቸው!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Source 1734 Q4): *'Of the following, one is NOT among the classical anthropologists: (A) Evans-Pritchard (B) Bronislaw Malinowski (C) Charles Darwin (D) Edward Tylor'* ➔ **Answer = C (Charles Darwin)** (Darwin was a British naturalist/biologist whose theory of evolution influenced anthropology, whereas Tylor, Malinowski, and Evans-Pritchard were classical anthropologists)!",
+          "om": "🦅 Furtuu Qormaataa (Source 1734 Q4): Kanneen keessaa hayyuu antirooppooloojii durii (classical anthropologist) kan HIN taane eenyu? ➔ **C. Charles Darwin** (Darwin saayintistii uumamaa/baayoloojii ture)!",
+          "am": "🦅 የፈተና ቁልፍ (Source 1734 Q4)፦ ከሚከተሉት ውስጥ የቀደምት አንትሮፖሎጂ ሊቅ (classical anthropologist) ያልሆነው ማን ነው? ➔ **C. ቻርልስ ዳርዊን** (ዳርዊን የተፈጥሮ ሳይንቲስት/ባዮሎጂስት ነበር)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "anth_ch1_m1",
+        "claim": {
+          "en": "Myth: 'The hallmark of anthropological research is quantitative research methods and a macro-social focus, and its ultimate aim is to preserve traditional customs and primitiveness.'",
+          "om": "Hubannoo Dogoggoraa: 'Mallattoon qo'annoo antirooppooloojii mala quantitative fi macro-focus dha; kaayyoon isaas aadaa durii fi primitiveness eeguudha.'",
+          "am": "የተሳሳተ ግንዛቤ፡ 'የአንትሮፖሎጂ ምርምር ዋና መለያ quantitative የምርምር ዘዴና macro-focus ሲሆን፣ የመጨረሻ ዓላማውም ጥንታዊ ልማዶችን እንዳይቀየሩ መጠበቅ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (ALL THREE ARE FALSE!): Tested on EVERY Haramaya Midterm (Sources 1687 T/F Q2 & Q5, 1724 Q3, 1728 T/F Q1 & Q5, 1737 Q9)! Anthropology relies on **qualitative** ethnographic fieldwork (participant observation, key informant interviews, FGD), focuses on **micro-social (local)** processes, and empowers communities in culturally sensitive development rather than preserving 'primitiveness'!",
+          "om": "🔥 KIYYOON DIIGAMEERA (Sadanuu SOBA!): Qormaata Mid HU hunda irratti dhufa! Antirooppooloojiin mala **qualitative** (participant observation, interview) fi **micro-social focus** fayyadama; kaayyoon isaas misooma hawaasaa deeggaruudha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሦስቱም ሐሰት ናቸው!)፦ በሁሉም የሐረማያ ሚድ ፈተናዎች ላይ የሚወጣ ጥያቄ! አንትሮፖሎጂ በ**Qualitative** የመስክ ጥናትና በ**Micro-social (አካባቢያዊ)** ሂደቶች ላይ ያተኩራል፤ ዓላማውም ማኅበረሰቦችን በልማት ማብቃት እንጂ 'ኋላ ቀርነትን' መጠበቅ አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Sub-fields, Archaeological Remains & Ethnography vs. Ethnology",
+        "prompt": {
+          "en": "(1) Distinguish Artifacts, Features, and Eco-facts with two examples of each. (2) Contrast Ethnography and Ethnology across 3 dimensions. (3) Match the 4 branches of Linguistic Anthropology to their focus.",
+          "om": "(1) Artifacts, Features, fi Eco-facts fakkeenya lama lamaan adda baasi. (2) Ethnography fi Ethnology qabxii 3n wal-bira qabi. (3) Dameewwan Linguistic Anthropology 4n ibsi.",
+          "am": "(1) Artifacts, Features እና Eco-factsን በሁለት ምሳሌዎች ለይ። (2) Ethnography እና Ethnologyን በ3 ነጥቦች አነጻጽር። (3) 4ቱን የLinguistic Anthropology ቅርንጫፎች ግለጽ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Artifacts:** Portable man-made objects (*tools, coins, ornaments*); **Features:** Non-portable man-made structures (*house foundations, steles, postholes*); **Eco-facts:** Unmodified organic/environmental remains (*animal bones, plant seeds, soil*).\n(2) **Ethnography:** Fieldwork-based, descriptive, single community; **Ethnology:** Uses data from multiple researchers, synthetic, comparative/cross-cultural.\n(3) **Descriptive/Structural:** Sound & grammar systems; **Historical:** Language divergence & classification over time; **Ethno-linguistics:** Language & culture/worldview; **Socio-linguistics:** Variation within a given language.",
+          "om": "✅ (1) **Artifacts:** Meeshaalee socho'an (*tools, coins*); **Features:** Kan hin sochoone (*postholes, steles, buildings*); **Eco-facts:** Haftee uumamaa (*animal bones, seeds*).\n(2) **Ethnography:** Dirree irratti, descriptive, hawaasa tokko; **Ethnology:** Ragaa qorattoota hedduu, synthetic, comparative.\n(3) **Descriptive:** Sagalee fi seerluga; **Historical:** Jijjiirama afaanii yeroo keessatti; **Ethno-linguistics:** Afaanii fi aadaa; **Socio-linguistics:** Garaagarummaa afaan tokko keessaa.",
+          "am": "✅ (1) **Artifacts፦** ተንቀሳቃሽ ቁሳቁሶች (*መሣሪያዎች፣ ሳንቲሞች*)፤ **Features፦** የማይንቀሳቀሱ ግንባታዎች (*የቤት መሠረት፣ ሐውልቶች፣ postholes*)፤ **Eco-facts፦** የተፈጥሮ ቅሪቶች (*አጥንት፣ ዘር*)።\n(2) **Ethnography፦** የመስክ ጥናት፣ ገላጭ፣ የአንድ ማኅበረሰብ፤ **Ethnology፦** የብዙ ተመራማሪዎች መረጃ፣ synthetic፣ አነጻጻሪ።\n(3) **Descriptive፦** ድምፅና ሰዋስው፤ **Historical፦** የቋንቋ ታሪካዊ ለውጥና ምደባ፤ **Ethno-linguistics፦** ቋንቋና ባሕል፤ **Socio-linguistics፦** በአንድ ቋንቋ ውስጥ ያለ ልዩነት።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

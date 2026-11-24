@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "FLEN 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 4: Denotative vs. Connotative Meaning, Word Formation & Phrasal Verbs",
+      "om": "Yuunitii 4: Hiika Denotative vs. Connotative, Ijaarsa Jechootaa fi Phrasal Verbs",
+      "am": "ዩኒት 4፡ ቀጥተኛ (Denotative) እና ፍካሬያዊ (Connotative) ፍቺ፣ የቃላት አመሠራረት እና Phrasal Verbs"
+    },
+    "mission": {
+      "en": "Master Denotative Meaning (strict literal dictionary definition, from Latin denotare = 'to mark') vs. Connotative Meaning (emotional, cultural, and symbolic associations: Positive, Negative, or Neutral), Word Formation with the prefix 'co-' (co-existence, co-operate, co-author) & Reading Vocabulary ('endemic', 'herbivorous'), and the 4 Classes of English Phrasal Verbs (Separable, Inseparable Transitive, Three-Word, and Intransitive).",
+      "om": "Garaagarummaa Denotative Meaning (hiika galmee jechootaa kallattii, jecha Laatiinii denotare = 'to mark' irraa dhufe) fi Connotative Meaning (hiika miiraa fi aadaa: Positive, Negative, ykn Neutral), Ijaarsa Jechootaa ('co-', 'endemic', 'herbivorous'), fi Gosoota Phrasal Verbs 4n (Separable, Inseparable, Three-Word, fi Intransitive) sirriitti hubadhu.",
+      "am": "የDenotative Meaning (ቀጥተኛ የመዝገበ-ቃላት ትርጉም፣ ከላቲኑ denotare = 'ምልክት ማድረግ') እና Connotative Meaning (ስሜታዊና ባህላዊ ፍካሬያዊ ትርጉም፦ Positive, Negative ወይም Neutral) ልዩነትን፣ የቃላት አመሠራረትን ('co-', 'endemic', 'herbivorous')፣ እና 4ቱን የPhrasal Verbs ምድቦች (Separable, Inseparable, Three-Word እና Intransitive) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Look at Part Six of the February 19, 2020 Haramaya University FLEn 1011 Final Exam (Source 1305) and the HU Instructor Slides (Sources 1468–1501): Haramaya directly tests Denotative vs. Connotative meanings (such as the 11-word table in Module Activity 4.3.1: unique, mother, childish, skinny, economical, questioning, group, clique, snake, elated, adolescent; and pairs like thrifty vs. penny-pinching, slender vs. skinny, statesman vs. politician) alongside Separable and Inseparable Phrasal Verbs!",
+      "om": "Qormaata Final FLEn 1011 Yuunivarsiitii Haramaayaa Feb 19, 2020 Kutaa 6ffaa (Source 1305) fi Slides Barsiisaa HU (Sources 1468–1501) ilaali: Denotative vs. Connotative meanings (gabatee jechoota 11 Activity 4.3.1: unique, mother, childish, skinny, economical, questioning, group, clique, snake, elated, adolescent; akkasumas thrifty vs. penny-pinching, slender vs. skinny) fi Phrasal Verbs kallattiin qormaata irratti dhufu!",
+      "am": "የየካቲት 19, 2020 የሐረማያ ዩኒቨርሲቲ የFLEn 1011 ፋይናል ፈተና ክፍል 6ን (Source 1305) እና የመምህራን Slides (Sources 1468–1501) ተመልከት፦ Denotative እና Connotative ትርጉሞች (የActivity 4.3.1 የ11 ቃላት ሰንጠረዥ፦ unique, mother, childish, skinny, economical, questioning, group, clique, snake, elated, adolescent፤ እንዲሁም thrifty vs. penny-pinching, slender vs. skinny) እና Phrasal Verbs በቀጥታ በፈተና ላይ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🎭",
+        "title_en": "1. Denotative vs. Connotative Meaning: Positive, Negative & Neutral Connotations (Activity 4.3.1)",
+        "title_om": "1. Denotative vs. Connotative Meaning: Positive, Negative fi Neutral Connotations (Activity 4.3.1)",
+        "title_am": "1. ቀጥተኛ (Denotative) እና ፍካሬያዊ (Connotative) ፍቺ፦ Positive, Negative እና Neutral (Activity 4.3.1)"
+      },
+      {
+        "icon": "🧩",
+        "title_en": "2. Word Formation ('co-' Prefix Spidergram) & High-Yield Reading Vocabulary ('endemic, herbivorous')",
+        "title_om": "2. Ijaarsa Jechootaa (Prefix 'co-') fi Jechoota Dubbisaa ('endemic, herbivorous')",
+        "title_am": "2. የቃላት አመሠራረት ('co-' ቅድመ-ቅጥያ) እና የንባብ ቁልፍ ቃላት ('endemic, herbivorous')"
+      },
+      {
+        "icon": "🔀",
+        "title_en": "3. Separable vs. Inseparable Transitive Phrasal Verbs (The Pronoun Object Rule: 'look it up')",
+        "title_om": "3. Separable vs. Inseparable Phrasal Verbs (Seera Pronoun Object: 'look it up')",
+        "title_am": "3. ተነጣጣይ (Separable) እና የማይነጣጠሉ (Inseparable) Phrasal Verbs (የተውላጠ-ስም ሕግ፦ 'look it up')"
+      },
+      {
+        "icon": "🚀",
+        "title_en": "4. Three-Word Phrasal Verbs ('put up with, look forward to') & Intransitive Phrasal Verbs ('pass out')",
+        "title_om": "4. Three-Word Phrasal Verbs ('put up with, look forward to') fi Intransitive Phrasal Verbs ('pass out')",
+        "title_am": "4. ባለ ሦስት ቃል Phrasal Verbs ('put up with, look forward to') እና Intransitive Phrasal Verbs ('pass out')"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Activity 4.3.1, Page 58 & HU Slides 1472–1479!)",
+      "question": {
+        "en": "Part 1 (Page 58): Consider the three words 'group', 'club', and 'clique', which all share the same denotative meaning ('a set of more than one person'). Which one has a NEGATIVE connotation?\nPart 2 (HU Slide 1479 & 1494): Which word in the pair ('slender' vs. 'skinny') has a more favorable (positive) connotation, and which sentence uses the separable phrasal verb 'look up' correctly with the pronoun 'it'?",
+        "om": "Kutaa 1 (Fuula 58): Jechoota 'group', 'club', fi 'clique' keessaa kamtu hiika miiraa NEGAATIIVII (negative connotation) qaba?\nKutaa 2 (Slide 1479 & 1494): ('slender' vs. 'skinny') keessaa kamtu positive connotation qaba? Akkasumas 'look up' fi 'it' hima kam keessatti sirriitti fayyadamame?",
+        "am": "ክፍል 1 (ገጽ 58)፦ ተመሳሳይ ቀጥተኛ ትርጉም ('የሰዎች ስብስብ') ካላቸው 'group', 'club' እና 'clique' ውስጥ አሉታዊ (NEGATIVE connotation) ያለው የቱ ነው?\nክፍል 2 (Slide 1479 & 1494)፦ ከ('slender' እና 'skinny') አዎንታዊ (positive) ፍካሬ ያለው የቱ ነው? 'look up' ከተውላጠ-ስሙ 'it' ጋር በትክክል የተጻፈውስ የቱ ነው?"
+      },
+      "options": [
+        "A) 'group' is negative; 'skinny' is positive; 'You had better look up it.'",
+        "B) 'clique' has a negative connotation (an exclusive, snobbish circle that shuts others out); 'slender' has a positive connotation; and 'You had better look it up!'",
+        "C) 'club' is negative; 'skinny' is neutral; 'You had better look it up it.'",
+        "D) All three are neutral; 'slender' is negative; 'You had better look up it.'"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Group vs. Club vs. Clique (Module Page 58):** **`group`** is **Neutral**; **`club`** is **Positive** (voluntary social association); and **`clique`** is **Negative** (implies an exclusive, snobbish, narrow circle of people who reject outsiders)!\n2. **Slender vs. Skinny (Slide 1479):** **`slender`** is **Positive** (gracefully thin/attractive), whereas **`skinny`** is **Negative** (unattractively thin/underweight/skeletal)!\n3. **Separable Phrasal Verb Pronoun Rule (Slide 1494–1495):** When the object of a separable phrasal verb (*look up, call off, put off, turn down, try on, do over*) is a **pronoun (`it, them, him, her, me, us`)**, the pronoun **MUST go BETWEEN the verb and the particle**: ✅ ***'You'd better look it up'*** (NEVER ❌ *'look up it'*)!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Group vs. Clique (Fuula 58):** **`group`** = **Neutral**; **`clique`** = **Negative** (garee dhiphaa kan namoota biroo ofitti hin dhiyeessine)!\n2. **Slender vs. Skinny (Slide 1479):** **`slender`** = **Positive** (qalloo miidhagaa); **`skinny`** = **Negative** (garmalee huqqataa/lafee qofa)!\n3. **Seera Pronoun Phrasal Verbs (Slide 1494):** Object'n separable phrasal verb maq-dhaala (**pronoun**: *it, them, him, her*) yoo ta'e, **GIDDUU** seenuu qaba: ✅ ***'You'd better look it up'*** (❌ *'look up it'* dogoggora)!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **Group እና Clique (ገጽ 58)፦** **`group`** = **Neutral (ገለልተኛ)**፤ **`clique`** = **Negative (አሉታዊ)** (ሌሎችን የሚያገልል ጠባብ ቡድን)!\n2. **Slender እና Skinny (Slide 1479)፦** **`slender`** = **Positive (አዎንታዊ — ሸንቃጣ)**፤ **`skinny`** = **Negative (አሉታዊ — ከመጠን በላይ የከሳ)**!\n3. **የSeparable Phrasal Verbs የተውላጠ-ስም ሕግ (Slide 1494)፦** ተሳቢው ተውላጠ-ስም (**pronoun**፦ *it, them, him, her*) ሲሆን፣ **በግሱና በቅጥያው መካከል** መግባት አለበት፦ ✅ ***'You'd better look it up'*** (❌ *'look up it'* ስህተት ነው)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "engl_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Denotative vs. Connotative Meaning (Positive, Negative & Neutral Associations)",
+          "om": "Barnoota 1: Denotative vs. Connotative Meaning (Positive, Negative fi Neutral)",
+          "am": "ትምህርት 1፡ ቀጥተኛ (Denotative) እና ፍካሬያዊ (Connotative) ፍቺ (Positive, Negative እና Neutral)"
+        },
+        "real_life_hook": {
+          "en": "🦁 Solving Part Six of the Feb 19, 2020 Haramaya Final Exam (Source 1305) & The Ford 'Mustang' Example (Slide 1471):\n1. **Feb 2020 HU Final Exam Part Six (Q48–50, Source 1305):** The exam gave words/symbols and asked for their **connotative meanings**:\n   • **Q48 (Lion / Warrior):** **`Brave / Strong / Hero`**!\n   • **Q49 (Cross):** **`Christianity / Church`**!\n   • **Q50 (Crescent):** **`Islam / Mosque`**!\n2. **Why Did Ford Name Its Sports Car 'Mustang'? (HU Slide 1471):**\n   • **Denotation of *Mustang*:** Small, wild horse of the North American Plains.\n   • **Connotation of *Mustang*:** **Positive — strong, fast, sleek, free, and beautiful**!\n3. **Homeless vs. Vagrant vs. No Fixed Address (HU Slide 1472):**\n   • **Negative Connotation:** *'There are over 2,000 **vagrants** in the city.'*\n   • **Neutral Connotation:** *'There are over 2,000 **people with no fixed address** in the city.'*\n   • **Positive / Empathetic Connotation:** *'There are over 2,000 **homeless** in the city.'*",
+          "om": "🦁 Furmaata Qormaata Final HU Feb 19, 2020 Kutaa 6ffaa (Q48–50, Source 1305) fi Fakkeenya Slides 1471–1472:\n1. **Qormaata HU Feb 2020 (Source 1305):** Hiika Connotative: Q48 = **`Brave / Strong / Hero`**; Q49 = **`Christianity / Church`**; Q50 = **`Islam / Mosque`**!\n2. **Mustang (Slide 1471):** **Denotation** = Farda bosonaa Ameerikaa Kaabaa; **Connotation** = **Positive — cimaa, saffisaa, miidhagaa**!\n3. **Slide 1472:** **`vagrants`** = **Negative**; **`people with no fixed address`** = **Neutral**; **`homeless`** = **Positive / Empathetic**!",
+          "am": "🦁 የየካቲት 19, 2020 የሐረማያ ፋይናል ፈተና ክፍል 6 (Q48–50፣ Source 1305) እና የSlides 1471–1472 ምሳሌዎች፦\n1. **የFeb 2020 ፈተና (Source 1305)፦** ፍካሬያዊ ትርጉም (Connotative meaning)፦ Q48 = **`Brave / Strong / Hero`**፤ Q49 = **`Christianity / Church`**፤ Q50 = **`Islam / Mosque`**!\n2. **Mustang (Slide 1471)፦** **Denotation** = የሰሜን አሜሪካ የዱር ፈረስ፤ **Connotation** = **Positive — ጠንካራ፣ ፈጣን፣ ውብ**!\n3. **Slide 1472፦** **`vagrants`** = **Negative**፤ **`people with no fixed address`** = **Neutral**፤ **`homeless`** = **Positive / Empathetic**!"
+        },
+        "key_points": [
+          {
+            "badge": "🎭 4.3 Denotation vs. Connotation & Complete Answers to Activity 4.3.1 (Page 57–58 & Slides 1468–1479)",
+            "en": "• **Denotative Meaning (Denotation):**\n  - Derived from the Latin word ***denotare*** meaning **'to mark'** (Slide 1470).\n  - The **strict, literal, explicit dictionary definition** of a word (referential meaning).\n• **Connotative Meaning (Connotation):**\n  - The **emotional, imaginative, cultural, or symbolic associations** connected to a word beyond its dictionary definition (can be **Positive [+], Negative [-], or Neutral [0]**).\n  - *Examples:* **Rose:** Denotation = a type of flower; Connotation = **romantic love [+]'**. **Gray:** Denotation = shade between black and white; Connotation = **gloom, sadness, old age [-]**.\n• **Complete Master Table for Module Activity 4.3.1 (Page 58 — All 11 Words!):**\n  1. **`unique`:** **Positive (+)** — *special, exceptional, one-of-a-kind* (unlike *weird/peculiar* [-]).\n  2. **`mother`:** **Positive (+)** — *love, warmth, care, security, nurturing* (Denotation: female parent).\n  3. **`childish`:** **Negative (-)** — *immature, foolish, petulant* (Contrast with **`childlike` [+]** = innocent, wonder-filled!).\n  4. **`skinny`:** **Negative (-)** — *underweight, bony, skeletal, unattractively thin* (Contrast with **`slender / slim` [+]**!).\n  5. **`economical`:** **Positive (+)** — *wise, thrifty, efficient, saving money carefully* (Contrast with **`cheap / stingy / penny-pinching` [-]**!).\n  6. **`questioning`:** **Positive (+) / Neutral (0)** — *curious, inquiring, analytical* (Contrast with *nosy/prying* [-]).\n  7. **`group`:** **Neutral (0)** — *a collection/set of people without emotional bias*.\n  8. **`clique`:** **Negative (-)** — *an exclusive, snobbish, narrow circle of people who exclude others*.\n  9. **`snake`:** **Negative (-)** — *treacherous, deceitful, evil, untrustworthy person* (Denotation: legless reptile).\n  10. **`elated`:** **Positive (+)** — *overjoyed, thrilled, ecstatically happy*.\n  11. **`adolescent`:** **Neutral (0)** (when used as a biological/developmental stage) or **Negative (-)** (when used to mean *immature*). \n• **5 Classic Connotation Pairs from HU Slide 1479 (Favorable [+] vs. Unfavorable [-]):**\n  1. **`Thrifty / Frugal` (+)** vs. **`Penny-pinching / Cheap` (-)**\n  2. **`Aggressive / Assertive` (+)** vs. **`Pushy` (-)**\n  3. **`Statesman` (+)** (respected public leader) vs. **`Politician` (-)** (self-serving schemer)\n  4. **`Chef` (+)** (skilled culinary artist) vs. **`Cook` (0/-)**\n  5. **`Slender` (+)** vs. **`Skinny` (-)**!",
+            "om": "• **Denotation** (jecha Laatiinii *denotare* = 'to mark'; hiika galmee jechootaa kallattii / *literal dictionary definition*) vs. **Connotation** (hiika miiraa, aadaa ykn mallattoo: **Positive [+], Negative [-], ykn Neutral [0]**).\n• **Deebii Gabatee Activity 4.3.1 (Fuula 58 — Jechoota 11n)**:\n  1. **`unique`** = **Positive (+)** (*exceptional, special*)\n  2. **`mother`** = **Positive (+)** (*jaalala, kunuunsa*)\n  3. **`childish`** = **Negative (-)** (*bilchina kan hin qabne*; **`childlike`** garuu **Positive [+]** dha!)\n  4. **`skinny`** = **Negative (-)** (*huqqataa/lafee*; **`slender`** garuu **Positive [+]** dha!)\n  5. **`economical`** = **Positive (+)** (*qusataa/thrifty*; **`cheap / penny-pinching`** garuu **Negative [-]** dha!)\n  6. **`questioning`** = **Positive (+)/Neutral** (*qorataa*)\n  7. **`group`** = **Neutral (0)**\n  8. **`clique`** = **Negative (-)** (*garee of-tuulaa namoota biroo dhiibu*)\n  9. **`snake`** = **Negative (-)** (*nama gantuu / haxxee*)\n  10. **`elated`** = **Positive (+)** (*baay'ee gammadaa / overjoyed*)\n  11. **`adolescent`** = **Neutral (0)** (ykn Negative yeroo bilchina dhabuu ibsu).\n• **Cimdiiwwan Slide 1479**: **Thrifty (+)** vs. Penny-pinching (-); **Statesman (+)** vs. Politician (-); **Chef (+)** vs. Cook (0); **Slender (+)** vs. Skinny (-)!",
+            "am": "• **Denotation** (ከላቲኑ *denotare* = 'ምልክት ማድረግ'፤ ቀጥተኛ የመዝገበ-ቃላት ትርጉም / *literal dictionary definition*) እና **Connotation** (ስሜታዊ፣ ባህላዊ ወይም ምሳሌያዊ ትርጉም፦ **Positive [+], Negative [-] ወይም Neutral [0]**)።\n• **የActivity 4.3.1 ሰንጠረዥ ሙሉ መልሶች (ገጽ 58 — 11ዱ ቃላት)**፦\n  1. **`unique`** = **Positive (+)** (*ልዩ / exceptional*)\n  2. **`mother`** = **Positive (+)** (*ፍቅር፣ እንክብካቤ*)\n  3. **`childish`** = **Negative (-)** (*ያልበሰለ*፤ **`childlike`** ግን **Positive [+]** ነው!)\n  4. **`skinny`** = **Negative (-)** (*በጣም የከሳ*፤ **`slender`** ግን **Positive [+]** ነው!)\n  5. **`economical`** = **Positive (+)** (*ቆጣቢ / thrifty*፤ **`cheap / penny-pinching`** ግን **Negative [-]** ነው!)\n  6. **`questioning`** = **Positive (+)/Neutral** (*ጠያቂ/ተመራማሪ*)\n  7. **`group`** = **Neutral (0)**\n  8. **`clique`** = **Negative (-)** (*ሌሎችን የሚያገልል ጠባብ ቡድን*)\n  9. **`snake`** = **Negative (-)** (*ከዳተኛ / ተንኮለኛ ሰው*)\n  10. **`elated`** = **Positive (+)** (*እጅግ የተደሰተ / overjoyed*)\n  11. **`adolescent`** = **Neutral (0)**።\n• **የSlide 1479 ጥንዶች**፦ **Thrifty (+)** vs. Penny-pinching (-)፤ **Statesman (+)** vs. Politician (-)፤ **Chef (+)** vs. Cook (0)፤ **Slender (+)** vs. Skinny (-)!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Unit 4.1 & 4.2 Wildlife Vocabulary & Prefix `co-`, Pages 50–57):\n1. **Prefix `co-` ('together / jointly / mutually' — Page 50):** *co-existence, co-operate, co-worker, co-author, co-education, co-founder, co-pilot*.\n2. **Page 54 Q3:** What are animals that can **only be found in one specific geographical area** and nowhere else in the world called? **`Endemic` animals** (e.g., Walia ibex, Gelada baboon, Ethiopian wolf, Mountain Nyala in Ethiopia; lemurs in Madagascar)!\n3. **Page 56–57 Vocabulary Match:**\n   • *A large wet area covered with trees* = **`rainforest`**\n   • *Likely to injure or harm somebody* = **`dangerous`**\n   • *Soft thick mass of hair covering an animal's body* = **`fur`**\n   • *A part of an elephant's head (elongated nose)* = **`trunk`** (or **`ivory / tusk`**)\n   • *A very high hill* = **`mountain / volcano`**\n   • *A small, thin part of a tree (branch)* = **`twig`**\n   • *Herbivorous (plant-eating)* = **`vegetarian`**!",
+          "om": "🦅 Furtuu Jechoota Yuunitii 4 (Fuula 50–57): Bineensonni naannoo tokko qofatti argaman **`endemic`** jedhamu! Hiika jechootaa: soft hair = **`fur`**, small thin branch = **`twig`**, herbivorous = **`vegetarian`**!",
+          "am": "🦅 የዩኒት 4 ቃላት ቁልፍ (ገጽ 50–57)፦ በአንድ አካባቢ ብቻ የሚገኙ ብርቅዬ እንስሳት **`endemic`** ይባላሉ! የቃላት ፍቺ፦ soft hair = **`fur`**፣ small thin branch = **`twig`**፣ herbivorous = **`vegetarian`**!"
+        }
+      },
+      {
+        "lesson_id": "engl_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Separable vs. Inseparable Transitive Phrasal Verbs (HU Handout Master List)",
+          "om": "Barnoota 2: Separable vs. Inseparable Transitive Phrasal Verbs (Galmee Jechoota Qormaata HU)",
+          "am": "ትምህርት 2፡ ተነጣጣይ (Separable) እና የማይነጣጠሉ (Inseparable) Phrasal Verbs"
+        },
+        "real_life_hook": {
+          "en": "🔀 The #1 Phrasal Verb Grammar Rule Tested at Haramaya (HU Handout, Source 1494–1497):\n• **Separable Phrasal Verbs** (*call off, put off, turn down, look up, fill out, hand in, try on, put out, bring up, make up*):\n  - With a **noun object**, the object can go **AFTER** OR **IN THE MIDDLE**: ✅ *'They **called off** the meeting'* OR ✅ *'They **called** the meeting **off**.'*\n  - With a **pronoun object (`it, them, him, her, me, us`)**, the two parts **MUST BE SEPARATED**: ✅ ***'Please put it off'*** / ✅ ***'She tried them on'*** / ✅ ***'You have to do it over'*** (NEVER ❌ *'put off it'* or ❌ *'try on them'*)!\n• **Inseparable Phrasal Verbs** (*look after, look into, get over, go over, run into, run across, take after, call on, wait on*):\n  - The verb and preposition **CANNOT be separated**, even when the object is a pronoun: ✅ ***'They should have gone over it twice'*** / ✅ ***'My mother promised to look after him'*** (NEVER ❌ *'look him after'*)!",
+          "om": "🔀 Seera Phrasal Verbs #1 Qormaata HU Irratti Gaafatamu (Sources 1494–1497):\n• **Separable Phrasal Verbs** (*call off, put off, turn down, look up, try on, hand in*):\n  - Object'n isaa **Pronoun (`it, them, him, her`)** yoo ta'e, **GIDDUU** galuu qaba: ✅ ***'Please put it off'*** / ✅ ***'You'd better look it up'*** / ✅ ***'Try them on'*** (Feb 2020 HU Exam Q5!) — ❌ *'put off it'* dogoggora!\n• **Inseparable Phrasal Verbs** (*look after, look into, get over, go over, run into, take after*):\n  - Pronoun ta'ullee **gargar HIN ba'an** (preposition BOODA dhufa): ✅ ***'They should have gone over it twice'*** / ✅ ***'look after him'***!",
+          "am": "🔀 በሐረማያ ፈተናዎች ላይ የሚጠየቀው #1 የPhrasal Verbs ሕግ (Sources 1494–1497)፦\n• **Separable Phrasal Verbs** (*call off, put off, turn down, look up, try on, hand in*)፦\n  - ተሳቢው **ተውላጠ-ስም (`it, them, him, her`)** ሲሆን፣ የግድ **በመካከል** መግባት አለበት፦ ✅ ***'Please put it off'*** / ✅ ***'You'd better look it up'*** / ✅ ***'Try them on'*** (የFeb 2020 ፈተና Q5!) — ❌ *'put off it'* ስህተት ነው!\n• **Inseparable Phrasal Verbs** (*look after, look into, get over, go over, run into, take after*)፦\n  - ተሳቢው ተውላጠ-ስም ቢሆንም እንኳ **አይነጣጠሉም** (ከመስተዋድዱ በኋላ ይመጣል)፦ ✅ ***'They should have gone over it twice'*** / ✅ ***'look after him'***!"
+        },
+        "key_points": [
+          {
+            "badge": "🔀 Top 25 Separable & Inseparable Phrasal Verbs From the HU Handout (Sources 1494–1497)",
+            "en": "• **A. High-Yield Separable Phrasal Verbs (Sources 1494–1496):**\n  1. **`blow up`:** explode (*'blow up the railroad station'*)\n  2. **`bring up`:** (i) mention a topic; (ii) raise children (*'bring up children'*)\n  3. **`call off`:** cancel (*'They called off this afternoon's meeting'*)\n  4. **`do over`:** repeat a job (*'Do this homework over' / 'do it over'*)\n  5. **`fill out`:** complete a form (*'Fill out this application form'*)\n  6. **`find out`:** discover information\n  7. **`give away`:** give for free | **`give back`:** return an object\n  8. **`hand in`:** submit an assignment (*'The students handed in their papers'*)\n  9. **`hold up`:** (i) delay (*'hold up the meeting'*); (ii) rob (*'held up the bank'*)\n  10. **`leave out`:** omit\n  11. **`look over`:** examine/check (*'looked them over'*) | **`look up`:** search in a list/dictionary (*'look it up'*)\n  12. **`make up`:** invent a story or lie (*'made up a story'*) | **`make out`:** hear, decipher, or understand (*'couldn't make out what he was saying'*)\n  13. **`pick out`:** choose/select | **`point out`:** call attention to\n  14. **`put away`:** save or store | **`put off`:** postpone (*'put off the meeting / put it off'*)\n  15. **`put on`:** dress in clothing | **`take off`:** remove clothing\n  16. **`put out`:** extinguish a fire (*'The firefighters put out the house fire / put it out'*)\n  17. **`take down`:** make a written note (*'Write them down'*)\n  18. **`talk over`:** discuss (*'talk them over'*) | **`throw away`:** discard\n  19. **`try on`:** put clothing on to see if it fits (*'You should try them on'* — Feb 2020 HU Exam Q5!) | **`try out`:** test\n  20. **`turn down`:** (i) lower volume; (ii) **reject** (*'He applied for a promotion, but he was turned down'*) | **`turn up`:** raise volume\n  21. **`turn off`:** (i) switch off electricity; (ii) repulse/disgust | **`use up`:** exhaust/use completely.\n• **B. High-Yield Inseparable Transitive Phrasal Verbs (Source 1497):**\n  1. **`call on`:** (i) ask a student to recite in class; (ii) visit (*'call on his sick parishioners'*)\n  2. **`get over`:** recover from an illness or disappointment (*'I got over the flu'*)\n  3. **`go over`:** review (*'The students went over the material before the exam'*)\n  4. **`go through`:** use up / consume (*'went through all his money'*)\n  5. **`look after`:** take care of (*'look after my dog'*)\n  6. **`look into`:** investigate (*'The police will look into the possibilities of embezzlement'*)\n  7. **`run across` / `run into`:** find by chance / meet unexpectedly (*'Carlos ran into his English professor'*)\n  8. **`take after`:** resemble a parent/relative (*'My second son seems to take after his mother'*)\n  9. **`wait on`:** serve (in a restaurant/store).",
+            "om": "• **Separable Phrasal Verbs Ijoo (Sources 1494–1496)**:\n  - **`call off`** = cancel (haquu) | **`put off`** = postpone (boodatti dabarsuu) | **`put out`** = extinguish fire (ibidda dhaamsuu)\n  - **`turn down`** = (1) sagalee hir'isuu, (2) **reject** (kuffisuu/diduu)\n  - **`hand in`** = submit assignment | **`fill out`** = unka guutuu | **`look up`** = galmee keessaa barbaaduu\n  - **`make up`** = soba/oduu uumuu | **`make out`** = dhaga'uu/hubachuu\n  - **`bring up`** = (1) yaada kaasuu, (2) ijoollee guddisuu | **`hold up`** = (1) tursiisuu (delay), (2) saamuu (rob).\n• **Inseparable Phrasal Verbs Ijoo (Source 1497)**:\n  - **`get over`** = dhukkuba/gadda irraa bayyanachuu | **`go over`** = review (irra deebi'anii qo'achuu)\n  - **`look after`** = kunuunsuu | **`look into`** = investigate (qorachuu)\n  - **`run into / run across`** = tasaa wal-arguu | **`take after`** = fakkaachuu (resemble).",
+            "am": "• **ዋና ዋና Separable Phrasal Verbs (Sources 1494–1496)**፦\n  - **`call off`** = መሰረዝ (cancel) | **`put off`** = ማራዘም (postpone) | **`put out`** = እሳት ማጥፋት (extinguish)\n  - **`turn down`** = (1) ድምፅ መቀነስ፣ (2) **መرد/ውድቅ ማድረግ (reject)**\n  - **`hand in`** = አሳይመንት ማስረከብ (submit) | **`fill out`** = ቅጽ መሙላት | **`look up`** = ከዝርዝር/መዝገበ-ቃላት መፈለግ\n  - **`make up`** = ታሪክ/ውሸት መፍጠር | **`make out`** = መስማት/መረዳት\n  - **`bring up`** = (1) ርዕስ ማንሳት፣ (2) ልጅ ማሳደግ | **`hold up`** = (1) ማዘግየት (delay)፣ (2) መዝረፍ (rob)።\n• **ዋና ዋና Inseparable Phrasal Verbs (Source 1497)**፦\n  - **`get over`** = ከሕመም/ከሐዘን ማገገም | **`go over`** = መከለስ (review)\n  - **`look after`** = መንከባከብ | **`look into`** = መመርመር (investigate)\n  - **`run into / run across`** = በድንገት መገናኘት | **`take after`** = መምሰል (resemble)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Don't confuse the 4 ** phrasal verbs:\n• **`look up`** = search for information in a reference book/list (Separable: *look it up*)\n• **`look over`** = examine/check quickly (Separable: *look them over*)\n• **`look after`** = take care of (Inseparable: *look after him*)\n• **`look into`** = investigate (Inseparable: *look into the crime*)!",
+          "om": "🦅 Furtuu 'Look' Phrasal Verbs 4n: **`look up`** = galmee keessaa barbaaduu; **`look over`** =เช็ค gochuu; **`look after`** = kunuunsuu; **`look into`** = qorachuu (investigate)!",
+          "am": "🦅 የ4ቱ 'Look' Phrasal Verbs ቁልፍ፦ **`look up`** = ከመዝገበ-ቃላት መፈለግ፤ **`look over`** = መፈተሽ፤ **`look after`** = መንከባከብ፤ **`look into`** = መመርመር (investigate)!"
+        }
+      },
+      {
+        "lesson_id": "engl_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Three-Word Phrasal Verbs & Intransitive Phrasal Verbs",
+          "om": "Barnoota 3: Three-Word Phrasal Verbs fi Intransitive Phrasal Verbs",
+          "am": "ትምህርት 3፡ ባለ ሦስት ቃል (Three-Word) እና Intransitive Phrasal Verbs"
+        },
+        "real_life_hook": {
+          "en": "🚀 Why Do We Say *'I look forward to seeing you'* Instead of *'I look forward to see you'*? (HU Handout, Source 1498–1501):\nIn the three-word phrasal verb **`look forward to`** (*anticipate with pleasure*), the word **`to`** is a **PREPOSITION**, NOT part of an infinitive! Therefore, it must be followed by a **noun or a gerund (`V-ing`)**: *'I always **look forward to** the beginning of a new semester'* / *'I **look forward to meeting** you'*!",
+          "om": "🚀 Maaliif *'I look forward to seeing you'* Jedhama? (Source 1498):\nPhrasal verb jechoota sadii **`look forward to`** (*gammachuudhaan eeggachuu*) keessatti **`to`**'n *preposition* dha! Kanaafuu maqaa (noun) ykn **`V-ing` (gerund)** of jalatti fudhata (*'look forward to seeing you'*)!",
+          "am": "🚀 ለምን *'I look forward to seeing you'* ይባላል? (Source 1498)፦\nበባለ ሦስት ቃሉ **`look forward to`** (*በጉጉት መጠበቅ*) ውስጥ **`to`** መስተዋድድ (*preposition*) ነው! ስለዚህ ከሱ ቀጥሎ ስም (noun) ወይም **`V-ing` (gerund)** ይመጣል (*'look forward to seeing you'*)!"
+        },
+        "key_points": [
+          {
+            "badge": "🚀 Three-Word & Intransitive Phrasal Verbs Master List (Sources 1498–1501)",
+            "en": "• **C. High-Yield Three-Word Phrasal Verbs (Inseparable Transitive — Sources 1498–1499):**\n  1. **`break in on`:** interrupt a conversation\n  2. **`catch up with` / `keep up with`:** keep abreast / maintain pace with\n  3. **`check up on`:** examine, investigate\n  4. **`come up with`:** contribute or invent (a suggestion, idea, or money)\n  5. **`cut down on`:** curtail / reduce expenses or consumption (*'cut down on the money we were spending'*)\n  6. **`drop out of`:** leave school before graduating (*'drop out of school'*)\n  7. **`get along with`:** have a good relationship with\n  8. **`get away with`:** escape blame or punishment (*'cheated on the exam and tried to get away with it'*)\n  9. **`get rid of`:** eliminate | **`get through with`:** finish\n  10. **`look forward to`:** anticipate with pleasure\n  11. **`look down on`:** despise / regard with contempt ↔ **`look up to`:** respect / admire (*'First-graders really look up to their teachers'*)\n  12. **`put up with`:** tolerate / endure (*'The teacher had to put up with a great deal of nonsense'*)\n  13. **`run out of`:** exhaust a supply (*'ran out of energy'*)\n  14. **`talk back to`:** answer impolitely | **`walk out on`:** abandon.\n• **D. High-Yield Intransitive Phrasal Verbs (Take NO Object — Sources 1500–1501):**\n  1. **`break down`:** stop functioning (machinery/car: *'That old Jeep had a tendency to break down'*)\n  2. **`catch on`:** become popular\n  3. **`come to`:** regain consciousness ↔ **`pass out`:** lose consciousness / faint (*'he passed out on the sidewalk'*)\n  4. **`drop by` / `come over`:** visit without an appointment\n  5. **`eat out`:** dine in a restaurant\n  6. **`get by`:** survive financially (*'get by without borrowing money'*)\n  7. **`go on`:** (i) continue; (ii) happen (*'see what was going on'*) | **`keep on (+ V-ing)`:** continue doing\n  8. **`grow up`:** get older / mature\n  9. **`show off`:** boast / demonstrate haughtily | **`show up`:** arrive / appear (*'showed up twenty minutes late'*).",
+            "om": "• **Three-Word Phrasal Verbs Ijoo (Sources 1498–1499)**:\n  - **`come up with`** = yaada/maallaqa maddisiisuu | **`cut down on`** = baasii/fayyadama hir'isuu\n  - **`drop out of`** = barnoota addaan kutuu | **`get along with`** = walii galuu\n  - **`get away with`** = adabbii jalaa miliquu | **`put up with`** = obsuu (tolerate)\n  - **`look up to`** = kabajuu (respect) ↔ **`look down on`** = tuffachuu (despise)\n  - **`run out of`** = dhumachuu (exhaust supply).\n• **Intransitive Phrasal Verbs Ijoo (Object HIN fudhatan — Sources 1500–1501)**:\n  - **`break down`** = hojii dhaabuu (konkolaataa/maashinii)\n  - **`pass out`** = of-wallaaluu (faint) ↔ **`come to`** = of-baruu (regain consciousness)\n  - **`get by`** = jiraachuu/dandamachuu (survive) | **`show up`** = dhufuu/argamuu (arrive) | **`show off`** = of-tuuluu.",
+            "am": "• **ዋና ዋና Three-Word Phrasal Verbs (Sources 1498–1499)**፦\n  - **`come up with`** = አዲስ ሐሳብ/ገንዘብ ማፍለቅ | **`cut down on`** = ወጪን/ፍጆታን መቀነስ\n  - **`drop out of`** = ትምህርት ማቋረጥ | **`get along with`** = መግባባት\n  - **`get away with`** = ከቅጣት ማምለጥ | **`put up with`** = መታገሥ (tolerate)\n  - **`look up to`** = ማክበር (respect) ↔ **`look down on`** = መናቅ (despise)\n  - **`run out of`** = ማለቅ (exhaust supply)።\n• **ዋና ዋና Intransitive Phrasal Verbs (ተሳቢ የማይወስዱ — Sources 1500–1501)**፦\n  - **`break down`** = መበላሸት/መቆም (መኪና/ማሽን)\n  - **`pass out`** = ራስን መሳት (faint) ↔ **`come to`** = ራስን ማወቅ (regain consciousness)\n  - **`get by`** = መቋቋም/መኖር (survive) | **`show up`** = መምጣት/መገኘት (arrive) | **`show off`** = መታየት/መኩራራት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the 2 pairs of opposites in the HU Phrasal Verbs handout:\n• **`look up to`** (*respect/admire*) ↔ **`look down on`** (*despise*)\n• **`pass out`** (*lose consciousness / faint*) ↔ **`come to`** (*regain consciousness*)!",
+          "om": "🦅 Furtuu Qormaataa: **`look up to`** (kabajuu) ↔ **`look down on`** (tuffachuu); **`pass out`** (of-wallaaluu) ↔ **`come to`** (of-baruu)!",
+          "am": "🦅 የፈተና ቁልፍ፦ **`look up to`** (ማክበር) ↔ **`look down on`** (መናቅ)፤ **`pass out`** (ራስን መሳት) ↔ **`come to`** (ራስን ማወቅ)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "engl_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'The words childish and childlike have the exact same connotation, and you can say The police will look the crime into.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Jechoonni childish fi childlike jedhan connotation walfakkaataa qabu; akkasumas The police will look the crime into jechuun sirriidha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'childish እና childlike ተመሳሳይ ፍካሬያዊ ትርጉም (connotation) አላቸው፤ እንዲሁም The police will look the crime into ማለት ትክክል ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) While both refer to a child, **`childlike`** has a **POSITIVE connotation** (*innocent, pure, full of wonder*), whereas **`childish`** has a **NEGATIVE connotation** (*immature, foolish, throwing tantrums*)! (2) **`look into`** (*investigate*) is an **INSEPARABLE** phrasal verb—you must say ***'The police will look into the crime'***!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) **`childlike`** = **Positive (+)** (qulqulluu); **`childish`** = **Negative (-)** (bilchina kan hin qabne)! (2) **`look into`** (*investigate*) *inseparable* waan ta'eef ***'look into the crime'*** jedhama!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) **`childlike`** = **Positive (+)** (ንጹሕ/የዋህ)፤ **`childish`** = **Negative (-)** (ያልበሰለ/የልጅነት ጠባይ)! (2) **`look into`** (*investigate*) የማይነጣጠል (*inseparable*) ስለሆነ ***'look into the crime'*** ይባላል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Connotations & Phrasal Verbs",
+        "prompt": {
+          "en": "(1) State whether each word has a Positive, Negative, or Neutral connotation: unique, childish, skinny, economical, group, clique, elated. (2) What do 'call off', 'put off', 'turn down', 'put up with', and 'pass out' mean?",
+          "om": "(1) Jechoota kanaaf Positive, Negative ykn Neutral jedhi: unique, childish, skinny, economical, group, clique, elated. (2) Hiika 'call off', 'put off', 'turn down', 'put up with', fi 'pass out' himi.",
+          "am": "(1) ለእያንዳንዱ ቃል Positive, Negative ወይም Neutral በል፦ unique, childish, skinny, economical, group, clique, elated። (2) የ'call off', 'put off', 'turn down', 'put up with' እና 'pass out' ትርጉም ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Positive:** *unique, economical, elated*; **Negative:** *childish, skinny, clique*; **Neutral:** *group*.\n(2) **call off** = cancel; **put off** = postpone; **turn down** = reject (or lower volume); **put up with** = tolerate; **pass out** = faint / lose consciousness.",
+          "om": "✅ (1) **Positive:** *unique, economical, elated*; **Negative:** *childish, skinny, clique*; **Neutral:** *group*.\n(2) **call off** = haquu (cancel); **put off** = boodatti dabarsuu (postpone); **turn down** = diduu (reject); **put up with** = obsuu (tolerate); **pass out** = of-wallaaluu (faint).",
+          "am": "✅ (1) **Positive፦** *unique, economical, elated*፤ **Negative፦** *childish, skinny, clique*፤ **Neutral፦** *group*።\n(2) **call off** = መሰረዝ (cancel)፤ **put off** = ማራዘም (postpone)፤ **turn down** = ውድቅ ማድረግ (reject)፤ **put up with** = መታገሥ (tolerate)፤ **pass out** = ራስን መሳት (faint)።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

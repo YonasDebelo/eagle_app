@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "ECON 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 2: Theory of Demand and Supply",
+      "om": "Boqonnaa 2: Ti'oorii Fedhii fi Dhiyeessii (Theory of Demand and Supply)",
+      "am": "ምዕራፍ 2፡ የፍላጎት እና የአቅርቦት ንድፈ-ሐሳብ (Theory of Demand and Supply)"
+    },
+    "mission": {
+      "en": "Master the Theory of Demand (Willingness + Ability, Law of Demand, Individual to Market Horizontal Summation, Movement Along vs. Shift in Demand, Normal vs. Inferior vs. Giffen Goods, Substitutes vs. Complements), Elasticity of Demand (Point vs. Arc Price Elasticity, Income Elasticity & Cross-Price Elasticity), Theory of Supply (Law of Supply, Supply Shifters & Elasticity of Supply), and Market Equilibrium (Surplus vs. Shortage, Price Ceilings vs. Price Floors, and Simultaneous Shifts in Demand and Supply).",
+      "om": "Ti'oorii Demand (Fedhii + Humna Kaffaluu, Seera Demand, Ida'ama Dalgee Market Demand, Movement vs. Shift, Normal vs. Inferior, Substitutes vs. Complements), Elasticity of Demand (Point vs. Arc Price Elasticity, Income Elasticity fi Cross-Price Elasticity), Ti'oorii Supply, fi Market Equilibrium (Surplus vs. Shortage, Price Ceiling vs. Price Floor, fi Jijjiirama Demand fi Supply) sirriitti hubadhu.",
+      "am": "የፍላጎት (Demand) ንድፈ-ሐሳብን (ፍላጎት + የመክፈል አቅም፣ የDemand ሕግ፣ የገበያ ፍላጎት አግድም ድምር፣ Movement vs. Shift, Normal vs. Inferior, Substitutes vs. Complements)፣ የDemand Elasticity (Point vs. Arc, Income እና Cross-Price Elasticity)፣ የአቅርቦት (Supply) ንድፈ-ሐሳብን፣ እና የገበያ ሚዛንን (Surplus vs. Shortage, Price Ceiling vs. Price Floor) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 2 is the mathematical and analytical core of the Haramaya University Economics Midterm Exam! Every HU Midterm tests deriving the market demand function from n identical buyers (horizontally summing Q, NEVER P!), distinguishing a 'change in quantity demanded' (own-price movement) from a 'change in demand' (non-price shift), calculating Point and Arc Price Elasticity of Demand, classifying Luxury (E_I > 1), Necessity (0 < E_I < 1), Inferior (E_I < 0), Substitute (E_xy > 0), and Complementary (E_xy < 0) goods, solving Market Equilibrium (Q_d = Q_s), and predicting what happens when BOTH demand and supply shift simultaneously!",
+      "om": "Boqonnaan 2 lafee dugdaa qormaata Mid Economics Yuunivarsiitii Haramaayaati! Qormaata Mid hunda irratti hima Market Demand namoota walfakkaatoo n irraa baasuu (Q walitti ida'uu malee P miti!), garaagarummaa 'change in quantity demanded' fi 'change in demand', herrega Point fi Arc Elasticity, Luxury/Necessity/Inferior fi Substitute/Complement adda baasuu, Market Equilibrium (Q_d = Q_s), fi jijjiirama Demand fi Supply altokkotti dhufu sirriitti qabadhu!",
+      "am": "ምዕራፍ 2 የሐረማያ ዩኒቨርሲቲ የኢኮኖሚክስ ሚድ ፈተና የስሌትና የትንተና ማዕከል ነው! ከn ተመሳሳይ ሸማቾች የገበያ ፍላጎት እኩልታን ማውጣት (Qን እንጂ Pን አለመደመር!)፣ የ'change in quantity demanded' እና 'change in demand' ልዩነት፣ የPoint እና Arc Elasticity ስሌቶች፣ Luxury/Necessity/Inferior እና Substitute/Complement መለየት፣ የገበያ ሚዛን (Q_d = Q_s) እና የDemand እና Supply በአንድ ጊዜ መቀየር በየዓመቱ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🛒",
+        "title_en": "1. Theory of Demand: Law of Demand, Market Demand Horizontal Summation & Demand Shifters",
+        "title_om": "1. Ti'oorii Demand: Seera Demand, Ida'ama Dalgee Market Demand fi Demand Shifters",
+        "title_am": "1. የፍላጎት (Demand) ንድፈ-ሐሳብ፦ የDemand ሕግ፣ የገበያ ፍላጎት አግድም ድምር እና Demand Shifters"
+      },
+      {
+        "icon": "📏",
+        "title_en": "2. Elasticity of Demand: Point vs. Arc Price Elasticity, Income Elasticity (E_I) & Cross Elasticity (E_xy)",
+        "title_om": "2. Elasticity of Demand: Point vs. Arc Price Elasticity, Income Elasticity (E_I) fi Cross Elasticity (E_xy)",
+        "title_am": "2. የፍላጎት ተለጣጭነት (Elasticity)፦ Point vs. Arc, Income Elasticity (E_I) እና Cross Elasticity (E_xy)"
+      },
+      {
+        "icon": "🏭",
+        "title_en": "3. Theory of Supply: Law of Supply, Market Supply, Determinants (Shifters) & Elasticity of Supply",
+        "title_om": "3. Ti'oorii Supply: Seera Supply, Market Supply, Determinants (Shifters) fi Elasticity of Supply",
+        "title_am": "3. የአቅርቦት (Supply) ንድፈ-ሐሳብ፦ የSupply ሕግ፣ Market Supply, Determinants እና Elasticity"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "4. Market Equilibrium (Q_d = Q_s): Surplus, Shortage, Price Controls & Simultaneous Shifts",
+        "title_om": "4. Market Equilibrium (Q_d = Q_s): Surplus, Shortage, Price Controls fi Jijjiirama Altokkoo",
+        "title_am": "4. የገበያ ሚዛን (Q_d = Q_s)፦ Surplus, Shortage, የዋጋ ቁጥጥር እና የሁለቱ በአንድ ጊዜ መቀየር"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Page 24 Example & Review Q4, Page 38!)",
+      "question": {
+        "en": "Suppose the individual demand function for a product is given by P = 10 - Q / 2, and there are 100 identical buyers in the market (Module Page 24). What is the market demand function Q_m?",
+        "om": "Hima fedhii (individual demand function) nama tokkoo P = 10 - Q / 2 yoo ta'ee fi bittoonni walfakkaatoon 100 gabaa keessa yoo jiraatan (Fuula 24), himni Market Demand Q_m eenyu?",
+        "am": "የአንድ ግለሰብ የፍላጎት እኩልታ P = 10 - Q / 2 ቢሆንና በገበያው ውስጥ 100 ተመሳሳይ ገዢዎች ቢኖሩ (ገጽ 24)፣ የገበያው ፍላጎት እኩልታ (Market Demand Q_m) ማን ነው?"
+      },
+      "options": [
+        "A) P = 1000 - 50Q_m",
+        "B) Q_m = 1000 - 50P",
+        "C) Q_m = 2000 - 200P",
+        "D) Q_m = 20 - 200P"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (Q_m = 2000 - 200P)! Classic Haramaya Exam Trap! Because market demand is the **HORIZONTAL summation** of individual quantities demanded at each price, you must **ALWAYS solve for Q in terms of P first** before multiplying by the number of buyers n!\n1. Rearrange P = 10 - Q/2 for Q: **Q/2 = 10 - P  ⇒  Q = 20 - 2P**.\n2. Multiply Q by n = 100 buyers: **Q_m = 100 × (20 - 2P) = 2000 - 200P**!\n*(And in Review Q4 on Page 38, for 10 consumers with P = 101 - 10Qᵢ ⇒ Qᵢ = 10.1 - 0.1P ⇒ **Q_m = 10(10.1 - 0.1P) = 101 - P**; at P = $1, each consumer buys **Qᵢ = 10 cups** and the market buys **Q_m = 100 cups**!).*",
+        "om": "✅ Deebii Sirrii: C (Q_m = 2000 - 200P)! Kiyyoo Qormaata HU! Market demand ida'ama **DALGEE (horizontal summation)** baay'ina Q waan ta'eef, baay'ina bittootaa (100) tiin baay'isuun dura **yeroo hunda Q'f furi**!\n1. P = 10 - Q/2 ➔ **Q/2 = 10 - P ⇒ Q = 20 - 2P**.\n2. Baay'ina bittootaa 100'n baay'isi: **Q_m = 100(20 - 2P) = 2000 - 200P**!\n*(Akkasumas Fuula 38 Q4 irratti: namoota 10 kan P = 101 - 10Qᵢ qabaniif ➔ Qᵢ = 10.1 - 0.1P ⇒ **Q_m = 101 - P**; yeroo P = $1 ta'u, Qᵢ = **10** fi Q_m = **100**!).*",
+        "am": "✅ ትክክለኛ መልስ፡ C (Q_m = 2000 - 200P)! የሐረማያ ፈተና ወጥመድ! የገበያ ፍላጎት (Market demand) የእያንዳንዱ ገዢ መጠን **አግድም ድምር (horizontal summation)** ስለሆነ፣ በገዢዎች ብዛት (100) ከማባዛትህ በፊት **ምንጊዜም መጀመሪያ ለQ ፍታ**!\n1. P = 10 - Q/2 ➔ **Q/2 = 10 - P ⇒ Q = 20 - 2P**።\n2. በ100 ገዢዎች አባዛ፦ **Q_m = 100(20 - 2P) = 2000 - 200P**!\n*(እንዲሁም በገጽ 38 Q4 ላይ፦ P = 101 - 10Qᵢ ለሆኑ 10 ገዢዎች ➔ Qᵢ = 10.1 - 0.1P ⇒ **Q_m = 101 - P**፤ በP = $1 ላይ Qᵢ = **10** እና Q_m = **100** ይሆናል!)።*"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "econ_ch2_l1",
+        "title": {
+          "en": "Lesson 1: Theory of Demand, Market Demand & Determinants of Demand (Shifters)",
+          "om": "Barnoota 1: Ti'oorii Demand, Market Demand fi Determinants of Demand (Shifters)",
+          "am": "ትምህርት 1፡ የፍላጎት (Demand) ንድፈ-ሐሳብ፣ Market Demand እና የDemand ወሳኞች"
+        },
+        "real_life_hook": {
+          "en": "🚗 Want vs. Demand & Movement vs. Shift (Module Pages 21–26):\n1. **Are 'Want/Desire' and 'Demand' the same?** **NO!** Demand = **Willingness to buy + Ability to pay (purchasing power)**! Desire without purchasing power is merely a wish, not effective demand!\n2. **Movement Along vs. Shift of the Demand Curve (Page 25):**\n   • A change in the **good's OWN price (P)** causes a **movement along the fixed demand curve** (called a **change in quantity demanded**).\n   • A change in **any non-price determinant** (income, tastes, price of related goods, expectations, number of buyers) **shifts the entire demand curve** right or left (called a **change in demand**—these factors are **demand shifters**)!",
+          "om": "🚗 Want vs. Demand fi Movement vs. Shift (Fuula 21–26):\n1. **Want (Hawwii) fi Demand Wal-fakkaatuu?** **LAKKI!** **Demand = Fedhii bituu (Willingness) + Humna kaffaluu (Ability to pay / Purchasing power)**!\n2. **Movement vs. Shift (Fuula 25):**\n   • Jijjiiramni **gatii oomishichaa (own price P)** irra-deemsa sarara tokko irraa (**movement along the curve = change in quantity demanded**) fida!\n   • Jijjiiramni **wantoota gatii ala jiranii** (galii, filannoo, gatii meeshaalee wal-qabatanii) sarara demand guutuu gara mirgaa ykn bitaatti siqsa (**shift of the curve = change in demand**)!",
+          "am": "🚗 ምኞት (Want) እና ፍላጎት (Demand) እንዲሁም Movement እና Shift (ገጽ 21–26)፦\n1. **ምኞት (Want) እና Demand አንድ ናቸው?** **አይደሉም!** **Demand = የመግዛት ፍላጎት (Willingness) + የመክፈል አቅም (Ability to pay / Purchasing power)**!\n2. **Movement እና Shift (ገጽ 25)፦**\n   • የምርቱ **የራሱ ዋጋ (own price P)** ሲቀየር በመስመሩ ላይ እንቅስቃሴ (**movement along the curve = change in quantity demanded**) ይፈጥራል!\n   • **ከዋጋ ውጭ ያሉ ወሳኞች** (ገቢ፣ ምርጫ/ጣዕም፣ የተዛማጅ ዕቃዎች ዋጋ) ሲቀየሩ ግን ሙሉውን መስመር ወደ ቀኝ ወይም ግራ ያሸጋግሩታል (**shift of the curve = change in demand**)!"
+        },
+        "key_points": [
+          {
+            "badge": "🛒 2.1.1–2.1.2 Law of Demand, Linear Demand Function & The 5 Demand Shifters",
+            "en": "• **Law of Demand (Page 22):** States that, *ceteris paribus* (all other things remaining unchanged), the **price of a commodity and its quantity demanded are inversely related** (as P ↑, Q_d ↓; as P ↓, Q_d ↑).\n  - *Why does the demand curve slope downward?* Because of the **Substitution Effect** (as a good becomes dearer, consumers switch to cheaper substitutes) and the **Income Effect** (a higher price reduces the consumer's real purchasing power).\n  - *Exception:* **Giffen goods** (Page 37 Summary — rare inferior staple goods whose quantity demanded falls when their price falls!).\n• **Deriving a Linear Demand Function Q = a + bP (Page 23 Example):**\n  - Slope parameter: **b = ΔQ / ΔP < 0**. In Table 2.1, moving from A (P = 5, Q = 5) to B (P = 4, Q = 7) gives **b = (7 - 5)/(4 - 5) = -2**, and substituting (P = 4, Q = 7) into Q = a - 2P gives 7 = a - 8 ⇒ **a = 15**, so **Q = 15 - 2P**!\n• **The 5 Non-Price Determinants of Demand (Demand Shifters — Page 24–26):**\n  1. **Taste or Preference:** Favorable change shifts demand **rightward (D ↑)**.\n  2. **Income of the Consumer (Two types of goods):**\n     • **Normal Goods:** Demand **increases** as income increases (**Income ↑ ⇒ Demand ↑**).\n     • **Inferior Goods:** Demand **decreases** as income increases (**Income ↑ ⇒ Demand ↓**; poor-quality goods replaced by better goods as income rises).\n  3. **Price of Related Goods (Two types of related goods):**\n     • **Substitute Goods** (satisfy the same desire, e.g., **tea & coffee**, **Pepsi & Coca-Cola**): Price of one and demand for the other are **DIRECTLY (positively) related** (**P_tea ↑ ⇒ D_coffee ↑**).\n     • **Complementary Goods** (jointly consumed, e.g., **car & fuel**, **tea & sugar**): Price of one and demand for the other are **INVERSELY (negatively) related** (**P_car ↑ ⇒ D_fuel ↓**).\n  4. **Consumers' Expectations of Future Price & Income:** Expecting higher future prices or higher future income **increases current demand (D ↑ today)**.\n  5. **Number of Buyers in the Market:** More buyers shift market demand **rightward (D ↑)**.",
+            "om": "• **Law of Demand (Fuula 22)**: *Ceteris paribus* (wantoonni biroo osoo hin jijjiiramin), gatiin (P) fi baay'inni barbaadamu (Q_d) **faallaa (inversely)** wal-qabatu (sababa *Substitution effect* fi *Income effect*; kan seera kana cabsu **Giffen good** jedhama, Fuula 37).\n• **Demand Shifters 5n (Fuula 24–26)**:\n  1. **Taste / Preference**\n  2. **Galii (Income):** **Normal goods** (Income ↑ ⇒ Demand ↑) vs. **Inferior goods** (Income ↑ ⇒ Demand ↓).\n  3. **Gatii Meeshaalee Wal-qabatanii:**\n     • **Substitute goods** (fkn: shayii fi buna, Pepsi fi Coca-Cola): **Kallattiin** wal-qabatu (**P_shayii ↑ ⇒ D_bunaa ↑**).\n     • **Complementary goods** (fkn: konkolaataa fi boba'aa, shayii fi sukkaara): **Faallaa** wal-qabatu (**P_konkolaataa ↑ ⇒ D_boba'aa ↓**).\n  4. **Tilmaama Gatii Gara Fuulduraa (Expectation):** Gatiin boru ni dabala jedhanii yoo eegan har'a **Demand ni dabala**.\n  5. **Baay'ina Bittootaa (Number of Buyers)**.",
+            "am": "• **የDemand ሕግ (ገጽ 22)**፦ *Ceteris paribus* (ሌሎች ነገሮች ቋሚ ሆነው)፣ የምርቱ ዋጋ (P) እና የሚፈለገው መጠን (Q_d) **በተቃራኒ (inversely)** ይዛመዳሉ (በ*Substitution effect* እና *Income effect* ምክንያት፤ ከዚህ ሕግ ውጭ የሆነው **Giffen good** ይባላል፣ ገጽ 37)።\n• **5ቱ የDemand Shifters (ገጽ 24–26)**፦\n  1. **ጣዕምና ምርጫ (Taste / Preference)**\n  2. **የሸማቹ ገቢ (Income)፦** **Normal goods** (ገቢ ↑ ⇒ Demand ↑) እና **Inferior goods** (ገቢ ↑ ⇒ Demand ↓)።\n  3. **የተዛማጅ ዕቃዎች ዋጋ፦**\n     • **Substitute goods (ምትክ ዕቃዎች፦ ሻይና ቡና፣ ፔፕሲና ኮካ ኮላ)፦** **በቀጥታ** ይዛመዳሉ (**P_ሻይ ↑ ⇒ D_ቡና ↑**)።\n     • **Complementary goods (ተጓዳኝ ዕቃዎች፦ መኪናና ነዳጅ፣ ሻይና ስኳር)፦** **በተቃራኒ** ይዛመዳሉ (**P_መኪና ↑ ⇒ D_ነዳጅ ↓**)።\n  4. **የወደፊት የዋጋና የገቢ ግምት (Expectation)**\n  5. **የገዢዎች ብዛት (Number of Buyers)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Q3, Page 38): Why do we add individual demand curves **horizontally** rather than vertically to get the market demand curve? Because at any given market price P (on the vertical axis), we are summing the **quantities** Q₁ + Q₂ + ... + Qₙ (on the horizontal axis) that all consumers in the market are willing and able to buy!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 38 Q3): Market demand argachuuf maaliif **horizontally** walitti idaana? Sababiin isaas gatii P tokko irratti baay'ina **Q** (horizontal axis irra jiru) walitti idaana!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 38 Q3)፦ የገበያ ፍላጎትን ለማግኘት ለምን **በአግድም (horizontally)** እንደምራለን? ምክንያቱም በማንኛውም የተወሰነ ዋጋ P ላይ በአግድም ዛቢያ (horizontal axis) ላይ ያሉትን **መጠኖች (quantities Q)** ስለምንደምር ነው!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch2_l2",
+        "title": {
+          "en": "Lesson 2: Elasticity of Demand (Price, Income & Cross-Price Elasticity)",
+          "om": "Barnoota 2: Elasticity of Demand (Price, Income fi Cross-Price Elasticity)",
+          "am": "ትምህርት 2፡ የፍላጎት ተለጣጭነት (Price, Income እና Cross-Price Elasticity)"
+        },
+        "real_life_hook": {
+          "en": "🧮 Solving All 4 Elasticity Workouts From Your Module (Pages 28–30 & Page 38–39):\n1. **Arc Price Elasticity (Page 29 Example):** Price falls from **P₀ = 5 to P₁ = 4**, and quantity rises from **Q₀ = 100 to Q₁ = 110**:\n   • **E_d (arc) = [(Q₁ - Q₀)/(Q₀ + Q₁)] ÷ [(P₁ - P₀)/(P₀ + P₁)] = (10 / 210) ÷ (-1 / 9) = (10 / 210) × (-9 / 1) = -9 / 21 = -3 / 7 ≈ -0.43** (Inelastic, since |E_d| < 1)!\n2. **Review Q5 (Page 38 — Film Tickets):** D(p) = 200,000 - 10,000p at **p = 12 Birr**:\n   • At p = 12, **Q = 200,000 - 120,000 = 80,000**, and slope **ΔQ/Δp = -10,000**.\n   • **E_d = (ΔQ/Δp) × (p / Q) = -10,000 × (12 / 80,000) = -12 / 8 = -1.5** (Elastic, since |E_d| = 1.5 > 1)!\n3. **Review Q7 (Page 39 — Income Elasticity Table):**\n   • **(i) Income rises from 10,000 to 20,000** (Q rises from 50 to 60): **E_I = (ΔQ/ΔI) × (I₀/Q₀) = (10 / 10,000) × (10,000 / 50) = 10 / 50 = +0.20**!\n   • **(ii) Income rises from 40,000 to 50,000** (Q rises from 80 to 90): **E_I = (10 / 10,000) × (40,000 / 80) = 40 / 80 = +0.50**!\n   • Since **0 < E_I < 1** (positive and less than 1), the good is a **Normal Necessity Good**, and the proportion of income spent on it **decreases** as income rises (from 500/10,000 = **5%** down to 900/50,000 = **1.8%**)!\n4. **Review Q8 (Page 39 — Tea & Coffee Cross Elasticity):** Price of tea rises from **10 to 15**, and demand for coffee rises from **3,000 to 5,000**:\n   • **E_xy = (ΔQ_c / ΔP_t) × (P_t0 / Q_c0) = (2,000 / 5) × (10 / 3,000) = 400 × (1 / 300) = +4/3 ≈ +1.33 > 0** ⇒ **Substitute goods**!",
+          "om": "🧮 Furmaata Herrega Elasticity Moojulii Hundaa (Fuula 28–30 & 38–39):\n1. **Arc Price Elasticity (Fuula 29):** P₀ = 5 → P₁ = 4, Q₀ = 100 → Q₁ = 110: **E_d = [(110-100)/(100+110)] ÷ [(4-5)/(5+4)] = (10/210) × (-9/1) = -3/7 ≈ -0.43**!\n2. **Review Q5 (Fuula 38):** D(p) = 200,000 - 10,000p yeroo p = 12 ➔ Q = 80,000 ⇒ **E_d = (-10,000) × (12 / 80,000) = -1.5**!\n3. **Review Q7 (Fuula 39):** I: 10,000 → 20,000 (Q: 50 → 60) ⇒ **E_I = (10/10,000)×(10,000/50) = +0.2**; I: 40,000 → 50,000 (Q: 80 → 90) ⇒ **E_I = +0.5** (**Normal Necessity Good**, sababiin isaas 0 < E_I < 1)!\n4. **Review Q8 (Fuula 39):** P_tea: 10 → 15, Q_coffee: 3,000 → 5,000 ⇒ **E_xy = (2,000/5) × (10/3,000) = +1.33 > 0** (**Substitute goods**)!",
+          "am": "🧮 የሞጁሉ የElasticity ስሌቶች ሙሉ መፍትሔ (ገጽ 28–30 & 38–39)፦\n1. **Arc Price Elasticity (ገጽ 29)፦** P₀ = 5 → P₁ = 4, Q₀ = 100 → Q₁ = 110፦ **E_d = [(110-100)/(100+110)] ÷ [(4-5)/(5+4)] = (10/210) × (-9/1) = -3/7 ≈ -0.43**!\n2. **Review Q5 (ገጽ 38)፦** D(p) = 200,000 - 10,000p በp = 12 ላይ ➔ Q = 80,000 ⇒ **E_d = (-10,000) × (12 / 80,000) = -1.5**!\n3. **Review Q7 (ገጽ 39)፦** ገቢ ከ10,000 → 20,000 (Q: 50 → 60) ⇒ **E_I = +0.2**፤ ከ40,000 → 50,000 (Q: 80 → 90) ⇒ **E_I = +0.5** (**Normal Necessity Good**፣ ምክንያቱም 0 < E_I < 1)!\n4. **Review Q8 (ገጽ 39)፦** የሻይ ዋጋ ከ10 → 15 ሲጨምር የቡና ፍላጎት ከ3,000 → 5,000 ጨመረ ⇒ **E_xy = (2,000/5) × (10/3,000) = +1.33 > 0** (**Substitute goods**)!"
+        },
+        "key_points": [
+          {
+            "badge": "📏 2.1.3 The 3 Types of Demand Elasticity & Their Classification Rules (Page 26–30)",
+            "en": "• **1. Price Elasticity of Demand (E_d — Unit-free and usually negative):**\n  - **Point Formula:** **E_d = (%ΔQ_d) / (%ΔP) = (ΔQ / ΔP) · (P₀ / Q₀)** *(Note: Point elasticity on a straight-line demand curve is **different at every point**!).*\n  - **Arc (Midpoint) Formula** (used when there are large gaps in price/quantity):\n    **E_d = [(Q₁ - Q₀) / (Q₀ + Q₁)] · [(P₀ + P₁) / (P₁ - P₀)]**\n  - **5 Categories of |E_d| (Page 29):**\n    • **|E_d| > 1:** **Elastic** (Luxury product, e.g., gold, private university education).\n    • **0 < |E_d| < 1:** **Inelastic** (Necessity product, e.g., salt, food grains).\n    • **|E_d| = 1:** **Unitary elastic**.\n    • **|E_d| = 0:** **Perfectly inelastic** (Vertical demand curve).\n    • **|E_d| = ∞:** **Perfectly elastic** (Horizontal demand curve).\n  - **4 Determinants of Price Elasticity of Demand (Page 29):** (i) **Availability of substitutes** (more substitutes → more elastic); (ii) **Time** (more elastic in the **long run** than in the short run); (iii) **Proportion of income spent** (smaller share like salt/matches → inelastic; large share like a car → elastic); (iv) **Importance in budget** (luxury → elastic; necessity → inelastic).\n• **2. Income Elasticity of Demand (E_I — Page 30):**\n  **E_I = (%ΔQ_d) / (%ΔI) = (ΔQ / ΔI) · (I₀ / Q₀)**\n  - **E_I > 1:** **Luxury good** (and Normal good).\n  - **0 < E_I < 1:** **Necessity good** (and Normal good).\n  - **E_I < 0 (Negative):** **Inferior good**!\n• **3. Cross-Price Elasticity of Demand (E_xy — Page 30):**\n  **E_xy = (%ΔQ_x) / (%ΔP_y) = (ΔQ_x / ΔP_y) · (P_y0 / Q_x0)**\n  - **E_xy > 0 (Positive):** **Substitute goods**.\n  - **E_xy < 0 (Negative):** **Complementary goods**.\n  - **E_xy = 0 (Zero):** **Unrelated (independent) goods**.",
+            "om": "• **1. Price Elasticity of Demand (Fuula 27–29)**:\n  - **Point Formula:** **E_d = (ΔQ / ΔP) · (P₀ / Q₀)** | **Arc Formula:** **E_d = [(Q₁ - Q₀)/(Q₀ + Q₁)] · [(P₀ + P₁)/(P₁ - P₀)]**.\n  - **|E_d| > 1:** Elastic (Luxury) | **0 < |E_d| < 1:** Inelastic (Necessity) | **|E_d| = 1:** Unitary elastic | **|E_d| = 0:** Perfectly inelastic (Vertical line) | **|E_d| = ∞:** Perfectly elastic (Horizontal line).\n• **2. Income Elasticity (E_I = (ΔQ/ΔI)·(I₀/Q₀) — Fuula 30)**:\n  - **E_I > 1:** Luxury good | **0 < E_I < 1:** Necessity good | **E_I < 0:** Inferior good!\n• **3. Cross-Price Elasticity (E_xy = (ΔQ_x/ΔP_y)·(P_y0/Q_x0) — Fuula 30)**:\n  - **E_xy > 0 (+):** Substitute goods | **E_xy < 0 (-):** Complementary goods | **E_xy = 0:** Unrelated goods!",
+            "am": "• **1. Price Elasticity of Demand (ገጽ 27–29)**፦\n  - **Point Formula፦** **E_d = (ΔQ / ΔP) · (P₀ / Q₀)** | **Arc Formula፦** **E_d = [(Q₁ - Q₀)/(Q₀ + Q₁)] · [(P₀ + P₁)/(P₁ - P₀)]**።\n  - **|E_d| > 1፦** Elastic (Luxury) | **0 < |E_d| < 1፦** Inelastic (Necessity) | **|E_d| = 1፦** Unitary elastic | **|E_d| = 0፦** Perfectly inelastic (ቀጥታ/Vertical መስመር) | **|E_d| = ∞፦** Perfectly elastic (አግድም/Horizontal መስመር)።\n• **2. Income Elasticity (E_I = (ΔQ/ΔI)·(I₀/Q₀) — ገጽ 30)**፦\n  - **E_I > 1፦** Luxury good | **0 < E_I < 1፦** Necessity good | **E_I < 0፦** Inferior good!\n• **3. Cross-Price Elasticity (E_xy = (ΔQ_x/ΔP_y)·(P_y0/Q_x0) — ገጽ 30)**፦\n  - **E_xy > 0 (+)፦** Substitute goods | **E_xy < 0 (-)፦** Complementary goods | **E_xy = 0፦** Unrelated goods!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Q1 & Q2, Page 38): Why is the demand for **salt** unresponsive to price changes (inelastic), while the demand for **private university education** is highly responsive (elastic)?\n• **Salt** is a basic necessity with **no close substitutes** and takes up a **tiny fraction of a household's income**!\n• **Private university education** has **many substitutes** (public universities, other colleges) and takes up a **large proportion of household income**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 38 Q1 & Q2): **Ashaboon (salt)** bakka bu'aa (substitutes) waan hin qabnee fi galii keessaa harka xiqqoo waan fudhatuuf *inelastic* dha; **barnootni yuunivarsiitii dhuunfaa** garuu filannoo biraa waan qabuu fi galii guddaa waan gaafatuuf *elastic* dha!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 38 Q1 & Q2)፦ **ጨው (salt)** ምትክ ስለሌለውና ከገቢ ውስጥ በጣም ትንሽ ድርሻ ስለሚወስድ *inelastic* ነው፤ **የግል ዩኒቨርሲቲ ትምህርት** ግን አማራጮች ስላሉትና ከገቢ ትልቅ ድርሻ ስለሚወስድ *elastic* ነው!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch2_l3",
+        "title": {
+          "en": "Lesson 3: Theory of Supply, Market Supply, Determinants & Elasticity of Supply",
+          "om": "Barnoota 3: Ti'oorii Supply, Market Supply, Determinants fi Elasticity of Supply",
+          "am": "ትምህርት 3፡ የአቅርቦት (Supply) ንድፈ-ሐሳብ፣ Market Supply, Determinants እና Elasticity"
+        },
+        "real_life_hook": {
+          "en": "🎨 What Has a Price Elasticity of Supply Equal to Zero (E_s = 0)? (Hulu/HU Practice Q7, Source 1095–1096 & Module Page 33):\nWhen **E_s = 0**, supply is **perfectly inelastic**, represented by a **VERTICAL line** (Figure 2.6, Page 33)—quantity supplied cannot change no matter how high the price goes (e.g., original paintings like the *Mona Lisa*, land in a fixed city center, or perishable fish already brought to market today)! Conversely, **E_s = ∞ (perfectly elastic supply)** is a **HORIZONTAL line**!",
+          "om": "🎨 Oomishni Price Elasticity of Supply Zeeroo (E_s = 0) Qabu Maali? (Fuula 33):\nYeroo **E_s = 0** ta'u, supply'n **perfectly inelastic** dha—sarara **DHAABBATAA (vertical line)**'n agarsiifama (gatiin hammam ol-ka'ullee baay'inni dhiyaatu hin jijjiiramu, fkn: fakkii *Mona Lisa* ykn lafa!). Yeroo **E_s = ∞ (perfectly elastic)** ta'u immoo sarara **DALGEE (horizontal line)** ta'a!",
+          "am": "🎨 Price Elasticity of Supply ዜሮ (E_s = 0) የሆነ ምርት ምንድን ነው? (ገጽ 33)፦\n**E_s = 0** ሲሆን አቅርቦቱ **perfectly inelastic** ነው—በ**ቀጥታ መስመር (vertical line)** ይወከላል (ዋጋው ምንም ያህል ቢጨምር የሚቀርበው መጠን አይቀየርም፣ ለምሳሌ፦ የ*Mona Lisa* ሥዕል ወይም መሬት!)። **E_s = ∞ (perfectly elastic)** ደግሞ በ**አግድም መስመር (horizontal line)** ይወከላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏭 2.2.1–2.2.3 Law of Supply, The 7 Supply Shifters & Elasticity of Supply (Page 31–33)",
+            "en": "• **Supply & Law of Supply (Page 31):** Supply indicates the various quantities that sellers are **willing and able** to provide at different prices. By the **Law of Supply**, *ceteris paribus*, **price and quantity supplied are positively (directly) related** (upward-sloping supply curve due to increasing marginal costs of production).\n• **Market Supply:** Derived by **horizontally adding** the quantities supplied by all sellers at each price.\n• **The 7 Non-Price Determinants of Supply (Supply Shifters — Page 32–33):**\n  1. **Price (Cost) of Inputs:** Higher input prices (wages, raw materials, flour, fertilizer) increase production cost and **decrease supply (shift LEFT)**; lower input prices **increase supply (shift RIGHT)**.\n  2. **Technology:** Technological advancement reduces production cost and **increases supply (shift RIGHT)**.\n  3. **Prices of Related Goods in Production:** If the price of a substitute-in-production rises (e.g., wheat vs. barley on the same farmland), farmers switch to wheat, so the **supply of barley decreases (shifts LEFT)**.\n  4. **Sellers' Expectations of Future Price:** If sellers expect the price to be higher next month, they withhold goods today (**current supply decreases / shifts LEFT**).\n  5. **Taxes & Subsidies:** Taxes increase costs and **decrease supply (shift LEFT)**; government **subsidies** lower costs and **increase supply (shift RIGHT)**.\n  6. **Number of Sellers in the Market:** More sellers **increase market supply (shift RIGHT)**.\n  7. **Weather Conditions:** Good weather **increases agricultural supply (shift RIGHT)**; drought/frost **decreases supply (shift LEFT)**.\n• **Price Elasticity of Supply (E_s — Page 33):**\n  **E_s = (%ΔQ_s) / (%ΔP) = (ΔQ_s / ΔP) · (P / Q_s)** (Always positive for upward-sloping supply!).",
+            "om": "• **Law of Supply (Fuula 31)**: *Ceteris paribus*, gatiin (P) fi baay'inni dhiyaatu (Q_s) **kallattiin (positively)** wal-qabatu.\n• **Supply Shifters 7n (Fuula 32–33)**:\n  1. **Gatii Galteewwanii (Input Prices):** Miyaa'uun galteewwanii (mindaa, daakuu) supply **ni hir'isa (shifts LEFT)**.\n  2. **Teeknooloojii:** Guddinni teeknooloojii supply **ni dabala (shifts RIGHT)**.\n  3. **Gatii Oomishaalee Wal-qabatanii**\n  4. **Tilmaama Gatii Gara Fuulduraa (Sellers' Expectations):** Gatiin boru ni dabala jedhanii yoo eegan, har'a gurguruu dhiisanii kuusu (**current supply ni hir'ata / shifts LEFT**).\n  5. **Gibiraa fi Deggersa (Taxes & Subsidies):** **Tax** supply **ni hir'isa (LEFT)**; **Subsidy** supply **ni dabala (RIGHT)**!\n  6. **Baay'ina Gurgurtootaa (Number of Sellers)**\n  7. **Haala Qilleensaa (Weather)**.\n• **Price Elasticity of Supply (Fuula 33)**: **E_s = (ΔQ_s / ΔP) · (P / Q_s)**.",
+            "am": "• **የSupply ሕግ (ገጽ 31)**፦ *Ceteris paribus*፣ ዋጋ (P) እና የሚቀርበው መጠን (Q_s) **በቀጥታ (positively)** ይዛመዳሉ።\n• **7ቱ የSupply Shifters (ገጽ 32–33)**፦\n  1. **የግብዓት ዋጋ (Input Prices)፦** የግብዓት ዋጋ (ደመወዝ፣ ዱቄት) ሲጨምር አቅርቦት **ይቀንሳል (shifts LEFT)**።\n  2. **ቴክኖሎጂ፦** የቴክኖሎጂ መሻሻል አቅርቦትን **ይጨምራል (shifts RIGHT)**።\n  3. **የተዛማጅ ምርቶች ዋጋ**\n  4. **የሻጮች የወደፊት የዋጋ ግምት፦** ወደፊት ዋጋ ይጨምራል ብለው ከገመቱ ዛሬ የሚያቀርቡትን **ይቀንሳሉ (shifts LEFT)**።\n  5. **ታክስና ድጎማ (Taxes & Subsidies)፦** **ታክስ** አቅርቦትን **ይቀንሳል (LEFT)**፤ **ድጎማ (Subsidy)** አቅርቦትን **ይጨምራል (RIGHT)**!\n  6. **የሻጮች ብዛት (Number of Sellers)**\n  7. **የአየር ንብረት (Weather)**።\n• **Price Elasticity of Supply (ገጽ 33)**፦ **E_s = (ΔQ_s / ΔP) · (P / Q_s)**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice the opposite effect of **higher future price expectations** on buyers vs. sellers today:\n• If **BUYERS** expect higher prices tomorrow ⇒ **Demand TODAY increases (shifts RIGHT)**!\n• If **SELLERS** expect higher prices tomorrow ⇒ **Supply TODAY decreases (shifts LEFT)** because sellers hold back inventory to sell at tomorrow's higher price!",
+          "om": "🦅 Furtuu Qormaataa: Gatiin boru ni dabala jedhamee yoo eegame: **Bittoonni (Buyers)** har'a baay'isanii bitu (**Demand shifts RIGHT**); **Gurgurtoonni (Sellers)** garuu boru gurguruuf har'a dhoksu (**Supply shifts LEFT**)!",
+          "am": "🦅 የፈተና ቁልፍ፦ ነገ ዋጋ ይጨምራል ተብሎ ሲጠበቅ፦ **ገዢዎች (Buyers)** ዛሬ ብዙ ይገዛሉ (**Demand shifts RIGHT**)፤ **ሻጮች (Sellers)** ግን ነገ በውድ ለመሸጥ ዛሬ አቅርቦት ይቀንሳሉ (**Supply shifts LEFT**)!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch2_l4",
+        "title": {
+          "en": "Lesson 4: Market Equilibrium, Surplus/Shortage, Price Controls & Simultaneous Shifts",
+          "om": "Barnoota 4: Market Equilibrium, Surplus/Shortage, Price Controls fi Jijjiirama Altokkoo",
+          "am": "ትምህርት 4፡ የገበያ ሚዛን፣ Surplus/Shortage፣ የዋጋ ቁጥጥር እና የሁለቱ በአንድ ጊዜ መቀየር"
+        },
+        "real_life_hook": {
+          "en": "⚖️ Solving Review Workout Q6 on Page 38 in 15 Seconds:\nGiven market demand **Q_d = 50 - P** and market supply **P = Q_s + 5** (so **Q_s = P - 5**):\n• **(A) Equilibrium Price & Quantity (Q_d = Q_s):** 50 - P = P - 5 ⇒ 2P = 55 ⇒ **P* = 27.5 Birr** and **Q* = 50 - 27.5 = 22.5 units**!\n• **(B) State of the Market if Price is Fixed at P = 25 Birr (< P* = 27.5):**\n  At P = 25 (a binding **price ceiling** below equilibrium!), **Q_d = 50 - 25 = 25 units** and **Q_s = 25 - 5 = 20 units**. Since Q_d > Q_s, there is a **Market Shortage (Excess Demand) of 25 - 20 = 5 units**!\n• **(C) Price Elasticity of Demand at Equilibrium (P* = 27.5, Q* = 22.5):**\n  **E_d = (ΔQ_d / ΔP) × (P* / Q*) = (-1) × (27.5 / 22.5) = -11 / 9 ≈ -1.22** (Elastic, since |E_d| = 1.22 > 1)!",
+          "om": "⚖️ Furmaata Gilgaala Boqonnaa 2 Q6 (Fuula 38):\n**Q_d = 50 - P** fi **P = Q_s + 5** (**Q_s = P - 5**) yoo kennaman:\n• **(A) Equilibrium (Q_d = Q_s):** 50 - P = P - 5 ⇒ 2P = 55 ⇒ **P* = 27.5 Birr** fi **Q* = 22.5 units**!\n• **(B) Gatiin P = 25 Birr (< 27.5) Irratti Yoo Murtaa'e:** Q_d = 50 - 25 = 25, Q_s = 25 - 5 = 20 ⇒ **Shortage (Excess Demand) = 25 - 20 = 5 units**!\n• **(C) Elasticity Tuqaa Equilibrium Irratti:** **E_d = (-1) × (27.5 / 22.5) = -11/9 ≈ -1.22** (**Elastic**, sababiin isaas |E_d| > 1)!",
+          "am": "⚖️ የምዕራፍ 2 ክለሳ ጥያቄ 6 መፍትሔ (ገጽ 38)፦\n**Q_d = 50 - P** እና **P = Q_s + 5** (**Q_s = P - 5**) ቢሰጡ፦\n• **(A) የገበያ ሚዛን (Q_d = Q_s)፦** 50 - P = P - 5 ⇒ 2P = 55 ⇒ **P* = 27.5 ብር** እና **Q* = 22.5 አሃዶች**!\n• **(B) ዋጋው በP = 25 ብር (< 27.5) ቢወሰን፦** Q_d = 50 - 25 = 25፣ Q_s = 25 - 5 = 20 ⇒ **የ5 አሃዶች እጥረት (Shortage / Excess Demand)** ይፈጠራል!\n• **(C) በEquilibrium ነጥብ ላይ Price Elasticity of Demand፦** **E_d = (-1) × (27.5 / 22.5) = -11/9 ≈ -1.22** (**Elastic**፣ ምክንያቱም |E_d| > 1)!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 2.3 Market Equilibrium, Surplus vs. Shortage & Price Ceilings/Floors (Page 34)",
+            "en": "• **Market Equilibrium (Market-Clearing Point E):** Occurs where **Market Demand equals Market Supply (Q_d = Q_s)**, determining equilibrium price **P*** and equilibrium quantity **Q***.\n• **Market Surplus (Excess Supply) vs. Market Shortage (Excess Demand):**\n  1. **Any Price P₁ > P* (or a binding Price Floor set ABOVE equilibrium):**\n     **Q_s > Q_d  ⇒  Market Surplus (Excess Supply = Q_s - Q_d)**, which puts downward pressure on price.\n  2. **Any Price P₂ < P* (or a binding Price Ceiling set BELOW equilibrium, e.g., on bread):**\n     **Q_d > Q_s  ⇒  Market Shortage (Excess Demand = Q_d - Q_s)**, which puts upward pressure on price.\n• **Page 34 Numerical Example:** Given **Q_d = 100 - 2P** and **P = (Q_s / 2) + 10** (so **Q_s = 2P - 20**):\n  - Equilibrium: 100 - 2P = 2P - 20 ⇒ 4P = 120 ⇒ **P* = 30** and **Q* = 40**.\n  - At **P = 25 (< 30):** Q_d = 50, Q_s = 30 ⇒ **Shortage of 20 units**.\n  - At **P = 35 (> 30):** Q_d = 30, Q_s = 50 ⇒ **Surplus of 20 units**.",
+            "om": "• **Market Equilibrium (Fuula 34)**: Bakka **Q_d = Q_s** ta'utti uumama.\n  - **Yoo P > P* (ykn Price Floor > P*):** **Q_s > Q_d ⇒ Surplus (Excess Supply)** uuma.\n  - **Yoo P < P* (ykn Price Ceiling < P*):** **Q_d > Q_s ⇒ Shortage (Excess Demand)** uuma.",
+            "am": "• **የገበያ ሚዛን (Market Equilibrium — ገጽ 34)**፦ **Q_d = Q_s** በሚሆንበት ነጥብ ላይ ይፈጠራል።\n  - **P > P* ሲሆን (ወይም Price Floor > P*)፦** **Q_s > Q_d ⇒ ትርፍ ምርት (Surplus / Excess Supply)** ይፈጥራል።\n  - **P < P* ሲሆን (ወይም Price Ceiling < P*)፦** **Q_d > Q_s ⇒ እጥረት (Shortage / Excess Demand)** ይፈጥራል።"
+          },
+          {
+            "badge": "🔄 Master Matrix of Single & Simultaneous Shifts in Demand and Supply (Page 35–36)",
+            "en": "• **1. Single Shifts (One curve shifts, the other stays constant):**\n  - **Demand ↑ (Supply constant):** **P* ↑ and Q* ↑**.\n  - **Demand ↓ (Supply constant):** **P* ↓ and Q* ↓**.\n  - **Supply ↑ (Demand constant):** **P* ↓ and Q* ↑**.\n  - **Supply ↓ (Demand constant):** **P* ↑ and Q* ↓**.\n• **2. Simultaneous Shifts (BOTH Demand and Supply shift — Page 36):**\n  - **Case A: Both Demand ↑ AND Supply ↑ (Same direction — Increase):**\n    • **Equilibrium Quantity Q* DEFINITELY INCREASES (Q* ↑)**!\n    • **Equilibrium Price P* is INDETERMINATE** (depends on magnitudes: if ΔD > ΔS ⇒ P* ↑; if ΔS > ΔD ⇒ P* ↓; if ΔD = ΔS ⇒ P* unchanged!).\n  - **Case B: Both Demand ↓ AND Supply ↓ (Same direction — Decrease):**\n    • **Equilibrium Quantity Q* DEFINITELY DECREASES (Q* ↓)**!\n    • **Equilibrium Price P* is INDETERMINATE** (if ΔD > ΔS ⇒ P* ↓; if ΔS > ΔD ⇒ P* ↑; if ΔD = ΔS ⇒ P* unchanged!).\n  - **Case C: Demand ↑ AND Supply ↓ (Opposite directions — e.g., Coffee health study + Frost destroying crop, Source 1088 Q2!):**\n    • **Equilibrium Price P* DEFINITELY INCREASES (P* ↑)**!\n    • **Equilibrium Quantity Q* is INDETERMINATE**!\n  - **Case D: Demand ↓ AND Supply ↑ (Opposite directions):**\n    • **Equilibrium Price P* DEFINITELY DECREASES (P* ↓)**!\n    • **Equilibrium Quantity Q* is INDETERMINATE**!",
+            "om": "• **Seera Salphaa Jijjiirama Demand fi Supply Altokkoo (Simultaneous Shifts — Fuula 36)**:\n  1. **D ↑ fi S ↑ (Lamaanuu yoo dabalan):** **Q* NI DABALA (↑)**; **P* Indeterminate** (yoo ΔD = ΔS ta'e P* hin jijjiiramu).\n  2. **D ↓ fi S ↓ (Lamaanuu yoo hir'atan):** **Q* NI HIR'ATA (↓)**; **P* Indeterminate**.\n  3. **D ↑ fi S ↓ (Faallaa — fkn: fedhiin bunaa dabalee cabbiin immoo oomisha bunaa yoo balleesse):** **P* NI DABALA (↑)**; **Q* Indeterminate**!\n  4. **D ↓ fi S ↑ (Faallaa):** **P* NI HIR'ATA (↓)**; **Q* Indeterminate**!",
+            "am": "• **የDemand እና Supply በአንድ ጊዜ መቀየር (Simultaneous Shifts — ገጽ 36) ፈጣን ሕግ**፦\n  1. **D ↑ እና S ↑ (ሁለቱም ሲጨምሩ)፦** **Q* በእርግጠኝነት ይጨምራል (↑)**፤ **P* ግን Indeterminate** ነው (ΔD = ΔS ከሆነ P* አይቀየርም)።\n  2. **D ↓ እና S ↓ (ሁለቱም ሲቀንሱ)፦** **Q* በእርግጠኝነት ይቀንሳል (↓)**፤ **P* ግን Indeterminate** ነው።\n  3. **D ↑ እና S ↓ (በተቃራኒ — ለምሳሌ፦ የቡና ፍላጎት ጨምሮ ውርጭ ደግሞ የቡና ምርትን ሲያወድም)፦** **P* በእርግጠኝነት ይጨምራል (↑)**፤ **Q* ግን Indeterminate** ነው!\n  4. **D ↓ እና S ↑ (በተቃራኒ)፦** **P* በእርግጠኝነት ይቀንሳል (↓)**፤ **Q* ግን Indeterminate** ነው!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Memory Trick for Simultaneous Shifts:\n• When D and S move in the **SAME direction** (both ↑ or both ↓) ➔ **Quantity Q* is CERTAIN**, and **Price P* is indeterminate**!\n• When D and S move in **OPPOSITE directions** (one ↑, one ↓) ➔ **Price P* is CERTAIN**, and **Quantity Q* is indeterminate**!",
+          "om": "🦅 Tooftaa Yaadannoo: D fi S **kallattii WALFAKKAA** yoo deeman **Q* beekamaadha (P* indeterminate)**; **kallattii FAALLAA** yoo deeman immoo **P* beekamaadha (Q* indeterminate)**!",
+          "am": "🦅 የማስታወሻ ዘዴ፦ D እና S **በተመሳሳይ አቅጣጫ** ሲቀየሩ **Q* እርግጠኛ ነው (P* indeterminate)**፤ **በተቃራኒ አቅጣጫ** ሲቀየሩ ደግሞ **P* እርግጠኛ ነው (Q* indeterminate)**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "econ_ch2_m1",
+        "claim": {
+          "en": "Myth #1: 'A normal good is defined as a good whose quantity demanded increases when its price decreases, and a perfectly inelastic demand curve is horizontal.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Normal good jechuun meeshaa gatiin isaa yeroo hir'atu fedhiin isaa dabaluudha; akkasumas perfectly inelastic demand curve sarara dalgee (horizontal) dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'Normal good ማለት ዋጋው ሲቀንስ ፍላጎቱ የሚጨምር ምርት ነው፤ እንዲሁም Perfectly inelastic demand curve አግድም (horizontal) መስመር ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Tested directly on Source 1098 T/F Q4 & Q5!\n1. Quantity demanded increasing when **price** decreases is the **Law of Demand**! A **Normal Good** is defined with respect to **INCOME**: a good whose demand increases when **consumer income increases (E_I > 0)**!\n2. A **perfectly inelastic** demand (or supply) curve (E = 0) is a **VERTICAL line**, whereas a **perfectly elastic** curve (E = ∞) is a **HORIZONTAL line**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Gatiin yeroo hir'atu Q_d dabaluun **Seera Demand** ti! **Normal good** immoo **GALII (Income)** waliin madaalama: galii maamilaa yeroo dabalu demand kan dabalu (**E_I > 0**) dha! (2) **Perfectly inelastic (E = 0)** sarara **DHAABBATAA (vertical)** dha; **perfectly elastic (E = ∞)** immoo sarara **DALGEE (horizontal)** dha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) ዋጋ ሲቀንስ Q_d መጨመር **የDemand ሕግ** ነው! **Normal good** የሚተረጎመው ከ**ገቢ (Income)** አንጻር ሲሆን፣ የሸማቹ ገቢ ሲጨምር ፍላጎቱ የሚጨምር (**E_I > 0**) ምርት ነው! (2) **Perfectly inelastic (E = 0)** **ቀጥታ (vertical)** መስመር ሲሆን፣ **perfectly elastic (E = ∞)** ደግሞ **አግድም (horizontal)** መስመር ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Elasticity Signs, Price Ceiling & Simultaneous Shifts",
+        "prompt": {
+          "en": "(1) What do E_I = -0.8, E_I = +0.5, E_I = +2.1, E_xy = -1.5, and E_xy = +1.33 tell you? (2) What is the effect of a price ceiling set below equilibrium price? (3) If demand increases and supply decreases simultaneously, what happens to P* and Q*?",
+          "om": "(1) E_I = -0.8, E_I = +0.5, E_I = +2.1, E_xy = -1.5, fi E_xy = +1.33 maal agarsiisu? (2) Price ceiling gatii equilibrium gadi kaa'ame maal uuma? (3) Demand dabalee Supply yoo hir'ate, P* fi Q* maal ta'u?",
+          "am": "(1) E_I = -0.8, E_I = +0.5, E_I = +2.1, E_xy = -1.5 እና E_xy = +1.33 ምን ያሳያሉ? (2) ከEquilibrium ዋጋ በታች የተጣለ Price ceiling ምን ይፈጥራል? (3) Demand ጨምሮ Supply ቢቀንስ P* እና Q* ምን ይሆናሉ?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **E_I = -0.8:** Inferior good; **E_I = +0.5:** Normal necessity good; **E_I = +2.1:** Normal luxury good; **E_xy = -1.5:** Complementary goods; **E_xy = +1.33:** Substitute goods.\n(2) Creates a **Market Shortage (Excess Demand, Q_d > Q_s)**.\n(3) **Equilibrium Price P* definitely INCREASES**, while **Equilibrium Quantity Q* is INDETERMINATE**!",
+          "om": "✅ (1) **E_I = -0.8:** Inferior; **E_I = +0.5:** Normal necessity; **E_I = +2.1:** Normal luxury; **E_xy = -1.5:** Complements; **E_xy = +1.33:** Substitutes.\n(2) **Market Shortage (Q_d > Q_s)** uuma.\n(3) **P* ni dabala**, **Q* immoo indeterminate** dha!",
+          "am": "✅ (1) **E_I = -0.8፦** Inferior፤ **E_I = +0.5፦** Normal necessity፤ **E_I = +2.1፦** Normal luxury፤ **E_xy = -1.5፦** Complements፤ **E_xy = +1.33፦** Substitutes።\n(2) **የገበያ እጥረት (Shortage, Q_d > Q_s)** ይፈጥራል።\n(3) **P* በእርግጠኝነት ይጨምራል**፣ **Q* ግን Indeterminate** ነው!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,1365 @@
+{
+  "course_code": "GEES 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "gees_ch1_mid1_q2_harar_location",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Question 2)",
+        "q": "Which one of the following properly describes the absolute (astronomical) location of the historic city of Harar?",
+        "options": [
+          "A. Harar is located at approximately 9°N and 42°E.",
+          "B. Harar is located at approximately 15°N and 33°E.",
+          "C. Harar is located at approximately 3°N and 48°E.",
+          "D. Harar is located in western Ethiopia along the border of South Sudan."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Harar is located in eastern Ethiopia at approximately 9°N latitude and 42°E longitude (specifically ~9°18'N, 42°07'E). Absolute location is determined using celestial coordinates (latitude and longitude), unlike relative location which expresses position with respect to surrounding geographic entities!",
+        "exp_om": "Deebii Sirrii: A! Magaalaan Harar gama baha Itoophiyaatti tilmaamaan sarara dalgee 9°N fi sarara gubbee 42°E irratti argamti. Argamni gonkaa (absolute location) sararoota latitude fi longitude fayyadamee ibsama!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረር ከተማ በግምት በ9° ሰሜን ላቲትዩድ እና 42° ምስራቅ ኬንትሮስ (longitude) ላይ ትገኛለች። ፍፁማዊ መገኛ (absolute location) የሚገለጸው በላቲትዩድ እና ሎንጊትዩድ መስመሮች አማካኝነት ነው!"
+      },
+      {
+        "id": "gees_ch1_mid1_q3_protruded_state",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 1 Q3 & Mid 3 T/F Q4",
+        "q": "A state that seems compact in one direction but has one portion much more elongated than the rest (like Eritrea & Myanmar) is classified as a:",
+        "options": [
+          "A. Compact state",
+          "B. Protruded state",
+          "C. Elongated state",
+          "D. Perforated state"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! A Protruded (prorupt) state is a state that seems compact in one direction, but has a protruding corridor that is much more elongated than the rest (e.g., Eritrea in the Horn of Africa, Myanmar and Thailand in Asia). An elongated state is stretched linearly (Chile, Norway), while a perforated state completely surrounds another state (South Africa surrounding Lesotho).",
+        "exp_om": "Deebii Sirrii: B! Biyyi kallattii tokkoon boca compact qabaattee kutaan tokko immoo bal'inaan dheeratee ba'e Protruded (prorupt) jedhama (fkn: Eertiraa fi Maayinaamaar/Myanmar). Elongated jechuun biyya dheerattee sararamee diriirtudha (fkn: Chiilii).",
+        "exp_am": "ትክክለኛ መልስ፡ B! በአንድ አቅጣጫ ጥቅልል (compact) መስሎ ነገር ግን አንደኛው ክፍሉ ረዝሞ የወጣ የአገር ቅርጽ Protruded state ይባላል (ለምሳሌ ኤርትራ እና ምያንማር)። Elongated state ሙሉ በሙሉ የተዘረጋ (ለምሳሌ ቺሊ) ሲሆን፣ Perforated state ደግሞ ሌላ አገርን ሙሉ በሙሉ የከበበ (ለምሳሌ ደቡብ አፍሪካ ሌሶቶን) ነው!"
+      },
+      {
+        "id": "gees_ch1_mid1_q5_place_odd_one",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 Q5 & Mid 2 Q5",
+        "q": "Under the geographic theme of \"Place\", identify the odd one out among human characteristics:",
+        "options": [
+          "A. Landform",
+          "B. Language",
+          "C. Religion",
+          "D. Urban centers"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The theme \"Place\" has two distinct sets of characteristics: Physical characteristics (landforms, climate, soils, wildlife) and Human characteristics (language, religion, political systems, population, urban architectural centers). Landform is a PHYSICAL feature, making it the odd one out among human characteristics!",
+        "exp_om": "Deebii Sirrii: A! Dhaamsa \"Place\" (Bakka) keessatti amalloonni bakka lamatti qoodamu: Amala Uumamaa/Fiizikaalaa (Physical: bifa lafaa/landforms, qilleensa, biyyee) fi Amala Namoomaa (Human: afaan, amantii, magaalaawwan). Landform amala uumamaa waan ta'eef kanneen namoomaa keessaa adda ba'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ\"Place\" (ቦታ) ጭብጥ በሁለት ይከፈላል፦ የተፈጥሮ ባህሪያት (Physical: የመሬት ገጽታ/Landform፣ አየር ንብረት፣ አፈር) እና ሰው-ሰራሽ ባህሪያት (Human: ቋንቋ፣ ሃይማኖት፣ ከተሞች)። Landform የተፈጥሮ ባህሪ በመሆኑ ከሰው-ሰራሽ ባህሪያት መካከል ተነጥሎ ይወጣል!"
+      },
+      {
+        "id": "gees_ch1_mid1_q10_modification_vs_adaptation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 1 Q10 & Mid 2 Q2",
+        "q": "When modern science and technology enable humans to produce artificial rain, seed clouds, and conquer the world for comfortable living, this is an example of:",
+        "options": [
+          "A. Modification of the environment",
+          "B. Adaptation to the environment",
+          "C. Dependency on the environment",
+          "D. Environmental determinism"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! In Human-Environment Interaction: (1) Modification: Humans alter and conquer the physical environment to suit human needs (e.g., producing artificial rain, cloud seeding, damming rivers, building canals). (2) Adaptation: Humans modify *themselves* and their lifestyles/clothing to cope with environmental conditions!",
+        "exp_om": "Deebii Sirrii: A! Wal-nyaatinsa Ilma Namaa fi Naannoo (Human-Environment Interaction) keessatti: 1) Modification: Ilmi namaa naannoo uumamaa jijjiiruun akka isaaf mijatutti to'achuu (rooba nam-tolchee uumuu, bishaan hidhuu). 2) Adaptation: Namni ofii isaatii amala fi uffata isaa naannootti madaqsuu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በሰውና አካባቢ መስተጋብር ውስጥ 3 መንገዶች አሉ፦ 1) Modification፦ የሰው ልጅ አካባቢውን ለራሱ ምቾት ሲል መለወጥና መቆጣጠር (ለምሳሌ አርቲፊሻል ዝናብ ማዝነብ፣ ግድብ መገንባት)። 2) Adaptation፦ የሰው ልጅ ራሱን ከአካባቢው ሁኔታ ጋር ማላመድ (ለምሳሌ ብርድ ሲሆን ወፍራም ልብስ መልበስ)!"
+      },
+      {
+        "id": "gees_ch1_mid1_q13_boundary_not_true",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm 1 (Question 13)",
+        "q": "Which statement regarding Ethiopia's international boundaries is NOT true?",
+        "options": [
+          "A. Ethiopia shares international boundaries with six sovereign neighboring countries.",
+          "B. Ethiopia's total boundary line measures approximately 5,260 kilometers.",
+          "C. Ethiopia shares its shortest international boundary line with Djibouti (~349 km).",
+          "D. Currently Ethiopia shares the smallest boundary line with Somalia."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Statement D is FALSE. In reality, Ethiopia shares its LONGEST international boundary line with Somalia (~1,600 km), and its SHORTEST international boundary line with the Republic of Djibouti (~349 km). Thus, claiming Ethiopia shares its smallest boundary with Somalia is completely incorrect!",
+        "exp_om": "Deebii Sirrii: D! Himni D soba. Itoophiyaan daangaa isa dheeraa biyya Somaaliyaa wajjin qabdi (~1,600 km), daangaa isa gabaabaa immoo biyya Jibuutii wajjin qabdi (~349 km)!",
+        "exp_am": "ትክክለኛ መልስ፡ D! አረፍተ ነገር D ስህተት ነው። በተጨባጭ ኢትዮጵያ ረጅሙን የድንበር መስመር የምትጋራው ከሶማሊያ ጋር (~1,600 ኪ.ሜ) ሲሆን፣ አጭሩን የድንበር መስመር ደግሞ ከጅቡቲ ጋር (~349 ኪ.ሜ) ነው!"
+      },
+      {
+        "id": "gees_ch1_mid1_q18_climate_astronomical_not_correct",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 Q18 & Mid 3 Q10",
+        "q": "Which one of the following statements regarding Ethiopia's astronomical location is NOT correct?",
+        "options": [
+          "A. Because of longitudinal extension Ethiopia experiences tropical climate.",
+          "B. Because of latitudinal extension (3°N to 15°N), Ethiopia experiences tropical climate modified by relief.",
+          "C. Because of 15° longitudinal extension (33°E to 48°E), there is a 1-hour time difference between eastern and western tips.",
+          "D. Ethiopia is located entirely within the Northern and Eastern Hemispheres."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Statement A is NOT correct. Climate is determined by LATITUDINAL extension (distance from the equator). Because Ethiopia lies between 3°N and 15°N, it experiences a tropical climate. LONGITUDINAL extension (33°E to 48°E) determines solar time (a 15° span produces a 1-hour time difference between east and west tips)!",
+        "exp_om": "Deebii Sirrii: A! Himni A sirrii miti. Qilleensi tropical ta'uun sababa bal'ina sarara dalgee (Latitude: 3°N–15°N) tiin dhufa. Sararri gubbee (Longitude: 33°E–48°E = 15°) immoo garaagarummaa yeroo sa'aatii 1 (1 hour) fida malee qilleensa hin murteessu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! አረፍተ ነገር A ትክክል አይደለም። ሞቃታማ (ትሮፒካል) የአየር ንብረት የሚወሰነው በላቲትዩድ (3°N–15°N) ርቀት ምክንያት ነው። ሎንጊትዩድ (33°E–48°E) የሚወስነው የጊዜ ልዩነትን ነው (15° = የ1 ሰዓት የጊዜ ልዩነት)!"
+      },
+      {
+        "id": "gees_ch1_mid2_q3_movement_flow_of_ideas",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 2 Q3 & Mid 3 Q12",
+        "q": "Which dimension of the Movement theme allows the unification of human civilization and promotes its growth and prosperity?",
+        "options": [
+          "A. Physical transport of raw commodities",
+          "B. Transhumance pastoral movement",
+          "C. Flow of ideas, cultural exchange, and scientific innovation",
+          "D. Atmospheric planetary trade wind systems"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Under the theme of Movement, while transport of tangible goods supports trade, the \"Flow of ideas\" allows the unification of human civilization and promotes its intellectual, cultural, and technological prosperity across continents!",
+        "exp_om": "Deebii Sirrii: C! Dhaamsa \"Movement\" keessatti sochii yaadaa, beekumsaa fi aadaa (Flow of ideas) tu qaroomina ilma namaa walitti hidhuun guddinaa fi badhaadhina saayinsii fida!",
+        "exp_am": "ትክክለኛ መልስ፡ C! በ\"Movement\" (እንቅስቃሴ) ጭብጥ ውስጥ የሀሳቦች፣ የሳይንስ እና የባህል ፍሰት (Flow of ideas) የሰው ልጅ ስልጣኔ እንዲቀናጅና እድገትና ብልጽግና እንዲጎለብት ያደረገ ዋነኛ ምሰሶ ነው!"
+      },
+      {
+        "id": "gees_ch1_mid2_q4_place_locational_aspects_except",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm 2 (Question 4)",
+        "q": "The locational aspects of the theme \"Place\" are described using Toponym, Site, and Situation, EXCEPT:",
+        "options": [
+          "A. Toponym (place naming)",
+          "B. Site (internal physical attributes)",
+          "C. Situation (relative location to surroundings)",
+          "D. Time (geological chronology)"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Geographers describe the location of a place through three spatial concepts: Toponym (place name), Site (physical and environmental attributes of the location), and Situation (relative position in reference to other locations). Time is NOT one of the three spatial locational descriptors of Place!",
+        "exp_om": "Deebii Sirrii: D! Bakki tokko wantoota 3n ibsama: 1) Toponym (maqaa bakkaa), 2) Site (amala keessoo fi qabeenya fiizikaalaa bakka sanaa), 3) Situation (argama bakka sanaa wantoota biraa wajjin yoo wal-bira qabamu). \"Time\" (yeroon) kana keessatti hin ramadamu!",
+        "exp_am": "ትክክለኛ መልስ፡ D! የአንድ ቦታ መገኛ በ3 ጂኦግራፊያዊ ጽንሰ-ሀሳቦች ይገለጻል፦ 1) Toponym (የቦታው ስም)፣ 2) Site (የቦታው ውስጣዊና ተፈጥሯዊ ገጽታ)፣ 3) Situation (ቦታው ከሌሎች አካባቢዎች አንጻር ያለው መገኛ)። Time (ጊዜ) ከነዚህ ውስጥ አይመደብም!"
+      },
+      {
+        "id": "gees_ch1_mid2_q8_disadvantage_large_size",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 2 (Question 8)",
+        "q": "Which one of the following is a DISADVANTAGE (not an advantage) of Ethiopia's large territorial size (1,106,000 km²)?",
+        "options": [
+          "A. Possesses diverse agro-ecological zones and varied climates",
+          "B. Has the capacity to support a large population and agricultural production",
+          "C. Requires a large army to protect its territory and long international borders",
+          "D. Greater strategic depth during foreign military aggression"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! While large territorial size provides immense advantages (vast agricultural arable land, diverse mineral wealth, climatic diversity, and strategic depth), its major disadvantages include requiring a large military apparatus and high defense spending to secure 5,260 km of borders, plus high costs for national infrastructure!",
+        "exp_om": "Deebii Sirrii: C! Bal'inni lafa Itoophiyaa (1,106,000 km²) faayidaa hedduu qabaatus, miidhaan isaa daangaa bal'aa (5,260 km) eeguuf raayyaa ittisaa guddaa fi baasii waraanaa guddaa barbaaduu isaati!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የኢትዮጵያ ሰፊ ስፋት (1,106,000 ኪ.ሜ²) በርካታ ጥቅሞች ቢኖሩትም፣ ዋነኛው ጉዳቱ 5,260 ኪ.ሜ የሚረዝመውን ድንበር ለመጠበቅ ከፍተኛ የመከላከያ ሰራዊትና ወታደራዊ በጀት የሚጠይቅ መሆኑ ነው!"
+      },
+      {
+        "id": "gees_ch1_mid2_q11_compactness_measures",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 2 (Question 11)",
+        "q": "Which measure of shape describes a greater degree of compactness in country shape analysis?",
+        "options": [
+          "A. A lower Area-Boundary (A/B) ratio and higher boundary length per area",
+          "B. Higher Area-Boundary (A/B) ratio, Higher Area-Circumference (A/C) ratio, and Boundary-Circumference (B/C) or Area-Area (A/A') ratio nearer to 1",
+          "C. An Area-Area (A/A') ratio that approaches zero",
+          "D. An elongated boundary length that exceeds circle perimeter by tenfold"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The circular shape has the highest compactness. Therefore: Higher Area-to-Boundary (A/B) ratio, Higher Area-to-Circumference (A/C) ratio, and Boundary-to-Circumference (B/C) or Area-to-Area (A/A') ratios approaching 1 indicate maximum theoretical compactness!",
+        "exp_om": "Deebii Sirrii: B! Biyyi tokko geengoo (compact) ta'uun isaa: Reeshoon A/B fi A/C olaanaa yoo ta'e, akkasumas reeshoon B/C fi A/A' gara 1tti dhihoo yoo ta'e dammaqina/compactness olaanaa qabaachuu agarsiisa!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአንድ አገር ቅርጽ ጥቅልል (compact) መሆኑ የሚረጋገጠው፦ የA/B እና A/C ንፅፅር ከፍ ሲል፣ እንዲሁም የB/C እና የA/A' ውጤት ወደ 1 ሲጠጋ ነው!"
+      },
+      {
+        "id": "gees_ch1_mid2_q22_topical_systematic_approach",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm 2 Q22 & Mid 3 T/F Q2",
+        "q": "Which approach views particular categories of physical or human phenomena as distributed over the Earth?",
+        "options": [
+          "A. Regional approach",
+          "B. Topical (Systematic) approach",
+          "C. Behavioral approach",
+          "D. Historical approach"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Topical (Systematic) approach investigates a specific topic or phenomenon (e.g. climate, soils, agriculture, or population) across the entire world or major zones. In contrast, the Regional approach examines the totality of phenomena within a specific defined region!",
+        "exp_om": "Deebii Sirrii: B! Topical (Systematic) Approach jechuun mata-duree tokko (fkn: qilleensa ykn biyyee) addunyaa mara irratti akkamitti akka faca'e qo'achuudha. Regional Approach immoo naannoo murtaa'e tokko keessatti wantoota hundumaa walitti qabee qorata!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Topical (Systematic) አቀራረብ ማለት አንድን ርዕሰ-ጉዳይ (ለምሳሌ አየር ንብረትን ወይም አፈርን) በመላው ዓለም ላይ ያለውን ስርጭት የሚያጠና ሲሆን፤ Regional አቀራረብ ደግሞ በአንድ የተወሰነ ክልል ውስጥ ያሉትን ሁሉንም ገጽታዎች በጥምረት የሚያጠና ነው!"
+      },
+      {
+        "id": "gees_ch1_mid1_fillin1_key_and_map_definition",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm 1 Fill-in Q1 & Mid 3 Q9",
+        "q": "What is the marginal element that translates conventional signs/symbols; and how is a map scientifically defined in geography?",
+        "options": [
+          "A. Scale; and a map is an exact life-sized model of the Earth",
+          "B. Key (Legend) is the marginal information listing conventional signs/symbols; and a map is a 2D SCALED representation (NOT an exact representation) of the Earth",
+          "C. Margin; and a map is an unscaled freehand sketch",
+          "D. North Arrow; and a map is an exact three-dimensional physical sculpture of the globe"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Key (Legend) is the vital marginal information listing conventional symbols and signs with their explanations. A map is scientifically defined as a two-dimensional, SCALED representation of part or all of the Earth on a flat surface—it is NOT an \"exact\" replica because curved surfaces cannot be flattened without distortion!",
+        "exp_om": "Deebii Sirrii: B! Key (Legend) odeeffannoo qarree mallattoolee kaartaa hiikudha. Kaartaan fakkii diriiraa (2-dimensional) SCALED (safartuun gadi xiqqaate) kan fuula lafaa agarsiisudha malee qaama guutuu qajeeltoo miti!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Key (Legend) በካርታው ላይ ያሉ ምልክቶችን የሚያብራራ የጠርዝ መረጃ ነው። እንዲሁም ካርታ የመሬትን ገጽታ በመጠኑ ቀንሶ (scaled) በጠፍጣፋ ወረቀት (2D) ላይ የሚያሳይ ውክልና ነው!"
+      }
+    ],
+    "2": [
+      {
+        "id": "gees_ch2_mid1_q1_half_life_math",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Part III Q1 - Half-Life Math)",
+        "q": "A rock is formed with 3,000 atoms of a radioactive parent element, and has 375 parent atoms today. If the half-life is 1,000,000 years, how old is the rock?",
+        "options": [
+          "A. 1,000,000 years",
+          "B. 2,000,000 years",
+          "C. 3,000,000 years (3 half-lives elapsed: 3,000 -> 1,500 -> 750 -> 375)",
+          "D. 4,000,000 years"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Step-by-step decay calculation:\nStart: 3,000 atoms (0 half-lives)\nAfter 1st half-life: 1,500 atoms (1,000,000 years)\nAfter 2nd half-life: 750 atoms (2,000,000 years)\nAfter 3rd half-life: 375 atoms (3,000,000 years)!\nSince 3 half-lives have elapsed, 3 × 1,000,000 = 3,000,000 years old!",
+        "exp_om": "Deebii Sirrii: C! Herrega Half-life:\nJalqaba: 3,000\nMarsaa 1ffaa booda: 1,500 (waggaa 1,000,000)\nMarsaa 2ffaa booda: 750 (waggaa 2,000,000)\nMarsaa 3ffaa booda: 375 (waggaa 3,000,000)!\nKanaaf marsaa 3 darbe: 3 × 1,000,000 = waggaa 3,000,000 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የHalf-life ስሌት ቅደም ተከተል፦\nመነሻ = 3,000 አተሞች\nከ1ኛ ዙር በኋላ = 1,500 አተሞች (1 ሚሊየን ዓመት)\nከ2ኛ ዙር በኋላ = 750 አተሞች (2 ሚሊየን ዓመት)\nከ3ኛ ዙር በኋላ = 375 አተሞች (3 ሚሊየን ዓመት)!\nበዚህ መሰረት 3 ዙሮች አልፈዋል፦ 3 × 1,000,000 = 3,000,000 (3 ሚሊየን) ዓመት!"
+      },
+      {
+        "id": "gees_ch2_mid1_q6_odd_one_mesozoic_periods",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 1 (Question 6)",
+        "q": "Identify the odd one out among the following geological periods: Tertiary, Triassic, Jurassic, Cretaceous.",
+        "options": [
+          "A. Tertiary (belongs to Cenozoic Era, whereas Triassic, Jurassic, and Cretaceous are Mesozoic)",
+          "B. Triassic",
+          "C. Jurassic",
+          "D. Cretaceous"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Tertiary belongs to the Cenozoic Era (which consists of Tertiary and Quaternary periods). In contrast, Triassic, Jurassic, and Cretaceous are the three periods comprising the Mesozoic Era!",
+        "exp_om": "Deebii Sirrii: A! Tertiary jaarraa Cenozoic keessatti ramadama. Triassic, Jurassic, fi Cretaceous immoo kutaalee jaarraa Mesozoic keessatti argaman 3nidha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! Tertiary በCenozoic ዘመን ውስጥ የሚመደብ ሲሆን፤ Triassic, Jurassic እና Cretaceous ደግሞ የMesozoic ዘመን 3ቱ ክፍለ-ዘመናት (periods) ናቸው!"
+      },
+      {
+        "id": "gees_ch2_mid1_q9_quaternary_deposits_mismatch",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm 1 (Question 9)",
+        "q": "Which Quaternary deposit of Ethiopia is NOT correctly combined with its depositional environment?",
+        "options": [
+          "A. Lacustrine deposits — deposition in lakes and inland depressions",
+          "B. Glacio-fluvial deposits — deposition on sea-invaded area",
+          "C. Fluvial deposits — deposition along river courses and floodplains",
+          "D. Aeolian deposits — wind-blown sand deposits in arid lowlands"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Glacio-fluvial deposits are formed by melting glacial meltwater on high glaciated mountains (such as the Bale and Arsi mountains and Mt. Kaka during the Pleistocene)—NOT on sea-invaded areas! Deposition on sea-invaded coastal areas is classified as Marine/Coastal deposits.",
+        "exp_om": "Deebii Sirrii: B! Glacio-fluvial jechuun kuusaa cabbii gaarreen gurguddoo (Bale, Kaka, Ras Dashen) irratti baqe malee galaana keessatti kan kuufame miti. Galaana keessatti kan uumamu Marine/Coastal deposits jedhama!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Glacio-fluvial የሚባለው በበረዶማ ከፍተኛ ተራሮች (እንደ ባሌ እና ካካ ተራሮች) ላይ በበረዶ መቅለጥ የሚፈጠር ክምችት እንጂ በባህር ውስጥ የሚፈጠር አይደለም። በባህር ውስጥ የሚፈጠረው የባህር ክምችት (Marine deposits) ይባላል!"
+      },
+      {
+        "id": "gees_ch2_mid1_q14_precambrian_events_except",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Question 14)",
+        "q": "All of the following were major geological events of the Precambrian Era in Ethiopia EXCEPT:",
+        "options": [
+          "A. Slow rising and sinking of the land (Epeirogenesis)",
+          "B. Orogenesis (mountain building) and intense folding",
+          "C. Formation of crystalline basement complex rocks with high metamorphism",
+          "D. Intrusive and extrusive volcanic activity"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Slow rising and sinking of the land (Epeirogenesis) occurred during the Mesozoic Era, causing the transgression and regression of the sea. The Precambrian Era was dominated by Orogenesis, severe folding, metamorphic basement complex rocks, and intrusive volcanism!",
+        "exp_om": "Deebii Sirrii: A! Epeirogenesis (lafti suuta gadi-lixuu fi ol-ka'uu) kan uumame jaarraa Mesozoic keessa yoo ta'u galaanni akka seenuuf ba'u godhe. Precambrian keessatti kan uumame Orogenesis, folding cimaa fi dhagaa bu'uuraa (basement complex) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመሬት በዝግታ ወደታች መስመጥና ወደላይ መነሳት (Epeirogenesis) የተከሰተው በMesozoic ዘመን ሲሆን የህንድ ውቅያኖስ እንዲገባና እንዲወጣ ምክንያት ሆኗል። የPrecambrian ዘመን ዋና ክስተቶች ግን Orogenesis (ተራራ መፈጠር)፣ Folding እና ጥንታዊው Basement ድንጋይ መፈጠር ናቸው!"
+      },
+      {
+        "id": "gees_ch2_mid1_q15_mesozoic_rocks_except",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 1 (Question 15)",
+        "q": "All statements about Mesozoic sedimentary rocks in Ethiopia are correct EXCEPT:",
+        "options": [
+          "A. Adigrat (Lower) Sandstone was formed during the transgression of the sea.",
+          "B. Hintalo limestone is formed by the regression of the sea.",
+          "C. Upper Sandstone was formed during the regression of the sea towards the southeast.",
+          "D. Adigrat Sandstone is older and thicker in the southeast, while Upper Sandstone is thicker and younger in the southeast."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Statement B is false. Both Adigrat Sandstone and Hintalo Limestone were deposited during the TRANSGRESSION (invasion) of the sea. Upper Sandstone was the only layer deposited during the REGRESSION (withdrawal) of the sea! Adigrat is older and thicker in the SE; Upper Sandstone is thicker and younger in the SE.",
+        "exp_om": "Deebii Sirrii: B! Hintalo limestone kan uumame yeroo galaanni lafa uwwise (Transgression) keessatti malee yeroo galaanni deebi'u (Regression) miti. Regression yeroo jedhamu kan kuufame Upper Sandstone qofadha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! Hintalo limestone የተፈጠረው ባህሩ ወደ መሬት ዘልቆ በገባበት ወቅት (Transgression) እንጂ ባህሩ በሚያፈገፍግበት ጊዜ (Regression) አይደለም። ባህሩ ሲያፈገፍግ የተፈጠረው የላይኛው አሸዋ ድንጋይ (Upper Sandstone) ነው!"
+      },
+      {
+        "id": "gees_ch2_mid1_q16_endogenic_vs_exogenic_odd",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm 1 Q16 & Mid 2 Q15",
+        "q": "Identify the odd one out among geomorphic processes: Weathering, Degradation/Erosion, Faulting/Orogenesis, Deposition.",
+        "options": [
+          "A. Weathering",
+          "B. Degradation / Erosion",
+          "C. Faulting / Orogenesis (Endogenic internal processes, whereas others are Exogenic external processes)",
+          "D. Deposition"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Faulting and Orogenesis are Endogenic (internal) earth processes driven by subterranean tectonic energy. Weathering, Degradation (Erosion), and Deposition are Exogenic (external/geomorphic) processes that sculpture and wear down the land surface!",
+        "exp_om": "Deebii Sirrii: C! Faulting fi Orogenesis humnoota KEESSOO (Endogenic) yoo ta'an; Weathering, Erosion, fi Deposition humnoota ALAA (Exogenic / Geomorphic) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ C! Faulting እና Orogenesis የመሬት ውስጣዊ ኃይሎች (Endogenic) ሲሆኑ፤ Weathering፣ Erosion እና Deposition ግን የመሬት ገጽታን የሚያስተካክሉ ውጫዊ ኃይሎች (Exogenic) ናቸው!"
+      },
+      {
+        "id": "gees_ch2_mid1_q17_rift_valley_effects_except",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Question 17)",
+        "q": "All of the following are major physiographic effects of the formation of the Rift Valley EXCEPT:",
+        "options": [
+          "A. Division of the Ethiopian plateau into Western and Southeastern Highlands",
+          "B. Separation of the Arabian plate from the African continent",
+          "C. Separation of the African continent from South American landmasses",
+          "D. Formation of the Red Sea, Gulf of Aden, and East African graben system"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Africa separated from South America during the Mesozoic breakup of Pangaea (~130 million years ago), long before the Cenozoic Rift Valley formed. The Rift Valley separated Arabia from Africa, divided the Ethiopian plateau into two, and formed the Dead Sea, Red Sea, and Gulf of Aden troughs!",
+        "exp_om": "Deebii Sirrii: C! Afrikaan Ameerikaa Kibbaa irraa kan fottoqxe jaarraa Mesozoic keessa ture malee Rift Valley wajjin wal hin qabatu! Rift Valley: Afrikaa fi Arabiyaa gargar baase, platoo Itoophiyaa bakka lamatti qoode, fi Haroolee qinxamaa uume!",
+        "exp_am": "ትክክለኛ መልስ፡ C! አፍሪካ ከደቡብ አሜሪካ የተለየችው በጥንቱ የሜሶዞይክ ዘመን (Mesozoic era) ሲሆን ከስምጥ ሸለቆ ጋር ግንኙነት የለውም። የስምጥ ሸለቆ መፈጠር አረቢያን ከአፍሪካ የለየ፣ የኢትዮጵያን ደጋማ ቦታ በሁለት የከፈለና በርካታ የስምጥ ሸለቆ ሐይቆችን ያስገኘ ነው!"
+      },
+      {
+        "id": "gees_ch2_mid1_q20_yubdo_platinum_greenstone_belt",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 1 (Question 20)",
+        "q": "In which mineral potential site of Ethiopia do we find the Yubdo Platinum mine?",
+        "options": [
+          "A. The Northern Greenstone Belt (Tigray)",
+          "B. The Southern Greenstone Belt (Adola Belt)",
+          "C. The Western and South-western greenstone belt",
+          "D. The Ogaden Sedimentary Basin"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! The Yubdo Platinum mine (Wellega) is situated in the Western and South-western greenstone belt, which also hosts primary gold (Dul, Tulu-Kape, Oda-Godere, Akobo) and Bikilal iron ore. The Southern Belt hosts Lega-dembi gold and Kenticha tantalum; the Northern Belt hosts Tigray primary gold!",
+        "exp_om": "Deebii Sirrii: C! Qabeenyi albuuda Pilaatiiniyeemii (Platinum) Yubdo kan argamu Greenstone Belt Dhihaa fi Kibba-Dhihaa (Western & SW Greenstone Belt - Wallagga) keessatti!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የዩብዶ ፕላቲነም (Yubdo Platinum - ወለጋ) የሚገኘው በምዕራብ እና ደቡብ-ምዕራብ የግሪንስቶን ቀበቶ (Western & South-western Greenstone Belt) ውስጥ ነው!"
+      },
+      {
+        "id": "gees_ch2_mid2_q16_q17_earliest_life_hierarchy",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm 2 (Q16 & Q17)",
+        "q": "When did the earliest life on Earth appear; and what is the chronological order of the Geological Time Scale from longest to shortest time span?",
+        "options": [
+          "A. 1.0 billion years ago; Epoch -> Period -> Era -> Eon",
+          "B. Earliest life appeared 3.5 billion years ago (Earth formed 4.5 billion years ago); and chronological order from longest to shortest is Eon -> Era -> Period -> Epoch",
+          "C. 540 million years ago; Period -> Epoch -> Era -> Eon",
+          "D. 2.0 billion years ago; Era -> Eon -> Epoch -> Period"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Earth formed approximately 4.5 billion years ago, and earliest life emerged ~3.5 billion years ago in the Precambrian. In the Geological Time Scale, the hierarchical divisions from longest to shortest are: Eon -> Era -> Period -> Epoch!",
+        "exp_om": "Deebii Sirrii: B! Lafti waggoota biliyoona 4.5 dura kan uumamte yoo ta'u, lubbu-qabeeyyiin jalqabaa waggoota biliyoona 3.5 dura mul'atan. Tartiiba yeroo ji'ooloojii dheeraa irraa gara gabaabaatti: Eon > Era > Period > Epoch!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ምድር ከ4.5 ቢሊየን ዓመታት በፊት የተፈጠረች ሲሆን፣ የመጀመሪያዎቹ ሕያዋን ፍጥረታት የተገኙት ከ3.5 ቢሊየን ዓመታት በፊት ነው። የጂኦሎጂ የጊዜ ሰሌዳ ከረጅሙ ወደ አጭሩ፦ Eon > Era > Period > Epoch ቅደም ተከተል አለው!"
+      },
+      {
+        "id": "gees_ch2_mid2_q21_paleozoic_denudation_no_rocks",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm 2 Q21 & Mid 1 T/F Q4",
+        "q": "Rock formation in Ethiopia is rarely observed during which geological Era?",
+        "options": [
+          "A. Precambrian Era",
+          "B. Paleozoic Era (dominated by denudation and peneplanation)",
+          "C. Mesozoic Era",
+          "D. Cenozoic Era"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Paleozoic Era in Ethiopia was an era of intense, prolonged denudation (weathering and erosion) and peneplanation. Because mountains were worn down to sea level and marine deposition had not yet occurred, rock formation from this era is rarely observed in Ethiopia!",
+        "exp_om": "Deebii Sirrii: B! Jaarraa Paleozoic keessa Itoophiyaa keessatti dhagaan haaraan hin uumamne; sababiin isaas waggoota miliyoona 375f dhiqamiinsi (denudation) cimaan gaarreen diigee lafa diriiraa godhee ture!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በPaleozoic ዘመን በኢትዮጵያ ውስጥ ምንም ዓይነት የድንጋይ ክምችት አልተፈጠረም፤ ምክንያቱም ለ375 ሚሊየን ዓመታት ያልተቋረጠ የመሸርሸር ሂደት (denudation) ተከስቶ ምድሩን ጠፍጣፋ አድርጎት ስለነበር ነው!"
+      },
+      {
+        "id": "gees_ch2_mid3_q11_basement_complex_exposed_except",
+        "filter": "COC",
+        "source": "🏛️ HU Midterm 3 (Q11 & Q15)",
+        "q": "Metallic minerals in Ethiopia are associated with Precambrian crystalline basement complex rocks, which are exposed in Asosa, Northern Tigray, Southern Omo, and Eastern Hararghe, EXCEPT:",
+        "options": [
+          "A. Western Asosa and Gambella borderlands",
+          "B. Northern Tigray and Eastern Hararghe",
+          "C. Ogaden lowlands (buried beneath thousands of meters of Mesozoic sedimentary strata)",
+          "D. Southern Omo Valley and Adola-Borena"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Precambrian basement complex rocks (and their metallic minerals) are exposed where overlying younger rocks were stripped by erosion: Asosa, northern Tigray, southern Omo, and eastern Hararghe. In the Ogaden lowlands, the basement complex is deeply buried beneath thick Mesozoic sedimentary rocks and Cenozoic deposits!",
+        "exp_om": "Deebii Sirrii: C! Dhagaan bu'uuraa (Basement complex) fi albuudonnii sibiilaa Ogaaden keessatti hin mul'atan; sababiin isaas Ogaaden baqqaana dhagaa sedimentary Mesozoic gadi fagaateen uwwifameera!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የPrecambrian basement ድንጋዮች እና የብረታብረት ማዕድናት በኦጋዴን ቆላማ ስምጥ ውስጥ አይገኙም፤ ምክንያቱም የኦጋዴን መሬት በሺዎች በሚቆጠሩ ሜትሮች የሜሶዞይክ የደለል ድንጋይ (Sedimentary rock) የተሸፈነ በመሆኑ ነው!"
+      },
+      {
+        "id": "gees_ch2_mid3_q16_absolute_vs_relative_dating",
+        "filter": "COC",
+        "source": "🏛️ HU Midterm 3 Q16 & Mid 1 Fill-in Q5",
+        "q": "Absolute dating gives exact age in numbers using radioactive elements (Potassium-Argon is best for minerals/rocks; Carbon-14 half-life is 5,730 yrs), whereas dating comparative age (older vs. younger) is called:",
+        "options": [
+          "A. Relative dating gives comparative age (older vs. younger); Absolute dating gives exact age in numbers",
+          "B. Absolute dating gives comparative age; Relative dating gives exact age in numbers",
+          "C. Stratigraphic superposition gives numerical exact age; Carbon-14 dates 2-billion-year-old rocks",
+          "D. Peneplanation dating gives exact numerical age; Orogenesis gives comparative age"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Absolute (radiometric) dating gives the exact chronological age in numbers using radioactive isotope half-lives (Potassium-Argon is best for ancient rocks and minerals; Carbon-14 half-life is 5,730 years for organic remains). In contrast, Relative dating determines comparative chronological order (which rock is older or younger)!",
+        "exp_om": "Deebii Sirrii: A! Absolute (Radiometric) dating umrii dhagaa lakkoofsa qajeeltoon waggaadhaan kan herregudha (Potassium-Argon dhagaa duriif; Carbon-14 lubbu-qabeeyyiif). Relative dating immoo wal-bira qabuun kamtu hangafa kamtu quxisuu kan jedhu adda baasa!",
+        "exp_am": "ትክክለኛ መልስ፡ A! Absolute (Radiometric) dating የድንጋይን ትክክለኛ ዕድሜ በቁጥር የሚሰጥ ሲሆን (Potassium-Argon ለጥንታዊ ድንጋዮች፤ Carbon-14 ለቅርብ ጊዜ ቅሪቶች)፤ Relative dating ደግሞ የትኛው እንደሚበልጥና እንደሚያንስ አንጻራዊ ዕድሜን ብቻ የሚያሳይ ነው!"
+      }
+    ],
+    "3": [
+      {
+        "id": "gees_ch3_roof_of_east_africa",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Question 8)",
+        "q": "Ethiopia is famously described as the \"Roof of East Africa\" because:",
+        "options": [
+          "A. Ethiopia has relatively the largest elevated landmass in Africa (56% >1,000m, demarcated by the 1,000m contour line).",
+          "B. It contains the lowest continental depression on the African continent.",
+          "C. Its highest mountain peak Ras Dashen is the tallest mountain in the world.",
+          "D. It experiences permanent snowfall across all highlands throughout the year."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ethiopia is termed the \"Roof of East Africa\" because more than 56% of its landmass lies above 1,000 meters elevation (demarcated by the 1,000m contour line separating highlands from lowlands), giving Ethiopia the largest single elevated landmass in the entire African continent!",
+        "exp_om": "Deebii Sirrii: A! Itoophiyaan \"Roof of East Africa\" (Baaxii Baha Afrikaa) kan jedhamtuuf, bal'ina lafa ishee keessaa %56 ol sarara olka'iinsa meetira 1,000 (1,000m contour line) olitti waan argamuufi lafa ol-ka'aa bal'aa Afrikaa keessaa isa tokkoffaa waan qabduufi!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ኢትዮጵያ \"የምስራቅ አፍሪካ ጣሪያ\" (Roof of East Africa) የምትባለው ከጠቅላላ የመሬት ስፋቷ ውስጥ ከ56% በላይ የሚሆነው ከ1,000 ሜትር ከፍታ በላይ ስለሚገኝና በአፍሪካ ውስጥ ትልቁን የተከማቸ ደጋማ መሬት በይዞታዋ ስላላት ነው!"
+      },
+      {
+        "id": "gees_ch3_shewan_highlands_except",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Question 11)",
+        "q": "All of the following statements are true about the Central (Shewan) Highlands EXCEPT:",
+        "options": [
+          "A. It forms a radial drainage divide between the Abay, Omo-Ghibe, and Awash river basins.",
+          "B. Mount Abuye Meda (4,012m) in Northern Shewa and Mount Guraghe (3,721m) are prominent peaks.",
+          "C. It has the smallest proportion of elevated ground among all the physiographic regions of Ethiopia.",
+          "D. Although it occupies the smallest areal extent (11%) among Western Highland massifs, nearly 75% of its area lies above 2,000 meters."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Statement C is FALSE. While the Shewan Plateau is the smallest in areal size (11% of Western Highlands), nearly three-quarters (75%) of its total area lies above 2,000 meters elevation, giving it the LARGEST (not smallest) proportion of elevated ground among all physiographic subdivisions! It also acts as the central water divide between Abay, Omo, and Awash.",
+        "exp_om": "Deebii Sirrii: C! Himni C soba. Platoo Shawaa bal'ina lafaatiin isa xiqqaata (%11) ta'us, lafa isaa keessaa %75 kan ta'u olka'iinsa meetira 2,000 ol waan ta'eef dhibbeentaa lafa olka'aa isa GUDDAA (the largest proportion) qaba malee isa xiqqaataa miti!",
+        "exp_am": "ትክክለኛ መልስ፡ C! አረፍተ ነገር C ስህተት ነው። የሸዋ ደጋማ ቦታ በስፋቱ አነስተኛው (11%) ቢሆንም፣ ከግዛቱ 75% የሚሆነው ከ2,000 ሜትር በላይ ከፍታ ያለው በመሆኑ ከሁሉም የኢትዮጵያ ክፍሎች ከፍተኛውን የደጋማ መሬት ንፅፅር (largest proportion of elevated ground) ይይዛል!"
+      },
+      {
+        "id": "gees_ch3_afar_triangle_economic_except",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm 1 (Question 12)",
+        "q": "All of the following are major economic significances of the Afar Triangle depression EXCEPT:",
+        "options": [
+          "A. Rain-fed agriculture (Afar is hot and dry; its importance is salt extraction, geothermal energy, and irrigation along the Awash River).",
+          "B. Massive salt extraction from the Danakil / Kobar Sink.",
+          "C. High geothermal energy potential from tectonic volcanic centers.",
+          "D. Irrigated agro-industrial plantation farming along the Awash River."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Afar Triangle is hyper-arid and extremely hot, with annual rainfall typically below 200–400 mm, making rain-fed agriculture completely impossible! Its true economic importance lies in mineral salt mining (Dallol/Kobar Sink), geothermal power potential (Tendaho, Aluto-Langano), and large-scale irrigated sugar/cotton estates along the Awash River.",
+        "exp_om": "Deebii Sirrii: A! Naannoon Afar garmalee ho'aa fi gogaa waan ta'eef roobarratti hundaa'anii midhaan facaasuun (rain-fed agriculture) hin danda'amu! Faayidaan isaa ashaboo baasuu (Kobar Sink), anniisaa hoo'a lafaa (geothermal), fi jallisiidhaan qotachuu (Awash) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአፋር ትሪያንግል እጅግ ሞቃታማና ደረቅ በመሆኑ በዝናብ ላይ የተመሠረተ የሰብል እርሻ (rain-fed agriculture) ፈጽሞ አይካሄድበትም! ዋነኛ ኢኮኖሚያዊ ጠቀሜታው የጨው ማውጣት (ኮባር ስንክ)፣ የጂኦተርማል ኃይል እና በአዋሽ ወንዝ የሚካሄድ የመስኖ እርሻ ነው!"
+      },
+      {
+        "id": "gees_ch3_western_highlands_size_order",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm 1 (Question 19)",
+        "q": "In terms of areal size, which is the correct order of the Western Highlands from largest to smallest?",
+        "options": [
+          "A. Southwestern Highlands -> North Central Massifs -> Shewa Plateau -> Tigray Plateau",
+          "B. North Central Massifs -> Southwestern Highlands (22.7%) -> Tigray Plateau (13%) -> Shewa Plateau (11%)",
+          "C. Tigray Plateau -> Shewa Plateau -> North Central Massifs -> Southwestern Highlands",
+          "D. Shewa Plateau -> North Central Massifs -> Southwestern Highlands -> Tigray Plateau"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The 4 subdivisions of the Western Highlands ordered by areal extent from largest to smallest are: (1) North Central Massifs (largest, covering Gonder, Wello, Gojjam), (2) Southwestern Highlands (~22.7% of highlands), (3) Tigray Plateau (~13%), and (4) Shewa Plateau (~11%, smallest in area but highest average elevation)!",
+        "exp_om": "Deebii Sirrii: B! Tartiibni bal'ina Lafa Olka'aa Dhihaa isa guddaa irraa gara isa xiqqaatti: 1) North Central Massifs (isa guddaa), 2) Southwestern Highlands (%22.7), 3) Tigray Plateau (%13), fi 4) Shewa Plateau (%11 - isa xiqqaataa) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የምዕራባዊ ደጋማ ቦታዎች በስፋታቸው ከትልቁ ወደ ትንሹ ሲደረደሩ፦ 1) የሰሜን መካከለኛው ተራራማ ክፍል (North Central Massifs)፣ 2) የደቡብ ምዕራብ ደጋማ ቦታ (22.7%)፣ 3) የትግራይ ፕላቶ (13%)፣ 4) የሸዋ ፕላቶ (11%) ናቸው!"
+      },
+      {
+        "id": "gees_ch3_western_lowlands_north_to_south",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm 1 (Short Answer Q1)",
+        "q": "What is the correct order of the four subdivisions of the Western Lowlands from North to South?",
+        "options": [
+          "A. Baro lowland -> Tekeze lowland -> Abay-Dinder lowland -> Ghibe/Omo lowland",
+          "B. Tekeze lowland -> Abay-Dinder lowland -> Baro lowland (wettest, suitable for mechanized agriculture) -> Ghibe/Omo lowland (structurally part of the Rift Valley)",
+          "C. Ghibe/Omo lowland -> Baro lowland -> Abay-Dinder lowland -> Tekeze lowland",
+          "D. Abay-Dinder lowland -> Tekeze lowland -> Ghibe/Omo lowland -> Baro lowland"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Western Lowlands run along the western frontier from North to South in the following sequence: (1) Tekeze Lowland (north, semi-arid), (2) Abay-Dinder Lowland, (3) Baro Lowland (the wettest lowland with rich alluvial soils, suitable for mechanized agriculture), and (4) Ghibe/Omo Lowland (southernmost, structurally part of the Rift Valley)!",
+        "exp_om": "Deebii Sirrii: B! Tartiibni Lafa Gammoojjii Dhihaa Kaabaa gara Kibbaatti: (1) Gammoojjii Tekeze (kaaba), (2) Gammoojjii Abay-Dinder, (3) Gammoojjii Baro (isa jiidha qabu fi qonna makaanaayizdiif ta'u), fi (4) Gammoojjii Ghibe/Omo (kibba) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የምዕራባዊ ቆላማ ቦታዎች ከሰሜን ወደ ደቡብ ቅደም ተከተል፦ 1) የተከዜ ቆላ፣ 2) የአባይ-ድንደር ቆላ፣ 3) የባሮ ቆላ (እጅግ እርጥበታማና ለዘመናዊ ሜካናይዝድ እርሻ ተስማሚ)፣ 4) የጊቤ/ኦሞ ቆላ (የደቡቡ ጫፍ) ናቸው!"
+      },
+      {
+        "id": "gees_ch3_central_rift_vs_chew_bahir",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm 1 T/F Q6 & Fill-in Q4",
+        "q": "Which statement accurately describes the Main Ethiopian Rift (Central Rift) compared to the Chew Bahir Rift?",
+        "options": [
+          "A. The Main Ethiopian Rift is the lowest and hottest part filled with massive salt deposits, while Chew Bahir is the highest plateau.",
+          "B. The Main Ethiopian Rift (Central Rift) is the narrowest, highest, and most densely populated/vegetated part of the Rift Valley; whereas the Chew Bahir Rift is the smallest marshy depression covered by tall grass fed by Segen and Woito (NOT massive salt accumulation, which is in the Afar Danakil/Kobar Sink).",
+          "C. Chew Bahir contains the largest active tectonic volcanoes like Erta Ale.",
+          "D. Both depressions are identical in elevation and contain deep crater lakes."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Ethiopian Rift Valley has 3 distinct units: (1) Afar Triangle (widest, lowest, hottest, with Dallol salt sinks), (2) Main Ethiopian Rift / Central Rift (narrowest, highest elevation ~1,600–1,800m, wettest, densely populated, with major lakes), and (3) Chew Bahir Rift (smallest, southernmost shallow marshy depression covered by tall swamp grass and fed by Segen and Woito rivers)!",
+        "exp_om": "Deebii Sirrii: B! Sululli Qiinxamaa Giddu-galeessaa (Main Ethiopian Rift) isa dhiphaa, ol-ka'aa, bosonaa fi baay'ina uummataatiin beekamaadha. Chew Bahir immoo kutaalee sululicha keessaa isa xiqqaataa, lafa dhoqqee fi marga dheeraan uwwifame kan laggeen Segen fi Woitoon sooramuudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ማዕከላዊው የስምጥ ሸለቆ ክፍል (Main Ethiopian Rift) ጠባብ፣ ከፍታ ያለው፣ በደን የተሸፈነና የሰው ቁጥር የበዛበት ሲሆን፤ የጨው ባህር (Chew Bahir) ደግሞ በደቡብ የሚገኝ ረግረጋማ፣ በረጅም ሳር የተሸፈነና በሰገን እና ወይጦ ወንዞች የሚመገብ አነስተኛ የመስመጥ ስፍራ ነው!"
+      },
+      {
+        "id": "gees_ch3_rift_valley_stability_tf",
+        "filter": "TF",
+        "source": "🏛️ HU Midterm 2 (T/F Question 5)",
+        "q": "TRUE or FALSE: The Rift Valley region of Ethiopia is the most stable part of the country.",
+        "options": [
+          "A. TRUE — because tectonic plates underneath have stopped moving for 50 million years.",
+          "B. FALSE — it is the most UNSTABLE part of the country with active volcanoes like Erta Ale, hot springs, fumaroles, and frequent earthquakes.",
+          "C. TRUE — because it is covered by thick crystalline basement rocks.",
+          "D. FALSE — only because rainfall causes minor soil erosion."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (FALSE)! The Rift Valley is the most geologically UNSTABLE, dynamic, and mobile zone in East Africa! It is an active divergent tectonic boundary tearing the African continent apart, featuring intense seismic activity (earthquakes), active volcanism (Erta Ale lava lake, Fentale, Dabbahu), hot mineral springs, and geothermal fumaroles.",
+        "exp_om": "Deebii Sirrii: B (SOBA)! Sululli Qiinxamaa (Rift Valley) naannoo tasgabbaa'aa utuu hin taane, naannoo raafama lafaa cimaan (earthquakes), volkaanoo dhohu (Erta Ale), fi ho'a lafaatiin jeequmsi tectonics itti heddummaatu isa UNSTABLE dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B (ሐሰት)! የስምጥ ሸለቆው ቀጣና የተረጋጋ ሳይሆን በኢትዮጵያ ውስጥ እጅግ ያልተረጋጋ (unstable) እና ንቁ የመሬት መንቀጥቀጥ፣ ንቁ እሳተ-ገሞራዎች (እንደ ኤርታ አሌ)፣ ፍልውሃዎችና እንፋሎት የሚገኙበት የምድር ስንጥቅ ነው!"
+      },
+      {
+        "id": "gees_ch3_north_central_massifs_facts",
+        "filter": "COC",
+        "source": "🏛️ HU Geography Module Chapter 3 Exam Bank",
+        "q": "Which physiographic subdivision houses 19 of Ethiopia's 26 peaks >4,000m (including Ras Dashen at 4,620m, 4th in Africa), Lake Tana basin (Fogera/Dembia plains), and the historic Yeju-Wadla Delanta land bridge connecting Gonder/Gojjam to Wello?",
+        "options": [
+          "A. The Tigray Plateau",
+          "B. The North Central Massifs",
+          "C. The Hararghe Plateau",
+          "D. The Southeastern Lowlands"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The North Central Massifs (comprising the Simien, Gonder, Gojjam, and Wello massifs) contain 19 of Ethiopia's 26 highest peaks >4,000m—including Ras Dashen (4,620m, highest in Ethiopia, 4th in Africa). It also cradles the Lake Tana depression (Fogera/Dembia plains) and the historic Yeju-Wadla Delanta land bridge connecting Gojjam/Gonder to Wello!",
+        "exp_om": "Deebii Sirrii: B! North Central Massifs fiixeelee gaaraa 4,000m ol ta'an 26 keessaa 19 (Ras Dashen 4,620m dabalatee) kan qabateedha. Akkasumas Haroo Xaanaa (Dirree Fogera/Dembia) fi bu'uura seenaa Yeju-Wadla Delanta of keessatti qabata!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሰሜን መካከለኛው ተራራማ ክፍል (North Central Massifs) ከ4,000 ሜትር በላይ ከፍታ ካላቸው 26 የኢትዮጵያ ጫፎች ውስጥ 19ኙን (ራስ ዳሽን 4,620 ሜ ጨምሮ) ይዟል። በተጨማሪም የጣና ሐይቅን ተፋሰስና ታሪካዊውን የየጁ-ዋድላ ደላንታ የመሬት ድልድይ ያቀፈ ነው!"
+      },
+      {
+        "id": "gees_ch3_southeastern_highlands_landmarks",
+        "filter": "COC",
+        "source": "🏛️ HU Geography Module Chapter 3 Exam Bank",
+        "q": "In the Southeastern Highlands & Lowlands (37% of Ethiopia), which pair of landmarks, plateaus, and rivers is CORRECTLY identified?",
+        "options": [
+          "A. Arsi is separated from Bale by the Tekeze River; Mount Guge is located in Hararghe.",
+          "B. Arsi is separated from Bale by the Wabishebelle River; Bale is separated from Sidama (Jemjem coffee plateau) by the Ghenale River; Weyb River cut Sof Omar Cave through Mesozoic limestone; Tulu-Demtu (4,377m) is in Bale; and Gara-Muleta (3,381m) is in Hararghe Plateau.",
+          "C. Mount Ras Dashen is situated in the Bale Mountains; Sof Omar Cave was carved by the Awash River.",
+          "D. Bale is separated from Sidama by the Baro River; the highest peak is Gara-Muleta at 4,620m."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In the Southeastern Highlands: (1) Wabishebelle River gorge separates the Arsi Plateau from the Bale Highlands; (2) Ghenale River separates Bale from Sidama (Jemjem coffee plateau); (3) The Weyb River dissolved and carved the famous Sof Omar Cave through Jurassic limestone; (4) Tulu-Demtu (4,377m, 2nd highest in Ethiopia) is in Bale; and (5) Gara-Muleta (3,381m) is in Hararghe!",
+        "exp_om": "Deebii Sirrii: B! Lafa Olka'aa Kibba-Bahaa keessatti: Lagni Wabi-Shaballee Arsiifi Baalee gargar baasa; Baaleefi Sidaamaa Lagni Ganaalee gargar baasa; Lagni Weyb Holqa Soof-Umar dhagaa limestone keessa qotee uume; Gaarri Tulu-Damtumaa (4,377m) Baalee keessatti argama; fi Garaa-Mul'ataa Harargee keessatti argama!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በደቡብ-ምስራቅ ደጋማ ቦታዎች፦ ዋቢሸበለ ወንዝ አርሲንና ባሌን ይለያል፤ ገናሌ ባሌንና ሲዳማን ይለያል፤ ዌይብ ወንዝ ታዋቂውን የሶፍ ዑመር ዋሻ በኖራ ድንጋይ ውስጥ ቆርጦ ፈጥሯል፤ ቱሉ ደምቱ (4,377 ሜ) በባሌ ውስጥ ሲሆን ጋራ-ሙለታ (3,381 ሜ) በሐረርጌ ፕላቶ ይገኛል!"
+      },
+      {
+        "id": "gees_ch3_southwestern_highlands_wettest",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Geography Module Chapter 3 Exam Bank",
+        "q": "Which subdivision of the Western Highlands is the wettest plateau in Ethiopia, accommodates the most diverse ethnic-linguistic groups, and has Mount Guge (4,200m) as its highest peak?",
+        "options": [
+          "A. The Tigray Plateau",
+          "B. The Shewan Plateau",
+          "C. The Southwestern Highlands",
+          "D. The North Central Massifs"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! The Southwestern Highlands (covering Wellega, Illubabor, Jimma, Kaffa, and Gamo-Gofa) is the wettest plateau in Ethiopia (receiving >1,400 to 2,800 mm of rain annually), holds dense tropical rainforests, accommodates the highest ethno-linguistic diversity, and has Mount Guge (4,200m in Gamo) as its highest peak!",
+        "exp_om": "Deebii Sirrii: C! Lafa Olka'aa Kibba-Dhihaa (Southwestern Highlands) platoo isa rooba olaanaa (wettest, hanga 2,800 mm) qabuu fi sab-daneessummaa afaanii fi aadaa bal'aa qabuudha; fiixeen isaa inni guddaan Gaara Guugee (Mount Guge - 4,200m) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ C! የደቡብ ምዕራብ ደጋማ ቦታ (Southwestern Highlands) በኢትዮጵያ እጅግ እርጥበታማው (በዓመት እስከ 2,800 ሚ.ሜ ዝናብ)፣ የበርካታ ብሔረሰቦችና ቋንቋዎች መገኛ የሆነ ሲሆን፤ ከፍተኛው ጫፍ ጉጌ ተራራ (Mount Guge - 4,200 ሜ) ነው!"
+      }
+    ],
+    "4": [
+      {
+        "id": "gees_ch4_ghibe_omo_inland_drainage",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Q1)",
+        "q": "Which river basin in the Western Drainage System (40% of area, 60% of annual water flow) flows SOUTHWARD into Lake Turkana (inland drainage), unlike Abay, Tekeze, and Baro which flow westward to the Mediterranean Sea?",
+        "options": [
+          "A. The Baro-Akobo River",
+          "B. The Ghibe (Omo) River",
+          "C. The Mereb-Gash River",
+          "D. The Blue Nile (Abay) River"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Western (Mediterranean) Drainage System consists of 4 river basins: Abay, Tekeze, Baro-Akobo, and Ghibe-Omo. However, while Abay, Tekeze, and Baro flow westward to join the Nile system and empty into the Mediterranean Sea, the Ghibe (Omo) River drains the southwestern highlands southward into an inland terminal lake—Lake Turkana!",
+        "exp_om": "Deebii Sirrii: B! Sirna Laga Dhihaa keessaa Lagni Ghibe (Omo) gara kibbaatti yaa'uun Haroo Turkanaatti gala (inland drainage). Laggeen Abay, Tekeze fi Baro garuu gara dhihaatti yaa'uun Laga Naayilitti makamanii Galaana Meditiraaniyaaniitti dhangala'u!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በምዕራባዊ የተፋሰስ ስርዓት ውስጥ አባይ፣ ተከዜ እና ባሮ ወደ ምዕራብ ፈሰው ወደ ሜዲትራኒያን ባህር ሲያቀኑ፤ የጊቤ (ኦሞ) ወንዝ ግን ወደ ደቡብ አቅጣጫ በመፍሰስ ወደ ቱርካና ሐይቅ (የውስጥ ተፋሰስ / inland lake) የሚገባ ብቸኛው ወንዝ ነው!"
+      },
+      {
+        "id": "gees_ch4_wabishebelle_vs_ghenale",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Q2)",
+        "q": "When comparing the Wabishebelle and Ghenale rivers of the Southeastern Drainage System, which analysis is correct?",
+        "options": [
+          "A. Wabishebelle reaches the Indian Ocean with massive year-round discharge, while Ghenale dries up in Bale.",
+          "B. Wabishebelle is the longest river in Ethiopia with the largest catchment area (202,697 km²) but fails to reach the Indian Ocean (disappears in Somalia's sands); whereas Ghenale has fewer tributaries, carries MORE water, and reaches the Indian Ocean as the Juba River.",
+          "C. Both rivers empty into Lake Turkana in Kenya.",
+          "D. Ghenale has the largest catchment basin but carries zero water during the rainy season."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Wabishebelle is Ethiopia's longest river (~1,000 km inside Ethiopia) and boasts the largest basin area (202,697 km²), but due to high evaporation and arid sandy soils in Somalia, it disappears into coastal dunes before reaching the Indian Ocean! Conversely, Ghenale drains wetter high-relief highlands, carries a much LARGER water volume, and successfully empties into the Indian Ocean as the Juba River!",
+        "exp_om": "Deebii Sirrii: B! Wabi-Shaballeen laga isa dheeraa fi bal'ina qabiyyeetiin isa tokkoffaa (202,697 km²) ta'us cirkama cirracha Somaaliyaatti dhama'ee Galaana Hindii hin ga'u. Lagni Ganaalee garuu bishaan baay'ee qabatee Galaana Hindii akka Laga Jubaatti gaha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ዋቢሸበለ በኢትዮጵያ ረጅሙ ወንዝና ትልቁን የተፋሰስ ስፋት (202,697 ኪ.ሜ²) የያዘ ቢሆንም በሶማሊያ አሸዋማ የባህር ዳርቻ ጠፍቶ የህንድ ውቅያኖስ ሳይደርስ ይቀራል፤ ገናሌ ግን አነስተኛ ተፋሰስ ቢኖረውም ከፍተኛ የውሃ መጠን ይዞ በጁባ ወንዝ ስም የህንድ ውቅያኖስ ይደርሳል!"
+      },
+      {
+        "id": "gees_ch4_cross_border_names_and_tributaries",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Cross-Border Hydrology)",
+        "q": "Which one of the following correctly pairs Ethiopia's cross-border international rivers with their downstream international names and principal tributaries?",
+        "options": [
+          "A. Tekeze becomes the Sobat River in South Sudan; Baro becomes the Atbara River.",
+          "B. Tekeze (fed by Angereb & Goang) becomes the Atbara River in Sudan; Baro-Akobo becomes the Sobat River in South Sudan; and Abay (199,812 km², 65% of Western flow, fed by Dabus, Didessa, Fincha, Guder, Muger, Jema, Beshilo) joins the White Nile in Khartoum.",
+          "C. Abay becomes the Juba River in Somalia; Ghenale becomes the Atbara River.",
+          "D. Awash enters Kenya as the Turkwel River."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Hydrographic nomenclature: (1) Tekeze (joined by Angereb and Goang) crosses into Sudan as the Atbara River; (2) Baro and Akobo merge to form the Sobat River in South Sudan; (3) Abay (carrying 65% of Western flow, joined by Dabus, Didessa, Fincha, Guder, Muger, Jema, Beshilo) unites with the White Nile at Khartoum to form the Main Nile!",
+        "exp_om": "Deebii Sirrii: B! Tekeze (Angereb fi Goang wajjin) Suudaan keessatti Laga Atbaraa jedhama; Baro-Akobo Suudaan Kibbaa keessatti Laga Sobat jedhama; Lagaan Abay immoo Kaartuumitti Naayil Adii wajjin walitti makama!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ተከዜ (አንገረብና ጓንግን ጨምሮ) ሱዳን ውስጥ አትባራ ወንዝ ይባላል፤ ባሮ-አኮቦ በደቡብ ሱዳን ሶባት ወንዝ ይሰኛል፤ አባይ ደግሞ ካርቱም ላይ ከነጭ አባይ ጋር በመቀላቀል ወደ ግብፅ ያቀናል!"
+      },
+      {
+        "id": "gees_ch4_awash_river_basin",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (The Awash Basin)",
+        "q": "Which river is the ONLY major river basin in the Rift Valley Drainage System, the MOST UTILIZED river in Ethiopia, originates from the Shewan plateau, flows 1,250 km northeastward, and ends at Lake Abe on the Ethio-Djibouti border?",
+        "options": [
+          "A. The Omo River",
+          "B. The Awash River (tributaries: Akaki, Kesem, Borkena, Mile)",
+          "C. The Bilate River",
+          "D. The Meki River"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Awash River is the only major river basin in the Rift Valley Drainage System and by far the MOST commercially utilized river in Ethiopia (Wonji-Shoa, Metehara, Kesem, Tendaho). Originating at Ginchi on the Shewan Plateau, it flows 1,250 km fed by Akaki, Kesem, Borkena, and Mile before terminating in Lake Abe on the Ethio-Djibouti border!",
+        "exp_om": "Deebii Sirrii: B! Lagni Hawaas (Awash) sirna Rift Valley keessatti laga isa guddaadha; faayidaa jallisii fi industiriitiin Itoophiyaa keessatti isa tokkoffaadha; Gincii (Shawaa) irraa ka'ee km 1,250 deemee Haroo Abee (Ethio-Djibouti) irratti dhama'a!",
+        "exp_am": "ትክክለኛ መልስ፡ B! አዋሽ ወንዝ በስምጥ ሸለቆ ተፋሰስ ውስጥ የሚገኝ ብቸኛው ዋነኛ ወንዝና በኢትዮጵያ ውስጥ ለመስኖና ለኢንዱስትሪ እጅግ ጥቅም ላይ የዋለ ወንዝ ነው፤ ከጊንጪ (ሸዋ) ተነስቶ 1,250 ኪ.ሜ በመጓዝ ኢትዮ-ጅቡቲ ድንበር ላይ ባለው አቤ ሐይቅ ላይ ይጠናቀቃል!"
+      },
+      {
+        "id": "gees_ch4_rift_valley_lakes_interconnections",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Hydrologic Interconnections)",
+        "q": "Which hydrological relationship among Southern Rift Valley lake-stream interconnections is CORRECT?",
+        "options": [
+          "A. Lake Tana drains directly into Lake Abijata.",
+          "B. Meki and Katar flow into Lake Ziway; Bilate flows into Lake Abaya; Segen and Woito flow into Chew Bahir; and Lakes Ziway and Langano drain into Lake Abijata via the Bulbula and Horocolo streams respectively.",
+          "C. Lake Shala drains into Lake Ziway via underground pipe networks.",
+          "D. Lake Chamo drains northward into Lake Hawassa."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Southern and Central Rift interconnections: (1) Meki (from Guraghe highlands) and Katar (from Arsi) feed Lake Ziway; (2) Bilate River feeds Lake Abaya; (3) Segen and Woito rivers feed Chew Bahir; (4) Freshwater Lake Ziway drains into saline Lake Abijata via the Bulbula River; and (5) Lake Langano overflows into Lake Abijata via the Horocolo River!",
+        "exp_om": "Deebii Sirrii: B! Laggeen Makkii fi Xaraa Haroo Ziqwaalaatti (Ziway) dhangala'u; Bilateen gara Haroo Abaayaatti yaa'a; Haroon Ziway Laga Bulbulaatiin, Haroon Langaanoo immoo Laga Horokoloottiin gara Haroo Abjaataatti dhangala'u!",
+        "exp_am": "ትክክለኛ መልስ፡ B! መቂና ቃጣር ወንዞች ወደ ዝዋይ ሐይቅ ይገባሉ፤ ቢላቴ ወደ አባያ ይፈሳል፤ ዝዋይ በቡልቡላ ወንዝ፣ ላንጋኖ ደግሞ በሆሮቆሎ ወንዝ አማካኝነት ተረፈ-ውሃቸውን ወደ አቢጃታ ሐይቅ ያፈሳሉ!"
+      },
+      {
+        "id": "gees_ch4_ethiopian_lake_records",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Ethiopian Lake Records - Table 4.2)",
+        "q": "According to the MoSHE physical geography data (Table 4.2), which set of Ethiopian lake records is completely accurate?",
+        "options": [
+          "A. Largest lake overall = Lake Abaya; Deepest lake = Lake Tana (3,600m)",
+          "B. Largest lake overall = Lake Tana (3,600 km²); Largest lake in the Rift Valley = Lake Abaya (1,162 km²); Deepest lake = Lake Shala (266m); Shallowest lake in Central Rift = Lake Ziway (8.95m).",
+          "C. Largest lake = Lake Shala; Deepest lake = Lake Ziway; Shallowest lake = Lake Hawassa",
+          "D. Lake Chamo is the largest and deepest lake in Africa."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Key Ethiopian Lake Records: (1) Lake Tana is the largest lake in Ethiopia (~3,600 km²); (2) Lake Abaya is the largest lake in the Ethiopian Rift Valley (~1,162 km²); (3) Lake Shala is the deepest lake in Ethiopia (~266 meters deep); (4) Lake Ziway is the shallowest among the central rift lakes (~8.95 meters average depth)!",
+        "exp_om": "Deebii Sirrii: B! Galmee Haroolee Itoophiyaa: Haroo Xaanaa bal'inaan isa tokkoffaa (3,600 km²); Haroo Abaayaa sulula qinxamaa keessatti isa guddaa (1,162 km²); Haroo Shaalaa gadi fagoon isa tokkoffaa (meetira 266); Haroo Ziway immoo battee/shallow isa ta'eedha (8.95m)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢትዮጵያ ሐይቆች መዛግብት፦ ጣና በስፋት ትልቁ (3,600 ኪ.ሜ²)፤ አባያ በስምጥ ሸለቆ ውስጥ ትልቁ (1,162 ኪ.ሜ²)፤ ሻላ እጅግ ጥልቁ ሐይቅ (266 ሜትር)፤ ዝዋይ ደግሞ በማዕከላዊ ስምጥ ሸለቆ ጥልቀት የሌለው ዝቅተኛው ሐይቅ (8.95 ሜትር) ነው!"
+      },
+      {
+        "id": "gees_ch4_lake_genesis_crater_tectonic_manmade",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam Bank (Lake Genesis & Classification)",
+        "q": "Which classification correctly pairs Ethiopian lakes with their geological origin (Crater vs. Tectonic vs. Man-made)?",
+        "options": [
+          "A. Lake Tana and Lake Koka are volcanic crater lakes; Lake Wonchi is an artificial reservoir.",
+          "B. Bishoftu, Wonchi, Hayk, and Mount Zikwala are Crater lakes; Lake Ashenge (Tigray) is formed on a tectonic basin; Koka, Fincha, and Melka Wakena are man-made reservoir lakes.",
+          "C. Lake Shala is a man-made fish pond; Lake Abijata is a meteorite impact crater.",
+          "D. All Ethiopian lakes were formed by glaciers during the Mesozoic Era."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Lake origins in Ethiopia: (1) Volcanic Crater / Caldera Lakes: Formed in volcanic craters or explosion calderas (Bishoftu lakes, Wonchi, Dandi, Hayk, Mount Zikwala); (2) Tectonic Lakes: Formed in faulted tectonic depressions (Lake Ashenge in Tigray, Lake Tana formed by lava blockage, Rift Valley lakes); (3) Man-made Reservoirs: Constructed for hydroelectric power and irrigation (Koka on Awash, Fincha, Melka Wakena on Ghenale)!",
+        "exp_om": "Deebii Sirrii: B! Uumama Haroolee: Bishoftuu, Wonchi, fi Dandi haroolee caldeeraa/crater volkaanoo ti; Haroon Ashenge (Tigray) sulula tectonic keessatti uumame; Kookaa, Finchaa fi Malkaa-Waqanna immoo kuusaa bishaanii nam-tolchee (man-made reservoirs) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሐይቆች አፈጣጠር፦ ቢሾፍቱ፣ ወንጪ፣ ዳንዲ እና ዝቋላ የእሳተ-ገሞራ አፈ-ጉድጓድ (Crater) ሐይቆች ናቸው፤ አሸንጌ (ትግራይ) በቴክቶኒክ ስምጥ የተፈጠረ ነው፤ ቆቃ፣ ፊንጫ እና መልካ ዋከና ደግሞ ሰው ሰራሽ የውሃ ማጠራቀሚያዎች ናቸው!"
+      },
+      {
+        "id": "gees_ch4_navigable_river_baro",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Inland Water Transportation)",
+        "q": "Which is the ONLY navigable river in Ethiopia (at its lower course)?",
+        "options": [
+          "A. The Tekeze River",
+          "B. The Baro River (and Lake Tana and Lake Abaya are the most used lakes for transportation).",
+          "C. The Abay River",
+          "D. The Awash River"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Due to steep river gradients, rapids, cataracts, and deep canyons, almost all Ethiopian rivers are unnavigable. The ONLY exception is the lower course of the BARO River during high water seasons, which historically served as a vital international trade navigation channel between the river port of Gambella and Khartoum/Malakal! On lakes, Lake Tana and Lake Abaya are the most used for transport.",
+        "exp_om": "Deebii Sirrii: B! Laggeen Itoophiyaa hedduun cabbii fi bu'aa-ba'ii guddaa waan qabaniif dooniin irra deemuuf hin ta'an. Lagni BAROO (Baro River) gammoojjii Gambeellaa keessatti isa qofa bidiruun/dooniin irra deemuu danda'udha! Haroolee keessaa Xaanaa fi Abaayaan geejibaaf tajaajilu.",
+        "exp_am": "ትክክለኛ መልስ፡ B! አብዛኞቹ የኢትዮጵያ ወንዞች ገደላማና ፏፏቴ የበዛባቸው በመሆናቸው ለትራንስፖርት አያገለግሉም። ብቸኛው ለጀልባና መርከብ ትራንስፖርት የሚያገለግለው ወንዝ የታችኛው የባሮ ወንዝ (ጋምቤላ) ሲሆን በሐይቆች በኩል ጣና እና አባያ ግንባር ቀደም ናቸው!"
+      },
+      {
+        "id": "gees_ch4_water_resources_hep_irrigation",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam Bank (Hydro-Potential & Energy)",
+        "q": "Which set of figures accurately describes Ethiopia's surface water potential, exploitable hydroelectric power (HEP) potential, and irrigation potential?",
+        "options": [
+          "A. Surface water = 5 BCM; HEP potential = 500 MW; Irrigation = 100,000 hectares",
+          "B. Ethiopia's surface water potential is 124.4 BCM, exploitable hydroelectric power (HEP) potential is 45,000 MW (first HEP plant built at Aba Samuel on Akaki River in 1932; GERD = 6,400 MW), and irrigation potential is 5.3 million hectares (with >60% of currently irrigated land in the Rift Valley).",
+          "C. Surface water = 1,000 BCM; HEP potential = 2,000 MW; GERD capacity = 500 MW",
+          "D. Ethiopia has zero hydroelectric capacity and relies 100% on imported coal."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Ethiopia's water resource endowment: (1) Annual surface water runoff = ~124.4 Billion Cubic Meters (BCM); (2) Exploitable Hydroelectric Power (HEP) potential = ~45,000 MW (second in Africa after DRC; GERD contributes 6,400 MW; Ethiopia's first HEP plant was Aba Samuel in 1932 on Akaki River); (3) Potential irrigable land = ~5.3 million hectares (with >60% of current irrigation in the Rift Valley)!",
+        "exp_om": "Deebii Sirrii: B! Qabeenya Bishaan Itoophiyaa: Bishaan yaa'aa waggaa = BCM 124.4; Humna ibsaa maddisiisuu (HEP) = MW 45,000 (Afrikaatti lammaffaa; GERD = MW 6,400; hidhi inni duraa Aba Samuel bara 1932tti Laga Aqaaqii irratti ijaarame); Lafaa jallisii = heektaara miliyoona 5.3 (isa amma hojiirra jiru keessaa %60 ol Sulula Qiinxamaa keessatti argama)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢትዮጵያ የውሃ ሀብት፦ ዓመታዊ የፈሳሽ ውሃ መጠን = 124.4 ቢሊየን ኪዩቢክ ሜትር (BCM)፤ የኤሌክትሪክ ኃይል የማመንጨት አቅም = 45,000 ሜጋዋት (MW) (የመጀመሪያው የአባ ሳሙኤል ማመንጫ በ1932 በኣቃቂ ወንዝ ላይ ተገነባ፤ ታላቁ የህዳሴ ግድብ 6,400 ሜጋዋት ያመነጫል)፤ እንዲሁም በመስኖ ሊለማ የሚችል መሬት = 5.3 ሚሊየን ሄክታር ነው (ከ60% በላይ የሚሆነው በስምጥ ሸለቆ ውስጥ ይገኛል)!"
+      },
+      {
+        "id": "gees_ch4_fishery_and_lake_threats",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Fishery & Ecological Threats)",
+        "q": "Where does more than 60% of Ethiopia's fish supplies come from; and what are the major ecological threats confronting lakes today?",
+        "options": [
+          "A. From highland trout streams; threatened by polar ice melting.",
+          "B. More than 60% of Ethiopia's fish supplies come from the Main Rift Valley lakes (while Lake Tana leads single-lake potential at 8,000–10,000 tons/yr), and major threats to lakes include sedimentation and invasive species (water hyacinth / Emboch).",
+          "C. From the Red Sea; threatened by nuclear submarine collisions.",
+          "D. From underground aquifers; threatened by lack of artificial sunlight."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Fishery & Environmental Conservation: (1) Rift Valley lakes (Abaya, Chamo, Ziway, Hawassa) provide over 60% of national fish production, though Lake Tana is the largest single-lake contributor (estimated 8,000–10,000 tons/year). (2) The greatest ecological crises menacing Ethiopian lakes are soil erosion causing catastrophic siltation/sedimentation and toxic blooms of invasive water hyacinth (locally known as \"Emboch\", severely suffocating Lake Tana and Koka)!",
+        "exp_om": "Deebii Sirrii: B! Qurxummii Itoophiyaa keessaa %60 ol kan qabamu Haroolee Sulula Qiinxamaa (Ziway, Abaayaa, Chaamoo, Hawaasaa) irraayyi (Haroon Xaanaa qofaan waggatti tooni 8,000–10,000 dhiyeessa). Balaawwan gurguddoon haroolee mudatan biyyeen dhufee kuufamuu (siltation) fi aramaa bishaanii (Invasive Water Hyacinth / Imbocci) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ከኢትዮጵያ የዓሳ ምርት ከ60% በላይ የሚገኘው ከስምጥ ሸለቆው ሐይቆች (ዝዋይ፣ አባያ፣ ጫሞ፣ ሐዋሳ) ሲሆን፤ ጣና ሐይቅ ደግሞ በነጠላ ትልቁን አቅም (በዓመት 8,000–10,000 ቶን) ይይዛል። ዋነኞቹ አደጋዎች ደግሞ የደለል መከማቸት (siltation) እና የእንቦጭ አረም (Water hyacinth) ናቸው!"
+      }
+    ],
+    "5": [
+      {
+        "id": "gees_ch5_lapse_rates_troposphere",
+        "filter": "COC",
+        "source": "🏛️ HU COC & Final Exam Bank (Lapse Rates)",
+        "q": "Which statement accurately compares the three Lapse Rates in the troposphere?",
+        "options": [
+          "A. Dry Adiabatic Lapse Rate = 5°C/1,000m; Wet Adiabatic Lapse Rate = 10°C/1,000m",
+          "B. Dry Adiabatic Lapse Rate = 10°C/1,000m (unsaturated air); Wet Adiabatic Lapse Rate = 5°C/1,000m (saturated air cools slower because condensation releases latent heat); Environmental/Normal Lapse Rate = 6.5°C/1,000m (principal exception = Temperature Inversion).",
+          "C. Environmental Lapse Rate is 0°C at all altitudes; Wet Adiabatic rate has no moisture.",
+          "D. Temperature always increases at 10°C per 1,000m altitude in the troposphere."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In atmospheric thermodynamics: (1) Dry Adiabatic Lapse Rate (DALR) is 10°C/1,000m for rising unsaturated air. (2) Wet/Saturated Adiabatic Lapse Rate (WALR/SALR) is ~5°C/1,000m because latent heat released during condensation offsets cooling. (3) Environmental (Normal) Lapse Rate (ELR) is 6.5°C/1,000m in still air, with the primary exception being Temperature Inversion (where temperature abnormally rises with height)!",
+        "exp_om": "Deebii Sirrii: B! Troposphere keessatti: 1) Dry Adiabatic Lapse Rate = 10°C/1,000m (qilleensa gogaa). 2) Wet Adiabatic Lapse Rate = 5°C/1,000m (ho'i latent heat waan ba'uuf suuta qabbanaaha). 3) Environmental Lapse Rate = 6.5°C/1,000m (kan irraa kolfu Temperature Inversion qofa)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በከባቢ አየር (Troposphere) ውስጥ፦ 1) Dry Adiabatic Lapse Rate = 10°C/1,000ሜ (እርጥበት ለሌለው አየር)፤ 2) Wet Adiabatic Lapse Rate = 5°C/1,000ሜ (ኮንደንሴሽን በሚፈጠርበት ወቅት የተከማቸ ሙቀት ስለሚለቀቅ በዝግታ ይቀዘቅዛል)፤ 3) Environmental Lapse Rate = 6.5°C/1,000ሜ (ዋነኛው ልዩ ሁኔታ Temperature Inversion ይባላል)!"
+      },
+      {
+        "id": "gees_ch5_equinoxes_and_solstices",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Earth-Sun Geometry)",
+        "q": "Which pair of dates and descriptions correctly defines the Solstices and Equinoxes in planetary climatology?",
+        "options": [
+          "A. Vernal Equinox = June 21; Winter Solstice = March 21",
+          "B. Vernal (Spring) Equinox = March 21; Autumn Equinox = September 23; Summer Solstice = June 21 (Sun overhead at Tropic of Cancer, 23½°N, longest day in Northern Hemisphere); Winter Solstice = December 22 (Sun overhead at Tropic of Capricorn, 23½°S).",
+          "C. Summer Solstice = September 23; Autumn Equinox = June 21",
+          "D. Equinoxes occur when the Sun is overhead at the North Pole on January 1."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Earth-Sun relationships: On March 21 (Vernal Equinox) and September 23 (Autumn Equinox), the Sun is perpendicular over the Equator (equal 12-hour day and night worldwide). On June 21 (Summer Solstice), the Sun is overhead at the Tropic of Cancer (23½°N, longest day in Northern Hemisphere). On December 22 (Winter Solstice), the Sun is overhead at the Tropic of Capricorn (23½°S)!",
+        "exp_om": "Deebii Sirrii: B! Aduu fi Lafaa: Bitootessa 21 (Vernal Equinox) fi Fulbaana 23 (Autumn Equinox) aduun qajeeltoo equator irra oolti (guyyaa fi halkan qixxee sa'a 12). Waxabajjii 21 (Summer Solstice) aduun Tropic of Cancer (23½°N) irra oolti; Muddee 22 (Winter Solstice) immoo Tropic of Capricorn (23½°S) irra oolti!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የመሬትና የፀሐይ ጂኦሜትሪ፦ መጋቢት 21 (Vernal Equinox) እና መስከረም 23 (Autumn Equinox) ፀሐይ በኢኳተር ላይ ቀጥ ብላ ስለምታርፍ ቀንና ሌሊት እኩል 12 ሰዓት ይሆናሉ፤ ሰኔ 21 (Summer Solstice) ፀሐይ በካንሰር መስመር (23½°N) ላይ ስለምታርፍ በሰሜናዊ ንፍቀ-ክበብ ረጅሙ ቀን ይሆናል፤ ታህሳስ 22 (Winter Solstice) ፀሐይ በካፕሪኮርን መስመር (23½°S) ላይ ታርፋለች!"
+      },
+      {
+        "id": "gees_ch5_summer_kiremt_winds",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Rainfall Mechanisms)",
+        "q": "Which winds bring summer (Kiremt) rainfall to the Ethiopian highlands and year-round rainfall to the Southwestern region?",
+        "options": [
+          "A. Northeast Trade Winds from Continental Asia",
+          "B. Equatorial Westerlies (Guinea Monsoons) from the Atlantic Ocean",
+          "C. Polar Easterlies from the Arctic Circle",
+          "D. Tropical Continental easterlies from the Arabian Desert"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! During northern summer (June to August), the thermal low over the Sahara and Arabian landmass draws the moist Equatorial Westerlies (also known as the Southwest Monsoons or Guinea Monsoons) from the Atlantic Ocean and Congo basin across Ethiopia, depositing heavy orographic Kiremt rains on the highlands and year-round rain on the southwest!",
+        "exp_om": "Deebii Sirrii: B! Ganna (Kiremt) yeroo ta'u qilleensi jiidhaa Equatorial Westerlies (Guinea Monsoons) Galaana Atlaantiikii fi baddaa Koongoo irraa ka'uun baddaa Itoophiyaatiif rooba ganna cimaa, naannoo Kibba-Dhihaatiif immoo rooba waggaa guutuu kenna!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በክረምት ወራት (ከሰኔ እስከ ነሐሴ) ከአትላንቲክ ውቅያኖስና ከኮንጎ ተፋሰስ የሚነሱት እርጥበት አዘል ምዕራባዊ ነፋሳት (Equatorial Westerlies / Guinea Monsoons) ወደ ኢትዮጵያ ደጋማ ቦታዎች ከፍተኛ የክረምት ዝናብና ለደቡብ ምዕራብ አካባቢዎች ደግሞ የዓመቱን ሙሉ ዝናብ ያመጣሉ!"
+      },
+      {
+        "id": "gees_ch5_autumn_spring_winter_winds",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Seasonal Wind Regimes)",
+        "q": "Which winds bring Autumn (60%) and Spring/Belg (40%) rainfall to the Southeastern lowlands of Ethiopia, and which winds bring Winter rainfall to the Red Sea coast and Afar?",
+        "options": [
+          "A. Westerlies bring winter rain; Polar easterlies bring spring rain.",
+          "B. South-Easterlies from the Indian Ocean bring Autumn and Spring/Belg rain; Northeasterly winds bring Winter rainfall to the Red Sea coast and Afar.",
+          "C. Guinea monsoons bring winter rain to the Afar depression; Harmattan brings autumn rain.",
+          "D. The Polar Jet Stream brings all precipitation to the Red Sea coast during July."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Southeastern lowlands (Ogaden and lowlands of Bale/Borana) receive bimodal rainfall: Autumn (60%) and Spring/Belg (40%) driven by the moist South-Easterlies from the Indian Ocean. In winter (Bega: Dec–Feb), dry Northeasterly winds pass over the Red Sea, absorbing moisture and dropping orographic winter rain on the Red Sea escarpments and Afar!",
+        "exp_om": "Deebii Sirrii: B! Gammoojjii Kibba-Bahaatiif (Ogaaden fi Boorana) qilleensi South-Easterlies Garba Hindii irraa dhufu rooba Birraa (%60) fi Arfaasaa/Belg (%40) kenna; Qilleensi Kaaba-Bahaa (Northeasterlies) immoo Galaana Diimaa irra darbee qarqara galaanichaa fi Affaariif rooba Bonaa kenna!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ለደቡብ-ምስራቅ ቆላማ ቦታዎች (ኦጋዴንና ቦረና) ከህንድ ውቅያኖስ የሚነሱት ደቡብ-ምስራቃዊ ነፋሳት የመኸር (60%) እና የበልግ (40%) ዝናብ ሲያመጡ፤ ሰሜን-ምስራቃዊ ነፋሳት ደግሞ ቀይ ባህርን አቋርጠው እርጥበት በመያዝ ለቀይ ባህር ዳርቻና ለአፋር የክረምት (የበጋ ወራት) ዝናብ ይሰጣሉ!"
+      },
+      {
+        "id": "gees_ch5_agro_ecological_zones_area_share",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Agro-Ecological Zones - Table 5.2)",
+        "q": "According to the traditional Ethiopian agro-ecological classification (Table 5.2), which zone occupies the LARGEST area share of Ethiopia, and which occupies the SMALLEST?",
+        "options": [
+          "A. Wurch occupies 52.94% (largest); Kolla occupies 0.98% (smallest)",
+          "B. Kolla (500–1,500m) has the LARGEST area share at 52.94%, followed by Weyna Dega (1,500–2,300m, most agricultural land & two growing seasons) at 26.75%, while Wurch (>3,200m, <10°C) has the smallest at 0.98%.",
+          "C. Bereha occupies 80%; Dega occupies 1%",
+          "D. Weyna Dega occupies 75%; Kolla occupies 5%"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! According to MoSHE module Table 5.2: (1) Kolla (Warm semi-arid, 500–1,500m) covers 52.94% (the largest territorial share). (2) Weyna Dega (Temperate, 1,500–2,300m) covers 26.75% (holds the highest agricultural population and two cropping seasons). (3) Dega covers 9.94%. (4) Bereha covers 9.39%. (5) Wurch/Kur (>3,200m, alpine cold <10°C) covers only 0.98% (the smallest)!",
+        "exp_om": "Deebii Sirrii: B! Gabatee 5.2 irratti: Gammoojjiin/Kolla (500–1,500m) %52.94 bal'ina qabachuun isa GUDDAA dha; Woyna Dagaan (1,500–2,300m) %26.75 qabatee qonnaaf isa mijataadha; Wurch/Kuuriin (>3,200m) immoo %0.98 qofaan isa XIQQAATAA dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በባህላዊ የኢትዮጵያ የአየር ንብረት ክልሎች (ሠንጠረዥ 5.2) መሠረት፦ ቆላ (500–1,500 ሜ) 52.94% በመያዝ ቀዳሚውን ሰፊ ቦታ ይሸፍናል፤ ወይና ደጋ (1,500–2,300 ሜ) 26.75% በመያዝ ለግብርና እጅግ ተስማሚው ሲሆን፤ ውርጭ (>3,200 ሜ) 0.98% ብቻ በመያዝ አነስተኛውን ስፋት ይሸፍናል!"
+      },
+      {
+        "id": "gees_ch5_bereha_zone_characteristics",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam Bank (Lowland Climatology)",
+        "q": "Which agro-ecological zone (<500m, <200 mm rain, >27.5°C) is characterized by evapotranspiration always exceeding rainfall?",
+        "options": [
+          "A. The Weyna Dega Zone",
+          "B. The Dega Zone",
+          "C. The Bereha (Hot Arid) Zone",
+          "D. The Wurch Zone"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! The Bereha (hot arid desert) zone is confined to elevations below 500 meters (such as the Danakil Depression and deep lower river valleys). It is defined by scorching mean annual temperatures >27.5°C, meager rainfall <200 mm, and atmospheric water deficit where potential evapotranspiration permanently outstrips actual precipitation!",
+        "exp_om": "Deebii Sirrii: C! Bereha (gammoojjii goggogaa) olka'iinsa meetira 500 gadi, ho'a olaanaa >27.5°C, fi rooba xiqqaataa <200 mm qaba. Bakka kanatti bishaan hurkee dhumu (evapotranspiration) rooba argamu caala!",
+        "exp_am": "ትክክለኛ መልስ፡ C! በረሃ ከ500 ሜትር በታች ከፍታ፣ ከ27.5°ሴ በላይ ሙቀት እና ከ200 ሚ.ሜ በታች ዝናብ ያለው ቀጣና ሲሆን፤ ዓመታዊው የትነት መጠን (evapotranspiration) ከሚገኘው የዝናብ መጠን ሁልጊዜ የላቀ ነው!"
+      },
+      {
+        "id": "gees_ch5_dega_zone_habitation",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Settlement Geography)",
+        "q": "Why does the Dega zone (2,300–3,200m) have dense human settlement and long habitation?",
+        "options": [
+          "A. It contains vast tropical oil reserves and commercial timber plantations.",
+          "B. Reliable rainfall for agriculture and absence of vector-borne diseases such as malaria.",
+          "C. Permanent year-round snow cover enables commercial winter sports.",
+          "D. It is the only zone in Ethiopia where mechanized cotton farming is practiced."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Dega zone (cool temperate highlands, 2,300–3,200m) has supported dense human populations and ancient sedentary agriculture because of: (1) ample, reliable rainfall; (2) moderate temperatures supporting cereal crops like barley and wheat; and critically (3) complete absence of tropical vector diseases, especially malaria and trypanosomiasis (tsetse fly)!",
+        "exp_om": "Deebii Sirrii: B! Degaan (2,300–3,200m) baay'ina uummataatiin beekama; sababiin isaas rooba amansiisaa qonnaaf qabaachuu isaafi dhukkuboota gammoojjii akka busaa (malaria) irraa bilisa waan ta'eefi!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የደጋው ክፍል (2,300–3,200 ሜ) ለረጅም ዘመናት ጥቅጥቅ ያለ የሰው ሰፈራ እንዲኖረው ያደረገው አስተማማኝ የግብርና ዝናብ መኖሩ እና እንደ ወባ ያሉ በሞቃታማ አካባቢዎች የሚከሰቱ ገዳይ በሽታዎች ባለመኖራቸው ምክንያት ነው!"
+      },
+      {
+        "id": "gees_ch5_climate_change_trends_ethiopia",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Climate Change Trends)",
+        "q": "What are the recorded climate change trends and vulnerability metrics in Ethiopia?",
+        "options": [
+          "A. Mean annual temperature fell by 2°C; Ethiopia has zero drought vulnerability.",
+          "B. Mean annual temperature rose by 0.2°C–0.28°C per decade (1.3°C between 1960 and 2006); Ethiopia ranks 5th out of 184 countries in drought risk.",
+          "C. Rainfall increased by 500% across the Danakil depression.",
+          "D. Ethiopia experiences cooling trends due to expanding polar glaciers."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Empirical climatic records confirm: (1) Mean annual temperature in Ethiopia increased by 1.3°C between 1960 and 2006 (at an average rate of 0.28°C per decade). (2) Rainfall has shown extreme spatial and temporal variability with intensified drought frequency. (3) The UN Disaster Risk Index ranks Ethiopia 5th out of 184 countries in global drought vulnerability!",
+        "exp_om": "Deebii Sirrii: B! Ragaan qilleensaa akka agarsiisutti: Hoo'i waggaa Itoophiyaa waggaa 10tti 0.2°C–0.28°C dabale (waliigalaan 1960–2006 gidduutti 1.3°C dabalera). Akkasumas balaa ongeetiin (drought risk) addunyaa irraa biyyoota 184 keessaa sadarkaa 5ffaa irratti argamti!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአየር ንብረት ለውጥ መረጃዎች እንደሚያሳዩት፦ በኢትዮጵያ በየአስርት ዓመቱ አማካይ ሙቀት በ0.2°ሴ–0.28°ሴ ጨምሯል (ከ1960 እስከ 2006 ባለው ጊዜ ውስጥ በ1.3°ሴ አድጓል)፤ እንዲሁም በድርቅ ተጋላጭነት ኢትዮጵያ ከዓለም 184 አገራት 5ኛ ደረጃ ላይ ተቀምጣለች!"
+      },
+      {
+        "id": "gees_ch5_climate_change_causes_trap",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam Bank (Natural vs Anthropogenic Causes)",
+        "q": "Regarding the natural and anthropogenic drivers of climate change, which scientific statement is TRUE?",
+        "options": [
+          "A. Volcanic eruptions only cause global warming by heating ocean waters directly.",
+          "B. Volcanic eruptions release ash and sulphur dioxide that increase planetary reflectivity causing ATMOSPHERIC COOLING; and among greenhouse gases, Methane is less abundant than CO2 but is far MORE ACTIVE than CO2.",
+          "C. Carbon dioxide is the only gas capable of absorbing infrared radiation.",
+          "D. Milankovitch cycles have zero effect on solar irradiance."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Key exam distinctions: (1) Explosive volcanic eruptions eject sulfur dioxide and ash into the stratosphere, forming sulfate aerosols that reflect incoming solar radiation, causing temporary global COOLING (not warming). (2) Methane (CH4) is present in smaller atmospheric concentrations than CO2, but its Global Warming Potential (GWP) is ~28–36 times more potent per molecule over a 100-year timescale!",
+        "exp_om": "Deebii Sirrii: B! Dhohiinsi volkaanoo daaraa fi gaasii sulphur dioxide gara samii ol-erguun ifa aduu deebisee calaqqisiisa; kunis qabbana (atmospheric cooling) fida. Gaasota greenhouse keessaa Methane CO2 caalaa xiqqaatus dandeettiin ho'a qabachuu isaa baay'ee cimaadha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የእሳተ-ገሞራ ፍንዳታ ወደ ከባቢ አየር የሚረጨው አመድና ሰልፈር ዳይኦክሳይድ የፀሐይ ጨረርን መልሶ በማንፀባረቅ የምድር ሙቀት እንዲቀዘቅዝ (atmospheric cooling) ያደርጋል፤ የግሪንሃውስ ጋዞችን በተመለከተ ደግሞ ሚቴን (Methane) በክምችት ከካርቦን ዳይኦክሳይድ ቢያንስም ሙቀትን በመያዝ አቅሙ ግን እጅግ የላቀና ንቁ (more active) ነው!"
+      },
+      {
+        "id": "gees_ch5_climate_response_mechanisms",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Mitigation vs Adaptation)",
+        "q": "In climate change policy, how do scientists distinguish Mitigation from Adaptation?",
+        "options": [
+          "A. Mitigation means moving to another country; Adaptation means doing nothing.",
+          "B. Mitigation (reducing/controlling greenhouse gas emissions or enhancing carbon sinks via solar energy, energy efficiency, electric public transport) vs. Adaptation (adjusting to climate impacts via flood defenses, drought-tolerant crops, water storage).",
+          "C. Adaptation is solely practiced by industrial factories; Mitigation is practiced by desert nomads.",
+          "D. Both concepts are identical to burning fossil fuels."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Two complementary response strategies: (1) Mitigation addresses the ROOT CAUSES of climate change by cutting greenhouse gas emissions or expanding carbon sinks (e.g. afforestation, solar/wind renewables, electric vehicles). (2) Adaptation addresses the CONSEQUENCES by adjusting ecological and socioeconomic practices to minimize harm (e.g. constructing flood barriers, planting drought-resistant seed varieties, drip irrigation)!",
+        "exp_om": "Deebii Sirrii: B! Tarsiimoo lachaan: Mitigation = sababa jijjiirama qilleensaa hir'isuu (gaasota gadi lakkifaman xiqqeessuu, anniisaa aduu fi bubbee, biqiltuu dhaabuu). Adaptation = dhiibbaa qilleensaa dhufetti madaquu (sanyii ongeetti dandeessu filachuu, lolaa ittisuu, bishaan kuufachuu)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሁለቱ ስልቶች፦ Mitigation፦ የአየር ንብረት ለውጥ መንስኤዎችን መቀነስ (የግሪንሃውስ ጋዞችን ልቀት መቀነስ፣ በፀሐይና ንፋስ ኃይል መጠቀም፣ የደን ልማት) ሲሆን፤ Adaptation፦ ለተከሰተው የአየር ንብረት ለውጥ ተጽዕኖ ራስን ማላመድ (ድርቅን የሚቋቋሙ ሰብሎችን መዝራት፣ የጎርፍ መከላከያ መገንባት) ነው!"
+      }
+    ],
+    "6": [
+      {
+        "id": "gees_ch6_desert_soils_group",
+        "filter": "COC",
+        "source": "🏛️ HU COC Entrance Exam Bank (Desert Soils)",
+        "q": "Which group of desert soils in Ethiopia (found in Afar and Ogaden) has high salt content and low organic/nitrogen content, but is rich in phosphorus and potash (and includes saline soils developed by high evaporation)?",
+        "options": [
+          "A. Nitosols and Acrisols",
+          "B. Xerosols, Yermosols and Solanchaks",
+          "C. Vertisols and Fluvisols",
+          "D. Cambisols and Luvisols"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Desert soils of Ethiopia: (1) Xerosols (semi-desert soils), (2) Yermosols (desert soils), and (3) Solanchaks (saline soils developed in depressions with high capillary evaporation like Afar and Ogaden). Due to sparse vegetation, they lack organic humus and nitrogen, but contain high concentrations of unleached soluble minerals (potash, phosphorus, calcium, and sodium salts)!",
+        "exp_om": "Deebii Sirrii: B! Biyyee gammoojjii Itoophiyaa (Affaar fi Ogaaden): Xerosols, Yermosols, fi Solanchaks jedhamu. Sababa hurkaa olaanaatiin ashaboo (salt) baay'ee qabu, organic matter fi nitrogen dhabus phosphorus fi potash qabaachuun beekamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በአፋርና ኦጋዴን የሚገኙት የቆላ በረሃማ አፈሮች (Xerosols, Yermosols እና Solanchaks) ይባላሉ። እነዚህ አፈሮች በእፅዋት እጥረት ምክንያት ኦርጋኒክ ማዳበሪያና ናይትሮጅን የሌላቸው ቢሆንም፤ ከፍተኛ የጨው ክምችት፣ ፎስፈረስ እና ፖታሽ ይዘት አላቸው!"
+      },
+      {
+        "id": "gees_ch6_highland_nitosols_features",
+        "filter": "COC",
+        "source": "🏛️ HU COC & Final Exam Bank (Nitosols vs Acrisols)",
+        "q": "Which highland soils develop on gently sloping ground, are strongly leached of soluble minerals (potassium/calcium), and have a reddish-brown color due to high concentration of non-soluble iron (ferric) oxides and aluminum?",
+        "options": [
+          "A. Nitosols (whereas Acrisols are inherently infertile).",
+          "B. Vertisols (black heavy cracking clay).",
+          "C. Solanchaks (saline crusts of dry lakebeds).",
+          "D. Lithosols (shallow stoney mountain bedrock)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Nitosols develop on gently sloping highland plateaus under high rainfall. Intense rainwater leaching washes away soluble base cations (calcium, potassium), leaving behind insoluble iron (ferric) oxides and aluminum oxides that impart their deep reddish-brown color! Despite acidity, they have excellent physical structure and respond well to fertilizers (unlike Acrisols which are inherently infertile)!",
+        "exp_om": "Deebii Sirrii: A! Biyyeen Nitosols lafa olka'aa diriiraa irratti kan uumamu yoo ta'u, dhiqamiinsa cimaan (leaching) albuudota dhiqee waan balleessuuf sibiila (iron oxides) fi aluminum hafeen bifaa diimaa-bunaawaa qabaata. Acrisols immoo uumamaan kan hin oomisheedha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ኒቶሶልስ (Nitosols) በደጋማ አካባቢዎች የሚገኝና የሚታረስ አፈር ሲሆን፤ የሚሟሟ ንጥረ-ነገሮች በዝናብ ታጥበው ስለሚሄዱ በማይሟሟት የብረት (iron) እና አልሙኒየም ኦክሳይዶች ምክንያት ቀይ-ቡናማ ቀለም ይይዛል (አክሪሶልስ ግን በተፈጥሮው ፍሬያማ ያልሆነ መካን አፈር ነው)!"
+      },
+      {
+        "id": "gees_ch6_heavy_clay_vertisols",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Vertisols Management)",
+        "q": "Which heavy clay soils swell when wet and crack when dry, making them difficult to manage despite having very high natural chemical fertility?",
+        "options": [
+          "A. Regosols",
+          "B. Vertisols",
+          "C. Arenosols",
+          "D. Cambisols"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Vertisols (black cotton clay soils) contain >35% montmorillonite clay. When saturated with rain, they swell dramatically, become plastic and sticky, causing severe waterlogging. In the dry season, they shrink and form deep, wide vertical cracks. While naturally rich in plant nutrients, their poor drainage and heavy texture make them notoriously difficult to plow without mechanized broadbed-makers!",
+        "exp_om": "Deebii Sirrii: B! Vertisols (biyyee gurraacha suphee) yeroo roobaa dhiita'ee dhoqqee cimaa ta'a, yeroo bonaa immoo gogee babbaqaqa. Albuuda gabbinaa hedduu qabaatus qonnooftuuf baay'ee rakkisaadha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ቨርቲሶልስ (Vertisols - የጥቁር አፈር ዝርያ) በዝናብ ወቅት በጣም የሚያብጥና የሚለጠፍ፣ በበጋ ወቅት ደግሞ የሚሰነጣጥቅ ከባድ የሸክላ አፈር ነው፤ ከፍተኛ የተፈጥሮ ማዳበሪያ ንጥረ-ነገሮች ያሉት ቢሆንም ለማረስና ለውሃ ፍሳሽ እጅግ አስቸጋሪ ነው!"
+      },
+      {
+        "id": "gees_ch6_fluvisols_luvisols_lithosols_compare",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Soil Types Comparison)",
+        "q": "Which comparison accurately distinguishes Fluvisols, Luvisols, and Lithosols/Cambisols/Regosols?",
+        "options": [
+          "A. Fluvisols only occur on volcanic mountain peaks; Luvisols are pure sand dunes.",
+          "B. Fluvisols develop on flat lower river valleys (Omo, Awash, Abay, Baro) from recent alluvial deposits and have continuously renewed fertility; Luvisols develop where wet and dry seasons alternate; Lithosols/Cambisols/Regosols are young, shallow, coarse soils on steep rugged slopes.",
+          "C. Lithosols have the deepest organic layer in Africa; Fluvisols have zero moisture.",
+          "D. All three soils are artificial synthetic compounds manufactured in laboratories."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Distinctive soil genetics: (1) Fluvisols are formed by recent river flood deposition (alluvium) along lower basins (Awash, Baro, Omo); seasonal floods renew their fertility continually. (2) Luvisols form in areas with alternating rainy and dry seasons where clay migrates downward. (3) Lithosols, Regosols, and Cambisols are immature, shallow, rocky soils found on steep eroded mountain escarpments!",
+        "exp_om": "Deebii Sirrii: B! Garaagarummaan: Fluvisols sulula laggeen gurguddoo (Awash, Omo, Baro) keessatti lolaadhaan kuufamaa gabbina haaromfatu qaba; Luvisols naannoo bonaa fi ganni wal jijjiirutti uumama; Lithosols/Regosols immoo lafa qileetti biyyee qalloo dhagaa qabudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ፍሉቪሶልስ (Fluvisols) በወንዞች ዳርቻ (አዋሽ፣ ባሮ፣ ኦሞ) በደለል ክምችት የሚፈጠርና ሁልጊዜ ለምነቱ የሚታደስ አፈር ነው፤ ሉቪሶልስ ዝናብና በጋ በሚፈራረቁበት አካባቢ ይፈጠራል፤ ሊቶሶልስና ሬጎሶልስ ደግሞ ገደላማ ቦታዎች ላይ የሚገኙ ጥልቀት የሌላቸው ድንጋያማ አፈሮች ናቸው!"
+      },
+      {
+        "id": "gees_ch6_soil_composition_weathering",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Soil Composition & Weathering)",
+        "q": "What is the volumetric composition of healthy agricultural soil; and what are the major chemical weathering processes that produce soil?",
+        "options": [
+          "A. 90% water and 10% rock; freezing only",
+          "B. Soil consists of 45% mineral materials, 5% organic matter, 20–30% air, and 20–30% water; Chemical weathering processes include hydrolysis, oxidation, reduction, hydration, carbonation, and solution.",
+          "C. 100% organic compost; tectonic earthquakes only",
+          "D. 50% iron and 50% sulfur; volcanic eruptions only"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Soil consists of 4 major components: 45% mineral particles (sand, silt, clay), 5% organic humus, 20–30% air (for root respiration), and 20–30% soil water/moisture. Chemical weathering of parent bedrock involves 6 primary chemical reactions: hydrolysis, oxidation, reduction, hydration, carbonation, and dissolution!",
+        "exp_om": "Deebii Sirrii: B! Biyyeen qabiyyee 4 qaba: Albuudota %45, Humus (organic matter) %5, Qilleensa %20–30, fi Bishaan %20–30. Chemical weathering keessatti adeemsi hydrolysis, oxidation, reduction, hydration, carbonation, fi solution jedhaman gaggeeffamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ጤናማ አፈር 45% ማዕድናት፣ 5% ኦርጋኒክ ማዳበሪያ፣ 20–30% አየር እና 20–30% ውሃ ይይዛል፤ ድንጋይን ወደ አፈርነት የሚቀይሩት የኬሚካል ሂደቶች ደግሞ hydrolysis, oxidation, reduction, hydration, carbonation እና solution ናቸው!"
+      },
+      {
+        "id": "gees_ch6_soil_erosion_degradation_metrics",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Soil Degradation & Conservation)",
+        "q": "What are the recorded dimensions of soil erosion in Ethiopia; why is biological degradation worse in the tropics; and what physical control measures are used?",
+        "options": [
+          "A. Ethiopia loses 1 kg/ha annually; deforestation causes zero degradation.",
+          "B. Average of 42 tons/hectare eroded annually; Biological degradation is more severe in the tropics than temperate zones due to high temperatures; Physical control measures include terracing, check dams, gabions, contour ploughing, and soil bunds.",
+          "C. Soil erosion only occurs in deep underground caves.",
+          "D. Soil fertility increases when topsoil is washed away into dams."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Soil conservation data: Ethiopia loses an estimated 42 tons of topsoil per hectare annually from cultivated highlands (~1.9 billion tons/year national loss). Biological degradation (humus loss) is far faster in the tropics because high ambient temperatures accelerate microbial respiration. Physical engineering measures include contour terracing, check dams, rock gabions, contour plowing, and fanya-juu soil bunds!",
+        "exp_om": "Deebii Sirrii: B! Itoophiyaa keessatti lafa qotiisaa heektaara tokko irraa waggaatti biyyeen tooni 42 dhiqama; Hoo'a olaanaa irraa kan ka'e biological degradation naannoo tropical keessatti daran saffisaadha; Tooftaaleen ittisaa immoo kabaa (terracing), check dams, gabions, fi daagaa ijaaruudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በኢትዮጵያ በየዓመቱ በአማካይ 42 ቶን/ሄክታር ለም አፈር ይታጠባል፤ በሞቃታማ (ትሮፒክ) አካባቢዎች በከፍተኛ ሙቀት ምክንያት ባዮሎጂካዊ መራቆት (biological degradation) በፍጥነት ይከሰታል፤ አፈርን ለመጠበቅ ደግሞ እርከን መስራት (terracing)፣ ቼክ ዳም፣ ጋቢዮን፣ እና ቦይ ማበጀት ጥቅም ላይ ይውላሉ!"
+      },
+      {
+        "id": "gees_ch6_afro_alpine_indicator_plants",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam Bank (Afro-Alpine Vegetation)",
+        "q": "Which pair of indicator plant species distinguishes the Afro-Alpine vegetation belt from the Sub-Afro-Alpine belt in Ethiopia?",
+        "options": [
+          "A. Acacia tortilis in Afro-Alpine; Mangroves in Sub-Afro-Alpine",
+          "B. Lobelia rhynchopetalum (Giberra) dominates the Afro-Alpine region (4,000–4,620m), whereas Erica arborea (Asta) dominates the Sub-Afro-Alpine region (3,300–4,000m).",
+          "C. Eucalyptus globulus in Afro-Alpine; Papyrus reeds in Sub-Afro-Alpine",
+          "D. Coffee arabica in Afro-Alpine; Teff in Sub-Afro-Alpine"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Highland botanical zonation: (1) The Afro-Alpine belt (4,000–4,620m, freezing temperatures) is dominated by the giant rosette Lobelia rhynchopetalum (locally called \"Giberra\") and Helichrysum (everlasting flowers). (2) The Sub-Afro-Alpine belt (3,300–4,000m) is dominated by dense dwarf forests of Erica arborea (giant heather, locally called \"Asta\")!",
+        "exp_om": "Deebii Sirrii: B! Baddaa olka'aa keessatti: Afro-Alpine (4,000–4,620m) biqiltuu Giberraa (Lobelia rhynchopetalum) tiin beekama; Sub-Afro-Alpine (3,300–4,000m) immoo biqiltuu Asta (Erica arborea) tiin beekama!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በከፍተኛ ደጋማ ቦታዎች፦ አፍሮ-አልፓይን (Afro-Alpine: 4,000–4,620 ሜ) በጅብራ (Lobelia rhynchopetalum) የሚታወቅ ሲሆን፤ ሰብ-አፍሮ-አልፓይን (Sub-Afro-Alpine: 3,300–4,000 ሜ) ደግሞ አስታ (Erica arborea) በተባለው የደን ዛፍ ይታወቃል!"
+      },
+      {
+        "id": "gees_ch6_highland_vs_gallery_forests",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Indigenous Forest Species)",
+        "q": "Which classification correctly separates Ethiopia's indigenous Highland Forest trees from Lowland/Gallery forests?",
+        "options": [
+          "A. Kosso and Tid are desert shrubs; Ficus sur grows exclusively on glaciers.",
+          "B. Kosso, Tid, Kerkha, Zigba, Keraro, and Weyra are Highland forest trees; whereas Baphia and Gallery (Riverine) forests (dominated by Ficus sur / Sholla along Awash, Wabishebelle, and Ghenale banks) are Lowland forests.",
+          "C. Date palms and cacti are typical Highland evergreen forest trees.",
+          "D. All trees in Ethiopia belong to a single foreign species imported from Europe."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Botanical classifications: (1) Highland evergreen forests consist of Kosso (Hagenia abyssinica), Tid (Juniperus procera), Kerkha (mountain bamboo), Zigba (Podocarpus falcatus), Keraro (Pouteria), and Weyra (Olea europaea). (2) Lowland forests include Baphia deciduous forests and Riverine/Gallery forests along river banks (dominated by Ficus sur / Sholla, Tamarindus, and Syzygium guineense)!",
+        "exp_om": "Deebii Sirrii: B! Bosona Baddaa: Kosso (Hagenia), Xidda (Juniperus), Leemmana (bamboo), Birb抒sa (Zigba), fi Ejersa (Weyra) dha. Bosona Gammoojjii fi Gallery (qarquuti laggeen Awash, Wabi-Shaballee, Ganaalee): Harbuu (Ficus sur / Sholla) fa'atu argama!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የደጋ ደኖች፦ ኮሶ (Hagenia)፣ ጥድ (Juniperus)፣ ቀርከሃ፣ ዝግባ (Podocarpus)፣ ቀራሮ እና ወይራ (Olea) ሲሆኑ፤ የቆላና የወንዝ ዳርቻ ደኖች (Gallery forests) ደግሞ በዋነኝነት በሾላ (Ficus sur) የተሞሉ ናቸው!"
+      },
+      {
+        "id": "gees_ch6_endemic_mammals_wildlife_groups",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Endemic Wildlife Diversity)",
+        "q": "Which facts regarding Ethiopia's wildlife resources and endemic mammal distribution are accurate?",
+        "options": [
+          "A. Ethiopia has only 10 mammal species and zero endemic birds.",
+          "B. Ethiopia has 279 mammal species (31 endemic) and 860 bird species (16 endemic); Walia Ibex is endemic to the Simen Massifs, Mountain Nyala to the Arsi-Bale Massifs, and tree-dwelling monkeys/baboons are called Arboreals.",
+          "C. Walia Ibex is found exclusively on the Ogaden coral reefs.",
+          "D. African elephants are endemic only to Mount Zuqualla."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Ethiopia possesses extraordinary biodiversity: 279 mammal species (31 endemic) and 860 bird species (16 endemic). Key flagships: Walia Ibex (Capra walie) is strictly endemic to the Simen Mountains; Mountain Nyala (Tragelaphus buxtoni) is endemic to the Arsi-Bale massifs; and tree-living primates (like the Colobus guereza) are ecologically termed Arboreal animals!",
+        "exp_om": "Deebii Sirrii: B! Itoophiyaan sanyiilee hoosistootaa 279 (kan biyya keessaa 31) fi simbirroota 860 (kan biyya keessaa 16) qabdi. Waaliyaan (Walia Ibex) Gaarreen Saamen qofatti, Gadamsa Baddaa (Mountain Nyala) Arsiifi Baalee qofatti argamu; bineensonni muka gubbaa jiraatan Arboreals jedhamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ኢትዮጵያ 279 የአጥቢ ዝርያዎች (31 የሀገር በቀል) እና 860 የአዕዋፍ ዝርያዎች (16 የሀገር በቀል) አሏት። ዋልያ አይቤክስ በስሜን ተራሮች ብቻ፣ የደጋ አጋዘን (Mountain Nyala) በአርሲ-ባሌ ተራሮች ብቻ ይገኛሉ፤ ዛፍ ላይ የሚኖሩ እንስሳት ደግሞ አርቦሪያል (Arboreals) ይባላሉ!"
+      },
+      {
+        "id": "gees_ch6_national_parks_ethiopia",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Protected Areas Network)",
+        "q": "Which group of facts regarding Ethiopia's National Parks is completely accurate?",
+        "options": [
+          "A. Awash National Park was established in 2020; Simien National Park has no mountains.",
+          "B. Abijatta-Shalla NP is predominantly a bird sanctuary (flamingos & pelicans); Omo, Mago, and Gambella NPs are famous for hippos and crocodiles; Awash NP (1958) is the oldest; Kafeta Shiraro (5,000 km²) is the largest.",
+          "C. Bale Mountains National Park is located on the Red Sea coast.",
+          "D. All national parks in Ethiopia are smaller than 10 square kilometers."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! National Park conservation network: (1) Abijatta-Shalla Lakes NP is an internationally recognized aquatic bird sanctuary (home to millions of lesser flamingos and great white pelicans). (2) Omo, Mago, and Gambella NPs preserve riverine megafauna (hippopotamuses, Nile crocodiles, and African elephants). (3) Awash NP was designated in 1958 (Ethiopia's oldest national park). (4) Kafta Shiraro NP (Tigray, ~5,000 km²) is the largest national park in Ethiopia!",
+        "exp_om": "Deebii Sirrii: B! Paarkota Itoophiyaa: Paarkiin Abjaataa-Shaallaa iddoo simbirrootaati (flamingos & pelicans); Paarkonni Omo, Maagoo, fi Gambeellaa roobii (hippo) fi naachaaf beekamu; Paarkiin Awaash (1958) isa hangafa; Kafta Shiraro (km² 5,000) immoo isa bal'ina guddaa qabuudha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢትዮጵያ ብሔራዊ ፓርኮች፦ አቢጃታ-ሻላ የአዕዋፍ መሸሸጊያ (ፍላሚንጎና ፔሊካን) ነው፤ ኦሞ፣ ማጎ እና ጋምቤላ በጉማሬና አዞ ዝነኛ ናቸው፤ አዋሽ ብሔራዊ ፓርክ (በ1958 የተመሰረተ) የመጀመሪያው አንጋፋ ፓርክ ሲሆን፤ ካፍታ ሽራሮ (5,000 ኪ.ሜ²) ደግሞ ትልቁ ፓርክ ነው!"
+      }
+    ],
+    "7": [
+      {
+        "id": "gees_ch7_census_approaches_characteristics",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Census Geography)",
+        "q": "Which statement accurately compares the two Census enumeration approaches and identifies the four fundamental characteristics of a modern population census?",
+        "options": [
+          "A. De facto counts people at birth; De jure counts people at death.",
+          "B. De jure approach counts people by their usual/permanent place of residence (best for planning), whereas De facto approach counts people where they were physically found on census night (inflates holiday resorts). The 4 census characteristics are Universality, Periodicity (5 or 10 yrs), Simultaneity, and Government sponsorship.",
+          "C. Censuses are conducted randomly every 2 months by private tourists.",
+          "D. De facto is mandatory only for pastoralists; De jure excludes all cities."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Demographers recognize two census approaches: (1) De jure counts individuals at their usual, permanent place of legal residence, providing reliable data for infrastructure planning. (2) De facto counts people where they spent census night, artificially inflating tourist and holiday centers. Modern censuses possess 4 universal traits: Universality, Periodicity (every 5 or 10 years), Simultaneity, and Government sponsorship!",
+        "exp_om": "Deebii Sirrii: B! Lakkoofsa Uummataa keessatti: De jure nama iddoo jireenya dhaabbataatti lakkaa'a (karooraaf filatamaa); De facto immoo iddoo halkan lakkoofsaa namni buleetti lakkaa'a. Amalloonni lakkoofsa ammayyaa 4n: Universality (hunda hammatuu), Periodicity (waggaa 5 ykn 10n), Simultaneity (yeroo tokkotti), fi Government sponsorship (mootummaan gaggeeffamuu) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የሕዝብ ቆጠራ ሁለት ዘዴዎች አሉት፦ 1) De jure ሰዎችን በቋሚ የመኖሪያ አድራሻቸው የሚቆጥር (ለልማት ዕቅድ አመቺ) ሲሆን፤ 2) De facto በቆጠራው ምሽት ባደሩበት ቦታ የሚቆጥር ነው (የቱሪስት ማረፊያዎችን ያጋንናል)። ዘመናዊ ቆጠራ 4 መገለጫዎች አሉት፦ Universality (ሁሉን አቀፍ)፣ Periodicity (በየ 5 ወይም 10 ዓመቱ መካሄድ)፣ Simultaneity (በተመሳሳይ ጊዜ)፣ እና በመንግስት የሚመራ መሆን!"
+      },
+      {
+        "id": "gees_ch7_vital_registration_vs_sample_survey",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Demographic Data Sources)",
+        "q": "How do demographers distinguish Vital Registration from sample surveys and decennial censuses?",
+        "options": [
+          "A. Vital registration only counts wild animal migrations in national parks.",
+          "B. Vital registration is a continuous, permanent, compulsory, legal recording of vital events (births, deaths, marriages, divorces, adoptions) that is more precise than censuses and provides time-series data.",
+          "C. Sample surveys count 100% of a country's population simultaneously in one night.",
+          "D. Decennial censuses are conducted continuously every week."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Vital Registration (civil status registration) is the continuous, permanent, compulsory, and statutory legal recording of vital demographic events (births, deaths, fetal deaths, marriages, divorces, annulments, and adoptions). Because it is updated daily as events happen, it provides continuous, precise time-series demographic indicators superior to periodic snapshots!",
+        "exp_om": "Deebii Sirrii: B! Galmeen Taateewwan Bu'uuraa (Vital Registration) galmee seeraa, dirqamaa, dhaabbataa fi itti-fufiinsa qabu kan dhaloota, du'a, gaa'ela, hiikkaa fi guddifachaa guyyaa guyyaan galmeessudha; kunis lakkoofsa waggaa 10 caalaa ragaa yeroo yeroon haaromu kenna!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ወሳኝ ኩነቶች ምዝገባ (Vital Registration) ቀጣይነት ያለው፣ ህጋዊና አስገዳጅ የሆነ የልደት፣ ሞት፣ ጋብቻ፣ ፍቺ እና ልጅ አስተዳደግ ምዝገባ ሲሆን፤ በየ 10 ዓመቱ ከሚካሄድ ቆጠራ ይልቅ ትክክለኛና ተከታታይ የጊዜ ሰሌዳ መረጃን ይሰጣል!"
+      },
+      {
+        "id": "gees_ch7_demographic_formulas_multipliers",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Demographic Math)",
+        "q": "Which set of demographic rate multipliers and formulas is CORRECTLY defined in demography?",
+        "options": [
+          "A. CBR and CDR are multiplied by 100; MMR is multiplied by 1,000.",
+          "B. CBR, GFR, CDR, and IMR are multiplied by 1,000, whereas Maternal Mortality Rate (MMR) is multiplied by 100,000 live births, and Natural Rate of Increase (NRI = CBR - CDR) is expressed as a percentage.",
+          "C. Natural Rate of Increase is multiplied by 1,000,000; IMR is multiplied by 10.",
+          "D. All demographic vital rates are multiplied by 50."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Standard demographic coefficients: Crude Birth Rate (CBR), General Fertility Rate (GFR), Crude Death Rate (CDR), and Infant Mortality Rate (IMR) are all expressed per 1,000 population. However, Maternal Mortality Rate (MMR) is expressed per 100,000 live births due to rare incidence, and Natural Rate of Increase (NRI = [CBR - CDR] / 10) is stated as a percentage (%)!",
+        "exp_om": "Deebii Sirrii: B! Herrega Demography keessatti: CBR, GFR, CDR, fi IMR hundi 1,000n baay'ifamu; Reeshoon du'a haadholii (MMR) immoo dhaloota lubbuun dhalatan 100,000 keessatti shallagama; Dabalata Uumamaa (NRI = CBR - CDR) immoo dhibbeentaan (%) ibsama!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በስነ-ሕዝብ ቀመሮች፦ CBR (ጠቅላላ የወሊድ ምጣኔ)፣ GFR፣ CDR (የሞት ምጣኔ) እና IMR (የህፃናት ሞት ምጣኔ) በ1,000 ሲባዙ፤ የእናቶች ሞት ምጣኔ (MMR) በ100,000 በህይወት በሚወለዱ ህፃናት ይሰላል፤ የተፈጥሮ የሕዝብ እድገት ምጣኔ (NRI = CBR - CDR) ደግሞ በፐርሰንት (%) ይገለጻል!"
+      },
+      {
+        "id": "gees_ch7_regional_tfr_imr_life_expectancy",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Regional Demographic Disparities)",
+        "q": "Which administrative region or chartered city exhibits the lowest Total Fertility Rate (TFR), and which exhibits the highest TFR and lowest life expectancy?",
+        "options": [
+          "A. Somali has the lowest TFR; Addis Ababa has the highest TFR.",
+          "B. Addis Ababa has the lowest TFR (1.8), lowest IMR, and highest life expectancy; Somali has the highest TFR (7.2); Benishangul-Gumuz has the lowest life expectancy (47 yrs) and highest IMR.",
+          "C. Gambella has the lowest TFR; Tigray has the highest TFR.",
+          "D. Amhara has a TFR of 12.0; Oromia has zero infant mortality."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Regional demographic disparities: Addis Ababa is below replacement level with the lowest TFR in Ethiopia (1.8 children per woman), lowest infant mortality, and highest life expectancy (>65 years). The Somali Region exhibits the highest TFR (7.2 children per woman). Benishangul-Gumuz exhibits the lowest life expectancy (~47 years) and the highest infant mortality rate!",
+        "exp_om": "Deebii Sirrii: B! Finfinneen TFR isa xiqqaataa (1.8), du'a daa'immanii isa gadi aanaa, fi umrii dheerina isa olaanaa qabdi; Naannoon Somaalee TFR isa olaanaa (7.2) qaba; Benishangul-Gumuz umrii jiraachuu isa gabaabaa (waggaa 47) fi du'a daa'immanii isa olaanaa qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ B! አዲስ አበባ ዝቅተኛውን የወሊድ ምጣኔ (TFR 1.8)፣ ዝቅተኛ የህፃናት ሞት እና ረጅም ዕድሜ የመኖር እድል አላት፤ ሶማሌ ክልል ከፍተኛውን የወሊድ ምጣኔ (TFR 7.2) ይዟል፤ ቤንሻንጉል-ጉሙዝ ደግሞ ዝቅተኛውን የዕድሜ ጣሪያ (47 ዓመት) እና ከፍተኛ የህፃናት ሞት ምጣኔ አስመዝግቧል!"
+      },
+      {
+        "id": "gees_ch7_rural_out_migration_derg_reasons",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Historical Migration Patterns)",
+        "q": "Why was voluntary rural-to-urban out-migration historically suppressed and remarkably low during the Derg regime (1974–1991)?",
+        "options": [
+          "A. Because all Ethiopian towns were completely evacuated and demolished.",
+          "B. The 1976/77 \"Land to the Tiller\" reform, establishment of urban kebeles and rural peasant associations (PAs), 1975 urban house nationalization causing housing shortages, urban unemployment, and military conscription.",
+          "C. Because urban industrial wages were 50 times higher than rural farming income.",
+          "D. Because rail transport between rural provinces was completely free and unrestricted."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! During the Derg period, rural-urban migration fell because: (1) The 1975 Land Reform (\"Land to the Tiller\") gave rural peasants guaranteed land usage rights; (2) Peasant Associations (PAs) and urban Kebele structures strictly monitored and restricted internal mobility; (3) 1975 urban extra-house nationalization led to severe housing shortages; and (4) High urban unemployment and fear of military conscription discouraged moving!",
+        "exp_om": "Deebii Sirrii: B! Bara Dargii baqannaan baadiyyaa irraa gara magaalaa gadi bu'eef: Labsiin lafaa \"Lafaa Qonnaan Bulaaf\" (1975) qonnooftuuf mirga lafaa kenne; Waldaaleen Qonnaan Bulaa fi Kebele sochiin akka daangeffamu godhan; manneen magaalaa dhuunfadhaa fudhatamanii hanqinni mana jireenyaa fi waraanaaf dirqisiifamuun waan tureefi!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በደርግ ዘመን ከገጠር ወደ ከተማ የሚደረግ ፍልሰት የቀነሰው፦ \"መሬት ላራሹ\" አዋጅ ገበሬው የመሬት ባለመብት እንዲሆን ስላደረገ፤ የቀበሌና የገበሬ ማህበራት ዝውውርን በጽኑ ስለሚቆጣጠሩ፤ የከተማ ትርፍ ቤቶች በመወረሳቸው የቤት እጥረት ስለነበረ፤ እንዲሁም የስራ አጥነትና የውትድርና ምልመላ ፍርሃት ስለነበር ነው!"
+      },
+      {
+        "id": "gees_ch7_dependency_ratio_and_sex_ratio",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Age-Sex Composition)",
+        "q": "How is the Age Dependency Ratio (ADR) calculated; and why are Sex Ratios generally lower in urban centers and higher in rural areas in Ethiopia?",
+        "options": [
+          "A. ADR = [P(15-64) / P(0-14)] * 100; urban areas have more males due to heavy mining.",
+          "B. ADR = [(P(0-14) + P(65+)) / P(15-64)] * 100; Sex ratios are lower in urban areas (more females) and higher in rural areas due to larger female in-migration to urban towns.",
+          "C. ADR excludes children; rural areas have zero females.",
+          "D. Sex ratio in Ethiopia is calculated as total population divided by square kilometers."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Age Dependency Ratio (ADR) measures the burden on the productive workforce: ADR = [(Young Dependents 0–14 + Old Dependents 65+) / Productive Population 15–64] × 100. Sex Ratio is defined as (Males / Females) × 100. In Ethiopia, urban sex ratios are below 100 (more females than males) due to heavy rural-to-urban migration of young women for domestic labor and service jobs!",
+        "exp_om": "Deebii Sirrii: B! Age Dependency Ratio (ADR) = [(Daa'imman 0–14 + Maanguddoo 65+) / Hojjettoota 15–64] × 100 dha. Sex Ratio magaalota keessatti gadi aanaadha (dhaqdhabbiin dhiiraa dubartoota caalaa xiqqaadha) sababiin isaas dubartoonni baadiyyaa irraa gara magaalaa hojii adda addaatiif baay'inaan waan godaananiif!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የጥገኝነት ምጣኔ (ADR) = [(ጥገኞች 0–14 + አረጋውያን 65+) / አምራች ኃይል 15–64] × 100 ነው፤ የፆታ ንፅፅር (Sex Ratio) በከተሞች ዝቅተኛ (የሴቶች ቁጥር የበዛ) የሚሆነው በርካታ ሴቶች ከገጠር ወደ ከተማ ለስራ ፍለጋና ለቤት ሰራተኝነት ስለሚፈልሱ ነው!"
+      },
+      {
+        "id": "gees_ch7_crude_vs_agricultural_density",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Population Densities)",
+        "q": "Which regional analysis correctly contrasts Crude Population Density with Agricultural Density in Ethiopia?",
+        "options": [
+          "A. Somali has the highest Crude Density in Ethiopia; SNNPR has the lowest.",
+          "B. Agricultural Density (rural population / cultivated land) is HIGHEST in Somali, Afar, and Gambella because they have a very small proportion of cultivated cropland relative to their landmass (while SNNPR has the highest Crude Density at 173.3/km² and Gambella has the lowest Crude Density at 13.7/km²).",
+          "C. Agricultural density is zero in pastoral lowlands because livestock eat all crops.",
+          "D. Crude density is identical across every woreda in Ethiopia."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Crude Density = Total Population / Total Area (highest in SNNPR at 173.3 persons/km²; lowest in Gambella at 13.7 persons/km²). Agricultural Density = Rural Agricultural Population / Cultivated Land Area. Counter-intuitively, Agricultural Density is HIGHEST in pastoral regions (Somali, Afar, Gambella) because arable cultivated cropland represents a tiny sliver of their expansive desert/scrubland!",
+        "exp_om": "Deebii Sirrii: B! Crude Density (Uummata waliigalaa / Bal'ina lafaa) SNNPR keessatti isa olaanaa (173.3/km²) yoo ta'u Gambeellaatti isa gadi aanaadha (13.7/km²). Garuu Agricultural Density (Uummata baadiyyaa / Lafa qotame) naannoolee Somaalee, Affaar fi Gambeellaa keessatti isa olaanaadha sababiin isaas lafti qotamu baay'ee xiqqaadha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ጠቅላላ የሕዝብ ጥግግት (Crude Density) በደቡብ ክልል ከፍተኛ (173.3 ሰው/ኪ.ሜ²) እና በጋምቤላ ዝቅተኛ (13.7 ሰው/ኪ.ሜ²) ሲሆን፤ የግብርና ጥግግት (የገጠር ሕዝብ ለሚታረስ መሬት) ግን በሶማሌ፣ አፋር እና ጋምቤላ እጅግ ከፍተኛ ነው፤ ምክንያቱም የሚታረሰው መሬት ስፋት በጣም አነስተኛ በመሆኑ ነው!"
+      },
+      {
+        "id": "gees_ch7_population_altitude_distribution",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Population Distribution - Table 7.4)",
+        "q": "According to the demographic-altitude distribution (Table 7.4), what percentage of Ethiopia's population resides at various elevations; and which zones have the highest rural densities?",
+        "options": [
+          "A. 90% live below 500m; Bereha has the highest carrying capacity.",
+          "B. 67.1% of Ethiopians live between 1,800–2,600m; 77.5% live above 1,800m; 89.0% live above 1,400m; and only 2.8% live below 1,000m. Enset and coffee zones (Gedeo, Sidama, Wolayta, Guraghe) have the highest carrying capacity and rural densities.",
+          "C. Population is evenly divided into 20% across each 500m contour line.",
+          "D. 100% of pastoralists live above 3,500m in the afro-alpine zone."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Elevation controls Ethiopian settlement: 67.1% of the population is clustered between 1,800 and 2,600 meters (Weyna Dega and lower Dega); 77.5% live above 1,800m; 89.0% live above 1,400m; and only 2.8% live in hot lowlands below 1,000m! The Enset and perennial coffee agro-ecological belts (Gedeo, Sidama, Wolayta, Guraghe) achieve astonishing rural densities exceeding 500–800 persons/km²!",
+        "exp_om": "Deebii Sirrii: B! Olka'iinsi uummata to'ata: Uummata Itoophiyaa keessaa %67.1 kan ta'an olka'iinsa 1,800–2,600m gidduu jiraatu; %77.5 meetira 1,800 ol; %89.0 meetira 1,400 ol; %2.8 qofatu meetira 1,000 gadi jiraata. Naannoolee Warqee fi Bunaa (Gedeo, Sidama, Wolayta, Guraghe) uummata baay'ee qabu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ከፍታ የሕዝብ ስርጭትን ይወስናል፦ 67.1% የሚሆነው የኢትዮጵያ ሕዝብ በ1,800–2,600 ሜትር መካከል ይኖራል፤ 77.5% ከ1,800 ሜትር በላይ ይኖራል፤ 89.0% ከ1,400 ሜትር በላይ ሲሆን ከ1,000 ሜትር በታች የሚኖረው 2.8% ብቻ ነው! የእንሰትና ቡና ክልሎች (ጌዴኦ፣ ሲዳማ፣ ወላይታ፣ ጉራጌ) ከፍተኛው የገጠር ሕዝብ ጥግግት አላቸው!"
+      },
+      {
+        "id": "gees_ch7_language_super_families",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Ethno-Linguistic Geography)",
+        "q": "How are Ethiopia's languages classified into Super-Families and Linguistic sub-branches?",
+        "options": [
+          "A. All Ethiopian languages belong exclusively to Indo-European and Sino-Tibetan families.",
+          "B. Afro-Asiatic (Cushitic [largest speakers & widest coverage: Afaan Oromoo 33.8%, Somaligna 6.2%, Sidamigna], Semitic [Amharic 29.3%, Tigrigna, Guragigna, Harari, Argobigna], and Omotic [Wolaitigna, Gamogna, Kefigna]) vs. Nilo-Saharan (spoken in Gambella & Benishangul-Gumuz: Kunamigna, Gumuzigna, Nuerigna, Anywaaigna).",
+          "C. Nilo-Saharan languages are spoken only in Addis Ababa; Cushitic is extinct.",
+          "D. Omotic languages are spoken exclusively in the Red Sea littoral."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Linguistic taxonomy: Ethiopian languages belong to two Super-Families: (1) Afro-Asiatic (divided into Cushitic [widest geographical spread, led by Afaan Oromoo 33.8%, Somali, Sidama, Afar], Semitic [Amharic 29.3%, Tigrigna, Guragigna, Harari, Argobba], and Omotic [Wolayta, Gamo, Kafa, Dawro]); and (2) Nilo-Saharan (spoken along western border lowlands: Kunama, Gumuz, Berta, Nuer, Anywaa)!",
+        "exp_om": "Deebii Sirrii: B! Afaanonni Itoophiyaa Maatii Gurguddoo 2tti qoodamu: 1) Afro-Asiatic (Kushitik [bal'aa fi baay'ina olaanaa: Afaan Oromoo %33.8, Somaalee, Sidaamaa], Semitik [Amaariffa %29.3, Tigrigna, Guraagigna], fi Omootik [Wolayitta, Gaamoo]); fi 2) Nilo-Saharan (Gambeellaa fi Benishangul keessatti: Nuer, Anywaa, Gumuz, Kunama)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢትዮጵያ ቋንቋዎች በሁለት አበይት ቤተሰቦች ይከፈላሉ፦ 1) አፍሮ-እስያዊ (ኩሻዊ [ሰፊው ተናጋሪ፦ አፋን ኦሮሞ 33.8%፣ ሶማሊኛ 6.2%፣ ሲዳምኛ]፤ ሴማዊ [አማርኛ 29.3%፣ ትግርኛ፣ ጉራጊኛ፣ ሀረሪ]፤ ኦሞአዊ [ወላይትኛ፣ ጋሞኛ፣ ከፊኛ]) እና 2) ናይሎ-ሰሃራን (በጋምቤላና ቤንሻንጉል የሚነገሩ፦ ኩናምኛ፣ ጉሙዝኛ፣ ኑዌርኛ፣ አኙዋክኛ)!"
+      },
+      {
+        "id": "gees_ch7_urbanization_criteria_growth",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Urbanization in Ethiopia)",
+        "q": "What are the 4 official criteria defining urban centers in Ethiopia; what made Addis Ababa permanent; and which towns are historically declining or slow-growing?",
+        "options": [
+          "A. Population ≥1 million; gold mining; emerging towns include Lalibela and Roha.",
+          "B. 4 urban criteria (≥2,000 people, 2/3 in non-agricultural activities, chartered municipality, social services); Australian eucalyptus tree & 1917 railway made Addis Ababa permanent; Declining towns = Axum, Goba, Maichew; Slow-growing towns = Holeta, Harar, Gore.",
+          "C. All rural villages in Ethiopia are classified as chartered municipalities.",
+          "D. Addis Ababa was abandoned in 1917 due to lack of firewood."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Urban geography in Ethiopia: (1) Official criteria: minimum population of 2,000; two-thirds of labor force in non-agricultural pursuits; chartered municipality status; and basic infrastructure. (2) Addis Ababa was saved from relocation by the rapid growth of the Australian eucalyptus tree (firewood) and the 1917 Ethio-Djibouti Railway. (3) Declining towns include Axum, Goba, and Maichew; slow-growing towns include Holeta, Harar, and Gore!",
+        "exp_om": "Deebii Sirrii: B! Magaalaa ta'uuf ulaagaalee 4: Baay'ina uummataa ≥2,000; 2/3ffaan qonnaan ala ta'uu; bulchiinsa muniisipaalitii; tajaajila hawaasummaa. Finfinneen akka hin jijjiiramne kan godhe baargamoo (eucalyptus) fi baabura 1917 dha. Magaalota guddachaa hin jirre: Axum, Goba, Maichew; guddinni isaanii suuta kan ta'e: Holota, Harar, Gore!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የከተማ መስፈርቶች 4 ናቸው (ሕዝብ ብዛት ≥2,000፤ 2/3ኛው ከግብርና ውጪ የተሰማራ፤ ማዘጋጃ ቤትና መሰረተ-ልማት ያለው)። አዲስ አበባ ቋሚ ዋና ከተማ እንድትሆን ያደረጓት የባህር ዛፍ መተከልና የ1917ቱ የጅቡቲ ምድር ባቡር ናቸው። እየቀነሱ ያሉ ከተሞች፦ አክሱም፣ ጎባ፣ ማይጨው ሲሆኑ፤ በዝግታ የሚያድጉት ደግሞ ሆለታ፣ ሐረር እና ጎሬ ናቸው!"
+      }
+    ],
+    "8": [
+      {
+        "id": "gees_ch8_mining_sector_resources",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Mining Economics)",
+        "q": "Which group of facts regarding Ethiopia's mineral resources, extraction sites, and GDP contributions is ACCURATE?",
+        "options": [
+          "A. Ethiopia produces 90% of global petroleum; gold is mined only in Afar.",
+          "B. Mining contributes ~1.5% of GDP; Lega-dembi (Southern greenstone belt) is the largest primary gold mine; Kenticha (Adola belt) supplies ~10% of the World's tantalum (used in mobile phones/computers); Soda ash is mined at Lake Abijata; Calub and Hilala in the Ogaden Basin hold 4.6 TCF of natural gas.",
+          "C. Coal is mined from coastal sand dunes in Djibouti.",
+          "D. Tantalum is mined exclusively from Lake Tana's waters."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Mineral economics of Ethiopia: Mining contributes ~1.5% of GDP. Primary gold is dominated by the Lega-dembi open-pit mine (Adola / Southern Greenstone Belt). The Kenticha pegmatite deposit produces ~10% of global tantalum (columbo-tantalite for microchips). Lake Abijata hosts commercial sodium carbonate (soda ash). The Ogaden Basin holds proven reserves of 4.6 Trillion Cubic Feet (TCF) of natural gas at Calub and Hilala!",
+        "exp_om": "Deebii Sirrii: B! Qabeenya Albuudaa: Albuudni GDP keessaa %1.5 qabata; Warqii Lega-dembi (Southern greenstone belt) isa guddaadha; Tantalum Kenticha (Adola) addunyaa keessaa %10 dhiyeessa (bilbilaa fi kompiitaraaf); Soda ash Haroo Abjaataa irraa omishama; Gaasiin uumamaa Calub fi Hilala (Ogaaden) 4.6 TCF qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የማዕድን ዘርፍ ለሀገር ውስጥ ምርት (GDP) 1.5% ያዋጣል፤ ለጋ-ደምቢ (ደቡባዊ ግሪንስቶን) ዋነኛው የወርቅ ማዕድን ማውጫ ነው፤ ኬንቲቻ (አዶላ) ለሞባይልና ኮምፒውተር የሚሆነውን የዓለም 10% ታንታለም ያቀርባል፤ ሶዳ አሽ ከአቢጃታ ሐይቅ ይወጣል፤ በኦጋዴን ካሉብና ሂላላ 4.6 TCF የተፈጥሮ ጋዝ ክምችት አለ!"
+      },
+      {
+        "id": "gees_ch8_forestry_and_fishery_sectors",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Forestry & Fisheries)",
+        "q": "What are the economic contributions of forestry and fishery in Ethiopia; and why is per capita fish consumption remarkably low despite abundant lake resources?",
+        "options": [
+          "A. Fishery contributes 50% of national GDP; Ethiopians eat fish 3 times daily.",
+          "B. Forestry (2.5% GDP) & Fishery (0.1% GDP); Lakes account for 79% of yearly fish production (Tilapia = 50%, Catfish = 22%, Nile Perch = 9% in Chamo/Abaya); fish consumption is low due to non-integration in daily diet, seasonal religious fasting demand, high perishability, and distance from water bodies.",
+          "C. All Ethiopian fish are caught exclusively from oceanic coral reefs.",
+          "D. Forestry produces zero firewood; all fuel is imported nuclear energy."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Primary sector contributions: Forestry accounts for ~2.5% of GDP and supplies >90% of household energy as fuel wood. Fishery contributes ~0.1% of GDP, with lakes providing 79% of annual catch (Oreochromis niloticus / Tilapia represents 50%, Catfish 22%, Nile Perch 9%). National per capita fish consumption is below 0.2 kg/year due to cultural food taboos, fasting seasonality, lack of refrigeration, and transport distance!",
+        "exp_om": "Deebii Sirrii: B! Bosonni GDP keessaa %2.5, Qurxummiin %0.1 qabatu; Harooleen qabannaa qurxummii keessaa %79 qabu (Qurxummii Qoroso/Tilapia %50, Ambaza/Catfish %22, Nile Perch %9 Chaamoo keessatti); Nyaanni qurxummii gadi aanaa ta'uuf aadaan nyaataa daangeffamuu, sooma amantii, fi fageenya gabaa irraayi!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የደን ልማት ለGDP 2.5%፣ ዓሳ ሀብት 0.1% ያዋጣሉ፤ 79% የዓሳ ምርት ከሐይቆች ይገኛል (ቆሮሶ 50%፣ አምባዛ 22%፣ ነጭ ዓሳ/Nile Perch 9% በጫሞ)፤ የዓሳ ፍጆታ ዝቅተኛ የሆነው በባህላዊ የምግብ ልማድ፣ በሃይማኖታዊ የፆም ወቅት ብቻ በመፈለጉ እና የማቀዝቀዣና የትራንስፖርት እጥረት በመኖሩ ነው!"
+      },
+      {
+        "id": "gees_ch8_agriculture_contributions_structure",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Agricultural Sector Overview)",
+        "q": "Which set of statistics accurately summarizes the macroeconomic role and operational characteristics of Ethiopian agriculture?",
+        "options": [
+          "A. Agriculture contributes 1% of GDP and employs 2% of the workforce on 1,000-hectare farms.",
+          "B. Contributes 30–42% of GDP, >90% of foreign exchange earnings, and >80% of livelihood; over 98% of farmers rely on rain-fed agriculture; peasants retain up to 80% of output for subsistence; average landholding dropped to 0.28 ha.",
+          "C. 100% of Ethiopian agriculture is fully automated with robotic combine harvesters.",
+          "D. Ethiopia exports 100% of all harvested grain crops to Europe."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Structural agrarian indicators: Agriculture is the backbone of the Ethiopian economy, accounting for 30–42% of GDP, over 90% of merchandise export receipts, and employing >80% of the active population. Smallholder peasant farming dominates: >98% rain-fed, retaining up to 80% of gross crop harvest for home consumption, with fragmentation reducing average landholdings to 0.28 hectares!",
+        "exp_om": "Deebii Sirrii: B! Qonni utubaa diinagdeeti: GDP keessaa %30–42, daldala alaa keessaa %90 ol, fi hojjetaa keessaa %80 ol qabata; qonnaan bultoota keessaa %98 ol rooba irratti hirkatu; oomisha keessaa %80 nyaata maatiif oola; bal'inni lafa dhuunfaa gara heektaara 0.28tti gadi bu'eera!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ግብርና የኢኮኖሚው ዋነኛ ምሰሶ ነው፦ ከ30–42% GDP፣ ከ90% በላይ የውጭ ምንዛሪ እና ከ80% በላይ የሥራ ዕድል ይሸፍናል፤ ከ98% በላይ አርሶ አደሮች በዝናብ ላይ ጥገኛ ናቸው፤ 80% የሚሆነው ምርት ለዕለት ፍጆታ (subsistence) ይውላል፤ እንዲሁም አማካይ የመሬት ይዞታ ወደ 0.28 ሄክታር ዝቅ ብሏል!"
+      },
+      {
+        "id": "gees_ch8_meher_vs_belg_livestock_wealth",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Crop Seasons & Livestock)",
+        "q": "How does the Meher cropping season compare to the Belg season; and what are the key spatial and economic facts of Ethiopia's livestock sector?",
+        "options": [
+          "A. Belg produces 95% of cereal output; camels live exclusively in the Simen mountains.",
+          "B. Meher season (harvested Sept–Feb) produces 90–95% of cereal output, while Belg produces 5–10%; Ethiopia ranks 1st in Africa in livestock (75% of cattle/sheep in highlands; 70% of goats & 100% of camels in lowlands; hides & skins = >95% of livestock export value).",
+          "C. Meher season is confined entirely to the Danakil desert; livestock are absent in Oromia.",
+          "D. Livestock products generate 0% of foreign export exchange earnings."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Production cycles & livestock distribution: Meher (main season, rain from June–Sept, harvest Sept–Feb) produces 90–95% of national food grain; Belg produces only 5–10%. Ethiopia possesses the 1st largest livestock population in Africa. Highlands contain 75% of cattle and sheep; arid lowlands contain 70% of goats and 100% of camels. Semi-processed hides and skins generate >95% of live animal/livestock product export revenues!",
+        "exp_om": "Deebii Sirrii: B! Oomishni Meher (Ganna) midhaan biyyaa keessaa %90–95 kenna; Belg (Arfaasaa) %5–10 kenna; Itoophiyaan looniin Afrikaatti 1ffaadha (Loon fi hoolota keessaa %75 baddaa keessatti; re'ee %70 fi gaala %100 gammoojjii keessatti; gogaan daldala loonii alaa keessaa %95 ol kenna)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የመኸር ወቅት (ከመስከረም–የካቲት የሚሰበሰብ) ከ90–95% የሰብል ምርት ሲሰጥ፣ በልግ ከ5–10% ይሰጣል፤ ኢትዮጵያ በከብት ሀብት ከአፍሪካ 1ኛ ናት (75% ከብቶችና በጎች በደጋ፣ 70% ፍየሎችና 100% ግመሎች በቆላ ይገኛሉ፤ ቆዳና ሌጦ ከእንስሳት ተዋጽኦ የውጭ ንግድ ከ95% በላይ ገቢ ያስገኛሉ)!"
+      },
+      {
+        "id": "gees_ch8_farming_systems_classification",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (The 5 Farming Systems)",
+        "q": "Which description accurately contrasts the major agricultural farming systems practiced across Ethiopia?",
+        "options": [
+          "A. Shifting cultivation is practiced exclusively in the high mountains of Bale.",
+          "B. Grain-Plough complex (teff in Shoa/Gojjam; barley/wheat in Arsi/Bale) vs. Horticulture-Hoe complex (enset, coffee, chat, and maize in S/SW Ethiopia; sorghum intercropped with chat in Hararghe) vs. Shifting Cultivation (cut-and-burn in Benishangul-Gumuz, Gambella, and SNNPR fringes due to low population density and tsetse fly/trypanosomiasis).",
+          "C. The Pastoral complex relies 100% on irrigated greenhouses.",
+          "D. Grain-plough agriculture uses zero oxen and is practiced only in coastal swamps."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The 5 agricultural complexes: (1) Grain-Plough Complex (oxen-drawn marasha, teff/cereals in central/northern highlands); (2) Horticulture-Hoe Complex (shifting away from seed crops to vegetative enset, coffee, chat, root crops in South/Southwest and Hararghe); (3) Shifting Cultivation / Slash-and-Burn (lowland peripheries of Benishangul-Gumuz and Gambella due to vast land and tsetse fly); (4) Pastoral Complex; and (5) Commercial Plantation farming!",
+        "exp_om": "Deebii Sirrii: B! Sirna Qonnaa 5n: 1) Grain-Plough (qotiyyoon qotuu: xaafii Shawaa/Gojjam, qamadii Arsi/Baalee); 2) Horticulture-Hoe (hooydhaan qotuu: warqee, buna, jimaa Kibba fi Harargee); 3) Shifting Cultivation (muka ciranii gubanii qotuu: Benishangul fi Gambeellaatti sababa gandii / tsetse fly fi lafti bal'aa ta'eef)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! 5ቱ የግብርና ስርዓቶች፦ 1) የእህል-በሬ እርሻ (ጤፍ በሸዋ/ጎጃም፣ ስንዴና ገብስ በአርሲ/ባሌ)፤ 2) የአትክልት-ዶማ እርሻ (እንሰት፣ ቡና፣ ጫትና በቆሎ በደቡብና ሐረርጌ)፤ 3) ዝውውር እርሻ / Shifting cultivation (መንጥረው በማቃጠል የሚታረስ፦ በቤንሻንጉልና ጋምቤላ የህዝብ ጥግግት ዝቅተኛ በመሆኑና በፅጌሬዳ ዝንብ ምክንያት)!"
+      },
+      {
+        "id": "gees_ch8_cottage_vs_modern_manufacturing",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Industrial Geography)",
+        "q": "Why did indigenous cottage industries historically stagnate in Ethiopia; and what subsector dominates modern manufacturing?",
+        "options": [
+          "A. Cottage industries vanished because modern computers were invented in 1800.",
+          "B. Cottage industries remained static primarily due to negative social attitudes despising artisans with pejoratives like 'buda' and 'faki'; modern manufacturing is dominated by light consumer industries led by Food & Beverages in value added.",
+          "C. Heavy aircraft manufacturing accounts for 99% of Ethiopian industrial GDP.",
+          "D. Artisans were granted imperial nobility titles and exempt from all taxes."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Industrial evolution: Traditional cottage crafts (blacksmithing, weaving, pottery, tanning) remained technologically backward because feudal society culturally marginalized artisans with stigmatizing taboos (\"evil eye / buda\", \"faki\"), preventing capital accumulation. Modern manufacturing (representing 4–4.9% of GDP) is overwhelmingly dominated by consumer non-durables, with Food and Beverages generating over 40–50% of value added!",
+        "exp_om": "Deebii Sirrii: B! Warshaalee aadaa (cottage crafts) kan boodatti hafeef: ilaalcha hawaasaa badaa ogeeyyii hojii harkaa tuffatu (\"budaa\", \"faki\") irraayi; Warshaaleen ammayyaa immoo warshaalee meeshaalee nyaataa fi dhugaatii (Food & Beverages) tiin durfamu!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የባህላዊ እደ-ጥበብ ኢንዱስትሪዎች ወደኋላ የቀሩት በህብረተሰቡ የተዛባ አመለካከትና ባለሙያዎችን በ\"ቡዳ\" እና \"ፋቂ\" ስም በማግለል ምክንያት ነው፤ ዘመናዊው የማኑፋክቸሪንግ ዘርፍ (4–4.9% GDP) ደግሞ በዋነኝነት በምግብና መጠጥ (Food & Beverages) ቀላል ኢንዱስትሪዎች የተሞላ ነው!"
+      },
+      {
+        "id": "gees_ch8_industrial_parks_and_policy_eras",
+        "filter": "COC",
+        "source": "🏛️ HU Final & COC Exam Bank (Industrial Policy & Parks)",
+        "q": "Which Industrial Park specializes in pharmaceuticals; what are the 4 Regional Agro-Industrial Parks; and how did industrial policy evolve across regimes?",
+        "options": [
+          "A. Hawassa IP produces nuclear rockets; industrial policy has remained unchanged since 1000 BC.",
+          "B. Kilinto IP specializes in Pharmaceuticals; Bure (Amhara), Bulbula (Oromia), Yirgalem (SNNPR), and Baeker (Tigray) are the 4 Regional Integrated Agro-Industrial Parks; Policy eras = Imperial (Import-substitution, Private-led), Derg (Import-substitution, State-led), Post-1991 (Export-oriented, Private-led).",
+          "C. All industrial parks are located exclusively in the Ogaden desert.",
+          "D. The Derg regime promoted private foreign corporate ownership of all banks and factories."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Industrial development strategy: Kilinto Industrial Park (Addis Ababa) was custom-built for pharmaceutical manufacturing. The 4 pilot Integrated Agro-Industrial Parks (IAIPs) are Bure (Amhara), Bulbula (Oromia), Yirgalem (Sidama/SNNPR), and Baeker (Tigray). Policy evolution: Imperial period (Import Substitution, Private-led), Derg regime (Import Substitution, Centralized State-led socialist nationalization), Post-1991 (Export-Oriented Industrialization, Market-driven)!",
+        "exp_om": "Deebii Sirrii: B! Paarkota Indasitirii: Qorichaaf kan qophaa'e Kilinto IP dha; Agro-Industrial Parks 4n: Bure (Amhara), Bulbula (Oromia), Yirgalem (SNNPR/Sidama), fi Baeker (Tigray). Imaammanni: Mootummaa Hayilasillaasee (Import-substitution, Dhuunfaan), Dargi (Import-substitution, Mootummaan), 1991 as (Export-oriented, Dhuunfaan)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢንዱስትሪ ፓርኮች፦ ቂሊንጦ በመድኃኒት ማምረት የተለየ ነው፤ 4ቱ የተቀናጁ የግብርና ማቀነባበሪያ ፓርኮች ቡሬ (አማራ)፣ ቡልቡላ (ኦሮሚያ)፣ ይርጋለም (ሲዳማ) እና ባዕከር (ትግራይ) ናቸው፤ የፖሊሲ ዘመናት፦ የንጉሱ ዘመን (የውጭ ምርትን በሀገር ውስጥ መተካት፣ በግል መሪነት)፣ ደርግ (በመንግስት መሪነት)፣ ከ1991 ወዲህ (ወደ ውጭ በመላክ ላይ ያተኮረ፣ በግል መሪነት)!"
+      },
+      {
+        "id": "gees_ch8_transportation_modes_development",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam Bank (Transportation Systems)",
+        "q": "What historical purposes guided road development in Ethiopia; and what are the strategic specifications of the railway network?",
+        "options": [
+          "A. All roads were constructed for bicycle races; railway carries zero freight.",
+          "B. Italian roads were built for military movement; radial roads from Addis Ababa for administrative integration; railway is best for bulky goods (old 1897–1917 line = 781 km; new 2018 Addis-Djibouti standard-gauge line = 750 km carrying >95% of foreign trade; AALRT = 31.6 km with 39 stations).",
+          "C. The Addis-Djibouti railway was closed permanently in 1917.",
+          "D. Water transport connects Addis Ababa directly to London."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Transport infrastructure history: Roads constructed during the Italian occupation (1936–1941) were military highways to suppress resistance; postwar roads formed a radial pattern centered on Addis Ababa for centralized administrative control. Railways excel at hauling bulk freight: the historic metre-gauge railway (781 km, completed 1917) was superseded in 2018 by the 750-km electrified standard-gauge railway hauling >95% of maritime imports/exports; Addis Ababa Light Rail Transit (AALRT) spans 31.6 km with 39 passenger stations!",
+        "exp_om": "Deebii Sirrii: B! Daandiin Xaaliyaaniin ijaarame waraanaaf ture; Finfinnee irraa kan diriire bulchiinsaaf ture; Baaburri meeshaalee ulfaatoof filatamaadha (Bara 1917 kan ture km 781; Baaburri ammayyaa 2018 Addis-Djibouti km 750 ta'ee daldala alaa %95 ol baadha; Baaburri Salphaan Finfinnee AALRT km 31.6 buufataalee 39 qaba)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የጣሊያን መንገዶች ለወታደራዊ ቁጥጥር የተሰሩ ነበሩ፤ ከአዲስ አበባ የተዘረጉት ደግሞ ለአስተዳደራዊ ቁጥጥር ነበሩ፤ ባቡር ለከባድ ጭነት ተመራጭ ነው (የቀድሞው የ1917ቱ መስመር 781 ኪ.ሜ ሲሆን፣ አዲሱ የ2018ቱ የኤሌክትሪክ ባቡር 750 ኪ.ሜ ሆኖ ከ95% በላይ የውጭ ንግድ ያጓጉዛል፤ የአዲስ አበባ ቀላል ባቡር 31.6 ኪ.ሜ ርዝመትና 39 ጣቢያዎች አሉት)!"
+      },
+      {
+        "id": "gees_ch8_foreign_trade_structure_table_8_9",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam Bank (Foreign Trade - Table 8.9)",
+        "q": "According to the foreign trade data (Table 8.9), what are Ethiopia's top four primary merchandise export commodities in rank order; and which continent is the #1 trading partner for both exports and imports?",
+        "options": [
+          "A. Top exports: Petroleum -> Diamonds -> Cars -> Computers; partner: South America",
+          "B. Top 4 exports in order: Coffee (29.5%) -> Oilseeds (14.9%) -> Pulses (9.5%) -> Chat (9.3–9.5%); Asia is the #1 continent for BOTH Ethiopia's exports (39.8%) and imports (64.2%, led by China).",
+          "C. Top exports: Wheat -> Rice -> Barley -> Maize; partner: Antarctica",
+          "D. Coffee contributes 0.01% of export value; Europe imports 100% of all goods."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Foreign merchandise trade dynamics: Table 8.9 lists the top 4 export earners: (1) Coffee (29.5% of total value), (2) Oilseeds (14.9%), (3) Pulses (9.5%), and (4) Chat (9.3–9.5%), followed by cut flowers and gold. Geographically, Asia has surpassed Europe as Ethiopia's #1 destination continent for merchandise exports (39.8%) and #1 origin continent for imports (64.2%, dominated by China and India)!",
+        "exp_om": "Deebii Sirrii: B! Daldala Alaa (Gabatee 8.9): Oomishaalee alatti ergaman 4n duraa: 1) Buna (%29.5), 2) Sanyii Zayitii (%14.9), 3) Midhaan Dhedheeroo/Pulses (%9.5), fi 4) Jimaa (%9.3–9.5); Eeshiyaan (Asia) daldala erguu (%39.8) fi galchuu (%64.2 - Chaayinaan durfamuun) keessatti ardii 1ffaa dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የውጭ ንግድ (ሠንጠረዥ 8.9)፦ 4ቱ ቀዳሚ የውጭ ንግድ ሸቀጦች፦ 1) ቡና (29.5%)፣ 2) የቅባት እህሎች (14.9%)፣ 3) የጥራጥሬ እህሎች (9.5%) እና 4) ጫት (9.3–9.5%) ናቸው፤ እስያ (Asia) ለኢትዮጵያ ወጪ ንግድ (39.8%) እንዲሁም ገቢ ንግድ (64.2% - በቻይና መሪነት) ቀዳሚዋ አህጉር ናት!"
+      },
+      {
+        "id": "gees_ch8_tourism_landmarks_world_heritage",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Bank (Tourism Assets & Heritage)",
+        "q": "Which set of historical landmarks, architectural monuments, and natural attractions is ACCURATELY described in Ethiopian tourism geography?",
+        "options": [
+          "A. The Rock-Hewn Churches of Lalibela were built in the 21st century by French architects.",
+          "B. Lalibela (11th century, 8th Wonder of the World), Castles of Gondar (mid-17th century), Walls of Harar (early 16th century, 5 arched gates, 4th holy city of Islam), Blue Nile Falls (Tississat, 45m/150ft drop).",
+          "C. The Walls of Harar were built underwater in Lake Tana.",
+          "D. Fasil Ghebbi was built as an airport runway in 1995."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Tourism assets (Ethiopia's 3rd foreign exchange earner, ~2.7% of GDP): (1) Lalibela: 11 monolithic churches carved from volcanic scoria in the 11th–12th century under King Lalibela, celebrated as the Eighth Wonder of the World. (2) Castles of Gondar (Fasil Ghebbi): 17th-century European-Moorish architectural fortress founded by Emperor Fasilidas. (3) Walls of Harar (Jugal): 16th-century medieval defensive stone wall with 5 traditional gates, UNESCO World Heritage site and 4th holy city of Islam. (4) Blue Nile Falls (Tississat): dramatic 45-meter plunging cascade on the Abay River!",
+        "exp_om": "Deebii Sirrii: B! Hawaata Tuurizimii (Galaan daldala alaa 3ffaa, GDP %2.7): 1) Laallibalaa (Jaarraa 11ffaa, Dhagaa tokkorraa kan qotame, Dinqii 8ffaa Addunyaa); 2) Gimbii Gondar (Fasil Ghebbi - Jaarraa 17ffaa); 3) Dalla Jugal Harar (Jaarraa 16ffaa, balbala 5 qaba, magaalaa qulqulluu Islaamaa 4ffaa); 4) Finca'aa Abay / Xis-Abay (meetira 45 olka'iinsa irraa kan harca'u)!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የቱሪዝም መስህቦች (3ኛው የውጭ ምንዛሪ ገቢ፣ 2.7% GDP)፦ 1) ላሊበላ (11ኛው መቶ ክፍለ ዘመን፣ ከነጠላ አለት የተፈለፈሉ አብያተ ክርስቲያናት፣ 8ኛው የዓለም ድንቅ)፤ 2) የጎንደር አብያተ መንግስታት (ፋሲል ግቢ - 17ኛው መቶ ክፍለ ዘመን)፤ 3) የሐረር ጁጎል ግንብ (16ኛው መቶ ክፍለ ዘመን፣ 5 በሮች ያሉት፣ 4ኛዋ የእስልምና ቅድስት ከተማ)፤ 4) የጢስ አባይ ፏፏቴ (45 ሜትር የሚወርድ አስደናቂ የተፈጥሮ ፏፏቴ)!"
+      }
+    ]
+  }
+}

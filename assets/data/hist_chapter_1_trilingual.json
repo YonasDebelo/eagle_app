@@ -1,0 +1,184 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "HIST 1012",
+    "is_free_hook": true,
+    "title": {
+      "en": "Unit 1: Introduction to History, Sources & Periodization",
+      "om": "Kutaa 1: Seensa Seenaa, Maddoota fi Qoodinsa Yeroo",
+      "am": "ክፍል 1፡ የታሪክ መግቢያ፣ ምንጮች እና የዘመን አከፋፈል"
+    },
+    "mission": {
+      "en": "Master the Nature of History, Primary vs. Secondary sources, Periodization, Continuity & Change, and the Geographical context of the Horn of Africa.",
+      "om": "Amala Seenaa, Madda 1ffaa vs. 2ffaa, Periodization, Continuity & Change, fi Haala Teessuma Lafa Gaanfa Afrikaa sirriitti hubadhu.",
+      "am": "የታሪክን ምንነት፣ Primary vs. Secondary sources፣ Periodization፣ Continuity & Change፣ እና የአፍሪካ ቀንድ ጂኦግራፊያዊ አቀማመጥን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Haramaya Midterm questions for Unit 1 focus strictly on historiographical concepts: distinguishing between Primary vs. Secondary sources (e.g., Biography vs. Manuscript), understanding Periodization, and why history is the 'storehouse of information'.",
+      "om": "Gaaffileen Mid Haramaayaa Kutaa 1ffaa yaad-rimeewwan seenaa irratti xiyyeeffatu: Madda 1ffaa fi 2ffaa adda baasuu, Periodization hubachuu, fi maaliif seenaan 'kuusaa ragaa' akka ta'e.",
+      "am": "የሐረማያ ሚድ ፈተና ለክፍል 1 በታሪክ ጽንሰ-ሐሳቦች ላይ ያተኩራል፦ Primary እና Secondary ምንጮችን መለየት፣ Periodizationን መረዳት፣ እና ታሪክ ለምን 'የመረጃ ማከማቻ' እንደሆነ።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📜",
+        "title_en": "1. Nature & Uses of History",
+        "title_om": "1. Amalaa fi Faayidaa Seenaa",
+        "title_am": "1. የታሪክ ምንነት እና ጠቀሜታ"
+      },
+      {
+        "icon": "🔍",
+        "title_en": "2. Primary vs. Secondary Sources",
+        "title_om": "2. Maddoota 1ffaa fi 2ffaa",
+        "title_am": "2. Primary vs. Secondary ምንጮች"
+      },
+      {
+        "icon": "⏳",
+        "title_en": "3. Periodization, Continuity & Change",
+        "title_om": "3. Qoodinsa Yeroo fi Jijjiirama",
+        "title_am": "3. የዘመን አከፋፈል እና ለውጥ"
+      },
+      {
+        "icon": "🌍",
+        "title_en": "4. Geographical Context of the Horn",
+        "title_om": "4. Haala Teessuma Lafa Gaanfa Afrikaa",
+        "title_am": "4. የአፍሪካ ቀንድ ጂኦግራፊያዊ ሁኔታ"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test",
+      "question": {
+        "en": "Which of the following is an example of a secondary historical source?",
+        "om": "Kanneen armaan gadii keessaa kamtu fakkeenya madda seenaa 2ffaa (secondary source) ti?",
+        "am": "ከሚከተሉት ውስጥ የሁለተኛ ደረጃ (secondary source) የታሪክ ምንጭ ምሳሌ የቱ ነው?"
+      },
+      "options": [
+        "A) Biography",
+        "B) Photograph",
+        "C) Manuscript",
+        "D) Original Decree"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A! A biography is written after the fact by someone else (Secondary). Photographs, manuscripts, and original decrees are from the actual time period (Primary)!",
+        "om": "✅ Deebii Sirrii: A! Biography'n yeroo sanaan booda nama biraatiin barreeffama (2ffaa). Suuraan fi sanadoonni durii garuu madda 1ffaa dha!",
+        "am": "✅ ትክክለኛ መልስ፡ A! Biography (የሕይወት ታሪክ) ከድርጊቱ በኋላ በሌላ ሰው ይጻፋል (Secondary)። ፎቶግራፎች፣ የብራና ጽሑፎች እና የመጀመሪያ አዋጆች ግን የዚያኑ ዘመን ናቸው (Primary)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "hist_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Sources, Uses, and Periodization",
+          "om": "Barnoota 1: Maddoota, Faayidaa fi Qoodinsa Yeroo",
+          "am": "ትምህርት 1፡ ምንጮች፣ ጠቀሜታ እና የዘመን አከፋፈል"
+        },
+        "real_life_hook": {
+          "en": "We use Periodization to organize history into manageable blocks, and we rely on Primary Sources (created at the time) and Secondary Sources (interpretations written later) to reconstruct it.",
+          "om": "Yeroo dheeraa kana qindeessuuf Periodization fayyadamna; akkasumas Madda 1ffaa fi 2ffaa irratti hundoofna.",
+          "am": "ይህን ሰፊ ጊዜ ለማደራጀት Periodizationን እንጠቀማለን፤ እንዲሁም ታሪክን ለመጻፍ በPrimary እና Secondary ምንጮች ላይ እንመሰረታለን።"
+        },
+        "key_points": [
+          {
+            "badge": "📜 1.1–1.2 Core Historical Concepts",
+            "en": "• Uses of History: It is the only significant \"storehouse of information\" available to understand the origins of current problems.\n• Primary Sources: Original documents/artifacts from the time (e.g., Kebra Nagast, fossils, coins).\n• Secondary Sources: Accounts written after the fact (e.g., a biography, a modern textbook).\n• Periodization: Dividing history into meaningful blocks of time to make the continuous process of change manageable to study.\n• Continuity and Change: Even as things change, some aspects remain more or less the same for long periods (does NOT imply a pattern applies to the whole world).",
+            "om": "• Faayidaa Seenaa: Madda ragaa (storehouse of information) amala ilmaan namootaa hubachuuf gargaarudha.\n• Primary Sources: Ragaa yeroo sanaa (fkn: Kebra Nagast).\n• Secondary Sources: Ragaa booda barreeffame (fkn: biography).\n• Periodization: Yeroo seenaa kutaalee garagaraatti qooduu.\n• Continuity: Wantooti muraasni yeroo dheeraaf osoo hin jijjiiramin turu.",
+            "am": "• የታሪክ ጠቀሜታ፦ የሰዎችን ባህሪ ለመረዳት ብቸኛው የመረጃ ማከማቻ (storehouse of information) ነው።\n• Primary Sources፦ በወቅቱ የተፈጠሩ መረጃዎች (ለምሳሌ፡ ክብረ ነገሥት)።\n• Secondary Sources፦ በኋላ የተጻፉ (ለምሳሌ፡ biography)።\n• Periodization፦ ታሪክን ለጥናት በሚመቹ የጊዜ ክፍሎች መከፋፈል።\n• Continuity፦ ምንም እንኳ ለውጥ ቢኖርም፣ አንዳንድ ነገሮች ለረጅም ጊዜ ሳይቀየሩ ይቆያሉ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "When historians talk about continuities, they are referring to specific patterns within a region, NOT claiming it applies to everyone in the world!",
+          "om": "Continuity jechuun aadaan/barteen tokko naannoo murtaa'aa tokko keessatti yeroo dheeraaf turuudha malee, addunyaa guutuuf hojjeta jechuu miti!",
+          "am": "Continuity ማለት በአንድ የተወሰነ አካባቢ ያሉ ልማዶች ለረጅም ጊዜ ሳይቀየሩ መቆየታቸውን የሚያሳይ እንጂ፣ በዓለም ላይ ላሉ ሁሉ ይሠራል ማለት አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Primary vs Secondary Sources)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) Define Primary Sources and Secondary Sources. (2) Give 2 examples of each in Ethiopian history.",
+          "om": "(1) Madda jalqabaa fi lammaffaa ibsi. (2) Seenaa Itoophiyaa keessaa fakkeenya 2 kenni.",
+          "am": "(1) የመጀመሪያ ደረጃ እና የሁለተኛ ደረጃ የታሪክ ምንጮችን ለይተህ ግለጽ። (2) ከኢትዮጵያ ታሪክ ለእያንዳንዳቸው 2 ምሳሌዎችን ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ **Primary Sources:** Original, contemporaneous records or artifacts from the time under study (e.g., Aksumite coins, Ezana's Trilingual Inscription, fossils like Lucy).\n**Secondary Sources:** Interpretive works written after the events occurred (e.g., Taddesse Tamrat's *Church and State*, modern high school history textbooks).",
+          "om": "✅ **Primary:** Yeroo sanatti kan hojjetaman (saantima Aksum, barreeffama dhaagaa Ezaanaa, Luusii).\n**Secondary:** Boodarra kan qoratamanii barreeffaman (kitaaba Taddesse Tamrat, kitaaba barnootaa).",
+          "am": "✅ **የመጀመሪያ ደረጃ ምንጮች፦** ድርጊቱ በተፈጸመበት ወቅት የተዘጋጁ ሰነዶችና ቅሪተ-አካላት (የአክሱም ሳንቲሞች፣ የኢዛና ጽሑፍ፣ ሉሲ)።\n**የሁለተኛ ደረጃ ምንጮች፦** ከክስተቱ በኋላ የተዘጋጁ የታሪክ መጻሕፍት (የታደሰ ታምራት \"ቤተክርስቲያንና መንግሥት\" መጽሐፍ፣ የትምህርት መማሪያ መጻሕፍት)።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Why Periodization Matters)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a classmate why historians divide Ethiopian history into periods (Ancient, Medieval, Modern) and what \"Continuity and Change\" means.",
+          "om": "Seenaa Itoophiyaa boqonnaalee adda addaatti qooduun (periodization) maaliif barbaachise? \"Continuity and Change\" jechuun maal?",
+          "am": "የኢትዮጵያ ታሪክ በዘመናት (የጥንት፣ የመካከለኛው እና የዘመናዊ) መከፈሉ ለምን አስፈለገ? \"ቀጣይነትና ለውጥ\" (Continuity and Change) ማለትስ ምን ማለት ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ History is continuous; periodization breaks this flow into manageable analytical units based on major socio-political turning points. \"Continuity and Change\" means while political dynasties change, underlying agrarian systems and cultural traditions persist.",
+          "om": "✅ Seenaa qorachuuf akka mijatuuf qooduun barbaachisaadha. \"Continuity and Change\" jechuun mootummaan yoo jijjiiramellee aadaan fi qonni itti fufa jechuudha.",
+          "am": "✅ የታሪክን ቀጣይነት ባላቸው ትላልቅ ክስተቶች ከፋፍሎ ለማጥናት አመቺ እንዲሆን ነው። \"ቀጣይነትና ለውጥ\" ማለት ሥርወ-መንግሥታት ቢለወጡም ባህላዊና ኢኮኖሚያዊ የአኗኗር ዘይቤዎች ለዘመናት ሳይለወጡ ይቀጥላሉ ማለት ነው።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Historiographical Source Criticism)",
+        "can_skip": true,
+        "prompt": {
+          "en": "A researcher discovers a manuscript claiming a 14th-century king defeated 100,000 enemies single-handedly. How does a historian critically verify this source before accepting it as fact?",
+          "om": "Barreeffamni durii mootiin tokko qofaa isaa nama 100,000 lolee injifate jedhu yoo argame, ogeessi seenaa akkamitti qorata?",
+          "am": "አንድ የታሪክ ተመራማሪ የአሥራ አራተኛው መቶ ክፍለ ዘመን ንጉሥ 100,000 ጠላቶችን ብቻውን አሸነፈ የሚል የብራና ጽሑፍ ቢያገኝ፣ ይህንን ታሪክ እውነት መሆኑን ለማረጋገጥ ምን ዓይነት የታሪክ ምንጭ ማጣሪያ (source criticism) ይጠቀማል?"
+        },
+        "ideal_answer": {
+          "en": "✅ The historian conducts **Internal and External Criticism**: External checks the parchment age and ink authenticity; Internal evaluates author motives and panegyric royal exaggeration, cross-checking with archaeological and foreign records.",
+          "om": "✅ Ogeessi seenaa qorannoo **Internal fi External Criticism** gaggeessa: Waraqichaa fi qalama qorata, dabalataan ragaalee biroo wajjin wal-bira qaba.",
+          "am": "✅ የታሪክ ባለሙያው **የውስጥና የውጭ ሂስ (Internal & External Criticism)** ያካሂዳል፦ የብራናውን ዕድሜና የቀለሙን ትክክለኛነት ይመረምራል፤ የጸሐፊውን የውዳሴ ማጋነን በመመርመር ከሌሎች የአርኪዮሎጂና የጎረቤት አገራት መዛግብት ጋር ያገናዝባል።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "hist_ch1_m1",
+        "claim": {
+          "en": "Myth #1: History is merely the passive memorization of dead rulers and dates with no relevance to current national challenges.",
+          "om": "Hubannoo Dogoggoraa #1: Seenaan maqaa mootota darbanii fi guyyoota qofa yoo ta'u rakkoo amma jiruuf faayidaa hin qabu.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ ታሪክ ያለፉ ነገሥታትን ስምና ዓመታትን በቃflow መሸምደድ ብቻ ሲሆን ለአሁኑ ችግሮቻችን ምንም ፋይዳ የለውም።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): History is the only significant \"storehouse of information\" available to understand the origin and evolution of contemporary social, economic, and political problems!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Seenaan kuusaa ragaalee (storehouse of information) rakkoolee har'a jiran akkamitti akka dhalatan hubachuuf gargaaru isa guddaadha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ታሪክ የአሁኑ ማኅበራዊና ፖለቲካዊ ችግሮቻችን መነሻ ምን እንደሆነ ለመረዳት የሚያስችል ብቸኛውና ዋነኛው \"የመረጃ ማከማቻ\" (storehouse of information) ነው!"
+        }
+      },
+      {
+        "id": "hist_ch1_m2",
+        "claim": {
+          "en": "Myth #2: Secondary sources (written centuries later) are inherently superior and more reliable than primary eyewitness sources.",
+          "om": "Hubannoo Dogoggoraa #2: Maddootni lammaffaa (secondary sources) maddoota jalqabaa (primary) caalaa amansiisoodha.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ የሁለተኛ ደረጃ የታሪክ ምንጮች ከመጀመሪያ ደረጃ (የአይን እማኝ) ምንጮች የበለጠ ተአማኒ ናቸው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Primary sources (coins, inscriptions, original charters) are direct contemporaneous traces of past events. Secondary sources are interpretations and second-hand accounts that may introduce author bias.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Maddootni jalqabaa (inscriptions, saantima, ragaalee yeroo sanaa) kallattiin kan argamanidha; maddootni lammaffaa garuu hiika nama biraati.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የመጀመሪያ ደረጃ ምንጮች (የድንጋይ ላይ ጽሑፎች፣ ሳንቲሞች፣ የዘመኑ ሰነዶች) የድርጊቱ ቀጥተኛ ማስረጃዎች ናቸው፤ ሁለተኛ ደረጃ ምንጮች ግን የታሪክ ጸሐፊው ግላዊ አመለካከት ሊገባባቸው ይችላል።"
+        }
+      },
+      {
+        "id": "hist_ch1_m3",
+        "claim": {
+          "en": "Myth #3: Historical periodization creates universal chronological epochs that occurred identically across all continents at the same time.",
+          "om": "Hubannoo Dogoggoraa #3: Qoodinsi bara seenaa (periodization) addunyaa hunda irratti wal-qixa yeroo tokkotti kan raawwatamedha.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ የታሪክ የዘመን አከፋፈል (Periodization) በመላው ዓለም ላይ በአንድ ጊዜና በተመሳሳይ ሁኔታ የተከሰተ ዓለም አቀፋዊ ክፍፍል ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Periodization is an analytical tool devised by historians to make the study of change manageable. Continuities and transitions are region-specific and do NOT imply uniform global evolution!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qoodinsi yeroo mala qorannoo seenaa laaffisuuf qophaa'edha malee addunyaa mara irratti wal-qixa hin raawwatamne!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የዘመን አከፋፈል የታሪክ ጥናትን አመቺ ለማድረግ የተፈጠረ የትንተና ዘዴ እንጂ በመላው ዓለም ላይ በአንድ ወጥ ሁኔታ የተከሰተ የታሪክ ሂደት አይደለም!"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "course_code": "MATH 1011 SS",
+  "chapters": {
+    "1": [
+      {
+        "id": "math_ch1_hu_q1_not_proposition",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q2",
+        "q": "Which one of the following sentences is NOT a proposition?",
+        "options": [
+          "A. 2 is the only even prime number.",
+          "B. Ostrich can run 20 km/hr.",
+          "C. 3 is the prime factor of 113.",
+          "D. You can ask any question."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! A proposition (statement) is a declarative sentence that is either true or false, but not both. \"You can ask any question\" is an imperative/directive sentence (an invitation or request), not a declarative sentence; thus it has no truth value and is NOT a proposition. (A is true; B is declarative with an empirical truth value; C is a declarative sentence that is false since 113 is prime).",
+        "exp_om": "Deebii Sirrii: D! Hiikaatiin, himni loojikii (proposition) hima labsii (declarative) dhugaa (True) yookiin soba (False) ta\\'uu danda\\'u qofaadha. \"You can ask any question\" (Gaaffii kamiyyuu gaafachuu dandeessa) hima ajajaa/affeerraa (imperative) malee labsii waan hin taaneef proposition miti! (A dhugaadha; B labsii dha; C labsii sobaa waan ta\\'eef proposition dha).",
+        "exp_am": "ትክክለኛ መልስ፡ D! በትርጓሜ መሠረት፣ ፕሮፖዚሽን ማለት ወይ እውነት (True) ወይም ሐሰት (False) ሊሆን የሚችል ገላጭ ዓረፍተ-ነገር (declarative sentence) ነው። \"You can ask any question\" (ማንኛውንም ጥያቄ መጠየቅ ትችላለህ) የትዕዛዝ/ግብዣ (imperative) ዓረፍተ-ነገር እንጂ ገላጭ ባለመሆኑ የእውነትነት ዋጋ የለውም፤ ስለዚህ ፕሮፖዚሽን አይደለም! (A እውነት ነው፤ B ገላጭ ነው፤ C 113 ፕራይም ቁጥር በመሆኑ ሐሰት የሆነ ገላጭ ፕሮፖዚሽን ነው)።"
+      },
+      {
+        "id": "math_ch1_hu_q2_negation_even",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2025 Tutorial Q5 & Q6 (Negation Traps)",
+        "q": "Which expression represents the universally correct logical negation of the proposition \"The number is even\"?",
+        "options": [
+          "A. The number is odd.",
+          "B. The number is not even.",
+          "C. The number is negative.",
+          "D. The number is a fraction."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! In mathematics, unless the universe of discourse is explicitly restricted strictly to integers ℤ, numbers in ℝ such as 1.5, √3, or π are neither even nor odd! Parity is only defined on integers. Therefore, the universally valid logical negation of \"The number is even\" is \"The number is not even\", NOT \"The number is odd\" (which falsely presumes non-even real numbers must be odd integers).",
+        "exp_om": "Deebii Sirrii: B! Herrega keessatti, universal set gara lakkoofsota intijarii ℤtti yoo hin murtoofne, lakkoofsonni akka 1.5, √3, fi π guutuu (even) yookiin kophxeessa (odd) miti. Kanaafuu, faallaan loojikii sirriin hima \"The number is even\" jedhuu \"The number is not even\" qofa malee \"The number is odd\" jechuun dogoggora!",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሂሳብ ውስጥ የቁጥሮች ዓውድ ወደ ሙሉ ቁጥሮች (ℤ) በግልጽ ካልተገደበ በስተቀር፣ እንደ 1.5፣ √3 ወይም π ያሉ ቁጥሮች ኢቭንም ኦድም አይደሉም። ስለዚህ \"The number is even\" (ቁጥሩ ኢቭን ነው) ለሚለው ዓረፍተ-ነገር ሁለንተናዊ ትክክለኛ የሎጂክ አሉታ \"The number is not even\" (ቁጥሩ ኢቭን አይደለም) የሚለው ብቻ ነው!"
+      },
+      {
+        "id": "math_ch1_hu_q3_conditional_deduction",
+        "filter": "MID_2014",
+        "source": "🏛️ HU 2025 Tutorial Q10 & Q13 (Implication Deduction)",
+        "q": "If the compound proposition (p ∨ ¬p) ⇒ [r ⇒ (q ∧ ¬q)] is True, which one of the following propositions MUST be True?",
+        "options": [
+          "A. r",
+          "B. ¬r",
+          "C. q",
+          "D. ¬p"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Step-by-step reduction: (1) (p ∨ ¬p) is a tautology, so its truth value is T. (2) (q ∧ ¬q) is a contradiction, so its truth value is F. (3) The whole conditional becomes: T ⇒ (r ⇒ F) ≡ T. (4) An implication with a True antecedent is True only when its consequent is True, so we must have (r ⇒ F) ≡ T. (5) The implication (r ⇒ F) is True only when r is False (since T ⇒ F ≡ F). (6) Because r ≡ F, its logical negation ¬r MUST be True (¬r ≡ T)!",
+        "exp_om": "Deebii Sirrii: B! Tartiiba loojikii: (1) (p ∨ ¬p) Tautology waan ta\\'eef T dha. (2) (q ∧ ¬q) Contradiction waan ta\\'eef F dha. (3) Himichi: T ⇒ (r ⇒ F) ≡ T ta\\'a. (4) Implication T ⇒ X dhugaa ta\\'uuf X dirqama T ta\\'uu qaba; kanaaf (r ⇒ F) ≡ T ta\\'a. (5) r ⇒ F dhugaa ta\\'uuf r dirqama F ta\\'uu qaba (T ⇒ F = F waan ta\\'eef). (6) r ≡ F waan ta\\'eef, faallaan isaa ¬r dirqama Dhugaa (T) ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ B! የስሌት ቅደም ተከተል፦ (1) (p ∨ ¬p) ሁልጊዜ ታውቶሎጂ በመሆኑ ዋጋው T ነው። (2) (q ∧ ¬q) ሁልጊዜ ቅራኔ በመሆኑ ዋጋው F ነው። (3) ዓረፍተ ነገሩ T ⇒ (r ⇒ F) ≡ T ይሆናል። (4) T ⇒ X እውነት የሚሆነው X እውነት ሲሆን ብቻ ነው፤ ስለዚህ (r ⇒ F) ≡ T መሆን አለበት። (5) r ⇒ F እውነት ሊሆን የሚችለው ቀዳሚው r ሐሰት (F) ሲሆን ብቻ ነው (T ⇒ F ≡ F ስለሚሆን)። (6) r ≡ F ከሆነ ደግሞ አሉታው ¬r የግድ እውነት (True) መሆን አለበት!"
+      },
+      {
+        "id": "math_ch1_hu_q4_broken_promise",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2025 Tutorial Q14 (Broken Promise Conditional)",
+        "q": "A boy promises a girl, \"I will take you to the park on Monday if it is not raining.\" In which case has he BROKEN his promise?",
+        "options": [
+          "A. It rains on Monday and the boy takes her to the park.",
+          "B. It rains on Monday and the boy does not take her to the park.",
+          "C. It is not raining on Monday and the boy takes her to the park.",
+          "D. It is not raining on Monday and the boy does not take her to the park."
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! \"p if q\" means conditional q ⇒ p (\"If it is not raining on Monday, then I will take you to the park\"). In formal logic, a conditional q ⇒ p is broken (evaluated to False) ONLY when the hypothesis is satisfied (q is True) but the conclusion fails (p is False), meaning T ⇒ F ≡ F. If it rains (q is False), the condition was not met, so the promise is vacuously not broken. Therefore, the promise is broken ONLY when it is NOT raining on Monday and yet the boy does NOT take her to the park!",
+        "exp_om": "Deebii Sirrii: D! \"p if q\" jechuun q ⇒ p (\"Wixata bokkaan yoo hin roobne, paarkii sin geessa\") jechuudha. Loojikii keessatti waadaan (q ⇒ p) kan cabu (False ta\\'u) yeroo ulaagaan guutamee (q = True) garuu waadaan hin eegamin (p = False) hafe qofaadha (T ⇒ F = F). Yoo bokkaan roobe (q = False), ulaagaan hin guutamne waan ta\\'eef waadichi hin cabsamin hafe jedhama. Kanaafuu, waadaa kan cabse yoo Wixata bokkaan hin roobne garuu paarkii ishee hin geessin hafe qofa!",
+        "exp_am": "ትክክለኛ መልስ፡ D! \"p if q\" የሚለው ዓረፍተ-ነገር ወደ ሎጂክ ሲቀየር q ⇒ p (\"ሰኞ ዝናብ ካልዘነበ ወደ ፓርክ እወስድሻለሁ\") ይሆናል። በሎጂክ ሕግ መሠረት፣ አንድ ቃል-ኪዳን (q ⇒ p) ፈረሰ (ሐሰት ሆነ) የሚባለው ቅድመ-ሁኔታው ተሟልቶ (q እውነት ሆኖ) ቃሉ ሳይጠበቅ ሲቀር (p ሐሰት ሲሆን) ብቻ ነው (T ⇒ F ≡ F)። ዝናብ ከዘነበ (q ሐሰት ከሆነ) ሁኔታው ባለመሟላቱ ቃሉ አልፈረሰም ይባላል። ስለዚህ ቃሉን የሰበረው ሰኞ ዕለት ዝናብ ሳይዘንብ ቀርቶ ወደ ፓርክ ሳይወስዳት ሲቀር ብቻ ነው!"
+      },
+      {
+        "id": "math_ch1_hu_q5_contrapositive_demorgan",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2022 Midterm Part III Q1 & Tutorial Q21",
+        "q": "What is the contrapositive of \"If it is not raining and not windy, then I will go running\"; and what is the inverse of p ⇒ ¬q?",
+        "options": [
+          "A. Contrapositive: \"If I do not go running, then it is raining or it is windy\"; Inverse of p ⇒ ¬q is ¬p ⇒ q.",
+          "B. Contrapositive: \"If I go running, then it is not raining and not windy\"; Inverse is q ⇒ ¬p.",
+          "C. Contrapositive: \"If it is raining or windy, then I will not go running\"; Inverse is ¬p ⇒ ¬q.",
+          "D. Contrapositive: \"If I do not go running, then it is raining and windy\"; Inverse is p ⇒ q."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Contrapositive and Inverse laws: (1) For implication P ⇒ Q, the contrapositive is ¬Q ⇒ ¬P. Here P = (¬r ∧ ¬w) and Q = g. The contrapositive is ¬g ⇒ ¬(¬r ∧ ¬w). By De Morgan\\'s Law, ¬(¬r ∧ ¬w) ≡ (¬¬r ∨ ¬¬w) ≡ (r ∨ w). Hence: \"If I do not go running, then it is raining OR it is windy\". (2) The inverse of any conditional A ⇒ B is formed by negating both sides: ¬A ⇒ ¬B. For p ⇒ ¬q, the inverse is ¬p ⇒ ¬(¬q), which simplifies by double negation to ¬p ⇒ q!",
+        "exp_om": "Deebii Sirrii: A! (1) Contrapositive hima P ⇒ Q jechuun ¬Q ⇒ ¬P dha. Asirratti P = (¬r ∧ ¬w) fi Q = g. Contrapositive isaa ¬g ⇒ ¬(¬r ∧ ¬w) ta\\'a. Seera De Morgan\\'s Law tiin: ¬(¬r ∧ ¬w) ≡ (r ∨ w) ta\\'a. Kanaafuu: \"If I do not go running, then it is raining or it is windy\" deebii sirriidha. (2) Inverse hima p ⇒ ¬q immoo gara lamaan faalleessuun ¬p ⇒ ¬(¬q) ≡ ¬p ⇒ q ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) የአንድ P ⇒ Q ኮንትራፖዚቲቭ (Contrapositive) የሚሆነው ¬Q ⇒ ¬P ነው። እዚህ ላይ P = (¬r ∧ ¬w) እና Q = g ናቸው። ስለዚህ ኮንትራፖዚቲቩ ¬g ⇒ ¬(¬r ∧ ¬w) ይሆናል። በዲ ሞርጋን ሕግ መሠረት ደግሞ ¬(¬r ∧ ¬w) ≡ (r ∨ w) ይሆናል። ስለዚህ ኮንትራፖዚቲቩ፦ \"እኔ ሩጫ የማልሄድ ከሆነ፣ እየዘነበ ነው ወይም ንፋስ አለ\" ይሆናል። (2) የ p ⇒ ¬q ኢንቨርስ (Inverse) ደግሞ ሁለቱንም በማስተባበል ¬p ⇒ ¬(¬q) ≡ ¬p ⇒ q ይሆናል!"
+      },
+      {
+        "id": "math_ch1_hu_q6_tf_tautology_contradiction",
+        "filter": "TF",
+        "source": "🏛️ HU 2022 Midterm Part I T/F Q5",
+        "q": "True or False: For any proposition p, the compound proposition ¬(¬p ∨ p) ⇒ (¬p ∨ p) is a contradiction.",
+        "options": [
+          "A. True — Because the antecedent is a negation of a tautology.",
+          "B. False — Because ¬(¬p ∨ p) ⇒ (¬p ∨ p) simplifies to F ⇒ T ≡ True, making it a TAUTOLOGY, not a contradiction!",
+          "C. True — Because any implication ending with disjunction is contradictory.",
+          "D. False — Because its truth value depends on the individual truth value of p."
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B (False)! Proof: For any proposition p, the disjunction (¬p ∨ p) is identically True (Tautology by the Law of Excluded Middle). Its negation ¬(¬p ∨ p) is therefore ¬(T) ≡ F. The full compound proposition is: F ⇒ T. In truth table logic, whenever the antecedent is False, the conditional is vacuously and unconditionally TRUE (F ⇒ T ≡ T)! Therefore, ¬(¬p ∨ p) ⇒ (¬p ∨ p) is a TAUTOLOGY (identically True), so claiming it is a contradiction is FALSE!",
+        "exp_om": "Deebii Sirrii: B (Soba/False)! Mirkaneessa: (¬p ∨ p) yeroo hunda Tautology (T) dha. Faallaan isaa ¬(¬p ∨ p) immoo ¬(T) ≡ F ta\\'a. Himichi guutuun: F ⇒ T ta\\'a. Loojikii keessatti jalqabni (antecedent) yoo F ta\\'e, bu\\'aan isaa yeroo hunda Dhugaa (T) ta\\'a (F ⇒ T = T)! Kanaafuu himichi TAUTOLOGY dha malee contradiction miti; kanaaf himni gaaffichaa SOBA (False) dha!",
+        "exp_am": "ትክክለኛ መልስ፡ B (ሐሰት/False)! ማረጋገጫ፦ ለማንኛውም ፕሮፖዚሽን (¬p ∨ p) ሁልጊዜ እውነት (Tautology) ነው። አሉታው ¬(¬p ∨ p) ደግሞ ¬(T) ≡ F ይሆናል። በዓረፍተ-ነገሩ ስንተካው F ⇒ T እናገኛለን። በኮንዲሽናል ሎጂክ መሠረት የመጀመሪያው ክፍል F ከሆነ ውጤቱ ምንጊዜም እውነት (T) ነው (F ⇒ T ≡ T)! ስለዚህ ይህ ዓረፍተ-ነገር ታውቶሎጂ እንጂ ቅራኔ (Contradiction) ስላልሆነ የተሰጠው አባባል ሐሰት (False) ነው!"
+      },
+      {
+        "id": "math_ch1_hu_q7_quantifiers_real_numbers",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q5",
+        "q": "Which one of the following quantified statements has a truth value of TRUE over the universal set ℝ of real numbers?",
+        "options": [
+          "A. (∀x ∈ ℝ)(∃y ∈ ℝ)(xy = 1)",
+          "B. (∃x ∈ ℝ)(∀y ∈ ℝ)(x + y = y)",
+          "C. (∀x ∈ ℝ)(x² > 0)",
+          "D. (∀x ∈ ℝ)(∃y ∈ ℝ)(x + y = 0 ∧ xy = 1)"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Evaluating truth values over ℝ: (1) In B, choosing x = 0 (the additive identity of ℝ), 0 + y = y holds for all y ∈ ℝ. Hence (∃x)(∀y)(x + y = y) is strictly TRUE! (2) A is FALSE because for x = 0, no real number y satisfies 0 · y = 1. (3) C is FALSE because for x = 0, 0² = 0 (not > 0). (4) D is FALSE because x + y = 0 implies y = -x, so xy = -x², which cannot equal 1 for any real number x (since -x² ≤ 0 for all x ∈ ℝ).",
+        "exp_om": "Deebii Sirrii: B! Tuuta lakkoofsota dhugaa ℝ keessatti: B yoo ilaalle, x = 0 (additive identity) yoo fudhanne, lakkoofsa dhugaa y kamiyyuuf 0 + y = y ta\\'a; kanaaf (∃x)(∀y)(x + y = y) DHUGAA (True) dha! A soba sababiin isaa yoo x = 0 ta\\'e lakkoofsi y 0 · y = 1 godhu hin jiru; C soba yoo x = 0 ta\\'e 0² > 0 miti; D immoo lakkoofsi x fi y kana lamaan guutu ℝ keessatti hin jiru.",
+        "exp_am": "ትክክለኛ መልስ፡ B! በሪል ቁጥሮች ℝ ክልል ውስጥ፡ ለ B ምርጫ x = 0ን ብንወስድ ለማንኛውም y ∈ ℝ፣ 0 + y = y ሁልጊዜ እውነት ነው፤ ስለዚህ (∃x)(∀y)(x + y = y) እውነት (True) ነው! A ሐሰት ነው ምክንያቱም x = 0 ሲሆን 0 · y = 1 ሊያደርግ የሚችል ምንም y የለም፤ C ሐሰት ነው ምክንያቱም ለ x = 0፣ 0² > 0 አይደለም፤ Dም በሪል ቁጥሮች ውስጥ በአንድ ጊዜ ሊሳካ አይችልም።"
+      },
+      {
+        "id": "math_ch1_hu_q8_quantifier_negation_universe",
+        "filter": "MID_2014",
+        "source": "🏛️ HU 2022 Midterm Part II Q8 & Tutorial Q34",
+        "q": "Given that (∃x ∈ U)P(x) ≡ False on a non-empty universe U, which one of the following statements is NOT True (i.e. is False)?",
+        "options": [
+          "A. (∀x ∈ U)¬P(x) ≡ True",
+          "B. (∀x ∈ U)P(x) ≡ False",
+          "C. (∃x ∈ U)¬P(x) ≡ True",
+          "D. (∃x ∈ U)¬P(x) ≡ False"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Quantifier logic: (1) We are given (∃x ∈ U)P(x) ≡ F. By quantifier duality, negating both sides gives: ¬(∃x ∈ U)P(x) ≡ (∀x ∈ U)¬P(x) ≡ T. (2) This establishes that for every element x in U, P(x) is False, meaning ¬P(x) is True for all x ∈ U. (3) Since U is non-empty, if ¬P(x) holds for every element, then there certainly exists an element satisfying ¬P(x), so (∃x ∈ U)¬P(x) ≡ T. (4) Therefore, statement D stating (∃x ∈ U)¬P(x) ≡ F is completely FALSE (NOT True)!",
+        "exp_om": "Deebii Sirrii: D! Yoo (∃x ∈ U)P(x) ≡ F ta\\'e, faallaan isaa (∀x ∈ U)¬P(x) ≡ T ta\\'a. Kunis kan agarsiisu miseensa U hundaaf ¬P(x) dhugaa (True) ta\\'uu isaati. U\\'n duwwaa waan hin taaneef, miseensi ¬P(x) dhugaa godhu jira; kanaaf (∃x ∈ U)¬P(x) ≡ T ta\\'a. Kanaafuu, filannoon D (∃x ∈ U)¬P(x) ≡ F jedhu sirrii MITI (Soba dha)!",
+        "exp_am": "ትክክለኛ መልስ፡ D! (∃x ∈ U)P(x) ≡ F ከተሰጠን፣ አሉታው (∀x ∈ U)¬P(x) ≡ T ይሆናል። ይህ ማለት በስብስቡ U ውስጥ ላሉ ለማንኛውም x፣ ¬P(x) እውነት (True) ነው ማለት ነው! ስብስቡ ባዶ ስላልሆነ (non-empty)፣ ¬P(x) ለሁሉም እውነት ከሆነ ቢያንስ ለአንዱም እውነት መሆኑ አይቀሬ ነው፤ ስለዚህ (∃x ∈ U)¬P(x) ≡ T ነው። ስለሆነም (∃x ∈ U)¬P(x) ≡ F የሚለው የD ምርጫ በፍጹም እውነት አይደለም (ሐሰት ነው)!"
+      },
+      {
+        "id": "math_ch1_hu_q9_modus_tollens_deduction",
+        "filter": "COC",
+        "source": "🏛️ HU 2025 Tutorial Q38 & 2022 Midterm Workout Q1",
+        "q": "Given the premises (p ∨ q) ⇒ r and ¬r, which logical deduction is VALID; and what can be deduced from premises ¬p ∨ q, r ⇒ p, and r?",
+        "options": [
+          "A. From (p ∨ q) ⇒ r and ¬r, Modus Tollens yields ¬p ∧ ¬q; and from ¬p ∨ q, r ⇒ p, and r, Modus Ponens & Disjunctive Syllogism validly yield q.",
+          "B. From (p ∨ q) ⇒ r and ¬r, the valid deduction is p ∧ q.",
+          "C. The conclusion ¬p ∧ q is valid by Modus Ponens.",
+          "D. No conclusion can be drawn because disjunction cannot be negated."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inference Rules: (1) By Modus Tollens on (p ∨ q) ⇒ r and ¬r, we deduce ¬(p ∨ q). By De Morgan\\'s Law, ¬(p ∨ q) ≡ ¬p ∧ ¬q! (Hence concluding ¬p ∧ q is invalid). (2) For the second argument: Given r and r ⇒ p, Modus Ponens yields p. Then with p (which gives ¬¬p) and ¬p ∨ q, Disjunctive Syllogism validly yields q!",
+        "exp_om": "Deebii Sirrii: A! Ragaalee: (1) Seera Modus Tollens tiin: (p ∨ q) ⇒ r fi ¬r irraa ¬(p ∨ q) arganna. Seera De Morgan tiin immoo ¬(p ∨ q) ≡ ¬p ∧ ¬q ta\\'a! (Kanaaf ¬p ∧ q jedhanii murteessuun seeraan ala). (2) Falmii lammaffaa keessatti: r fi r ⇒ p irraa p arganna (Modus Ponens). Itti aansuun ¬p ∨ q fi p irraa q arganna (Disjunctive Syllogism)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማስረጃዎች ትንተና፦ (1) በሞደስ ቶለንስ ሕግ መሠረት፡ ከ(p ∨ q) ⇒ r እና ¬r በመነሳት ቀጥታ ¬(p ∨ q) ይገኛል። በዲ ሞርጋን ሕግ ደግሞ ¬(p ∨ q) ≡ ¬p ∧ ¬q ይሆናል! (ስለዚህ ¬p ∧ q የሚል ድምዳሜ ላይ መድረስ ልክ አይደለም)። (2) በሁለተኛው ሙግት፦ ከ r እና r ⇒ p በመነሳት p ይገኛል (Modus Ponens)፤ በመቀጠል ከ p እና ¬p ∨ q በመነሳት q ትክክለኛ ድምዳሜ ሆኖ ይወጣል (Disjunctive Syllogism)!"
+      },
+      {
+        "id": "math_ch1_hu_q10_power_set_elements",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part II Q3 & Q4",
+        "q": "Which set contains EXACTLY 3 elements; and for any non-empty set A, which statement about its power set P(A) is FALSE?",
+        "options": [
+          "A. {a, b, c, d} contains 3 elements; and ∅ ∈ P(A) is False.",
+          "B. {{a, b, c}} contains 3 elements; and A ∈ P(A) is False.",
+          "C. {a, {a, {c, d}, {b}}, c} contains exactly 3 elements; and A ⊆ P(A) is FALSE in general.",
+          "D. {a, {b, c}} contains 3 elements; and ∅ ⊆ P(A) is False."
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Set element counting & power set properties: (1) In {a, {a, {c, d}, {b}}, c}, the comma-separated elements are: (i) \"a\", (ii) \"{a, {c, d}, {b}}\" (a single nested set element), and (iii) \"c\", totaling exactly 3 elements! (2) For the power set P(A): ∅ ∈ P(A) is True (since ∅ ⊆ A); ∅ ⊆ P(A) is True (empty set is a subset of every set); and A ∈ P(A) is True (since A ⊆ A). But A ⊆ P(A) is FALSE in general (e.g. if A = {1}, P(A) = {∅, {1}}, where 1 ∈ A but 1 ∉ P(A))!",
+        "exp_om": "Deebii Sirrii: C! (1) Tuuta {a, {a, {c, d}, {b}}, c} keessatti miseensonni alaa: 1ffaa \"a\", 2ffaa tuuta \"{a, {c, d}, {b}}\" (akka miseensa tokkootti lakkaa\\'ama), fi 3ffaa \"c\" waan ta\\'aniif waliigala miseensota 3 qaba! (2) Waa\\'ee Power set P(A): ∅ ∈ P(A) dhugaadha, ∅ ⊆ P(A) dhugaadha, A ∈ P(A) dhugaadha. Garuu A ⊆ P(A) yeroo hunda sirrii MITI (fakkeenyaaf A = {1} yoo ta\\'e, 1 ∈ A garuu 1 ∉ P(A) waan ta\\'eef)!",
+        "exp_am": "ትክክለኛ መልስ፡ C! (1) በስብስብ {a, {a, {c, d}, {b}}, c} ውስጥ በነጠላ ሰረዝ የተለዩት ዋና ዋና አባላት፦ 1ኛ \"a\"፣ 2ኛ \"{a, {c, d}, {b}}\" (እንደ አንድ አባል የሚቆጠር) እና 3ኛ \"c\" ሲሆኑ በድምሩ ልክ 3 አባላት አሉት! (2) ስለ ፓወር ሴት P(A)፦ ∅ ∈ P(A) እውነት ነው፣ ∅ ⊆ P(A) እውነት ነው፣ A ∈ P(A) እውነት ነው። ነገር ግን A ⊆ P(A) በአጠቃላይ ሐሰት (FALSE) ነው (ለምሳሌ A = {1} ቢሆን፣ 1 የA አባል ነው እንጂ የP(A) አባል አይደለም)!"
+      },
+      {
+        "id": "math_ch1_hu_q11_proper_subsets_formula",
+        "filter": "MID_2018",
+        "source": "🏛️ HU 2025 Tutorial Q56 & Q57",
+        "q": "How many elements does set A contain if it has 254 non-empty proper subsets; and how many elements does set B contain if its power set P(B) has 14 non-empty proper subsets?",
+        "options": [
+          "A. Set A has n = 8 elements, and set B has n = 2 elements.",
+          "B. Set A has n = 7 elements, and set B has n = 4 elements.",
+          "C. Set A has n = 8 elements, and set B has n = 4 elements.",
+          "D. Set A has n = 254 elements, and set B has n = 14 elements."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Formula derivation: A set with n elements has 2^n total subsets, 2^n - 1 proper subsets, and 2^n - 2 non-empty proper subsets (excluding ∅ and the set itself). (1) For set A: 2^n - 2 = 254 ⇒ 2^n = 256 = 2^8 ⇒ n = 8 elements! (2) For set B: Let m = 2^k be the number of elements in power set P(B). The number of non-empty proper subsets of P(B) is 2^m - 2 = 14 ⇒ 2^m = 16 = 2^4 ⇒ m = 4. Since m = 2^k = 4 = 2^2, set B contains k = 2 elements!",
+        "exp_om": "Deebii Sirrii: A! Foormulaa: Tuunni miseensota n qabu subsets waliigalaa 2^n, proper subsets 2^n - 1, fi non-empty proper subsets 2^n - 2 qaba. (1) Tuuta A\\'f: 2^n - 2 = 254 ⇒ 2^n = 256 = 2^8 ⇒ n = 8 ta\\'a! (2) Tuuta B\\'f: Power set P(B) miseensota m = 2^k qaba. Subsets non-empty proper P(B) = 2^m - 2 = 14 ⇒ 2^m = 16 = 2^4 ⇒ m = 4. m = 2^k = 4 waan ta\\'eef, k = 2 ta\\'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቀመር ማብራሪያ፦ n አባላት ያሉት ስብስብ ጠቅላላ ንዑስ ስብስቦች 2^n፣ proper subsets 2^n - 1፣ እንዲሁም non-empty proper subsets 2^n - 2 አሉት። (1) ለስብስብ A፦ 2^n - 2 = 254 ⇒ 2^n = 256 = 2^8 ⇒ n = 8 አባላት አሉት! (2) ለስብስብ B፦ የP(B) አባላት ብዛት m = 2^k ቢሆን፣ non-empty proper subsets 2^m - 2 = 14 ⇒ 2^m = 16 = 2^4 ⇒ m = 4 ይሆናል። m = 2^k = 4 = 2^2 ስለሆነ የስብስብ B አባላት k = 2 ናቸው!"
+      },
+      {
+        "id": "math_ch1_hu_q12_symmetric_difference",
+        "filter": "MID_2016",
+        "source": "🏛️ HU 2022 Midterm Part I Q3, Part II Q6 & Tutorial Q46",
+        "q": "If the symmetric difference A Δ B = {1, 2, 3, 6} and intersection A ∩ B = {4, 5}, what is A ∪ B; and if n(A) = 7 with n(A \\ B) = 4, what is n(A ∩ B)?",
+        "options": [
+          "A. A ∪ B = {1, 2, 3, 4, 5, 6} and n(A ∩ B) = 3.",
+          "B. A ∪ B = {4, 5} and n(A ∩ B) = 11.",
+          "C. A ∪ B = {1, 2, 3, 6} and n(A ∩ B) = 4.",
+          "D. A ∪ B = {1, 2, 3, 4, 5, 6} and n(A ∩ B) = 11."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental set theorems: (1) By definition, symmetric difference A Δ B = (A ∪ B) \\\\ (A ∩ B). Since (A Δ B) and (A ∩ B) are disjoint, their union reconstructs the whole union: A ∪ B = (A Δ B) ∪ (A ∩ B) = {1, 2, 3, 6} ∪ {4, 5} = {1, 2, 3, 4, 5, 6}! (2) For cardinalities: n(A) = n(A \\\\ B) + n(A ∩ B) ⇒ 7 = 4 + n(A ∩ B) ⇒ n(A ∩ B) = 3 (exam options claiming 11 are traps adding instead of subtracting). Moreover, for any set A ⊂ U, A ∪ A^c = U, never A.",
+        "exp_om": "Deebii Sirrii: A! Seera Tuutaa: (1) Symmetric difference A Δ B = (A ∪ B) \\\\ (A ∩ B) dha. Kanaafuu A ∪ B = (A Δ B) ∪ (A ∩ B) = {1, 2, 3, 6} ∪ {4, 5} = {1, 2, 3, 4, 5, 6} ta\\'a! (2) Baay\\'ina miseensotaatiin: n(A) = n(A \\\\ B) + n(A ∩ B) ⇒ 7 = 4 + n(A ∩ B) ⇒ n(A ∩ B) = 3 ta\\'a (qormaata irratti 11 jedhanii kiyyoo qopheessu)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የስብስብ ሕጎች፦ (1) Symmetric difference A Δ B = (A ∪ B) \\\\ (A ∩ B) ነው። ስለዚህ A ∪ B = (A Δ B) ∪ (A ∩ B) = {1, 2, 3, 6} ∪ {4, 5} = {1, 2, 3, 4, 5, 6} ይሆናል! (2) የአባላት ብዛት ስሌት፦ n(A) = n(A \\\\ B) + n(A ∩ B) ⇒ 7 = 4 + n(A ∩ B) ⇒ n(A ∩ B) = 7 - 4 = 3 ይሆናል (በፈተና ላይ 11 የሚለው ወጥመድ ነው)! በተጨማሪም ለማንኛውም A ⊂ U፣ A ∪ A^c = U እንጂ A ሊሆን አይችልም።"
+      }
+    ],
+    "2": [
+      {
+        "id": "math_ch3_hu_q1_relation_inverse_domain_range",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Ex 3.6 (Source 551 T/F Q6)",
+        "q": "For a relation R from set A into set B, which statement is ALWAYS true; and for the relation R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11}, what is the domain of its inverse relation, Dom(R⁻¹)?",
+        "options": [
+          "A. Dom(R) ⊆ A, Range(R) ⊆ B; and Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5}.",
+          "B. Dom(R) = A, Range(R) = B; and Dom(R⁻¹) = {1, 3, 5, 7, 9}.",
+          "C. Dom(R) ⊆ B, Range(R) ⊆ A; and Dom(R⁻¹) = {0, 1, 2, 3, 4, 5}.",
+          "D. Dom(R⁻¹) = Dom(R) = {1, 2, 3, 4, 5, 7, 9}; and R is an equivalence relation."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) By definition of a relation R from A into B: R ⊆ A × B, so Dom(R) ⊆ A and Range(R) ⊆ B (the codomain). (2) For R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11}: since a, b ∈ ℕ = {1, 2, 3, ...}, solving for a gives a = 11 - 2b. Testing b ∈ ℕ: b = 1 ⇒ a = 9; b = 2 ⇒ a = 7; b = 3 ⇒ a = 5; b = 4 ⇒ a = 3; b = 5 ⇒ a = 1 (b = 6 yields a = -1 ∉ ℕ). Thus R = {(9,1), (7,2), (5,3), (3,4), (1,5)}. The inverse relation swaps each pair: R⁻¹ = {(1,9), (2,7), (3,5), (4,3), (5,1)}. Hence Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5} and Range(R⁻¹) = Dom(R) = {1, 3, 5, 7, 9}!",
+        "exp_om": "Deebii Sirrii: A! (1) Hiika hariiroo R tuuta A irraa gara B'tti: Dom(R) ⊆ A fi Range(R) ⊆ B ta'a. (2) R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11} keessatti: a, b ∈ ℕ waan ta'aniif b = 1, 2, 3, 4, 5 qofatu a = 9, 7, 5, 3, 1 kenna. Kanaafuu R = {(9,1), (7,2), (5,3), (3,4), (1,5)} ta'ee, Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5} ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ከA ወደ B ለሚደረግ ማንኛውም ዝምድና R፡ Dom(R) ⊆ A እና Range(R) ⊆ B ይሆናል። (2) R = {(a, b) ∈ ℕ × ℕ : a + 2b = 11} ሲሆን a, b ∈ ℕ በመሆናቸው b = 1, 2, 3, 4, 5 ሲሆን a = 9, 7, 5, 3, 1 ይሆናል። ስለዚህ R = {(9,1), (7,2), (5,3), (3,4), (1,5)} ሲሆን፤ የተገላቢጦሹ ዝምድና Dom(R⁻¹) = Range(R) = {1, 2, 3, 4, 5} ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q2_function_definition_test",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Ex 3.8 (Source 556 MCQ Q4)",
+        "q": "Let A = {1, 2} and B = {a, ∅, b}. Which of the following relations is a well-defined function from A into B?",
+        "options": [
+          "A. f₁ = {(1, a), (2, b), (1, ∅)}",
+          "B. f₂ = {(1, ∅), (2, b)}",
+          "C. f₃ = {(1, a)}",
+          "D. f₄ = {(a, 1), (b, 2)}"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Definition of a function f: A → B requires two strict conditions: (i) Dom(f) = A (every element of A must appear as a first coordinate); (ii) Each element in A maps to a unique element in B (no element in A can be paired with two different outputs). Here: In f₁, 1 is paired with both a and ∅ (violates uniqueness). In f₃, 2 ∈ A has no image (Dom(f₃) ≠ A). In f₄, the domain is {a, b} ⊆ B, so it is a relation from B to A. In f₂, Dom(f₂) = {1, 2} = A and each input has exactly one image (1 ↦ ∅ and 2 ↦ b). Hence f₂ is a well-defined function!",
+        "exp_om": "Deebii Sirrii: B! Faankishinii ta'uuf: (1) Miseensi A hundi fakkii qabaachuu qaba (Dom(f) = A); (2) Miseensi A tokko fakkii tokko qofa qabaachuu qaba. f₁ keessatti 1 fakkii lama qaba; f₃ keessatti 2 fakkii hin qabu; f₄ immoo B irraa gara A'tti dha. f₂ keessatti Dom(f₂) = {1, 2} = A fi miseensi hundi fakkii qeenxee qaba!",
+        "exp_am": "ትክክለኛ መልስ፡ B! ፈንክሽን ለመሆን፦ (1) እያንዳንዱ የA አባል ምስል ሊኖረው ይገባል (Dom(f) = A)፤ (2) አንድ የA አባል ከአንድ በላይ ምስል ሊኖረው አይችልም። f₁ ውስጥ 1 ሁለት ምስሎች (a እና ∅) አሉት፤ f₃ ውስጥ 2 ምስል የለውም፤ f₄ ደግሞ ከB ወደ A ነው። በf₂ ውስጥ ግን Dom(f₂) = {1, 2} = A ሆኖ እያንዳንዱ አባል አንድ ምስል ብቻ ስላለው f₂ ትክክለኛ ፈንክሽን ነው!"
+      },
+      {
+        "id": "math_ch3_hu_q3_domain_radical_quotient",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Ex 3.9 #3 & 3.11 #2",
+        "q": "What is the domain of y = √(3x - x²); and for f(x) = ⁴√(x + 1) and g(x) = √(9 - x²), what is the domain of (f / g)(x)?",
+        "options": [
+          "A. Dom(y) = [0, 3]; and Dom(f / g) = [-1, 3).",
+          "B. Dom(y) = (-∞, 0] ∪ [3, ∞); and Dom(f / g) = [-1, 3].",
+          "C. Dom(y) = [0, 3]; and Dom(f / g) = (-3, 3).",
+          "D. Dom(y) = (0, 3); and Dom(f / g) = [-1, ∞)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) For y = √(3x - x²): The radicand must be non-negative: 3x - x² ≥ 0 ⇔ x(3 - x) ≥ 0. The roots are x = 0 and x = 3. A sign chart reveals x(3 - x) ≥ 0 on [0, 3]. (2) For (f / g)(x) = ⁴√(x + 1) / √(9 - x²): The numerator requires x + 1 ≥ 0 ⇒ x ≥ -1. The denominator requires 9 - x² > 0 (strictly positive to avoid division by zero) ⇒ x² < 9 ⇒ -3 < x < 3. Taking the intersection: [-1, ∞) ∩ (-3, 3) = [-1, 3). Note: x = 3 is strictly excluded with a round parenthesis because g(3) = 0!",
+        "exp_om": "Deebii Sirrii: A! (1) y = √(3x - x²): 3x - x² ≥ 0 ⇒ x(3 - x) ≥ 0 ⇒ x ∈ [0, 3]. (2) (f / g)(x) = ⁴√(x + 1) / √(9 - x²): x + 1 ≥ 0 ⇒ x ≥ -1; denominator keessatti 9 - x² > 0 ⇒ -3 < x < 3. Wal-qaxxaamura isaanii: [-1, ∞) ∩ (-3, 3) = [-1, 3) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለy = √(3x - x²)፦ ከስኩዌር ሩት ውስጥ ያለው 3x - x² ≥ 0 ⇔ x(3 - x) ≥ 0 መሆን አለበት፤ ይህም x ∈ [0, 3] ይሆናል። (2) ለ(f / g)(x)፦ የf(x) ዶሜይን x + 1 ≥ 0 ⇒ x ≥ -1 ሲሆን፤ የታችኛው g(x) ዜሮ መሆን ስለሌለበት 9 - x² > 0 ⇒ -3 < x < 3 ይሆናል። የሁለቱ የጋራ መገናኛ [-1, ∞) ∩ (-3, 3) = [-1, 3) ይሆናል (x = 3 አይካተትም ምክንያቱም g(3) = 0 ስለሆነ)!"
+      },
+      {
+        "id": "math_ch3_hu_q4_composition_value_and_domain",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam Workout (Source 557 Q3 & Module Ex 3.12 #4)",
+        "q": "Let f(x) = 6x / (x² - 9) and g(x) = √(3x). What is the exact value of (f ∘ g)(12), and what is the domain of (f ∘ g)(x)?",
+        "options": [
+          "A. (f ∘ g)(12) = 4/3; and Dom(f ∘ g) = [0, 3) ∪ (3, ∞).",
+          "B. (f ∘ g)(12) = 2; and Dom(f ∘ g) = [0, ∞).",
+          "C. (f ∘ g)(12) = 4/3; and Dom(f ∘ g) = ℝ \\ {3, -3}.",
+          "D. (f ∘ g)(12) = 36/27; and Dom(f ∘ g) = (3, ∞)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) Value: g(12) = √(3 × 12) = √36 = 6. Then (f ∘ g)(12) = f(g(12)) = f(6) = (6 × 6) / (6² - 9) = 36 / (36 - 9) = 36 / 27 = 4/3! (2) Domain: Dom(f ∘ g) = {x ∈ Dom(g) : g(x) ∈ Dom(f)}. Since g(x) = √(3x), we require 3x ≥ 0 ⇒ x ≥ 0. Next, f(g(x)) requires denominator (g(x))² - 9 ≠ 0 ⇒ (√(3x))² - 9 ≠ 0 ⇒ 3x - 9 ≠ 0 ⇒ x ≠ 3. Combining x ≥ 0 and x ≠ 3 yields Dom(f ∘ g) = [0, 3) ∪ (3, ∞)!",
+        "exp_om": "Deebii Sirrii: A! (1) g(12) = √(3 × 12) = 6. (f ∘ g)(12) = f(6) = 36 / (36 - 9) = 36/27 = 4/3. (2) Dom(f ∘ g): g(x) irraa 3x ≥ 0 ⇒ x ≥ 0. f(g(x)) irraa (√(3x))² - 9 ≠ 0 ⇒ 3x ≠ 9 ⇒ x ≠ 3. Kanaafuu Dom(f ∘ g) = [0, 3) ∪ (3, ∞) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) g(12) = √(3 × 12) = 6፤ (f ∘ g)(12) = f(6) = (6 × 6)/(6² - 9) = 36/27 = 4/3። (2) የf ∘ g ዶሜይን፦ ከg(x) አንጻር 3x ≥ 0 ⇒ x ≥ 0 ሲሆን፤ ከf(g(x)) አንጻር ደግሞ (√(3x))² - 9 ≠ 0 ⇒ 3x ≠ 9 ⇒ x ≠ 3 መሆን አለበት። ሁለቱን ስናጣምር Dom(f ∘ g) = [0, 3) ∪ (3, ∞) እናገኛለን!"
+      },
+      {
+        "id": "math_ch3_hu_q5_inverse_rational_and_exponential",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Ex 3.17 #2 & Ex 3.38 #2",
+        "q": "What is the inverse function f⁻¹(x) for the rational function f(x) = x / (x + 2); and what is g⁻¹(x) for the exponential function g(x) = eˣ + 1?",
+        "options": [
+          "A. f⁻¹(x) = 2x / (1 - x), x ≠ 1; and g⁻¹(x) = ln(x - 1), x > 1.",
+          "B. f⁻¹(x) = (x + 2) / x, x ≠ 0; and g⁻¹(x) = ln(x) + 1, x > 0.",
+          "C. f⁻¹(x) = 2x / (x - 1), x ≠ 1; and g⁻¹(x) = e⁻ˣ - 1.",
+          "D. f⁻¹(x) = (1 - x) / 2x; and g⁻¹(x) = ln(x + 1), x > -1."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inverse functions: (1) For f(x) = x / (x + 2): set y = x / (x + 2). Cross-multiplying: y(x + 2) = x ⇒ yx + 2y = x ⇒ 2y = x - yx = x(1 - y) ⇒ x = 2y / (1 - y). Interchanging variables gives f⁻¹(x) = 2x / (1 - x) for x ≠ 1. Note that Dom(f⁻¹) = Range(f) = ℝ \\ {1}. (2) For g(x) = eˣ + 1: since eˣ > 0 for all x ∈ ℝ, Range(g) = (1, ∞). Setting y = eˣ + 1 ⇒ y - 1 = eˣ ⇒ x = ln(y - 1). Swapping variables yields g⁻¹(x) = ln(x - 1) for x > 1!",
+        "exp_om": "Deebii Sirrii: A! (1) f(x) = x / (x + 2): y = x / (x + 2) ⇒ y(x + 2) = x ⇒ 2y = x(1 - y) ⇒ x = 2y / (1 - y). Kanaaf f⁻¹(x) = 2x / (1 - x) ta'a. (2) g(x) = eˣ + 1: y = eˣ + 1 ⇒ eˣ = y - 1 ⇒ x = ln(y - 1). Kanaaf g⁻¹(x) = ln(x - 1) (x > 1) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለf(x) = x / (x + 2)፦ y = x / (x + 2) ⇒ y(x + 2) = x ⇒ 2y = x(1 - y) ⇒ x = 2y / (1 - y)፤ ተለዋዋጮችን ስንቀያይር f⁻¹(x) = 2x / (1 - x) ይሆናል። (2) ለg(x) = eˣ + 1፦ y = eˣ + 1 ⇒ eˣ = y - 1 ⇒ x = ln(y - 1)፤ ተለዋዋጮችን ስንቀያይር g⁻¹(x) = ln(x - 1) (ለ x > 1) ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q6_polynomial_remainder_factor_theorem",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Module Ex 3.20 & Ex 3 Q9",
+        "q": "When the polynomial P(x) = x³ - x² + 3x - 1 is divided by (x - 2), what is the remainder; and for what value of k is (x - 1) a factor of Q(x) = 2x³ + kx² - 5x + 1?",
+        "options": [
+          "A. Remainder R = 9; and k = 2.",
+          "B. Remainder R = 5; and k = -2.",
+          "C. Remainder R = 9; and k = 3.",
+          "D. Remainder R = 11; and k = 1."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) By the Remainder Theorem, dividing P(x) by (x - c) yields remainder R = P(c). Here c = 2: P(2) = 2³ - 2² + 3(2) - 1 = 8 - 4 + 6 - 1 = 9! (2) By the Factor Theorem, (x - 1) is a factor of Q(x) if and only if Q(1) = 0: Q(1) = 2(1)³ + k(1)² - 5(1) + 1 = 0 ⇒ 2 + k - 5 + 1 = 0 ⇒ k - 2 = 0 ⇒ k = 2!",
+        "exp_om": "Deebii Sirrii: A! (1) Seera Haftee: P(x) yeroo (x - 2)'f hiramu haftee R = P(2) ta'a. P(2) = 8 - 4 + 6 - 1 = 9. (2) Seera Faaktaraa: (x - 1) faaktara ta'uuf Q(1) = 0 ta'uu qaba: 2(1)³ + k(1)² - 5(1) + 1 = 0 ⇒ k - 2 = 0 ⇒ k = 2 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) በሪሜንደር ቴዎረም መሠረት P(x) ለ (x - 2) ሲካፈል ቀሪው R = P(2) ነው፤ P(2) = 8 - 4 + 6 - 1 = 9። (2) በፋክተር ቴዎረም መሠረት (x - 1) የQ(x) ፋክተር የሚሆነው Q(1) = 0 ሲሆን ነው፤ 2(1)³ + k(1)² - 5(1) + 1 = 0 ⇒ k - 2 = 0 ⇒ k = 2 ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q7_conjugate_roots_theorem",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 3.23",
+        "q": "Given that 1 - √3 i is a complex zero of the polynomial r(x) = x⁴ + 2x³ - 9x² + 26x - 20 with real coefficients, what are all the zeros of r(x)?",
+        "options": [
+          "A. 1 - √3 i, 1 + √3 i, -5, and 1.",
+          "B. 1 - √3 i, -1 + √3 i, 5, and -1.",
+          "C. 1 - √3 i, 1 + √3 i, -4, and 2.",
+          "D. 1 - √3 i, 1 + √3 i, 5, and -4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Conjugate Roots Theorem: Since r(x) has real coefficients, complex zeros occur in conjugate pairs. Thus 1 + √3 i is also a zero. The quadratic factor formed by these two zeros is: [x - (1 - √3 i)][x - (1 + √3 i)] = ((x - 1) + √3 i)((x - 1) - √3 i) = (x - 1)² - 3i² = x² - 2x + 1 + 3 = x² - 2x + 4. Dividing r(x) by (x² - 2x + 4) via polynomial long division yields quotient x² + 4x - 5. Factoring: x² + 4x - 5 = (x + 5)(x - 1) = 0, giving real roots x = -5 and x = 1. Therefore, all 4 zeros are 1 - √3 i, 1 + √3 i, -5, and 1!",
+        "exp_om": "Deebii Sirrii: A! Seera koonjugaytii lakkoofsa wal-xaxaa: 1 - √3 i zeroo yoo ta'e, 1 + √3 i koonjugaytiin isaas zeroo dha. Kanaan baay'anni isaanii: (x - 1)² + 3 = x² - 2x + 4 ta'a. r(x) kanatti yoo hiramu: x² + 4x - 5 = (x + 5)(x - 1) = 0 argama. Kanaafuu zeroowwan afran: 1 ± √3 i, -5, fi 1 dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኮንጁጌት ሩትስ ቴዎረም፦ ፖሊኖሚያሉ የእውነተኛ ቁጥር ኮፊሸንቶች ስላሉት 1 - √3 i ዜሮ ከሆነ ኮንጁጌቱ 1 + √3 i የግድ ሌላኛው ዜሮ ነው፤ የእነዚህ ብዜት (x - 1)² + 3 = x² - 2x + 4 ይሆናል። ፖሊኖሚያሉን ለዚህ ኳድራቲክ ስናካፍል x² + 4x - 5 = (x + 5)(x - 1) እናገኛለን። ስለዚህ አራቱ ዜሮዎች 1 - √3 i፣ 1 + √3 i፣ -5 እና 1 ናቸው!"
+      },
+      {
+        "id": "math_ch3_hu_q8_rational_root_theorem",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Example 3.24",
+        "q": "According to the Rational Root Theorem and factoring, what are all the zeros of the polynomial p(x) = 2x³ + 3x² - 23x - 12?",
+        "options": [
+          "A. -1/2, -4, and 3.",
+          "B. 1/2, 4, and -3.",
+          "C. -2, -3, and 4.",
+          "D. -1/2, -3, and 4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! By the Rational Root Theorem, any rational zero p/q must have p dividing -12 and q dividing 2. Possible zeros include ±1, ±2, ±3, ±4, ±6, ±12, ±1/2, ±3/2. Testing x = 3: p(3) = 2(27) + 3(9) - 23(3) - 12 = 54 + 27 - 69 - 12 = 0. So (x - 3) is a factor. Dividing p(x) by (x - 3) gives quotient 2x² + 9x + 4. Factoring: 2x² + 9x + 4 = (2x + 1)(x + 4) = 0 ⇒ x = -1/2 or x = -4. Hence all three zeros are -1/2, -4, and 3!",
+        "exp_om": "Deebii Sirrii: A! Seera Raashinaal Ruut tiin: x = 3 yoo ta'e p(3) = 2(27) + 3(9) - 23(3) - 12 = 0 ta'a. (x - 3)'f yoo hiramu: 2x² + 9x + 4 = (2x + 1)(x + 4) = 0 ta'a. Kanaafuu zeroowwan: -1/2, -4, fi 3 dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በራሽናል ሩት ቴዎረም መሠረት x = 3 ስንሞክር p(3) = 2(27) + 3(9) - 23(3) - 12 = 0 ይሆናል። ለ (x - 3) ስናካፍል ድርሻው 2x² + 9x + 4 ሲሆን፤ ፋክተር ስናደርገው (2x + 1)(x + 4) = 0 በመሆኑ x = -1/2 እና x = -4 ይገኛሉ። ስለዚህ ዜሮዎቹ -1/2፣ -4 እና 3 ናቸው!"
+      },
+      {
+        "id": "math_ch3_hu_q9_rational_asymptotes_hole_trap",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Final Exam & Module Example 3.28b",
+        "q": "For the rational function g(x) = (x² + 3x + 2) / (x² - 1), what is its domain, and what are its vertical and horizontal asymptotes?",
+        "options": [
+          "A. Dom(g) = ℝ \\ {1, -1}; Hole at x = -1; Vertical Asymptote is ONLY x = 1; Horizontal Asymptote is y = 1.",
+          "B. Dom(g) = ℝ \\ {1, -1}; Vertical Asymptotes are x = 1 and x = -1; Horizontal Asymptote is y = 0.",
+          "C. Dom(g) = ℝ \\ {1}; Vertical Asymptote is x = 1; Horizontal Asymptote is y = 2.",
+          "D. Dom(g) = ℝ \\ {1, -1}; Vertical Asymptote is x = -1; Oblique Asymptote is y = x + 3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Step-by-step asymptote analysis: (1) Factoring: g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)]. The denominator is zero when x² - 1 = 0 ⇒ x = 1 or x = -1. Thus Dom(g) = ℝ \\ {1, -1}. (2) At x = -1: the factor (x + 1) cancels out from both numerator and denominator! When a zero of the denominator cancels, it produces a removable discontinuity (a HOLE) at (-1, -1/2), NOT a vertical asymptote! (3) At x = 1: the factor (x - 1) remains in the denominator, so x = 1 is the ONLY vertical asymptote. (4) Horizontal asymptote: both numerator and denominator have degree 2 (n = m = 2), so HA is y = 1/1 = 1!",
+        "exp_om": "Deebii Sirrii: A! (1) g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)]. Dom(g) = ℝ \\ {1, -1}. (2) x = -1 irratti: (x + 1) walirraa waan haqamuuf boolla (hole) ta'a malee vertical asymptote miti! (3) x = 1 qofatu Vertical Asymptote ta'a. (4) Degree n = m = 2 waan ta'eef, Horizontal Asymptote y = 1/1 = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)] ሲሆን፤ ታችኛው ዜሮ የሚሆነው በ1 እና -1 ስለሆነ Dom(g) = ℝ \\ {1, -1} ነው። (2) በ x = -1 ላይ፡ (x + 1) ከላይና ከታች ስለሚጣፋ ቀዳዳ (hole) እንጂ ቨርቲካል አሲምፕቶት አይሆንም! (3) በ x = 1 ላይ ግን ታችኛው ብቻ ዜሮ ስለሚሆን ብቸኛው ቨርቲካል አሲምፕቶት x = 1 ነው። (4) የላይኛውና የታችኛው ዲግሪ እኩል 2 ስለሆኑ ሆሪዞንታል አሲምፕቶቱ y = 1 ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q10_exponential_log_intercepts_asymptotes",
+        "filter": "TF",
+        "source": "🏛️ HU Final Exam & Module Ex 3.32c, 3.36 & Ex 3 Q20e",
+        "q": "Consider the functions y = -9⁻ˣ + 3 and f(x) = 1 + log₃(x - 2). Which statement regarding their domains, asymptotes, and intercepts is TRUE?",
+        "options": [
+          "A. For y = -9⁻ˣ + 3, Range is (-∞, 3), HA is y = 3, x-intercept is -1/2; for f(x), Dom is (2, ∞), VA is x = 2, x-intercept is 7/3; and log₅(log₃ 243) = 1.",
+          "B. For y = -9⁻ˣ + 3, Range is (3, ∞), HA is y = -3; for f(x), Dom is ℝ, VA is x = 0; and log₅(log₃ 243) = 5.",
+          "C. For y = -9⁻ˣ + 3, x-intercept is 1/2; for f(x), x-intercept is 5/3; and log₅(log₃ 243) = 0.",
+          "D. For y = -9⁻ˣ + 3, HA is y = 0; for f(x), HA is y = 1; and log₅(log₃ 243) = 3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Comprehensive evaluation: (1) For y = -9⁻ˣ + 3 = 3 - (1/9)ˣ: Since (1/9)ˣ > 0 for all x, y is strictly less than 3, so Range = (-∞, 3) and HA is y = 3. Finding x-intercept: set y = 0 ⇒ 9⁻ˣ = 3 ⇒ (3²)⁻ˣ = 3¹ ⇒ 3⁻²ˣ = 3¹ ⇒ -2x = 1 ⇒ x = -1/2! (2) For f(x) = 1 + log₃(x - 2): Domain requires x - 2 > 0 ⇒ x > 2, so Dom = (2, ∞) and VA is x = 2. Finding x-intercept: 1 + log₃(x - 2) = 0 ⇒ log₃(x - 2) = -1 ⇒ x - 2 = 3⁻¹ = 1/3 ⇒ x = 2 + 1/3 = 7/3! (3) For log₅(log₃ 243): 243 = 3⁵, so log₃ 243 = 5. Then log₅(5) = 1!",
+        "exp_om": "Deebii Sirrii: A! (1) y = -9⁻ˣ + 3: Range = (-∞, 3), HA y = 3 ta'a. x-intercept: 9⁻ˣ = 3 ⇒ 3⁻²ˣ = 3¹ ⇒ x = -1/2. (2) f(x) = 1 + log₃(x - 2): Dom = (2, ∞), VA x = 2. x-intercept: log₃(x - 2) = -1 ⇒ x - 2 = 1/3 ⇒ x = 7/3. (3) log₅(log₃ 243) = log₅(5) = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ለ y = -9⁻ˣ + 3፦ ሬንጁ (-∞, 3) ሲሆን HA y = 3 ነው፤ x-intercept ለመፈለግ y = 0 ስንል፡ 9⁻ˣ = 3 ⇒ 3⁻²ˣ = 3¹ ⇒ x = -1/2። (2) ለ f(x) = 1 + log₃(x - 2)፦ ዶሜይኑ (2, ∞) ሲሆን VA x = 2 ነው፤ x-intercept ለመፈለግ f(x) = 0 ስንል፡ log₃(x - 2) = -1 ⇒ x - 2 = 1/3 ⇒ x = 7/3። (3) log₅(log₃ 243) = log₅(5) = 1 ይሆናል ምክንያቱም 3⁵ = 243 ስለሆነ!"
+      },
+      {
+        "id": "math_ch3_hu_q11_trig_amplitude_period_frequency",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 3.40",
+        "q": "For the trigonometric function y = 3 sin(2x - π) + 1, what are its amplitude, period, frequency, and phase shift?",
+        "options": [
+          "A. Amplitude = 3, Period = π, Frequency = 2 (cycles in [0, 2π]), and Phase Shift = π/2 to the right.",
+          "B. Amplitude = 1, Period = 2π, Frequency = 1, and Phase Shift = π.",
+          "C. Amplitude = 3, Period = 2π, Frequency = 2, and Phase Shift = -π/2.",
+          "D. Amplitude = 4, Period = π/2, Frequency = 4, and Phase Shift = π/4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! For y = A sin(Bx - C) + D: (1) Amplitude = |A| = |3| = 3. (2) Period T = 2π / B = 2π / 2 = π. (3) Frequency (number of full wave cycles in an interval of length 2π) = B = 2. (4) Phase Shift = C / B = π / 2 (positive, so shifted π/2 units to the right). Vertical shift is D = 1 upward. Range is [1 - 3, 1 + 3] = [-2, 4]!",
+        "exp_om": "Deebii Sirrii: A! y = A sin(Bx - C) + D tiif: (1) Amplitude = |A| = 3. (2) Period T = 2π / B = 2π / 2 = π. (3) Frequency = 2. (4) Phase shift = C / B = π / 2 (gara mirgaatti) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ለ y = A sin(Bx - C) + D፦ (1) አምፕሊቱድ = |A| = 3፤ (2) ፒሬድ T = 2π / B = 2π / 2 = π፤ (3) ፍሪኩዌንሲ = 2 (በ[0, 2π] ውስጥ 2 ሙሉ ሞገዶች)፤ (4) ፌዝ ሺፍት = C / B = π / 2 (ወደ ቀኝ) ይሆናል!"
+      },
+      {
+        "id": "math_ch3_hu_q12_hyperbolic_identities_and_values",
+        "filter": "COC",
+        "source": "🏛️ HU Final Exam & Module Section 3.5.4 & Ex 3 Q34",
+        "q": "Which statement regarding hyperbolic functions is TRUE; and what are the exact values of sinh(ln 2) and cosh(-ln 3)?",
+        "options": [
+          "A. cosh x is even with Range [1, ∞); sinh x is odd with Range ℝ; cosh²x - sinh²x = 1; sinh(ln 2) = 3/4; and cosh(-ln 3) = 5/3.",
+          "B. cosh x is odd with Range ℝ; sinh x is even with Range [0, ∞); cosh²x + sinh²x = 1; sinh(ln 2) = 1; and cosh(-ln 3) = 4/3.",
+          "C. cosh x is even with Range ℝ; sinh(ln 2) = 5/4; and cosh(-ln 3) = -5/3.",
+          "D. sinh x has Range [1, ∞); cosh²x - sinh²x = -1; sinh(ln 2) = 3/2; and cosh(-ln 3) = 10/3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Hyperbolic properties and values: (1) Definitions: cosh x = (eˣ + e⁻ˣ)/2 and sinh x = (eˣ - e⁻ˣ)/2. (2) Symmetries: cosh(-x) = cosh x (even function), Range = [1, ∞); sinh(-x) = -sinh x (odd function), Range = ℝ. Fundamental identity is cosh²x - sinh²x = 1. (3) Value of sinh(ln 2) = (e^(ln 2) - e^(-ln 2)) / 2 = (2 - 1/2) / 2 = (3/2) / 2 = 3/4! (4) Value of cosh(-ln 3) = cosh(ln 3) = (e^(ln 3) + e^(-ln 3)) / 2 = (3 + 1/3) / 2 = (10/3) / 2 = 5/3!",
+        "exp_om": "Deebii Sirrii: A! (1) cosh x = (eˣ + e⁻ˣ)/2 (even, Range [1, ∞)); sinh x = (eˣ - e⁻ˣ)/2 (odd, Range ℝ). Seerri bu'uuraa: cosh²x - sinh²x = 1 dha. (2) sinh(ln 2) = (2 - 1/2) / 2 = (3/2) / 2 = 3/4. (3) cosh(-ln 3) = cosh(ln 3) = (3 + 1/3) / 2 = (10/3) / 2 = 5/3 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) cosh x = (eˣ + e⁻ˣ)/2 ኢቭን (even) ፈንክሽን ሲሆን ሬንጁ [1, ∞) ነው፤ sinh x = (eˣ - e⁻ˣ)/2 ኦድ (odd) ሲሆን ሬንጁ ℝ ነው፤ መሠረታዊው ቀመር cosh²x - sinh²x = 1 ነው። (2) sinh(ln 2) = (2 - 1/2)/2 = 3/4፤ (3) cosh(-ln 3) = cosh(ln 3) = (3 + 1/3)/2 = 5/3 ይሆናል!"
+      }
+    ],
+    "3": [
+      {
+        "id": "math_ss_ch3_hu_q1_matrix_mult_dimensions",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Social Science Final Exam & Module Example 3.2",
+        "q": "Let matrix A be of order 3 × 4 and matrix B be of order 4 × 3. Which of the following statements is TRUE regarding their products AB and BA?",
+        "options": [
+          "A. Both AB and BA are defined, but AB is of order 3 × 3 while BA is of order 4 × 4; hence AB ≠ BA.",
+          "B. AB is defined with order 4 × 3, but BA is undefined.",
+          "C. Both AB and BA are 3 × 4 matrices, and AB = BA by commutativity of matrix multiplication.",
+          "D. Neither AB nor BA is defined because matrix orders must be identical for multiplication."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Matrix multiplication dimensions rule: If A is m × n and B is p × q, the product AB is defined if and only if inner dimensions match (n = p), and the resulting product has order m × q. Here, A is 3 × 4 and B is 4 × 3: (1) For AB, inner dimensions match (4 = 4), yielding order 3 × 3. (2) For BA, inner dimensions match (3 = 3), yielding order 4 × 4. Because AB is 3 × 3 and BA is 4 × 4, they have completely different dimensions, confirming that matrix multiplication is generally not commutative (AB ≠ BA)!",
+        "exp_om": "Deebii Sirrii: A! Baay'isuu maatiriksii: A (3 × 4) fi B (4 × 3) yoo ta'an, AB baay'achuuf lakkoofsi column A fi row B walqixa ta'uu qaba (4 = 4). Kanaaf AB order 3 × 3 qabaata. BA immoo lakkoofsi column B fi row A walqixa (3 = 3) waan ta'eef, order 4 × 4 qabaata. Kanaaf AB fi BA lamaanuu ni danda'amu, garuu AB ≠ BA dha!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማትሪክስ ብዜት ሕግ፡ A የ3 × 4 እና B የ4 × 3 ማትሪክስ ከሆኑ፡ (1) ለAB የA ኮለም እና የB ረድፍ እኩል (4 = 4) በመሆናቸው ይባዛሉ፣ ውጤቱም 3 × 3 ይሆናል። (2) ለBA የB ኮለም እና የA ረድፍ እኩል (3 = 3) በመሆናቸው ይባዛሉ፣ ውጤቱም 4 × 4 ይሆናል። ሁለቱም ውጤቶች የተለያዩ መጠኖች ስላሏቸው AB ≠ BA ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q2_transpose_symmetric_skew",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Social Science Final Exam & Module Example 3.3",
+        "q": "Let A be an n × n square matrix. Which of the following statements is ALWAYS TRUE regarding matrix transpose and symmetry properties?",
+        "options": [
+          "A. The matrix S = A + Aᵀ is symmetric, K = A - Aᵀ is skew-symmetric, and (AB)ᵀ = BᵀAᵀ.",
+          "B. The matrix S = A + Aᵀ is skew-symmetric, and (AB)ᵀ = AᵀBᵀ.",
+          "C. For any matrix A, (Aᵀ)ᵀ = -A and A + Aᵀ = 0.",
+          "D. A matrix is symmetric if and only if its determinant is zero."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Transpose & symmetry fundamental theorems: (1) Transpose of a product reverses order: (AB)ᵀ = BᵀAᵀ. (2) S = A + Aᵀ satisfies Sᵀ = (A + Aᵀ)ᵀ = Aᵀ + (Aᵀ)ᵀ = Aᵀ + A = S, meaning S is always symmetric! (3) K = A - Aᵀ satisfies Kᵀ = (A - Aᵀ)ᵀ = Aᵀ - A = -(A - Aᵀ) = -K, meaning K is always skew-symmetric! Every square matrix can be uniquely decomposed into the sum of a symmetric and skew-symmetric matrix: A = (1/2)(A + Aᵀ) + (1/2)(A - Aᵀ).",
+        "exp_om": "Deebii Sirrii: A! Amaloota Transpose fi Simetirii: (1) (AB)ᵀ = BᵀAᵀ ta'a (tartiba jijjiira). (2) S = A + Aᵀ simetrikii dha sababiin isaas Sᵀ = S. (3) K = A - Aᵀ skew-symmetric dha sababiin isaas Kᵀ = -K ta'a. Maatiriksiin skweerii hundi walitti ida'ama simetrikii fi iskiiw-simetrikiitiin barreeffamuu danda'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የትራንስፖዝ እና ሲሜትሪክ ባህሪያት፡ (1) (AB)ᵀ = BᵀAᵀ ይሆናል። (2) S = A + Aᵀ ትራንስፖዙ ራሱ Sᵀ = S ስለሚሆን ሲሜትሪክ ነው፤ (3) K = A - Aᵀ ትራንስፖዙ Kᵀ = -K ስለሚሆን ስኪው-ሲሜትሪክ (skew-symmetric) ነው። ማንኛውም ስኩዌር ማትሪክስ በሲሜትሪክ እና ስኪው-ሲሜትሪክ ድምር ሊገለጽ ይችላል!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q3_ref_rref_rank",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Module Example 3.5",
+        "q": "Consider the 3 × 3 matrix A = [[1, 2, -1], [2, 4, -2], [3, 6, -3]]. What is the rank of matrix A?",
+        "options": [
+          "A. Rank(A) = 1, because Row 2 = 2·Row 1 and Row 3 = 3·Row 1, leaving exactly 1 non-zero row in REF.",
+          "B. Rank(A) = 3, because A has 3 rows and 3 columns.",
+          "C. Rank(A) = 2, because two rows are linearly independent.",
+          "D. Rank(A) = 0, because rank is always undefined when determinant is zero."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The rank of a matrix is the number of non-zero rows in its Row Echelon Form (REF). Performing elementary row operations on A: R₂ → R₂ - 2·R₁ gives [0, 0, 0], and R₃ → R₃ - 3·R₁ gives [0, 0, 0]. The resulting REF is [[1, 2, -1], [0, 0, 0], [0, 0, 0]]. There is only 1 non-zero row, hence rank(A) = 1! Note: Rank is 0 if and only if the matrix is the zero matrix.",
+        "exp_om": "Deebii Sirrii: A! Rank jechuun lakkoofsa tarree (rows) zeeroo hin taane Row Echelon Form (REF) keessatti argamaniidha. R₂ - 2R₁ = [0, 0, 0] fi R₃ - 3R₁ = [0, 0, 0] waan ta'aniif, tarreen zeeroo hin taane tokko qofa hafa. Kanaaf Rank(A) = 1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማትሪክስ ራንክ (Rank) ማለት በማትሪክሱ REF ውስጥ የሚገኙት ዜሮ ያልሆኑ ረድፎች ብዛት ነው። R₂ - 2R₁ = [0, 0, 0] እና R₃ - 3R₁ = [0, 0, 0] ስለሚሆኑ አንድ ዜሮ ያልሆነ ረድፍ ብቻ ይቀራል፤ ስለዚህ Rank(A) = 1 ነው!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q4_triangular_matrix_det",
+        "filter": "COC",
+        "source": "🎯 HU Final Exam Bank & Module Example 3.7",
+        "q": "What is the determinant of the 3 × 3 upper triangular matrix T = [[3, 5, -8], [0, -2, 7], [0, 0, 4]]?",
+        "options": [
+          "A. det(T) = -24, which is the product of its main diagonal elements: 3 · (-2) · 4.",
+          "B. det(T) = 24, because determinants of triangular matrices must be positive.",
+          "C. det(T) = 0, because of the zeros below the diagonal.",
+          "D. det(T) = 14, which is the sum of the diagonal entries."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Theorem on triangular matrices: The determinant of any triangular (upper, lower, or diagonal) matrix equals the product of the elements on its main diagonal. Expanding along the first column: det(T) = 3 · |[-2, 7], [0, 4]| - 0 + 0 = 3 · [(-2)(4) - 0] = 3 · (-8) = -24! This rule holds for triangular matrices of any order n × n.",
+        "exp_om": "Deebii Sirrii: A! Tiyeeremiin maatiriksii taraangulaarii: Determinant maatiriksii upper, lower ykn diagonal hundi bu'aa baay'ata lakkoofsota sarara diagonal gubbaa jiraniiti: det(T) = 3 · (-2) · 4 = -24 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የትራያንግላር ማትሪክስ ቲዎረም፡ የማንኛውም ትራያንግላር (የላይኛው፣ የታችኛው ወይም ዲያጎናል) ማትሪክስ ዲተርሚናንት በዋናው ዲያጎናል ላይ ያሉትን ቁጥሮች በማባዛት ይገኛል፤ det(T) = 3 · (-2) · 4 = -24 ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q5_det_scalar_scaling",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Social Science Final Exam Trap",
+        "q": "Let A be a 3 × 3 square matrix with determinant det(A) = 5. What are the values of det(2A) and det(Aᵀ)?",
+        "options": [
+          "A. det(2A) = 40 and det(Aᵀ) = 5, because det(cA) = c³·det(A) for n = 3, and transpose preserves the determinant.",
+          "B. det(2A) = 10 and det(Aᵀ) = 5, because each entry is multiplied by 2.",
+          "C. det(2A) = 40 and det(Aᵀ) = -5.",
+          "D. det(2A) = 8 and det(Aᵀ) = 1/5."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Classic exam trap! For an n × n matrix and scalar c, factoring c out of each of the n rows yields det(cA) = cⁿ · det(A). Here n = 3, so det(2A) = 2³ · det(A) = 8 · 5 = 40! Furthermore, transposing a matrix does not change its determinant: det(Aᵀ) = det(A) = 5. Note also that det(A⁻¹) = 1/det(A) = 1/5.",
+        "exp_om": "Deebii Sirrii: A! Qormaata irratti kiyyoo baay'ee mul'atu! Maatiriksii n × n keessatti: det(cA) = cⁿ · det(A) ta'a. Asirratti n = 3 waan ta'eef, det(2A) = 2³ · det(A) = 8 · 5 = 40! Akkasumas det(Aᵀ) = det(A) = 5 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የተለመደ የፈተና ወጥመድ! በn × n ማትሪክስ ላይ det(cA) = cⁿ · det(A) ይሆናል። እዚህ n = 3 ስለሆነ det(2A) = 2³ · det(A) = 8 · 5 = 40 ይሆናል! እንዲሁም det(Aᵀ) = det(A) = 5 ነው!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q6_inverse_2x2_adjoint",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 3.9",
+        "q": "What is the inverse matrix A⁻¹ of the 2 × 2 matrix A = [[2, 5], [1, 3]]?",
+        "options": [
+          "A. A⁻¹ = [[3, -5], [-1, 2]]",
+          "B. A⁻¹ = [[-3, 5], [1, -2]]",
+          "C. A⁻¹ = [[3, 1], [5, 2]]",
+          "D. A⁻¹ does not exist because det(A) = 0."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! For a 2 × 2 matrix A = [[a, b], [c, d]], the inverse formula is A⁻¹ = (1/det(A)) · [[d, -b], [-c, a]]. First, calculate det(A) = ad - bc = 2(3) - 5(1) = 6 - 5 = 1. Since det(A) = 1 ≠ 0, A is invertible. Swapping diagonal entries and negating off-diagonal entries gives adj(A) = [[3, -5], [-1, 2]]. Thus A⁻¹ = (1/1) · [[3, -5], [-1, 2]] = [[3, -5], [-1, 2]]! Verify: [[2, 5], [1, 3]] · [[3, -5], [-1, 2]] = [[6-5, -10+10], [3-3, -5+6]] = [[1, 0], [0, 1]] = I.",
+        "exp_om": "Deebii Sirrii: A! Foormulaan inverse 2 × 2: A⁻¹ = (1/det(A)) · [[d, -b], [-c, a]]. det(A) = 2(3) - 5(1) = 1. Kanaaf A⁻¹ = [[3, -5], [-1, 2]] ta'a. Yeroo baay'ifamanis A · A⁻¹ = I kenna!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ2 × 2 ማትሪክስ ኢንቨርስ ቀመር፡ A⁻¹ = (1/det(A)) · [[d, -b], [-c, a]] ነው። det(A) = 2(3) - 5(1) = 6 - 5 = 1፤ ስለዚህ A⁻¹ = [[3, -5], [-1, 2]] ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q7_involutory_matrix",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam True/False & Module Example 3.10",
+        "q": "A square matrix A is called an involutory matrix (or self-inverse) if it equals its own inverse, A⁻¹ = A. Which of the following conditions is mathematically equivalent to this definition?",
+        "options": [
+          "A. A² = I (multiplying A by itself yields the identity matrix).",
+          "B. A² = 0 (the square of A is the zero matrix).",
+          "C. det(A) = 0 (A is a singular matrix).",
+          "D. Aᵀ = -A (A is skew-symmetric)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! By definition of matrix inverse, A · A⁻¹ = I. If a matrix is involutory, A⁻¹ = A. Substituting A for A⁻¹ yields A · A = I, meaning A² = I! Common examples of involutory matrices include the identity matrix I, -I, and reflection matrices such as [[0, 1], [1, 0]] and [[1, 0], [0, -1]]. Since det(A²) = [det(A)]² = det(I) = 1, the determinant of any involutory matrix is always det(A) = ±1.",
+        "exp_om": "Deebii Sirrii: A! Hiika inverse: A · A⁻¹ = I. Maatiriksiin involutory (self-inverse) A⁻¹ = A waan ta'eef, bakka buusuudhaan A · A = A² = I ta'a! Akkasumas det(A) = ±1 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በኢንቨርስ ትርጉም መሠረት A · A⁻¹ = I ነው። ማትሪክሱ involutory (ራሱን የቻለ ኢንቨርስ) ከሆነ A⁻¹ = A ስለሆነ A · A = A² = I ይሆናል! እንዲሁም det(A) = ±1 ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q8_singular_parameter_alpha",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Social Science Final Exam Workout",
+        "q": "For what real value(s) of α is the matrix A = [[1, α], [3, 6]] invertible (non-singular)?",
+        "options": [
+          "A. For all α ∈ ℝ such that α ≠ 2, because det(A) = 6 - 3α ≠ 0.",
+          "B. For α = 2 only, because det(A) must be equal to 0.",
+          "C. For α = 0 only.",
+          "D. For all α ∈ ℝ such that α ≠ -2."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Fundamental theorem: An n × n square matrix A is invertible (non-singular) if and only if its determinant is non-zero, det(A) ≠ 0. For A = [[1, α], [3, 6]], det(A) = 1(6) - α(3) = 6 - 3α. Setting det(A) ≠ 0: 6 - 3α ≠ 0 ⇒ 3α ≠ 6 ⇒ α ≠ 2. Therefore, A is invertible for every real number α except α = 2. When α = 2, row 2 is a scalar multiple of row 1 (R₂ = 3·R₁), making det(A) = 0 (singular)!",
+        "exp_om": "Deebii Sirrii: A! Maatiriksiin invertible ta'uuf det(A) ≠ 0 ta'uu qaba. det(A) = 1(6) - 3α = 6 - 3α ≠ 0 ⇒ 3α ≠ 6 ⇒ α ≠ 2. Kanaaf α ≠ 2 yoo ta'e qofa invertible ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ማትሪክስ ኢንቨርቲብል (ነጠላ ያልሆነ) የሚሆነው det(A) ≠ 0 ሲሆን ብቻ ነው። det(A) = 1(6) - 3α = 6 - 3α ≠ 0 ⇒ 3α ≠ 6 ⇒ α ≠ 2። ስለዚህ α ≠ 2 ለሆኑ የሪል ቁጥሮች በሙሉ ማትሪክሱ ኢንቨርቲብል ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q9_rank_consistency_rouche_capelli",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Rouché-Capelli Theorem",
+        "q": "A system of 3 linear equations in 3 variables Ax = b has coefficient matrix A and augmented matrix [A|b]. If rank(A) = 2 while rank([A|b]) = 3, what is the nature of the solution set of this system?",
+        "options": [
+          "A. The system has NO solution (it is inconsistent) because rank(A) < rank([A|b]).",
+          "B. The system has a unique solution because there are 3 variables.",
+          "C. The system has infinitely many solutions with 1 free parameter.",
+          "D. The system has exactly two distinct solutions."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Rouché-Capelli Theorem governing consistency of linear systems: (1) A system Ax = b is consistent (has solutions) if and only if rank(A) = rank([A|b]). If rank(A) < rank([A|b]), the system is inconsistent and has NO solution! Geometrically, this corresponds to the row reduction leading to a contradictory equation of the form [0, 0, 0 | c] where c ≠ 0 (e.g. 0 = 5). (2) If rank(A) = rank([A|b]) = n, there is a unique solution. (3) If rank(A) = rank([A|b]) < n, there are infinitely many solutions.",
+        "exp_om": "Deebii Sirrii: A! Tiyeeremii Rouché-Capelli: Sirni walqixxaattoo furmaata qabaachuuf (consistent ta'uuf) rank(A) = rank([A|b]) ta'uu qaba. Asirratti rank(A) = 2 fi rank([A|b]) = 3 waan ta'eef, rank(A) < rank([A|b]), kanaaf sirnichi furmaata hin qabu (inconsistent)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሩሼ-ካፔሊ ቲዎረም (Rouché-Capelli Theorem)፡ የመስመራዊ እኩልታዎች ሥርዓት መፍትሔ እንዲኖረው rank(A) = rank([A|b]) መሆን አለበት። እዚህ rank(A) = 2 እና rank([A|b]) = 3 በመሆናቸው rank(A) < rank([A|b]) ነው፤ ስለዚህ ሥርዓቱ ምንም መፍትሔ የለውም (inconsistent)!"
+      },
+      {
+        "id": "math_ss_ch3_hu_q10_cramers_rule_2x2",
+        "filter": "COC",
+        "source": "🎯 HU Final Exam Bank & Module Example 3.14",
+        "q": "Using Cramer's Rule to solve the linear system { 2x + y = 7,  x - 3y = -7 }, what are the determinant values det(A), det(A_x), det(A_y) and the unique solution (x, y)?",
+        "options": [
+          "A. det(A) = -7, det(A_x) = -14, det(A_y) = -21, so x = 2 and y = 3.",
+          "B. det(A) = 7, det(A_x) = 14, det(A_y) = 21, so x = -2 and y = -3.",
+          "C. det(A) = -5, det(A_x) = -10, det(A_y) = -15, so x = 2 and y = 3.",
+          "D. det(A) = 0, so Cramer's Rule is not applicable."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Cramer's Rule step-by-step: Coefficient matrix A = [[2, 1], [1, -3]], constant vector b = [7, -7]. (1) det(A) = 2(-3) - 1(1) = -6 - 1 = -7 ≠ 0. (2) Replace column 1 with b: A_x = [[7, 1], [-7, -3]] ⇒ det(A_x) = 7(-3) - 1(-7) = -21 + 7 = -14. (3) Replace column 2 with b: A_y = [[2, 7], [1, -7]] ⇒ det(A_y) = 2(-7) - 7(1) = -14 - 7 = -21. (4) Solution: x = det(A_x) / det(A) = -14 / -7 = 2; y = det(A_y) / det(A) = -21 / -7 = 3. Unique solution is (x, y) = (2, 3)!",
+        "exp_om": "Deebii Sirrii: A! Cramer's Rule: det(A) = 2(-3) - 1(1) = -7. det(A_x) = 7(-3) - 1(-7) = -14. det(A_y) = 2(-7) - 7(1) = -21. Furmaanni: x = -14 / -7 = 2, fi y = -21 / -7 = 3 ta'a. (x, y) = (2, 3)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የክሬመር ሕግ (Cramer's Rule)፡ det(A) = 2(-3) - 1(1) = -7፤ det(A_x) = 7(-3) - 1(-7) = -14፤ det(A_y) = 2(-7) - 7(1) = -21፤ ስለዚህ x = -14 / -7 = 2 እና y = -21 / -7 = 3 በመሆን ልዩ መፍትሔው (x, y) = (2, 3) ይሆናል!"
+      }
+    ],
+    "4": [
+      {
+        "id": "math_ss_ch4_hu_q1_indeterminate_conjugate_limit",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Social Science Final Exam & Module Example 4.2",
+        "q": "Evaluate the indeterminate limit: lim (x → 0) [√(x + 4) - 2] / x.",
+        "options": [
+          "A. 1/4 (or 0.25)",
+          "B. 0",
+          "C. 1/2 (or 0.5)",
+          "D. The limit does not exist (undefined ∞)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Direct substitution yields the indeterminate form 0/0. Multiplying both numerator and denominator by the conjugate [√(x + 4) + 2]: lim (x → 0) [(√(x + 4) - 2)(√(x + 4) + 2)] / [x(√(x + 4) + 2)] = lim (x → 0) [(x + 4) - 4] / [x(√(x + 4) + 2)] = lim (x → 0) x / [x(√(x + 4) + 2)]. Canceling the non-zero common factor x: lim (x → 0) 1 / [√(x + 4) + 2] = 1 / [√4 + 2] = 1 / (2 + 2) = 1/4 = 0.25!",
+        "exp_om": "Deebii Sirrii: A! Kallattiin bakka buusuun bifa 0/0 kenna. Conjugate [√(x + 4) + 2] baay'isuudhaan: lim (x → 0) [(x + 4) - 4] / [x(√(x + 4) + 2)] = lim (x → 0) 1 / [√(x + 4) + 2] = 1 / (2 + 2) = 1/4 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! በቀጥታ ስንተካ 0/0 ይሰጠናል። በኮንጁጌቱ [√(x + 4) + 2] አባዝተን ስናቃልል፡ lim (x → 0) [(x + 4) - 4] / [x(√(x + 4) + 2)] = lim (x → 0) 1 / [√(x + 4) + 2] = 1 / (2 + 2) = 1/4 (ወይም 0.25) ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q2_one_sided_limits_absolute_value",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 4.3",
+        "q": "For the function f(x) = |x - 3| / (x - 3), what are the values of the one-sided limits lim (x → 3⁺) f(x), lim (x → 3⁻) f(x), and the overall limit lim (x → 3) f(x)?",
+        "options": [
+          "A. lim (x → 3⁺) = 1, lim (x → 3⁻) = -1, and lim (x → 3) Does Not Exist (DNE).",
+          "B. lim (x → 3⁺) = 1, lim (x → 3⁻) = 1, and lim (x → 3) = 1.",
+          "C. lim (x → 3⁺) = -1, lim (x → 3⁻) = 1, and lim (x → 3) = 0.",
+          "D. lim (x → 3⁺) = 0, lim (x → 3⁻) = 0, and lim (x → 3) = 0."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Definition of absolute value: |x - 3| = (x - 3) when x > 3, and |x - 3| = -(x - 3) when x < 3. (1) Right-hand limit: as x → 3⁺ (x > 3), f(x) = (x - 3)/(x - 3) = 1, so lim (x → 3⁺) f(x) = 1. (2) Left-hand limit: as x → 3⁻ (x < 3), f(x) = -(x - 3)/(x - 3) = -1, so lim (x → 3⁻) f(x) = -1. (3) Because the left-hand limit (-1) ≠ right-hand limit (1), the two-sided limit lim (x → 3) f(x) Does Not Exist (DNE)!",
+        "exp_om": "Deebii Sirrii: A! Hiika absolute value: x > 3 yoo ta'e |x - 3| = x - 3, kanaaf lim (x → 3⁺) = 1. x < 3 yoo ta'e |x - 3| = -(x - 3), kanaaf lim (x → 3⁻) = -1. Limits mirgaa fi bitaa walqixa waan hin taaneef (1 ≠ -1), limit guutuun (two-sided limit) hin jiru (DNE)!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአብሰሉት ቫልዩ ትርጉም፡ x > 3 ሲሆን |x - 3| = x - 3 በመሆኑ የቀኝ ሊሚቱ lim (x → 3⁺) = 1 ነው፤ x < 3 ሲሆን |x - 3| = -(x - 3) በመሆኑ የግራ ሊሚቱ lim (x → 3⁻) = -1 ነው። የቀኝ እና የግራ ሊሚቶች እኩል ስላልሆኑ (1 ≠ -1) አጠቃላይ ሊሚቱ አይኖርም (DNE)!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q3_trig_limit_sin_ax",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Module Example 4.5",
+        "q": "What is the exact value of the trigonometric limit: lim (x → 0) [sin(5x)] / (2x)?",
+        "options": [
+          "A. 5/2 (or 2.5)",
+          "B. 0",
+          "C. 1",
+          "D. 5/4"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Standard trigonometric limit theorem: lim (θ → 0) [sin(θ)] / θ = 1. Rewriting the expression: lim (x → 0) [sin(5x)] / (2x) = (1/2) · lim (x → 0) [sin(5x)] / x. Multiplying numerator and denominator inside by 5: (5/2) · lim (x → 0) [sin(5x)] / (5x). Letting θ = 5x (as x → 0, θ → 0), the limit becomes (5/2) · 1 = 5/2 = 2.5!",
+        "exp_om": "Deebii Sirrii: A! Tiyeeremii beekamaa: lim (θ → 0) [sin θ]/θ = 1. Asirratti: lim (x → 0) [sin(5x)] / (2x) = (5/2) · lim (x → 0) [sin(5x)] / (5x) = (5/2) · 1 = 5/2 (ykn 2.5) ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የታወቀው የትሪጎኖሜትሪክ ሊሚት ቲዎረም፡ lim (θ → 0) [sin θ]/θ = 1 ነው። ስለዚህ lim (x → 0) [sin(5x)] / (2x) = (5/2) · lim (x → 0) [sin(5x)] / (5x) = (5/2) · 1 = 5/2 (ወይም 2.5) ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q4_euler_special_limit",
+        "filter": "COC",
+        "source": "🎯 HU Final Exam Bank & Module Example 4.7",
+        "q": "What is the exact value of the special Euler limit: lim (x → ∞) [1 + 3/x]ˣ?",
+        "options": [
+          "A. e³",
+          "B. 3e",
+          "C. 1",
+          "D. e^(1/3)"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The fundamental Euler compound interest limit formula is lim (x → ∞) [1 + k/x]ˣ = eᵏ. Here k = 3, so lim (x → ∞) [1 + 3/x]ˣ = e³! Proof: Let u = x/3, then x = 3u. As x → ∞, u → ∞. The limit becomes lim (u → ∞) [ (1 + 1/u)³ᵘ ] = [ lim (u → ∞) (1 + 1/u)ᵘ ]³ = e³. In financial mathematics, this represents the continuous compounding multiplier at a 300% nominal rate.",
+        "exp_om": "Deebii Sirrii: A! Foormulaa bu'uuraa Euler: lim (x → ∞) [1 + k/x]ˣ = eᵏ. Asirratti k = 3 waan ta'eef, deebiin e³ ta'a! Herrega faayinaansii keessatti dhala wal-irraa hin cinne (continuous compounding) bakka bu'a.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኦይለር መሠረታዊ የሊሚት ቀመር፡ lim (x → ∞) [1 + k/x]ˣ = eᵏ ነው። እዚህ k = 3 ስለሆነ ውጤቱ e³ ይሆናል! በፋይናንስ ሂሳብ ውስጥ ያልተቋረጠ ውህድ ወለድን ለመስላት ያገለግላል።"
+      },
+      {
+        "id": "math_ss_ch4_hu_q5_continuity_ivt",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Social Science Final Exam & IVT Theorem",
+        "q": "Which of the following correctly states the three conditions for a function f to be continuous at x = c, and the conclusion of the Intermediate Value Theorem (IVT)?",
+        "options": [
+          "A. (1) f(c) is defined; (2) lim (x → c) f(x) exists; (3) lim (x → c) f(x) = f(c). IVT states that if f is continuous on [a, b] and f(a)·f(b) < 0, then f has at least one real zero c ∈ (a, b).",
+          "B. (1) f'(c) = 0; (2) f''(c) > 0; (3) f(c) > 0. IVT states that all continuous functions are linear.",
+          "C. (1) f is a polynomial; (2) f has no asymptotes; (3) f(c) = 0. IVT states that f must be one-to-one.",
+          "D. (1) lim (x → c⁺) f(x) = 0; (2) lim (x → c⁻) f(x) = 0; (3) f(0) = c. IVT states that f has no critical points."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Continuity definition: f is continuous at x = c if and only if all three hold: (1) f(c) exists in the domain; (2) the two-sided limit lim (x → c) f(x) exists; (3) the limit equals the function value, lim (x → c) f(x) = f(c). Intermediate Value Theorem (IVT): If f is continuous on a closed interval [a, b] and k is any value between f(a) and f(b), there exists at least one c ∈ (a, b) such that f(c) = k. Bolzano's corollary: If f(a) and f(b) have opposite signs (f(a)·f(b) < 0), then f(x) = 0 has at least one real solution in (a, b)!",
+        "exp_om": "Deebii Sirrii: A! Ulaagaalee ittifufiinsaa (continuity): (1) f(c) jiraachuu qaba; (2) lim (x → c) f(x) jiraachuu qaba; (3) lim (x → c) f(x) = f(c) ta'uu qaba. Intermediate Value Theorem (IVT): f interval cufaa [a, b] irratti continuous yoo ta'e fi f(a)·f(b) < 0 yoo ta'e, yoo xiqqaate c ∈ (a, b) tokko kan f(c) = 0 ta'e ni jiraata!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኮንቲኒውቲ መስፈርቶች፡ (1) f(c) በዶሜኑ ውስጥ መኖር አለበት፤ (2) ሊሚት lim (x → c) f(x) መኖር አለበት፤ (3) lim (x → c) f(x) = f(c) መሆን አለበት። IVT፡ f በ[a, b] ዝግ ክፍተት ላይ continuous ከሆነ እና f(a)·f(b) < 0 ከሆነ፣ ቢያንስ አንድ c ∈ (a, b) f(c) = 0 የሆነ ይኖራል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q6_chain_rule_power",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Final Exam & Module Example 4.10",
+        "q": "What is the derivative f'(x) of the composite function f(x) = (3x² - 5)⁴ with respect to x?",
+        "options": [
+          "A. f'(x) = 24x(3x² - 5)³",
+          "B. f'(x) = 4(3x² - 5)³",
+          "C. f'(x) = 12x(3x² - 5)³",
+          "D. f'(x) = 24x(6x - 5)³"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Chain Rule (or Generalized Power Rule) states: d/dx [u(x)]ⁿ = n·[u(x)]ⁿ⁻¹ · u'(x). Here, inner function u(x) = 3x² - 5 and exponent n = 4. (1) Differentiating the inner function: u'(x) = d/dx(3x² - 5) = 6x. (2) Applying the chain rule: f'(x) = 4 · (3x² - 5)⁴⁻¹ · (6x) = 4 · (6x) · (3x² - 5)³ = 24x(3x² - 5)³!",
+        "exp_om": "Deebii Sirrii: A! Chain Rule: d/dx [u(x)]ⁿ = n·[u(x)]ⁿ⁻¹ · u'(x). u(x) = 3x² - 5 waan ta'eef u'(x) = 6x. Kanaaf: f'(x) = 4(3x² - 5)³ · (6x) = 24x(3x² - 5)³ ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! ቼይን ሩል (Chain Rule)፡ d/dx [u(x)]ⁿ = n·[u(x)]ⁿ⁻¹ · u'(x) ነው። የውስጡ u(x) = 3x² - 5 በመሆኑ u'(x) = 6x ይሆናል። ስለዚህ f'(x) = 4(3x² - 5)³ · (6x) = 24x(3x² - 5)³ ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q7_tangent_normal_lines",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Final Exam & Module Example 4.12",
+        "q": "What are the equations of the tangent line and normal line to the curve y = x³ - 3x + 2 at the point where x = 2?",
+        "options": [
+          "A. Tangent line: y = 9x - 14; Normal line: x + 9y - 38 = 0 [or y - 4 = (-1/9)(x - 2)].",
+          "B. Tangent line: y = 3x - 2; Normal line: y = -3x + 10.",
+          "C. Tangent line: y = 9x + 4; Normal line: y = 9x - 4.",
+          "D. Tangent line: y = 12x - 20; Normal line: y = (-1/12)x + 4."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Tangent & Normal lines procedure: (1) Find y-coordinate at x = 2: y = (2)³ - 3(2) + 2 = 8 - 6 + 2 = 4, so point is P(2, 4). (2) Derivative dy/dx = 3x² - 3. Slope of tangent at x = 2 is m_t = 3(2)² - 3 = 12 - 3 = 9. (3) Equation of tangent line: y - 4 = 9(x - 2) ⇒ y = 9x - 18 + 4 ⇒ y = 9x - 14! (4) Slope of normal line is perpendicular: m_n = -1/m_t = -1/9. Equation of normal line: y - 4 = (-1/9)(x - 2) ⇒ 9(y - 4) = -(x - 2) ⇒ 9y - 36 = -x + 2 ⇒ x + 9y - 38 = 0!",
+        "exp_om": "Deebii Sirrii: A! (1) Qabxii P(x, y): y = 2³ - 3(2) + 2 = 4, kanaaf P(2, 4). (2) Slope tangent: dy/dx = 3x² - 3 ⇒ m_t = 3(4) - 3 = 9. Walqixxoo tangent: y - 4 = 9(x - 2) ⇒ y = 9x - 14. (3) Slope normal: m_n = -1/9. Walqixxoo normal: y - 4 = (-1/9)(x - 2) ⇒ x + 9y - 38 = 0 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) በx = 2 ነጥቡ P(2, 4) ነው፤ (2) የታንጀንት ስሎፕ፡ dy/dx = 3x² - 3 ⇒ m_t = 9 ነው። የታንጀንት ቀመር፡ y - 4 = 9(x - 2) ⇒ y = 9x - 14፤ (3) የኖርማል ስሎፕ፡ m_n = -1/9 በመሆኑ የኖርማል ቀመር፡ y - 4 = (-1/9)(x - 2) ⇒ x + 9y - 38 = 0 ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q8_higher_order_derivatives_ln",
+        "filter": "TF",
+        "source": "⚡ HU Final Exam True/False & Module Example 4.14",
+        "q": "For the natural logarithmic function f(x) = ln(3x) (for x > 0), what is its third derivative f'''(x), and what is the value of f'''(1)?",
+        "options": [
+          "A. f'''(x) = 2/x³, and f'''(1) = 2.",
+          "B. f'''(x) = 6/x³, and f'''(1) = 6.",
+          "C. f'''(x) = -2/x³, and f'''(1) = -2.",
+          "D. f'''(x) = 1/(3x³), and f'''(1) = 1/3."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Sequential differentiation of ln(3x): Note that ln(3x) = ln(3) + ln(x). (1) First derivative: f'(x) = d/dx[ln(3) + ln(x)] = 0 + 1/x = x⁻¹. (Alternatively by chain rule: (1/3x) · 3 = 1/x). (2) Second derivative: f''(x) = d/dx(x⁻¹) = -x⁻² = -1/x². (3) Third derivative: f'''(x) = d/dx(-x⁻²) = -(-2)x⁻³ = 2x⁻³ = 2/x³! At x = 1: f'''(1) = 2/(1)³ = 2!",
+        "exp_om": "Deebii Sirrii: A! f(x) = ln(3x) = ln(3) + ln(x). (1) f'(x) = 1/x = x⁻¹. (2) f''(x) = -1/x² = -x⁻². (3) f'''(x) = 2/x³. x = 1 irratti: f'''(1) = 2/(1)³ = 2 ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! f(x) = ln(3x) = ln(3) + ln(x)፤ (1) f'(x) = 1/x = x⁻¹፤ (2) f''(x) = -1/x²፤ (3) f'''(x) = 2/x³ ይሆናል! በx = 1 ሲሰላ፡ f'''(1) = 2/(1)³ = 2 ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q9_marginal_profit_optimization",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Social Science Final Exam (Business Calculus)",
+        "q": "A firm in Harar has total revenue function R(x) = 50x - 0.5x² and total cost function C(x) = 10x + 200 (in ETB), where x represents units produced. What production level x maximizes total profit, and what is the maximum profit?",
+        "options": [
+          "A. x = 40 units (where MR = MC = 10 ETB), and Maximum Profit = 600 ETB.",
+          "B. x = 50 units, and Maximum Profit = 800 ETB.",
+          "C. x = 20 units, and Maximum Profit = 400 ETB.",
+          "D. x = 100 units, and Maximum Profit = 1200 ETB."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Profit maximization in economics: Profit P(x) = R(x) - C(x) = (50x - 0.5x²) - (10x + 200) = -0.5x² + 40x - 200. (1) To maximize profit, set marginal profit P'(x) = 0: P'(x) = -x + 40 = 0 ⇒ x = 40 units! Equivalently, Marginal Revenue MR = R'(x) = 50 - x and Marginal Cost MC = C'(x) = 10. Setting MR = MC gives 50 - x = 10 ⇒ x = 40. (2) Second derivative test: P''(x) = -1 < 0, confirming a local maximum! (3) Maximum Profit at x = 40: P(40) = -0.5(40)² + 40(40) - 200 = -0.5(1600) + 1600 - 200 = -800 + 1600 - 200 = 600 ETB!",
+        "exp_om": "Deebii Sirrii: A! Bu'aa guddisuu (profit maximization): Bu'aa P(x) = R(x) - C(x) = -0.5x² + 40x - 200. MR = MC: 50 - x = 10 ⇒ x = 40 units. Bu'aa guddaan: P(40) = -0.5(1600) + 40(40) - 200 = -800 + 1600 - 200 = 600 ETB ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የትርፍ ማሳደግ ስሌት፡ ትርፍ P(x) = R(x) - C(x) = -0.5x² + 40x - 200 ነው። MR = MC ሲሆን፡ 50 - x = 10 ⇒ x = 40 ክፍሎች ይሆናል። ከፍተኛው ትርፍ፡ P(40) = -0.5(1600) + 40(40) - 200 = 600 የኢትዮጵያ ብር ይሆናል!"
+      },
+      {
+        "id": "math_ss_ch4_hu_q10_integration_by_parts_area",
+        "filter": "COC",
+        "source": "🎯 HU Final Exam Bank & Module Example 4.19",
+        "q": "Evaluate the indefinite integral ∫ x·eˣ dx using integration by parts, and find the area under the curve y = 4 - x² on the interval [0, 2]:",
+        "options": [
+          "A. Indefinite integral: (x - 1)eˣ + C; Area on [0, 2]: 16/3 square units (≈ 5.33).",
+          "B. Indefinite integral: (x + 1)eˣ + C; Area on [0, 2]: 8/3 square units.",
+          "C. Indefinite integral: (x²/2)eˣ + C; Area on [0, 2]: 12 square units.",
+          "D. Indefinite integral: x²·eˣ + C; Area on [0, 2]: 4 square units."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! (1) Integration by parts formula: ∫ u dv = u·v - ∫ v du. For ∫ x·eˣ dx, let u = x ⇒ du = dx; and dv = eˣ dx ⇒ v = eˣ. Then ∫ x·eˣ dx = x·eˣ - ∫ eˣ dx = x·eˣ - eˣ + C = (x - 1)eˣ + C! (2) Area under y = 4 - x² on [0, 2]: Area = ∫₀² (4 - x²) dx = [4x - x³/3]₀² = (4(2) - (2)³/3) - (0 - 0) = 8 - 8/3 = (24 - 8)/3 = 16/3 square units ≈ 5.33!",
+        "exp_om": "Deebii Sirrii: A! (1) Integration by parts: ∫ x·eˣ dx = x·eˣ - ∫ eˣ dx = (x - 1)eˣ + C. (2) Bal'ina (Area) [0, 2] irratti: ∫₀² (4 - x²) dx = [4x - x³/3]₀² = 8 - 8/3 = 16/3 square units ta'a!",
+        "exp_am": "ትክክለኛ መልስ፡ A! (1) ኢንቴግሬሽን ባይ ፓርትስ፡ ∫ x·eˣ dx = x·eˣ - ∫ eˣ dx = (x - 1)eˣ + C፤ (2) በ[0, 2] መካከል ያለው ስፋት፡ ∫₀² (4 - x²) dx = [4x - x³/3]₀² = 8 - 8/3 = 16/3 ካሬ ዩኒት ይሆናል!"
+      }
+    ]
+  }
+}

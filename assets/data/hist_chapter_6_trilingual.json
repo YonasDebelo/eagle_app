@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "HIST 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 6: Internal Interactions & External Relations in Ethiopia and the Horn (1800-1941)",
+      "om": "Kutaa 6: Wal-quunnamtii Keessaa fi Hariiroo Alaa Itoophiyaa fi Gaanfa Afrikaa (1800-1941)",
+      "am": "ክፍል 6፡ የውስጥ መስተጋብሮች እና የውጭ ግንኙነቶች በኢትዮጵያና በአፍሪካ ቀንድ (1800-1941)"
+    },
+    "mission": {
+      "en": "Master the 19th-Century Autonomous States (5 Gibe Oromo Monarchies, Leeqaa States, Nilotic Sheikhdoms, Qabena), Long-Distance Trade Routes & Merchants (Jabarti & Afqala, Amole & Maria Theresa Thaler), Power Rivalry & the End of Zemene Mesafint (Kasa Hailu's 4 Battles: Gur Amba, Gorgora Bichen, Ayshal, Derasge), Empire Building & Territorial Expansion under Menelik II (Embabo, Azule, Chalanqo, Wolayta, Kafa, Naftegna-Gabbar & Qalad systems), Modernization Attempts (Tewodros II at Gafat, Menelik II, Lij Iyasu, Haile Selassie I), Major Treaties & Battles against Foreign Aggression (Maqdela 1868, Gundet 1875, Gura 1876, Hewett Treaty 1884, Dogali 1887, Metemma 1889, Wuchale Treaty 1889, Battle of Adwa 1896), and the Fascist Italian Occupation & Patriotic Resistance (1936-1941).",
+      "om": "Mootummoota Jaarraa 19ffaa (Mootummoota Gibe 5n, Leeqaa, Benishangul), Daandiiwwan Daldalaa (Jabarti fi Afqala, Amole fi Maria Theresa), Kasa Hailu / Atse Tewodros II (Waraana 4n: Gur Amba, Gorgora Bichen, Ayshal, Derasge), Babal'ina Lafaa Menelik II (Embabo, Azule, Calanqoo, Wolayta, Kafa), Haaromsa Ammayyaa (Gafat, Menelik II, Lij Iyasu), Waliigalteewwan fi Waraana Alaa (Maqdela 1868, Gundet 1875, Gura 1876, Hewett 1884, Metemma 1889, Wuchale 1889, Adwa 1896), fi Weerara Xaaliyaanii fi Qabsoo Goototaa (1936-1941) sirriitti hubadhu.",
+      "am": "የ19ኛው ክ/ዘመን መንግሥታት (5ቱ የጊቤ መንግሥታት፣ ሌቃ፣ የቤኒሻንጉል ሼህ ግዛቶች)፣ የረጅም ርቀት ንግድ (ጀበርቲ እና አፍቃላ፣ አሞሌ እና ማሪያ ቴሬዛ)፣ የካሳ ኃይሉ / አፄ ቴዎድሮስ 2ኛ 4 ጦርነቶች (ጉር አምባ፣ ጎርጎራ ቢቸን፣ አይሻል፣ ደራስጌ)፣ የምኒልክ 2ኛ የግዛት መስፋፋት (እምባቦ፣ አዙሌ፣ ጨለንቆ፣ ወላይታ፣ ካፋ)፣ የዘመናዊነት ጥረቶች (ጋፋት፣ ምኒልክ፣ ልጅ ኢያሱ)፣ ዋና ዋና ውሎችና ጦርነቶች (መቅደላ 1868፣ ጉንደት 1875፣ ጉራ 1876፣ ሂወት 1884፣ መተማ 1889፣ ውጫሌ 1889፣ አድዋ 1896)፣ እና የፋሺስት ጣሊያን ወረራና የአርበኞች ተጋድሎን (1936-1941) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Unit 6 is the single largest unit on the Haramaya Final Exam! Every exam tests the 5 Gibe states (Limmu-Enarya as the earliest), Jabarti vs. Afqala merchants, Kasa Hailu's 4 battles ending Zemene Mesafint, the Liche Agreement (1878), the Battle of Embabo (1882), the Hewett Treaty (1884) leading to Metemma (1889), Articles III and XVII of the Wuchale Treaty (1889) leading to Adwa (1896), Lij Iyasu's reforms (abolishing Quragna and Leba Shay), and the 6 administrative regions of Italian East Africa (1936-1941)!",
+      "om": "Kutaan 6 Qormaata Final Seenaa Haramaayaa irratti qabxii guddaa qabata! Mootummoota Gibe 5n (Limmu-Inaaryaa isa jalqabaa), daldaltoota Jabarti fi Afqala, waraana Kasa Hailu 4n, Waliigaltee Liche (1878), Waraana Imbaaboo (1882), Waliigaltee Hewett (1884), Waliigaltee Wuchale Kewwata III fi XVII (1889), Waraana Adwa (1896), haaromsa Lij Iyasu (Quragna fi Leba Shay haquu), fi bulchiinsa Italian East Africa (1936-1941)!",
+      "am": "ክፍል 6 በሐረማያ የታሪክ ፋይናል ፈተና ላይ ከፍተኛውን ድርሻ ይይዛል! 5ቱ የጊቤ መንግሥታት (ሊሙ-ኢናርያ የመጀመሪያው)፣ የጀበርቲና አፍቃላ ነጋዴዎች፣ የካሳ ኃይሉ 4 ጦርነቶች፣ የልቼ ስምምነት (1878)፣ የእምባቦ ጦርነት (1882)፣ የሂወት ውል (1884)፣ የውጫሌ ውል አንቀጽ 3 እና 17 (1889)፣ የአድዋ ጦርነት (1896)፣ የልጅ ኢያሱ ተሐድሶዎች (ቁራኛ እና ሌባ ሻይን ማስቀረት)፣ እና የጣሊያን ምሥራቅ አፍሪካ 6 ግዛቶች (1936-1941)!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏛️",
+        "title_en": "1. 19th-C. States (5 Gibe Monarchies, Leeqaa, Sheikhdoms) & Long-Distance Trade (Jabarti & Afqala)",
+        "title_om": "1. Mootummoota Jaarraa 19ffaa (Gibe 5n, Leeqaa) fi Daldala Fagoo (Jabarti fi Afqala)",
+        "title_am": "1. የ19ኛው ክ/ዘ መንግሥታት (5ቱ የጊቤ፣ ሌቃ) እና የረጅም ርቀት ንግድ (ጀበርቲ እና አፍቃላ)"
+      },
+      {
+        "icon": "👑",
+        "title_en": "2. Kasa Hailu (Tewodros II), Yohannes IV (Liche 1878) & Menelik II's Territorial Expansion",
+        "title_om": "2. Kasa Hailu (Tewodros II), Yohannes IV (Liche 1878) fi Babal'ina Lafaa Menelik II",
+        "title_am": "2. ካሳ ኃይሉ (ቴዎድሮስ 2ኛ)፣ ዮሐንስ 4ኛ (ልቼ 1878) እና የምኒልክ 2ኛ የግዛት መስፋፋት"
+      },
+      {
+        "icon": "⚙️",
+        "title_en": "3. Modernization Attempts (Gafat, Menelik's 1907 Cabinet, Lij Iyasu's Reforms & Land Tenure)",
+        "title_om": "3. Yaaliiwwan Ammayyaa'inaa (Gafat, Ministiroota 1907, Haaromsa Lij Iyasu fi Qabiyyee Lafaa)",
+        "title_am": "3. የዘመናዊነት ጥረቶች (ጋፋት፣ የ1907 ሚኒስትሮች፣ የልጅ ኢያሱ ተሐድሶዎች እና የመሬት ሥሪት)"
+      },
+      {
+        "icon": "🛡️",
+        "title_en": "4. Foreign Aggression, Major Battles (Gundet, Gura, Metemma, Adwa) & Italian Occupation (1936-1941)",
+        "title_om": "4. Weerara Alaa, Waraana Gurguddoo (Gundet, Gura, Metemma, Adwa) fi Weerara Xaaliyaanii (1936-1941)",
+        "title_am": "4. የውጭ ወረራ፣ ታላላቅ ጦርነቶች (ጉንደት፣ ጉራ፣ መተማ፣ አድዋ) እና የጣሊያን ወረራ (1936-1941)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (High-Yield Final Exam Questions!)",
+      "question": {
+        "en": "Part 1: In what chronological order did Kasa Hailu defeat the regional lords at four major battles between 1852 and 1855 to end the Zemene Mesafint?\nPart 2: Which battle on June 6, 1882 between Negus Menelik of Shawa and Negus Tekle-Haymanot of Gojjam served as Menelik's 'passport' to the rich southwestern regions?",
+        "om": "Kutaa 1: Kasa Hailu Zemene Mesafint xumuruuf bara 1852 hanga 1855tti waraana gurguddoo afur tartiiba kamiin mo'ate?\nKutaa 2: Waxabajjii 6, 1882 waraanni Nigus Menelik (Shawa) fi Nigus Tekle-Haymanot (Gojjam) gidduutti geggeeffamee Menelik'f gara kibba-lixaatti 'paaspoortii' ta'e kami?",
+        "am": "ክፍል 1፦ ካሳ ኃይሉ ዘመነ መሳፍንትን ለማብቃት ከ1852 እስከ 1855 ያካሄዳቸው 4 ጦርነቶች ቅደም ተከተል የቱ ነው?\nክፍል 2፦ ሰኔ 6, 1882 በንጉሥ ምኒልክ (ሸዋ) እና በንጉሥ ተክለ ሃይማኖት (ጎጃም) መካከል የተካሄደውና ለምኒልክ ወደ ደቡብ ምዕራብ መስፋፋት በር የከፈተው ጦርነት የቱ ነው?"
+      },
+      "options": [
+        "A) Part 1: Ayshal -> Gur Amba -> Derasge -> Gorgora Bichen; Part 2: Battle of Azule",
+        "B) Part 1: Gur Amba (Nov 1852, Goshu) -> Gorgora Bichen / Togusa (Apr 1853, Birru Aligaz) -> Ayshal (Jun 1853, Ras Ali II) -> Derasge (Feb 1855, Dejjazmach Wube); Part 2: Battle of Embabo (June 6, 1882)!",
+        "C) Part 1: Dabarki -> Gur Amba -> Maqdela -> Adwa; Part 2: Battle of Chalanqo",
+        "D) Part 1: Derasge -> Ayshal -> Gur Amba -> Gorgora Bichen; Part 2: Battle of Koso-Ber"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B!\n1. **Kasa Hailu's 4 Battles Ending Zemene Mesafint (1852-1855):**\n   • **Gur Amba (Nov 27, 1852):** Defeated Dejjazmach Goshu Zewde of Gojjam.\n   • **Gorgora Bichen / Togusa (April 12, 1853):** Defeated Birru Aligaz and three other generals.\n   • **Ayshal (June 29, 1853):** Defeated Ras Ali II (ending the Yejju dynasty!).\n   • **Derasge (Feb 8, 1855):** Defeated Dejjazmach Wube of Simen/Tigray, and was crowned **Emperor Tewodros II** the next day (Feb 9, 1855) at Derasge Mariam!\n2. **Battle of Embabo (June 6, 1882):** Menelik's victory over Negus Tekle-Haymanot of Gojjam at Embabo gave Shawa undisputed access to the wealthy southwestern regions!",
+        "om": "✅ Deebii Sirrii: B!\n1. **Waraana Kasa Hailu 4n (1852-1855):** (1) **Gur Amba** (Nov 1852 — Goshu Zewde), (2) **Gorgora Bichen / Togusa** (Apr 1853 — Birru Aligaz), (3) **Ayshal** (Jun 1853 — Ras Ali II), fi (4) **Derasge** (Feb 8, 1855 — Wube), guyyaa itti aanu **Atse Tewodros II** jedhamee muudame!\n2. **Waraana Imbaaboo (June 6, 1882):** Injifannoon Imbaaboo Menelik'f gara naannoo badhaadhaa kibba-lixaatti 'paaspoortii' ta'eef!",
+        "am": "✅ ትክክለኛ መልስ፡ B!\n1. **የካሳ ኃይሉ 4 ጦርነቶች (1852-1855)፦** (1) **ጉር አምባ** (ኅዳር 1852 — ጎሹ ዘውዴ)፣ (2) **ጎርጎራ ቢቸን / ቶጉሳ** (ሚያዝያ 1853 — ብሩ አሊጋዝ)፣ (3) **አይሻል** (ሰኔ 1853 — ራስ አሊ 2ኛ)፣ እና (4) **ደራስጌ** (የካቲት 8, 1855 — ደጃዝማች ውቤ)፤ በማግስቱ **አፄ ቴዎድሮስ 2ኛ** ተብሎ ነገሠ!\n2. **የእምባቦ ጦርነት (ሰኔ 6, 1882)፦** የእምባቦ ድል ለምኒልክ ወደ ሀብታሙ የደቡብ ምዕራብ ኢትዮጵያ መስፋፋት እንደ 'ፓስፖርት' አገለገለ!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "hist_ch6_l1",
+        "title": {
+          "en": "Lesson 1: 19th-Century States (5 Gibe Monarchies, Leeqaa, Sheikhdoms) & Long-Distance Trade",
+          "om": "Barnoota 1: Mootummoota Jaarraa 19ffaa (Gibe 5n, Leeqaa, Sheikhdoms) fi Daldala Fagoo",
+          "am": "ትምህርት 1፡ የ19ኛው ክ/ዘመን መንግሥታት (5ቱ የጊቤ፣ ሌቃ፣ የሼህ ግዛቶች) እና የረጅም ርቀት ንግድ"
+        },
+        "real_life_hook": {
+          "en": "In the early 19th century, wealthy Oromo war leaders (Abbaa Duulaa) who controlled taxation on long-distance trade transformed the egalitarian Gadaa system into monarchical states (Mootummaa) in the Gibe basin and Wallagga, while two major trade lines connected Bonga and Jiren to Massawa, Zeila, Berbera, and Metemma.",
+          "om": "Jalqaba jaarraa 19ffaa keessa hoggantoonni waraanaa (Abbaa Duulaa) daldala fagoo irraa qabeenya horatan sirna Gadaa gara sirna mootummaa (Mootummaa) tti jijjiiruun naannoo Gibe fi Wallaggaatti mootummoota hundeessan.",
+          "am": "በ19ኛው ክ/ዘመን መጀመሪያ ላይ በረጅም ርቀት ንግድና ግብር የበለጸጉ የጦር መሪዎች (አባ ዱላ) የገዳን ሥርዓት ወደ ንጉሣዊ አገዛዝ (ሞቱማ) በመቀየር በጊቤ ተፋሰስና በወለጋ መንግሥታትን መሠረቱ።"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ 6.1 The 5 Gibe States, Leeqaa States, Nilotic Sheikhdoms & Trade (Pages 127–131)",
+            "en": "• **The 5 Gibe Oromo Monarchical States:**\n  1. **Limmu-Enarya (Earliest!):** Founded by **Bofo / Abba Gomol (1800-1825)**; reached its peak under his son **Ibsa / Abba Bagibo (1825-1861)** (capital at Saqa).\n  2. **Gumaa:** Founded by **Jilcha Abba Bal'oo**, succeeded by **Oncho (1810-1830)**.\n  3. **Gomma:** Founded by **Abba Bokee (1800-1829)**; his son **Abba Manoo (1829-1840)** was the first Gibe ruler to convert to Islam.\n  4. **Jimma:** Completed by **Sanna / Abba Jifar I (r. 1830-1855)** (capital at Jiren; famous under **Abba Jifar II**).\n  5. **Gera:** Founded by **Tullu Gunji (1835-1838)**.\n• **The Leeqaa States (Wallagga) & Ilu:**\n  - **Leeqaa-Naqamtee:** Founded by **Bakaree Godana (1840)**, succeeded by **Moroda** and **Kumsa (Dejjazmach Gebre-Egziabher)**.\n  - **Leeqaa-Qellam:** Founded by **Tullu**, reached its peak under his son **Jote Tullu** (centered at Gidami).\n  - **Ilu-Abba Bor:** Founded by Tume clan leader **Chali Shono**.\n• **Nilotic Sheikhdoms (Benishangul):** Established by Sudanese Arabic-speaking merchants (*Watawit*) over Berta/Gumuz populations based on gold and trade: **Asosa (Aqoldi)** under Sheikh Khojale al-Hasan, **Bela/Beni-Shangul** under Abd al-Rahman Khojale, **Khomosha**, and **Guba** (southwest Gojjam).\n• **19th-Century Long-Distance Trade:**\n  - **Two Main Lines:** (1) **Bonga (Kafa)** ➔ Hirmata (Jimma) ➔ Saqa ➔ Billo ➔ Assandabo ➔ Basso (Gojjam) ➔ Darita ➔ Gondar (splitting to **Metemma/Gallabat** [Sudanese *Jallaba* merchants] and **Adwa ➔ Asmara ➔ Massawa**); (2) **Jiren (Jimma)** ➔ Soddo ➔ Rogge ➔ **Aliyu Amba** (Shawa) ➔ **Harar** ➔ **Zeila & Berbera**.\n  - **Mediums of Exchange:** Salt bars (**Amole** — mined in Taltal/Afar plains and distributed via Mekelle under the **Balgada**) and the Austrian silver coin **Maria Theresa Thaler (MTT)**.\n  - **Dominant Merchants:** Northern Muslim merchants (**Jabarti**), Southwestern Oromo Muslim merchants (**Afqala**), and **Argoba** merchants (Shawa-Harar route).",
+            "om": "• **Mootummoota Gibe 5n:** (1) **Limmuu-Inaaryaa** (isa jalqabaa! **Bofoo/Abbaa Gomol** hundeesse; ilma isaa **Ibsaa/Abbaa Bagiboo** jalatti cime), (2) **Guumaa** (**Jiilchaa Abbaa Bal'oo** fi **Onchoo**), (3) **Gomma** (**Abbaa Bookee** fi **Abbaa Manoo**), (4) **Jimma** (**Sannaa/Abbaa Jifaar I**), fi (5) **Geeraa** (**Tulluu Gunjii**).\n• **Mootummoota Leeqaa:** **Leeqaa-Naqamtee** (**Bakaree Godaanaa**, **Morodaa**, **Kumsaa**) fi **Leeqaa-Qellam** (**Tulluu** fi **Jootee Tulluu**).\n• **Sheikhdoms (Benishangul):** **Asosa (Aqoldi)**, **Bela-Shangul**, **Khomosha**, fi **Guba**.\n• **Daldala Jaarraa 19ffaa:** Soogidda (**Amole**) fi saantima meetii **Maria Theresa Thaler (MTT)**; daldaltoota Kaabaa (**Jabarti**) fi daldaltoota Oromoo Kibba-lixaa (**Afqala**).",
+            "am": "• **5ቱ የጊቤ መንግሥታት፦** (1) **ሊሙ-ኢናርያ** (የመጀመሪያው! በ**ቦፎ/አባ ጎሞል** ተመሥርቶ በልጁ በ**ኢብሳ/አባ ባጊቦ** የเจริญ)፣ (2) **ጉማ** (**ጂልቻ አባ በልኦ** እና **ኦንቾ**)፣ (3) **ጎማ** (**አባ ቦኬ** እና **አባ ማኖ**)፣ (4) **ጅማ** (**ሰና/አባ ጅፋር 1ኛ**)፣ እና (5) **ጌራ** (**ቱሉ ጉንጂ**)።\n• **የሌቃ መንግሥታት፦** **ሌቃ-ነቀምቴ** (**በከሬ ጎዳና**፣ **ሞሮዳ**፣ **ኩምሳ**) እና **ሌቃ-ቀለም** (**ቱሉ** እና **โจቴ ቱሉ**)።\n• **የቤኒሻንጉል ሼህ ግዛቶች፦** **አሶሳ (አቆልዲ)**፣ **ቤኒሻንጉል**፣ **ኮሞሻ** እና **ጉባ**።\n• **የ19ኛው ክ/ዘ ንግድ፦** የጨው ጡብ (**አሞሌ**) እና የብር ሳንቲም **ማሪያ ቴሬዛ (MTT)**፤ የሰሜን ሙስሊም ነጋዴዎች (**ጀበርቲ / Jabarti**) እና የደቡብ ምዕራብ የኦሮሞ ሙስሊም ነጋዴዎች (**አፍቃላ / Afqala**)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Never confuse **Jabarti** (Muslim merchants of Northern Ethiopia) with **Afqala** (Muslim Oromo merchants of Southwestern/Gibe Ethiopia) or **Jallaba** (Sudanese merchants trading via Metemma/Gallabat)!",
+          "om": "🦅 Furtuu Qormaataa: **Jabarti** (daldaltoota Muslimaa Kaaba Itoophiyaa), **Afqala** (daldaltoota Oromoo Muslimaa Kibba-lixaa/Gibe), fi **Jallaba** (daldaltoota Sudaan) adda baasi!",
+          "am": "🦅 የፈተና ቁልፍ፦ **ጀበርቲ** (የሰሜን ኢትዮጵያ ሙስሊም ነጋዴዎች)፣ **አፍቃላ** (የደቡብ ምዕራብ/ጊቤ ኦሮሞ ሙስሊም ነጋዴዎች) እና **ጀላባ** (የሱዳን ነጋዴዎች) እንዳይምታቱብህ!"
+        }
+      },
+      {
+        "lesson_id": "hist_ch6_l2",
+        "title": {
+          "en": "Lesson 2: Empire Building, Territorial Expansion & Modernization Attempts (1855-1935)",
+          "om": "Barnoota 2: Ijaarsa Impaayeraa, Babal'ina Lafaa fi Yaaliiwwan Ammayyaa'inaa (1855-1935)",
+          "am": "ትምህርት 2፡ የኢምፓየር ግንባታ፣ የግዛት መስፋፋት እና የዘመናዊነት ጥረቶች (1855-1935)"
+        },
+        "real_life_hook": {
+          "en": "Defeated by disciplined Egyptian artillery at Dabarki (1848), Kasa Hailu (Tewodros II) vowed to create a salaried national army and cast cannons ('Sebastopol') at Gafat. Where Tewodros sought rigid centralization and Yohannes IV practiced federal-like power-sharing (Liche Agreement 1878), Menelik II combined firearms, diplomacy, and the Kifu Qen famine (1888-1892) to conquer the south and establish Ethiopia's modern boundaries.",
+          "om": "Waraana Dabarki (1848) irratti waraana Ijipt meeshaa ammayyaa hidhateen erga mo'amee booda, Kasa Hailu (Tewodros II) raayyaa waraanaa biyyaalessaa mindaa qabu ijaaruu fi Gafat irratti madfii ('Sebastopol') hojjechuuf murteesse.",
+          "am": "በ1848 በደባርቂ ጦርነት በዘመናዊ የግብፅ ጦር ከተሸነፈ በኋላ፣ ካሳ ኃይሉ (ቴዎድሮስ 2ኛ) ደመወዝ የሚከፈለው ብሔራዊ ጦር ለማቋቋምና በጋፋት መድፍ ('ሴባስቶፖል') ለማหล่อ ወሰነ።"
+        },
+        "key_points": [
+          {
+            "badge": "👑 6.2–6.5 Tewodros II, Yohannes IV, Menelik II & Lij Iyasu (Pages 131–145)",
+            "en": "• **Emperor Tewodros II (r. 1855-1868):** Ended Zemene Mesafint; introduced military titles (*Yasr Alaqa, Yamsa Alaqa, Yashi Alaqa*), established a arms workshop at **Gafat** (near Debre-Tabor) where European missionaries/artisans cast the giant mortar **'Sebastopol'**, built an embryonic road network, and tried to reduce church land and clergy numbers (causing conflict with the EOC).\n• **Emperor Yohannes IV (r. 1872-1889):** Practiced decentralized/shared rule with regional kings (**Liche Agreement of 1878**: Menelik dropped the title *King of Kings*, agreed to pay tribute, and recognized Yohannes's overlordship while keeping title *Negus of Shawa*), but pursued strict religious uniformity at the **Council of Boru Meda (1878)**.\n• **Menelik II's Territorial Expansion (1870s-1900):** Driven by control of fertile land, trade routes, European colonial competition, and the **Great Famine (*Kifu Qen*, 1888-1892)**.\n  - **Peaceful Submission vs. Fierce Resistance:** Regions that submitted peacefully (e.g., Northern/Kistane Gurage, Leeqaa-Naqamtee under Moroda, Jimma under Abba Jifar II) kept local autonomy and paid fixed tribute (**Qurt-Gibbir**). Regions that fiercely resisted—such as **Western Gurage** under **Hasan Enjamo of Qabena** (crushed by Ras Gobana in 1888), **Arssi Oromo** under **Lenjiso Diga** (defeated by Ras Darge at **Battle of Azule, Sept 6, 1886**, followed by **Annole** mutilations), **Harar & Eastern Oromo** under **Emir Abdullahi & Bakar Ware** (defeated at **Battle of Chalanqo, Jan 6, 1887**), **Wolayta** under **Kawo Tona** (1894), and **Kafa** under **Tato Gaki Sherocho** (1897)—were subjected to the exploitative **Naftegna-Gabbar system**!\n  - **Qalad Land Measurement (1909/10):** Classified land into *Lam* (cultivated), *Lam-Taf* (semi-cultivated), and *Taf* (uncultivated), turning most southern peasants into landless tenants.\n• **Modernization Milestones:**\n  - **Menelik II:** Founded **Addis Ababa (1886)** (chosen by Empress Taytu around *Fel-Wuha*), Djibouti-Addis Ababa railway (started 1897, reached Addis 1917), **Bank of Abyssinia (1905)**, **Itege Hotel (1907)**, **First European-style Cabinet of Ministers (1907)**, **Menelik II School (1908)**, and **Menelik II Hospital (1910)**.\n  - **Lij Iyasu (r. 1913-1916):** Separated state treasury from the monarch's personal property, abolished the **Quragna system** (chaining accuser and accused together), reformed the **Leba Shay** system, created the **Tirnbulle** municipal police in Addis Ababa and Dire Dawa, audited government accounts, and promoted Muslim-Christian equality.\n  - **Diarchy (Zewditu & Ras Teferi, 1916-1930) & Haile Selassie I (1930):** Ethiopia joined the **League of Nations (1923)**, decreed slave emancipation (1924), promulgated the **1931 First Written Constitution**, trained the **Imperial Bodyguard (*Kebur Zebegna*, 1930)** with Belgian officers, and opened the **Holeta Military Academy (1934)** with Swedish officers.",
+            "om": "• **Atse Tewodros II (1855-1868):** **Gafat** irratti madfii **'Sebastopol'** hojjechiise; lafa bataskaanaa hir'isuu yaaluun EOC waliin walitti bu'e.\n• **Atse Yohannes IV (1872-1889):** **Waliigaltee Liche (1878)** dhaan Menelik mataa gadi qabachiise.\n• **Babal'ina Lafaa Menelik II:** Naannooleen nagaan harka kennatan (fkn: Kistane Gurage, Jimma Abba Jifar II, Leeqaa-Naqamtee) gibira dhaabbataa (**Qurt-Gibbir**) kaffaluun bulchiinsa keessaa eeggatan. Warri ciminaan lolan (**Qabena [Hasan Enjamo]**, **Arssii [Leenjisoo Diigaa — Waraana Azule 1886 fi Aannolee]**, **Harar [Emir Abdullahi & Bakar Waaree — Waraana Calanqoo Jan 6, 1887]**, **Wolayta [Kawo Tona, 1894]**, fi **Kafa [Tato Gaki Sherocho, 1897]**) sirna **Naftegna-Gabbar** fi safara lafaa **Qalad (1909/10)** jalatti kufan!\n• **Haaromsa Lij Iyasu (1913-1916):** Sirna **Quragna** fi **Leba Shay** haqe; poolisii magaalaa (**Tirnbulle**) hundeesse.",
+            "am": "• **አፄ ቴዎድሮስ 2ኛ (1855-1868)፦** በ**ጋፋት** **'ሴባስቶፖል'** መድፍን አሠሩ፤ የቤተ-ክርስቲያን መሬትን ለመቀነስ በመሞከራቸው ከካህናት ጋር ተጋጩ።\n• **አፄ ዮሐንስ 4ኛ (1872-1889)፦** በ**ልቼ ስምምነት (1878)** ምኒልክ *ንጉሠ ነገሥት* የሚለውን ማዕረግ ትቶ ግብር እንዲከፍል አደረጉ።\n• **የምኒልክ 2ኛ የግዛት መስፋፋት፦** በሰላም የገቡ አካባቢዎች (ክስታኔ ጉራጌ፣ ጅማ አባ ጅፋር 2ኛ፣ ሌቃ ነቀምቴ) የውስጥ አስተዳደራቸውን ይዘው ቋሚ ግብር (**ቁርጥ ግብር**) ሲከፍሉ፤ በጦርነት የተዋጉት (**ቀቤና [ሀሰን እንጃሞ]**፣ **አርሲ [ሌንጂሶ ዲጋ — የአዙሌ ጦርነት 1886]**፣ **ሐረር [አሚር አብዱላሂ እና በከር ዋሬ — የጨለንቆ ጦርነት ጥር 6, 1887]**፣ **ወላይታ [ካዎ ጦና፣ 1894]**፣ እና **ካፋ [ታቶ ጋኪ ሼሮቾ፣ 1897]**) በ**ነፍጠኛ-ገባር** እና በ**ቀላድ የመሬት ልኬት (1909/10)** ሥር ወደቁ!\n• **የልጅ ኢያሱ ተሐድሶዎች (1913-1916)፦** **ቁራኛ** እና **ሌባ ሻይ**ን አስቀሩ፤ የከተማ ፖሊስ (**ጥርንቡሌ**) አቋቋሙ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the exact dates and commanders of the 4 decisive battles of Menelik's southern/eastern expansion:\n• **Battle of Embabo (June 6, 1882):** Menelik II vs. Negus Tekle-Haymanot of Gojjam.\n• **Battle of Azule (Sept 6, 1886):** Ras Darge vs. Arssi Oromo (led earlier by Lenjiso Diga).\n• **Battle of Chalanqo (Jan 6, 1887):** Menelik II vs. Emir Abdullahi of Harar & Bakar Ware.\n• **Wolayta (1894, Kawo Tona)** & **Kafa (1897, Tato Gaki Sherocho)**!",
+          "om": "🦅 Furtuu Qormaataa: Waraana 4n babal'ina Menelik yaadadhu: **Imbaaboo (June 6, 1882)**, **Azule (Sept 6, 1886)**, **Calanqoo (Jan 6, 1887)**, **Wolayta (1894)** fi **Kafa (1897)**!",
+          "am": "🦅 የፈተና ቁልፍ፦ የምኒልክ መስፋፋት 4 ወሳኝ ጦርነቶችን አስታውስ፦ **እምባቦ (ሰኔ 6, 1882)**፣ **አዙሌ (መስከረም 6, 1886)**፣ **ጨለንቆ (ጥር 6, 1887)**፣ **ወላይታ (1894)** እና **ካፋ (1897)**!"
+        }
+      },
+      {
+        "lesson_id": "hist_ch6_l3",
+        "title": {
+          "en": "Lesson 3: Major Battles Against Foreign Aggressors (1868-1896) & Italian Occupation (1936-1941)",
+          "om": "Barnoota 3: Waraana Weerartoota Alaa Irratti Geggeeffame (1868-1896) fi Weerara Xaaliyaanii (1936-1941)",
+          "am": "ትምህርት 3፡ የውጭ ወራሪዎችን ለመመከት የተደረጉ ጦርነቶች (1868-1896) እና የጣሊያን ወረራ (1936-1941)"
+        },
+        "real_life_hook": {
+          "en": "From Maqdela (1868), Gundet (1875), Gura (1876), Dogali (1887), and Metemma (1889) to the historic pan-African triumph at the Battle of Adwa (March 1, 1896), Ethiopians defended their sovereignty against British, Egyptian, Mahdist, and Italian aggression—and waged a relentless 5-year patriotic resistance against Benito Mussolini's Fascist occupation (1936-1941)!",
+          "om": "Maqdela (1868), Gundet (1875), Gura (1876), Dogali (1887), fi Metemma (1889) irraa kaasee hanga injifannoo seena-qabeessa Waraana Adwa (1896) fi qabsoo goototaa bara weerara Faashistii Xaaliyaanii (1936-1941) tti ummanni Itoophiyaa birmadummaa biyya isaa tikseera!",
+          "am": "ከመቅደላ (1868)፣ ጉንደት (1875)፣ ጉራ (1876)፣ ዶጋሊ (1887) እና መተማ (1889) እስከ ታሪካዊው የአድዋ ድል (1896) እና የ5 ዓመቱ የአርበኞች ተጋድሎ (1936-1941) ኢትዮጵያውያን የሀገራቸውን ሉዓላዊነት አስከብረዋል!"
+        },
+        "key_points": [
+          {
+            "badge": "🛡️ 6.6 Major Treaties, Battles (1868-1896) & Italian Occupation (1936-1941) (Pages 146–157)",
+            "en": "• **Battle of Maqdela (April 10–13, 1868):** After Queen Victoria failed to answer his 1862 letter, Tewodros II imprisoned British consul **Capt. Charles Cameron** and envoy **Hormuzd Rassam**. A 32,000-strong British force under **Sir Robert Napier** (aided along the route by Dejjazmach Kassa Mercha) defeated Tewodros's commander **Fitawrari Gebriye** at **Aroghe (April 10)**; refusing to surrender, Tewodros committed suicide on **April 13, 1868**.\n• **Battles of Gundet (Nov 16, 1875) & Gura (March 7–9, 1876):** Egyptian ruler **Khedive Ismail Pasha** launched a 3-pronged invasion to control the Nile basin: (1) **Mohammed Rauf Pasha** via Zeila (occupied Harar, 1875-1885); (2) Swiss-born architect of the invasion **Werner Munzinger** via Tajura (killed by Afar forces); and (3) **Col. Arendrup & Arakel Bey** via Massawa. **Emperor Yohannes IV** and **Ras Alula Engida** crushed the Egyptians at **Gundet (1875)** and again at **Gura (1876)**.\n• **Hewett (Adwa) Treaty (June 3, 1884) & Battle of Metemma (March 9, 1889):** Signed by Yohannes IV and British Rear Admiral **William Hewett** to evacuate trapped Egyptian garrisons from Sudan in exchange for restoring Bogos and free transit via Massawa. Resulted in two betrayals/enemies: (1) Britain secretly handed **Massawa to Italy (Feb 1885)** (Ras Alula crushed 500 Italians at **Dogali, Jan 1887**); (2) Mahdist Sudan invaded Gondar (**Battle of Kufit 1885**, **Sar Wuha 1888**), leading to the **Battle of Metemma (March 9, 1889)** where Yohannes IV was mortally wounded.\n• **Wuchale Treaty (May 2, 1889) & Battle of Adwa (March 1, 1896):** Drafted by **Count Pietro Antonelli** and signed with Menelik II. **Article III** (boundary at Mereb) and **Article XVII** caused war: the Amharic version of Art. XVII made Italian diplomatic mediation *optional* (*'may use'*), whereas the Italian version made it *obligatory* (*'must use'*, turning Ethiopia into an Italian protectorate!). Menelik abrogated the treaty in Feb 1893. After victories at **Amba-Alage (Dec 1895, Fitawrari Gebeyehu)** and the **Siege of Mekelle (Jan 1896, designed by Empress Taytu)**, Ethiopians crushed General Baratieri's army at **Adwa (March 1, 1896)**, forcing Italy to recognize Ethiopia's absolute independence in the **Treaty of Addis Ababa (Oct 26, 1896)**.\n• **Fascist Italian Invasion & Occupation (1935-1941):** Using the **subversion** (Corrado Zoli) and **rapprochement** (Guiliano Cora, 1928 treaty) policies and the **Walwal Incident (Dec 5, 1934)** as a pretext, Mussolini invaded on **Oct 3, 1935**. After battles at **Temben**, **Amba Aradom**, **Maychew (March 31, 1936)** in the north and **Qorahe** and **Genale Dorya** in the south, Italians entered Addis Ababa on **May 5, 1936**.\n  - **Italian East Africa (IEA / AOI):** Merged Ethiopia, Eritrea, and Italian Somaliland into **6 regions** (*Eritrea [Asmara], Amhara [Gondar], Oromo & Sidama [Jimma], Harar [Harar], Somalia [Mogadishu], and Addis Ababa/Shewa*), governed successively by **Marshal Badoglio**, **Marshal Graziani**, and the **Duke of Aosta**.\n  - **Liberation (May 5, 1941):** Following Italy's entry into WWII (June 1940), Ethiopian patriots teamed with a 3-pronged British-Allied offensive (**Gen. William Platt** from Sudan into Eritrea, **Col. Sandford & Major Orde Wingate's Gideon Force** with Haile Selassie into Gojjam, and **Gen. Alan Cunningham** from Kenya), liberating Addis Ababa on **May 5, 1941**.",
+            "om": "• **Waraana Maqdela (April 13, 1868):** Waraanni Britain **Robert Napier** dhaan durfamu **Aroghe** irratti **Fitawrari Gebriye** erga mo'atee booda, Atse Tewodros II harka kennuu didee of-ajjeese.\n• **Waraana Gundet (1875) fi Gura (1876):** **Atse Yohannes IV** fi **Ras Alula** weerara Ijipt (**Khedive Ismail Pasha**) rukutanii deebisan.\n• **Waliigaltee Hewett (1884) fi Waraana Metemma (March 9, 1889):** Britain Massawa Xaaliyaaniif kennite (Ras Alula **Dogali 1887** irratti Xaaliyaanii mo'ate); Mahdistoonni Sudaan immoo diina ta'uun **Metemma** irratti Yohannes IV wareegame.\n• **Waliigaltee Wuchale (May 2, 1889) fi Waraana Adwa (1896):** Wal-dhabdeen **Kewwata XVII (17)** (**Amba-Alage**, **Mekelle [Taytu]** fi **Adwa**) fide; **Waliigaltee Finfinnee (1896)** tiin Xaaliyaaniin bilisummaa Itoophiyaa mirkaneessite.\n• **Weerara Faashistii Xaaliyaanii (1935-1941):** Walitti bu'iinsa **Walwal (Dec 5, 1934)** sababa godhachuun weerarte; **Italian East Africa** kutaalee **6** tti qoodde (bulchitoonni: **Badoglio, Graziani, Duke of Aosta**). Caamsaa 5, 1941 qabsoo goototaa fi gargaarsa Britain (**Platt, Gideon Force [Wingate & Sandford], fi Cunningham**) tiin bilisoomte.",
+            "am": "• **የመቅደላ ጦርነት (ሚያዝያ 13, 1868)፦** በ**ሮበርት ናፒየር** የተመራው የእንግሊዝ ጦር በ**አሮጌ** ጦርነት **ፊታውራሪ ገብርዬን** ካሸነፈ በኋላ፣ አፄ ቴዎድሮስ እጅ ላለመስጠት ራሳቸውን ሰውተዋል።\n• **የጉንደት (1875) እና የጉራ (1876) ጦርነቶች፦** **አፄ ዮሐንስ 4ኛ** እና **ራስ አሉላ** የግብፅን (**ከዲቭ ኢስማኢል ፓሻ**) ወረራ ድል አደረጉ።\n• **የሂወት ውል (1884) እና የመተማ ጦርነት (መጋቢት 9, 1889)፦** እንግሊዝ ምጽዋን በድብቅ ለጣሊያን ሰጠች (ራስ አሉላ በ**ዶጋሊ 1887** ጣሊያንን አሸነፈ)፤ የሱዳን ማህዲስቶች ደግሞ በ**መተማ** ጦርነት ከዮሐንስ 4ኛ ጋር ተዋጉ።\n• **የውጫሌ ውል (ግንቦት 2, 1889) እና የአድዋ ጦርነት (1896)፦** የ**አንቀጽ 17** ልዩነት ወደ **አምባላጌ**፣ **መቐለ (እቴጌ ጣይቱ)** እና **አድዋ** ጦርነት አመራ፤ በ**አዲስ አበባ ውል (1896)** ጣሊያን የኢትዮጵያን ሉዓላዊ ነፃነት ተቀበለች።\n• **የፋሺስት ጣሊያን ወረራ (1935-1941)፦** የ**ወልወል ግጭትን (ታኅሣሥ 5, 1934)** ሰበብ አድርጋ ወረረች፤ **የጣሊያን ምሥራቅ አፍሪካን** በ**6 ግዛቶች** ከፈለች (ገዥዎች፦ **ባዶግሊዮ፣ ግራዚያኒ እና ዱክ ኦፍ አኦስታ**)። ግንቦት 5, 1941 በአርበኞች ተጋድሎና በእንግሊዝ ጦር (**ፕላት፣ ጊዲዮን ፎርስ [ዊንጌትና ሳንድፎርድ] እና ካኒንግሀም**) ነፃ ወጣች።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Distinguish Italy's two pre-1935 policies toward Ethiopia: **Subversion** (sowing internal division among regional lords in Tigray, Begemder, Gojjam, and Wallo, led by Eritrean governor **Corrado Zoli**) vs. **Rapprochement** (pretending friendship and signing the 1928 Treaty of Peace and Friendship in Addis Ababa, led by **Guiliano Cora**)!",
+          "om": "🦅 Furtuu Qormaataa: Imaammata Xaaliyaanii lamaan adda baasi: **Subversion** (keessaan qoqqooduu — **Corrado Zoli**) vs. **Rapprochement** (fakkeessanii michooma uumuu — **Guiliano Cora**, waliigaltee 1928)!",
+          "am": "🦅 የፈተና ቁልፍ፦ ሁለቱን የጣሊያን ፖሊሲዎች ለይ፦ **Subversion / የውስጥ መቦርቦር** (መሳፍንትን መከፋፈል — **ኮራዶ ዞሊ**) እና **Rapprochement / የይስሙላ ወዳጅነት** (የ1928ቱ የሰላምና የወዳጅነት ውል — **ጁሊያኖ ኮራ**)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "hist_ch6_m1",
+        "claim": {
+          "en": "Myth: 'In the Wuchale Treaty of 1889, only Article XVII caused disagreement between Ethiopia and Italy, and Lij Iyasu introduced the Quragna and Leba Shay systems.'",
+          "om": "Hubannoo Dogoggoraa: 'Waliigaltee Wuchale (1889) keessatti Kewwata XVII qofatu wal-dhabdee uume; akkasumas Lij Iyasu sirna Quragna fi Leba Shay jalqabsiise.'",
+          "am": "የተሳሳተ ግንዛቤ፡ 'በ1889ኙ የውጫሌ ውል ላይ አለመግባባት የፈጠረው አንቀጽ 17 ብቻ ነበር፤ እንዲሁም ልጅ ኢያሱ የቁራኛና የሌባ ሻይ ሥርዓቶችን አስጀመረ።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): (1) **BOTH Article III** (which legitimized Italian 'effective occupation' toward the Mereb River) **AND Article XVII** (foreign relations / protectorate claim) caused conflict in the Wuchale Treaty! (2) **Lij Iyasu ABOLISHED** the abusive *Quragna* system and reformed/ended the *Leba Shay* system!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) Waliigaltee Wuchale keessatti **Kewwata III** (daangaa) fi **Kewwata XVII** (hariiroo alaa) lamaanuu wal-dhabdee uuman! (2) **Lij Iyasu** sirna **Quragna** fi **Leba Shay** NI HAQE (abolished) malee hin jalqabsiisne!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) በውጫሌ ውል ላይ **አንቀጽ 3** (የድንበር ማካለል) እና **አንቀጽ 17** (የውጭ ግንኙነት) ሁለቱም የግጭት መንስኤ ነበሩ! (2) **ልጅ ኢያሱ** የ**ቁራኛ** እና የ**ሌባ ሻይ** ሥርዓቶችን **አስቀረ (abolished)** እንጂ አላስጀመረም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Gibe States, Battles & Italian East Africa",
+        "prompt": {
+          "en": "(1) Name the 5 Gibe Oromo states and identify the earliest one. (2) State the year and significance of: Dabarki, Maqdela, Gundet, Gura, Embabo, Hewett Treaty, Dogali, Metemma, Wuchale Treaty, and Adwa. (3) Name the 6 administrative regions and 3 successive governors of Italian East Africa (1936-1941).",
+          "om": "(1) Mootummoota Gibe 5n himiitii isa jalqabaa adda baasi. (2) Waggaa fi barbaachisummaa waraana kanaa himi: Dabarki, Maqdela, Gundet, Gura, Imbaaboo, Hewett, Dogali, Metemma, Wuchale, fi Adwa. (3) Kutaalee bulchiinsaa 6n fi bulchitoota 3n Italian East Africa (1936-1941) tarreessi.",
+          "am": "(1) 5ቱን የጊቤ መንግሥታት ጠቅሰህ የመጀመሪያውን ለይ። (2) የእነዚህን ዓመተ ምሕረትና ፋይዳ ግለጽ፦ ደባርቂ፣ መቅደላ፣ ጉንደት፣ ጉራ፣ እምባቦ፣ የሂወት ውል፣ ዶጋሊ፣ መተማ፣ የውጫሌ ውል እና አድዋ። (3) የጣሊያን ምሥራቅ አፍሪካ 6 ግዛቶችንና 3 ገዥዎችን ዘርዝር።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Limmu-Enarya (earliest)**, **Gumaa, Gomma, Jimma, and Gera**.\n(2) **Dabarki (1848)**, **Maqdela (1868)**, **Gundet (1875)**, **Gura (1876)**, **Embabo (1882)**, **Hewett Treaty (1884)**, **Dogali (1887)**, **Metemma (1889)**, **Wuchale Treaty (May 2, 1889)**, **Adwa (March 1, 1896)**.\n(3) **Regions:** Eritrea (Asmara), Amhara (Gondar), Oromo & Sidama (Jimma), Harar (Harar), Somalia (Mogadishu), Addis Ababa/Shewa. **Governors:** Badoglio, Graziani, and Duke of Aosta.",
+          "om": "✅ (1) **Limmuu-Inaaryaa (isa jalqabaa)**, **Guumaa, Gomma, Jimma, fi Geeraa**.\n(2) **Dabarki (1848)**, **Maqdela (1868)**, **Gundet (1875)**, **Gura (1876)**, **Imbaaboo (1882)**, **Hewett (1884)**, **Dogali (1887)**, **Metemma (1889)**, **Wuchale (1889)**, **Adwa (1896)**.\n(3) **Kutaalee 6n:** Eritrea, Amhara, Oromo & Sidama, Harar, Somalia, Addis Ababa/Shewa. **Bulchitoota 3n:** Badoglio, Graziani, Duke of Aosta.",
+          "am": "✅ (1) **ሊሙ-ኢናርያ (የመጀመሪያው)**፣ **ጉማ፣ ጎማ፣ ጅማ እና ጌራ**።\n(2) **ደባርቂ (1848)**፣ **መቅደላ (1868)**፣ **ጉንደት (1875)**፣ **ጉራ (1876)**፣ **እምባቦ (1882)**፣ **ሂወት ውል (1884)**፣ **ዶጋሊ (1887)**፣ **መተማ (1889)**፣ **ውጫሌ ውል (1889)**፣ **አድዋ (1896)**።\n(3) **6ቱ ግዛቶች፦** ኤርትራ፣ አማራ፣ ኦሮሞና ሲዳማ፣ ሐረር፣ ሶማሊያ፣ አዲስ አበባ/ሸዋ። **3ቱ ገዥዎች፦** ባዶግሊዮ፣ ግራዚያኒ እና ዱክ ኦፍ አኦስታ።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

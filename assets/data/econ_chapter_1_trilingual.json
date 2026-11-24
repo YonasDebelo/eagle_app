@@ -1,0 +1,216 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "ECON 1011",
+    "is_free_hook": true,
+    "title": {
+      "en": "Chapter 1: Basics of Economics",
+      "om": "Boqonnaa 1: Bu'uuraalee Ikoonoomiksii (Basics of Economics)",
+      "am": "ምዕራፍ 1፡ የኢኮኖሚክስ መሠረታውያን (Basics of Economics)"
+    },
+    "mission": {
+      "en": "Master the Definition & Rationales of Economics (Adam Smith 1776, Unlimited Wants vs. Scarce Resources), Microeconomics vs. Macroeconomics, Positive vs. Normative Analysis, Inductive vs. Deductive Reasoning, Free vs. Scarce Economic Resources (Land → Rent, Labor → Wage, Capital → Interest, Entrepreneurship → Profit), Scarcity vs. Shortage, Opportunity Cost & the Production Possibilities Frontier (PPF), the 3 Basic Economic Questions, Economic Systems (Capitalist, Command, Mixed), and the 2-Sector & 3-Sector Circular Flow Models.",
+      "om": "Hiika fi Sababoota Ikoonoomiksii (Adam Smith 1776, Fedhii Daangaa Hin Qabnee fi Qabeenya Daangeffamaa), Microeconomics vs. Macroeconomics, Positive vs. Normative, Inductive vs. Deductive, Qabeenya Bilisaa vs. Qabeenya Ikoonoomii 4n (Land, Labor, Capital, Entrepreneurship), Scarcity vs. Shortage, Opportunity Cost fi PPF, Gaaffilee Bu'uuraa 3n, Sirnoota Ikoonoomii (Capitalist, Command, Mixed), fi Circular Flow Model sirriitti hubadhu.",
+      "am": "የኢኮኖሚክስ ትርጉምና መነሻዎችን (አዳም ስሚዝ 1776፣ ገደብ የለሽ ፍላጎትና ውስን ሀብት)፣ ማይክሮ እና ማክሮ ኢኮኖሚክስን፣ Positive እና Normative ትንተናን፣ Inductive እና Deductive አመክንዮን፣ ነፃና ውስን ሀብቶችን (Land, Labor, Capital, Entrepreneurship)፣ Scarcity እና Shortageን፣ Opportunity Cost እና PPFን፣ 3ቱን መሠረታዊ ጥያቄዎች፣ የኢኮኖሚ ሥርዓቶችን እና Circular Flow Modelን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "In Haramaya University's First Semester, Introduction to Economics (Econ 1011) is the flagship course for all Social Science freshmen (while Natural Science freshmen take General Physics)! Chapter 1 accounts for 35% of the HU Economics Midterm Exam—testing Microeconomics vs. Macroeconomics, Positive vs. Normative statements, Scarcity vs. Shortage, calculating per-unit Opportunity Cost along a PPF, why the PPF is concave (Law of Increasing Opportunity Cost due to specialization), the 3 basic economic questions across Capitalist/Command/Mixed systems, and clockwise vs. counter-clockwise flows in the Circular Flow Model!",
+      "om": "Yuunivarsiitii Haramaayaatti seemisteera 1ffaa keessatti barattoota Social Science hundaaf Economics (Econ 1011) koorsii ijoodha! Boqonnaan 1 qormaata Mid keessaa %35 qabata—Micro vs. Macro, Positive vs. Normative, Scarcity vs. Shortage, herrega Opportunity Cost fi boca PPF (concave), sirnoota ikoonoomii 3n, fi kallattii naannawa Circular Flow Model irratti xiyyeeffata!",
+      "am": "በሐረማያ ዩኒቨርሲቲ የመጀመሪያ ሴሚስተር ለሶሻል ሳይንስ ተማሪዎች ኢኮኖሚክስ (Econ 1011) ዋነኛው መለያ ኮርስ ነው! ምዕራፍ 1 በሚድ ፈተና ላይ 35% ድርሻ አለው—Micro vs. Macro፣ Positive vs. Normative፣ Scarcity vs. Shortage፣ የOpportunity Cost ስሌትና የPPF ቅርጽ (concave)፣ 3ቱ የኢኮኖሚ ሥርዓቶች እና የCircular Flow Model አቅጣጫዎች በተደጋጋሚ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏛️",
+        "title_en": "1. Definition, Rationales & Scope: Micro vs. Macro, Positive vs. Normative & Inductive vs. Deductive",
+        "title_om": "1. Hiika, Sababootaa fi Daangaa: Micro vs. Macro, Positive vs. Normative & Inductive vs. Deductive",
+        "title_am": "1. ትርጉምና ወሰን፦ Micro vs. Macro, Positive vs. Normative እና Inductive vs. Deductive"
+      },
+      {
+        "icon": "💎",
+        "title_en": "2. Scarcity vs. Shortage, The 4 Factors of Production & Their Rewards (Wage, Rent, Interest, Profit)",
+        "title_om": "2. Scarcity vs. Shortage, Qabeenya Oomishaa 4n fi Badhaasa Isaanii (Wage, Rent, Interest, Profit)",
+        "title_am": "2. Scarcity እና Shortage፣ 4ቱ የማምረቻ ግብዓቶችና ክፍያዎቻቸው (Wage, Rent, Interest, Profit)"
+      },
+      {
+        "icon": "📉",
+        "title_en": "3. Choice, Opportunity Cost & The Production Possibilities Frontier (PPF / PPC & Asymmetric Growth)",
+        "title_om": "3. Filannoo, Opportunity Cost fi Production Possibilities Frontier (PPF / PPC & Guddina)",
+        "title_am": "3. ምርጫ፣ Opportunity Cost እና Production Possibilities Frontier (PPF / PPC እና እድገት)"
+      },
+      {
+        "icon": "🔄",
+        "title_en": "4. The 3 Basic Economic Questions, 3 Economic Systems & The Circular Flow Model (2 & 3 Sectors)",
+        "title_om": "4. Gaaffilee Ikoonoomii 3n, Sirnoota Ikoonoomii 3n fi Circular Flow Model (Sektara 2 fi 3)",
+        "title_am": "4. 3ቱ መሠረታዊ ጥያቄዎች፣ 3ቱ የኢኮኖሚ ሥርዓቶች እና Circular Flow Model (ባለ 2 እና 3 ሴክተር)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Page 8–9 & Review Workout Q1, Page 20!)",
+      "question": {
+        "en": "In Table 1.1 (Module Page 8), an economy moving from production alternative B (420 metric tons of Food, 500 Computers) to alternative C (320 metric tons of Food, 1000 Computers) produces 500 more computers by giving up 100 metric tons of food. What is the per-unit opportunity cost of producing ONE additional computer, and why is the PPF concave to the origin?",
+        "om": "Gabatee 1.1 (Fuula 8) irratti, ikoonoomiin tokko filannoo B (Food 420, Computer 500) irraa gara C (Food 320, Computer 1000) yeroo ce'u, kompiitaroota 500 dabaluuf nyaata toonii 100 dhiisa. Opportunity cost kompiitara TOKKO oomishuu meeqa? Akkasumas maaliif PPF gara handhuuraatti golbata (concave ta'a)?",
+        "am": "በሰንጠረዥ 1.1 (ገጽ 8) መሠረት፣ አንድ ኢኮኖሚ ከአማራጭ B (420 ቶን ምግብ፣ 500 ኮምፒውተር) ወደ አማራጭ C (320 ቶን ምግብ፣ 1000 ኮምፒውተር) ሲሸጋገር፣ 500 ተጨማሪ ኮምፒውተሮችን ለማምረት 100 ቶን ምግብ ይተዋል። የአንድ ተጨማሪ ኮምፒውተር Opportunity cost ስንት ነው? የPPF ቅርጽስ ለምን ጎበጥ ያለ (concave) ሆነ?"
+      },
+      "options": [
+        "A) 5 metric tons of food per computer; because technology is improving.",
+        "B) 0.2 metric tons of food per computer; because of the Law of Increasing Opportunity Cost (resources are not completely adaptable to alternative uses / specialization effect).",
+        "C) 100 metric tons of food per computer; because of the Law of Diminishing Marginal Utility.",
+        "D) 0.5 metric tons of food per computer; because resources are perfectly adaptable."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Directly from Module Page 8–9:\n1. **Opportunity Cost Formula:**\n   👉 **OC = |Amount of Next Best Alternative Sacrificed| / (Amount of Good Gained)**\n   Moving from B to C: **OC = |320 - 420| / (1000 - 500) = 100 / 500 = 0.2 metric tons of food per computer**!\n2. **Why is the PPF Concave (Bowed-Out)?** Because of the **Law of Increasing Opportunity Cost**, which occurs because economic resources are **not completely adaptable to alternative uses (specialization effect)**!",
+        "om": "✅ Deebii Sirrii: B! Kallattiin Fuula 8–9 moojulii irraa:\n1. **Foormulaa Opportunity Cost:**\n   👉 **OC = (Hanga Wanta Dhiifamee [Sacrificed]) / (Hanga Wanta Argamee [Gained])**\n   B irraa gara C: **OC = |320 - 420| / (1000 - 500) = 100 / 500 = 0.2 metric tons of food per computer**!\n2. **Maaliif PPF Concave Ta'e?** Sababa **Law of Increasing Opportunity Cost** (qabeenyi oomishaa hojii hundaaf wal-qixa mijataa waan hin taaneef / *specialization effect*)!",
+        "am": "✅ ትክክለኛ መልስ፡ B! በቀጥታ ከሞጁሉ ገጽ 8–9፦\n1. **የOpportunity Cost ቀመር፦**\n   👉 **OC = (የተተወው ምርት መጠን [Sacrificed]) / (የተገኘው ምርት መጠን [Gained])**\n   ከB ወደ C፦ **OC = |320 - 420| / (1000 - 500) = 100 / 500 = 0.2 ቶን ምግብ ለአንድ ኮምፒውተር**!\n2. **PPF ለምን Concave (ጎበጥ ያለ) ሆነ?** በ**Law of Increasing Opportunity Cost** ምክንያት (ግብዓቶች ለሁሉም ምርቶች እኩል ብቃት ስለሌላቸው / *specialization effect*)!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "econ_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Definition, Rationales, Scope (Micro vs. Macro) & Methods of Analysis",
+          "om": "Barnoota 1: Hiika, Sababoota, Daangaa (Micro vs. Macro) fi Maloota Xiinxalaa",
+          "am": "ትምህርት 1፡ የኢኮኖሚክስ ትርጉም፣ ወሰን (Micro vs. Macro) እና የትንተና ዘዴዎች"
+        },
+        "real_life_hook": {
+          "en": "📖 From Household Management to Adam Smith (1776): The word *economy* comes from the Greek phrase **'one who manages a household'**. Modern economics as a distinct science began in **1776** when **Adam Smith** (the Father of Economics) published his famous book, ***'An Inquiry into the Nature and Causes of Wealth of Nations'*** (Module Page 1)!",
+          "om": "📖 Jecha Giriikii Irraa Hanga Adam Smith (1776): Jechi *economy* jedhu afaan Giriikii **'kan mana bulchu' (one who manages a household)** jedhu irraa dhufe. Ikoonoomiksiin ammayyaa bara **1776** kitaaba beekamaa **Adam Smith** (Abbaa Ikoonoomiksii), ***'An Inquiry into the Nature and Causes of Wealth of Nations'*** jedhuun eegale (Fuula 1)!",
+          "am": "📖 ከግሪክ ቃል እስከ አዳም ስሚዝ (1776)፦ *Economy* የሚለው ቃል **'ቤተሰብን የሚያስተዳድር' (one who manages a household)** ከሚል የግሪክ ሐረግ የመጣ ነው። ዘመናዊ ኢኮኖሚክስ እንደ ራሱን የቻለ ሳይንስ የተጀመረው የኢኮኖሚክስ አባት በሚባለው **አዳም ስሚዝ (Adam Smith)** በ**1776** በታተመው ***'An Inquiry into the Nature and Causes of Wealth of Nations'*** መጽሐፍ ነው (ገጽ 1)!"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ 1.1–1.2 Historical Perspectives, Formal Definition & The 2 Fundamental Facts",
+            "en": "• **4 Historical Perspectives of Defining Economics (Page 1):** (a) **Wealth definition** (Adam Smith), (b) **Welfare definition** (Alfred Marshall), (c) **Scarcity definition** (Lionel Robbins — most widely accepted!), and (d) **Growth definition** (Paul Samuelson).\n• **Formal Definition:** Economics is a **social science** which studies the **efficient allocation of scarce resources** so as to attain the **maximum fulfillment of unlimited human needs** (a science of **choice**).\n• **The 2 Fundamental Facts (Rationales of Economics — Page 2):**\n  1. **Human (society's) material wants are UNLIMITED.**\n  2. **Economic resources are LIMITED (SCARCE).**",
+            "om": "• **Hiikawwan Ikoonoomiksii 4n (Fuula 1)**: (a) Wealth, (b) Welfare, (c) **Scarcity** (isa fudhatama guddaa qabu!), fi (d) Growth.\n• **Hiika Waliigalaa**: Ikoonoomiksiin saayinsii hawaasaa kan **qabeenya daangeffamaa (scarce resources) karaa gahumsa qabuun (efficiently) qooduun fedhii ilma namaa daangaa hin qabne (unlimited wants) guutuu** qo'atudha.\n• **Dhugaawwan Bu'uuraa 2n (Fuula 2)**: (1) Fedhiin namaa daangaa hin qabu; (2) Qabeenyi ikoonoomii daangeffamaadha (scarce).",
+            "am": "• **4ቱ የኢኮኖሚክስ ትርጉም አመለካከቶች (ገጽ 1)**፦ (a) Wealth፣ (b) Welfare፣ (c) **Scarcity** (በስፋት ተቀባይነት ያለው!) እና (d) Growth።\n• **መደበኛ ትርጉም**፦ ኢኮኖሚክስ **ውስን የሆኑ ሀብቶችን (scarce resources) በብቃት (efficiently) በመደልደል ገደብ የለሽ የሰው ልጅ ፍላጎቶችን (unlimited human needs) በከፍተኛ ደረጃ ማርካትን** የሚያጠና የማኅበራዊ ሳይንስ ዘርፍ ነው።\n• **2ቱ መሠረታዊ እውነታዎች (ገጽ 2)**፦ (1) የሰው ልጅ ቁሳዊ ፍላጎት ገደብ የለሽ ነው፤ (2) የኢኮኖሚ ሀብቶች ውስን (scarce) ናቸው።"
+          },
+          {
+            "badge": "🔬 1.3.1–1.3.3 Microeconomics vs. Macroeconomics, Positive vs. Normative & Reasoning",
+            "en": "• **Microeconomics vs. Macroeconomics (Table on Page 3):**\n  1. **Microeconomics ('Price Theory'):** Studies **individual decision-making units** (households, firms, specific markets/industries).\n     - *Central problem:* **Price determination and allocation of resources** (solving 'what, how, and for whom to produce').\n     - *Main tools:* Demand and supply of **particular commodities and factors**.\n     - *Examples:* Individual income, price of coffee, a single firm's output, household saving.\n  2. **Macroeconomics ('Income & Employment Theory'):** Studies the **economy as a whole and its aggregates**.\n     - *Central problem:* **Determination of the level of national income and employment** (full employment of resources).\n     - *Main tools:* **Aggregate demand (AD) and aggregate supply (AS)** of the entire economy.\n     - *Examples:* National income (GDP/GNP), general price level (inflation), national unemployment, aggregate saving.\n• **Positive vs. Normative Analysis (Page 4):**\n  1. **Positive Economics:** Analyzes **facts** and describes the world **as it is** (*'What was, what is, or what will be?'*). Objective, value-free, and **can be tested/verified by looking into facts** (e.g., *'The current inflation rate in Ethiopia is 12%'*).\n  2. **Normative Economics:** Evaluates outcomes based on **value judgments** (*'What ought to be / should be?'*). Subjective matter of opinion that **cannot be proved or rejected with facts**—disagreements are **solved by voting** (e.g., *'The poor should pay no taxes'*, *'Females ought to be given job opportunities'*).\n• **Inductive vs. Deductive Reasoning (Page 4–5):**\n  1. **Inductive Reasoning:** Moves from **particular facts to general theory** (*Specific → General*; Steps: 1. Select problem → 2. Collect/classify/analyze data → 3. Establish cause-and-effect theory).\n  2. **Deductive Reasoning:** Moves from **general assumptions/axioms to particular conclusions** (*General → Specific*; Steps: 1. Problem identification → 2. Specify assumptions → 3. Formulate hypotheses → 4. Test validity against facts).",
+            "om": "• **Microeconomics vs. Macroeconomics (Gabatee Fuula 3)**:\n  - **Microeconomics**: Dhaabbilee fi namoota dhuunfaa (households, firms, Gatii oomisha tokkoo, Demand & Supply dhuunfaa) qo'ata.\n  - **Macroeconomics**: Ikoonoomii biyyaa waliigalaa (National income/GDP, Inflation, Unemployment, Aggregate Demand & Supply) qo'ata.\n• **Positive vs. Normative Economics (Fuula 4)**:\n  - **Positive**: Dhugaa jiru (*'What was / is / will be?'*) ibsa; ragaadhaan mirkanaa'uu danda'a (fkn: *'Inflation Itoophiyaa %12 dha'*).\n  - **Normative**: Yaada dhuunfaa (*'What ought to be / should be?'*) ibsa; ragaadhaan hin mirkanaa'u, wal-dhabdeen **sagaleedhaan (by voting)** hiikama (fkn: *'Hiyyeeyyiin gibira kaffaluu hin qaban'*).\n• **Inductive vs. Deductive Reasoning (Fuula 5)**:\n  - **Inductive**: Dhugaa murtaa'aa irraa gara ti'oorii waliigalaatti (*Particular → General*).\n  - **Deductive**: Ti'oorii waliigalaa irraa gara murtaa'aatti (*General → Particular*).",
+            "am": "• **Microeconomics እና Macroeconomics (ሰንጠረዥ ገጽ 3)**፦\n  - **Microeconomics**፦ ነጠላ የኢኮኖሚ አካላትን (households, firms, የአንድ ምርት ዋጋ አወሳሰን፣ የነጠላ ምርት Demand & Supply) ያጠናል።\n  - **Macroeconomics**፦ አጠቃላይ የሀገሪቱን ኢኮኖሚ (National income/GDP, የዋጋ ግሽበት/Inflation, ሥራ አጥነት/Unemployment, Aggregate Demand & Supply) ያጠናል።\n• **Positive እና Normative Economics (ገጽ 4)**፦\n  - **Positive**፦ ተጨባጭ እውነታን (*'What was / is / will be?'*) ይገልጻል፤ በማስረጃ ይረጋገጣል (ምሳሌ፦ *'የኢትዮጵያ የዋጋ ግሽበት 12% ነው'*)።\n  - **Normative**፦ የግል አስተያየትንና የእሴት ዳኝነትን (*'What ought to be / should be?'*) ይገልጻል፤ አለመግባባት **በድምፅ ብልጫ (by voting)** ይፈታል (ምሳሌ፦ *'ድሆች ግብር መክፈል የለባቸውም'*)።\n• **Inductive እና Deductive Reasoning (ገጽ 5)**፦\n  - **Inductive**፦ ከዝርዝር እውነታዎች ወደ አጠቃላይ ንድፈ-ሐሳብ (*Particular → General*)።\n  - **Deductive**፦ ከአጠቃላይ መነሻ ሐሳብ ወደ ዝርዝር ድምዳሜ (*General → Particular*)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Spot **Normative statements** in 2 seconds by looking for value-judgment trigger words: **'should', 'ought to', 'must', 'fair', 'unfair', 'good', 'bad', 'deserves'**! If a sentence states a number or cause-and-effect claim (even if the number is factually wrong, like *'Ethiopia's inflation rate is 2%'*), it is STILL a **Positive statement** because it can be checked against data!",
+          "om": "🦅 Furtuu Qormaataa: Hima **Normative** jechoota **'should', 'ought to', 'fair', 'good/bad'** jedhaniin adda baasi! Himni lakkoofsa ykn hariiroo sababaa-fi-bu'aa himu (dogoggora ta'ullee) ragaadhaan mirkanaa'uu waan danda'uuf **Positive statement** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ **Normative** ዓረፍተ ነገሮችን **'should', 'ought to', 'አለበት', 'ይገባል'** በሚሉ ቃላት ወዲያውኑ ለይ! ቁጥር ወይም የምክንያትና ውጤት ግንኙነት የሚገልጽ ዓረፍተ ነገር (ቁጥሩ የተሳሳተ ቢሆንም እንኳ) በማስረጃ ሊረጋገጥ ስለሚችል **Positive statement** ነው!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch1_l2",
+        "title": {
+          "en": "Lesson 2: Scarcity vs. Shortage & The 4 Categories of Economic Resources",
+          "om": "Barnoota 2: Scarcity vs. Shortage fi Gosoota Qabeenya Ikoonoomii 4n",
+          "am": "ትምህርት 2፡ Scarcity እና Shortage እና 4ቱ የኢኮኖሚ ሀብት (Factors of Production) ምድቦች"
+        },
+        "real_life_hook": {
+          "en": "🌬️ Is Air Always a 'Free Resource', and How Does Scarcity Differ From Shortage? (Module Page 6 & Review Q6, Page 19):\n1. **Free vs. Economic Resource:** A resource is **free** if the amount available is greater than what people desire **at zero price** (e.g., sunshine, or clean air in nature). However, around polluted big cities where clean, unpolluted air is less than what people want at zero price (requiring air purifiers or regulation), **clean air becomes a SCARCE (economic) resource** (Review Q6, Page 19)!\n2. **Scarcity vs. Shortage (Page 6):**\n   • **Scarcity:** Amount available is less than what people want **at ZERO price**—it is a **universal and everlasting** problem for all societies!\n   • **Shortage:** People are unable to get the amount they want **at the PREVAILING (ongoing) market price** ($Q_d > Q_s$)—it is a **specific and short-term (temporary)** market problem eliminated by price adjustment!",
+          "om": "🌬️ Qilleensi Yeroo Hunda 'Free Resource' Dhaa? Scarcity fi Shortage Maaliin Adda Ba'u? (Fuula 6 & Fuula 19 Q6):\n1. **Free vs. Scarce Resource**: Qabeenyi tokko **gatii zeeroo (zero price)** irratti fedhii namaa ol yoo jiraate *free resource* jedhama (fkn: ifa aduu). Magaalota gurguddoo faalaman keessatti garuu qilleensi qulqulluun gatii zeeroo irratti gahaa waan hin taaneef **scarce (economic) resource** ta'a!\n2. **Scarcity vs. Shortage (Fuula 6)**:\n   • **Scarcity**: Gatii **ZEEROO (zero price)** irratti qabeenyi fedhii namaa gadi ta'uu — rakkoo **addunyaalessaa fi yeroo hundaa (universal & everlasting)** ti!\n   • **Shortage**: Gatii **GABAA AMMAA (prevailing price)** irratti oomishni dhabamuu ($Q_d > Q_s$) — rakkoo **yeroo gabaabaa (temporary)** kan sirreeffama gatiitiin furamudha!",
+          "am": "🌬️ አየር ሁልጊዜ 'Free Resource' ነው? Scarcity እና Shortageስ በምን ይለያያሉ? (ገጽ 6 & ገጽ 19 Q6)፦\n1. **Free vs. Scarce Resource**፦ አንድ ሀብት **በዜሮ ዋጋ (at zero price)** ከሰዎች ፍላጎት በላይ ከተገኘ *Free resource* ይባላል (ለምሳሌ፦ የፀሐይ ብርሃን)። ነገር ግን የአየር ብክለት ባለባቸው ትላልቅ ከተሞች ውስጥ ንጹሕ አየር በዜሮ ዋጋ በበቂ ሁኔታ ስለማይገኝ **Scarce (economic) resource** ይሆናል!\n2. **Scarcity እና Shortage (ገጽ 6)**፦\n   • **Scarcity**፦ **በዜሮ ዋጋ (at zero price)** ያለው ሀብት ከፍላጎት ማነስ — **ዓለም አቀፋዊና ዘላለማዊ (universal & everlasting)** ችግር ነው!\n   • **Shortage**፦ **በወቅቱ የገበያ ዋጋ (at prevailing price)** ተፈላጊው መጠን ከአቅርቦት መብለጥ ($Q_d > Q_s$) — በዋጋ መስተካከል የሚፈታ **ጊዜያዊ (temporary)** የገበያ ችግር ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "💎 1.4 The 4 Categories of Economic Resources (Factors of Production) & Their Rewards (Page 6)",
+            "en": "1. **Labour:** Physical as well as mental efforts of human beings used in production and distribution (manual, intellectual, skilled). **Reward: Wage (or Salary)**.\n2. **Land:** All natural resources or free gifts of nature usable in production (fertile soil, minerals, forests, water, wild animals). **Reward: Rent**.\n3. **Capital:** All **manufactured (man-made) inputs** used to produce other goods and services (machinery, equipment, buildings, intermediate goods, transport & communication infrastructure). *Warning: Money/financial capital by itself is NOT an economic resource in production unless used to buy physical capital!* **Reward: Interest**.\n4. **Entrepreneurship:** Special human talent that **(i) organizes** the other three factors, **(ii) makes basic business policy decisions**, **(iii) introduces new inventions/technologies**, **(iv) looks for new business opportunities**, and **(v) takes the risk of making losses**. **Reward: Profit**.",
+            "om": "• **Qabeenya Ikoonoomii (Factors of Production) 4n fi Badhaasa Isaanii (Fuula 6)**:\n  1. **Labour (Humna Namaa — qaamaa fi sammuu):** Badhaasni isaa = **Wage (Mindaa)**.\n  2. **Land (Qabeenya Uumamaa — lafa, albuuda, bishaan, bosona):** Badhaasni isaa = **Rent (Kiraa)**.\n  3. **Capital (Meeshaalee Nam-tolchee oomishaaf oolan — maashinii, gamoo):** Badhaasni isaa = **Interest (Dhala)**.\n  4. **Entrepreneurship (Ogummaa qindeessuu, kalaqa haaraa fi risk fudhachuu):** Badhaasni isaa = **Profit (Bu'aa)**!",
+            "am": "• **4ቱ የማምረቻ ግብዓቶች (Factors of Production) እና ክፍያዎቻቸው (ገጽ 6)**፦\n  1. **Labour (የሰው ጉልበት — አካላዊና አእምሯዊ ጥረት)፦** ክፍያው = **Wage (ደመወዝ)**።\n  2. **Land (ተፈጥሯዊ ሀብቶች — መሬት፣ ማዕድናት፣ ደን፣ ውኃ)፦** ክፍያው = **Rent (ኪራይ)**።\n  3. **Capital (ሰው ሠራሽ የማምረቻ መሣሪያዎች — ማሽኖች፣ ሕንፃዎች፣ መሠረተ ልማት)፦** ክፍያው = **Interest (ወለድ)**።\n  4. **Entrepreneurship (ሌሎቹን ግብዓቶች የማቀናጀት፣ አዲስ ፈጠራ የማስተዋወቅና ሪስክ የመውሰድ ክህሎት)፦** ክፍያው = **Profit (ትርፍ)**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the exact causal chain on Module Page 7:\n**Scarcity → Limited resource → Limited output → Might not satisfy all our wants → Choice → Choice involves cost → Opportunity Cost!**",
+          "om": "🦅 Furtuu Qormaataa (Fuula 7): **Scarcity → Limited resource → Limited output → Choice → Opportunity Cost!**",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 7)፦ **Scarcity → Limited resource → Limited output → Choice → Opportunity Cost!**"
+        }
+      },
+      {
+        "lesson_id": "econ_ch1_l3",
+        "title": {
+          "en": "Lesson 3: Opportunity Cost & The Production Possibilities Frontier (PPF / PPC)",
+          "om": "Barnoota 3: Opportunity Cost fi Production Possibilities Frontier (PPF / PPC)",
+          "am": "ትምህርት 3፡ Opportunity Cost እና Production Possibilities Frontier (PPF / PPC)"
+        },
+        "real_life_hook": {
+          "en": "📊 Solving the Chapter 1 Review Workout Table on Page 20:\nLook at the PPF table on Page 20 for Good X (0, 2, 4, 6 million tons) and Good Y (100, 90, 60, 20 million tons):\n• **From A (0, 100) to B (2, 90):** OC of X = |90 - 100| / (2 - 0) = 10 / 2 = **5 units of Y per unit of X**.\n• **From B (2, 90) to C (4, 60):** OC of X = |60 - 90| / (4 - 2) = 30 / 2 = **15 units of Y per unit of X**.\n• **From C (4, 60) to D (6, 20):** OC of X = |20 - 60| / (6 - 4) = 40 / 2 = **20 units of Y per unit of X**.\nNotice the trend: **5 → 15 → 20**! This exhibits the **Law of Increasing Opportunity Cost**!",
+          "om": "📊 Furmaata Workout Boqonnaa 1 (Fuula 20): Gabatee Good X (0, 2, 4, 6) fi Good Y (100, 90, 60, 20) irratti Opportunity Cost Good X:\n• **A → B:** |90 - 100| / (2 - 0) = **5 units of Y**.\n• **B → C:** |60 - 90| / (4 - 2) = **15 units of Y**.\n• **C → D:** |20 - 60| / (6 - 4) = **20 units of Y**.\nAdeemsi **5 → 15 → 20** kun **Law of Increasing Opportunity Cost** agarsiisa!",
+          "am": "📊 የምዕራፍ 1 Workout ጥያቄ መፍትሔ (ገጽ 20)፦ በGood X (0, 2, 4, 6) እና Good Y (100, 90, 60, 20) ሰንጠረዥ ላይ የGood X Opportunity Cost፦\n• **ከA → B፦** |90 - 100| / (2 - 0) = **5 የY አሃዶች**።\n• **ከB → C፦** |60 - 90| / (4 - 2) = **15 የY አሃዶች**።\n• **ከC → D፦** |20 - 60| / (6 - 4) = **20 የY አሃዶች**።\nይህ **5 → 15 → 20** እድገት **Law of Increasing Opportunity Cost**ን ያሳያል!"
+        },
+        "key_points": [
+          {
+            "badge": "📉 1.4 Opportunity Cost & The 5 Assumptions of the PPF (Page 7–10)",
+            "en": "• **Opportunity Cost (Page 7):** The amount or value of the **next best alternative** that must be sacrificed (forgone) in order to obtain one more unit of a product. *(Warning: It is the value of the SINGLE next-best alternative, NOT the sum of all alternatives! And it is measured in **goods and services**, not money costs!).*\n• **5 Assumptions of the PPF / PPC (Page 7–8):**\n  1. Quantity and quality of economic resources are **fixed** during the year.\n  2. Only **two broad classes of output** are produced.\n  3. The economy operates at **full employment and full production (efficiency)**.\n  4. **Technology is fixed** (does not change during the year).\n  5. **Specialization:** Some inputs are better adapted to producing one good than the other.\n• **Interpreting Points on, inside, and outside the PPF (Figure 1.1, Page 8):**\n  - **Points ON the PPF (A, B, C, D, E):** **Attainable and Efficient** (full employment).\n  - **Points INSIDE / BELOW the PPF (Point Q):** **Attainable but INEFFICIENT** (unemployment or underutilized resources).\n  - **Points OUTSIDE / BEYOND the PPF (Point R):** **UNATTAINABLE** given current resources and technology (illustrates **scarcity**!).\n• **Economic Growth & Asymmetric Growth (Figure 1.2 & 1.3, Page 9–10):**\n  - **Outward Shift of the Entire PPF:** Caused by (1) an increase in the **quantity and/or quality of economic resources**, or (2) **advances in technology** in both sectors.\n  - **Asymmetric Growth (Figure 1.3):** If technology/productivity improves ONLY in Food (Y-axis), only the vertical intercept shifts up; if it improves ONLY in Computers (X-axis), only the horizontal intercept shifts right!",
+            "om": "• **Opportunity Cost (Fuula 7)**: Gatii filannoo **isa itti aanuuf filatamaa TOKΚΟ (next best alternative)** kan dhiifameeti (ida'ama filannoowwan hundaa MITI!).\n• **Tilmaama PPF 5n (Fuula 7–8)**: (1) Qabeenyi dhaabbataadha, (2) Oomisha gosa 2 qofa, (3) Full employment/efficiency, (4) Teeknooloojiin dhaabbataadha, (5) Specialization.\n• **Tuqaalee PPF Irratti (Fakkii 1.1, Fuula 8)**:\n  - **PPF IRRA (A–E):** Attainable & **Efficient**.\n  - **PPF KEESSA (Point Q):** Attainable garuu **Inefficient** (hoji-dhabdummaa).\n  - **PPF ALA (Point R):** **Unattainable** (scarcity agarsiisa).\n• **Guddina Ikoonoomii (Economic Growth — Fuula 9)**: Qabeenyi ykn teeknooloojiin yeroo guddatu PPF gara **alaatti (outward)** siqa!",
+            "am": "• **Opportunity Cost (ገጽ 7)**፦ አንድ ተጨማሪ ምርት ለማግኘት የሚተወው **ቀጣዩ ምርጥ አማራጭ (next best alternative)** ዋጋ ነው (የሁሉም አማራጮች ድምር አይደለም!)።\n• **5ቱ የPPF ታሳቢዎች (ገጽ 7–8)**፦ (1) የሀብት መጠንና ጥራት ቋሚ ነው፣ (2) 2 ምርቶች ብቻ ይመረታሉ፣ (3) Full employment/efficiency፣ (4) ቴክኖሎጂ ቋሚ ነው፣ (5) Specialization።\n• **በPPF ላይ ያሉ ነጥቦች ትርጉም (ምስል 1.1፣ ገጽ 8)**፦\n  - **በPPF መስመር ላይ (A–E)፦** Attainable & **Efficient**።\n  - **ከPPF ውስጥ (Point Q)፦** Attainable ነገር ግን **Inefficient** (ሥራ አጥነት)።\n  - **ከPPF ውጭ (Point R)፦** **Unattainable** (Scarcityን ያሳያል)።\n• **የኢኮኖሚ እድገት (ገጽ 9)**፦ የሀብት መጠን/ጥራት ወይም ቴክኖሎጂ ሲያድግ PPF **ወደ ውጭ (outward)** ይሰፋል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Page 12 T/F Q5): Does moving from an inefficient point **inside** the PPF (Point Q) to an efficient point **on** the PPF (Point B) represent *economic growth*? **NO (FALSE)!** That is simply reducing unemployment / increasing efficiency! **Economic growth** is represented ONLY by an **outward shift of the entire PPF**!",
+          "om": "🦅 Furtuu Qormaataa: Tuqaa PPF keessa jiru (Q) irraa gara tuqaa PPF irra jiruutti (B) siquun *efficiency* dabaluu agarsiisa malee *economic growth* MITI! **Economic growth** kan agarsiisu **outward shift of the PPF** qofaadha!",
+          "am": "🦅 የፈተና ቁልፍ፦ ከPPF ውስጥ (Q) ወደ መስመሩ ላይ (B) መንቀሳቀስ የውጤታማነት (*efficiency*) መጨመርን እንጂ የኢኮኖሚ እድገትን (*economic growth*) አያሳይም! **Economic growth** የሚገለጸው የPPF መስመር **ወደ ውጭ ሲሰፋ (outward shift)** ብቻ ነው!"
+        }
+      },
+      {
+        "lesson_id": "econ_ch1_l4",
+        "title": {
+          "en": "Lesson 4: Basic Economic Questions, Economic Systems & The Circular Flow Model",
+          "om": "Barnoota 4: Gaaffilee Bu'uuraa 3n, Sirnoota Ikoonoomii 3n fi Circular Flow Model",
+          "am": "ትምህርት 4፡ 3ቱ መሠረታዊ ጥያቄዎች፣ የኢኮኖሚ ሥርዓቶች እና Circular Flow Model"
+        },
+        "real_life_hook": {
+          "en": "🔄 Clockwise vs. Anti-Clockwise in the Haramaya Circular Flow Diagram (Module Figure 1.4, Page 16–17):\nLook closely at how your module defines the two directions in Figure 1.4:\n• **CLOCKWISE Direction (Real Flow):** Flow of **economic resources (inputs: labour, land, capital)** from Households to Firms through the Factor Market, and **final goods and services (outputs)** from Firms to Households through the Product Market!\n• **ANTI-CLOCKWISE Direction (Money / Birr Flow):** Flow of **Birr**—**Consumption Spending** from Households becoming **Revenue** for Firms in the Product Market, and **Wages, Rent, and Interest** paid by Firms becoming **Income** for Households in the Factor Market!",
+          "om": "🔄 Kallattii Clockwise vs. Anti-Clockwise Circular Flow Model Keessatti (Fakkii 1.4, Fuula 16–17):\n• **Kallattii Clockwise (Real Flow):** Yaa'a **qabeenya oomishaa (inputs)** Households irraa gara Firms (Factor Market keessaan) fi **oomishaalee/tajaajiloota (goods & services)** Firms irraa gara Households (Product Market keessaan)!\n• **Kallattii Anti-Clockwise (Money / Birr Flow):** Yaa'a **Maallaqaa (Birr)**—**Spending/Revenue** Product Market keessatti, fi **Wages, Rent, Interest / Income** Factor Market keessatti!",
+          "am": "🔄 በCircular Flow Model ውስጥ የClockwise እና Anti-Clockwise አቅጣጫዎች (ምስል 1.4፣ ገጽ 16–17)፦\n• **በሰዓት አቆጣጠር አቅጣጫ / Clockwise (Real Flow)፦** የ**ማምረቻ ግብዓቶች (inputs)** ከHouseholds ወደ Firms (በFactor Market በኩል) እና የ**ምርቶችና አገልግሎቶች (goods & services)** ከFirms ወደ Households (በProduct Market በኩል) ፍሰት!\n• **በተቃራኒ ሰዓት አቆጣጠር / Anti-Clockwise (Money / Birr Flow)፦** የ**ገንዘብ (Birr)** ፍሰት—በProduct Market ውስጥ **Spending/Revenue**፣ በFactor Market ውስጥ ደግሞ **Wages, Rent, Interest / Income**!"
+        },
+        "key_points": [
+          {
+            "badge": "❓ 1.5–1.6 The 3 Basic Economic Questions & 3 Economic Systems (Page 10–15)",
+            "en": "• **The 3 Basic Economic Questions (Common to ALL Economic Systems — Page 10–11):**\n  1. **What to Produce? (Problem of Allocation of Resources):** Which goods/services and in what quantities (consumption vs. capital goods, civil vs. military, necessities vs. luxuries).\n  2. **How to Produce? (Problem of Choice of Technique):** Choosing between **labour-intensive** (more labour relative to capital—best for labour-abundant developing nations) vs. **capital-intensive** (more capital relative to labour) techniques.\n  3. **For Whom to Produce? (Problem of Distribution of National Product):** How output is distributed among members of society.\n• **The 3 Economic Systems (Pages 11–15):**\n  1. **Capitalist Economy (Free Market / Laissez-Faire — Emerged mid-19th century):**\n     - *Features:* Private property rights, **consumer sovereignty** (freedom of choice), profit motive, competition, **price mechanism (invisible hand)**, minimal government role (defense & law/order), self-interest.\n     - *Disadvantages:* Income inequality, unbalanced regional growth, exploitation of labour, **negative externalities** (e.g., pollution suffered by a third party).\n     - *Imperial Regime in Ethiopia (Pre-1974):* Feudal-capitalist / market-oriented system.\n  2. **Command Economy (Socialistic / Centrally Planned Economy):**\n     - *Features:* **Collective (state) ownership** of all means of production, **central economic planning**, strong government control, maximum social welfare, relative equality of income.\n     - *Disadvantages:* No automatic price mechanism, **lack of incentives** for hard work/efficiency, loss of economic freedom, **red-tapism** (bureaucratic delay).\n     - *Derg Regime in Ethiopia (1974–1991):* Command / socialist economy.\n  3. **Mixed Economy (Co-existence of Public & Private Sectors):**\n     - Strategic/heavy industries, power, and defense in the **public sector**; consumer goods and small-scale industries in the **private sector**. Uses progressive taxation, subsidies, and economic planning alongside the price mechanism.\n     - *Post-1991 Ethiopia (EPRDF / Current):* Mixed economy.",
+            "om": "• **Gaaffilee Ikoonoomii Bu'uuraa 3n (Fuula 10–11)**:\n  1. **What to produce?** (Problem of allocation of resources)\n  2. **How to produce?** (Problem of choice of technique: **Labour-intensive** vs. **Capital-intensive**)\n  3. **For whom to produce?** (Problem of distribution of national product).\n• **Sirnoota Ikoonoomii 3n (Fuula 11–15)**:\n  1. **Capitalist (Free Market / Laissez-faire):** Qabeenya dhuunfaa, *consumer sovereignty*, *profit motive*, *price mechanism*; rakkoo isaa: wal-caalmaa galii fi *negative externalities* (faalama qilleensaa).\n  2. **Command (Socialist):** Qabeenya mootummaa/ummataa (*collective ownership*), *central planning*; rakkoo isaa: kaka'umsi hojii dhabamuu fi *red-tapism* (sirna Dargii 1974–1991).\n  3. **Mixed Economy:** Sektarri mootummaa fi dhuunfaa waliin hojjetu (Itoophiyaa bara 1991 boodaa).",
+            "am": "• **3ቱ መሠረታዊ የኢኮኖሚ ጥያቄዎች (ገጽ 10–11)**፦\n  1. **ምን ይመረት? (What to produce?)** — የሀብት ድልድል ችግር (allocation of resources)።\n  2. **እንዴት ይመረት? (How to produce?)** — የቴክኒክ ምርጫ ችግር (**Labour-intensive** ወይስ **Capital-intensive**)።\n  3. **ለማን ይመረት? (For whom to produce?)** — የምርት ክፍፍል ችግር (distribution of national product)።\n• **3ቱ የኢኮኖሚ ሥርዓቶች (ገጽ 11–15)**፦\n  1. **Capitalist (Free Market / Laissez-faire)፦** የግል ንብረት መብት፣ *consumer sovereignty*, *profit motive*, *price mechanism*፤ ጉዳቱ፦ የገቢ አለመመጣጠንና *negative externalities* (ብክለት)።\n  2. **Command (Socialist)፦** የመንግሥት/የጋራ ባለቤትነት (*collective ownership*)፣ ማዕከላዊ ፕላን (*central planning*)፤ ጉዳቱ፦ የተነሳሽነት ማጣትና ቢሮክራሲ/*red-tapism* (የደርግ ዘመን 1974–1991)።\n  3. **Mixed Economy፦** የመንግሥትና የግል ሴክተሮች ጥምረት (ከ1991 ወዲህ ያለው የኢትዮጵያ ሥርዓት)።"
+          },
+          {
+            "badge": "🔄 1.7 Decision-Making Units & The 2-Sector and 3-Sector Circular Flow Models (Page 15–18)",
+            "en": "• **3 Decision-Making Units in a Closed Economy:**\n  1. **Households:** Own and **sell factors of production** (land, labour, capital) in the **Factor Market**, and **buy goods and services** in the **Product Market**.\n  2. **Firms:** **Buy/hire factors of production** in the **Factor Market**, and **produce and sell goods and services** in the **Product Market**.\n  3. **Government (Added in the 3-Sector Model — Figure 1.5, Page 18):**\n     - Collects **Taxes** from both Households and Firms (main source of government revenue).\n     - Provides **Public Goods & Services** to both Households and Firms.\n     - Provides **Subsidies** to Firms and **Income Support (Transfer Payments)** to Households.\n     - Buys goods and services in the **Product Market** (Government expenditure) and hires factors of production in the **Factor Market** (making payments to households).",
+            "om": "• **Qaamolee Murtoo Kennan 3n (Closed Economy — Fuula 15–18)**:\n  1. **Households:** **Factor Market** irratti qabeenya oomishaa (land, labour, capital) gurguru; **Product Market** irraa immoo oomishaalee bitatu.\n  2. **Firms:** **Factor Market** irraa qabeenya oomishaa bitatu; **Product Market** irratti oomisha gurguru.\n  3. **Government (3-Sector Model):** Households fi Firms irraa **Gibira (Taxes)** funaana; **Firms'f Subsidy**, **Households'f Income Support** kenna; gabaa lamaan irraayyuu ni bitata!",
+            "am": "• **በዝግ ኢኮኖሚ (Closed Economy) ውስጥ ያሉ 3ቱ ውሳኔ ሰጪ አካላት (ገጽ 15–18)**፦\n  1. **Households (ቤተሰቦች)፦** በ**Factor Market** የማምረቻ ግብዓቶችን (land, labour, capital) ይሸጣሉ፤ በ**Product Market** ደግሞ ምርቶችን ይገዛሉ።\n  2. **Firms (ድርጅቶች)፦** በ**Factor Market** ግብዓቶችን ይገዛሉ/ይቀጥራሉ፤ በ**Product Market** ደግሞ ምርቶችን ይሸጣሉ።\n  3. **Government (መንግሥት — በ3-Sector Model)፦** ከHouseholds እና Firms **ግብር (Taxes)** ይሰበስባል፤ ለFirms **ድጎማ (Subsidy)**፣ ለHouseholds ደግሞ **የገቢ ድጋፍ (Income Support)** ይሰጣል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What is a **Negative Externality** in a Capitalist Economy (Page 12)?\nIt is the **harm, cost, or inconvenience suffered by a third party** because of actions by others (such as factory pollution harming nearby residents who are neither buyers nor sellers of the factory's product)!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 12): **Negative Externality** jechuun miidhaa ykn baasii gocha qaama biraatiin **qaama sadaffaa (third party)** irra gahuudha (fkn: faalama warshaa)!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 12)፦ **Negative Externality** ማለት በአንድ አካል ድርጊት ምክንያት በ**ሦስተኛ ወገን (third party)** ላይ የሚደርስ ጉዳት ወይም ወጪ ነው (ለምሳሌ፦ የፋብሪካ ብክለት)!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "econ_ch1_m1",
+        "claim": {
+          "en": "Myth #1: 'The opportunity cost of attending university is the sum of all the other things you could have done instead (working + traveling + starting a business), and scarcity can be eliminated if prices rise high enough.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Opportunity cost yuunivarsiitii galuu ida'ama wantoota biraa hojjechuu dandeessu hundaati; akkasumas gatiin yoo ol-ka'e scarcity'n ni bada.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ዩኒቨርሲቲ የመግባት Opportunity cost በምትኩ ልታደርጋቸው ትችል የነበሩ አማራጮች ሁሉ ድምር ነው፤ እንዲሁም ዋጋ ከጨመረ Scarcity ይጠፋል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Tested directly on Page 13 T/F Q4 & Page 9 Short Answer Q5!\n1. **Opportunity cost** is the value of the **SINGLE next-best alternative** forgone—NEVER the sum of all alternatives (since you could only have done one alternative at a time)!\n2. Rising prices eliminate a temporary market **shortage**, but **scarcity** is a universal, permanent condition (defined at **zero price**) that can NEVER be eliminated by price changes!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): (1) **Opportunity cost** gatii filannoo isa itti aanu **TOKKO (single next-best alternative)** qofaati malee ida'ama hundaa miti! (2) Gatiin ol-ka'uun **shortage** yeroo gabaabaa balleessa malee, **scarcity** (kan gatii zeeroo irratti madaalamu) tasuma balleessuu HIN danda'u!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ (1) **Opportunity cost** የተተወው **አንድ ቀጣይ ምርጥ አማራጭ (single next-best alternative)** ዋጋ ብቻ እንጂ የሁሉም አማራጮች ድምር አይደለም! (2) የዋጋ መጨመር ጊዜያዊ የገበያ እጥረትን (**shortage**) ያስወግዳል እንጂ ዘላለማዊውን **scarcity** (በዜሮ ዋጋ የሚለካውን) በፍጹም አያጠፋም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Factors of Production, PPF & Economic Systems",
+        "prompt": {
+          "en": "(1) State the 4 economic resources and their rewards. (2) What causes the PPF to be concave vs. shift outward? (3) How does a capitalist economy answer 'What, How, and For Whom to produce'?",
+          "om": "(1) Qabeenya ikoonoomii 4n fi badhaasa isaanii himi. (2) Maaltu PPF concave taasisa? Maaltu gara alaatti siqsa? (3) Capitalist economy gaaffilee 'What, How, fi For Whom' akkamitti deebisa?",
+          "am": "(1) 4ቱን የኢኮኖሚ ሀብቶችና ክፍያዎቻቸውን ጥቀስ። (2) PPFን Concave የሚያደርገውና ወደ ውጭ የሚያሰፋው ምንድን ነው? (3) የካፒታሊስት ኢኮኖሚ 3ቱን መሠረታዊ ጥያቄዎች እንዴት ይመልሳል?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Labour → Wage**, **Land → Rent**, **Capital → Interest**, **Entrepreneurship → Profit**.\n(2) **Concave shape:** Law of Increasing Opportunity Cost (specialization of inputs); **Outward shift:** Increase in quantity/quality of resources or technological advancement.\n(3) **What:** Consumer demand (**consumer sovereignty**); **How:** Producers minimizing cost to maximize profit; **For Whom:** Purchasing power (income) of consumers.",
+          "om": "✅ (1) **Labour → Wage**, **Land → Rent**, **Capital → Interest**, **Entrepreneurship → Profit**.\n(2) **Concave:** Law of Increasing Opportunity Cost; **Outward shift:** Guddina qabeenyaa ykn teeknooloojii.\n(3) **What:** Fedhii maamiltootaa (*consumer sovereignty*); **How:** Baasii xiqqeessuun bu'aa guddisuu; **For Whom:** Humna bitachuu (*purchasing power*).",
+          "am": "✅ (1) **Labour → Wage**, **Land → Rent**, **Capital → Interest**, **Entrepreneurship → Profit**።\n(2) **Concave፦** Law of Increasing Opportunity Cost፤ **Outward shift፦** የሀብት ወይም የቴክኖሎጂ እድገት።\n(3) **What፦** የሸማቾች ፍላጎት (*consumer sovereignty*)፤ **How፦** አምራቾች ወጪን በመቀነስ ትርፍ ማሳደግ፤ **For Whom፦** የሸማቾች የመግዛት አቅም (*purchasing power*)።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

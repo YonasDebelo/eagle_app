@@ -1,0 +1,228 @@
+{
+  "chapter": {
+    "chapter_number": 8,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 8: Intra-Personal and Interpersonal Skills",
+      "om": "Boqonnaa 8: Dandeettiiwwan Keessoo Ofii fi Waliinii (Intra-Personal & Interpersonal Skills)",
+      "am": "ምዕራፍ 8፡ ውስጣዊ እና የእርስ በርስ ክህሎቶች (Intra-Personal & Interpersonal Skills)"
+    },
+    "mission": {
+      "en": "Master Self-Concept (Gecas), Self-Awareness, Self-Esteem (Competency-based vs. Virtue-based), Self-Confidence (vs. Courage), Self-Control, Anger Management, Emotional Intelligence (3 Skills & 5 Domains), Stress (3 Stressors: Catastrophes, Significant Life Changes, Daily Hassles), Coping (Problem-Focused vs. Emotion-Focused), Resilience (APA), Critical vs. Creative Thinking, and Problem Solving (Well-Defined vs. Ill-Defined + 7 Steps).",
+      "om": "Self-Concept, Self-Awareness, Self-Esteem (Competency vs. Virtue), Self-Confidence (vs. Courage), Self-Control, Anger Management, Emotional Intelligence, Stress (Sababoota 3n fi Maloota 2n: Problem-Focused vs. Emotion-Focused), Resilience, Critical vs. Creative Thinking, fi Problem Solving (Well-Defined vs. Ill-Defined + Tarkaanfii 7n) sirriitti hubadhu.",
+      "am": "Self-Concept፣ Self-Awareness፣ Self-Esteem፣ Self-Confidence (ከCourage ጋር ያለው ልዩነት)፣ Self-Control፣ Anger Management፣ Emotional Intelligence፣ Stress (3ቱ መንስኤዎችና 2ቱ የመቋቋሚያ ዘዴዎች)፣ Resilience፣ Critical vs. Creative Thinking እና Problem Solving በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 8 is the largest and most concept-dense Life Skills chapter in the module! From distinguishing Confidence (the known) vs. Courage (the unknown), to Problem-Focused vs. Emotion-Focused coping with stress, and Analytic/Convergent Critical Thinking vs. Generative/Divergent Creative Thinking, this chapter is packed with Haramaya Final Exam questions.",
+      "om": "Boqonnaan 8 boqonnaalee Life Skills keessaa isa guddaa fi qormaata Final Yuunivarsiitii Haramaayaa irratti baay'inaan gaafatamudha! Garaagarummaa Confidence fi Courage, Problem-Focused fi Emotion-Focused coping, akkasumas Critical fi Creative Thinking of-eeggannoon qo'adhu.",
+      "am": "ምዕራፍ 8 በሕይወት ክህሎት ክፍሎች ውስጥ ትልቁና በሐረማያ ፋይናል ፈተና ላይ በብዛት የሚጠየቅ ምዕራፍ ነው! በConfidence እና Courage፣ በProblem-Focused እና Emotion-Focused coping፣ እንዲሁም በCritical እና Creative Thinking መካከል ያሉትን ልዩነቶች በሚገባ ያዝ።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🪞",
+        "title_en": "1. Self-Concept, Self-Awareness, Self-Esteem (2 Bases) & Self-Confidence vs. Courage",
+        "title_om": "1. Self-Concept, Self-Awareness, Self-Esteem fi Self-Confidence vs. Courage",
+        "title_am": "1. Self-Concept, Self-Awareness, Self-Esteem እና Self-Confidence vs. Courage"
+      },
+      {
+        "icon": "🧘",
+        "title_en": "2. Self-Control, Anger Management & Emotional Intelligence (3 Skills / 5 Domains)",
+        "title_om": "2. Self-Control, Anger Management fi Emotional Intelligence",
+        "title_am": "2. Self-Control, Anger Management እና Emotional Intelligence"
+      },
+      {
+        "icon": "⚡",
+        "title_en": "3. Stress (3 Stressors), Coping (Problem vs. Emotion-Focused) & Resilience",
+        "title_om": "3. Stress (Sababoota 3n), Coping (Problem vs. Emotion-Focused) fi Resilience",
+        "title_am": "3. Stress (3ቱ መንስኤዎች)፣ Coping (Problem vs. Emotion-Focused) እና Resilience"
+      },
+      {
+        "icon": "💡",
+        "title_en": "4. Critical vs. Creative Thinking Matrix & Problem Solving (Well vs. Ill-Defined + 7 Steps)",
+        "title_om": "4. Critical vs. Creative Thinking fi Problem Solving (Well vs. Ill-Defined + Tarkaanfii 7n)",
+        "title_am": "4. Critical vs. Creative Thinking እና Problem Solving (Well vs. Ill-Defined + 7 ደረጃዎች)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final Exam Classic)",
+      "question": {
+        "en": "In Section 8.2 of the module (Page 81–82), how does the author distinguish between Self-Confidence and Courage using the example of diving from a height of 10 meters?",
+        "om": "Kutaa 8.2 moojulii (Fuula 81–82) keessatti fakkeenya meetira 10 ol irraa bishaanitti utaaluu fayyadamuun garaagarummaan Self-Confidence fi Courage akkamiin ibsame?",
+        "am": "በሞጁሉ ክፍል 8.2 (ገጽ 81–82) ላይ ከ10 ሜትር ከፍታ የመዝለል ምሳሌን በመጠቀም በSelf-Confidence እና በCourage መካከል ያለው ልዩነት እንዴት ተገልጿል?"
+      },
+      "options": [
+        "A) Self-confidence and courage are 100% identical with no difference.",
+        "B) Confidence operates in the realm of the KNOWN, whereas courage operates in the realm of the UNKNOWN, uncertain, and fearsome.",
+        "C) Courage operates only in familiar tasks, while confidence operates only in terrifying tasks.",
+        "D) Confidence is a nobler attribute than courage."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Look at Page 81–82: 'In the absence of confidence, courage takes over. Confidence operates in the realm of the KNOWN, whereas courage in that of the UNKNOWN, the uncertain, and the fearsome... Courage is a nobler attribute than confidence because it requires greater strength'!",
+        "om": "✅ Deebii Sirrii: B! Fuula 81–82 irratti: 'Confidence wanta BEEKAMU (realm of the known) keessatti hojjeta; Courage (gootummaan) garuu wanta HIN BEEKAMNE, shakkisiisaa fi sodaachisaa (realm of the unknown) keessatti hojjeta!'",
+        "am": "✅ ትክክለኛ መልስ፡ B! በገጽ 81–82 ላይ፦ 'Confidence በሚታወቀው መስክ (realm of the known) ሲሠራ፣ Courage (ድፍረት) ግን በማይታወቀው፣ አጠራጣሪና አስፈሪ በሆነው መስክ (realm of the unknown) ውስጥ ይሠራል!' ተብሎ ተገልጿል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch8_l1",
+        "title": {
+          "en": "Lesson 1: Self-Concept, Self-Awareness, Self-Esteem & Self-Confidence",
+          "om": "Barnoota 1: Self-Concept, Self-Awareness, Self-Esteem fi Self-Confidence",
+          "am": "ትምህርት 1፡ Self-Concept, Self-Awareness, Self-Esteem እና Self-Confidence"
+        },
+        "real_life_hook": {
+          "en": "🤿 Diving From 10 Meters (Module Page 82): You cannot have **Self-Confidence** diving from a 10-meter board until you first have the **Courage** to jump into the unknown for the very first time! Once you succeed, that experience builds confidence in the known!",
+          "om": "🤿 Meetira 10 Irraa Utaaluu (Fuula 82): Yeroo jalqabaatiif meetira 10 irraa utaaluuf **Courage** (gootummaa wanta hin beekamnee) gaafata; erga milkooftee booda immoo **Self-Confidence** (ofitti amanamummaa wanta beekamuu) horatta!",
+          "am": "🤿 ከ10 ሜትር ከፍታ መዝለል (ገጽ 82)፦ ለመጀመሪያ ጊዜ ከ10 ሜትር ከፍታ ለመዝለል **Courage** (ድፍረት) ይጠይቃል፤ አንድ ጊዜ ከተሳካልህ በኋላ ግን **Self-Confidence** (በሚታወቅ ነገር ላይ በራስ መተማመን) ይፈጥራል!"
+        },
+        "key_points": [
+          {
+            "badge": "🪞 8.1 Self-Concept (Gecas, 1982) vs. Self-Awareness",
+            "en": "• Self-Concept (Gecas, 1982): The concept an individual has of himself/herself as a physical, social, and spiritual/moral being.\n  - Features: Totality of ideas a person holds about the self; includes past, present, and FUTURE selves; multi-dimensional (academics, gender roles, racial identity); relatively permanent but changes with life experience; guides actions and motivations.\n• Self-Awareness: Having a clear perception of your personality—including strengths, weaknesses, thoughts, beliefs, motivation, and emotions. Allows understanding other people's attitudes and responses to you (built via mindfulness, listening, taking feedback, and looking at oneself objectively).",
+            "om": "• Self-Concept (Gecas, 1982): Yaada waliigalaa namni tokko akka qaamaatti, hawaasummaatti fi hafuura/naamusaatti ofii isaatiif qabu (past, present, fi future selves ni dabalata).\n• Self-Awareness: Cimina, hanqina, yaada, amantii fi miira ofii ifatti hubachuu.",
+            "am": "• Self-Concept (Gecas, 1982)፦ አንድ ግለሰብ እንደ አካላዊ፣ ማኅበራዊና መንፈሳዊ/ሞራላዊ ፍጡር ስለ ራሱ ያለው አጠቃላይ ጽንሰ-ሐሳብ (የگذشتهውን፣ የአሁኑንና የወደፊቱን ማንነት ያካትታል)።\n• Self-Awareness፦ የራስን ጥንካሬ፣ ድክመት፣ ሐሳብና ስሜት በግልጽ መረዳት።"
+          },
+          {
+            "badge": "💎 8.2 Self-Esteem (2 Subdivision Bases) vs. Self-Confidence (vs. Courage)",
+            "en": "• Self-Esteem (from Latin 'aestimare' = 'to appraise, value, rate, weigh, estimate'): Our cognitive and emotional appraisal/evaluation of our own worth.\n  - Two Subdivisions of Self-Esteem (Page 81):\n    (a) Competency-Based Self-Esteem: Tied to effective performance, power, or efficacy (associated with self-attribution and social comparison).\n    (b) Virtue-Based Self-Esteem (Self-Worth): Grounded in norms and values of moral/interpersonal conduct (justice, reciprocity, honor — formed via reflected appraisal).\n• Self-Confidence (from Latin 'fidere' = 'to trust'): To trust in oneself and one's ability/aptitude to engage successfully with the world.\n• Self-Confidence vs. Courage (Page 81–82):\n  - Confidence operates in the realm of the KNOWN.\n  - Courage takes over in the absence of confidence and operates in the realm of the UNKNOWN, uncertain, and fearsome (Courage is a nobler attribute!).",
+            "om": "• Self-Esteem (Laatiinii 'aestimare' = 'madaaluu/gatii kennuu'): Madaallii gatii ofiif kenninu. Kutaalee 2 qaba:\n  (a) Competency-based self-esteem: Gahumsa hojii (effective performance) irratti hundaa'a.\n  (b) Virtue-based self-esteem (Self-worth): Naamusaa fi duudhaa (haqa, kabaja) irratti hundaa'a.\n• Self-Confidence (Laatiinii 'fidere' = 'amanuu'): Dandeettii ofii irratti amanuu (wanta BEEKAMU keessatti hojjeta) vs. **Courage** (wanta HIN BEEKAMNE keessatti hojjeta).",
+            "am": "• Self-Esteem (ከላቲን 'aestimare' = 'መገምገም/ዋጋ መስጠት')፦ ለራሳችን የምንሰጠው ግምት። በ2 ይከፈላል፦\n  (a) Competency-based self-esteem፦ በውጤታማ አፈጻጸምና ብቃት ላይ የተመሠረተ።\n  (b) Virtue-based self-esteem (Self-worth)፦ በሞራልና በሥነ-ምግባር እሴቶች (ፍትሕ፣ ክብር) ላይ የተመሠረተ።\n• Self-Confidence (ከላቲን 'fidere' = 'ማመን')፦ በሚታወቀው መስክ (known) በራስ ችሎታ መተማመን ሲሆን፣ **Courage** ደግሞ በማይታወቀውና አስፈሪው መስክ (unknown) ውስጥ ይሠራል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Latin roots & distinctions:\n• *Aestimare* (to appraise/value) = **Self-Esteem** (Competency-based vs. Virtue-based).\n• *Fidere* (to trust) = **Self-Confidence** (Realm of the Known vs. **Courage** = Realm of the Unknown)!",
+          "om": "🦅 Furtuu Qormaataa:\n• *Aestimare* = **Self-Esteem** | *Fidere* = **Self-Confidence**.\n• Known = **Confidence** | Unknown = **Courage**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• *Aestimare* = **Self-Esteem** | *Fidere* = **Self-Confidence**።\n• የሚታወቅ (Known) = **Confidence** | የማይታወቅ (Unknown) = **Courage**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch8_l2",
+        "title": {
+          "en": "Lesson 2: Self-Control, Anger Management & Emotional Intelligence",
+          "om": "Barnoota 2: Self-Control, Anger Management fi Emotional Intelligence",
+          "am": "ትምህርት 2፡ ራስን መቆጣጠር፣ ንዴትን መቆጣጠር እና የስሜት ብልህነት"
+        },
+        "real_life_hook": {
+          "en": "🔋 Why Is Self-Control Like a Battery? (Module Page 82–83): Researchers found that exercising self-control is taxing—we have a **limited ability** to regulate ourselves! If you waste all your self-control resources on unimportant tasks, you will have less capacity left for important long-term goals!",
+          "om": "🔋 Self-Control Akka Baatirii Ti! (Fuula 82–83): Qorannoon akka agarsiisutti dandeettiin of-to'achuu keenya **daangaa qaba (limited ability)**! Humna of-to'achuu keenya wantoota xixiqqoo hin barbaachisne irratti yoo fixne, galma gurguddaaf humna dhabna!",
+          "am": "🔋 ራስን መቆጣጠር እንደ ባትሪ ነው! (ገጽ 82–83)፦ ጥናቶች እንደሚያሳዩት ራስን የመቆጣጠር አቅማችን ውስን (limited) ነው! ይህን አቅም በማይጠቅሙ ጥቃቅን ነገሮች ላይ ከጨረስነው ለዋና ዋና ግቦቻችን አቅም ያጥረናል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧘 8.3 Self-Control & 8.4 Anger Management",
+            "en": "• Self-Control: Achieved by refraining from actions we like (immediate rewards) and instead performing actions we prefer not to do as a means of achieving a LONG-TERM GOAL. (Note: Self-control resources are limited and taxing!).\n• Anger: A state of emotion where a person is irritated by a block of interests, loss of possession, or threats to personality. Dwelling on anger builds into blind RAGE where clear thinking is lost.\n• Key Anger Management Techniques (Page 83–84):\n  - Recognize anger as a signal of VULNERABILITY (feeling devalued).\n  - Do NOT trust your judgment when angry (anger magnifies only negative aspects).\n  - Focus on improving and repairing rather than blaming.\n  - Strive to understand others' perspectives and remember your deepest values.\n  - Know your physical/mental resources (anger spikes when tired, hungry, sick, or overwhelmed).",
+            "om": "• Self-Control: Galma yeroo dheeraa (long-term goal) bira ga'uuf jecha fedhii battalaa dhiisanii waan barbaachisaa hojjechuu.\n• Anger (Aarii): Miira yeroo faayidaan namaaukkaamamu, qabeenyi dhabamu ykn eenyummaan tuqamu uumamu.\n• Maloota Aarii To'achuu: Aariin mallattoo miidhamuu (vulnerability) ta'uu hubachuu; yeroo aaran murtii ofii amanuu dhiisuu; komachuu (blaming) dhiisanii furmaata irratti xiyyeeffachuu.",
+            "am": "• Self-Control (ራስን መቆጣጠር)፦ የረጅም ጊዜ ግብን (long-term goal) ለማሳካት ሲባል ጊዜያዊ ደስታን በመተው መሥራት ያለብንን ማከናወን።\n• Anger (ንዴት)፦ ጥቅም ሲነካ፣ ንብረት ሲጠፋ ወይም ስብዕና ሲደፈር የሚፈጠር ስሜት።\n• ንዴትን የመቆጣጠሪያ ዘዴዎች፦ ንዴት የተጋላጭነት (vulnerability) ምልክት መሆኑን መረዳት፤ በንዴት ጊዜ የራስን ፍርድ አለማመን፤ ከመውቀስ ይልቅ በማስተካከል ላይ ማተኮር።"
+          },
+          {
+            "badge": "❤️ 8.5 Emotional Intelligence (EI): 3 Core Skills & 5 Domains",
+            "en": "• Definition: The ability to identify, assess, and manage one's own emotions, as well as the emotions of others and groups.\n• The 3 Core Skills of Emotional Intelligence (Page 84–85):\n  1. Emotional Awareness: Ability to identify and name one's own emotions.\n  2. Harnessing Emotions: Ability to apply emotions to tasks like thinking and problem solving.\n  3. Managing Emotions: Regulating one's own emotions when necessary and helping others do the same.\n• The 5 Generic Domains of Emotional Intelligence (Page 85):\n  - 3 Personal Competences: (1) Self-awareness, (2) Self-regulation, (3) Self-motivation.\n  - 2 Social Competences: (4) Social awareness, (5) Social skills.",
+            "om": "• Emotional Intelligence (EI): Dandeettii miira ofii fi miira namoota biroo adda baasuu, madaaluu fi to'achuu.\n• Dandeettiiwwan EI 3n: (1) Emotional awareness (miira ofii beekuu), (2) Miira gara yaaduu fi rakkoo hiikuutti oolchuu, (3) Miira ofii fi kan namootaa to'achuu.\n• Dameewwan EI 5n (Fuula 85):\n  - Personal Competences (3): Self-awareness, Self-regulation, Self-motivation.\n  - Social Competences (2): Social awareness, Social skills.",
+            "am": "• Emotional Intelligence (የስሜት ብልህነት)፦ የራስንና የሌሎችን ስሜት የመለየት፣ የመመዘንና የመቆጣጠር ችሎታ።\n• 3ቱ የEI ክህሎቶች፦ (1) Emotional awareness (ስሜትን መለየት)፣ (2) ስሜትን ለማሰብና ለችግር አፈታት መጠቀም፣ (3) የራስንና የሌሎችን ስሜት መቆጣጠር።\n• 5ቱ የEI መስኮች (ገጽ 85)፦\n  - ግላዊ ብቃቶች (3)፦ Self-awareness, Self-regulation, Self-motivation።\n  - ማኅበራዊ ብቃቶች (2)፦ Social awareness, Social skills።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: The 5 Domains of Emotional Intelligence split into **3 Personal Competences** (Self-awareness, Self-regulation, Self-motivation) + **2 Social Competences** (Social awareness, Social skills)!",
+          "om": "🦅 Furtuu Qormaataa: Dameewwan EI 5n = **Personal Competences 3** + **Social Competences 2**!",
+          "am": "🦅 የፈተና ቁልፍ፦ 5ቱ የEI መስኮች = **3 ግላዊ ብቃቶች (Personal)** + **2 ማኅበራዊ ብቃቶች (Social)**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch8_l3",
+        "title": {
+          "en": "Lesson 3: Stress (3 Stressors), Coping Strategies & Resilience",
+          "om": "Barnoota 3: Dhiphina (Stress), Maloota Dandamachuu (Coping) fi Resilience",
+          "am": "ትምህርት 3፡ ውጥረት (Stress)፣ የመቋቋሚያ ዘዴዎች (Coping) እና Resilience"
+        },
+        "real_life_hook": {
+          "en": "📚 Behind on Readings: Party or Study? (Module Page 87): If you are stressed because you fell behind in a course and you go out to party to clear your mind, that is **Emotion-Focused Coping** (non-adaptive here). If you sit down and catch up on the reading directly, that is **Problem-Focused Coping**!",
+          "om": "📚 Dubbisa Barnootaa Irratti Duubatti Hafuu (Fuula 87): Dubbisa daree irratti duubatti haftee yeroo dhiphattu, irraanfachuuf bashannana yoo deemte **Emotion-Focused Coping** dha. Kallattiin taa'anii dubbisuun rakkoo sana furuun immoo **Problem-Focused Coping** dha!",
+          "am": "📚 በትምህርት ንባብ ወደኋላ መቅረት (ገጽ 87)፦ በንባብ ወደኋላ ቀርተህ ስትጨነቅ፣ ጭንቀቱን ለመርሳት ወደ ጭፈራ ብትሄድ **Emotion-Focused Coping** ነው። ቁጭ ብለህ በማንበብ ችግሩን በቀጥታ ብትፈታው ግን **Problem-Focused Coping** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "⚡ 8.6 Stress & The 3 Categories of Stressors",
+            "en": "• Definition of Stress: (1) The psychological perception of pressure, and (2) the body's response to it across multiple systems (metabolism, muscles, memory). Prolonged stress causes heart disease, diabetes, anxiety, and depression.\n• The 3 Categories of Stressors (Page 86):\n  1. Catastrophes: Unpredictable, large-scale events that nearly everyone appraises as threatening (wars, earthquakes, floods).\n  2. Significant Life Changes: Major personal transitions (death of a loved one, loss of a job, leaving home for college, marriage, divorce).\n  3. Daily Hassles / Daily Life Events: Everyday annoyances (rush hour traffic, aggravating housemates/dormmates, long lines, too many tasks, obnoxious cell phone talkers)—often the MOST significant source of cumulative stress!",
+            "om": "• Stress: Hubannoo dhiphina sammuu fi deebii qaamni kennu.\n• Sababoota Dhiphinaa 3n (3 Categories of Stressors — Fuula 86):\n  1. Catastrophes: Balaawwan gurguddoo hin eegamne (waraana, kirkira lafaa).\n  2. Significant Life Changes: Jijjiirama jireenyaa gurguddoo (du'a firaa, hojii dhabuu, mana barumsaatiif maatii irraa adda ba'uu, fuudhaa fi heeruma).\n  3. Daily Hassles: Rakkoolee xixiqqoo guyyuu (dhiphina tiraafikaa, hiriyoota doormii nama aarsan, hiriira dheeraa).",
+            "am": "• Stress (ውጥረት)፦ የጫና ግንዛቤና የሰውነት ምላሽ።\n• 3ቱ የውጥረት መንስኤዎች (3 Categories of Stressors — ገጽ 86)፦\n  1. Catastrophes፦ ድንገተኛና ሰፊ አደጋዎች (ጦርነት፣ የተፈጥሮ አደጋ)።\n  2. Significant Life Changes፦ ከባድ የሕይወት ለውጦች (የወዳጅ ሞት፣ ሥራ ማጣት፣ ከቤተሰብ መለየት፣ ጋብቻና ፍቺ)።\n  3. Daily Hassles፦ የዕለት ተዕለት ጥቃቅን ጭንቀቶች (የትራፊክ መጨናነቅ፣ አስቸጋሪ የዶርም ጓደኞች፣ ረጅም ሰልፍ)።"
+          },
+          {
+            "badge": "🛡️ Coping With Stress (2 Ways) & Resilience (APA Definition)",
+            "en": "• Two Ways of Coping With Stress (Page 86–87):\n  1. Problem-Focused Coping: Used when we feel a sense of CONTROL over a situation and can change the circumstances or ourselves—addressing the stressor DIRECTLY (e.g., talking directly to a friend to resolve a fight, or catching up on class reading).\n  2. Emotion-Focused Coping: Used when we CANNOT handle the problem or believe we cannot change the situation—addressing our emotional needs instead (e.g., reaching out to other friends for comfort).\n• Resilience (APA Definition — Page 87): The process of adapting well in the face of adversity, trauma, tragedy, threats, or significant sources of stress—'bouncing back' from difficult experiences at least as strong as before.\n  - Key Fact: Resilience is NOT a fixed trait people either have or don't have; it involves behaviors, thoughts, and actions (optimism, viewing failure as helpful feedback) that can be LEARNED and developed in anyone!",
+            "om": "• Maloota Stress Dandamachuu 2n (Coping Strategies):\n  1. Problem-Focused Coping: Yeroo haala sana jijjiiruu dandeenyu (sense of control) rakkoo sana KALLATTIIN furuu.\n  2. Emotion-Focused Coping: Yeroo haala sana jijjiiruu HIN dandeenye miira keenya tasgabbeessuu.\n• Resilience (Hiika APA — Fuula 87): Rakkoo, miidhaa fi kufaatii keessaa 'deebi'anii ka'uu' ('bouncing back'). Resilience amala dhalootaa qofa osoo hin taane waan BARATAMUU fi guddifamuu danda'udha!",
+            "am": "• 2ቱ የውጥረት መቋቋሚያ ዘዴዎች (Coping Strategies)፦\n  1. Problem-Focused Coping፦ ሁኔታውን መቀየር እንደምንችል ሲሰማን ችግሩን በቀጥታ መፍታት።\n  2. Emotion-Focused Coping፦ ሁኔታውን መቀየር የማንችል ሲሆን ስሜታችንን በማረጋጋት ላይ ማተኮር።\n• Resilience (የAPA ትርጉም — ገጽ 87)፦ ከከባድ ፈተናና ውድቀት በኋላ ጠንክሮ የመነሳት ('bouncing back') ሂደት። Resilience ማንኛውም ሰው ሊማረውና ሊያዳብረው የሚችል ክህሎት ነው!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Situation controllable / direct action = **Problem-Focused Coping**.\n• Situation uncontrollable / managing feelings = **Emotion-Focused Coping**.\n• 'Bouncing back' from adversity = **Resilience**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Rakkoo kallattiin furuu = **Problem-Focused**.\n• Miira tasgabbeessuu = **Emotion-Focused**.\n• 'Bouncing back' = **Resilience**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• ችግሩን በቀጥታ መፍታት = **Problem-Focused**።\n• ስሜትን ማረጋጋት = **Emotion-Focused**።\n• 'Bouncing back' = **Resilience**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch8_l4",
+        "title": {
+          "en": "Lesson 4: Critical vs. Creative Thinking & Problem Solving (Well vs. Ill-Defined)",
+          "om": "Barnoota 4: Critical vs. Creative Thinking fi Problem Solving",
+          "am": "ትምህርት 4፡ ሂሳዊና የፈጠራ አስተሳሰብ እና ችግር መፍታት"
+        },
+        "real_life_hook": {
+          "en": "🧮 Simultaneous Equations vs. Choosing a Life Partner (Module Page 90): Calculating a simple simultaneous math equation is a **Well-Defined Problem** (clear goal, clear path, clear rules). Deciding whom to marry is an **Ill-Defined Problem** (no single clear formula or path)!",
+          "om": "🧮 Herrega vs. Hiriyaa Gaa'elaa Filachuu (Fuula 90): Herrega simultaneous equation hojjechuun **Well-Defined Problem** dha (galmii fi karaan isaa ifaadha). Nama fuudhan/heeruman filachuun garuu **Ill-Defined Problem** dha (karaa ifaa tokko hin qabu)!",
+          "am": "🧮 የሒሳብ እኩልታ እና የትዳር አጋር መምረጥ (ገጽ 90)፦ የሒሳብ እኩልታን መሥራት **Well-Defined Problem** (ግቡና መንገዱ ግልጽ የሆነ) ሲሆን፣ የትዳር አጋር መምረጥ ግን **Ill-Defined Problem** (ግልጽ የሆነ አንድ ቀመር የሌለው) ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "💡 8.7 Critical Thinking vs. Creative Thinking Comparison Matrix (Page 89–90)",
+            "en": "• Critical Thinking (Analytic / Evaluating within a framework) vs. Creative Thinking (Generative / Imaginative):\n  - Analytic (Critical) vs. Generative (Creative)\n  - Convergent (Critical) vs. Divergent (Creative)\n  - Vertical (Critical) vs. Lateral (Creative)\n  - Probability (Critical) vs. Possibility (Creative)\n  - Judgment (Critical) vs. Suspended judgment (Creative)\n  - Hypothesis testing (Critical) vs. Hypothesis forming (Creative)\n  - Objective (Critical) vs. Subjective (Creative)\n  - The answer (Critical) vs. An answer (Creative)\n  - Closed (Critical) vs. Open-ended (Creative)\n  - Linear (Critical) vs. Associative (Creative)\n  - Reasoning / Logic / 'Yes but' (Critical) vs. Speculating / Intuition / 'Yes and' (Creative)!",
+            "om": "• Walbira Qabiinsa Critical Thinking vs. Creative Thinking (Fuula 89–90):\n  - Critical = Analytic, Convergent, Vertical, Probability, Judgment, Hypothesis testing, Objective, Closed, Linear, Logic, 'Yes but'.\n  - Creative = Generative, Divergent, Lateral, Possibility, Suspended judgment, Hypothesis forming, Subjective, Open-ended, Associative, Intuition, 'Yes and'!",
+            "am": "• የCritical Thinking እና Creative Thinking ንጽጽር (ገጽ 89–90)፦\n  - Critical = Analytic, Convergent, Vertical, Probability, Judgment, Hypothesis testing, Objective, Closed, Linear, Logic, 'Yes but'።\n  - Creative = Generative, Divergent, Lateral, Possibility, Suspended judgment, Hypothesis forming, Subjective, Open-ended, Associative, Intuition, 'Yes and'!"
+          },
+          {
+            "badge": "🛠️ 8.8 Problem Solving (Well-Defined vs. Ill-Defined, 7 Steps) & Decision-Making",
+            "en": "• Two Classes of Problems (Page 90):\n  1. Well-Defined Problems: Goals, path to solution, and obstacles are clear based on given information (e.g., solving a simultaneous equation).\n  2. Ill-Defined Problems: Lack a clear problem statement or clear path to solution (e.g., finding a life partner).\n• The 7 Sequential Steps in Problem Solving (Page 91):\n  Step 1: Recognize or identify the problem.\n  Step 2: Define and represent the problem mentally.\n  Step 3: Develop solution strategy alternatives and select the best one.\n  Step 4: Organize knowledge about the problem and avail necessary resources.\n  Step 5: Allocate mental and physical resources for solving the problem.\n  Step 6: Monitor progress toward the goal.\n  Step 7: Evaluate the solution for accuracy.\n• Decision-Making: A selection process where one of two or more possible solutions is chosen to reach a desired goal.",
+            "om": "• Gosoota Rakkoo 2 (Fuula 90):\n  1. Well-Defined Problems: Galmii fi karaan furmaataa ifaa kan ta'e (fkn: simultaneous equation).\n  2. Ill-Defined Problems: Karaan furmaataa ifaa kan hin taane (fkn: hiriyaa gaa'elaa filachuu).\n• Tarkaanfiiwwan Rakkoo Hiikuu 7n (Fuula 91):\n  1. Recognize problem ➔ 2. Define/represent mentally ➔ 3. Develop strategy & select best ➔ 4. Organize knowledge/resources ➔ 5. Allocate resources ➔ 6. Monitor progress ➔ 7. Evaluate solution for accuracy.",
+            "am": "• 2ቱ የችግር ዓይነቶች (ገጽ 90)፦\n  1. Well-Defined Problems፦ ግቡና የመፍትሔ መንገዱ ግልጽ የሆነ (ለምሳሌ፦ የሒሳብ እኩልታ)።\n  2. Ill-Defined Problems፦ ግልጽ የመፍትሔ መንገድ የሌለው (ለምሳሌ፦ የትዳር አጋር መምረጥ)።\n• 7ቱ የችግር አፈታት ደረጃዎች (ገጽ 91)፦\n  1. ችግሩን መለየት ➔ 2. በአእምሮ መወከል ➔ 3. አማራጭ መፍትሔዎችን ማዘጋጀትና መምረጥ ➔ 4. ዕውቀትና ግብዓት ማደራጀት ➔ 5. የአእምሮና የአካል ሀብት መመደብ ➔ 6. ሂደቱን መከታተል ➔ 7. ውጤቱን መገምገም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Memorize the top 4 pairs from Page 89:\n• **Critical** = Analytic, Convergent, Vertical, 'Yes but'.\n• **Creative** = Generative, Divergent, Lateral, 'Yes and'!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 89):\n• **Critical** = Analytic, Convergent, Vertical, 'Yes but'.\n• **Creative** = Generative, Divergent, Lateral, 'Yes and'!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 89)፦\n• **Critical** = Analytic, Convergent, Vertical, 'Yes but'።\n• **Creative** = Generative, Divergent, Lateral, 'Yes and'!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch8_m1",
+        "claim": {
+          "en": "Myth #1: 'Resilience is an inborn genetic trait that people either have or do not have, and resilient people never feel emotional pain or sadness.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Resilience amala dhalootaa kan namoonni tokko tokko qofti qabaniidha, namni resilient ta'e immoo gaddaa fi miidhaa miiraa hin dhaga'u.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'Resilience የተወሰኑ ሰዎች ብቻ የሚወለዱበት ተፈጥሯዊ ባህሪ ሲሆን፣ Resilient የሆኑ ሰዎች ምንጊዜም ሐዘን ወይም ጭንቀት አይሰማቸውም።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 88 explicitly states: 'Being resilient does NOT mean that a person does not experience difficulty or distress. Emotional pain and sadness are common... Resilience is NOT a trait that people either have or do not have. It involves behaviors, thoughts and actions that can be learned and developed in anyone!'",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 88 ifatti: 'Resilient ta'uun gaddaa fi dhiphina hin dhaga'an jechuu MITI... Resilience amala namni tokko qabaatee inni kaan dhabu osoo hin taane, yaadaa fi gocha namni kamiyyuu BARACHUU fi guddifachuu danda'udha!' jedha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ገጽ 88 በግልጽ እንደሚያስቀምጠው Resilient መሆን ሐዘንና ጭንቀት አይሰማም ማለት አይደለም፤ እንዲሁም ማንኛውም ሰው ሊማረውና ሊያዳብረው የሚችል ክህሎት እንጂ የውልደት ብቻ ባህሪ አይደለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Critical vs. Creative & Well-Defined vs. Ill-Defined",
+        "prompt": {
+          "en": "(1) Classify 'Convergent, Vertical, Analytic' vs. 'Divergent, Lateral, Generative'. (2) Classify 'Solving a simultaneous equation' vs. 'Finding a life partner'.",
+          "om": "(1) 'Convergent, Vertical, Analytic' fi 'Divergent, Lateral, Generative' adda baasi. (2) 'Simultaneous equation hojjechuu' fi 'Hiriyaa gaa'elaa barbaaduu' adda baasi.",
+          "am": "(1) 'Convergent, Vertical, Analytic' እና 'Divergent, Lateral, Generative'ን ለይ። (2) 'የሒሳብ እኩልታ መሥራት' እና 'የትዳር አጋር መፈለግ'ን ለይ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Convergent/Vertical/Analytic = **Critical Thinking**; Divergent/Lateral/Generative = **Creative Thinking**.\n(2) Simultaneous equation = **Well-Defined Problem**; Finding a life partner = **Ill-Defined Problem**.",
+          "om": "✅ (1) Convergent/Vertical/Analytic = **Critical Thinking**; Divergent/Lateral/Generative = **Creative Thinking**.\n(2) Simultaneous equation = **Well-Defined Problem**; Hiriyaa gaa'elaa = **Ill-Defined Problem**.",
+          "am": "✅ (1) Convergent/Vertical/Analytic = **Critical Thinking**፤ Divergent/Lateral/Generative = **Creative Thinking**።\n(2) የሒሳብ እኩልታ = **Well-Defined Problem**፤ የትዳር አጋር መፈለግ = **Ill-Defined Problem**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

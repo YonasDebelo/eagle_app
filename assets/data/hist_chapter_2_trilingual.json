@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "HIST 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 2: Human Evolution, Stone Ages & Peoples of the Horn",
+      "om": "Kutaa 2: Evoluushinii Namaa, Bara Dhagaa fi Ummattoota",
+      "am": "ክፍል 2፡ የሰው ልጅ ዝግመተ-ለውጥ፣ የድንጋይ ዘመን እና ሕዝቦች"
+    },
+    "mission": {
+      "en": "Master Human Evolution (Ardipithecus, Australopithecus garhi, Lucy), the Stone Ages (Paleolithic, Mesolithic/Microliths, Neolithic), and Language Classifications (Semitic, Cushitic, Omotic, Nilo-Saharan).",
+      "om": "Evoluushinii Namaa (garhi, Lucy), Bara Dhagaa (Paleolithic, Mesolithic, Neolithic), fi Ramaddii Afaanotaa (Semitic, Cushitic, Omotic, Nilo-Saharan) sirriitti hubadhu.",
+      "am": "የሰው ልጅ ዝግመተ-ለውጥን (garhi, Lucy)፣ የድንጋይ ዘመናትን (Paleolithic, Mesolithic, Neolithic)፣ እና የቋንቋ ምደባዎችን (Semitic, Cushitic, Omotic, Nilo-Saharan) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Haramaya Midterm questions for Unit 2 test exactly where specific hominid fossils were found (A. garhi at Bouri), Paleolithic/Mesolithic/Neolithic tool cultures, and classifying language families correctly (e.g., Zay, Harari, Silte, Wolane are strictly Semitic).",
+      "om": "Gaaffileen Mid Haramaayaa Kutaa 2ffaa bakka itti fosiilonni argaman (fkn: A. garhi Bouri tti), aadaa meeshaalee bara dhagaa, fi ramaddii afaanotaa (fkn: Zay, Harari, Silte, Wolane Semitic qofa) irratti xiyyeeffatu.",
+      "am": "የሐረማያ ሚድ ፈተና ለክፍል 2 የትኛው ፎሲል የት እንደተገኘ (ለምሳሌ፡ A. garhi በBouri)፣ የድንጋይ ዘመን መሣሪያዎችን ልዩነት፣ እና የቋንቋ ቤተሰቦች ምደባን (ለምሳሌ፡ Zay, Harari, Silte, Wolane ሴማዊ ብቻ ናቸው) ይጠይቃል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "💀",
+        "title_en": "1. Human Evolution & Fossil Sites",
+        "title_om": "1. Evoluushinii Namaa fi Bakka Fosiilotaa",
+        "title_am": "1. የሰው ልጅ ዝግመተ-ለውጥ እና የፎሲል ቦታዎች"
+      },
+      {
+        "icon": "🪨",
+        "title_en": "2. The Three Stone Ages",
+        "title_om": "2. Bara Dhagaa Sadanii",
+        "title_am": "2. ሦስቱ የድንጋይ ዘመናት"
+      },
+      {
+        "icon": "🗣️",
+        "title_en": "3. Languages of Ethiopia & The Horn",
+        "title_om": "3. Afaanota Itoophiyaa fi Gaanfa Afrikaa",
+        "title_am": "3. የኢትዮጵያና የአፍሪካ ቀንድ ቋንቋዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test",
+      "question": {
+        "en": "Which of the following language groups belongs to the Semitic family ONLY?",
+        "om": "Gareewwan afaanii armaan gadii keessaa kamtu maatii Semitic QOFA keessatti ramadama?",
+        "am": "ከሚከተሉት የቋንቋ ቡድኖች ውስጥ በሴማዊ (Semitic) ቤተሰብ ብቻ የሚመደበው የቱ ነው?"
+      },
+      "options": [
+        "A) Zay, Harari, Silte, Wolane",
+        "B) Wolayta, Ari, Zay, Burji, Konso",
+        "C) Keficho, Korete, Yem, Ma'o",
+        "D) Gofa, Banna, Murle, Wolane"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A! Zay, Harari, Silte, and Wolane are all Ethio-Semitic. (Wolayta and Ari are Omotic; Burji and Konso are Cushitic).",
+        "om": "✅ Deebii Sirrii: A! Zay, Harari, Silte, fi Wolane hundi isaanii afaanota Semitic ti.",
+        "am": "✅ ትክክለኛ መልስ፡ A! Zay, Harari, Silte, እና Wolane ሁሉም የEthio-Semitic ቋንቋዎች ናቸው።"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "hist_ch2_l1",
+        "title": {
+          "en": "Lesson 1: Evolution, Stone Ages & Languages",
+          "om": "Barnoota 1: Evoluushinii, Bara Dhagaa fi Afaanota",
+          "am": "ትምህርት 1፡ ዝግመተ-ለውጥ፣ የድንጋይ ዘመናት እና ቋንቋዎች"
+        },
+        "real_life_hook": {
+          "en": "Ethiopia's Great Rift Valley is the 'Cradle of Humanity'. Here, hominids evolved, invented stone tools, and eventually learned to domesticate plants and animals (the Neolithic Revolution).",
+          "om": "Sululli Qinxamaa Itoophiyaa 'Bakka Dhaloota Ilmaan Namootaa' ti. Iddoo kanatti namoonni uumaman, meeshaalee dhagaa hojjetan, fi boodas qonnaa jalqaban.",
+          "am": "የኢትዮጵያ ታላቁ ስምጥ ሸለቆ 'የሰው ልጅ መገኛ' ነው። እዚህ የሰው ልጅ ተፈጥሮ፣ የድንጋይ መሣሪያዎችን ሠርቶ፣ በመጨረሻም የግብርና አብዮትን ጀመረ።"
+        },
+        "key_points": [
+          {
+            "badge": "💀 2.1-2.3 Evolution and Peopling",
+            "en": "• A. r. kadabba: Discovered in the Middle Awash.\n• A. garhi: ('Surprise'), discovered at Bouri in the Middle Awash.\n• Paleolithic: Simple sex-age labor division (males hunters, females/children gatherers).\n• Mesolithic: Marked by microliths.\n• Neolithic: The start of animal domestication and plant cultivation (e.g., Gobodara rock shelter).\n• Language Families: Semitic (Amharic, Tigrinya, Zay, Harari, Silte, Wolane), Cushitic (Oromo, Somali, Afar), Omotic (Wolayta, Gamo, Kafa), Nilo-Saharan (Anuak, Nuer, Berta).",
+            "om": "• A. garhi: Bouri tti argame.\n• Paleolithic: Qoodinsa hojii saalaa fi umuriin.\n• Neolithic: Warraaqsa qonnaa.\n• Semitic: Zay, Harari, Silte, Wolane.",
+            "am": "• A. garhi፦ Bouri ተገኘ።\n• Paleolithic፦ በጾታና ዕድሜ ላይ የተመሠረተ የሥራ ክፍፍል (ወንዶች አዳኝ፣ ሴቶችና ሕፃናት ሰብሳቢ)።\n• Neolithic፦ እንስሳትን ማላመድና ዕፅዋትን ማልማት የተጀመረበት።\n• Semitic፦ Zay, Harari, Silte, Wolane።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "Homo erectus was the first hominid species to use and control fire, and the first to migrate out of Africa.",
+          "om": "Homo erectus sanyii namaa isa jalqabaa ibidda to'atee fayyadame dha.",
+          "am": "Homo erectus ለመጀመሪያ ጊዜ እሳትን የተቆጣጠረና የተጠቀመ የሰው ዝርያ ነው።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Hominids & Stone Age Milestones)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) Name 2 hominid fossils discovered in Middle Awash. (2) Identify the hominid that first mastered fire. (3) Name the 4 language families spoken in the Horn of Africa.",
+          "om": "(1) Fosiilii Middle Awash keessatti argaman 2 eerii. (2) Hominid isa jalqaba abidda to'ate himi. (3) Maatiiwwan afaanii Gaanfa Afrikaa 4n eerii.",
+          "am": "(1) በመካከለኛው አዋሽ የተገኙ 2 ቅሪተ-አካላትን ጥቀስ። (2) ለመጀመሪያ ጊዜ እሳትን የተቆጣጠረውን ሆሚኒድ ጥቀስ። (3) በአፍሪካ ቀንድ የሚነገሩ 4ቱን የቋንቋ ቤተሰቦች ዘርዝር።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Ardipithecus ramidus kadabba** and **Australopithecus garhi** (Middle Awash).\n(2) **Homo erectus**.\n(3) **Cushitic, Semitic, Omotic** (Afroasiatic), and **Nilo-Saharan**.",
+          "om": "✅ (1) **A. r. kadabba** fi **A. garhi**.\n(2) **Homo erectus**.\n(3) **Cushitic, Semitic, Omotic**, fi **Nilo-Saharan**.",
+          "am": "✅ (1) **አርዲፒቴከስ ራሚደስ ካዳባ** እና **አውስትራሎፒቴከስ ጋርሂ**።\n(2) **ሆሞ ኢሬክተስ (Homo erectus)**።\n(3) **ኩሻዊ፣ ሴማዊ፣ ኦሞቲክ** እና **አባይ-ሰሃራ (Nilo-Saharan)**።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Cradle of Humankind)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a peer why palaeoanthropologists designate the Ethiopian Rift Valley as the \"Cradle of Humankind.\"",
+          "om": "Qorattoonni maaliif Sulula Qilee Itoophiyaa \"Madda Dhala Namaa\" (Cradle of Humankind) jedhanii waamu?",
+          "am": "ቅሪተ-አካል አጥኚዎች የኢትዮጵያን ስምጥ ሸለቆ \"የሰው ዘር መገኛ\" (Cradle of Humankind) ብለው የሚጠሩት ለምን እንደሆነ ለጓደኛህ አብራራ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Because of the unbroken fossil record from ancient pre-human hominids (*Chororapithecus*, *Ardipithecus*) to *Australopithecus afarensis* (Lucy/Dinkinesh) to earliest genus *Homo*, enabled by unique geological volcanic sediments preserving fossils for millions of years.",
+          "om": "✅ Fosiiliin dhala namaa waggoota miliyoona hedduu duraa (Chororapithecus, Luusii, Homo) Sulula Qilee keessatti walitti fufiinsaan waan argamaniif.",
+          "am": "✅ ከጥንታዊ ሆሚኒዶች (ቾሮራፒቴከስ፣ አርዲ) ጀምሮ እስከ ድንቅነሽ (ሉሲ) እና ሆሞ ዝርያዎች ድረስ ያለማቋረጥ የተሟላ የሰው ልጅ የዝግመተ-ለውጥ ቅሪተ-አካል በመገኘቱ ነው።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Neolithic Agriculture Impact)",
+        "can_skip": true,
+        "prompt": {
+          "en": "How did the transition from hunter-gatherer lifestyle to Neolithic food production transform social organization and labor specialization in the Horn of Africa?",
+          "om": "Neolithic keessa adamoo irraa gara qonnaatti ce'uun caasaa hawaasummaa akkamitti jijjiire?",
+          "am": "ከአዳኝነት ወደ ኒዮሊቲክ የግብርና አኗኗር መሸጋገር በአፍሪካ ቀንድ ማኅበራዊ አደረጃጀትና የሥራ ክፍፍል ላይ ምን ዓይነት ለውጥ አመጣ?"
+        },
+        "ideal_answer": {
+          "en": "✅ Food surplus allowed sedentary village communities to form, leading to population growth, property ownership, potter/toolmaker specialization, and early political chiefdoms.",
+          "om": "✅ Oomishni nyaataa baay'achuun gandoonni akka hundeeffaman, baay'inni uummataa akka dabalu, fi hojjettoonni adda addaa akka uumaman taasise.",
+          "am": "✅ የተትረፈረፈ ምግብ መመረት ቋሚ መንደሮች እንዲመሠረቱ፣ የሕዝብ ቁጥር እንዲያድግ፣ የዕደ-ጥበብ ሙያዎች እንዲፈጠሩና የፖለቲካ አስተዳደሮች እንዲጀምሩ አድርጓል።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "hist_ch2_m1",
+        "claim": {
+          "en": "Myth #1: Plant cultivation, permanent village settlement, and animal domestication began during the Paleolithic (Old Stone Age).",
+          "om": "Hubannoo Dogoggoraa #1: Qonni, beeyladoota madaqsuu fi gandatti baqachuun Bara Dhagaa Durii (Paleolithic) keessa eegale.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ የእፅዋት እርሻ፣ የቤት እንስሳት ማላመድ እና ቋሚ የመንደር ኑሮ የተጀመረው በጥንታዊው የድንጋይ ዘመን (Paleolithic) ነበር።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Paleolithic humans were nomadic hunter-gatherers using rough stone tools. It was during the **Neolithic Revolution** (New Stone Age) that humans began cultivating crops and domesticating animals (e.g. at Gobodara)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Paleolithic keessa namoonni adamoo fi buqqaasuun jiraatu. Qonni fi loon madaqsuun kan eegale **Neolithic** (Bara Dhagaa Haaraa) keessadha!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በፓሊዮሊቲክ ዘመን ሰዎች አዳኞችና ፍሬ ለቃሚዎች ነበሩ። እርሻና የቤት እንስሳት እርባታ የተጀመረው በኒዮሊቲክ (አዲሱ የድንጋይ ዘመን) አብዮት ወቅት ነው!"
+        }
+      },
+      {
+        "id": "hist_ch2_m2",
+        "claim": {
+          "en": "Myth #2: Homo habilis was the first hominid to control and produce fire and the first to migrate out of the African continent.",
+          "om": "Hubannoo Dogoggoraa #2: Homo habilis abidda to'achuu fi Afrikaa keessaa ba'uun isa jalqabaati.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ ሆሞ ሃቢሊስ (Homo habilis) እሳትን ለመጀመሪያ ጊዜ የተቆጣጠረና ከአፍሪካ አህጉር ወጥቶ የተሰደደ የመጀመሪያው ዝርያ ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Direct Haramaya exam fact! **Homo erectus** (not Homo habilis) was the first hominid species to discover, control, and use fire, and the first to migrate out of Africa into Eurasia!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Haramaayaa! Abidda kan to'atee fi Afrikaa ba'ee kan godaane **Homo erectus** dha malee Homo habilis miti!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሐረማያ ፈተና ጥያቄ! እሳትን ለመጀመሪያ ጊዜ የተቆጣጠረና ከአፍሪካ ወጥቶ ወደ እስያና አውሮፓ የተሰደደው **ሆሞ ኢሬክተስ (Homo erectus)** ነው!"
+        }
+      },
+      {
+        "id": "hist_ch2_m3",
+        "claim": {
+          "en": "Myth #3: All Ethiopian linguistic communities belong to the Semitic language family.",
+          "om": "Hubannoo Dogoggoraa #3: Afaanyonni Itoophiyaa hundi maatii afaanii Semitic qofa keessatti ramadamu.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ ሁሉም የኢትዮጵያ ቋንቋዎች በሴማዊ (Semitic) የቋንቋ ቤተሰብ ውስጥ ብቻ ይመደባሉ።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Ethiopia is a rich multilingual mosaic belonging to 4 major language branches: Cushitic (Oromo, Somali, Afar), Semitic (Amharic, Tigrinya, Harari), Omotic (Wolayta, Gamo, Kafa), and Nilo-Saharan (Anywaa, Nuer, Berta)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Afaannonni Itoophiyaa maatii gurguddoo 4 qabu: Cushitic (Afaan Oromoo, Somali), Semitic (Amaara, Tigree), Omotic (Wolayta, Gamo), fi Nilo-Saharan (Anywaa, Nuer)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የኢትዮጵያ ቋንቋዎች በ4 ዋና ዋና የቋንቋ ቤተሰቦች ይከፈላሉ፦ ኩሻዊ (ኦሮምኛ፣ ሶማሊኛ)፣ ሴማዊ (አማርኛ፣ ትግርኛ)፣ ኦሞቲክ (ወላይትኛ፣ ጋሞኛ)፣ እና አባይ-ሰሃራ (አኝዋክ፣ ኑዌር)! "
+        }
+      }
+    ]
+  }
+}

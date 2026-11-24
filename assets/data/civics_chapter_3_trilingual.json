@@ -1,0 +1,204 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "MCED 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: State, Government and Citizenship",
+      "om": "Boqonnaa 3: Mootummaa, Bulchiinsa fi Lammummaa",
+      "am": "ምዕራፍ 3፡ ሀገር/መንግሥት (State)፣ አስተዳደር (Government) እና ዜግነት"
+    },
+    "mission": {
+      "en": "Master the 4 Essential Elements of State (Montevideo 1933) plus International Recognition, 4 Rival Theories of State (Pluralist, Capitalist/Marxist, Leviathan, Patriarchal), 6 State Forms (Minimal, Developmental, Social Democratic, Collectivized, Totalitarian, Religious), Government Authority vs. Legitimacy, Hohfeldian Incidents of Rights (Liberty, Claim, Power, Immunity), 4 Citizenship Theories (Liberal, Communitarian, Republican, Multicultural), and Modes of Acquiring & Losing Citizenship in Ethiopia (Proclamation No. 378/2003: Jus Sanguinis vs. Jus Soli, Dual Citizenship prohibition, and Deprivation prohibition).",
+      "om": "Ulaagaalee Mootummaa 4n (Montevideo 1933) fi Recognition, Ti'ooriiwwan Mootummaa 4n (Pluralist, Marxist, Leviathan, Patriarchal), Bifa Mootummaa 6n (Minimal, Developmental, Social Democratic, Collectivized, Totalitarian, Religious), Authority vs. Legitimacy, Hohfeldian Rights 4n, Ti'oorii Lammummaa 4n (Liberal, Communitarian, Republican, Multicultural), fi Seera Lammummaa Itoophiyaa (Labsii 378/2003: Jus Sanguinis, Jus Soli, Dual Citizenship) sirriitti hubadhu.",
+      "am": "4ቱን የሀገር (State) መሠረታዊ መመዘኛዎች (Montevideo 1933) እና Recognition፣ 4ቱን የሀገር ንድፈ-ሐሳቦች (Pluralist, Marxist, Leviathan, Patriarchal)፣ 6ቱን የሀገር ዓይነቶች (Minimal, Developmental, Social Democratic, Collectivized, Totalitarian, Religious)፣ Authority እና Legitimacyን፣ 4ቱን የHohfeld መብቶች፣ 4ቱን የዜግነት ንድፈ-ሐሳቦች (Liberal, Communitarian, Republican, Multicultural) እና የኢትዮጵያን የዜግነት ሕግ (አዋጅ ቁጥር 378/1995፦ Jus Sanguinis, Jus Soli, ድርብ ዜግነት) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 of the MoSHE module is the heaviest tested chapter on the Haramaya University December 2021 Final Exam. Exam questions test: Montevideo 1933 elements of state, Minimal state ('night watchman' providing domestic order only), Collectivized states (command economy), Marxist theory of state (economic structure as base), Hohfeld's 'claim rights' (duties imposed on others), Modes of acquiring Ethiopian citizenship (Jus Sanguinis ONLY; Jus Soli is NOT recognized in Ethiopia), Losing citizenship by lapse (living abroad for years), and Communitarian vs. Republican vs. Multicultural citizenship.",
+      "om": "Boqonnaan 4 qormaata Final Yuunivarsiitii Haramaayaa Dec 2021 irratti bal'inaan dhufeera. Gaaffileen kallattiin gaafataman: Montevideo 1933, Minimal state ('night watchman'), Collectivized state, Marxist theory, Hohfeld's Claim Rights, Lammummaa Itoophiyaa argachuu (Jus Sanguinis qofa; Jus Soli hin jiru), Lapse dhaan lammummaa dhabuu, fi Ti'ooriiwwan lammummaa 4n.",
+      "am": "የሞጁሉ ምዕራፍ 4 በሐረማያ ዩኒቨርሲቲ ዲሴምበር 2021 ፋይናል ፈተና ላይ በስፋት ተጠይቋል። በቀጥታ የተጠየቁት፦ Montevideo 1933 መመዘኛዎች፣ Minimal state ('night watchman')፣ Collectivized state፣ Marxist theory፣ Hohfeld's Claim Rights፣ የኢትዮጵያ ዜግነት ማግኛ መንገዶች (Jus Sanguinis ብቻ፤ Jus Soli በኢትዮጵያ አይሠራም)፣ ዜግነት በLapse ማጣት እና 4ቱ የዜግነት ንድፈ-ሐሳቦች።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🗺️",
+        "title_en": "1. Defining the State: 4 Elements of Montevideo Convention (1933) & International Recognition",
+        "title_om": "1. Hiika Mootummaa (State): Ulaagaalee 4n Montevideo (1933) fi International Recognition",
+        "title_am": "1. የሀገር (State) ትርጉም፦ 4ቱ የMontevideo (1933) መመዘኛዎች እና Recognition"
+      },
+      {
+        "icon": "🏛️",
+        "title_en": "2. 4 Rival Theories of State (Pluralist, Marxist, Leviathan, Patriarchal) & 6 State Forms",
+        "title_om": "2. Ti'ooriiwwan Mootummaa 4n (Pluralist, Marxist, Leviathan, Patriarchal) fi Bifa Mootummaa 6n",
+        "title_am": "2. 4ቱ የሀገር ንድፈ-ሐሳቦች (Pluralist, Marxist, Leviathan, Patriarchal) እና 6ቱ ዓይነቶች"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "3. Rights as Hohfeldian Incidents (Liberty, Claim, Power, Immunity) & 4 Citizenship Theories",
+        "title_om": "3. Mirgoota Hohfeldian 4n (Liberty, Claim, Power, Immunity) fi Ti'oorii Lammummaa 4n",
+        "title_am": "3. 4ቱ የHohfeld መብቶች (Liberty, Claim, Power, Immunity) እና 4ቱ የዜግነት ንድፈ-ሐሳቦች"
+      },
+      {
+        "icon": "🇪🇹",
+        "title_en": "4. Acquisition & Loss of Citizenship: Jus Sanguinis vs. Jus Soli & Ethiopian Law (Proc. 378/2003)",
+        "title_om": "4. Lammummaa Argachuu fi Dhabuu: Jus Sanguinis vs. Jus Soli fi Seera Itoophiyaa (Labsii 378/2003)",
+        "title_am": "4. ዜግነትን ማግኘትና ማጣት፦ Jus Sanguinis vs. Jus Soli እና የኢትዮጵያ ሕግ (አዋጅ ቁጥር 378/1995)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Q3 & Q7, Dec 10, 2021)",
+      "question": {
+        "en": "Part 1: Which of the following is NOT a mode of acquiring Ethiopian citizenship under Ethiopian law?\nPart 2: According to the 'Hohfeldian incidents', what are 'claim rights'?",
+        "om": "Kutaa 1: Kanneen armaan gadii keessaa kamtu seera Itoophiyaa jalatti mala lammummaa ittiin argatan MITI?\nKutaa 2: 'Hohfeldian incidents' keessatti 'claim rights' jechuun maal jechuudha?",
+        "am": "ክፍል 1፦ በኢትዮጵያ ሕግ መሠረት ከሚከተሉት ውስጥ የኢትዮጵያን ዜግነት ማግኛ መንገድ ያልሆነው የቱ ነው?\nክፍል 2፦ በ'Hohfeldian incidents' መሠረት 'claim rights' ማለት ምን ማለት ነው?"
+      },
+      "options": [
+        "A) Part 1: Jus Sanguinis; Part 2: Rights enjoyed without the interference of others.",
+        "B) Part 1: JUS SOLI (Ethiopia strictly uses Jus Sanguinis/blood; birth on Ethiopian soil gives no citizenship rights!); Part 2: Rights that impose OBLIGATIONS ON DUTY-BEARERS for right-holders to enjoy those rights.",
+        "C) Part 1: Naturalization; Part 2: Power to alter legal entitlements.",
+        "D) Part 1: Restoration; Part 2: Immunity from prosecution."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Under the 1995 FDRE Constitution (Art. 6) and Proclamation No. 378/2003 (Art. 3), Ethiopia applies Jus Sanguinis (by descent/blood). Jus Soli (birthplace) is NOT recognized. In Hohfeld's legal analysis, Claim Rights correlate with duties: they are rights that impose obligations on duty-bearers.",
+        "om": "✅ Deebii Sirrii: B! Heera FDRE (Kew. 6) fi Labsii 378/2003 jalatti, Itoophiyaan Jus Sanguinis (dhiiga/dhaloota) qofa hordofti; Jus Soli (lafa dhalootaa) hin heyyamtu. Hohfeld keessatti Claim Rights dirqama nama/mootummaa biraa irratti gata.",
+        "am": "✅ ትክክለኛ መልስ፡ B! በኢፌዲሪ ሕገ-መንግሥት (አንቀጽ 6) እና በአዋጅ ቁጥር 378/1995 መሠረት ኢትዮጵያ Jus Sanguinis (በደም/በትውልድ) ብቻ ትከተላለች፤ Jus Soli በኢትዮጵያ አይሠራም። በHohfeld ሕጋዊ ትንተና መሠረት Claim Rights በሌላ አካል ላይ ግዴታ የሚጥሉ መብቶች ናቸው።"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "civics_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Defining the State (Montevideo 1933 Elements) & 4 Rival Theories of State",
+          "om": "Barnoota 1: Hiika Mootummaa (Montevideo 1933) fi Ti'ooriiwwan Mootummaa 4n",
+          "am": "ትምህርት 1፡ የሀገር/መንግሥት (State) ትርጉም (Montevideo 1933) እና 4ቱ ንድፈ-ሐሳቦች"
+        },
+        "real_life_hook": {
+          "en": "Article 1 of the Montevideo Convention establishes the 4 mandatory elements of statehood: Defined Territory, Permanent Population, Effective Government, and Sovereignty. Modern political science and the UN add the 5th element: International Recognition.",
+          "om": "Waliigalteen Montevideo (1933) ulaagaalee 4 kaa'a: Daangaa Murtaa'aa, Ummata Dhaabbataa, Mootummaa Hojjetu, fi Bilisummaa/Olaantummaa. Saayinsiin siyaasaa ammayyaa ulaagaa 5ffaa dabaleera: Beekamtii Addunyaa.",
+          "am": "የሞንቴቪዲዮ ስምምነት (1933) 4 መሠረታዊ መመዘኛዎችን ያስቀምጣል፦ የተከለለ ግዛት፣ ቋሚ ሕዝብ፣ ውጤታማ መንግሥት እና ሉዓላዊነት። ዘመናዊው የፖለቲካ ሳይንስ ደግሞ 5ኛውን ጨምሯል፦ ዓለም አቀፍ እውቅና።"
+        },
+        "key_points": [
+          {
+            "badge": "🗺️ 4.3–4.4 Montevideo Elements & The 4 Rival Theories of State",
+            "en": "• Montevideo Convention (1933) 4 Elements: Defined Territory, Permanent Population, Government, and Sovereignty (+ International Recognition).\n• Pluralist State: State acts as an impartial umpire or referee.\n• Capitalist/Marxist State: State is an instrument of class oppression rooted in the economic structure.\n• Leviathan State: State is an overbearing, self-serving entity that pursues its own bureaucratic self-interest.\n• Patriarchal State: State is an institution of male power and gender oppression.",
+            "om": "• Ulaagaalee Montevideo: Territory, Population, Government, Sovereignty (+ Recognition).\n• Pluralist State: Mootummaan gidduu-galeessa loogii hin qabne.\n• Capitalist/Marxist State: Meeshaa cunqursa gita bulchaati.\n• Leviathan State: Mootummaa ofittoo kan aangoo ofii bal'ifatu.\n• Patriarchal State: Meeshaa olaantummaa dhiiraa.",
+            "am": "• የሞንቴቪዲዮ መመዘኛዎች፦ Territory, Population, Government, Sovereignty (+ Recognition)።\n• Pluralist State፦ ገለልተኛ ዳኛ።\n• Capitalist/Marxist State፦ የገዢው መደብ መጨቆኛ መሣሪያ።\n• Leviathan State፦ ራሱን የሚያሰፋና የራሱን ጥቅም የሚያሳድድ መዋቅር።\n• Patriarchal State፦ የወንዶችን የበላይነት የሚያስጠብቅ መዋቅር።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "The principal purpose of a Minimal State is serving as a 'night watchman' ensuring domestic order, enforcing contracts, and protecting against external attack.",
+          "om": "Kaayyoon Minimal State inni guddaan Night watchman ta'ee nageenya keessaa fi daangaa eeguu qofa.",
+          "am": "የMinimal State ዋነኛ ዓላማ እንደ 'Night watchman' ሆኖ የሀገር ውስጥ ሰላምን ማስጠበቅ ብቻ ነው።"
+        }
+      },
+      {
+        "lesson_id": "civics_ch3_l2",
+        "title": {
+          "en": "Lesson 2: The 6 State Forms & Government: Authority vs. Legitimacy",
+          "om": "Barnoota 2: Bifa Mootummaa 6n fi Bulchiinsa: Authority vs. Legitimacy",
+          "am": "ትምህርት 2፡ 6ቱ የሀገር/መንግሥት ዓይነቶች እና አስተዳደር፦ Authority vs. Legitimacy"
+        },
+        "real_life_hook": {
+          "en": "Power is the ability to influence others. Authority is legitimate power—the acknowledged right to rule. Legitimacy is the popular acceptance and consent of the governed.",
+          "om": "Power humnaan nama ajajuudha. Authority aangoo seera qabeessadha. Legitimacy fudhatama ummataa argachuudha.",
+          "am": "Power በኃይል ሰዎችን የማዘዝ አቅም ነው። Authority ሕጋዊ ሥልጣን ነው። Legitimacy በሕዝብ ዘንድ የሚገኝ ተቀባይነት ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ 4.5–4.6 The 6 State Forms & Government Functions",
+            "en": "• Minimal State: Maintains domestic order, enforces contracts, and defends borders.\n• Developmental State: Intervenes in the economy to promote industrial growth.\n• Social Democratic State: Promotes social restructuring and distributive justice.\n• Collectivized State: Brings entirety of economic life under state control.\n• Totalitarian State: Extinguishes civil society and penetrates every aspect of life.\n• Religious State: Governed by religious law and theocratic principles.",
+            "om": "• Minimal State: Nageenya qofa eega.\n• Developmental State: Guddina industiriif gabaa keessa gala.\n• Social Democratic State: Qabeenya wal-qixa qooduu fi hiyyummaa hir'isuu.\n• Collectivized State: Ikoonoomii guutuu to'ata.\n• Totalitarian State: Jireenya dhuunfaa hunda to'ata.\n• Religious State: Seera amantiitiin bula.",
+            "am": "• Minimal State፦ ሰላምንና ደህንነትን ብቻ ማስጠበቅ።\n• Developmental State፦ ለኢንዱስትሪ እድገት ከግሉ ዘርፍ ጋር መሥራት።\n• Social Democratic State፦ የሀብት ክፍፍልንና ማኅበራዊ ደህንነትን ማረጋገጥ።\n• Collectivized State፦ ሙሉ ኢኮኖሚውን በመንግሥት ሥር ማድረግ።\n• Totalitarian State፦ የዜጎችን የግል ሕይወት በሙሉ መቆጣጠር።\n• Religious State፦ በሃይማኖታዊ ሕግ መመራት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "A state that controls every aspect of human existence is a Totalitarian State. Political governance where rulers act according to their constitution is Constitutionalism.",
+          "om": "Mootummaa jireenya namaa hundumaa to'atu Totalitarian State jedhama. Bulchiinsa heera qofa hordofu Constitutionalism jedhama.",
+          "am": "የሰውን ሕይወት በሙሉ የሚቆጣጠር መንግሥት Totalitarian State ይባላል። በሕገ-መንግሥት ብቻ የሚመራ አስተዳደር Constitutionalism ይባላል።"
+        }
+      },
+      {
+        "lesson_id": "civics_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Rights as Hohfeldian Incidents & The 4 Theories of Citizenship",
+          "om": "Barnoota 3: Mirgoota Hohfeldian 4n fi Ti'ooriiwwan Lammummaa 4n",
+          "am": "ትምህርት 3፡ 4ቱ የHohfeld መብቶች እና 4ቱ የዜግነት ንድፈ-ሐሳቦች"
+        },
+        "real_life_hook": {
+          "en": "Wesley Hohfeld identified four components of legal rights: Liberty, Claim, Power, and Immunity. Claim rights are rights that impose obligations on others to do or refrain from doing something.",
+          "om": "Wesley Hohfeld mirgoota seeraa bakka afuritti qoode: Liberty, Claim, Power, fi Immunity. Claim rights dirqama qaama biraa irratti gatu.",
+          "am": "ዌስሊ ሆህፌልድ ሕጋዊ መብቶችን በአራት ከፍሏል፦ Liberty, Claim, Power እና Immunity። Claim rights በሌላ አካል ላይ ግዴታ የሚጥሉ ናቸው።"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 4.7.2 The 4 Theories of Citizenship",
+            "en": "• Liberal Citizenship: Focuses on individual rights and negative liberty; state is an instrumental, neutral protector.\n• Communitarian Citizenship: Prioritizes community and shared common good; individuality is socially embedded.\n• Republican Citizenship: Balances individual rights with civic duty; requires active political participation and public virtue.\n• Multicultural Citizenship: Recognizes cultural differences and grants group rights to marginalized groups.",
+            "om": "• Liberal: Mirga dhuunfaa qofa.\n• Communitarian: Hawaasa dursa; lammummaan hawaasa irraa eegala.\n• Republican: Hirmaannaa siyaasaa fi kabaja heeraa.\n• Multicultural: Garaagarummaa aadaa beekamtii kenna.",
+            "am": "• Liberal፦ የግል መብት ላይ ያተኩራል።\n• Communitarian፦ ማኅበረሰብ ከግለሰብ ይቀድማል።\n• Republican፦ በጎ ዜግነት እና ንቁ የፖለቲካ ተሳትፎ።\n• Multicultural፦ የባሕል ልዩነትንና የቡድን መብትን እውቅና ይሰጣል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "Citizenship is always a reciprocal relationship involving both rights and duties. Claiming it is membership regardless of duties is incorrect.",
+          "om": "Lammummaan yeroo hunda mirgaa fi dirqama kan of keessaa qabudha.",
+          "am": "ዜግነት ሁልጊዜም የመብትና ግዴታ የጋራ ትስስር ነው።"
+        }
+      },
+      {
+        "lesson_id": "civics_ch3_l4",
+        "title": {
+          "en": "Lesson 4: Acquisition & Loss of Citizenship (Jus Sanguinis vs. Jus Soli & Proclamation No. 378/2003)",
+          "om": "Barnoota 4: Lammummaa Argachuu fi Dhabuu (Jus Sanguinis vs. Jus Soli fi Labsii 378/2003)",
+          "am": "ትምህርት 4፡ ዜግነትን ማግኘትና ማጣት (Jus Sanguinis vs. Jus Soli እና አዋጅ ቁጥር 378/1995)"
+        },
+        "real_life_hook": {
+          "en": "Ethiopia adheres strictly to Jus Sanguinis (by descent/blood) for birthright citizenship. Jus Soli (soil/birthplace) is not recognized. Deprivation of nationality is constitutionally prohibited under Article 33 of the FDRE Constitution.",
+          "om": "Itoophiyaan dhalootaan lammummaa kennuuf Jus Sanguinis (dhiiga) qofa hordofti. Jus Soli hin heyyamamu. Lammummaa mulquun (Deprivation) heeraan dhowwaadha.",
+          "am": "ኢትዮጵያ በትውልድ ዜግነት ለመስጠት Jus Sanguinis (በደም) ብቻ ትከተላለች። Jus Soli ተቀባይነት የለውም። ዜግነትን በግድ መገፈፍ በሕገ-መንግሥቱ አንቀጽ 33 የተከለከለ ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "🇪🇹 4.7.3–4.7.4 Modes of Acquiring & Losing Citizenship in Ethiopia",
+            "en": "• Acquisition by Descent: Either or both parents are Ethiopian nationals.\n• Acquisition by Law: Grant on application (age 18+, 4 years residence, speaks an indigenous language, good character, legal income), Marriage (married 2 years + 1 year residence), Adoption, Special contribution, and Re-admission.\n• Loss of Citizenship: Renunciation (voluntary), Lapse (residing abroad beyond permitted period), Substitution, Deprivation (prohibited in Ethiopia).\n• Dual citizenship is prohibited under Article 20 of Proclamation No. 378/2003.",
+            "om": "• Lammummaa Argachuu: Dhalootaan (Jus Sanguinis), Seeraan (Application, Gaa'ela, Guddifachaa, Special case, Re-admission).\n• Lammummaa Dhabuu: Renunciation, Lapse, Substitution, Deprivation (Itoophiyaatti dhowwaadha).\n• Lammummaa Lamee (Dual Citizenship) Labsii 378/2003 jalatti dhowwaadha.",
+            "am": "• ዜግነትን ማግኘት፦ በትውልድ (Jus Sanguinis)፣ በሕግ (በማመልከቻ፣ በትዳር፣ በጉዲፈቻ፣ በልዩ አስተዋጽኦ፣ መልሶ በማግኘት)።\n• ዜግነትን ማጣት፦ Renunciation, Lapse, Substitution, Deprivation (በኢትዮጵያ የተከለከለ)።\n• ድርብ ዜግነት በአዋጅ ቁጥር 378/1995 አንቀጽ 20 መሠረት የተከለከለ ነው።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "Losing citizenship due to living abroad for many years beyond what the law allows is termed Lapse or Expiration.",
+          "om": "Biyya alaa yeroo dheeraa heyyama seeraa ol turuun lammummaa dhabuun Lapse jedhama.",
+          "am": "በውጭ ሀገር ከሕግ ፈቃድ ውጭ ረጅም ዓመታት በመኖር ዜግነትን ማጣት Lapse ይባላል።"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "civics_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'A child born in Ethiopia to foreign tourist parents automatically acquires Ethiopian citizenship by birth, and the state can strip an opponent of their citizenship.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Daa'imni daltoota biyya alaa irraa Itoophiyaatti dhalate battalumatti lammummaa argata; akkasumas mootummaan lammummaa namaa mulquu danda'a.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ከውጭ ሀገር ቱሪስቶች ኢትዮጵያ ውስጥ የተወለደ ልጅ ወዲያውኑ ዜግነት ያገኛል፤ እንዲሁም መንግሥት የተቃዋሚዎችን ዜግነት መግፈፍ ይችላል።'"
+        },
+        "destruction": {
+          "en": "TRAP DESTROYED (FALSE!): Ethiopia does not recognize Jus Soli; birth on Ethiopian soil does not confer citizenship unless at least one parent is Ethiopian. Article 33 of the FDRE Constitution and Article 17 of Proclamation 378/2003 strictly prohibit deprivation of nationality against a citizen's will.",
+          "om": "KIYYOON DIIGAMEERA (SOBA!): Itoophiyaan Jus Soli hin heyyamtu; warri isaa lammata Itoophiyaa yoo hin taane lammummaa hin argatu. Heera FDRE Kew. 33 jalatti lammummaa namaa fedhii isaatiin ala mulquun dhowwaadha.",
+          "am": "ወጥመዱ ተሰብሯል (ሐሰት!)፦ ኢትዮጵያ Jus Soliን አትቀበልም፤ ወላጁ ኢትዮጵያዊ ካልሆነ መወለድ ብቻ ዜግነት አያስገኝም። በኢፌዲሪ ሕገ-መንግሥት አንቀጽ 33 መሠረት ዜግነትን በግድ መገፈፍ ፍጹም የተከለከለ ነው።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Montevideo Elements, Hohfeld Rights & Citizenship Modes",
+        "prompt": {
+          "en": "(1) State the 4 Montevideo elements of a state plus the modern 5th element. (2) Define Hohfeld's Claim Rights vs. Liberty Rights. (3) What principle of citizenship from birth is used in Ethiopia?",
+          "om": "(1) Ulaagaalee Montevideo 4n fi isa 5ffaa himi. (2) Claim Rights fi Liberty Rights adda baasi. (3) Itoophiyaan dhalootaan lammummaa kennuuf seera kam hordofti?",
+          "am": "(1) 4ቱን የሞንቴቪዲዮ መመዘኛዎችና 5ኛውን ጨምረህ ጥቀስ። (2) Claim Rights እና Liberty Rightsን አነጻጽር። (3) ኢትዮጵያ በትውልድ ዜግነት ለመስጠት የምትከተለው መርህ የቱ ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Defined Territory, Permanent Population, Effective Government, Sovereignty (+ International Recognition).\n(2) Liberty Right: Freedom to act without interference; Claim Right: Imposes an obligation on another party to provide something.\n(3) Jus Sanguinis (by blood/descent ONLY); Jus Soli is not recognized.",
+          "om": "✅ (1) Territory, Population, Government, Sovereignty (+ Recognition).\n(2) Liberty Right: Bilisummaa dhiibbaa malee; Claim Right: Dirqama qaama biraa irratti gata.\n(3) Jus Sanguinis (dhiigaan qofa); Jus Soli hin jiru.",
+          "am": "✅ (1) Territory, Population, Government, Sovereignty (+ Recognition)።\n(2) Liberty Right፦ ያለ ጣልቃ ገብነት የመንቀሳቀስ ነፃነት፤ Claim Right፦ በሌላ አካል ላይ ግዴታ የሚጥል መብት።\n(3) Jus Sanguinis (በትውልድ/በደም ብቻ)፤ Jus Soli በኢትዮጵያ አይሠራም።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

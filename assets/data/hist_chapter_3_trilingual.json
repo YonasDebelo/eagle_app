@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "HIST 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 3: Polities, Economy and Socio-Cultural Processes to the 13th Century",
+      "om": "Kutaa 3: Siyaasa, Dinagdee fi Hawaasummaa hanga Jaarraa 13ffaatti",
+      "am": "ክፍል 3፡ ፖለቲካዊ፣ ኢኮኖሚያዊ እና ማኅበራዊ ሂደቶች እስከ 13ኛው መቶ ክፍለ ዘመን"
+    },
+    "mission": {
+      "en": "Master the Evolution of States (Punt, Da'amat, Aksum, Zagwe), External Contacts (Adulis trade, Prester John legend), Economic Formations, and Socio-cultural achievements.",
+      "om": "Guddina Mootummootaa (Punt, Da'amat, Aksum, Zagwe), Quunnamtii Alaa (Daldala Adulis, Prester John), fi Dinagdee sirriitti hubadhu.",
+      "am": "የመንግሥታት እድገት (Punt, Da'amat, Aksum, Zagwe)፣ የውጭ ግንኙነቶች (የአዱሊስ ንግድ፣ Prester John)፣ እና የኢኮኖሚ ቅርጾችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Unit 3 Haramaya Midterm questions focus on the Kebra Nagast, similarities between Aksumite and Zagwe rulers (roving political centers), the role of Da'amat (Mukarib title), and external contacts like the Periplus of the Erythrean Sea.",
+      "om": "Gaaffileen Mid Haramaayaa Kutaa 3ffaa Kebra Nagast, walfakkeenya bulchitoota Aksum fi Zagwe, Da'amat (Mukarib), fi sanadoota durii akka Periplus irratti xiyyeeffatu.",
+      "am": "የሐረማያ ሚድ ፈተና ለክፍል 3 በክብረ ነገሥት፣ የአክሱምና የዛግዌ ገዥዎች መመሳሰል (roving political center)፣ የDa'amat ሚና (Mukarib)፣ እና እንደ Periplus ባሉ ሰነዶች ላይ ያተኩራል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🏺",
+        "title_en": "1. Ancient States: Punt, Da'amat & Aksum",
+        "title_om": "1. Mootummoota Durii: Punt, Da'amat fi Aksum",
+        "title_am": "1. ጥንታዊ መንግሥታት፦ Punt, Da'amat እና Aksum"
+      },
+      {
+        "icon": "⛪",
+        "title_en": "2. Zagwe Dynasty & Kebra Nagast",
+        "title_om": "2. Bulchiinsa Zagwe fi Kebra Nagast",
+        "title_am": "2. የዛግዌ ሥርወ-መንግሥት እና ክብረ ነገሥት"
+      },
+      {
+        "icon": "🌍",
+        "title_en": "3. External Contacts & Trade",
+        "title_om": "3. Quunnamtii Alaa fi Daldala",
+        "title_am": "3. የውጭ ግንኙነቶች እና ንግድ"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test",
+      "question": {
+        "en": "Which one is FALSE about Da'amat?",
+        "om": "Waa'ee Da'amat kamtu SOBA?",
+        "am": "ስለ Da'amat ስህተት የሆነው የቱ ነው?"
+      },
+      "options": [
+        "A) Its rulers used a title called Mukarib",
+        "B) Inscriptions of its ruler written in Ge'ez language indicated its strong relation with Egypt",
+        "C) They have strong relation with South Arabia",
+        "D) It was the immediate precursor of the Aksumite empire"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Da'amat had strong relations with South Arabia (Sabaeans) and used the title Mukarib. It did NOT have Ge'ez inscriptions indicating strong relations with Egypt!",
+        "om": "✅ Deebii Sirrii: B! Da'amat dhiibbaa South Arabia jala turte. Ragaan barreeffama Ge'ez kan hariiroo Egypt waliin qabdu agarsiisu HIN turre!",
+        "am": "✅ ትክክለኛ መልስ፡ B! Da'amat በSouth Arabia ከፍተኛ ተጽዕኖ ስር የነበረች ሲሆን ከግብፅ ጋር የነበራትን ጠንካራ ግንኙነት የሚያሳይ በግዕዝ የተጻፈ ጽሑፍ አልነበረም!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "hist_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Ancient Polities and Legends",
+          "om": "Barnoota 1: Mootummoota Durii fi Seenaawwan",
+          "am": "ትምህርት 1፡ ጥንታዊ መንግሥታት እና ትውፊቶች"
+        },
+        "real_life_hook": {
+          "en": "Trade along the Red Sea coast led to the rise of powerful states like Aksum, while legends of a powerful Christian king named 'Prester John' shaped European attitudes towards Ethiopia.",
+          "om": "Daldalli naannoo Galaana Diimaa guddina mootummaa akka Aksum fidayyuu; seenaan mootii 'Prester John' jedhamuu immoo ilaalcha Awurooppaanonni Itoophiyaaf qaban bocera.",
+          "am": "በቀይ ባሕር ዳርቻ የነበረው ንግድ እንደ አክሱም ላሉ ኃያላን መንግሥታት መነሳት ምክንያት ሆኗል፤ የ'ፕሬስተር ጆን' አፈ-ታሪክ ደግሞ አውሮፓውያን ለኢትዮጵያ የነበራቸውን አመለካከት ቀርጿል።"
+        },
+        "key_points": [
+          {
+            "badge": "🏺 3.2-3.3 Polities & External Contacts",
+            "en": "• Da'amat: Rulers used the South Arabian title Mukarib.\n• Aksum: Main cause for decline was the loss of control over the Red Sea trade and rebellions of Beja and Agaw peoples.\n• Zagwe Dynasty: Founded by Mera Teklehaimanot.\n• Aksumite and Zagwe Similarities: Both used a roving political center (mobile royal court).\n• Kebra Nagast (Glory of Kings): The document that played a major role in the restoration of the \"Solomonic dynasty\".\n• Prester John Legend: Influenced external relations of the medieval Ethiopian Christian kingdom with Europe.",
+            "om": "• Da'amat: Bulchitoonni maqaa Mukarib fayyadamu turan.\n• Aksum: Sababni kufiatii ijoo to'annoo daldala Galaana Diimaa dhabuu dha.\n• Zagwe: Mera Teklehaimanot tu hundeesse. Roving political center fayyadamu turan.\n• Kebra Nagast: Sanada deebisanii dhaabbachuu \"Solomonic dynasty\" keessatti gahee guddaa taphate.",
+            "am": "• Da'amat፦ ገዥዎቹ Mukarib የሚለውን ማዕረግ ይጠቀሙ ነበር።\n• Aksum፦ የውድቀቱ ዋና ምክንያት በቀይ ባሕር ንግድ ላይ የነበረውን ቁጥጥር ማጣቱ ነው።\n• Zagwe፦ በመራ ተክለሃይማኖት ተመሠረተ። ተንቀሳቃሽ የፖለቲካ ማዕከል (roving political center) ይጠቀሙ ነበር።\n• ክብረ ነገሥት፦ የ'ሰለሞናዊ ሥርወ-መንግሥት'ን እንደገና መመለስ ሕጋዊ መሠረት የሰጠ ሰነድ ነው።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "The earliest known document on the history of Ethiopia and the Horn is The Periplus of the Erythrean Sea.",
+          "om": "Sanadni beekamaan inni jalqabaa seenaa Itoophiyaa ibsu The Periplus of the Erythrean Sea dha.",
+          "am": "ስለ ኢትዮጵያ ታሪክ የሚገልጸው የመጀመሪያው የታወቀ ሰነድ The Periplus of the Erythrean Sea ነው።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Ancient Polities & Legends)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) What royal title did Da'amat rulers use? (2) Who founded the Zagwe Dynasty? (3) Name the legend that shaped medieval Ethiopian-European diplomacy.",
+          "om": "(1) Mootonni Da'amat maqaa kabajaa isa kam fayyadaman? (2) Mootummaa Zagwe eenyutu hundeesse? (3) Oduu durii biyyoota Awurooppaa wajjin walitti hidhata uume eerii.",
+          "am": "(1) የዳአማት ገዢዎች ምን ዓይነት የማዕረግ ስም ይጠቀሙ ነበር? (2) የዛጉዌን ሥርወ-መንግሥት የመሠረተው ማን ነው? (3) የመካከለኛው ዘመን የኢትዮጵያና የአውሮፓ ግንኙነት ላይ ተጽዕኖ ያሳደረው አፈ-ታሪክ ማን ይባላል?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Mukarib**.\n(2) **Mera Teklehaimanot**.\n(3) The **Prester John** of the Indies legend.",
+          "om": "✅ (1) **Mukarib**.\n(2) **Mera Teklehaimanot**.\n(3) Oduu durii **Prester John**.",
+          "am": "✅ (1) **ሙካሪብ (Mukarib)**።\n(2) **መራ ተክለሃይማኖት**።\n(3) የ**ፕሬስተር ጆን (Prester John)** አፈ-ታሪክ።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (The Solomonic Legitimation)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a classmate how the Kebra Nagast served as a political and religious instrument to overthrow the Zagwe dynasty in 1270.",
+          "om": "Kebra Nagast akkamitti Mootummaa Zagwe kuffisuuf meeshaa siyaasaa fi amantii ta'ee tajaajile?",
+          "am": "ክብረ ነገሥት በ1270 የዛጉዌን ሥርወ-መንግሥት ለመጣል እንደ ፖለቲካዊና ሃይማኖታዊ መሣሪያ ሆኖ እንዴት እንዳገለገለ ለጓደኛህ አስረዳ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Zagwe rulers were Agaw and lacked claimed descent from Menilek I. Yekuno Amlak and his supporters popularized the Kebra Nagast to assert that only the \"Solomonic\" bloodline possessed divinely sanctioned rights to the Ethiopian imperial throne.",
+          "om": "✅ Zagwe saba Agaw waan ta'aniif hidhata dhiigaa Solomoon hin qaban jedhamanii himataman; Yikuno Amlak Kebra Nagast gargaarsifachuun aangoo dhuunfate.",
+          "am": "✅ የዛጉዌ ነገሥታት የአገው ተወላጆች በመሆናቸው ከቀዳማዊ ምኒልክ የዘር ሐረግ የላቸውም ተብለው ተወገዙ፤ ይኩኖ አምላክ ክብረ ነገሥትን በመጠቀም ንግሥናው የመለኮታዊ የሰሎሞን የዘር ሐረግ ብቻ ነው በማለት ሥልጣን ያዘ።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Aksumite Red Sea Geopolitics)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Analyze the strategic role of the port of Adulis in establishing Aksum as a global superpower connecting the Roman-Byzantine world with India.",
+          "om": "Buufatni doonii Adulis Mootummaan Aksum addunyaa irratti akka beekamu akkamitti gargaare?",
+          "am": "የአዱሊስ ወደብ አክሱምን ከሮማ-ባይዛንታይን እስከ ሕንድ ድረስ ካለው ዓለም አቀፍ የንግድ መስመር ጋር በማገናኘት የዓለም ኃያል መንግሥት እንድትሆን እንዴት እንዳስቻላት ተንትን።"
+        },
+        "ideal_answer": {
+          "en": "✅ Adulis controlled the Red Sea maritime bottleneck, funneling African ivory, gold, and frankincense to Rome and India in exchange for silk, spices, and glass, creating immense customs revenue financing Aksum's minted coinage.",
+          "om": "✅ Buufatni Adulis Galaana Diimaa irratti ilka arbaa, warqee fi ixaana gara Roomaa fi Hindiitti erguun diinagdee Aksum daran cimse.",
+          "am": "✅ አዱሊስ የቀይ ባሕር መተላለፊያን በመቆጣጠር የዝሆን ጥርስ፣ ወርቅና ዕጣን ወደ ሮምና ሕንድ እንዲላክ፣ በምላሹም ሐርና ቅመማ ቅመም እንዲገባ በማድረግ ለአክሱም ከፍተኛ የጉምሩክ ገቢ አስገኝቷል።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "hist_ch3_m1",
+        "claim": {
+          "en": "Myth #1: The decline of the Aksumite maritime empire was primarily caused by European naval invasions in the Red Sea.",
+          "om": "Hubannoo Dogoggoraa #1: Kufiinsi Mootummaa Aksum weerara doonii Awurooppaatiin dhufe.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ የአክሱም የባሕር ላይ ሥልጣኔ መዳከም በዋናነት የተከሰተው በአውሮፓውያን የባሕር ኃይል ወረራ ምክንያት ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Aksum declined due to the rise of Islamic caliphates cutting off international Red Sea trade routes, soil degradation, and internal rebellions by local Beja and Agaw populations—centuries before modern European naval ventures!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Aksum kan kufe daldalli Galaana Diimaa sababa babal'ina Islaamaatiin cufamuu, biyyeen gabbina dhabuu, fi fincila Beja fi Agaw tiin malee Awurooppaaniin miti!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ አክሱም የተዳከመው የእስልምና መስፋፋትን ተከትሎ የቀይ ባሕር የንግድ መስመር በመዘጋቱ፣ የአፈር መሸርሸርና የቤጃ እና የአገው ሕዝቦች አመጽ ምክንያት እንጂ ከአውሮፓውያን ጋር ምንም ግንኙነት የለውም!"
+        }
+      },
+      {
+        "id": "hist_ch3_m2",
+        "claim": {
+          "en": "Myth #2: The Zagwe Dynasty maintained a fixed permanent stone palace capital, unlike the Aksumites.",
+          "om": "Hubannoo Dogoggoraa #2: Mootonni Zagwe masaraa mootummaa dhaabbataa qabu turan.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ የዛጉዌ ሥርወ-መንግሥት ከአክሱማውያን በተለየ ቋሚና የማይለወጥ የድንጋይ ቤተ-መንግሥት መናገሻ ነበረው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Exam question from Haramaya! A key similarity between Aksumite and Zagwe polities was the use of a roving political center (mobile royal court moving across territories), although Lalibela carved rock churches in Roha.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Haramaayaa! Wal-fakkattiin Aksum fi Zagwe gidduu ture masaraa socho'aa (roving political center) fayyadamuu isaaniiti!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሐረማያ ፈተና ጥያቄ! በአክሱምና በዛጉዌ መካከል የነበረው ቁልፍ መመሳሰል ተዘዋዋሪ የፖለቲካ ማዕከል (roving political center) መጠቀማቸው ነው!"
+        }
+      },
+      {
+        "id": "hist_ch3_m3",
+        "claim": {
+          "en": "Myth #3: The Kebra Nagast was written during the Aksumite period by Emperor Ezana.",
+          "om": "Hubannoo Dogoggoraa #3: Kifla Negest kan barreeffame bara Aksum keessa Mooticha Ezaanaani.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ ክብረ ነገሥት የተሰኘው የታሪክ ሰነድ የተጻፈው በአክሱም ዘመን በንጉሥ ኢዛና ነበር።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): The Kebra Nagast (Glory of Kings) was compiled in the 14th century to legitimize the newly restored \"Solomonic Dynasty\" under Yekuno Amlak (1270), by tracing imperial lineage back to King Solomon and the Queen of Sheba!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Kebra Nagast Jaarraa 14ffaa keessa Mootummaa Solomonic Yikuno Amlak (1270) jalatti hundeessuuf mootota Solomoon fi Saabaa wajjin hidhata uumuuf barreeffame!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ክብረ ነገሥት የተዘጋጀው በ14ኛው መቶ ክፍለ ዘመን በ1270 የነገሠውን የይኩኖ አምላክን \"የሰሎሞናዊ ሥርወ-መንግሥት\" ሕጋዊነት ከንጉሥ ሰሎሞንና ከንግሥት ሳባ ጋር ለማያያዝ ነው!"
+        }
+      }
+    ]
+  }
+}

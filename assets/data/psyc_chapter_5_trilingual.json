@@ -1,0 +1,216 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 5: Personality",
+      "om": "Boqonnaa 5: Eenyummaa / Amala Dhuunfaa (Personality)",
+      "am": "ምዕራፍ 5፡ ስብዕና (Personality)"
+    },
+    "mission": {
+      "en": "Master the scientific definition of Personality (and how it differs from Character and Temperament), Sigmund Freud's Psychoanalytic Theory (Id, Ego, Superego & 8 Defense Mechanisms), the Trait Theory & Big Five Model (OCEAN), and Carl Rogers' Humanistic Theory (Self-Concept, Real vs. Ideal Self, Conditional vs. Unconditional Positive Regard, and the Fully Functioning Person).",
+      "om": "Hiika saayinsaawaa Personality (garaagarummaa isaa fi Character/Temperament), Tiyoorii Psychoanalytic Sigmund Freud (Id, Ego, Superego fi Maloota Ittisaa 8n), Trait Theory (OCEAN), fi Tiyoorii Humanistic Carl Rogers (Real vs. Ideal Self, Conditional vs. Unconditional Positive Regard) sirriitti hubadhu.",
+      "am": "የስብዕናን (Personality) ሳይንሳዊ ትርጉም (ከCharacter እና Temperament ያለውን ልዩነት)፣ የሲግመንድ ፍሮይድን ሳይኮአናሊቲክ ንድፈ-ሐሳብ (Id, Ego, Superego እና 8ቱ የመከላከያ ዘዴዎች)፣ የባህሪ ንድፈ-ሐሳብን (OCEAN) እና የካርል ሮጀርስን হিውማኒስቲክ ንድፈ-ሐሳብ በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "The word 'personality' comes from the Greek and Latin word 'persona', referring to the theatrical masks worn by ancient Greek actors. In psychology, personality is the unique pattern of enduring thoughts, feelings, and actions that characterize a person. Chapter 5 closes the Haramaya University Midterm scope (Chapters 1–5) and is a guaranteed source of questions on both the Midterm and COC Placement exams!",
+      "om": "Jechi 'personality' jedhu jecha Giriikii fi Laatiinii 'persona' (haguuggii fuulaa/mask taatota tiyaatira Giriikii) irraa dhufe. Saayikooloojii keessatti personality'n haala addaa yaada, miiraa fi gocha dhaabbataa nama tokko adda baasuudha. Boqonnaan 5 xumura qormaata Mid (Boqonnaa 1–5) fi madda gaaffilee COC ti!",
+      "am": "'Personality' የሚለው ቃል 'persona' (የጥንት የግሪክ ተዋናዮች የሚያጠልቁት ጭምብል) ከሚለው የግሪክና የላቲን ቃል የመጣ ነው። በሥነ-ልቦና ስብዕና ማለት አንድን ሰው የሚገልጹ ቋሚ የአስተሳሰብ፣ የስሜትና የድርጊት ንድፎች ናቸው። ምዕራፍ 5 የሚድ ፈተናን (ምዕራፍ 1–5) የሚያጠቃልል ወሳኝ ምዕራፍ ነው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🎭",
+        "title_en": "1. Meaning of Personality (Persona) vs. Character & Temperament",
+        "title_om": "1. Hiika Personality (Persona) vs. Character fi Temperament",
+        "title_am": "1. የስብዕና ትርጉም (Persona) ከCharacter እና Temperament አንጻር"
+      },
+      {
+        "icon": "🧠",
+        "title_en": "2. Freud's Psychoanalytic Theory: Id, Ego, Superego & 8 Defense Mechanisms",
+        "title_om": "2. Tiyoorii Psychoanalytic Freud: Id, Ego, Superego fi Maloota Ittisaa 8n",
+        "title_am": "2. የፍሮይድ ንድፈ-ሐሳብ፦ Id, Ego, Superego እና 8ቱ የመከላከያ ዘዴዎች"
+      },
+      {
+        "icon": "🌊",
+        "title_en": "3. Trait Theory: 3 Assumptions & The Big Five Model (O-C-E-A-N)",
+        "title_om": "3. Trait Theory: Tilmaamota 3n fi Moodeela Big Five (O-C-E-A-N)",
+        "title_am": "3. የባህሪ (Trait) ንድፈ-ሐሳብ፦ 3ቱ መነሻዎች እና የBig Five (O-C-E-A-N) ሞዴል"
+      },
+      {
+        "icon": "🌱",
+        "title_en": "4. Humanistic Theory (Carl Rogers): Real/Ideal Self & Positive Regard",
+        "title_om": "4. Humanistic Theory (Carl Rogers): Real/Ideal Self fi Positive Regard",
+        "title_am": "4. হিውማኒስቲክ ንድፈ-ሐሳብ (ካርል ሮጀርስ)፦ Real/Ideal Self እና Positive Regard"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2021 COC Entrance Q20)",
+      "question": {
+        "en": "On the Haramaya University Natural Science Entrance (COC) Exam, a question asked: 'Which one of the following is TRUE about the trait theory of personality?'",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa irratti: 'Waa'ee Trait Theory of Personality keessaa kamtu DHUGAADHA?' jedhamee gaafatame.",
+        "am": "በሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ላይ፦ 'ስለ ስብዕና የባህሪ ንድፈ-ሐሳብ (Trait theory of personality) እውነት የሆነው የቱ ነው?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) Personality traits change unpredictably every day and across every situation.",
+        "B) All human beings possess the exact same amount of every personality trait.",
+        "C) Personality traits are relatively stable over time and across situations, and people differ in how much of a trait they possess.",
+        "D) Personality is completely controlled by unconscious battle between the id and superego."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C! On Page 56 of the module, the Trait Approach makes 3 main assumptions: (1) Traits are relatively stable over time, (2) Traits are relatively stable across situations, and (3) People differ in how much of a particular trait they possess!",
+        "om": "✅ Deebii Sirrii: C! Fuula 56 moojulii irratti Trait Theory tilmaamota 3 qaba: (1) Amaloonni yeroo keessa dhaabbataadha, (2) Haala garaagaraa keessattis dhaabbataadha, (3) Namoonni hanga amala sanaa qabaniin garaagarummaa qabu!",
+        "am": "✅ ትክክለኛ መልስ፡ C! በሞጁሉ ገጽ 56 ላይ Trait Theory 3 ዋና መነሻዎች አሉት፦ (1) ባህሪያት በጊዜ ሂደት በአንጻራዊነት ቋሚ ናቸው፣ (2) በተለያዩ ሁኔታዎች ውስጥም ቋሚ ናቸው፣ (3) ሰዎች በያዙት የባህሪ መጠን ይለያያሉ!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch5_l1",
+        "title": {
+          "en": "Lesson 1: Meaning of Personality & Freud's Structures (Id, Ego, Superego)",
+          "om": "Barnoota 1: Hiika Personality fi Caasaalee Freud 3n (Id, Ego, Superego)",
+          "am": "ትምህርት 1፡ የስብዕና ትርጉም እና የፍሮይድ 3ቱ የስብዕና መዋቅሮች (Id, Ego, Superego)"
+        },
+        "real_life_hook": {
+          "en": "👶 The 6-Month-Old vs. 2-Year-Old Grabbing a Toy (Module Page 54): A 6-month-old baby grabs an object even when her parent shouts 'No!' because she only has an **Id** ('if it feels good, do it'). A 2-year-old pulls her hand back when the parent shouts 'No!'—and waits until the parent isn't looking to grab it! Why? Because her rational **Ego** has developed ('if it feels good, do it, but only if you can get away with it')!",
+          "om": "👶 Daa'ima Ji'a 6 vs. Waggaa 2 (Fuula 54): Daa'imni ji'a 6 yeroo maatiin 'Lakki!' jedhaniin illee meeshaa ni butti—sababiin isaas **Id** qofa qabdi ('if it feels good, do it'). Daa'imni waggaa 2 garuu adabbii sodaattee harka deebifti, yeroo maatiin hin argine eegdee fudhatti! Maaliif? Sababiin isaas **Ego**'n ishee guddateera!",
+          "am": "👶 የ6 ወር ሕፃን እና የ2 ዓመት ልጅ (ገጽ 54)፦ የ6 ወር ሕፃን ወላጆቿ 'አይሆንም!' ቢሏትም እቃውን ትነጥቃለች፤ ምክንያቱም **Id** ብቻ ነው ያላት ('ደስ ካለህ አድርገው')። የ2 ዓመት ልጅ ግን ቅጣትን ፈርታ እጇን ትመልሳለች፤ ወላጆቿ እስከማያዩ ጠብቃ ትወስדהለች! ለምን? ምክንያቱም **Ego** መዳበር ጀምሯል!"
+        },
+        "key_points": [
+          {
+            "badge": "🎭 5.1 Personality vs. Character vs. Temperament",
+            "en": "• Etymology: From Greek/Latin 'persona' = theatrical masks worn by Greek actors.\n• Scientific Definition: The unique pattern of enduring thoughts, feelings, and actions that characterize a person.\n• Two Crucial Distinctions (Module Page 52–53):\n  1. Character: Value judgments made about a person's MORALS or ethical behavior (good/bad character).\n  2. Temperament: The enduring hereditary/biological characteristics with which each person is BORN (such as infant irritability or adaptability).\n  (Note: Both character and temperament are vital parts of personality, but should not be confused with the whole!).",
+            "om": "• Madda Jechaa: 'Persona' (haguuggii fuulaa/mask taatota Giriikii).\n• Hiika: Haala addaa yaada, miiraa fi gocha dhaabbataa nama tokko ibsu.\n• Garaagarummaa Ijoo 2 (Fuula 52–53):\n  1. Character: Madaallii NAAMUSAA (moral/ethical judgment) nama tokkoo.\n  2. Temperament: Amala uumamaa kan namni tokko wajjin DHALATU (fkn: dafanii aaruu/irritability ykn madaquu/adaptability).",
+            "am": "• ሥርወ-ቃል፦ 'Persona' (የግሪክ ተዋናዮች የፊት ጭምብል)።\n• ትርጉም፦ አንድን ሰው የሚገልጹ ቋሚ የአስተሳሰብ፣ የስሜትና የድርጊት ንድፎች።\n• 2 ወሳኝ ልዩነቶች (ገጽ 52–53)፦\n  1. Character (ሥነ-ምግባር)፦ ስለ አንድ ሰው የሞራል ወይም የሥነ-ምግባር ሁኔታ የሚሰጥ ፍርድ።\n  2. Temperament (ተፈጥሯዊ ጠባይ)፦ እያንዳንዱ ሰው ሲወለድ አብሮት የሚወለድ ተፈጥሯዊ ባህሪ (ለምሳሌ፦ ቶሎ መነጫነጭ ወይም ከሁኔታዎች ጋር መላመድ)።"
+          },
+          {
+            "badge": "🏛️ 5.2.1 Sigmund Freud's 3 Structures of Personality (Id, Ego, Superego)",
+            "en": "• Core Premise: Formulated by Austrian physician Sigmund Freud. Personality arises from constant conflict between inborn biological urges (drives) and society's demands to tame them.\n• 1. The Id ('It' — 'If It Feels Good, Do It!'):\n  - Present at BIRTH; completely UNCONSCIOUS and amoral.\n  - Contains all basic biological drives (hunger, thirst, sex, aggression) fueled by psychological tension/instinctual energy called LIBIDO.\n  - Operates on the PLEASURE PRINCIPLE: immediate satisfaction of needs with zero regard for consequences.\n• 2. The Ego ('I' — 'The Executive Director'):\n  - Mostly CONSCIOUS, rational, logical, and cunning.\n  - Operates on the REALITY PRINCIPLE: satisfies the Id's demands and reduces libido ONLY in ways that avoid painful/negative consequences ('if it feels good, do it, but only if you can get away with it').\n• 3. The Superego ('Over the Self' — 'The Moral Watchdog'):\n  - Develops in preschool years as a child learns society's rules, customs, and expectations.\n  - Consists of TWO parts:\n    (i) Ego-Ideal: Measuring device / sum of all ideal, correct, acceptable behaviors learned from parents/society.\n    (ii) Conscience: Judges behavior against the ego-ideal, producing PRIDE when doing right and GUILT / moral anxiety when doing wrong.",
+            "om": "• 1. Id ('It' — 'If it feels good, do it!'):\n  - Dhalootumaan jira; guutummaatti UNCONSCIOUS fi naamusa hin beeku (amoral).\n  - Fedhii uumamaa (beela, dheebuu, wal-qunnamtii saalaa, loluu) fi humna LIBIDO of keessaa qaba.\n  - PLEASURE PRINCIPLE irratti hojjeta (battalumatti fedhii guuttachuu).\n• 2. Ego ('I' — 'Executive Director'):\n  - Irra caalaan CONSCIOUS fi sababaawaa (rational) dha.\n  - REALITY PRINCIPLE irratti hojjeta (miidhaa osoo hin fidin fedhii Id guutuu).\n• 3. Superego ('Over the Self' — 'Moral Watchdog'):\n  - Umurii mana barumsaa duraatti seeraa fi duudhaa hawaasaa barachuun uumama.\n  - Kutaalee 2 qaba: (i) Ego-Ideal (safartuu amala gaarii) fi (ii) Conscience (yeroo waan gaarii hojjetan boona/pride, yeroo balleessan immoo yakka/guilt uuma).",
+            "am": "• 1. Id ('It' — 'ደስ ካለህ አድርገው!'):\n  - ከውልደት ጀምሮ ያለ፣ ሙሉ በሙሉ ድብቅ (UNCONSCIOUS) እና ሞራል የማያውቅ ክፍል።\n  - ተፈጥሯዊ ፍላጎቶችንና ሊቢዶ (LIBIDO) የተባለውን ኃይል ይይዛል፤ በደስታ መርህ (PLEASURE PRINCIPLE) ይመራል።\n• 2. Ego ('I' — 'ዋና ሥራ አስፈጻሚው'):\n  - በአብዛኛው ንቁ (CONSCIOUS) እና ምክንያታዊ ክፍል።\n  - በእውነታ መርህ (REALITY PRINCIPLE) ይመራል (ጉዳት በማያስከትል መንገድ የIdን ፍላጎት ያሟላል)።\n• 3. Superego ('Over the Self' — 'የሞራል ጠባቂው'):\n  - የማኅበረሰቡን ደንব ও ሞራል በመማር ይዳብራል።\n  - 2 ክፍሎች አሉት፦ (i) Ego-Ideal (የጥሩ ባህሪ መለኪያ) እና (ii) Conscience (ህሊና — ጥሩ ሲሠሩ ኩራት፣ ስህተት ሲሠሩ የጥፋተኝነት ስሜት [guilt] ይፈጥራል)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Pleasure Principle / Unconscious / Libido = **ID**.\n• Reality Principle / Executive Director / Rational = **EGO**.\n• Moral Watchdog / Ego-Ideal + Conscience (Guilt & Pride) = **SUPEREGO**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Pleasure Principle / Unconscious / Libido = **ID**.\n• Reality Principle / Executive Director = **EGO**.\n• Moral Watchdog / Ego-Ideal + Conscience = **SUPEREGO**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• የደስታ መርህ (Pleasure Principle) / Libido = **ID**።\n• የእውነታ መርህ (Reality Principle) / Executive Director = **EGO**።\n• የሞራል ጠባቂ / Ego-Ideal + Conscience = **SUPEREGO**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch5_l2",
+        "title": {
+          "en": "Lesson 2: Freud's 8 Psychological Defense Mechanisms",
+          "om": "Barnoota 2: Maloota Ittisa Xiin-Sammuu Freud 8n (Defense Mechanisms)",
+          "am": "ትምህርት 2፡ የፍሮይድ 8ቱ የሥነ-ልቦና መከላከያ ዘዴዎች (Defense Mechanisms)"
+        },
+        "real_life_hook": {
+          "en": "⚽ Hating Your Boss vs. Playing Football (Module Page 55): If you hate your boss at work but go home and yell at your family members instead, that is **Displacement** (attacking a less threatening target). If an aggressive person channels that intense energy into playing competitive football, that is **Sublimation** (a socially acceptable outlet)!",
+          "om": "⚽ Hogganaa Hojii Jibbuu vs. Kubbaa Miilaa Taphachuu (Fuula 55): Hogganaa kee kan si aarse dhiistee manatti deebitee maatii kee irratti yoo iyyite **Displacement** dha! Namni aarii fi humna loluu qabu kubbaa miilaa taphachuutti yoo jijjiire immoo **Sublimation** dha!",
+          "am": "⚽ አለቃን መጥላት እና እግር ኳስ መጫወት (ገጽ 55)፦ በሥራ ቦታ አለቃህን ተናደህ እቤት ገብተህ በቤተሰብህ ላይ ብትጮህ **Displacement** ይባላል! ቁጡ የሆነ ሰው ኃይሉን በእግር ኳስ ጨዋታ ቢወጣው ደግሞ **Sublimation** (በማኅበረሰቡ ተቀባይነት ያለው መንገድ) ይባላል!"
+        },
+        "key_points": [
+          {
+            "badge": "🛡️ The 8 Defense Mechanisms & Verbatim Module Examples (Page 55)",
+            "en": "• Definition: Unconscious tactics used by the Ego to manage the constant conflict among Id, Ego, and Superego by preventing threatening material from surfacing or disguising it when it does.\n1. Repression: Banishing threatening thoughts, feelings, and memories into the unconscious mind. (Module Example: An Ethiopian husband who is defeated by his wife will not remember/talk it out again).\n2. Denial: Refusal to recognize or acknowledge a threatening reality. (Module Example: Mr. Geremew is an alcoholic who denies/doesn't accept being an alcoholic).\n3. Regression: Reverting to immature/childish behaviors that relieved anxiety in the past. (Module Example: A child who just entered school goes back to sucking their thumb or wetting the bed).\n4. Rationalization: Giving socially acceptable excuses/reasons for one's inappropriate behavior or failure. (Module Example: Making bad grades but claiming to be 'knowledge-oriented rather than grade-oriented, as grades only show superficial learning').\n5. Displacement: Expressing feelings toward a substitute person who is less threatening than the true target. (Module Example: Hating your boss but taking it out on family members).\n6. Projection: Attributing one's own undesirable feelings/impulses to other people. (Module Example: A paranoid person projecting their own anger onto others to justify isolation).\n7. Reaction Formation: Acting in a manner exactly OPPOSITE to one's true unconscious feelings. (Module Example: A person who acts overly conservative/peaceful on the outside while harboring violent impulses).\n8. Sublimation: Expressing sexual or aggressive urges through indirect, socially acceptable, constructive outlets. (Module Example: An aggressive person who loves playing football).\n• ⚠️ Module Rule: Using defense mechanisms is normal and necessary to cope with stress—it only becomes unhealthy when relied on to an EXTREME level!",
+            "om": "1. Repression: Yaadannoo nama qaanessu ykn sodaachisu gara unconscious mind tti awwaaluu (Fkn: Abbaa manaa Itoophiyaa kan haadha manaa isaatiin mo'amee sana booda guutummaatti irraanfatu).\n2. Denial: Dhugaa jiru amanuu diduu (Fkn: Obbo Geremew nama dhugaatiin qabame ta'ee osoo jiruu amanuu diduu).\n3. Regression: Gara amala daa'imummaatti deebi'uu (Fkn: Mucaa mana barumsaa jalqabe kan quba hodhuu ykn siree irratti fincaa'uutti deebi'u).\n4. Rationalization: Kufaatii ofiitiif sababa sobaa fudhatama qabu dhiyeessuu (Fkn: Qabxii gadhee fiduun 'ani qabxii osoo hin taane beekumsan barbaada' jechuu).\n5. Displacement: Aarii qaama sodaachisaa (boss) irraa gara qaama laafaa (maatii)tti naannessuu.\n6. Projection: Amala badaa ofii nama biraatti haquu.\n7. Reaction Formation: Miira dhugaa keessoo ofii faallaa isaatiin alaan agarsiisuu.\n8. Sublimation: Fedhii loluu ykn saalaa gara hojii hawaasa biratti fudhatama qabuutti jijjiiruu (Fkn: Nama loltuu kubbaa miilaa taphatu).",
+            "am": "1. Repression፦ የሚያስፈሩና የሚያሳፍሩ ትዝታዎችን ወደ ድብቁ አእምሮ መግፋት (ምሳሌ፦ በሚስቱ የተሸነፈ ባል ጉዳዩን ፈጽሞ መርሳቱ)።\n2. Denial (መካድ)፦ እውነታን አለመቀበል (ምሳሌ፦ አቶ ገረመው የአልኮል ሱሰኛ ሆኖ ሳለ ሱሰኛ መሆኑን መካዱ)።\n3. Regression፦ ወደ ሕፃንነት ባህሪ መመለስ (ምሳሌ፦ ት/ቤት የጀመረ ልጅ ጣቱን ወደ መጥባት ወይም አልጋ ላይ ወደ መሽናት መመለሱ)።\n4. Rationalization፦ ለስህተት ወይም ለውድቀት ጥሩ የሚመስል ምክንያት መስጠት (ምሳሌ፦ ዝቅተኛ ውጤት አምጥቶ 'እኔ ዕውቀት እንጂ ውጤት አይገድኝም' ማለት)።\n5. Displacement፦ ንዴትን ከሚያስፈራ ሰው (አለቃ) ወደ ማያስፈራ ሰው (ቤተሰብ) ማዞር።\n6. Projection፦ የራስን መጥፎ ስሜት ወደ ሌሎች ሰዎች መላከክ።\n7. Reaction Formation፦ በውስጥ ካለው እውነተኛ ስሜት ተቃራኒ የሆነ ባህሪ ማሳየት።\n8. Sublimation፦ የቁጣ ወይም የወሲብ ኃይልን በማኅበረሰቡ ተቀባይነት ወዳለው ተግባር መቀየር (ምሳሌ፦ ቁጡ ሰው እግር ኳስ ሲጫወት)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Haramaya exams love using the exact module examples! 'Mr. Geremew the alcoholic' = **Denial** | 'Grades only show superficial learning' = **Rationalization** | 'Hating your boss, yelling at family' = **Displacement** | 'Aggressive person playing football' = **Sublimation**!",
+          "om": "🦅 Furtuu Qormaataa: Fakkeenya moojulii yaadadhu! 'Obbo Geremew' = **Denial** | 'Qabxiin barnoota gubbaa qofa agarsiisa' = **Rationalization** | 'Boss jibbanii maatii irratti iyyuu' = **Displacement** | 'Kubbaa miilaa taphachuu' = **Sublimation**!",
+          "am": "🦅 የፈተና ቁልፍ፦ የሞጁሉን ምሳሌዎች አስታውስ! 'አቶ ገረመው' = **Denial** | 'ውጤት ላይ ላዩን ብቻ ነው የሚያሳየው' = **Rationalization** | 'አለቃን ጠልቶ ቤተሰብ ላይ መጮህ' = **Displacement** | 'እግር ኳስ መጫወት' = **Sublimation**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch5_l3",
+        "title": {
+          "en": "Lesson 3: Trait Theory & The Big Five Model (O-C-E-A-N)",
+          "om": "Barnoota 3: Trait Theory fi Moodeela Big Five (O-C-E-A-N)",
+          "am": "ትምህርት 3፡ የባህሪ (Trait) ንድፈ-ሐሳብ እና የBig Five (O-C-E-A-N) ሞዴል"
+        },
+        "real_life_hook": {
+          "en": "🌊 Why Do Some Students Always Arrive 10 Minutes Early With Organized Notes, While Others Lose Borrowed Pens? In the Big Five (**OCEAN**) model, being organized, punctual, and careful with belongings is high **Conscientiousness**, whereas being overly anxious, worried, and moody is high **Neuroticism**!",
+          "om": "🌊 Moodeela OCEAN: Barataan yeroo kabaju, qindoomina qabuu fi meeshaa namaa eegu **Conscientiousness** olaanaa qaba; namni garmalee dhiphatu, sodaatuu fi amalli isaa jijjiiramu immoo **Neuroticism** olaanaa qaba!",
+          "am": "🌊 የOCEAN ሞዴል፦ ሰዓት አክባሪ፣ የተደራጀና ለንብረት ጥንቃቄ የሚያደርግ ተማሪ ከፍተኛ **Conscientiousness** ሲኖረው፣ በጣም ተጨናቂና ስሜቱ ተለዋዋጭ የሆነ ሰው ደግሞ ከፍተኛ **Neuroticism** አለው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌊 5.2.2 Trait Theory (3 Assumptions) & The Big Five (OCEAN)",
+            "en": "• Definition: Sees personality as a combination of stable internal characteristics (traits) that people display consistently over time and across situations.\n• 3 Main Assumptions of Trait Theory (Page 56):\n  1. Traits are relatively stable (predictable) over time.\n  2. Traits are relatively stable across situations (competitive at work = competitive on the tennis court).\n  3. People differ in how much of a particular trait they possess (no two people are identical).\n• The Five-Factor Model / Big Five ('OCEAN'):\n  • O — Openness: Willingness to try new things and be open to new experiences (Low scorer = prefers status quo, dislikes change).\n  • C — Conscientiousness: Organization, motivation, punctuality, and care with belongings (Low scorer = always late, borrows items and fails to return them).\n  • E — Extraversion (term first used by Carl Jung): Outgoing and sociable (Extraverts) vs. solitary and disliking being the center of attention (Introverts).\n  • A — Agreeableness: Basic emotional style—easygoing, friendly, and pleasant (High) vs. grumpy, crabby, and hard to get along with (Low).\n  • N — Neuroticism: Emotional instability vs. stability—excessively worried, overanxious, and moody (High) vs. even-tempered and calm (Low).",
+            "om": "• Tilmaamota Trait Theory 3n: (1) Yeroo keessa dhaabbataadha, (2) Haala hundatti dhaabbataadha, (3) Namoonni hanga amala sanaa qabaniin adda adda.\n• Moodeela Big Five (OCEAN):\n  • O — Openness: Wanta haaraa yaaluuf banaa ta'uu.\n  • C — Conscientiousness: Qindoomina, yeroo kabajuu fi of-eeggannoo.\n  • E — Extraversion (Carl Jung): Nama waliin walitti madaquu (Extravert) vs. kophaa ta'uu filachuu (Introvert).\n  • A — Agreeableness: Namaatti toluu, arjummaa fi gammachuu (High) vs. dheekkamaa/grumpy (Low).\n  • N — Neuroticism: Tasgabbii miiraa dhabuu, garmalee yaadda'uu fi dhiphachuu.",
+            "am": "• 3ቱ የTrait Theory መነሻዎች፦ (1) በጊዜ ሂደት ቋሚ ናቸው፣ (2) በተለያዩ ሁኔታዎች ውስጥ ቋሚ ናቸው፣ (3) ሰዎች በባህሪው መጠን ይለያያሉ።\n• 5ቱ የBig Five (OCEAN) ገጽታዎች፦\n  • O — Openness፦ ለአዳዲስ ነገሮችና ልምዶች ክፍት መሆን።\n  • C — Conscientiousness፦ መደራጀት፣ ሰዓት አክባሪነትና ጥንቃቄ።\n  • E — Extraversion (ካርል ዩንግ)፦ ተግባቢነት (Extravert) እና ቁጥብነት/ብቸኝነትን መምረጥ (Introvert)።\n  • A — Agreeableness፦ ተግባቢ፣ ሩኅሩኅና ደስተኛ መሆን (ከፍተኛ) ወይም ነጭናጫና አስቸጋሪ መሆን (ዝቅተኛ)።\n  • N — Neuroticism፦ የስሜት አለመረጋጋት፣ ከመጠን በላይ መጨነቅና መዋዥቅ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap: Who first coined the terms **Extravert and Introvert**? **Carl Jung** (Module Page 57)!",
+          "om": "🦅 Kiyyoo Qormaataa: Jechoota **Extravert fi Introvert** jedhan jalqaba kan fayyadame eenyu? **Carl Jung** (Fuula 57)!",
+          "am": "🦅 የፈተና ወጥመድ፦ **Extravert እና Introvert** የሚሉትን ቃላት ለመጀመሪያ ጊዜ የተጠቀመው ማን ነው? **ካርል ዩንግ (Carl Jung)** (ገጽ 57)!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch5_l4",
+        "title": {
+          "en": "Lesson 4: Humanistic Theory of Personality (Carl Rogers & Abraham Maslow)",
+          "om": "Barnoota 4: Tiyoorii Humanistic (Carl Rogers fi Abraham Maslow)",
+          "am": "ትምህርት 4፡ হিውማኒስቲክ የስብዕና ንድፈ-ሐሳብ (ካርል ሮጀርስ እና አብርሃም ማስሎው)"
+        },
+        "real_life_hook": {
+          "en": "🎓 Tirhas vs. Chaltu at Haramaya (Module Page 59): Freshman **Tirhas's** parents told her she could study math or computer programming and they would love her no matter what (**Unconditional Positive Regard**). Freshman **Chaltu's** parents told her they would only love and respect her if she became a medical doctor (**Conditional Positive Regard**). According to Carl Rogers, Tirhas is free to become a **Fully Functioning Person**, while Chaltu's conditional pressure blocks her self-actualization!",
+          "om": "🎓 Fakkeenya Tirhas fi Chaltu (Fuula 59): Maatiin **Tirhas** 'herregas ta'e kompiitara yoo baratte yeroo hunda si jaallanna' jedhaniin (**Unconditional Positive Regard**). Maatiin **Chaltu** garuu 'doktora yoo taate qofa si jaallanna' jedhaniin (**Conditional Positive Regard**). Carl Rogers akka jedhutti Tirhas **Fully Functioning Person** ta'uu dandeessi!",
+          "am": "🎓 የትርሃስ እና የጫልቱ ምሳሌ (ገጽ 59)፦ የ**ትርሃስ** ወላጆች የፈለገችውን የትምህርት ዘርፍ ብትመርጥ ምንጊዜም እንደሚወዷት ነገሯት (**Unconditional Positive Regard**)። የ**ጫልቱ** ወላጆች ግን ዶክተር ካልሆነች እንደማይወዷትና እንደማያከብሯት አሳሰቧት (**Conditional Positive Regard**)። እንደ ካርል ሮጀርስ ትርሃስ **Fully Functioning Person** የመሆን ነፃነት አላት!"
+        },
+        "key_points": [
+          {
+            "badge": "🌱 5.2.3 The 'Third Force' in Psychology & Carl Rogers' Self-Concept",
+            "en": "• The 'Third Force': Humanistic psychology arose in the mid-20th century as a reaction against the pessimism of Freudian psychoanalysis (first force) and the external environmental control of Behaviorism (second force). Emphasizes human goodness, conscious free will, creativity, and the **self-actualizing tendency**.\n• Self-Concept (Carl Rogers): One's overall image of oneself, shaped by words and actions of 'significant others' (parents, teachers, friends). Consists of two halves:\n  1. Real Self: One's actual perception of one's true characteristics, traits, and abilities.\n  2. Ideal Self: The perception of what one SHOULD be or WOULD LIKE to be (primarily derived from parents/significant others).\n• Match vs. Mismatch:\n  - Congruence (Match between Real & Ideal Self): Person feels competent and capable.\n  - Incongruence (Mismatch / distorted view or impossible Ideal Self): Results in ANXIETY and NEUROTIC BEHAVIOR!",
+            "om": "• 'Third Force' (Humna 3ffaa): Ilaalchi Humanistic (Carl Rogers fi Abraham Maslow) ilaalcha dukkanaa'aa Freud fi to'annoo alaa Behaviorism mormuun dhalate.\n• Self-Concept (Carl Rogers): Fakkii namni tokko ofii isaatiif qabu; kutaalee 2 qaba:\n  1. Real Self: Dandeettii fi amala qabatamaan amma qabnu.\n  2. Ideal Self: Nama akkamii ta'uu akka qabnu ykn hawwinu.\n• Wal-simachuu vs. Wal-dhabuu:\n  - Real Self fi Ideal Self yoo wal-simatan = gahumsaa fi tasgabbii.\n  - Yoo wal-dhaban (Mismatch) = DHIPHINA (Anxiety) fi AMALA NEUROTIC fida!",
+            "am": "• 'ሦስተኛው ኃይል' (Third Force)፦ হিውማኒስቲክ ሥነ-ልቦና የፍሮይድን ተስፋ አስቆራጭ አመለካከትና የቢሄቪየራሊዝምን ውጫዊ ቁጥጥር በመቃወም የተነሳ ሲሆን በሰው ልጅ በጎነትና ነፃ ፈቃድ ላይ ያተኩራል።\n• Self-Concept (ካርል ሮጀርስ)፦ ሁለት ክፍሎች አሉት፦\n  1. Real Self፦ አሁን በተጨባጭ ያለን ማንነትና ችሎታ።\n  2. Ideal Self፦ ልንሆን የምንፈልገው ወይም መሆን ያለብን ማንነት።\n• Real Self እና Ideal Self ሲጣጣሙ ሰውየው ብቁ ይሆናል፤ ሳይጣጣሙ ሲቀሩ ግን ጭንቀት (Anxiety) እና የኒውሮቲክ ባህሪ ያስከትላል!"
+          },
+          {
+            "badge": "❤️ Positive Regard, Fully Functioning Person & Rogers vs. Maslow",
+            "en": "• Positive Regard: Warmth, affection, love, and respect from significant others:\n  - Unconditional Positive Regard: Love, affection, and respect with NO strings attached (like Tirhas's parents).\n  - Conditional Positive Regard: Love and respect that depend on doing only what others want (like Chaltu's parents demanding she become a doctor).\n• Fully Functioning Person (Rogers): A person actively exploring potentials, trusting their innermost intuitions, and experiencing a match between Real and Ideal Selves (requires Unconditional Positive Regard!).\n• Subtle Difference Between Maslow and Rogers (Page 59):\n  - For Maslow, self-actualization is an ultimate GOAL people strive to reach (e.g., Albert Einstein, Mahatma Gandhi, Eleanor Roosevelt, Nelson Mandela).\n  - For Rogers, being a 'fully functioning person' is the ongoing PROCESS and necessary step required to reach self-actualization!",
+            "om": "• Unconditional Positive Regard: Jaalalaa fi kabaja haala tokko malee kennamu (maatii Tirhas).\n• Conditional Positive Regard: Jaalala haala irratti hundaa'e ('yoo doktora taate qofa si jaallanna' — maatii Chaltu).\n• Fully Functioning Person (Rogers): Nama Real fi Ideal Self isaa wal-simatee dandeettii isaa bilisummaan qoratu (Unconditional Positive Regard barbaada!).",
+            "am": "• Unconditional Positive Regard፦ ያለ ምንም ቅድመ-ሁኔታ የሚሰጥ ፍቅርና ክብር (የትርሃስ ወላጆች)።\n• Conditional Positive Regard፦ በቅድመ-ሁኔታ ላይ የተመሠረተ ፍቅር (የጫልቱ ወላጆች)።\n• Fully Functioning Person (ሮጀርስ)፦ Real እና Ideal Self የተጣጣመለትና አቅሙን በነፃነት የሚጠቀም ሰው (Unconditional Positive Regard የግድ ያስፈልገዋል!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What causes **anxiety and neurotic behavior** in Carl Rogers' theory? A **mismatch (gap) between the Real Self and the Ideal Self**!",
+          "om": "🦅 Furtuu Qormaataa: Tiyoorii Carl Rogers keessatti dhiphina (anxiety) fi neurotic behavior maaltu fida? **Garaagarummaa (mismatch) Real Self fi Ideal Self gidduu jiru!**",
+          "am": "🦅 የፈተና ቁልፍ፦ በካርል ሮጀርስ ንድፈ-ሐሳብ መሠረት ለጭንቀት (anxiety) መንስኤው ምንድን ነው? **በReal Self እና በIdeal Self መካከል ያለው አለመጣጣም (mismatch)!**"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch5_m1",
+        "claim": {
+          "en": "Myth #1: 'Using psychological defense mechanisms is always abnormal and a sign of severe mental illness.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Defense mechanisms fayyadamuun yeroo hunda mallattoo dhibee sammuu cimaati.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የሥነ-ልቦና መከላከያ ዘዴዎችን (Defense mechanisms) መጠቀም ምንጊዜም የአእምሮ ሕመም ምልክት ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 55 of the module explicitly states: 'Our use of defense mechanisms is NOT considered as inappropriate or unhealthy unless we rely on them to an EXTREME level. Remember that all of us use defense mechanisms to manage our conflict and stress!'",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 55 moojulii: 'Defense mechanisms fayyadamuun hanga garmalee (extreme level) hin taanetti dhibee ykn dogoggora MITI; hundkeenya dhiphina to'achuuf ni fayyadamna!' jedha.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በገጽ 55 ላይ በግልጽ እንደተቀመጠው መከላከያ ዘዴዎችን መጠቀም ከመጠን በላይ (extreme level) ካልሆነ በስተቀር ጤናማና ሁላችንም ውጥረትን ለመቋቋም የምንጠቀምበት ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Discussion Question 1 (Module Page 60)",
+        "prompt": {
+          "en": "Module Page 60 Question 1: Distinguish clearly between Personality, Character, and Temperament.",
+          "om": "Gaaffii Moojulii Fuula 60 Q1: Garaagarummaa Personality, Character fi Temperament ibsi.",
+          "am": "የሞጁሉ ጥያቄ (ገጽ 60 Q1)፦ በPersonality፣ Character እና Temperament መካከል ያለውን ልዩነት ግለጽ።"
+        },
+        "ideal_answer": {
+          "en": "✅ • **Personality:** The unique pattern of enduring thoughts, feelings, and actions characterizing a person.\n• **Character:** Value judgments made about a person's morals or ethical behavior.\n• **Temperament:** The innate, biologically based enduring characteristics with which a person is born (e.g., irritability or adaptability).",
+          "om": "✅ • **Personality:** Haala addaa yaada, miiraa fi gocha dhaabbataa nama tokkoo.\n• **Character:** Madaallii naamusaa (moral/ethical judgment).\n• **Temperament:** Amala uumamaa kan namni tokko wajjin dhalatu (irritability/adaptability).",
+          "am": "✅ • **Personality፦** አንድን ሰው የሚገልጹ ቋሚ የአስተሳሰብ፣ የስሜትና የድርጊት ንድፎች።\n• **Character፦** ስለ ሰውየው የሞራል/ሥነ-ምግባር ሁኔታ የሚሰጥ ፍርድ።\n• **Temperament፦** ሰው ሲወለድ አብሮት የሚወለድ ተፈጥሯዊ ጠባይ።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 2: Learning and Theories of Learning",
+      "om": "Boqonnaa 2: Barachuu fi Tiyooriwwan Barachuu (Learning and Theories of Learning)",
+      "am": "ምዕራፍ 2፡ መማር እና የመማር ንድፈ-ሐሳቦች (Learning and Theories of Learning)"
+    },
+    "mission": {
+      "en": "Master the #1 highest-weighted Haramaya Final & Midterm chapter in General Psychology: definition and attributes of learning, factors influencing learning, Classical Conditioning (Pavlov), Operant Conditioning (Skinner - Reinforcement/Punishment/Schedules/Shaping), Social Learning (Bandura), and Cognitive Learning (Latent & Insight).",
+      "om": "Boqonnaa qormaata Final fi Mid saayikooloojii keessatti qabxii guddaa qabatu kana injifadhu: hiika barachuu, factoroota, Classical Conditioning (Pavlov), Operant Conditioning (Skinner), Social Learning (Bandura), fi Cognitive Learning (Latent & Insight).",
+      "am": "በአጠቃላይ ሥነ-ልቦና ፋይናል እና ሚድ ፈተና ከፍተኛውን ቦታ የሚይዘውን ይህን ምዕራፍ ይቆጣጠሩ፦ የመማር ትርጉም፣ ተጽዕኖ የሚያሳድሩ ምክንያቶች፣ ክላሲካል ኮንዲሽኒንግ (ፓቭሎፍ)፣ ኦፔራንት ኮንዲሽኒንግ (ስኪነር)፣ ማኅበራዊ መማር (ባንዱራ) እና የእውቀት መማር (Latent & Insight)።"
+    },
+    "root_foundation": {
+      "en": "Almost all human behavior is learned. In Psychology, learning is defined as 'a relatively permanent change in behavior occurring as a result of experience or practice' (excluding changes due to illness, fatigue, maturation, or intoxicants). Chapter 2 explores how we acquire behaviors through association (Classical), consequences (Operant), observation (Social), and cognitive processing (Latent & Insight), and represents a major block of questions on Haramaya University exams.",
+      "om": "Amalli namoota hundi jechuun ni danda'ama baratameedha. Saayikooloojii keessatti barachuun 'jijjiirama amala keessatti argamu kan muuxannoo ykn gyakorriitiin dhufu fi tursiisaa ta'e' dha (dhibee, dadhabbiin, guddina qaamaa ykn al-qalbii irraa kan ka'e miti). Boqonnaan 2 akkamiin amalli akka baratamu (Classical, Operant, Social, Cognitive) qorata.",
+      "am": "Almost all human behavior is learned. በሥነ-ልቦና መማር ማለት 'ልምድ ወይም ልምምድ በማድረግ በባህሪ ላይ የሚመጣ አንጻራዊ ቋሚ ለውጥ' ነው። ምዕራፍ 2 ባህሪ እንዴት እንደሚቀሰቀስ (በክላሲካል፣ በኦፔራንት፣ በማኅበራዊ እና በእውቀት) በስፋት ይዳስሳል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📖",
+        "title_en": "1. Definition, Characteristics & Factors Influencing Learning",
+        "title_om": "1. Hiika, Amaloota fi Factoroota Barachuu",
+        "title_am": "1. የመማር ትርጉም፣ ባህሪያት እና ተጽዕኖ የሚያሳድሩ ምክንያቶች"
+      },
+      {
+        "icon": "🔔",
+        "title_en": "2. Classical Conditioning (Pavlov: UCS, UCR, CS, CR, Extinction & Generalization)",
+        "title_om": "2. Classical Conditioning (Pavlov: UCS, UCR, CS, CR)",
+        "title_am": "2. ክላሲካል ኮንዲሽኒንግ (ፓቭሎፍ፦ UCS, UCR, CS, CR)"
+      },
+      {
+        "icon": "⚙️",
+        "title_en": "3. Operant Conditioning (Skinner: Reinforcement, Schedules, Punishment & Shaping)",
+        "title_om": "3. Operant Conditioning (Skinner: Reinforcement, Punishment, Schedules)",
+        "title_am": "3. ኦፔራንት ኮንዲሽኒንግ (ስኪነር፦ Reinforcement, Punishment, Schedules, Shaping)"
+      },
+      {
+        "icon": "👥",
+        "title_en": "4. Social Learning Theory (Bandura: Attention, Retention, Motor Repr., Motivation)",
+        "title_om": "4. Social Learning (Bandura: Attention, Retention, Motor Repr., Motivation)",
+        "title_am": "4. ማኅበራዊ መማር (ባንዱራ፦ Attention, Retention, Motor Repr., Motivation)"
+      },
+      {
+        "icon": "🧠",
+        "title_en": "5. Cognitive Learning Theory (Latent Learning & Insight Learning)",
+        "title_om": "5. Cognitive Learning (Latent Learning fi Insight Learning)",
+        "title_am": "5. የእውቀት መማር (Latent Learning እና Insight Learning)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Haramaya Past Exam)",
+      "question": {
+        "en": "On the Haramaya University Psychology Exam, a question asked: 'Habtamush sells shoes for a living. His salary depends on how many pairs of shoes he can sell in a two-week period. What schedule of reinforcement is Habtamush being paid with?'",
+        "om": "Qormaata Yuunivarsiitii Haramaayaa irratti: 'Habtamush kophee gurguura. Mindaan isaa guyyaa 14 keessatti kophee meeqa akka gurgure irratti hundaa'a. Schedule of reinforcement kamiin kaffalame?'",
+        "am": "በሐረማያ ዩኒቨርሲቲ ፈተና ላይ፦ 'አብታሙ ጫማ ይሸጣል። ደመወዙ የሚወሰነው በሁለት ሳምንት ውስጥ በሸጠው የጫማ ብዛት ነው። በምን ዓይነት የማጠናከሪያ ሰንጠረዥ (schedule of reinforcement) ነው የሚከፈለው?'"
+      },
+      "options": [
+        "A) Variable ratio schedule",
+        "B) Variable interval schedule",
+        "C) Fixed ratio schedule",
+        "D) Fixed interval schedule"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (Fixed ratio schedule)! Working on commission where pay depends on a fixed, set number of items sold is a classic Fixed Ratio schedule. If it were paid every two weeks regardless of sales, it would be Fixed Interval[cite: 226]!",
+        "om": "✅ Deebii Sirrii: C (Fixed ratio schedule)! Hojiin Koomishinii (commission) lakkoofsa meeshaa gurgurame irratti hundaa'u Fixed Ratio dha. Torban lamaan keessatti yeroo qofaaf yoo ta'e garuu Fixed Interval ta'a[cite: 226]!",
+        "am": "✅ ትክክለኛው መልስ፡ C (Fixed ratio schedule)! በኮሚሽን መሠረት በሽያጭ ብዛት የሚከፈልበት ሥራ Fixed Ratio ይባላል[cite: 226]!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch2_l1",
+        "title": {
+          "en": "Lesson 1: Definition, Characteristics & Factors Influencing Learning",
+          "om": "Barnoota 1: Hiika, Amaloota fi Factoroota Barachuu",
+          "am": "ትምህርት 1፡ የመማር ትርጉም፣ ባህሪያት እና ተጽዕኖ የሚያሳድሩ ምክንያቶች"
+        },
+        "real_life_hook": {
+          "en": "💡 Is Growing a Beard 'Learning'? If a 15-year-old boy's beard starts growing, is that psychological learning? NO! The module explicitly states that learning excludes changes due to illness, fatigue, maturation, or intoxicants. Learning requires experience or practice!",
+          "om": "💡 Saafni biqiluu 'Barachuu (Learning)' dhaarii? Daa'imni umuriin isaa 15 gizee saafni isaa biqilu barachuu miti! Moojulichi dhibee, dadhabbiin, guddina qaamaa (maturation) ykn al-qalbii irraa kan ka'e barachuu miti jechuun barsiisa.",
+          "am": "💡 ጢም ማውጣት 'መማር' ነውን? የ15 ዓመት ልጅ ጢም ማውጣት የሥነ-ልቦና መማር አይደለም! ሞጁሉ በግልጽ እንደሚያስቀምጠው ከእድገት (maturation)፣ ከሕመም ወይም ከድካም የሚመጡ ለውጦች መማር አይደሉም!"
+        },
+        "key_points": [
+          {
+            "badge": "📖 Definition & 9 Characteristics of Learning",
+            "en": "• Standard Definition: 'Learning is a relatively permanent change in behavior occurring as a result of experience or practice.'\n• Key Attributes: Excludes changes due to illness, fatigue, biological maturation, or intoxicants (drugs/alcohol).\n• Yoakman & Simpson's 9 Characteristics of Learning:\n  1. Continuous modification of behavior throughout life.\n  2. Pervasive (reaches into all aspects of human life).\n  3. Involves the whole person (socially, emotionally, intellectually).\n  4. Change in the organization of experiences.\n  5. Responsive to incentives.\n  6. Active and purposeful process.\n  7. Depends on maturation, motivation, and practice.\n  8. Multifaceted.",
+            "om": "• Hiika Isaa: 'Barachuun jijjiirama amala keessatti argamu kan tursiisaa ta'e fi muuxannoo ykn gyakorriitiin dhudha.'\n• Amaloota 9n (Yoakman & Simpson): Jireenya guutuu itti fufa, hawaasummaa fi miiraan nama hundaa qabata, badhaasaaf deebii kenna, hojii dammaqaa fi kaayyoo qabudha.",
+            "am": "• መሠረታዊ ትርጉም፦ 'መማር ማለት ልምድ ወይም ልምምድ በማድረግ በባህሪ ላይ የሚመጣ አንጻራዊ ቋሚ ለውጥ ነው።'\n• 9ቱ ባህሪያት (Yoakman & Simpson)፦ ዕድሜ ልክ የሚቀጥል፣ ሁሉን አቀፍ የሆኑ፣ ንቁና ዓላማ ያለው ነው።"
+          },
+          {
+            "badge": "📊 8 Factors Influencing Learning",
+            "en": "1. Motivation: Stronger and clearer motives increase enthusiasm and effort.\n2. Maturation: Neuro-muscular readiness is essential before learning a task.\n3. Health Condition: Malnutrition, sensory defects, fatigue, and lack of sleep hinder learning.\n4. Psychological Wellbeing: Worries and fears block learning, whereas self-confidence fosters it.\n5. Good Working Conditions: Fresh air, lighting, comfortable temperature, and absence of noise.\n6. Background Experiences: Prior knowledge from previous courses helps master new tasks.\n7. Length of Working Period: Neither too short nor too long (prevents fatigue).\n8. Massed vs. Distributed Learning: Distributed learning across time with reasonable rest gaps is vastly superior to crammed learning!",
+            "om": "1. Motivation (Kakka'umsa): Kakka'umsi cimaan tattaaffii dabala.\n2. Maturation (Guddina Qaamaa): Qophii qaamaa fi narvii gaafata.\n3. Health Condition (Fayyaa): Dadhabbiin, hirribi dhabuu fi dhukkubni ni gufachiisa.\n4. Working Conditions (Haala Hojii): Qilleensa qulqulluu, ibsaa fi sagalee irraa bilisa ta'uu.\n5. Massed vs. Distributed Learning: Qorannoo yeroo dheeraatti qooduun (distributed) dubbisuun cramming irra baay'ee filatamaadha.",
+            "am": "1. Motivation (ተነሳሽነት)፦ ጠንካራ ተነሳሽነት ጥረትን ይጨምራል።\n2. Maturation (እድገት)፦ የአካልና የነርቭ ዝግጅት ያስፈልጋል።\n3. Health Condition (ጤና)፦ ድካም፣ የእንቅልፍ ማጣትና ሕመም መማርን ይጎዳል።\n4. Massed vs. Distributed Learning፦ ትምህርትን በጊዜ ሰሌዳ መከፋፈል (distributed) ተደራርቦ ከማንበብ (cramming) እጅግ የተሻለ ነው።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🚨 HU Exam Alert: Remember that Distributed Learning (spreading study across time) beats Crammed learning every time on Haramaya exams!",
+          "om": "🚨 Qormaata HU: Distributed learning (yeroo dhaan qoodanii qo'achuu) cramming (guyyaa dhumaa walitti tuulanii dubbisuu) akka caalu dagati!",
+          "am": "🚨 የሐረማያ ፈተና ማስታወሻ፦ Distributed learning (ጊዜን ሰጥቶ ማጥናት) ከመደራረብ (cramming) እጅግ የላቀ ውጤት እንደሚያስገኝ አትርሳ!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch2_l2",
+        "title": {
+          "en": "Lesson 2: Classical Conditioning (Ivan Pavlov)",
+          "om": "Barnoota 2: Classical Conditioning (Ivan Pavlov)",
+          "am": "ትምህርት 2፡ ክላሲካል ኮንዲሽኒንግ (ኢቫን ፓቭሎፍ)"
+        },
+        "real_life_hook": {
+          "en": "💉 The Medical Needle Fear (HU Past Exam Q15): Why do little children start crying the moment they walk into a clinic and see a nurse holding a sterile needle? Because the neutral sight of the needle (CS) was paired with the painful injection (UCS), creating an involuntary conditioned fear response (CR)!",
+          "om": "💉 Sodaannoo Alangoo/Talalloo (Qormaata HU Q15): Daa'imman kilinika seenanii qofa ni boyyu. Maaliif? Alangoo (CS) dhukkubbii waraansa (UCS) waliin waan walqabateef, sodaannoo (CR) uuma!",
+          "am": "💉 የመርፌ ፍርሃት (የሐረማያ ፈተና Q15)፦ ሕፃናት ክሊኒክ ሲገቡ መርፌውን (CS) ከሕመሙ (UCS) ጋር በማገናኘት በፈቃዳቸው ሳይሆን ባለማወቅ ፍርሃት (CR) ያዳብራሉ!"
+        },
+        "key_points": [
+          {
+            "badge": "🔔 The 4 Elements of Classical Conditioning & Pavlov's Dog",
+            "en": "• Definition: Learning in which a neutral stimulus comes to elicit a response after being paired with a natural stimulus that already brings about that response (also called substitution learning).\n• The 4 Basic Terms:\n  1. Neutral Stimulus (NS): Does not naturally bring about the response of interest before conditioning (e.g., bell sound).\n  2. Unconditioned Stimulus (UCS): Naturally and automatically triggers a response without prior training (e.g., meat/food).\n  3. Unconditioned Response (UCR): Natural, innate, unlearned response to the UCS (e.g., salivation at food).\n  4. Conditioned Stimulus (CS): A former neutral stimulus that, after pairing with the UCS, now triggers the response (e.g., bell sound).\n  5. Conditioned Response (CR): The learned response to the conditioned stimulus (e.g., salivation at the bell).",
+            "om": "• Hiika: Barachuu kan suuraan ykn sagaleen neutral ta'e unka uumamaa waliin walitti hidhamuun deebii fidu.\n• Kutaalee 4n:\n  1. Neutral Stimulus (NS): Jalqaba deebii hin qabne (fkn: sagalee bilbilaa).\n  2. Unconditioned Stimulus (UCS): Uumamaan deebii fidu (fkn: foon).\n  3. Unconditioned Response (UCR): Deebii uumamaa (fkn: bishaan afaanitti guuruu foon arguun).\n  4. Conditioned Stimulus (CS): Sagalee bilbilaa kan amma deebii fiduu danda'u.\n  5. Conditioned Response (CR): Deebii baratame (sagalee bilbilaatiin bishaan afaanitti guuruu).",
+            "am": "• ትርጉም፦ ገለልተኛ የሆነ ነገር (Neutral stimulus) ከተፈጥሮአዊ ነገር ጋር በመቀላቀል ምላሽ መስጠት የሚጀምርበት የመማር ሂደት።\n• 4ቱ መሠረታዊ ቃላት፦\n  1. Neutral Stimulus (NS)፦ በራሱ ምንም ምላሽ የማይሰጥ (ለምሳሌ፦ የደወል ድምፅ)።\n  2. Unconditioned Stimulus (UCS)፦ በተፈጥሮው ያለ ሥልጠና ምላሽ የሚሰጥ (ለምሳሌ፦ ሥጋ)።\n  3. Unconditioned Response (UCR)፦ የተፈጥሮ ምላሽ (ለምሳሌ፦ ሥጋ ሲያዩ ማንጠባጠብ)።\n  4. Conditioned Stimulus (CS)፦ ከUCS ጋር ተጣምሮ ምላሽ መስጠት የጀመረው ገለልተኛ ቃል (ደወል)።\n  5. Conditioned Response (CR)፦ የተማረው ምላሽ (በደወል ድምፅ ብቻ ማንጠባጠብ)።"
+          },
+          {
+            "badge": "📈 Principles: Generalization, Discrimination, Extinction & Spontaneous Recovery",
+            "en": "• Stimulus Generalization: Stimuli similar to the CS also elicit the CR (e.g., a dog salivating to a doorbell or telephone bell).\n• Stimulus Discrimination: Distinguishing between similar stimuli and responding ONLY to the exact CS (e.g., salivating *only* to the specific dinner bell).\n• Extinction: Repeatedly presenting the CS (bell) *without* the UCS (food) causes the CR to diminish and eventually stop.\n• Spontaneous Recovery: The reemergence of an extinguished CR after a period of rest, though weaker than originally.",
+            "om": "• Stimulus Generalization: Wantoota CS wajjin fakkaatanis deebii walfakkaataa fidu (fkn: bilbila balbalaa ykn bilbila manaa).\n• Stimulus Discrimination: Wantoota wal-fakkaatan addaan baasanii CS qofaaf deebii kennuu.\n• Extinction: CS (bilbila) irra deddeebi'anii UCS (foon) malee yoo dhiyeessan CR'n ni bada.\n• Spontaneous Recovery: Yeroo boqonnaa booda CR'n deebi'ee mul'achuu.",
+            "am": "• Stimulus Generalization፦ ከCS ጋር ተመሳሳይ የሆኑ ሌሎች ነገሮችም ተመሳሳይ ምላሽ እንዲሰጡ ማድረግ።\n• Stimulus Discrimination፦ ተመሳሳይ ነገሮችን ለይቶ ማወቅና ለትክክለኛው CS ብቻ ምላሽ መስጠት።\n• Extinction፦ CS (ደወል) ከUCS (ሥጋ) ጋር ሳይገናኝ ለብቻው ሲቀር ምላሹ መጥፋት።\n• Spontaneous Recovery፦ ከቆይታ በኋላ የጠፋው ምላሽ በድንገት መልሶ ማገርሸት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Exam Key: Extinction does NOT eliminate the conditioned response permanently—it only inhibits it. That's why Spontaneous Recovery can happen after a rest period!",
+          "om": "🦅 Furtuu Qormaataa: Extinction deebicha guutummaatti hin balleessu (inhibit godha qofa). Kanaafuu Spontaneous Recovery uumamuu danda'a!",
+          "am": "🦅 የፈተና ቁልፍ፦ Extinction ምላሹን ሙሉ በሙሉ አያጠፋውም (ይከለክለዋል እንጂ)። ለዚህም ነው Spontaneous Recovery ሊከሰት የሚችለው!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch2_l3",
+        "title": {
+          "en": "Lesson 3: Operant Conditioning (B.F. Skinner)",
+          "om": "Barnoota 3: Operant Conditioning (B.F. Skinner)",
+          "am": "ትምህርት 3፡ ኦፔራንት ኮንዲሽኒንግ (ቢ.ኤፍ. ስኪነር)"
+        },
+        "real_life_hook": {
+          "en": "🏆 Commission Work & Pop Quizzes (HU Past Exam Q3 & Q8): Why is selling shoes on commission a Fixed Ratio schedule[cite: 226], while pop quizzes are a Variable Interval schedule[cite: 222]? Because commission requires a fixed number of sales (Ratio), whereas pop quizzes happen after an unknown, varying amount of time (Interval)[cite: 222, 226]!",
+          "om": "🏆 Hojii Koomishinii fi Pop Quiz (Qormaata HU Q3 & Q8): Gurgurtaa kophee koomishiniin hojjechuun Fixed Ratio yoo ta'u[cite: 226], pop quiz immoo Variable Interval dha[cite: 222]! Sababiin isaas koomishiniif lakkoofsi meeshaa gurgurame murtaa'aadha (Ratio); pop quiz garuu yeroo hin beekamneen dhufa (Interval)[cite: 222, 226].",
+          "am": "🏆 በኮሚሽን መሠረት የሚሠራ ሥራ Fixed Ratio ሲሆን[cite: 226], ድንገተኛ ፈተናዎች (pop quizzes) ግን Variable Interval ናቸው[cite: 222]! ምክንያቱም ኮሚሽን የተወሰነ የሸቀጥ ብዛት ይጠይቃል (Ratio)፤ ፈተናው ግን ባልታወቀ የጊዜ ሰሌዳ ይመጣል (Interval)[cite: 222, 226]।"
+        },
+        "key_points": [
+          {
+            "badge": "⚙️ Operant Conditioning, Reinforcement & Punishment (4 Ways to Modify Behavior)",
+            "en": "• Definition: Learning in which voluntary responses are strengthened or weakened depending on their favorable or unfavorable consequences (coined by B.F. Skinner using the 'Skinner Box'[cite: 230]).\n• Primary vs. Secondary Reinforcers:\n  - Primary Reinforcers: Satisfy biological needs naturally (food, water, warmth) without prior learning.\n  - Secondary Reinforcers: Learned through association with primary reinforcers (money, praise, good grades, gold stars).\n• The 4 Ways to Modify Behavior:\n  1. Positive Reinforcement: ADDING a desirable stimulus to INCREASE behavior (getting a gold star for good work).\n  2. Negative Reinforcement: REMOVING an aversive stimulus to INCREASE behavior (stopping a loud buzzer when you buckle your seatbelt, or stopping nagging when you study).\n  3. Positive Punishment: ADDING an unpleasant stimulus to DECREASE behavior (getting spanked or assigned extra chores).\n  4. Negative Punishment (Punishment by Removal): REMOVING a valued stimulus to DECREASE behavior (losing car keys or phone privileges).",
+            "om": "• Hiika: Barachuu amala fedhiidhaan raawwatamuu fi bu'aa isaa hordofuun cimu ykn laafu.\n• Primary Reinforcers: Fedhii uumamaa guutan (foon, bishaan).\n• Secondary Reinforcers: Kan barataman (maallaqa, faarfannaa, qabxii gaarii).\n• Maloota 4n:\n  - Positive Reinforcement: Wanta gaarii dabalanii amala jajjabeessuu.\n  - Negative Reinforcement: Wanta hamaa/rakkisaa KAASUUN amala jajjabeessuu (fkn: seatbelt hidhuun sagalee iyyituu balleessuu).\n  - Positive Punishment: Wanta hamaa DAFFACHUUUN amala dhowwuu (fkn: tumamuu).\n  - Negative Punishment: Wanta gaarii FUUDHUUN amala dhowwuu (fkn: mobilize sakatta'uu dhabuu).",
+            "am": "• ትርጉም፦ በፈቃደኝነት የሚከናወኑ ድርጊቶች በሚያስከትሏቸው ውጤቶች (ጥሩ ወይም መጥፎ) የሚጠናከሩበት ወይም የሚዳከሙበት ሂደት።\n• Primary Reinforcers፦ ተፈጥሯዊ ፍላጎቶችን የሚያሟሉ (ምግብ፣ ውኃ)።\n• Secondary Reinforcers፦ የተማሩ (ገንዘብ፣ ምስጋና፣ ጥሩ ውጤት)።\n• 4ቱ የባህሪ ማሻሻያ መንገዶች፦\n  - Positive Reinforcement፦ ተፈላጊ ነገር በመጨመር ባህሪን ማበረታታት።\n  - Negative Reinخواست፦ የማይመች ነገርን በማስወገድ (መቀነስ) ባህሪን ማበረታታት።\n  - Positive Punishment፦ የማይመች ነገርን በመጨመር (መቅጣት) የማይፈለግ ባህሪን ማቆም።\n  - Negative Punishment፦ ጥሩ ነገርን በመንጠቅ የማይፈለግ ባህሪን ማቆም።"
+          },
+          {
+            "badge": "⏱️ Schedules of Reinforcement & Shaping",
+            "en": "• 1. Fixed-Ratio (FR): Reinforcement after a FIXED number of responses (e.g., commission pay[cite: 226]). Produces high response rates.\n• 2. Variable-Ratio (VR): Reinforcement after an unpredictable AVERAGE number of responses (e.g., slot machines, fishing[cite: 224, 225]). Extremely high, steady rates; most resistant to extinction!\n• 3. Fixed-Interval (FI): Reinforcement after a FIXED amount of time has passed (e.g., midterm exams, getting paid monthly).\n• 4. Variable-Interval (VI): Reinforcement after an unpredictable, varying amount of time has passed (e.g., pop quizzes[cite: 222], checking a busy phone line[cite: 231]).\n• Shaping: An operant conditioning procedure where SUCCESSIVE APPROXIMATIONS of a desired response are reinforced step-by-step (used by Skinner to train rats to press levers[cite: 230]).",
+            "om": "• Fixed-Ratio (FR): Lakkoofsa hojii murtaa'aa booda (fkn: koomishinii[cite: 226]).\n• Variable-Ratio (VR): Lakkoofsa hin beekamne giddu-galeessaan (fkn: qurkuu qabachuu[cite: 224, 225]) — extinction'f jabaadha!\n• Fixed-Interval (FI): Yeroo murtaa'aa booda (fkn: qormaata mid).\n• Variable-Interval (VI): Yeroo hin beekamneen (fkn: pop quiz[cite: 222]).\n• Shaping: Sadarkaa sadarkaadhaan tattaaffii dhihaatu jajjabeessuun amala haaraa barsiisuu[cite: 230].",
+            "am": "• Fixed-Ratio (FR)፦ በተወሰነ የሥራ ብዛት የሚሰጥ (ለምሳሌ፦ ኮሚሽን[cite: 226])።\n• Variable-Ratio (VR)፦ በማይታወቅ የብዛት መጠን የሚሰጥ (ለምሳሌ፦ ዓሳ ማጥመድ[cite: 224, 225]) — ለጥፋት (extinction) የማይበገር።\n• Fixed-Interval (FI)፦ በተወሰነ የጊዜ ገደብ የሚሰጥ።\n• Variable-Interval (VI)፦ በማይታወቅ የጊዜ ልዩነት የሚሰጥ (ለምሳሌ፦ ድንገተኛ ፈተና[cite: 222])።\n• Shaping፦ ተፈላጊው ባህሪ እስኪመጣ ድረስ ደረጃ በደረጃ እያበረታቱ ማሰልጠን[cite: 230]።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Cheat-Sheet: Negative Reinforcement ALWAYS INCREASES a behavior by removing something unpleasant (e.g., stopping a noise, avoiding a ticket[cite: 231]). Punishment ALWAYS DECREASES a behavior!",
+          "om": "🦅 Furtuu Qormaataa: Negative Reinforcement yeroo hunda wanta hamaa KAASUUN amala DABALA (fkn: adabbii ol-aanaa jalaa baqachuu[cite: 231]). Punishment garuu amala NI HIR'ISA!",
+          "am": "🦅 የፈተና ማስታወሻ፦ Negative Reinخواست ምንጊዜም የማይመች ነገርን በማስወገድ ባህሪን ይጨምራል። ቅጣት (Punishment) ግን ባህሪን ይቀንሳል!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch2_l4",
+        "title": {
+          "en": "Lesson 4: Social Learning (Albert Bandura) & Cognitive Learning",
+          "om": "Barnoota 4: Social Learning (Albert Bandura) fi Cognitive Learning",
+          "am": "ትምህርት 4፡ ማኅበራዊ መማር (ባንዱራ) እና የእውቀት መማር"
+        },
+        "real_life_hook": {
+          "en": " rats in mazes? In Tolman and Honzic's classic experiment, rats roamed a maze without food for 10 days and appeared to learn nothing. But the moment food was placed on Day 11, they ran through the maze as fast as Group 1! They had learned all along without knowing it—that is **Latent Learning** (hidden learning)!",
+          "om": "🐁 Latent Learning (Qorannoo Tolman): Tuuti hantuutotaa guyyaa 10f nyaata malee maayizii (maze) keessa deddeebi'an. Garuu guyyaa 11ffaa nyaanni yeroo kaa'amu akka garee jalqabaatti ariitiidhaan ba'an! Kunis barachuun osoo jiru agarsiisuun dhiisuu (Latent Learning) jedhama.",
+          "am": "🐁 Latent Learning (የቶልማን ሙከራ)፦ አይጦች ያለ ምግብ ለ10 ቀናት ማይዝ ውስጥ ተዘዋውረው ነበር። ነገር ግን በ11ኛው ቀን ምግብ ሲቀመጥ ልክ እንደ መጀመሪያው ቡድን ፈጥነው ወጡ! ይህ ማለት ሳይታወቅ የሚደረግ መማር (Latent Learning) ነው።"
+        },
+        "key_points": [
+          {
+            "badge": "👥 2.3.2 Social Learning Theory (Observational Learning by Albert Bandura)",
+            "en": "• Definition: Learning by watching the behavior of another person, or model (also called Social Cognitive Approach).\n• The 4 Necessary Conditions for Modeling:\n  1. Attention: The learner must actively pay attention to the model.\n  2. Retention: The observer must remember/rehearse the observed behavior.\n  3. Motor Reproduction: The learner must have the physical/motor ability to replicate the action.\n  4. Motivation: The learner must have a reason/desire to demonstrate the behavior.\n• 3 Forms of Reinforcement in Social Learning: Direct reinforcement, Vicarious reinforcement (seeing others rewarded), and Self-reinforcement.",
+            "om": "• Hiika: Nama biroo (model) ilaaluun barachuu.\n• Haala 4 Barbaachisoo:\n  1. Attention (Xiyyeeffannoo kennuu).\n  2. Retention (Yaadachuu/qabachuu).\n  3. Motor Reproduction (Raawwachuu danda'uu).\n  4. Motivation (Kakka'umsa qabaachuu).",
+            "am": "• ትርጉም፦ ሌሎችን (models) በመመልከት የሚገኝ መማር።\n• 4ቱ አስፈላጊ ሁኔታዎች፦\n  1. Attention (ትኩረት መስጠት)።\n  2. Retention (ማስታወስ)።\n  3. Motor Reproduction (ማከናወን መቻል)።\n  4. Motivation (ተነሳሽነት)።"
+          },
+          {
+            "badge": "🧠 2.3.3 Cognitive Learning Theory: Latent Learning & Insight Learning",
+            "en": "• 1. Latent Learning (Edward Tolman): Learning that occurs *without immediate reinforcement* and remains hidden (latent) until conditions motivate the learner to display it (proven by Tolman's rat maze experiment).\n• 2. Insight Learning (Wolfgang Köhler): A sudden cognitive reorganization of a problem ('Aha! experience') without trial-and-error conditioning. Demonstrated by Köhler's chimpanzee Sultan, who suddenly grabbed a stick to drag a banana into his cage[cite: 233]!",
+            "om": "• 1. Latent Learning: Barachuun ni jira garuu yeroof dhokataadha (latent); yeroo barbaachisaa ta'eetti ni ba'a (hantuutota Tolman).\n• 2. Insight Learning (Wolfgang Köhler): Rakkoo tokko tasa sammuutti galchanii hiikuu ('Aha! experience' - fakkeenya simpanzee Sultaani fi muunxoo[cite: 233]).",
+            "am": "• 1. Latent Learning፦ ትምህርቱ አለ ነገር ግን በጊዜው አይታይም (ድብቅ ነው)፤ ሁኔታዎች ሲመቹ በነፃነት ይወጣል።\n• 2. Insight Learning (ቮልፍጋንግ ኮህለር)፦ ያለ ድካም በአንድ ጊዜ ችግሩን በብልኃት መረዳትና መፍታት ('Aha! experience' — የሲፓንዚው የሙዝ ፍለጋ[cite: 233])።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Exam Key: When you see 'sudden solution' or 'Aha! experience' -> Pick INSIGHT Learning (Köhler's chimp)[cite: 233]! When you see 'learning without immediate reward/reinforcement' -> Pick LATENT Learning (Tolman's rats)!",
+          "om": "🦅 Furtuu Qormaataa: 'Aha! experience' ykn furmaata tasaa -> INSIGHT Learning[cite: 233]! 'Barachuun jiraatee garuu mindaan hin jiru' -> LATENT Learning!",
+          "am": "🦅 የፈተና ቁልፍ፦ 'Aha! experience' ወይም ድንገተኛ መፍትሔ ሲመጣ -> INSIGHT Learning[cite: 233]! ሳይከፈል ወይም ሳይሸለም በውስጥ ሲያዝ -> LATENT Learning!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch2_m1",
+        "claim": {
+          "en": "Myth #1: 'Negative reinforcement and punishment mean the exact same thing in operant conditioning.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Negative reinforcement fi punishment operant conditioning keessatti hiika tokko qabu.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'በኦፔራንት ኮንዲሽኒንግ ውስጥ Negative reinforcement እና Punishment አንድ ዓይነት ትርጉም አላቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Negative reinforcement REMOVES something unpleasant to INCREASE a desired behavior (e.g., stopping a buzzer or avoiding a ticket[cite: 231]). Punishment ALWAYS tries to DECREASE an unwanted behavior!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Negative reinforcement wanta hamaa KAASUUN amala GAARII DABALA (fkn: adabbii jalaa baqachuu[cite: 231]). Punishment garuu yeroo hunda amala BHOSE NAMOOTA HIR'ISUUF hojjeta!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Negative reinforcement የማይመች ነገርን በማስወገድ ጥሩ ባህሪን **ይጨምራል** (ለምሳሌ፦ ቲኬት እንዳይቆረጥ መከላከል[cite: 231])። ቅጣት (Punishment) ግን የማይፈለግ ባህሪን **ይቀንሳል**!"
+        }
+      },
+      {
+        "id": "psyc_ch2_m2",
+        "claim": {
+          "en": "Myth #2: 'Extinction permanently destroys a classically conditioned response so it can never return.'",
+          "om": "Hubannoo Dogoggoraa #2: 'Extinction deebii classical conditioning guutummaatti balleessa, deebi'ee hin dhufu.'",
+          "am": "የተሳሳተ ግንዛቤ #2፡ 'Extinction የተማረውን ምላሽ ሙሉ በሙሉ ስለሚያጠፋው ዳግመኛ ሊመለስ አይችልም።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Extinction only inhibits the conditioned response—it does NOT eliminate it! That is why Spontaneous Recovery can occur after a period of rest!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Extinction deebicha ni dhorka (inhibit) malee guutummaatti hin balleessu! Kanaafuu Spontaneous Recovery uumamuu danda'a!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Extinction ምላሹን የሚከለክለው (inhibit) እንጂ ሙሉ በሙሉ አያጠፋውም! ለዚህም ነው Spontaneous Recovery ሊከሰት የሚችለው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: UCS, UCR, CS, CR Identification",
+        "prompt": {
+          "en": "A rancher puts a substance on sheep wool that makes coyotes violently ill. Coyotes soon avoid the sheep entirely. What are the UCS, UCR, CS, and CR?",
+          "om": "Qotee bulaan tokko hikuu bushaayee irratti keemikaala dhukkubsachiisu dibe. Wolwi (coyotes) bushaayee dhiisan. UCS, UCR, CS, fi CR maali?",
+          "am": "አንድ አርሶ አደር በበግ ፀጉር ላይ ተኩላዎችን የሚያሳምም ነገር ቀባ። ተኩላዎቹም በጎቹን መብላት አቆሙ። UCS, UCR, CS እና CR ምንድን ናቸው?"
+        },
+        "ideal_answer": {
+          "en": "✅ • UCS: The sickening substance (naturally causes illness).\n• UCR: Vomiting / illness (natural reflex).\n• CS: The sheep's wool (formerly neutral, now paired).\n• CR: Aversion/avoidance of the sheep.",
+          "om": "✅ • UCS: Keemikaalicha (dhukkuba fidu).\n• UCR: Dhukkubsachuu/ol-gargalchuu.\n• CS: Hikuu bushaayee (dur neutral kan ture).\n• CR: Sodaannoo bushaayee irraa fagaachuu.",
+          "am": "✅ • UCS፦ የሚያሳምመው ኬሚካል (በተፈጥሮ የሚያመመው)።\n• UCR፦ ማስታወክ/መታመም።\n• CS፦ የበጉ ፀጉር (ከዚህ በፊት ገለልተኛ የሆነው)።\n• CR፦ በጉን መፍራትና መሸሽ።"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: Shaping vs. Chaining",
+        "prompt": {
+          "en": "What is the difference between Shaping and Chaining in operant conditioning?",
+          "om": "Operant conditioning keessatti garaagarummaan Shaping fi Chaining gidduu jiru maali?",
+          "am": "በኦፔራንት ኮንዲሽኒንግ ውስጥ በShaping እና Chaining መካከል ያለው ልዩነት ምንድን ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ Shaping reinforces successive approximations that lead up to a single desired behavior (like teaching a rat to press a lever[cite: 230]). Chaining reinforces individual responses in a sequence to form a complex chain of behaviors.",
+          "om": "✅ Shaping tattaaffii sadarkaa sadarkaan gara amala barbaadamuutti geessu jajjabeessa (fkn: hantuuta leenjisuu[cite: 230]). Chaining garuu gochaalee wal-tumsan tarreeffaman walitti hidhuudhaan amala wal-xaxaa barsiisa.",
+          "am": "✅ Shaping ተፈላጊው ባህሪ እስኪመጣ ድረስ ደረጃ በደረጃ እያበረታተ ማሰልጠን ሲሆን[cite: 230]፣ Chaining የተለያዩ ነጠላ ድርጊቶችን በቅደም ተከተል በማያያዝ ውስብስብ ባህሪን መፍጠር ነው።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

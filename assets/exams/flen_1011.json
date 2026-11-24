@@ -1,0 +1,975 @@
+{
+  "course_code": "FLEN 1011",
+  "chapters": {
+    "1": [
+      {
+        "id": "engl_ch1_hu_q1_notetaking_vs_notemaking",
+        "filter": "MID_2016",
+        "source": "🏛️ Note-Taking vs. Note-Making & Lecture Dynamics (Module Page 6–9 & HU Slides 1361, 1369)",
+        "q": "In academic study skills, what is the fundamental difference between note-taking and note-making, and why is verbatim (word-for-word) transcription during a spoken lecture counterproductive?",
+        "options": [
+          "A. Note-taking is recording key points from a spoken lecture, whereas note-making is synthesizing and reorganizing ideas from a written reading source; spoken lectures are transient (fleeting), and writing verbatim causes you to fall behind and miss the overall gist.",
+          "B. Note-taking applies only to printed textbooks, whereas note-making applies to oral speeches; verbatim writing is recommended to preserve every single word.",
+          "C. Note-taking requires shorthand symbols, whereas note-making requires recording full audio; verbatim transcription enhances critical understanding.",
+          "D. Note-taking is done days after class from memory, whereas note-making is copying PowerPoint slides during class; neither requires active cognitive processing."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Note-Taking vs. Note-Making & Spoken Lecture Dynamics (Module Page 6–9 & HU Slides 1361, 1369): (1) Source & Nature: Note-taking is the real-time recording of essential concepts from a SPOKEN source (such as a professor's live lecture). Because spoken lectures are transient (they vanish into the air once uttered), students must selectively capture key ideas. Note-making, by contrast, is a deeper reflective process performed on a WRITTEN source (such as textbook chapters, journal articles, or handouts). With written texts, you can read at your own pace, pause, summarize, compare, and reorganize ideas in your own personal layout. (2) The Verbatim Fallacy: Attempting to transcribe a lecturer word-for-word (verbatim) is impossible because people speak at 120–180 words per minute but write at only 20–30 words per minute. Verbatim writing forces your brain into mechanical transcription mode, preventing you from evaluating main ideas, discerning supporting examples, or grasping the conceptual big picture.",
+        "exp_om": "Deebii Sirrii: A! Qabxii Qabachuu (Note-Taking) fi Qabxii Qopheessuu (Note-Making) (Fuula 6–9 & HU Slides 1361, 1369): (1) Garaagarummaa: Note-taking jechuun dubbii afaanii (lecture barsiisaa) irraa yaada ijoo qabachuudha. Sababni isaas dubbiin afaanii battalatti darba (transient). Note-making garuu barreeffama (kitaaba, barruu) dubbisuun yaada walitti qindeessuu fi cuunfuudha. (2) Jechaa-jechatti (verbatim) barreessuun dogoggora; sababiin isaas afaan saffisaan waan dubbatamuuf harka namaa caala, sammuunis yaada bu'uuraa hubachuu dhiisee barreessuu qofa irratti rakkata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ማስታወሻ መያዝ (Note-Taking) እና ማስታወሻ ማዘጋጀት (Note-Making) (ገጽ 6–9 እና የስላይድ 1361፣ 1369)፡ (1) ልዩነት፡ Note-taking የሚባለው ከንግግር ምንጭ (ከፕሮፌሰር ሌክቸር) ዋና ዋና ነጥቦችን መመዝገብ ነው፤ የንግግር ሌክቸር አንዴ ከተነገረ የሚያልፍ (transient) በመሆኑ ተማሪው መርጦ መያዝ አለበት። Note-making ግን ከተጻፈ የንባብ ምንጭ (ከመጽሐፍ ወይም ከጽሑፍ) ሃሳቦችን በጥልቀት በማገናዘብ እና በራስ አገላለጽ አቀናጅቶ ማዘጋጀት ነው። (2) ቃል በቃል (verbatim) ለመጻፍ መሞከር ተማሪውን ከሌክቸሩ ያስቀረዋል እንዲሁም አጠቃላይ ጭብጡን እንዳይረዳ ያደርገዋል።"
+      },
+      {
+        "id": "engl_ch1_hu_q2_skimming_vs_scanning",
+        "filter": "MID_2014",
+        "source": "🏛️ Skimming vs. Scanning Reading Strategies (Module Page 13–14 & HU Slide 1413)",
+        "q": "What distinguishes the reading strategies of skimming and scanning when preparing for university exams and academic research?",
+        "options": [
+          "A. Skimming is reading rapidly to get the general overview/gist or main ideas (reading the first paragraph, topic sentences of body paragraphs, and conclusion); Scanning is moving your eyes quickly across a text to locate a specific fact, date, name, number, or headline.",
+          "B. Skimming is searching for a telephone number in a directory, while scanning is reading a novel for pure aesthetic enjoyment.",
+          "C. Skimming requires reading every single word aloud, while scanning skips all paragraphs except the reference section.",
+          "D. Skimming and scanning are identical techniques used only for literary poetry rhythm analysis."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Skimming vs. Scanning Reading Strategies (Module Page 13–14 & HU Slide 1413): (1) Skimming (Reading for Gist): Skimming is a high-speed reading technique designed to extract the general outline, central theme, or overall organization of a text without getting bogged down in minor supporting details. The technique involves reading the title, the introduction/first paragraph, the first and last sentences of each body paragraph (topic sentences), and the final concluding paragraph. (2) Scanning (Reading for Specific Information): Scanning involves moving the eyes rapidly over lines of print with a predetermined specific target in mind—such as locating a specific historical date, a scientist's name, a statistical percentage, an equation, or a technical term. You ignore all unrelated information until your eyes lock onto the targeted keyword.",
+        "exp_om": "Deebii Sirrii: A! Mala Dubbisaa Skimming fi Scanning (Fuula 13–14 & HU Slide 1413): (1) Skimming: Yeroo gabaabaa keessatti yaada waliigalaa (gist) barruu tokkoo argachuuf dubbisuudha; keeyyata jalqabaa, ciroolee jalqabaa keeyyattoota gidduu fi xumura dubbisuu of keessatti qabata. (2) Scanning: Odeeffannoo murtaa'aa ta'e (fakk. guyyaa, maqaa namaa, lakkoofsa, teessoo) ariitiin ijaan barbaaduudha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የንባብ ስልቶች Skimming እና Scanning (ሞጁል ገጽ 13–14 እና ስላይድ 1413)፡ (1) Skimming፡ የአንድን ጽሑፍ አጠቃላይ ጭብጥ ወይም ፍሬ-ሃሳብ (gist) በፍጥነት ለመረዳት የሚደረግ ንባብ ነው፤ የመጀመሪያውን አንቀጽ፣ የእያንዳንዱን አንቀጽ መሪ ዓረፍተ-ነገሮች እና ማጠቃለያውን ያነባል። (2) Scanning፡ የተወሰነ መረጃን (ለምሳሌ ቀን፣ የሰው ስም፣ ቁጥር፣ አርዕስት) በአይን ፍለጋ በፍጥነት አነጣጥሮ ማግኘት ነው።"
+      },
+      {
+        "id": "engl_ch1_hu_q3_reading_study_vocabulary",
+        "filter": "COC",
+        "source": "🏛️ Study Skills Core Vocabulary (Module Page 12–15)",
+        "q": "In the study skills reading passage, what are the precise contextual definitions of the academic terms 'invaluable', 'assimilate', 'repertoire', and 'cursory'?",
+        "options": [
+          "A. 'Invaluable' means extremely useful or priceless (not valueless!); 'assimilate' means to absorb and integrate into one's own thinking; 'repertoire' means a stock or collection of skills at one's disposal; and 'cursory' means hasty and not detailed.",
+          "B. 'Invaluable' means having no value or completely worthless; 'assimilate' means to reject foreign concepts; 'repertoire' means a physical musical instrument; and 'cursory' means thorough and exhaustive.",
+          "C. 'Invaluable' means cheap; 'assimilate' means to copy word-for-word; 'repertoire' means a library book catalog; and 'cursory' means angry or offensive.",
+          "D. 'Invaluable' means invalid; 'assimilate' means to translate into another language; 'repertoire' means an exam score; and 'cursory' means carefully proofread."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Study Skills Core Vocabulary (Module Page 12–15): (1) 'Invaluable': A frequent trap word! The prefix 'in-' often means 'not' (e.g., inactive), but in 'invaluable' it means 'so exceedingly valuable that its worth cannot be measured in monetary terms'—synonymous with 'priceless' or 'extremely useful'. It is the OPPOSITE of 'valueless' or 'worthless'. (2) 'Assimilate': To fully take in, comprehend, and absorb information or ideas into your own cognitive framework so that you can apply them independently. (3) 'Repertoire': The complete collection, stock, or range of strategies, techniques, or skills that a student or professional has acquired and is ready to deploy when needed. (4) 'Cursory': Rapid, superficial, hasty, and lacking in thoroughness or detail (e.g., a cursory glance at a textbook chapter).",
+        "exp_om": "Deebii Sirrii: A! Jechoota Ijoo Qorannoo Dubbisaa (Fuula 12–15): (1) 'Invaluable': Baay'ee faayidaa qabeessa (priceless) jechuudha malee gatii kan hin qabne jechuu miti! (2) 'Assimilate': Yaada haaraa hubatanii sammuutti qabatanii kan ofii taasisaniidha. (3) 'Repertoire': Kuusaa dandeettii ykn tooftaalee nama harka jiran jechuudha. (4) 'Cursory': Ariitiidhaan kan ilaallame, gadi fageenya kan hin qabneedha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጥናት ክህሎት ቁልፍ ቃላት (ሞጁል ገጽ 12–15)፡ (1) 'Invaluable'፡ እጅግ በጣም ጠቃሚ ወይም ዋጋ የማይተመንለት (priceless) ማለት እንጂ ዋጋ ቢስ ማለት አይደለም! (2) 'Assimilate'፡ አዲስ እውቀትን ወይም ሃሳብን ጠንቅቆ መረዳትና ከራስ አስተሳሰብ ጋር ማዋሃድ ነው። (3) 'Repertoire'፡ አንድ ሰው በእጁ ያሉ የክህሎቶች ወይም ስልቶች ክምችት ነው። (4) 'Cursory'፡ በችኮላና ላዩን ብቻ የታየ፣ ዝርዝር የሌለው ማለት ነው።"
+      },
+      {
+        "id": "engl_ch1_hu_q4_had_better_negative_question_traps",
+        "filter": "TF",
+        "source": "🏛️ Modals of Advice Negative & Question Traps (Module Activity 1.2.1, Page 10 & March 2021 HU Exam Q5)",
+        "q": "What is the grammatically correct negative form of the strong advice idiom 'had better', and how are advice questions structured with modals?",
+        "options": [
+          "A. The negative of 'had better' is strictly 'had better not + bare infinitive (V1)' (never 'had not better' or 'had better to'); and in advice questions, we use 'Where should I go?' (never 'ought to I' or 'ought I to').",
+          "B. The negative is 'had not better + V1' because the negative particle 'not' must attach directly to the auxiliary 'had'.",
+          "C. The negative is 'had better to not + V1' and questions take 'Ought to I go now?'.",
+          "D. The negative is 'did not have better' and questions take 'Do I should study tonight?'."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Modals of Advice Negative & Question Traps (Module Activity 1.2.1, Page 10 & March 2021 HU Exam Q5): (1) 'Had Better' Structure: Although 'had' looks like a past tense verb, 'had better' is a fixed idiom referring strictly to the PRESENT or IMMEDIATE FUTURE indicating strong advice with an implied warning of negative consequences if ignored. (2) Negative Trap: The negative particle 'not' ALWAYS follows the entire phrase: 'had better not + bare infinitive' (e.g., 'You had better not be late!'). Forms like 'had not better', 'had better to not', or 'hadn't better' are strictly ungrammatical. Furthermore, 'had better' takes a bare infinitive without 'to' ('had better go', NEVER 'had better to go'). (3) Question Trap: 'Ought to' is rarely used in standard questions because 'Ought I to...?' sounds archaic and unnatural; English speakers use 'Should I go?' or 'Where should I go?' instead.",
+        "exp_om": "Deebii Sirrii: A! Dogoggora 'Had better' fi Gaaffii Gorsa (Fuula 10 & Qormaata HU Mar 2021 Q5): (1) 'Had better' yeroo ammaa fi fuulduraaf gorsa cimaa balaa qabuuf tajaajila. (2) Negative isaa yeroo hunda 'had better not + V1' dha (matumaa 'had not better' ykn 'had better to' hin jedhamu!). (3) Gaaffii keessatti 'ought to I' jechuu dhiifnee 'Where should I go?' jenneeti gaafanna.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ'Had better' አሉታዊ ቅጽ እና የጥያቄ ወጥመዶች (ገጽ 10 እና የሐረማያ ፈተና ማርች 2021 Q5)፡ (1) 'Had better' ጠንካራ ማስጠንቀቂያ አዘል ምክር ሲሆን አሉታዊ (negative) ቅጹ ሁልጊዜ 'had better not + V1' ነው ('had not better' ወይም 'had better to' ተብሎ በፍጹም አይጻፍም!)። (2) በጥያቄ አወቃቀር ላይ 'ought to I' ሳይሆን 'Where should I go?' ተብሎ 'should' ጥቅም ላይ ይውላል።"
+      },
+      {
+        "id": "engl_ch1_hu_q5_should_vs_ought_to_structure",
+        "filter": "MID_2018",
+        "source": "🏛️ Should vs. Ought to Syntactic Rules (Module Activity 1.2.1 Q3 & March 2021 HU Exam Q3–4, Source 1310)",
+        "q": "In English grammar for recommendations and advice, what structural rule distinguishes 'should' from 'ought to'?",
+        "options": [
+          "A. 'Should' is followed directly by a bare infinitive without 'to' ('Yes, I think we should!'), whereas 'ought' must always be followed by 'to + V1' ('You ought to talk to her' / 'I ought to help her').",
+          "B. 'Should' always requires an infinitive with 'to' ('We should to go'), whereas 'ought' rejects 'to' ('You ought talk').",
+          "C. 'Should' and 'ought to' are completely interchangeable with or without 'to' in standard written English.",
+          "D. 'Should' indicates past obligation only, while 'ought to' indicates future physical capability."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Should vs. Ought to Syntactic Rules (Module Activity 1.2.1 Q3 & March 2021 HU Exam Q3–4, Source 1310): (1) 'Should': As a central modal auxiliary verb, 'should' is directly followed by a BARE INFINITIVE (the base form of the verb without 'to'): 'We should study', 'Should we invite them? Yes, I think we should!'. Placing 'to' after 'should' is ungrammatical. (2) 'Ought to': 'Ought' is a semi-modal auxiliary that syntactically requires the particle 'to' before the base verb: 'You ought to apologize', 'She ought to consult a doctor'. In negative form, 'not' comes between 'ought' and 'to': 'You ought not to go'. In short answers, 'to' is retained: 'Should I tell him? Yes, you ought to.'",
+        "exp_om": "Deebii Sirrii: A! Seera Caasluga 'Should' fi 'Ought to' (Fuula 10 & Qormaata HU Mar 2021 Q3–4): (1) 'Should' yeroo hunda 'to' malee gochima bu'uuraa qofa fudhata (fakk. 'We should study', 'Yes, we should!'). (2) 'Ought' garuu dirqama 'to' faana dhufa (fakk. 'You ought to talk to her').",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ'Should' እና 'Ought to' ሰዋሰዋዊ ሕጎች (ሞጁል ገጽ 10 እና የሐረማያ ፈተና ማርች 2021 Q3–4)፡ (1) 'Should' ሁልጊዜ ያለ 'to' ቀጥታ የመሰረታዊ ግስ ቅርጽን (bare infinitive) ይወስዳል (ለምሳሌ፡ 'We should go')። (2) 'Ought' ግን ሁልጊዜ 'to' ማስከተል አለበት (ለምሳሌ፡ 'You ought to talk to her')።"
+      },
+      {
+        "id": "engl_ch1_hu_q6_verbatim_hu_advice_situations_1",
+        "filter": "MID_2016",
+        "source": "🏛️ Verbatim HU Final Exam Advice Situations I (Sep 2021 Part I Q1–4 & March 2021 Q1–2, Sources 1223, 1310)",
+        "q": "Which modal advice expressions are correct for: (1) someone seeking weight loss with no time for a gym, (2) an accident victim bleeding heavily and turning pale, and (3) a motorcyclist riding without protective headgear?",
+        "options": [
+          "A. (1) 'Try running once a week'; (2) 'We had better take him to the hospital right now' (urgent warning of immediate negative consequence); (3) 'That is dangerous. You should wear a helmet.'",
+          "B. (1) 'You must join an elite expensive gym'; (2) 'You could wait until tomorrow morning'; (3) 'You ought ignore safety gear.'",
+          "C. (1) 'You should stop eating completely'; (2) 'We might give him warm water'; (3) 'Wear a cap instead.'",
+          "D. (1) 'Don't exercise at all'; (2) 'He has to walk home'; (3) 'Helmets are completely unnecessary.'"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Verbatim HU Final Exam Advice Situations I (Sep 2021 Part I Q1–4 & March 2021 Q1–2, Sources 1223, 1310): (1) Weight Loss without Gym Time: 'Try running once a week' gives a practical, realistic suggestion using an imperative/suggestion structure. (2) Heavy Bleeding Emergency: 'We had better take him to the hospital right now'. 'Had better' is the specific modal chosen here because severe blood loss presents an urgent, critical risk where failure to act immediately will result in death or severe physical harm (the hallmark of 'had better'). (3) Motorcyclist Safety: 'That is dangerous. You should wear a helmet'. 'Should' conveys a general moral/sensible recommendation for personal safety.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam Q1–4 & Mar 2021 Q1–2: (1) Ulfaatina hir'isuuf yeroo jiimii hin qabneef: 'Try running once a week'. (2) Nama dhiigni dhangala'ee miidhameef: 'We had better take him to the hospital right now' ('had better' balaa lubbuu hatattamaa waan qabuuf fayyadama). (3) Nama mootora heelmeetii malee oofuuf: 'That is dangerous. You should wear a helmet'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ዩኒቨርሲቲ ፈተና የምክር ሁኔታዎች I (ሴፕቴምበር 2021 እና ማርች 2021)፡ (1) ጂም ለመሄድ ጊዜ ለሌለው ሰው ክብደት ለመቀነስ፡ 'Try running once a week'። (2) ደም ለሚፈሰውና ለደከመ የድንገተኛ አደጋ ተጎጂ፡ 'We had better take him to the hospital right now' (አስቸኳይና የከፋ አደጋን ለማስቀረት 'had better' ተመራጭ ነው)። (3) የሞተር ሳይክል አሽከርካሪ የራስ ቁር ላልለበሰ፡ 'That is dangerous. You should wear a helmet'።"
+      },
+      {
+        "id": "engl_ch1_hu_q7_verbatim_hu_advice_situations_2",
+        "filter": "MID_2014",
+        "source": "🏛️ Verbatim HU Final Exam Advice Situations II (Sep 2021 Part I Q5–8, Source 1223)",
+        "q": "In the Sep 2021 HU Final Exam Part I, what are the verbatim correct advice responses for: 'Are you going out tonight?', Peter and Ana's incompatible marriage plan, Lemma late for morning class, and an appointment in 10 minutes?",
+        "options": [
+          "A. 'I had better not. I have got a lot to do'; 'I don't think they should get married'; 'You ought not to go to bed so late' / 'Set the alarm clock'; and 'You had better go now or you'll be late.'",
+          "B. 'I had not better go out'; 'They must get married immediately'; 'You shouldn't sleep at all'; and 'You could stroll slowly.'",
+          "C. 'I better not to go'; 'I think they ought marry'; 'Wake up at noon'; and 'Wait for another hour.'",
+          "D. 'I had rather not'; 'They should have married'; 'Stop attending lectures'; and 'Call to cancel now.'"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Verbatim HU Final Exam Advice Situations II (Sep 2021 Part I Q5–8, Source 1223): (1) Going out tonight: 'I had better not. I have got a lot to do' illustrates the correct negative idiom 'had better not'. (2) Bad marriage decision: In English, negative advice with 'think' transfers the negation to the main clause: 'I don't think they should get married' (rather than 'I think they shouldn't...'). (3) Lemma late for class: 'You ought not to go to bed so late' / 'You had better set the alarm clock'. (4) Appointment in 10 minutes: 'You had better go now or you'll be late' uses 'had better' because an explicit conditional consequence ('or you will be late') is stated.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam Sep 2021 Part I Q5–8: (1) 'Are you going out tonight?' -> 'I had better not. I have got a lot to do'. (2) Gaa'ela gaarii hin taaneef -> 'I don't think they should get married'. (3) Lemma daree irraa kan hafeef -> 'You ought not to go to bed so late'. (4) Beellama daqiiqaa 10 qabuuf -> 'You had better go now or you'll be late'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ሴፕቴምበር 2021 ክፍል I ጥያቄ 5–8፡ (1) ዛሬ ማታ ትወጣለህ? -> 'I had better not. I have got a lot to do'። (2) የማይስማማ ጋብቻ ሲታሰብ -> 'I don't think they should get married'። (3) ለማ ለክፍል ዘግይቶ ሲመጣ -> 'You ought not to go to bed so late'። (4) በ10 ደቂቃ ውስጥ ቀጠሮ ሲኖር -> 'You had better go now or you'll be late'።"
+      },
+      {
+        "id": "engl_ch1_hu_q8_feb_2020_hu_modal_dialogue",
+        "filter": "COC",
+        "source": "🏛️ Verbatim Feb 2020 HU Final Exam Modal Dialogue (Sources 1332 & 1335 Q1–5)",
+        "q": "In the Feb 2020 HU Final Exam shopping dialogue between friends in a department store, which sequence correctly fills blanks 1 through 5?",
+        "options": [
+          "A. (1) 'I ought to / have to buy a present for my friend'; (2) 'Yes, here we are, and I can see just the kind I want'; (3) '...see if there is anything we could take back as presents'; (4) 'Oh, you must / have to go to the haberdashery department'; (5) 'You should try them on.'",
+          "B. (1) 'I might to buy'; (2) 'No, here it is'; (3) '...must take back'; (4) 'You would go to groceries'; (5) 'You had better discard them.'",
+          "C. (1) 'I should to buy'; (2) 'Where are we?'; (3) '...shall take back'; (4) 'You can visit the garage'; (5) 'You ought to pay double.'",
+          "D. (1) 'I ought buy'; (2) 'I see nothing'; (3) '...may not take back'; (4) 'You have go to the bank'; (5) 'Never try them on.'"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Verbatim Feb 2020 HU Final Exam Modal Dialogue (Sources 1332 & 1335 Q1–5): This 5-part dialogue tests accurate situational modals: (1) Expressing personal obligation/intention to buy a gift: 'I ought to / have to buy a present for my friend'. (2) Arriving at the target shop display: 'Yes, here we are, and I can see just the kind I want' (using modal 'can' for visual perception). (3) Exploring possibilities for souvenirs: '...see if there is anything we could take back as presents' (polite past possibility modal 'could'). (4) Giving strong directional advice to find specific small sewing goods/accessories: 'Oh, you must / have to go to the haberdashery department'. (5) Recommending trying on clothes before purchasing: 'You should try them on' (sensible advice using 'should').",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Final Exam Feb 2020 Q1–5: Wal-dubbii bittee suuqii keessatti: (1) 'I ought to / have to buy a present'; (2) 'Yes, here we are, and I can see just the kind I want'; (3) '...anything we could take back'; (4) 'You must / have to go to the haberdashery department'; (5) 'You should try them on'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ፌብሩዋሪ 2020 የውይይት ጥያቄዎች 1–5፡ በመደብር ውስጥ የተደረገ ውይይት፡ (1) 'I ought to / have to buy a present'; (2) 'Yes, here we are, and I can see just the kind I want'; (3) '...anything we could take back as presents'; (4) 'You must / have to go to the haberdashery department'; (5) 'You should try them on'።"
+      },
+      {
+        "id": "engl_ch1_hu_q9_sep_2021_q30_parallel_passive",
+        "filter": "MID_2018",
+        "source": "🏛️ Parallel Verb Participles & Past Passive (Sep 2021 HU Final Exam Q30, Source 1228)",
+        "q": "Choose the correct verb forms to complete the verbatim Sep 2021 HU Final Exam item: 'All students have ______ and ______ their assignment that ______ by a Physics teacher a week ago.'",
+        "options": [
+          "A. done and submitted ... was given (After 'have', coordinate verbs must both take past participle V3 forms, and 'a week ago' requires Simple Past Passive 'was given').",
+          "B. did and submitted ... has been given",
+          "C. done and submitting ... is given",
+          "D. do and submit ... gave"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Parallel Verb Participles & Past Passive (Sep 2021 HU Final Exam Q30, Source 1228): (1) Parallel Verb Agreement: The auxiliary 'have' governs both conjoined verbs linked by 'and'. Therefore, both verbs must appear in their past participle (V3) forms: 'have done and submitted' (doing and submitting are completed with present relevance). (2) Past Passive Clause: The relative clause refers to 'their assignment', which received the action (passive voice), and contains the definite past time marker 'a week ago'. 'A week ago' strictly requires the Simple Past tense. The Simple Past Passive formula is: 'was/were + V3'. Since 'assignment' is singular, the correct form is 'was given by a Physics teacher a week ago'.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Sep 2021 Q30: (1) Gochimoonni 'have' booda dhufan 'and' dhaan walitti qabaman lamaanuu V3 (past participle) ta'uu qabu: 'have done and submitted'. (2) Ciroon itti aanu ammoo 'a week ago' (torban tokko dura) waan jedhuuf Simple Past Passive 'was given' fudhata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ሴፕቴምበር 2021 ጥያቄ 30፡ (1) ከ'have' በኋላ በ'and' የተያያዙ ሁለት ግሶች ሁለቱም በV3 (Past participle) መሆን አለባቸው፡ 'have done and submitted'። (2) አንጻራዊው አረፍተ-ነገር 'a week ago' (ከሳምንት በፊት) የሚል ያለፈ ጊዜ አመልካች ስላለው እና ድርጊቱ የተፈጸመበት በመሆኑ Simple Past Passive 'was given' ይሆናል።"
+      },
+      {
+        "id": "engl_ch1_hu_q10_sep_2021_q31_for_vs_since",
+        "filter": "TF",
+        "source": "🏛️ For vs. Since Time Markers (Sep 2021 HU Final Exam Q31, Source 1229 & HU Slides 1398–1399)",
+        "q": "In the Sep 2021 HU Final Exam item: 'Gemechu: It ______ five years since we saw each other.', what is the correct verb form and how do 'for' and 'since' differ?",
+        "options": [
+          "A. 'has been'; 'for' is used with an entire period/duration of time (for five years, for ages), while 'since' marks a specific starting point in the past extending to the present (since 1992, since we saw each other).",
+          "B. 'was'; 'for' marks starting points while 'since' marks durations.",
+          "C. 'is being'; both 'for' and 'since' are exclusively used with Simple Past.",
+          "D. 'had been'; 'since' always requires Past Perfect in the main clause."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! For vs. Since Time Markers (Sep 2021 HU Final Exam Q31, Source 1229 & HU Slides 1398–1399): (1) Construction 'It has been [duration] since...': In English, the structure 'It has been + [period of time] + since + Simple Past clause' is the standard idiomatic construction expressing the elapsed duration from a past event to now. Therefore, 'It has been five years since we saw each other' is correct. (2) 'For' vs. 'Since': 'For' is followed by a period or duration of time (e.g., for ten minutes, for five days, for three centuries). 'Since' is followed by a specific starting point or specific past event (e.g., since Monday, since 8:00 AM, since 2015, since we graduated).",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Sep 2021 Q31: Caasaan 'It has been + yeroo + since...' jedhu sirriidha: 'It has been five years since we saw each other'. 'For' yeroo dheerina (duration - waggaa shaniif) kan agarsiisu yoo ta'u, 'Since' ammoo yeroo eegale (starting point - erga walgarree) agarsiisa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ሴፕቴምበር 2021 ጥያቄ 31፡ 'It has been five years since we saw each other' ትክክለኛ መዋቅር ነው። 'For' አጠቃላይ የጊዜ ቆይታን (duration - ለአምስት ዓመታት) ሲያመለክት፤ 'Since' ደግሞ ድርጊቱ የጀመረበትን መነሻ ነጥብ (starting point - ከተያየን ጀምሮ) ያመለክታል።"
+      },
+      {
+        "id": "engl_ch1_hu_q11_definite_past_vs_unspecified",
+        "filter": "MID_2016",
+        "source": "🏛️ Definite Past Time vs. Unspecified Present Perfect (Module Activity 1.4.2 Q1–6, Page 18 & Slide 1397)",
+        "q": "Why is the Present Perfect ungrammatical with definite past time markers, and which adverbials correctly trigger the Present Perfect?",
+        "options": [
+          "A. Present Perfect connects past events to the present and cannot co-occur with completed past time markers like 'yesterday', 'three years ago', or 'last year' (which require Simple Past); it correctly pairs with indefinite/unspecified adverbials like 'just', 'already', 'ever', 'never', and 'yet'.",
+          "B. Present Perfect must always be accompanied by 'yesterday' and 'in 1990' to specify exact calendar dates.",
+          "C. Simple Past is used only for ongoing habits, while Present Perfect is used for all actions with specific past dates.",
+          "D. Time markers like 'yet' and 'already' strictly require Past Continuous."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Definite Past Time vs. Unspecified Present Perfect (Module Activity 1.4.2 Q1–6, Page 18 & Slide 1397): (1) The Definite Past Rule: The Present Perfect tense describes actions that happened at an UNSPECIFIED time before now or actions that started in the past and continue into the present. It is a fatal grammatical error to use Present Perfect with definite finished time expressions such as 'yesterday', 'last night', 'in 1998', 'when I was a child', or 'two hours ago'—these strictly demand Simple Past ('I saw him yesterday', NEVER 'I have seen him yesterday'). (2) Unspecified Adverbials: The Present Perfect is triggered by adverbials of indefinite time: 'just' (immediate past), 'already' (sooner than expected), 'yet' (in negatives and questions), 'ever' (at any time), 'never' (at no time), and 'so far'.",
+        "exp_om": "Deebii Sirrii: A! Yeroo Murtaa'aa Darbee fi Present Perfect (Fuula 18 & Slide 1397): Present Perfect matumaa jechoota yeroo murtaa'aa darban agarsiisan kanneen akka 'yesterday', 'last year', 'two days ago' jedhan faana hin dhufu (isaan kanaaf Simple Past barbaachisa). Present Perfect kan dhufu jechoota akka 'just', 'already', 'ever', 'never', 'yet' jedhan faana qofa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የተወሰነ ያለፈ ጊዜ እና Present Perfect (ሞጁል ገጽ 18 እና ስላይድ 1397)፡ Present Perfect ያለፈውን ድርጊት አሁን ካለው ሁኔታ ጋር የሚያገናኝ በመሆኑ፤ እንደ 'yesterday'፣ 'last year'፣ 'three years ago' ካሉ የተወሰኑ ያለፉ የጊዜ አመልካቾች ጋር አብሮ መምጣት አይችልም (እነዚህ Simple Past ይፈልጋሉ)። Present Perfect እንደ 'just'፣ 'already'፣ 'ever'፣ 'never'፣ 'yet' ካሉ ጊዜ ካልተወሰነባቸው ቃላት ጋር አብሮ ይመጣል።"
+      },
+      {
+        "id": "engl_ch1_hu_q12_last_hundred_years_vs_19th_century",
+        "filter": "MID_2014",
+        "source": "🏛️ Finished Historical Period vs. Unfinished Time Span (Module Activity 1.4.2 Q7–8, Page 18)",
+        "q": "What grammatical tense contrast distinguishes the expressions 'In the last hundred years / Over the last century' from 'In the 19th century'?",
+        "options": [
+          "A. 'In the last hundred years / Over the last century / Since then' includes time leading up to the present moment and takes Present Perfect ('has become', 'have expanded'), whereas 'In the 19th century' denotes a completely finished historical period and takes Simple Past ('took', 'was').",
+          "B. Both expressions take Simple Past because both refer to historical events.",
+          "C. 'In the last hundred years' takes Past Perfect, whereas 'In the 19th century' takes Present Continuous.",
+          "D. 'In the 19th century' takes Present Perfect because historical lessons remain true today."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Finished Historical Period vs. Unfinished Time Span (Module Activity 1.4.2 Q7–8, Page 18): (1) 'In the last hundred years': This phrase encompasses a time span that stretches from 100 years ago continuously up to the PRESENT MOMENT. Because the time period is unfinished and touches today, it requires the Present Perfect tense: 'In the last hundred years, medical science has advanced dramatically'. (2) 'In the 19th century': The 19th century (1801–1900) ended over a century ago. It is an entirely finished, closed historical time box. Finished time periods strictly demand the Simple Past tense: 'In the 19th century, horse carriages were the primary mode of urban transport' (was/were/took).",
+        "exp_om": "Deebii Sirrii: A! Yeroo Xumurame fi Yeroo Hanga Ammaatti Dheeratu (Fuula 18): 'In the last hundred years' (waggoota dhibba darban keessatti) hanga yeroo ammaatti waan dabalatuuf Present Perfect ('has become') fudhata. Garuu 'In the 19th century' (jaarraa 19ffaa keessa) yeroo seenaa xumurame waan ta'eef Simple Past ('was', 'took') fudhata.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የተጠናቀቀ ታሪካዊ ዘመን እና እስከ አሁን የቀጠለ ጊዜ (ገጽ 18)፡ 'In the last hundred years' (ባለፉት መቶ ዓመታት ውስጥ) የሚለው እስከ አሁን ድረስ ያለውን ጊዜ ስለሚያካትት Present Perfect ('has become'/'have changed') ይወስዳል። 'In the 19th century' (በ19ኛው ክፍለ ዘመን) የሚለው ግን ሙሉ በሙሉ የተጠናቀቀ ያለፈ ዘመን በመሆኑ Simple Past ('took'/'was') ይወስዳል።"
+      }
+    ],
+    "2": [
+      {
+        "id": "engl_ch2_hu_q1_zero_and_type_1_conditionals",
+        "filter": "MID_2018",
+        "source": "🏛️ Zero vs. Type I Conditionals (Module Page 24–25 & Feb 2020 HU Exam Q29, Source 1335)",
+        "q": "What are the structural formulas and communicative purposes of Zero and Type I Conditionals in academic English?",
+        "options": [
+          "A. Zero Conditional expresses scientific/universal truths using Present Simple in both clauses ('If you heat ice, it melts'); Type I expresses real future possibilities using Present Simple in the if-clause and 'will + bare infinitive (V1)' in the main clause ('If I don't finish it tonight, I will get an F!').",
+          "B. Zero Conditional uses 'would + V1' in both clauses; Type I uses Past Simple in the if-clause and 'shall have + V3' in the main clause.",
+          "C. Zero Conditional applies only to hypothetical past events, while Type I applies to impossible dreams.",
+          "D. Zero Conditional requires 'will + V1' in the if-clause ('If it will rain, grass grows')."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Zero vs. Type I Conditionals (Module Page 24–25 & Feb 2020 HU Exam Q29, Source 1335): (1) Zero Conditional (General/Scientific Truths): Formula: 'If + Present Simple, ... Present Simple'. Used for universal laws of nature, scientific facts, or habitual causal results where consequence Y inevitably follows condition X (e.g., 'If water reaches 100 degrees Celsius, it boils'). Both clauses strictly take the simple present. (2) Type I Conditional (Real/Possible Future): Formula: 'If + Present Simple, ... will / can / may + bare infinitive (V1)'. Used for real, open, probable conditions in the present or future and their realistic results (e.g., 'If I study diligently, I will score an A+'). Crucial rule: Never use 'will' inside the 'if' condition clause (e.g., INCORRECT: 'If it will rain...').",
+        "exp_om": "Deebii Sirrii: A! Conditionals Akaakuu Zero fi Type I (Fuula 24–25 & Qormaata HU Feb 2020 Q29): (1) Zero Conditional: Dhugaa saayinsawaa ykn uumamaa ibsa; ciroo lameen keessattuu Present Simple fayyadama ('If you heat ice, it melts'). (2) Type I: Wanta fuulduratti ta'uu danda'u (real possibility) ibsa; if-clause keessatti Present Simple, main clause keessatti ammoo 'will + V1' fayyadama ('If I study, I will pass').",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዜሮ እና ዓይነት 1 ቅድመ-ሁኔታዊ ዓረፍተ-ነገሮች (ሞጁል ገጽ 24–25 እና የሐረማያ ፈተና ፌብሩዋሪ 2020 Q29)፡ (1) Zero Conditional፡ ሳይንሳዊ እና ሁለንተናዊ እውነታዎችን ለመግለጽ በሁለቱም ክፍሎች Present Simple ይጠቀማል ('If you heat ice, it melts')። (2) Type I Conditional፡ ወደፊት በእውን ሊከሰት የሚችልን ሁኔታ ለመግለጽ በ'if-clause' ውስጥ Present Simple፣ በዋናው ክፍል ደግሞ 'will + V1' ይጠቀማል ('If I don't finish it tonight, I will get an F!')።"
+      },
+      {
+        "id": "engl_ch2_hu_q2_type_2_hypothetical_subjunctive_were",
+        "filter": "MID_2016",
+        "source": "🏛️ Type II Unreal Conditional & Subjunctive 'were' (Module Page 25 & Sep/Mar 2021 HU Exam Q50/Q35)",
+        "q": "In Type II conditionals, how is an unreal or hypothetical situation structured, and what is the rule regarding the verb 'be'?",
+        "options": [
+          "A. Type II uses Simple Past (V2) in the if-clause and 'would/could/might + bare infinitive (V1)' in the main clause; in standard formal English, the subjunctive 'were' is used for all persons including I, he, she, and it ('If I were you, I would try to do better on the next test').",
+          "B. Type II uses Present Continuous in the if-clause and 'will + V1' in the main clause, always using 'was'.",
+          "C. Type II uses Past Perfect in the if-clause and 'would have + V3' in the main clause.",
+          "D. The verb 'be' is strictly conjugated as 'was' for first and third person singular in academic writing."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Type II Unreal Conditional & Subjunctive 'were' (Module Page 25 & Sep/Mar 2021 HU Exam Q50/Q35): (1) Nature & Formula: Type II conditionals express unreal, imaginary, contrary-to-fact, or highly improbable situations in the PRESENT or FUTURE: 'If + Simple Past (V2), ... would / could / might + bare infinitive (V1)'. (2) The Subjunctive 'were' Rule: In formal English examinations and academic writing, the past subjunctive form 'were' is used for ALL grammatical persons (I were, he were, she were, it were) when expressing hypothetical conditions: 'If I were you, I would accept the scholarship offer' (Sep 2021 Q50 = A; March 2021 Q35 = A). While 'was' occurs colloquially, 'were' is strictly tested as the prestige grammatical standard.",
+        "exp_om": "Deebii Sirrii: A! Type II Conditional fi Subjunctive 'were' (Fuula 25 & Qormaata HU Sep/Mar 2021 Q50/Q35): (1) Type II wanta ammaa kan yaadaan qofa yaaddamu (unreal/hypothetical) ibsa; if-clause keessatti Simple Past (V2), main clause keessatti ammoo 'would + V1' fayyadama. (2) Gochima 'be' yeroo fayyadamnu namoota hundaaf (I, he, she, it dabalatee) 'were' ta'a: 'If I were you, I would try to do better'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዓይነት 2 ቅድመ-ሁኔታዊ ዓረፍተ-ነገር እና 'were' (ሞጁል ገጽ 25 እና የሐረማያ ፈተና Q50/Q35)፡ (1) Type II በአሁን ወይም ወደፊት እውን ያልሆነን ምናባዊ ሁኔታ ለመግለጽ በ'if-clause' ውስጥ Simple Past (V2)፤ በዋናው ክፍል ደግሞ 'would + V1' ይጠቀማል። (2) ለ'be' ግስ በመደበኛ እንግሊዝኛ ለሁሉም መደቦች (I, he, she, it ጭምር) 'were' ጥቅም ላይ ይውላል፡ 'If I were you, I would try to do better'።"
+      },
+      {
+        "id": "engl_ch2_hu_q3_type_3_impossible_had_had",
+        "filter": "MID_2014",
+        "source": "🏛️ Type III Past Conditional & 'had had' Trap (Sep 2021 HU Exam Q45 & March 2021 Q32, Sources 1230, 1315)",
+        "q": "How does Type III Conditional express unfulfilled past conditions, and what is the form when the main lexical verb is 'have'?",
+        "options": [
+          "A. Type III uses Past Perfect ('had + V3') in the if-clause and 'would/could/might have + V3' in the main clause; when 'have' is the main verb, its past participle is 'had', creating 'had had' ('If I had had a different family, I wouldn't have grown up here in Harar').",
+          "B. Type III uses 'have had' in the if-clause and 'will have + V3' in the main clause.",
+          "C. When 'have' is the main verb, English prohibits repeating 'had', so only a single 'had' is permitted.",
+          "D. Type III expresses present ongoing regrets using 'had + V-ing'."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Type III Past Conditional & 'had had' Trap (Sep 2021 HU Exam Q45 & March 2021 Q32, Sources 1230, 1315): (1) Function & Formula: Type III expresses an impossible, unfulfilled past condition and its hypothetical past consequence (past regret or speculation): 'If + Past Perfect (had + V3), ... would have / could have / might have + V3'. (2) The 'had had' Construction: In English, when the lexical verb in the if-clause is 'have' (possess/experience), the Past Perfect requires the auxiliary 'had' PLUS the past participle of 'have', which is 'had'. Hence, 'had had' is grammatically correct and necessary: 'If I had had enough money last semester, I would have bought a laptop' and 'If I had had a different family, I wouldn't have grown up here in Harar' (Sep 2021 Q45 = C).",
+        "exp_om": "Deebii Sirrii: A! Type III Conditional fi Dogoggora 'had had' (Qormaata HU Sep 2021 Q45 & Mar 2021 Q32): (1) Type III wanta kanaan dura darbee hin raawwatamne (impossible past) ibsa; caasaan isaa: 'If + had + V3, ... would have + V3'. (2) Gochimni ijoo 'have' yoo ta'e, Past Perfect isaa 'had had' ta'a (auxiliary 'had' + V3 'had'): 'If I had had a different family, I wouldn't have grown up here'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዓይነት 3 ቅድመ-ሁኔታ እና የ'had had' ወጥመድ (የሐረማያ ፈተና ሴፕቴምበር 2021 Q45 እና ማርች 2021 Q32)፡ (1) Type III ባለፈው ጊዜ ያልተፈጸመን የማይቻል ሁኔታና ጸጸትን ለመግለጽ ያገለግላል፤ ቀመሩም፡ 'If + had + V3, ... would have + V3' ነው። (2) ዋናው ግስ 'have' በሆነ ጊዜ የPast Perfect ቅርጹ 'had had' ይሆናል (ረዳት ግስ 'had' + የ'have' 3ኛ ቅርጽ 'had')፡ 'If I had had a different family, I wouldn't have grown up here in Harar'።"
+      },
+      {
+        "id": "engl_ch2_hu_q4_inverted_type_3_conditionals",
+        "filter": "COC",
+        "source": "🏛️ Inverted Type III Conditionals (Sep 2021 HU Exam Q42 & Q47, Source 1230)",
+        "q": "How are inverted Type III conditionals formed when the conjunction 'if' is omitted, as tested on the Sep 2021 HU Final Exam?",
+        "options": [
+          "A. 'If' is omitted and the auxiliary 'had' is inverted before the subject: 'Had you come with us, you would have seen an interesting film' and 'Hadn't I studied hard, I could have failed that course.'",
+          "B. 'If' is replaced by 'Unless' without changing auxiliary word order: 'Unless had you come with us'.",
+          "C. 'If' is omitted and 'did' is placed at the front: 'Did you come with us, you would see'.",
+          "D. Inversion is only allowed in informal spoken English and is prohibited in academic exams."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inverted Type III Conditionals (Sep 2021 HU Exam Q42 & Q47, Source 1230): (1) Formal Inversion Rule: In elevated and academic literary English, the subordinating conjunction 'if' can be omitted to create emphasis and rhetorical sophistication. When 'if' is omitted in a Type III conditional, the auxiliary verb 'had' moves to the front of the clause before the subject (Subject-Auxiliary Inversion): 'If you had come with us...' becomes 'Had you come with us, you would have seen an interesting film' (Sep 2021 Q42 = B). (2) Negative Inversion: When the clause is negative, the contracted 'Hadn't' precedes the subject, or 'not' follows the subject: 'Hadn't I studied hard, I could have failed that course' (Sep 2021 Q47 = C).",
+        "exp_om": "Deebii Sirrii: A! Inverted Type III Conditionals (Qormaata HU Sep 2021 Q42 & Q47): (1) Yeroo 'if' dhiifnu, gargaaraa 'had' jedhu gara fuuldura abbaa-cirootti (subject) fiduun inversion uumna: 'If you had come...' bakka 'Had you come with us, you would have seen...' ta'a. (2) Negative yoo ta'e: 'Hadn't I studied hard, I could have failed that course'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! 'If'ን በማስቀረት የሚፈጠር ግልባጭ ዓይነት 3 ቅድመ-ሁኔታ (የሐረማያ ፈተና ሴፕቴምበር 2021 Q42 እና Q47)፡ (1) በመደበኛ የእንግሊዝኛ ጽሑፍ 'if' ሲቀር ረዳት ግስ 'had' ከባለቤቱ (subject) በፊት ይመጣል፡ 'If you had come...' ወደ 'Had you come with us, you would have seen an interesting film' ይቀየራል። (2) በአሉታዊ ሲሆን፡ 'Hadn't I studied hard, I could have failed that course' ይሆናል።"
+      },
+      {
+        "id": "engl_ch2_hu_q5_passive_past_perfect_mixed_conditionals",
+        "filter": "TF",
+        "source": "🏛️ Passive Past Perfect & Mixed Conditionals (Sep 2021 HU Exam Q44 & Module Dialogue 4, Page 26)",
+        "q": "In Sep 2021 HU Exam Q44 and Module Dialogue 4, what forms are used for passive past perfect in conditionals and mixed time conditionals?",
+        "options": [
+          "A. In Q44, the passive past perfect is 'had been born' ('what would your childhood have been like if you had been born in a different family?'); in Dialogue 4, a past condition with a present result is a Mixed Conditional: 'If you had done your homework when I asked you, you would be allowed to go out now.'",
+          "B. In Q44, 'was born' is used; and mixed conditionals are ungrammatical in standard English.",
+          "C. In Q44, 'had born' is used; and Dialogue 4 must use 'would have been allowed' because tenses cannot mix.",
+          "D. In Q44, 'would be born' is used in the if-clause; and mixed conditionals only mix future and past."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Passive Past Perfect & Mixed Conditionals (Sep 2021 HU Exam Q44 & Module Dialogue 4, Page 26): (1) Passive Voice in Type III Conditionals: To form the passive voice in the past perfect if-clause, the formula is: 'had been + V3'. In Sep 2021 Q44: '...what would your childhood have been like if you had been born in a different family?' (Q44 = C). Using active 'had born' is ungrammatical because a person is born by their mother (passive recipient of birth). (2) Mixed Conditionals: Mixed Conditionals blend past conditions with present results. In Module Dialogue 4: 'If you had done your homework when I asked you [past condition - Type III], you would be allowed to go out now [present consequence - Type II]'. The time reference 'now' in the main clause demands 'would be allowed' rather than 'would have been allowed'.",
+        "exp_om": "Deebii Sirrii: A! Passive Past Perfect fi Mixed Conditionals (Qormaata HU Sep 2021 Q44 & Fuula 26): (1) Q44 keessatti passive past perfect 'had been born' jedhu sirriidha: '...if you had been born in a different family'. (2) Mixed Conditionals: Wanta darbe kan bu'aan isaa ammaa ta'e: 'If you had done your homework, you would be allowed to go out now' (amma waan ta'eef 'would be' fudhata malee 'would have been' hin jedhamu).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ተገብሮ Past Perfect እና ቅይጥ ቅድመ-ሁኔታዎች (የሐረማያ ፈተና Q44 እና ገጽ 26)፡ (1) በQ44 ተገብሮ Past Perfect 'had been born' ይሆናል፡ '...if you had been born in a different family'። (2) Mixed Conditionals፡ ያለፈ ድርጊት አሁን ላይ ያለውን ውጤት ሲያሳይ፡ 'If you had done your homework, you would be allowed to go out now'፤ 'now' ስላለ በዋናው ክፍል 'would be allowed' ይሆናል እንጂ 'would have been' አይባልም።"
+      },
+      {
+        "id": "engl_ch2_hu_q6_conditional_conjunctions_unless_provided",
+        "filter": "MID_2018",
+        "source": "🏛️ Conditional Conjunctions & Future Time Clause Trap (Module Page 25–26 & Sep 2021 Q49, Q51)",
+        "q": "What is the semantic rule for 'unless' and what tense is used in conditional clauses referring to future time?",
+        "options": [
+          "A. 'Unless' means 'if ... not' ('I don't get A's unless I study hard'); and even when referring to future time like 'tomorrow', the conditional clause strictly uses Present Simple ('I am happy to discuss with you if you have time tomorrow' — never 'will have'!).",
+          "B. 'Unless' means 'if ... only' and takes a negative verb ('unless I don't study'); conditional clauses take 'will have' for tomorrow.",
+          "C. 'Provided that' and 'unless' are exact synonyms; and future time requires 'would have' in the if-clause.",
+          "D. 'Unless' cannot be used in first conditionals; and 'if' clauses require 'will' whenever 'tomorrow' appears."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Conditional Conjunctions & Future Time Clause Trap (Module Page 25–26 & Sep 2021 Q49, Q51): (1) The Logic of 'Unless': 'Unless' is inherently negative and equates to 'if ... not' or 'except if'. Therefore, 'I don't get A's unless I study hard' (Sep 2021 Q49 = C) means 'I don't get A's if I do not study hard'. Putting another negative word in an unless-clause creates an ungrammatical double negative (e.g., 'unless I don't study' is incorrect). (2) Future Time Clause Rule: In English adverbial clauses of condition or time (introduced by if, unless, provided that, as long as, when, after, before), the simple present tense is used to refer to the future: 'I am happy to discuss with you if you have time tomorrow' (Sep 2021 Q51 = A). Using 'will have' or 'will be' inside the conditional clause is an error.",
+        "exp_om": "Deebii Sirrii: A! 'Unless' fi Ciroo Yeroo Fuulduraa (Fuula 25–26 & Qormaata HU Sep 2021 Q49, Q51): (1) 'Unless' jechuun 'if ... not' (yoo ... baate) jechuudha: 'I don't get A's unless I study hard'. (2) Ciroo 'if' ykn 'unless' keessatti yeroo boruu (tomorrow) kan jedhu yoo jiraatellee Simple Present fayyadama malee 'will have' matumaa hin jedhamu: 'if you have time tomorrow'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! 'Unless' እና የወደፊት ጊዜ አረፍተ-ነገሮች (ሞጁል ገጽ 25–26 እና የሐረማያ ፈተና Q49፣ Q51)፡ (1) 'Unless' ማለት 'if ... not' (ካልሆነ በስተቀር) ማለት ነው፡ 'I don't get A's unless I study hard'። (2) በቅድመ-ሁኔታ 'if' ወይም 'unless' ውስጥ 'tomorrow' (ነገ) የሚል የወደፊት ጊዜ ቢኖርም እንኳ ግሱ በSimple Present እንጂ በ'will' አይጻፍም፡ 'if you have time tomorrow' (በፍጹም 'will have' አይባልም!)።"
+      },
+      {
+        "id": "engl_ch2_hu_q7_four_methods_guessing_context_words",
+        "filter": "MID_2016",
+        "source": "🏛️ 4 Methods of Guessing Unfamiliar Words (HU Slides 1417–1427)",
+        "q": "What are the four recognized methods for guessing the meaning of unfamiliar vocabulary in academic reading?",
+        "options": [
+          "A. (1) Contextual clues ('proprietors' = business owners; 'restitution' = payment for damage; 'intoxicated' = drunk); (2) Word formation/affixes ('un-pardon-able' = cannot be forgiven; 'bio-de-grad-able' = naturally broken down); (3) Synonym/Antonym clues; and (4) Punctuation clues (commas, parentheses, dashes).",
+          "B. (1) Consulting a bilingual dictionary; (2) Asking the lecturer; (3) Skipping the word; (4) Memorizing root letters.",
+          "C. (1) Translating into Latin; (2) Looking up phonetics; (3) Guessing by word length; (4) Counting syllables.",
+          "D. (1) Skimming first; (2) Scanning headlines; (3) Highlighting vowels; (4) Rereading three times."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 4 Methods of Guessing Unfamiliar Words (HU Slides 1417–1427): The Haramaya English Module classifies 4 strategic methods to decode unknown academic words without constantly interrupting reading to open a dictionary: (1) Contextual Clues: Surrounding scenario details reveal the meaning (e.g., 'proprietors' = business/property owners; 'restitution' = compensation/payment for damages; 'intoxicated' = inebriated/drunk). (2) Word Formation (Morphology): Analyzing prefixes, root bases, and suffixes (e.g., 'un-pardon-able' = not capable of being forgiven; 'bio-de-grad-able' = capable of being broken down by living microorganisms). (3) Synonym & Antonym Clues: Authors often supply parallel synonyms or contrastive antonyms ('unlike his frugal brother, John was prodigal'). (4) Punctuation Clues: Commas, parentheses, colons, or dashes frequently enclose definitions or appositive restatements.",
+        "exp_om": "Deebii Sirrii: A! Malooleen 4 Jechoota Haaraa Hiika Isaanii Tilmaamuuf Gargaaran (HU Slides 1417–1427): (1) Contextual clues (haala barruu irraa tilmaamuu; fakk. 'proprietors' = abbootii qabeenyaa); (2) Word formation (dhamjecha duraa/duubaa irraa; fakk. 'un-pardon-able'); (3) Synonym/Antonym (jechoota walfakkatan ykn faallaa); (4) Mallattoolee Tuqaa (punctuation - qoodduu, boqonnaa, sarara).",
+        "exp_am": "ትክክለኛ መልስ፡ A! አዳዲስ ቃላትን ከአውድ ለመረዳት የሚያገለግሉ 4ቱ ዘዴዎች (ስላይድ 1417–1427)፡ (1) Contextual clues (የአውድ ፍንጮች - ለምሳሌ 'proprietors' = የንግድ ባለቤቶች)፤ (2) Word formation (ቅጥያዎችን በመመርመር - ለምሳሌ 'un-pardon-able')፤ (3) Synonym/Antonym (ተመሳሳይ እና ተቃራኒ ቃላትን በማየት)፤ (4) Punctuation clues (የስርዓተ-ነጥብ ፍንጮች - ኮማዎች፣ ቅንፎች እና ሰረዞች)።"
+      },
+      {
+        "id": "engl_ch2_hu_q8_mcnaghten_insanity_rule_comprehension",
+        "filter": "MID_2014",
+        "source": "🏛️ McNaghten Insanity Rule Reading Comprehension (Sep 2021 HU Exam Q9–18, Sources 1224–1228)",
+        "q": "In the Sep 2021 HU Final Exam reading passage on the McNaghten Insanity Rule, which legal principles and factual findings were established?",
+        "options": [
+          "A. Responsibility and guilt are legal concepts with modifiable meanings (Q9 = B); the ALI redefinition used 'appreciate' to mean understanding actions and moral/legal consequences (Q12 = C); Queen Victoria pressured the court but the House of Lords upheld the verdict (Q13 = A); McNaghten believed Prime Minister Peel persecuted him (Q14 = D); conflicting expert testimony confuses juries (Q15 = B); acquittal risks lifelong confinement (Q16 = D); and insanity pleas rarely succeed (only 259 of 52,000 cases in California 1980; Q17 = A, Q18 = A).",
+          "B. McNaghten was convicted and executed by Queen Victoria's direct command; insanity pleas succeed in over 85% of cases.",
+          "C. 'Appreciate' was replaced by 'know' to simplify legal definitions; juries always agree with psychiatric experts.",
+          "D. Acquittal by reason of insanity results in immediate release without any hospital confinement."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! McNaghten Insanity Rule Reading Comprehension (Sep 2021 HU Exam Q9–18, Sources 1224–1228): (1) Core Legal Meaning: Concepts of guilt and criminal responsibility are fundamentally legal/societal constructs, and their definitions change over time (Q9 = B). (2) ALI Reformulation: The American Law Institute replaced the cognitive word 'know' with 'appreciate', which demands that a defendant comprehend not only the physical action but also its moral wrongfulness and legal consequences (Q12 = C). (3) Historical Context: Queen Victoria expressed outrage, but the House of Lords and British judges maintained the legal standard (Q13 = A). Daniel McNaghten suffered paranoid delusions that the Tory party and Prime Minister Robert Peel were persecuting him (Q14 = D). (4) Judicial Reality: Clashing expert psychiatric testimony often baffles jury members (Q15 = B); acquittal by reason of insanity is not an escape, as defendants face indefinite, sometimes lifelong confinement in psychiatric asylums (Q16 = D); and empirical data proves insanity pleas rarely succeed—in California in 1980, out of 52,000 criminal trials, only 259 verdicts were insanity acquittals (less than 0.5%) (Q17 = A, Q18 = A).",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Sep 2021 Dubbisa Seera McNaghten (Q9–18): (1) Itti-gaafatamummaan fi balleessaan yaad-rimee seeraati (Q9 = B); (2) Jechi 'appreciate' jedhu gochaa fi miidhaa isaa guutummaatti hubachuu agarsiisa (Q12 = C); (3) House of Lords murtee kenne mirkaneesse (Q13 = A); (4) McNaghten Mummee Ministeeraa Robert Peel natti duula jedhee amana ture (Q14 = D); (5) Ragaan ogeessotaa wal-faallessu jaarsolii firdiitti bitaa gala (Q15 = B); (6) Bilisa ba'uun hospitaala sammuu keessatti bara baraan hidhamuu fida (Q16 = D); (7) Kaloorniyaa bara 1980 keessatti dhimmoota 52,000 keessaa 259 qofatu bilisa ba'e (Q17 = A, Q18 = A).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና የMcNaghten የህግ ንባብ ግንዛቤ (ሴፕቴምበር 2021 Q9–18)፡ (1) ጥፋተኝነትና ኃላፊነት የህግ ጽንሰ-ሃሳቦች ናቸው (Q9 = B)፤ (2) 'Appreciate' የሚለው ቃል ድርጊቱንና የሞራል ውጤቱን መረዳትን ያመለክታል (Q12 = C)፤ (3) ንግሥት ቪክቶሪያ ብትቃወምም የጌቶች ምክር ቤት ውሳኔውን አጸደቀ (Q13 = A)፤ (4) ማክናተን ጠቅላይ ሚኒስትር ሮበርት ፒል ያሳድደኛል ብሎ ያምን ነበር (Q14 = D)፤ (5) የተቃረነ የባለሙያዎች ምስክርነት ዳኞችን ያደናግራል (Q15 = B)፤ (6) በህመም ምክንያት ነጻ መባል በእዕምሮ ህክምና ውስጥ የዕድሜ ልክ እስር ሊያስከትል ይችላል (Q16 = D)፤ (7) በካሊፎርኒያ 1980 ከ52,000 ክሶች ውስጥ 259 ብቻ ነጻ ሆነዋል (Q17 = A, Q18 = A)።"
+      },
+      {
+        "id": "engl_ch2_hu_q9_mcnaghten_pronoun_reference_vocab",
+        "filter": "COC",
+        "source": "🏛️ McNaghten Pronoun Reference & Vocabulary (Sep 2021 HU Exam Q19–29, Source 1228)",
+        "q": "In the McNaghten reading test, what are the references of 'their', 'he' (line 7), 'he' (line 15), 'some', 'it', and the target vocabulary definitions?",
+        "options": [
+          "A. 'their' = individuals with impaired mental faculties; 'he' (line 7) = McNaghten; 'he' (line 15) = a defendant; 'some' = legal and mental health professionals; 'it' = an insanity plea. Vocabulary: connected with law = 'legal'; not able to = 'incapable'; meaningless/confused = 'senseless'; extremely = 'severely'; not guilty = 'acquittal'.",
+          "B. 'their' = British judges; 'he' = Queen Victoria; 'some' = jurors; 'it' = murder weapon. Vocabulary: connected with law = 'illegal'; not able to = 'potent'.",
+          "C. 'their' = parliament members; 'he' = Prime Minister Peel; 'some' = police officers; 'it' = court verdict. Vocabulary: meaningless = 'sensible'.",
+          "D. 'their' = doctors; 'he' = the defense lawyer; 'some' = witnesses; 'it' = prison cell. Vocabulary: extremely = 'mildly'; not guilty = 'conviction'."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! McNaghten Pronoun Reference & Vocabulary (Sep 2021 HU Exam Q19–29, Source 1228): (1) Pronoun Reference Tracking: 'their' (para 1) refers to individuals whose mental faculties are impaired; 'he' (para 2, line 7) refers specifically to Daniel McNaghten; 'he' (para 2, line 15) refers generically to any criminal defendant claiming mental disease; 'some' (para 5) refers to legal and mental health experts; 'it' (para 6) refers to an insanity plea. (2) Contextual Vocabulary: Connected with the law = 'legal'; lacking the capacity or ability to do something = 'incapable'; purposeless, confused, or irrational = 'senseless'; to an extreme or grave degree = 'severely'; a formal legal judgment that an accused person is not guilty = 'acquittal'.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Sep 2021 Q19–29: (1) Pronoun references: 'their' = namoota sammuun isaanii miidhame; 'he' (sarara 7) = McNaghten; 'he' (sarara 15) = himatamaa; 'some' = ogeessota seeraa fi fayyaa sammuu; 'it' = komii fayyaa sammuu (insanity plea). (2) Jechoota: Seeraan kan walqabatu = 'legal'; kan hin dandeenye = 'incapable'; hiika kan hin qabne = 'senseless'; baay'ee = 'severely'; bilisa ba'uu = 'acquittal'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ሴፕቴምበር 2021 Q19–29፡ (1) ተውላጠ ስሞች፡ 'their' = አእምሯቸው የተጎዳ ሰዎች፤ 'he' (መስመር 7) = ማክናተን፤ 'he' (መስመር 15) = ተከሳሽ፤ 'some' = የህግና የሥነ-አእምሮ ባለሙያዎች፤ 'it' = የእብደት ክርክር። (2) ቃላት፡ ከህግ ጋር የተገናኘ = 'legal'፤ የማይችል = 'incapable'፤ ትርጉም የለሽ/የተምታታ = 'senseless'፤ እጅግ በጣም = 'severely'፤ በነጻ መሰናበት = 'acquittal'።"
+      },
+      {
+        "id": "engl_ch2_hu_q10_rise_of_fake_news_comprehension",
+        "filter": "TF",
+        "source": "🏛️ The Rise of Fake News Reading & Vocabulary (March 2021 HU Exam Q6–29, Sources 1310–1317)",
+        "q": "In the March 2021 HU Final Exam reading on 'The Rise of Fake News', what were the paragraph topics, core facts, and vocabulary synonyms?",
+        "options": [
+          "A. Para 1 = E (Example of a fake news story), Para 2 = F (How it grows), Para 3 = G (Why it is hard to stop), Para 4 = C (Motives for creating it), Para 5 = A (How to control it). Steven Smith was a fictitious person (A); people believed newspapers had a political agenda (D); Edgar Welch was misled by untrue stories (C). Vocabulary: popular = 'famous', doubt = 'mistrust', rivals = 'opponents', unintentionally = 'unknowingly'.",
+          "B. Steven Smith was a real investigative journalist; fake news is easily stopped by social media algorithms; and Edgar Welch was an elected official.",
+          "C. Motives for fake news are purely educational; Para 1 discusses cyber warfare; and 'mistrust' is a synonym for 'confidence'.",
+          "D. Newspapers never had political agendas; Edgar Welch verified the news story before acting; and 'opponents' means 'allies'."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The Rise of Fake News Reading & Vocabulary (March 2021 HU Exam Q6–29, Sources 1310–1317): (1) Paragraph Matching: Para 1 matches E (A real-world example of a viral fake news story about an invented election scandal); Para 2 matches F (The transmission mechanism: how fake news spreads and grows through viral social shares); Para 3 matches G (The psychological and technological reasons why fake news is hard to extinguish); Para 4 matches C (The financial and political motives behind fabricating stories); Para 5 matches A (Proposed educational and regulatory steps to control misinformation). (2) Key Details: Steven Smith was completely fictitious/invented (Q7 = A); historically, people mistrusted newspapers because publishers harbored political agendas (Q8 = D); Edgar Welch fired an assault rifle at a pizza restaurant after reading a false conspiracy theory online (Q9 = C). (3) Vocabulary: popular = 'famous', doubt = 'mistrust', rivals = 'opponents', unintentionally = 'unknowingly'.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Mar 2021 Q6–29 Oduu Sobaafi Jechoota: (1) Keeyyattoota: Para 1 = Fakkeenya oduu sobaa (E); Para 2 = Akkaataa itti babal'atu (F); Para 3 = Sababa dhaabuu dhowwu (G); Para 4 = Kaayyoo uumamuuf (C); Para 5 = Akkaataa to'atamu (A). (2) Steven Smith nama dhugaa miti (A); namoonni gaazeexaan ajandaa siyaasaa qaba jedhanii amanu (D); Edgar Welch oduu sobaa dubbisee dogoggore (C). (3) Jechoota: popular = 'famous', doubt = 'mistrust', rivals = 'opponents', unintentionally = 'unknowingly'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ማርች 2021 Q6–29 የሀሰተኛ ዜና ንባብ፡ (1) አንቀጾች፡ አንቀጽ 1 = የሀሰተኛ ዜና ምሳሌ (E)፤ አንቀጽ 2 = እንዴት እንደሚዛመት (F)፤ አንቀጽ 3 = ለማቆም ለምን እንደከበደ (G)፤ አንቀጽ 4 = የመፈጠሩ ዓላማ (C)፤ አንቀጽ 5 = ለመቆጣጠር የሚረዱ እርምጃዎች (A)። (2) ስቲቨን ስሚዝ ምናባዊ ሰው ነው (A)፤ ጋዜጦች የፖለቲካ አጀንዳ አላቸው ተብሎ ይታመን ነበር (D)፤ ኤድጋር ዌልች በሀሰተኛ ዜና ተታልሎ ነበር (C)። (3) ቃላት፡ popular = 'famous'፤ doubt = 'mistrust'፤ rivals = 'opponents'፤ unintentionally = 'unknowingly'።"
+      },
+      {
+        "id": "engl_ch2_hu_q11_coronavirus_leadership_comprehension",
+        "filter": "MID_2018",
+        "source": "🏛️ Coronavirus Crisis Leadership (June 2020 HU Exam Q1–22, Sources 1319–1324 & 1327)",
+        "q": "In the June 2020 HU Final Exam passage on Coronavirus leadership, what assertions are made about crisis leadership, reference words, and target vocabulary?",
+        "options": [
+          "A. Good leaders must make tough, sometimes unpopular decisions (making 'never make unpopular decisions' FALSE); Cyril Ramaphosa was evaluated as intermediate (D); 'the latter' refers to 'other needs' (A). Vocabulary: 'lauded' = praised (C), 'engender' = produce (C), 'purveyors' = spreaders (B), 'deference' = respect (D), 'raison d'être' = reason/purpose (A), and 'bar' = except (A).",
+          "B. Good leaders always please 100% of citizens; Cyril Ramaphosa was ranked as the worst leader; 'the latter' refers to 'basic needs'.",
+          "C. 'lauded' means criticized; 'engender' means destroy; 'purveyors' means consumers; and 'bar' means alcohol venue.",
+          "D. Crisis leadership requires postponing all difficult choices; 'deference' means disobedience; and 'raison d'être' means foreign aid."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Coronavirus Crisis Leadership (June 2020 HU Exam Q1–22, Sources 1319–1324 & 1327): (1) Crisis Leadership Reality: Effective crisis leadership demands making rapid, painful, and often unpopular interventions (lockdowns, curfews), so the claim that good leaders 'never make decisions disliked by their citizens' is demonstrably FALSE (Q1). South African President Cyril Ramaphosa's crisis handling was depicted as a nuanced, intermediate performance (neither saintly perfection nor catastrophic failure) (Q2 = D). (2) Pronoun Reference: In line 50, contrasting 'basic needs and other needs', 'the latter' refers to the second entity mentioned: 'other needs' (Q10 = A). (3) Vocabulary in Context: 'lauded' = highly praised; 'engender' = generate, produce, or cause; 'purveyors' = spreaders or suppliers; 'deference' = polite submission and respect; 'raison d'être' = the fundamental reason for existence/purpose; 'bar' (in the phrase 'bar outright revolution') = except / excluding.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Jun 2020 Q1–22 Gaggeessummaa Koronaa: (1) Gaggeessaan gaariin yeroo tokko tokko murtii ummata biratti hin jaallatamne murteessuun dirqama; Cyril Ramaphosa sadarkaa giddu-galeessaa irratti madaalame (D); 'the latter' (isa boodaa) kan jedhu 'other needs' agarsiisa (A). (2) Jechoota: 'lauded' = faarfame; 'engender' = uume; 'purveyors' = tamsaastota; 'deference' = kabaja; 'raison d'être' = kaayyoo/sababa jiruu; 'bar' = malee (except).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ጁን 2020 Q1–22 የኮሮና አመራር ንባብ፡ (1) ጥሩ መሪዎች በችግር ጊዜ ህዝቡ የማይወደውንም ከባድ ውሳኔ መወሰን አለባቸው፤ ሲሪል ራማፎሳ መካከለኛ አፈጻጸም ነበረው (D)፤ 'the latter' (የኋለኛው) የሚለው 'other needs' (ሌሎች ፍላጎቶችን) ያመለክታል (A)። (2) ቃላት፡ 'lauded' = የተመሰገነ፤ 'engender' = ያስገኘ/የፈጠረ፤ 'purveyors' = አሰራጮች፤ 'deference' = አክብሮት፤ 'raison d'être' = የህልውና ምክንያት/ዓላማ፤ 'bar' = ካልሆነ በስተቀር (except)።"
+      },
+      {
+        "id": "engl_ch2_hu_q12_jean_piaget_development_comprehension",
+        "filter": "MID_2016",
+        "source": "🏛️ Jean Piaget Cognitive Development (Feb 2020 HU Exam Q6–25, Sources 1330–1335)",
+        "q": "In the Feb 2020 HU Final Exam passage on Jean Piaget, what key cognitive developmental principles and vocabulary are highlighted?",
+        "options": [
+          "A. Piaget first studied Botany (Q6 = A); his adaptation model applied biological principles (Q7 = B); children think qualitatively differently from adults (Q8 = C); development occurs through universal progressive stages (Q9 = D); constructivism explains knowledge built through experience (Q11 = B); believing disobedience caused thunder is 'Magical thinking' (Q13 = B); concrete operations involves logical thinking on concrete objects (Q14 = C); and Kohlberg expanded on Piaget's moral theory (Q15 = B). Vocabulary: remember = 'retain', origin = 'germ', mental concepts = 'schemata'.",
+          "B. Piaget was an astronomer who studied adult brain disorders; constructivism claims children are passive blank slates.",
+          "C. Magical thinking occurs in formal operations; concrete operations involves abstract algebra; and 'retain' means forget.",
+          "D. Children think identically to adults but slower; Botany had no influence on Piaget; and 'schemata' means emotional reflexes."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Jean Piaget Cognitive Development (Feb 2020 HU Exam Q6–25, Sources 1330–1335): (1) Scientific Roots: Piaget's earliest published scientific discipline was Botany/Mollusks (Q6 = A), and he later transferred biological concepts of environmental adaptation (assimilation and accommodation) to child psychology (Q7 = B). (2) Revolutionary Finding: Children do NOT simply possess less knowledge than adults; they think in fundamentally different QUALITATIVE ways (Q8 = C). (3) Core Developmental Theory: Intellectual growth proceeds through four invariant, universal stages (Sensorimotor, Preoperational, Concrete Operational, Formal Operational) (Q9 = D). (4) Constructivism: Children actively build mental models (schemata) through their personal interactions with their physical surroundings (Q11 = B). (5) Preoperational Cognition: Attributing natural storms to personal misbehavior illustrates 'Magical thinking' (Q13 = B). In Concrete Operations, children reason logically about tangible physical objects (Q14 = C). Lawrence Kohlberg built upon Piaget's pioneering framework of moral development (Q15 = B). (6) Vocabulary: remember = 'retain', origin/seed = 'germ', mental building blocks = 'schemata'.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Feb 2020 Q6–25 Qorannoo Jean Piaget: (1) Piaget jalqaba irratti Bootaanii (biqiltoota) qorata ture (A); seera baayoloojii gara saayikoolojiitti jijjiire (B). (2) Daaimman akkaataa itti yaadan gurguddoota irraa adda (C); guddinni sammuu sadarkaalee 4 keessa darba (D). (3) 'Constructivism' jechuun beekumsi muuxannoo irraa ijaarama jechuudha (B). (4) Balleessaa koof bakakkaan bu'e jedhanii amanuun 'Magical thinking' jedhama (B). (5) Jechoota: yaadachuu = 'retain', madda = 'germ', yaada sammuu = 'schemata'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ፌብሩዋሪ 2020 Q6–25 የዣን ፒያጄ አስተሳሰብ እድገት፡ (1) ፒያጄ መጀመሪያ ያጠናው የእጽዋት ጥናት (Botany) ነበር (A)፤ የባዮሎጂን ህግጋት ወደ ህጻናት እዕምሮ እድገት አዛውሮታል (B)። (2) ህጻናት ከአዋቂዎች ያነሰ እውቀት ስላላቸው ሳይሆን አስተሳሰባቸው በጥራት (qualitatively) የተለየ በመሆኑ ነው (C)። (3) እድገት በአራት ዓለም አቀፍ ደረጃዎች ያልፋል (D)። (4) ኮንስትራክቲቪዝም እውቀት ከተሞክሮ እንደሚገነባ ያስረዳል (B)። (5) የኔ ጥፋት ነጎድጓድ አመጣ ብሎ ማመን 'Magical thinking' ይባላል (B)። (6) ቃላት፡ ማስታወስ = 'retain'፤ መነሻ/ምንጭ = 'germ'፤ የእዕምሮ ጽንሰ-ሃሳቦች = 'schemata'።"
+      }
+    ],
+    "3": [
+      {
+        "id": "engl_ch3_hu_q1_present_simple_habits_third_person",
+        "filter": "MID_2018",
+        "source": "🏛️ Present Simple & 3rd-Person Singular Rules (Module Page 38 & Sep 2021 HU Exam Q32)",
+        "q": "What are the primary communicative functions of the Present Simple tense, and what is the verbatim correct sentence in Sep 2021 HU Final Exam Q32?",
+        "options": [
+          "A. Present Simple expresses repeated habits/routines (always, every day, never), general truths, and permanent facts; with 3rd-person singular subjects (he/she/it), verbs add -s/-es; in Sep 2021 Q32: 'Hikma always goes to bed at 12 p.m. and gets up at 7 a.m.'",
+          "B. Present Simple expresses actions happening right now at the moment of speaking; in Sep 2021 Q32: 'Hikma is always going to bed at 12 p.m.'",
+          "C. Present Simple requires auxiliary 'did' for affirmative statements; in Sep 2021 Q32: 'Hikma did always go to bed'.",
+          "D. 3rd-person singular subjects take bare infinitives without any inflection ('Hikma always go to bed')."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Present Simple & 3rd-Person Singular Rules (Module Page 38 & Sep 2021 HU Exam Q32): (1) Core Usages: The Present Simple tense is used for: (i) Habitual, repeated actions and daily routines accompanied by adverbs of frequency (always, usually, often, sometimes, rarely, never); (ii) Timeless general truths and physical scientific laws ('Water freezes at 0 degrees'); (iii) Permanent situations and states ('She lives in Harar'). (2) 3rd-Person Singular Agreement: In the affirmative simple present, third-person singular subjects (he, she, it, Hikma, a teacher) strictly demand adding the suffix '-s' or '-es' (for verbs ending in -s, -sh, -ch, -x, -z, -o). In Sep 2021 HU Final Exam Q32: 'Hikma always goes to bed at 12 p.m. and gets up at 7 a.m.' (Q32 = C). Both coordinate verbs ('goes' and 'gets') agree with the singular subject 'Hikma'.",
+        "exp_om": "Deebii Sirrii: A! Present Simple fi Seera Nama 3ffaa Qeenxee (Fuula 38 & Qormaata HU Sep 2021 Q32): (1) Present Simple amaleeffannaa yeroo hunda raawwatamu, dhugaa uumamaa fi jireenya dhaabbataa ibsa. (2) Abbaa-ciroo nama 3ffaa qeenxee (he/she/it/Hikma) faana gochimoota irratti '-s' ykn '-es' ida'ama: 'Hikma always goes to bed at 12 p.m. and gets up at 7 a.m.' (Q32 = C).",
+        "exp_am": "ትክክለኛ መልስ፡ A! Present Simple እና የ3ኛ መደብ ነጠላ ቁጥር ሕግጋት (ሞጁል ገጽ 38 እና የሐረማያ ፈተና ሴፕቴምበር 2021 Q32)፡ (1) Present Simple ሁልጊዜ የሚደጋገሙ ልማዶችን፣ የተፈጥሮ እውነታዎችን እና ቋሚ ሁኔታዎችን ይገልጻል። (2) ለ3ኛ መደብ ነጠላ ባለቤት (he, she, it, ሒክማ) ግሶች '-s' ወይም '-es' ይወስዳሉ፤ በሴፕቴምበር 2021 Q32፡ 'Hikma always goes to bed at 12 p.m. and gets up at 7 a.m.' (Q32 = C) ሁለቱም ግሶች ('goes' እና 'gets') ከነጠላ ባለቤት ጋር ይስማማሉ።"
+      },
+      {
+        "id": "engl_ch3_hu_q2_state_verbs_non_continuous_trap",
+        "filter": "MID_2016",
+        "source": "🏛️ Stative Verbs Non-Continuous Trap (HU Slide 1457 & Feb 2020 HU Exam Q33, Q37, Q39)",
+        "q": "Why do verbs of cognition, emotion, perception, and possession resist continuous (-ing) forms in English grammar, even when referring to the immediate present?",
+        "options": [
+          "A. State (stative) verbs (such as know, understand, believe, think, want, need, like, love, own, belong, seem, hear) describe unchanging states of mind or relations rather than dynamic ongoing processes; even when occurring right now, they must be used in the simple form ('I understand the lesson now' — never 'I am understanding').",
+          "B. Stative verbs take -ing only when used with plural subjects ('They are knowing the answer').",
+          "C. Stative verbs cannot be used in negative sentences or questions.",
+          "D. English grammar requires -ing on all verbs that occur in the present moment without exception."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Stative Verbs Non-Continuous Trap (HU Slide 1457 & Feb 2020 HU Exam Q33, Q37, Q39): (1) Nature of Stative Verbs: In English linguistics, verbs divide into DYNAMIC verbs (actions with beginning, middle, and end that can occur in continuous tenses, e.g., run, write, eat) and STATIVE verbs (which describe mental states, emotional attitudes, senses, or abstract relations). (2) The Non-Continuous Constraint: Stative verbs DO NOT take continuous progressive '-ing' forms. This is a perpetual university exam trap. Even when accompanied by 'now' or 'at this moment', state verbs MUST use the Simple Present: 'I know the answer now' (NEVER 'I am knowing'), 'She wants coffee' (NEVER 'She is wanting'), 'This textbook belongs to me' (NEVER 'is belonging'). In Feb 2020 HU Exam Q33, Q37, Q39, students choosing continuous forms for stative verbs were penalized.",
+        "exp_om": "Deebii Sirrii: A! Gochimoota Haalaa (State Verbs) fi Dogoggora '-ing' (Slide 1457 & Qormaata HU Feb 2020 Q33, 37, 39): Gochimoonni yaada sammuu, miiraa, qabeenyummaa fi dhageettii ibsan (akka know, understand, believe, want, like, love, own, belong, seem) matumaa '-ing' hin fudhatan. Yeroo ammaayyuu yoo ta'e 'I understand now' jedhama malee 'I am understanding' hin jedhamu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሁኔታ ግሶች (Stative Verbs) እና የ'-ing' ወጥመድ (ስላይድ 1457 እና የሐረማያ ፈተና ፌብሩዋሪ 2020 Q33፣ 37፣ 39)፡ የአእምሮ ሁኔታን፣ ስሜትን፣ እይታን እና ባለቤትነትን የሚገልጹ ግሶች (እንደ know, understand, believe, want, need, like, own, belong, seem) ድርጊታዊ ባለመሆናቸው '-ing' አይወስዱም። ድርጊቱ አሁን የሚከሰት ቢሆንም እንኳ በSimple Present ይገለጻሉ፡ 'I understand the lesson now' እንጂ 'I am understanding' ተብሎ በፍጹም አይጻፍም!"
+      },
+      {
+        "id": "engl_ch3_hu_q3_past_simple_vs_past_perfect_past_before_past",
+        "filter": "MID_2014",
+        "source": "🏛️ Past-Before-Past Ordering (Module Page 38–39 & Sep 2021 HU Exam Q34)",
+        "q": "In complex past narratives with two completed actions, how does English grammar order the events using Past Simple and Past Perfect?",
+        "options": [
+          "A. The earlier action that occurred first in time ('past-before-past') takes Past Perfect ('had + V3'), while the subsequent later action takes Simple Past ('V2'): 'American soldiers had withdrawn from Kabul before Taliban militants retook it a month ago' and 'I did not go to the cinema because I had seen the film before.'",
+          "B. The earlier action takes Simple Past, while the later action takes Past Perfect.",
+          "C. Both actions must take Past Continuous to show past progression.",
+          "D. Past Perfect can only be used if the exact calendar date is specified."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Past-Before-Past Ordering (Module Page 38–39 & Sep 2021 HU Exam Q34): (1) Timeline Principle: When two separate actions took place in the past, chronological sequence is made clear by using the Past Perfect ('had + past participle V3') for the earlier event (the 1st action in real historical time) and the Simple Past (V2) for the later event (the 2nd action). (2) Verbatim Sep 2021 Exam Q34: 'American soldiers had withdrawn from Kabul before Taliban militants retook it a month ago' (Q34 = B). Withdrawal (1st action) happened BEFORE the retaking (2nd action, marked by 'retook'). (3) Causal Past Sentences: 'I did not go [later action - Simple Past] to the cinema because I had seen [earlier action - Past Perfect] the film before.'",
+        "exp_om": "Deebii Sirrii: A! Gochoota Darban Lamaan Qindeessuu (Fuula 38–39 & Qormaata HU Sep 2021 Q34): Gochoota darban lama keessaa inni jalqaba (dura) ta'e Past Perfect ('had + V3') fudhata; inni booda ta'e ammoo Simple Past ('V2') fudhata: 'American soldiers had withdrawn from Kabul before Taliban militants retook it' (Q34 = B).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ሁለቱ ያለፉ ድርጊቶች ቅደም ተከተል (ገጽ 38–39 እና የሐረማያ ፈተና ሴፕቴምበር 2021 Q34)፡ ባለፈው ጊዜ የተከሰቱ ሁለት ድርጊቶች ሲኖሩ፤ ቀድሞ የተፈጸመው የመጀመሪያው ድርጊት Past Perfect ('had + V3') ይወስዳል፤ ቀጥሎ የተፈጸመው ሁለተኛው ድርጊት ደግሞ Simple Past ('V2') ይወስዳል፡ 'American soldiers had withdrawn from Kabul before Taliban militants retook it' (Q34 = B)።"
+      },
+      {
+        "id": "engl_ch3_hu_q4_past_continuous_interrupted_and_parallel",
+        "filter": "COC",
+        "source": "🏛️ Interrupted & Parallel Past Actions (Module Page 39 Q3h & March 2021 HU Exam Q41)",
+        "q": "How do Past Continuous and Simple Past interact when an ongoing action is interrupted versus when two actions occur in parallel?",
+        "options": [
+          "A. An ongoing past background action takes Past Continuous while the sudden interrupting event takes Simple Past ('The boys were playing games when it started raining'); when two extended actions occur simultaneously, both use Past Continuous or parallel past forms ('When I took up English, my brother was learning intensively too').",
+          "B. The interrupting event takes Past Perfect while the ongoing action takes Simple Present.",
+          "C. When an action is interrupted, both clauses must use Simple Past.",
+          "D. Simultaneous actions in the past require Future Continuous."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Interrupted & Parallel Past Actions (Module Page 39 Q3h & March 2021 HU Exam Q41): (1) Interrupted Past Actions: A longer ongoing background action is represented by the Past Continuous ('was/were + V-ing'), while a shorter, sudden action that breaks in or interrupts it takes the Simple Past (often introduced by 'when'): 'The boys were playing games [ongoing action in progress] when it started raining [sudden interruption]' (Module Page 39 Q3h). (2) Parallel Simultaneous Past Actions: When two ongoing actions were unfolding at the exact same time in the past (often connected by 'while' or 'when'), both express continuous duration: 'While Mom was cooking, Dad was reading the newspaper' and in March 2021 Q41: 'When I took up English, my brother was learning intensively too'.",
+        "exp_om": "Deebii Sirrii: A! Gocha Itti Fufaa Darbee fi Addaan Citinsa (Fuula 39 & Qormaata HU Mar 2021 Q41): Gochi darbee itti fufaa ture Past Continuous ('was/were + V-ing') ta'a; gochi tasa dhufee addaan kute ammoo Simple Past ta'a: 'The boys were playing games when it started raining'. Gochootni lama waliin yeroo wal-fakkaataatti raawwatamanis Past Continuous fayyadamu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ያለፈ ቀጣይ ድርጊትና መቋረጥ (ሞጁል ገጽ 39 እና የሐረማያ ፈተና ማርች 2021 Q41)፡ ባለፈው ጊዜ በመካሄድ ላይ የነበረ ረጅም ድርጊት Past Continuous ('was/were + V-ing') ሲሆን፤ መሃል ላይ ድንገት ጣልቃ የገባው አጭር ድርጊት Simple Past ይወስዳል፡ 'The boys were playing games when it started raining'። ሁለት ድርጊቶች በእኩል ጊዜ ሲከናወኑም እንዲሁ በPast Continuous ይገለጻሉ።"
+      },
+      {
+        "id": "engl_ch3_hu_q5_past_perfect_duration_before_past_point",
+        "filter": "TF",
+        "source": "🏛️ Past Perfect Duration Before Past Benchmark (Module Page 39 Q3e & March 2021 HU Exam Q44)",
+        "q": "What tense is required to show that an action or state continued for a duration of time before a specific event in the past?",
+        "options": [
+          "A. Past Perfect or Past Perfect Continuous ('had been + V-ing / V3'): 'When I visited her, she had been bed-ridden for six months' and 'When I came to him, he had been reading an English book for about an hour.'",
+          "B. Present Perfect Continuous ('has been reading') because duration is mentioned.",
+          "C. Simple Past ('was bed-ridden') because all past states are identical.",
+          "D. Future Perfect ('will have been bed-ridden') to indicate past projection."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Past Perfect Duration Before Past Benchmark (Module Page 39 Q3e & March 2021 HU Exam Q44): (1) Duration Leading up to Past Reference Point: When an action or condition started prior to a past reference point and continued up to that past moment, English uses Past Perfect or Past Perfect Continuous: 'When I visited her [past benchmark - Simple Past], she had been bed-ridden for six months [continuous state prior to visit]' (Module Page 39 Q3e). (2) March 2021 HU Exam Q44: 'When I came to him, he had been reading an English book for about an hour' (Q44 = A). Choosing Present Perfect ('has been reading') is wrong because the entire context is firmly anchored in the past by 'came'.",
+        "exp_om": "Deebii Sirrii: A! Dheerina Yeroo Qabxii Darbee Dura Ture (Fuula 39 & Qormaata HU Mar 2021 Q44): Yeroo gochi tokko qabxii darbe tokko dura jalqabee hanga yeroo sanaatti itti fufe ibsinu Past Perfect Continuous fayyadamna: 'When I visited her, she had been bed-ridden for six months' fi 'When I came to him, he had been reading an English book for an hour' (Q44 = A).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ከአንድ ያለፈ ክስተት በፊት የነበረ የጊዜ ቆይታ (ሞጁል ገጽ 39 እና የሐረማያ ፈተና ማርች 2021 Q44)፡ አንድ ድርጊት ባለፈው ጊዜ ከነበረ አንድ ነጥብ በፊት ጀምሮ እስከዚያው ጊዜ ድረስ ሲቆይ Past Perfect / Past Perfect Continuous ይወስዳል፡ 'When I visited her, she had been bed-ridden for six months' እና 'When I came to him, he had been reading an English book for about an hour' (Q44 = A)።"
+      },
+      {
+        "id": "engl_ch3_hu_q6_present_perfect_since_for_how_long",
+        "filter": "MID_2018",
+        "source": "🏛️ Present Perfect with 'Since', 'For' & 'How long' (Module Page 39 Q3c, i, j, k)",
+        "q": "In the Communicative English Module Page 39, which sentences illustrate correct usage of Present Perfect with 'since', 'for', and 'How long'?",
+        "options": [
+          "A. 'I haven't seen her since 2008'; 'How long have you been a social activist?'; 'We have known each other for a long time'; and 'Since 2011 they have visited their son every year.'",
+          "B. 'I didn't see her since 2008'; 'How long are you a social activist?'; 'We know each other for a long time'; and 'Since 2011 they visit their son.'",
+          "C. 'I hadn't seen her since 2008'; 'How long will you be a social activist?'; 'We were knowing each other for a long time'; and 'Since 2011 they had visited.'",
+          "D. 'I haven't saw her since 2008'; 'How long did you be an activist?'; 'We has known each other'; and 'Since 2011 they are visiting.'"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Present Perfect with 'Since', 'For' & 'How long' (Module Page 39 Q3c, i, j, k): (1) 'Since' with Point in Time: 'I haven't seen her since 2008' (2008 marks the starting year, and the state of not seeing her extends to the present). (2) 'How long' Duration Inquiry: 'How long have you been a social activist?' correctly uses Present Perfect because the person is currently an activist and the question investigates total duration up to now. (3) 'For' with Period of Time: 'We have known each other for a long time' ('know' is a stative verb, so it takes simple present perfect 'have known' rather than continuous 'have been knowing'). (4) Habitual Past-to-Present: 'Since 2011 they have visited their son every year' (an ongoing recurring habit since 2011).",
+        "exp_om": "Deebii Sirrii: A! Present Perfect 'Since', 'For' fi 'How long' Faana (Fuula 39 Q3c, i, j, k): (1) 'I haven't seen her since 2008'. (2) 'How long have you been a social activist?' (hanga ammaatti waan ta'eef). (3) 'We have known each other for a long time'. (4) 'Since 2011 they have visited their son every year'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! Present Perfect ከ'Since'፣ 'For' እና 'How long' ጋር (ሞጁል ገጽ 39)፡ (1) 'I haven't seen her since 2008'፤ (2) 'How long have you been a social activist?'፤ (3) 'We have known each other for a long time'፤ (4) 'Since 2011 they have visited their son every year'።"
+      },
+      {
+        "id": "engl_ch3_hu_q7_simple_future_hope_promises",
+        "filter": "MID_2016",
+        "source": "🏛️ Future with 'I hope' & Commitments (Sep 2021 HU Exam Q33 & March 2021 Q38)",
+        "q": "In the Sep 2021 and March 2021 HU Final Exams, what future form is required after expressions of hope and spontaneous commitments?",
+        "options": [
+          "A. Simple Future using 'will + bare infinitive (V1)': 'I hope you will keep your promise!' (Sep 2021 Q33 = D) and 'I hope I will have strong advanced level next year' (March 2021 Q38).",
+          "B. 'going to + V1' because all hopes are pre-planned intentions.",
+          "C. Present Continuous ('you are keeping') because 'hope' triggers continuous action.",
+          "D. Future Perfect Continuous ('you will have been keeping')."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Future with 'I hope' & Commitments (Sep 2021 HU Exam Q33 & March 2021 Q38): (1) The 'Hope / Promise / Think' Rule: In English syntax, when the main matrix clause contains verbs of mental belief or attitude towards the future—such as 'I hope', 'I promise', 'I think', 'I expect', or 'I doubt'—the subordinate clause takes the Simple Future with 'will + bare infinitive'. (2) Exam Citations: In Sep 2021 HU Exam Q33: 'I hope you ______ your promise! A. keep B. kept C. are keeping D. will keep' (Correct: D, 'will keep'). In March 2021 HU Exam Q38: 'I hope I will have strong advanced level next year' (will have). Using 'going to' is reserved for premeditated prior plans or evident visual predictions, not general hopes.",
+        "exp_om": "Deebii Sirrii: A! Yeroo Fuulduraa 'I hope' fi Waadaa (Qormaata HU Sep 2021 Q33 & Mar 2021 Q38): Jechoota akka 'I hope', 'I promise', 'I think' jedhan booda yeroo hunda Simple Future 'will + V1' tu dhufa: 'I hope you will keep your promise!' (Sep 2021 Q33 = D) fi 'I hope I will have strong advanced level' (Mar 2021 Q38).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የወደፊት ጊዜ ከ'I hope' እና ቃል ኪዳኖች ጋር (የሐረማያ ፈተና ሴፕቴምበር 2021 Q33 እና ማርች 2021 Q38)፡ እንደ 'I hope'፣ 'I promise'፣ 'I think' ከመሳሰሉ የተስፋ እና የእምነት ቃላት በኋላ ሁልጊዜ Simple Future 'will + V1' ይመጣል፡ 'I hope you will keep your promise!' (ሴፕቴምበር 2021 Q33 = D) እና 'I hope I will have strong advanced level next year' (ማርች 2021 Q38)።"
+      },
+      {
+        "id": "engl_ch3_hu_q8_future_continuous_vs_perfect_vs_perf_cont",
+        "filter": "MID_2014",
+        "source": "🏛️ Future Continuous vs. Perfect vs. Perfect Continuous (March 2021 HU Exam Q45 & Slides 1521–1523)",
+        "q": "How do Future Continuous, Future Perfect, and Future Perfect Continuous differ in meaning and grammatical structure?",
+        "options": [
+          "A. Future Continuous ('will be + V-ing') expresses an action in progress at a future time; Future Perfect ('will have + V3') denotes an action that will be completed BY or before a specified future deadline ('I will have completed this course by next year' — Q45); Future Perfect Continuous ('will have been + V-ing') highlights ongoing duration up to a future point ('I will have been doing this course for five months by next year').",
+          "B. Future Perfect indicates an action that failed to happen, while Future Continuous indicates an action finished yesterday.",
+          "C. All three future forms are completely synonymous and can be used interchangeably.",
+          "D. Future Perfect Continuous is used only for past habits that might repeat."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Future Continuous vs. Perfect vs. Perfect Continuous (March 2021 HU Exam Q45 & Slides 1521–1523): (1) Future Continuous ('will be + V-ing'): Describes an action that will be actively in progress at a specific timestamp in the future (e.g., 'At 10:00 AM tomorrow, I will be writing my English exam'). (2) Future Perfect ('will have + V3'): Features the preposition 'by' or 'by the time' to express that an action will be finished and completed prior to a future deadline. In March 2021 HU Exam Q45: 'I will have completed this course by next year' (Q45 = A). (3) Future Perfect Continuous ('will have been + V-ing'): Combines completion deadline with duration ('for X months by Y time'): 'By next month, I will have been studying at Haramaya University for two years'.",
+        "exp_om": "Deebii Sirrii: A! Garaagarummaa Future Continuous, Future Perfect fi Perfect Continuous (Qormaata HU Mar 2021 Q45 & Slides 1521–1523): (1) Future Continuous ('will be + V-ing'): Yeroo fuulduraatti kan adeemsarra jiru. (2) Future Perfect ('will have + V3'): Wanta yeroo fuulduraa murtaa'e tokko DURA (by next year) xumuramu ibsa: 'I will have completed this course by next year' (Q45 = A). (3) Future Perfect Continuous: Dheerina yeroo hanga fuulduraatti itti fufu ('for five months by next year') ibsa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! በFuture Continuous፣ Future Perfect እና Perfect Continuous መካከል ያለው ልዩነት (የሐረማያ ፈተና ማርች 2021 Q45 እና ስላይድ 1521–1523)፡ (1) Future Continuous ('will be + V-ing')፡ ወደፊት በተወሰነ ሰዓት በመካሄድ ላይ የሚሆን ድርጊት። (2) Future Perfect ('will have + V3')፡ ወደፊት ከተወሰነ ጊዜ በፊት (by next year) ተጠናቆ የሚያበቃ ድርጊት፡ 'I will have completed this course by next year' (Q45 = A)። (3) Future Perfect Continuous ('will have been + V-ing')፡ ወደፊት እስከሚደርስ ጊዜ ድረስ ያለውን የቆይታ ጊዜ ያጎላል።"
+      },
+      {
+        "id": "engl_ch3_hu_q9_mursi_tribe_tense_classification",
+        "filter": "COC",
+        "source": "🏛️ Mursi Tribe Narrative Tense Analysis (Module Activity 3.2.1, Page 36–38)",
+        "q": "In the Module reading on the Mursi tribe of southwest Ethiopia, how are the verb phrases categorized by grammatical tense?",
+        "options": [
+          "A. 'don't mind, allows, go, swap, is, completes' are Present Simple; 'was, reached, advised, saw, asked, ventured' are Past Simple; 'have given, have ever done' are Present Perfect; and 'had taken, had heard' are Past Perfect.",
+          "B. All verbs in the passage are Present Continuous because the Mursi culture exists today.",
+          "C. 'don't mind' and 'allows' are Past Subjunctive; 'reached' is Present Perfect; and 'have given' is Simple Past.",
+          "D. 'had taken' is Simple Future; 'was' is Present Perfect; and 'swap' is Imperative."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Mursi Tribe Narrative Tense Analysis (Module Activity 3.2.1, Page 36–38): The Haramaya English Module Activity 3.2.1 requires first-year students to analyze the authentic ethnographic reading on the Mursi people and classify each verb phrase into its precise grammatical tense: (1) Present Simple (Customs, ongoing social norms): 'don't mind, allows, go, swap, is, completes'. (2) Past Simple (Specific historical expedition events): 'was, reached, advised, saw, asked, ventured'. (3) Present Perfect (Life experiences and current consequences): 'have given, have ever done'. (4) Past Perfect (Actions completed before the expedition arrived): 'had taken, had heard'.",
+        "exp_om": "Deebii Sirrii: A! Qaaccessa Ciroo Qorannoo Saba Mursi (Fuula 36–38 Activity 3.2.1): (1) Present Simple: 'don't mind, allows, go, swap, is, completes'. (2) Past Simple: 'was, reached, advised, saw, asked, ventured'. (3) Present Perfect: 'have given, have ever done'. (4) Past Perfect: 'had taken, had heard'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሙርሲ ብሔረሰብ ንባብ የሰዋሰው ትንተና (ሞጁል ገጽ 36–38 መልመጃ 3.2.1)፡ (1) Present Simple፡ 'don't mind, allows, go, swap, is, completes'፤ (2) Past Simple፡ 'was, reached, advised, saw, asked, ventured'፤ (3) Present Perfect፡ 'have given, have ever done'፤ (4) Past Perfect፡ 'had taken, had heard' ናቸው።"
+      },
+      {
+        "id": "engl_ch3_hu_q10_awramba_community_comprehension",
+        "filter": "TF",
+        "source": "🏛️ Awramba Egalitarian Community (Module Page 42–45)",
+        "q": "Based on the reading in Module Unit 3, what are the history, core values, and socioeconomic practices of the Awramba community?",
+        "options": [
+          "A. Founded in 1980 by Zumra Nuru in Fogera woreda (Debub Gondar) on principles of gender equality and egalitarianism; they turned to weaving because they were ostracized by neighbors and relegated to infertile, malaria-infested land; and they set early marriage bans (minimum 18 for girls, 22 for boys).",
+          "B. Awramba was founded in 1920 as a monastic colony that prohibited all manual labor and survived on state subsidies.",
+          "C. Awramba community members practice strict patriarchal division of labor where women do all household chores.",
+          "D. They received the most fertile farmland in Ethiopia from the imperial government and focused solely on coffee exports."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Awramba Egalitarian Community (Module Page 42–45): (1) Origin & Leadership: Awramba is an intentional community founded in 1980 by visionary thinker Zumra Nuru in Fogera Woreda, South Gondar Zone, Amhara Region. (2) Radical Core Values: Built upon four revolutionary pillars: gender equality (men cook, wash clothes, and nurse infants; women plow and weave), children's rights, care for the elderly, and absence of religious/ethnic discrimination. (3) Economic Resilience: Surrounding conservative communities ostracized them and drove them away, leaving them on barren, rocky, malaria-infested land. Because agricultural cultivation was insufficient, they industrialized traditional handloom weaving and garment production. (4) Social Legislation: They eradicated child marriage, legally mandating that girls cannot marry before age 18 and boys before age 22.",
+        "exp_om": "Deebii Sirrii: A! Hawaasa Awraanbaa (Fuula 42–45): (1) Bara 1980 Zumra Nuruutiin aanaa Fagaraa (Gondar Kibbaa) keessatti hundeeffame; bu'uurri isaanii qixxummaa koorniyaati. (2) Hawaasni naannoo waan isaan jibbee lafa dhagaa fi bookee busaa qabutti isaan ari'eef daldala fi hojii wayyaa dha'uu (weaving) irratti bobba'an. (3) Heeruma ijoollummaa dhorkuun umuriin gaa'elaa shamarraniif 18 fi dhiiraaf 22 taasisan.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአውራምባ ማህበረሰብ ንባብ ግንዛቤ (ሞጁል ገጽ 42–45)፡ (1) በ1980 በዙምራ ኑሩ በፎገራ ወረዳ (ደቡብ ጎንደር) በእኩልነትና በጾታ እኩልነት መርሆች ላይ ተመሰረተ። (2) ጎረቤቶቻቸው ስላገለሏቸውና ወደ ድንጋያማና የወባ መሬት ስለገፏቸው ወደ ሽመናና የጨርቃጨርቅ ስራ ገቡ። (3) የሴት ልጆችን ያለዕድሜ ጋብቻ በማስቀረት ዝቅተኛ የጋብቻ ዕድሜ ለሴቶች 18 እና ለወንዶች 22 ዓመት ደንግገዋል።"
+      },
+      {
+        "id": "engl_ch3_hu_q11_awramba_vocabulary_part_1",
+        "filter": "MID_2018",
+        "source": "🏛️ Awramba Target Vocabulary Part 1 (Module Activity 3.4.2 Q3, Page 44)",
+        "q": "Match the target academic vocabulary items from the Awramba community reading to their exact definitions: 'norms', 'egalitarianism', 'alleviate', 'lauded', and 'obscene'.",
+        "options": [
+          "A. 'norms' = accepted behaviors within a group; 'egalitarianism' = belief in the equality of all people; 'alleviate' = make something less severe or bad; 'lauded' = highly praised; 'obscene' = offensive or deeply inappropriate.",
+          "B. 'norms' = legal laws; 'egalitarianism' = military hierarchy; 'alleviate' = worsen; 'lauded' = condemned; 'obscene' = beautiful.",
+          "C. 'norms' = mathematical formulas; 'egalitarianism' = capitalist competition; 'alleviate' = multiply; 'lauded' = forgotten; 'obscene' = ancient.",
+          "D. 'norms' = abnormal traits; 'egalitarianism' = feudal aristocracy; 'alleviate' = punish; 'lauded' = ridiculed; 'obscene' = holy."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Awramba Target Vocabulary Part 1 (Module Activity 3.4.2 Q3, Page 44): (1) 'norms': The accepted, established, and expected standards of behavior within a society or social group. (2) 'egalitarianism': A social philosophy advocating for the belief that all people are fundamentally equal and should possess equal rights, opportunities, and social status. (3) 'alleviate': To make suffering, pain, poverty, or difficulty less severe, more bearable, or easier to endure. (4) 'lauded': Highly praised, extolled, or publicly acclaimed for exceptional virtue or achievement. (5) 'obscene': Deeply offensive, repellent, or shocking by accepted moral standards (e.g., obscene insults or gestures).",
+        "exp_om": "Deebii Sirrii: A! Jechoota Awraanbaa Kutaa 1 (Fuula 44 Activity 3.4.2 Q3): (1) 'norms' = aadaa fi amala hawaasa keessatti fudhatama qabu; (2) 'egalitarianism' = amantee qixxummaa namoota hundaa; (3) 'alleviate' = miidhaa ykn dhukkubbi hir'isuu/salphisuu; (4) 'lauded' = bal'inaan faarfame; (5) 'obscene' = fokkisaa ykn kan nama jibbisiisu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአውራምባ ቁልፍ ቃላት ክፍል 1 (ሞጁል ገጽ 44 መልመጃ 3.4.2 Q3)፡ (1) 'norms' = በማህበረሰብ ዘንድ ተቀባይነት ያላቸው ልማዶች/ደንቦች፤ (2) 'egalitarianism' = የሰዎች ሁሉ እኩልነት እምነት፤ (3) 'alleviate' = ችግርን ወይም ስቃይን ማቃለል፤ (4) 'lauded' = በከፍተኛ ደረጃ የተመሰገነ፤ (5) 'obscene' = ነውረኛ ወይም እጅግ አጸያፊ።"
+      },
+      {
+        "id": "engl_ch3_hu_q12_awramba_vocabulary_part_2",
+        "filter": "MID_2016",
+        "source": "🏛️ Awramba Target Vocabulary Part 2 (Module Activity 3.4.2 Q3, Page 45)",
+        "q": "Match the second set of target vocabulary items from the Awramba reading to their exact definitions: 'diligent', 'infested', 'ostracized', 'initiative', and 'endeavor'.",
+        "options": [
+          "A. 'diligent' = showing care and conscientious effort in one's work; 'infested' = existed in large numbers (causing damage/annoyance); 'ostracized' = excluded or banished from a social group; 'initiative' = a fresh strategy or plan to resolve a problem; 'endeavor' = a serious, determined effort or attempt.",
+          "B. 'diligent' = lazy and negligent; 'infested' = sterile and clean; 'ostracized' = welcomed warmly; 'initiative' = delay; 'endeavor' = surrender.",
+          "C. 'diligent' = wealthy; 'infested' = blessed; 'ostracized' = elected leader; 'initiative' = taxation; 'endeavor' = recreation.",
+          "D. 'diligent' = angry; 'infested' = empty; 'ostracized' = celebrated; 'initiative' = failure; 'endeavor' = accident."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Awramba Target Vocabulary Part 2 (Module Activity 3.4.2 Q3, Page 45): (1) 'diligent': Displaying persistent, careful, and conscientious effort and hard work in one's tasks or duties. (2) 'infested': Inhabited, swarmed, or overrun by insects, pests, or disease-carrying organisms in large, destructive numbers (e.g., malaria-infested lowlands). (3) 'ostracized': Excluded, shunned, banished, or cast out from a community or society by general consent. (4) 'initiative': An innovative course of action, strategic new program, or fresh proposal intended to resolve a difficult challenge. (5) 'endeavor': A determined, earnest, and strenuous effort or enterprise directed toward achieving an honorable goal.",
+        "exp_om": "Deebii Sirrii: A! Jechoota Awraanbaa Kutaa 2 (Fuula 45 Activity 3.4.2 Q3): (1) 'diligent' = cimee kan hojjetu, qulqullinaan kan socho'u; (2) 'infested' = hedduminaan kan weerarame (fakk. bookee busaan); (3) 'ostracized' = hawaasa irraa kan qoodame/ari'ame; (4) 'initiative' = karoora ykn tooftaa haaraa dhimma furuuf dhufe; (5) 'endeavor' = carraaqqii ykn tattaaffii cimaa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የአውራምባ ቁልፍ ቃላት ክፍል 2 (ሞጁል ገጽ 45 መልመጃ 3.4.2 Q3)፡ (1) 'diligent' = ትጉህ፣ ስራውን በጥንቃቄና በቁርጠኝነት የሚሰራ፤ (2) 'infested' = በብዛት የተወረረ (ለምሳሌ በወባ ትንኝ የተወረረ ቆላ)፤ (3) 'ostracized' = ከህብረተሰብ የተገለለ/የተባረረ፤ (4) 'initiative' = ችግርን ለመፍታት የቀረበ አዲስ ዕቅድ ወይም ቅድመ-ተነሳሽነት፤ (5) 'endeavor' = ከፍተኛ ጥረት ወይም ትግል ማድረግ።"
+      }
+    ],
+    "4": [
+      {
+        "id": "engl_ch4_hu_q1_denotative_vs_connotative_etymology",
+        "filter": "MID_2018",
+        "source": "🏛️ Denotation vs. Connotation Etymology (Module Page 57–58 & HU Slides 1469–1470)",
+        "q": "In English semantics and rhetoric, what is the precise distinction between denotative and connotative meaning, and what is the classical etymology of denotation?",
+        "options": [
+          "A. Denotative meaning (from Latin 'denotare' = 'to mark out') is the literal, objective dictionary definition of a word; Connotative meaning is the emotional, cultural, or subjective association connected to a word (positive, negative, or neutral).",
+          "B. Denotative meaning is the slang/poetic association of a word, while connotative meaning is the legal definition in dictionaries.",
+          "C. Denotative meaning changes with every speaker's mood, while connotative meaning is fixed by international language standards.",
+          "D. Denotation applies only to scientific Latin terms, while connotation applies only to Anglo-Saxon verbs."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Denotation vs. Connotation (Module Page 57–58 & HU Slides 1469–1470): (1) Denotation: Derived from the Latin verb 'denotare' (meaning 'to mark out' or 'indicate'). It refers to the literal, explicit, objective definition of a word as cataloged in standard dictionaries. It is entirely free from emotional coloring or personal bias (e.g., the denotation of 'home' is simply 'a shelter or residence where someone lives'). (2) Connotation: The implicit, emotional, figurative, cultural, and psychological aura or associations that a word evokes in listeners or readers. Connotations are categorized into: Positive (warmth, security, belonging associated with 'home'), Negative (isolation, sterility associated with 'shack' or 'hovel'), or Neutral.",
+        "exp_om": "Deebii Sirrii: A! Hiika Qajeelaa (Denotation) fi Hiika Dabalataa (Connotation) (Fuula 57–58 & Slides 1469–1470): (1) Denotation: Jecha Laatiin 'denotare' jedhurraa dhufe; hiika galmee jechootaa (dictionary) kan qajeelaa fi kallattii ta'eedha. (2) Connotation: Miira, aadaa fi ilaalcha dabalataa jechi tokko sammuu keessatti uumudha (Poozatiivii, Negaatiivii ykn Gidduu-galeessa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! ቀጥተኛ ትርጉም (Denotation) እና ተዘዋዋሪ/ስሜታዊ ትርጉም (Connotation) (ገጽ 57–58 እና ስላይድ 1469–1470)፡ (1) Denotation፡ 'denotare' ከሚለው የላቲን ቃል የተገኘ ሲሆን፤ የአንድ ቃል ቀጥተኛ፣ ገለልተኛ እና በመዝገበ-ቃላት የተመዘገበ ተጨባጭ ትርጉም ነው። (2) Connotation፡ አንድ ቃል የሚፈጥረው ስሜታዊ፣ ባህላዊ ወይም ምናባዊ አንድምታ ነው (አዎንታዊ፣ አሉታዊ ወይም ገለልተኛ)።"
+      },
+      {
+        "id": "engl_ch4_hu_q2_group_club_clique_connotations",
+        "filter": "MID_2016",
+        "source": "🏛️ Connotation Spectrum: group, club, clique & Activity 4.3.1 (Module Page 58)",
+        "q": "Although 'group', 'club', and 'clique' share the identical denotation of 'a collection of people', what are their respective connotations, and how are words classified in Module Activity 4.3.1?",
+        "options": [
+          "A. 'group' is Neutral, 'club' is Positive (shared friendly interest), and 'clique' is Negative (exclusive, snobbish circle); in Activity 4.3.1, 'unique, mother, economical, elated' are Positive; 'childish, skinny, snake' are Negative; and 'group, adolescent' are Neutral.",
+          "B. 'group' is Negative, 'club' is Neutral, and 'clique' is Positive; 'childish' and 'skinny' are Positive words.",
+          "C. All three words are strictly Neutral with zero connotative variance; 'snake' is always classified as Positive in academic writing.",
+          "D. 'clique' is Positive because it implies elite intelligence; 'economical' is Negative because it implies extreme poverty."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Connotation Spectrum & Activity 4.3.1 (Module Page 58): (1) Group vs. Club vs. Clique: All three share the same denotation ('a gathering of two or more individuals'). However: 'group' is purely NEUTRAL (carries no emotional charge); 'club' is POSITIVE (suggests voluntary fellowship, common hobbies, and welcoming organization); 'clique' is strongly NEGATIVE (evokes an elitist, exclusionary, unwelcoming group of peers who look down on outsiders). (2) Module Activity 4.3.1 Classification: Positive (+): 'unique' (special, distinctive), 'mother' (nurturing warmth), 'economical' (prudent, wise spending), 'elated' (joyful); Negative (-): 'childish' (immature, silly), 'skinny' (unhealthily bony/scrawny), 'snake' (deceitful, treacherous person); Neutral (0): 'group', 'adolescent' (factual developmental age period).",
+        "exp_om": "Deebii Sirrii: A! Connotation Spectrum: group, club, clique (Fuula 58): (1) Sadanuu hiika galmee jechootaa tokko qabu (tuuta namootaa), garuu: 'group' = Gidduu-galeessa (Neutral), 'club' = Poozatiivii (+), 'clique' = Negaatiivii (-) (garee of-tuultotaa nama qoodan). (2) Activity 4.3.1: Poozatiivii (+): unique, mother, economical, elated; Negaatiivii (-): childish, skinny, snake; Neutral (0): group, adolescent.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የስሜታዊ አንድምታ ልዩነቶች፡ group፣ club፣ clique (ሞጁል ገጽ 58)፡ (1) ሦስቱም ተመሳሳይ ቀጥተኛ ትርጉም (የሰዎች ስብስብ) አላቸው፤ ነገር ግን 'group' ገለልተኛ (Neutral) ነው፤ 'club' አዎንታዊ (+) ነው፤ 'clique' ግን ሰዎችን የሚያገልሉ ኩሩዎች ስብስብን ስለሚያመለክት አሉታዊ (-) ነው! (2) በመልመጃ 4.3.1፡ አዎንታዊ (+)፡ unique, mother, economical, elated፤ አሉታዊ (-)፡ childish, skinny, snake፤ ገለልተኛ (0)፡ group, adolescent ናቸው።"
+      },
+      {
+        "id": "engl_ch4_hu_q3_favorable_unfavorable_pairs",
+        "filter": "MID_2014",
+        "source": "🏛️ Favorable vs. Unfavorable Connotation Contrast (HU Slide 1479)",
+        "q": "On Haramaya University Slide 1479 and past exams, which option correctly identifies the words with the more FAVORABLE (positive/admirable) connotation in contrast to their unfavorable counterparts?",
+        "options": [
+          "A. 'thrifty/frugal' (vs. cheap/penny-pinching), 'slender' (vs. skinny), 'childlike' (vs. childish), 'statesman' (vs. politician), and 'chef' (vs. cook).",
+          "B. 'cheap' (vs. thrifty), 'skinny' (vs. slender), 'childish' (vs. childlike), 'politician' (vs. statesman), and 'cook' (vs. chef).",
+          "C. 'penny-pinching' (vs. frugal), 'scrawny' (vs. slender), 'infantile' (vs. youthful), and 'bureaucrat' (vs. statesman).",
+          "D. 'stubborn' (vs. determined), 'pushy' (vs. assertive), 'reckless' (vs. brave), and 'stingy' (vs. generous)."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Favorable vs. Unfavorable Connotation Pairs (HU Slide 1479): Skilled writers select words with favorable connotations to convey respect, elegance, and virtue, while avoiding words with unfavorable nuances: (1) 'thrifty' or 'frugal' conveys wise financial management; 'penny-pinching', 'cheap', or 'stingy' conveys greedy meanness. (2) 'slender' conveys graceful, healthy attractiveness; 'skinny' or 'scrawny' conveys malnutrition or bony unattractiveness. (3) 'childlike' conveys innocent wonder and trust; 'childish' conveys immature, petty, or petulant behavior. (4) 'statesman' conveys an honorable, visionary public leader; 'politician' carries cynical undertones of scheming for re-election. (5) 'chef' conveys trained, master culinary expertise; 'cook' is mundane and unskilled.",
+        "exp_om": "Deebii Sirrii: A! Jechoota Connotation Favorable (Gaarii) fi Unfavorable (Badaa) Qaban (Slide 1479): (1) 'thrifty/frugal' (qusatamaa gaarii) vs 'cheap/stingy' (doyna); (2) 'slender' (qalloo miidhagduu) vs 'skinny' (huqqattu); (3) 'childlike' (qulqulluu akka daa'imaa) vs 'childish' (gamaa/sablaa); (4) 'statesman' (geggeessaa biyyaa kabajamaa) vs 'politician' (siyaaseessaa); (5) 'chef' (ogeessa nyaataa leenji'e) vs 'cook'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ተመራጭ (አዎንታዊ) እና አሳናሽ (አሉታዊ) ቃላት ንጽጽር (ስላይድ 1479)፡ (1) 'thrifty/frugal' (አስቀዳሚ ቆጣቢ) ከ'cheap/penny-pinching' (ስስታም) የተሻለ ነው፤ (2) 'slender' (ቀጠን ያለ ውብ) ከ'skinny' (ሰቀቀናም/ከሲታ)፤ (3) 'childlike' (የዋህ/ንጹህ) ከ'childish' (ህጻናዊ/ሞኝ)፤ (4) 'statesman' (አስተዋይ የሀገር መሪ) ከ'politician' (የፖለቲካ ተላላኪ)፤ (5) 'chef' (የሰለጠነ የሙያ ሼፍ) ከ'cook' የተሻለ ክብርና አዎንታዊ ስሜት አላቸው።"
+      },
+      {
+        "id": "engl_ch4_hu_q4_feb_2020_connotations_ford_mustang",
+        "filter": "COC",
+        "source": "🏛️ Verbatim Feb 2020 Final Exam Part VI & Ford Mustang Branding (Source 1305 Q48–50 & Slide 1471)",
+        "q": "On the Feb 2020 HU Final Exam Part VI (Q48–50), what were the tested cultural connotations, and why did the Ford Motor Company name its famous sports car 'Mustang'?",
+        "options": [
+          "A. Q48 = Brave / Strong / Hero (symbolic lion connotation); Q49 = Christianity / Church (cross symbol); Q50 = Islam / Mosque (crescent symbol); and Ford chose 'Mustang' because of its positive connotations of speed, wild power, rugged freedom, and sleek untamed spirit.",
+          "B. Q48 = Cowardice; Q49 = Judaism; Q50 = Hinduism; and Ford chose 'Mustang' because it was an inexpensive domestic horse.",
+          "C. Q48 = Danger; Q49 = Medicine; Q50 = Navigation; and Ford named it 'Mustang' because cars consume grass.",
+          "D. Q48 = Royalty only; Q49 = Red Cross hospital; Q50 = Moon observation; and Ford had no marketing rationale."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Feb 2020 HU Final Exam Part VI & Marketing Connotation (Source 1305 Q48–50 & Slide 1471): (1) Verbatim Feb 2020 Exam Part VI: (Q48) Lion: Denotatively a large carnivorous feline mammal; connotatively represents courage, power, heroism, and bravery. (Q49) Cross: Connotatively evokes Christianity, faith, redemption, and the Church. (Q50) Crescent: Connotatively evokes Islam, Middle Eastern civilization, and the Mosque. (2) Ford Mustang Marketing: Denotatively, a 'mustang' is simply a feral, free-roaming horse of the North American plains. Ford deliberately chose this name rather than 'Bronco' or 'Pony' because of its thrilling positive connotations: untamed power, high-speed velocity, athletic grace, and rugged American freedom.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Feb 2020 Part VI & Ford Mustang (Q48–50 & Slide 1471): (1) Q48 Leenci = Gootummaa/Jabinna (Brave/Hero); Q49 Fannoon = Amantaa Kiristaanaa/Bataskaana; Q50 Baatii ji'aa = Amantaa Islaamaa/Masaajida. (2) Kaampaaniin Ford konkolaataa isaa 'Mustang' jedhee kan moggaaseef hiika poozatiivii fardi kun saffisa, bilisummaa fi jabina dorgommii qabuuf.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ፌብሩዋሪ 2020 ክፍል 6 እና የፎርድ ሙስታንግ ምሳሌ (Q48–50 እና ስላይድ 1471)፡ (1) በፌብሩዋሪ 2020 ፈተና፡ Q48 አንበሳ = ጀግንነት/ጥንካሬ (Brave/Hero)፤ Q49 መስቀል = ክርስትና/ቤተክርስቲያን፤ Q50 ጨረቃ = እስልምና/መስጊድን ያመለክታል። (2) ፎርድ መኪናውን 'Mustang' (የበረሃ የዱር ፈረስ) ብሎ የሰየመው ፈጣንነትን፣ ጥንካሬንና ያልተገራ ነጻነትን የሚገልጽ አዎንታዊ ስሜት ስላለው ነው።"
+      },
+      {
+        "id": "engl_ch4_hu_q5_prefix_co_wildlife_vocabulary",
+        "filter": "TF",
+        "source": "🏛️ Prefix 'co-' & Wildlife Biology Vocabulary (Module Page 50–57)",
+        "q": "In the morphological affixation and wildlife reading of Unit 4, what is the meaning of the prefix 'co-', and what are the definitions of 'endemic', 'fur', 'twig', and 'vegetarian'?",
+        "options": [
+          "A. The prefix 'co-' means 'together / jointly' (co-existence, co-operate, co-author, co-worker); 'endemic' means native and restricted exclusively to a specific locality; 'fur' is dense soft animal hair; 'twig' is a slender branch; and 'vegetarian' refers to herbivorous plant-eating animals.",
+          "B. The prefix 'co-' means 'against / opposing' (conflict); 'endemic' means widespread across all continents; 'fur' is animal scales; and 'twig' is a tree trunk.",
+          "C. The prefix 'co-' means 'before' (prior); 'endemic' means extinct; 'fur' is bird feathers; and 'vegetarian' means strictly carnivorous.",
+          "D. The prefix 'co-' means 'without' (lacking); 'endemic' means infected with virus; and 'twig' is an underground root."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Prefix 'co-' & Wildlife Biology Vocabulary (Module Page 50–57): (1) Prefix 'co-': Derived from Latin 'com-'/'con-', it attaches to nouns, verbs, and adjectives meaning 'together', 'mutually', or 'jointly': co-existence (living together in harmony), co-operate (work together), co-author (write together), co-worker, co-pilot. (2) Wildlife Vocabulary: (i) 'endemic': Plant or animal species that are uniquely native to and found nowhere else in the world except a specific geographic zone (e.g., the Walia Ibex is endemic to the Simien Mountains of Ethiopia); (ii) 'fur': The short, fine, soft coat of hair covering mammals; (iii) 'twig': A small, thin, terminal shoot or branchlet of a woody tree or shrub; (iv) 'vegetarian' (herbivore): Feeding exclusively on vegetation and plant matter.",
+        "exp_om": "Deebii Sirrii: A! Maxxantuu 'co-' fi Jechoota Bineensotaa (Fuula 50–57): (1) Maxxantuun duraa 'co-' jechuun 'waliin' (together/jointly) jechuudha: co-existence (waliin jireenya), co-operate (waliin hojjechuu). (2) Jechoota: 'endemic' = bineensa/biqiltuu bakka tokko qofatti argamu; 'fur' = rifeensa lallaafaa bineensotaa; 'twig' = damee mukaatti qalloo; 'vegetarian' = kan marga qofa nyaatu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! 'co-' ቅጥያ እና የዱር እንስሳት ቃላት (ሞጁል ገጽ 50–57)፡ (1) 'co-' ቅድመ-ቅጥያ 'አብሮ/በጋራ' (together/jointly) ማለት ነው፡ co-existence (አብሮ መኖር)፣ co-operate (መተባበር)፣ co-worker (የሥራ ባልደረባ)። (2) ቃላት፡ 'endemic' = በአንድ የተወሰነ ቦታ ብቻ የሚገኝ ዝርያ (ለምሳሌ ዋሊያ አይቤክስ)፤ 'fur' = የእንስሳት ለስላሳ ጸጉር፤ 'twig' = የዛፍ ቀጭን ቅርንጫፍ፤ 'vegetarian' = እጽዋት-መጋቢ (ቅጠላቅጠል ብቻ የሚበላ) ማለት ነው።"
+      },
+      {
+        "id": "engl_ch4_hu_q6_separable_phrasal_verbs_pronoun_rule",
+        "filter": "MID_2018",
+        "source": "🏛️ Separable Phrasal Verbs & Pronoun Placement Rule (HU Handout, Source 1494–1496 & Feb 2020 Exam Q5)",
+        "q": "What is the inviolable grammatical rule governing pronoun objects (it, them, him, her) with SEPARABLE transitive phrasal verbs, as tested on the Feb 2020 HU Final Exam?",
+        "options": [
+          "A. When the direct object is a pronoun (it, them, him, her), it MUST be placed BETWEEN the verb and the particle ('You'd better look it up', 'Please put it off', 'You should try them on'); placing the pronoun after the particle ('look up it', 'try on them') is strictly ungrammatical.",
+          "B. Pronoun objects must always follow the particle ('You should try on them'); noun objects must go in the middle.",
+          "C. Pronouns can never be used with separable phrasal verbs under any circumstances.",
+          "D. Pronoun placement is completely optional: 'turn off it' and 'turn it off' are equally acceptable in formal academic English."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Separable Phrasal Verbs & The Pronoun Rule (HU Handout, Source 1494–1496 & Feb 2020 Exam Q5): (1) The Fundamental Rule: With separable phrasal verbs (e.g., look up, turn down, call off, put off, hand in, try on), if the direct object is a full noun or noun phrase, separation is optional: 'He looked up the word' OR 'He looked the word up' (both correct). (2) The Mandatory Pronoun Trap: If the direct object is a PRONOUN (it, them, him, her, us, me), the pronoun MUST go in the middle between the verb and the prepositional particle: 'Look it up' (CORRECT) vs. 'Look up it' (STRICTLY UNGRAMMATICAL). On the Feb 2020 HU Final Exam Q5, the clothing advice question correctly required: 'You should try them on' (NEVER 'try on them').",
+        "exp_om": "Deebii Sirrii: A! Phrasal Verbs Addaan Bahaniifi Seera Pronoun (HU Handout & Qormaata Feb 2020 Q5): Phrasal verbs separable ta'an keessatti maqaan yoo ta'e giddus boodas galuu danda'a. Garuu bakka-bu'aa maqaa (pronoun: it, them, him, her) yoo ta'e DIRQAMA gochimaafi particle gidduu gala: 'Look it up' (sirrii), 'You should try them on' (sirrii). Matumaa 'try on them' ykn 'look up it' hin jedhamu!",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሚለያዩ ፈሊጣዊ ግሶች እና የተውላጠ-ስም ሕግ (የሐረማያ ማስታወሻ እና ፈተና ፌብሩዋሪ 2020 Q5)፡ ተለያይተው በሚጻፉ phrasal verbs ውስጥ ተሳቢው ተውላጠ-ስም (it, them, him, her) ሲሆን፤ ተውላጠ-ስሙ የግድ በግሱና በቅንጣቢው (particle) መሃል መግባት አለበት፡ 'Look it up' እንጂ 'Look up it' አይባልም፤ በፌብሩዋሪ 2020 ፈተና ጥያቄ 5 ላይ፡ 'You should try them on' ትክክል ሲሆን 'try on them' ፈጽሞ ስህተት ነው!"
+      },
+      {
+        "id": "engl_ch4_hu_q7_high_yield_separable_phrasal_verbs",
+        "filter": "MID_2016",
+        "source": "🏛️ High-Yield Separable Phrasal Verbs Meanings (HU Handout, Source 1494–1496)",
+        "q": "Match the high-yield separable phrasal verbs from the Haramaya University module handout to their exact idiomatic definitions: 'call off', 'put off', 'put out', 'turn down', 'hand in', and 'fill out'.",
+        "options": [
+          "A. 'call off' = cancel; 'put off' = postpone/delay; 'put out' = extinguish a flame/fire; 'turn down' = reject an offer or lower volume; 'hand in' = submit an assignment; 'fill out' = complete a questionnaire/form.",
+          "B. 'call off' = telephone; 'put off' = dress up; 'put out' = ignite fire; 'turn down' = accept; 'hand in' = steal; 'fill out' = erase.",
+          "C. 'call off' = scream; 'put off' = accelerate; 'put out' = publish; 'turn down' = rotate; 'hand in' = shake hands; 'fill out' = gain weight.",
+          "D. 'call off' = applaud; 'put off' = clean; 'put out' = exit; 'turn down' = sleep; 'hand in' = wave; 'fill out' = empty."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! High-Yield Separable Phrasal Verbs (HU Handout, Source 1494–1496): These 6 separable phrasal verbs appear regularly on Haramaya freshman examinations: (1) 'call off': To cancel an event that was scheduled ('Because of heavy torrential rain, the football match was called off'). (2) 'put off': To postpone or delay an action to a later date ('Never put off until tomorrow what you can do today'). (3) 'put out': To extinguish a cigarette, flame, or building fire ('Firefighters quickly put out the blaze'). (4) 'turn down': (i) To reject an application, proposal, or candidate ('He applied for a promotion, but he was turned down'); (ii) To lower sound volume. (5) 'hand in': To submit completed homework or exam papers to an instructor ('Students must hand in their essays by Friday'). (6) 'fill out': To write required information into blanks on an official form or document.",
+        "exp_om": "Deebii Sirrii: A! Hiika Phrasal Verbs Ijoo (HU Handout): 'call off' = haquu/dhiisuu (cancel); 'put off' = gara fuulduraatti dabarsuu (postpone); 'put out' = ibidda dhaamsuu (extinguish); 'turn down' = didee kuffisuu (reject); 'hand in' = hojii daree galchuu (submit); 'fill out' = foormii guutuu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የከፍተኛ ተደጋጋሚ ፈሊጣዊ ግሶች ትርጉም (የሐረማያ ማስታወሻ)፡ 'call off' = መሰረዝ (cancel)፤ 'put off' = ማስተላለፍ/ማዘግየት (postpone)፤ 'put out' = እሳት ማጥፋት (extinguish)፤ 'turn down' = ማመልከቻን ውድቅ ማድረግ (reject) ወይም ድምጽ መቀነስ፤ 'hand in' = የቤት ሥራ ማስረከብ (submit)፤ 'fill out' = ቅጽ መሙላት።"
+      },
+      {
+        "id": "engl_ch4_hu_q8_separable_bring_up_make_up_make_out_hold_up",
+        "filter": "MID_2014",
+        "source": "🏛️ Separable Phrasal Verbs: bring up, make up, make out, hold up (HU Handout, Source 1494–1495)",
+        "q": "In academic communication and narrative texts, what are the precise contextual definitions of the separable verbs 'bring up', 'make up', 'make out', and 'hold up'?",
+        "options": [
+          "A. 'bring up' = mention a topic in discussion or raise children; 'make up' = invent a fictitious story/lie; 'make out' = hear, read, or decipher with difficulty; 'hold up' = delay transit or rob with a weapon.",
+          "B. 'bring up' = carry upstairs; 'make up' = apply cosmetics only; 'make out' = leave a room; 'hold up' = lift weights.",
+          "C. 'bring up' = vomit only; 'make up' = construct a house; 'make out' = print a receipt; 'hold up' = celebrate.",
+          "D. 'bring up' = purchase gifts; 'make up' = wake up early; 'make out' = erase handwriting; 'hold up' = support physically."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Phrasal Verbs: bring up, make up, make out, hold up (HU Handout, Source 1494–1495): (1) 'bring up': (i) To introduce a sensitive subject into a meeting or conversation ('Don't bring up politics at dinner'); (ii) To raise, nurture, and educate children from infancy ('She was brought up by her grandmother in Dire Dawa'). (2) 'make up': (i) To fabricate or invent a story, excuse, or falsehood ('He made up an elaborate excuse for missing the exam'); (ii) To reconcile friendships after a dispute. (3) 'make out': To perceive, decipher, see, or hear clearly despite sensory interference ('The fog was so thick we couldn't make out the road signs'). (4) 'hold up': (i) To cause an unexpected delay in traffic or schedule ('I was held up in an administrative meeting'); (ii) To commit armed robbery ('Gunmen held up the bank').",
+        "exp_om": "Deebii Sirrii: A! Hiika 'bring up', 'make up', 'make out', 'hold up' (HU Handout): 'bring up' = dhimma tokko kaasee dubbachuu ykn daa'ima guddisuu; 'make up' = sheekkoo/soba uumuu; 'make out' = dandeettii dhageettii ykn dubbisaa rakkisaa ta'e adda baasuu; 'hold up' = yeroo harkisuu/tursiisuu ykn saamuu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ'bring up'፣ 'make up'፣ 'make out' እና 'hold up' ትርጉሞች (የሐረማያ ማስታወሻ)፡ 'bring up' = አጀንዳ ማንሳት ወይም ልጆችን ማሳደግ፤ 'make up' = የፈጠራ ታሪክ ወይም ሰበብ መፍጠር፤ 'make out' = ድምጽን ወይም ጽሑፍን በችግር ለይቶ መስማት/ማንበብ፤ 'hold up' = ጉዞን ማስተጓጎል/ማዘግየት ወይም ዘረፋ መፈጸም።"
+      },
+      {
+        "id": "engl_ch4_hu_q9_inseparable_transitive_phrasal_verbs",
+        "filter": "COC",
+        "source": "🏛️ Inseparable Transitive Phrasal Verbs (HU Handout, Source 1497)",
+        "q": "Unlike separable verbs, what is the placement rule for INSEPARABLE transitive phrasal verbs, and what do 'get over', 'go over', 'look after', 'look into', 'run into', and 'take after' mean?",
+        "options": [
+          "A. The object (even if it is a pronoun!) ALWAYS follows the preposition ('got over it', 'looked after him'); meanings: 'get over' = recover from illness/sorrow; 'go over' = review thoroughly; 'look after' = care for; 'look into' = investigate; 'run into' = meet by chance; 'take after' = resemble an ancestor.",
+          "B. Pronouns must be placed between the verb and preposition ('got it over', 'looked him after'); 'take after' means to chase someone running away.",
+          "C. Inseparable verbs can never take any objects under any grammatical condition.",
+          "D. 'look into' means to stare into a mirror; 'run into' means to enter a race; and pronouns are banned."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Inseparable Transitive Phrasal Verbs (HU Handout, Source 1497): (1) The Inseparable Rule: Transitive phrasal verbs that are INSEPARABLE form a tight semantic unit. The direct object (whether a full noun phrase or a pronoun like it, them, him, her) CANNOT split the verb and preposition. The object MUST ALWAYS FOLLOW the particle: 'She got over the illness' -> 'She got over it' (CORRECT; saying 'got it over' is ungrammatical). (2) Target Verbs: 'get over' = to recover emotionally or physically from an illness, shock, or heartbreak; 'go over' = to examine, inspect, or review material systematically ('Let's go over Chapter 4 before the exam'); 'look after' = to supervise, tend, or care for children, patients, or pets; 'look into' = to investigate or conduct official inquiry into a crime or dispute; 'run into' / 'run across' = to encounter someone unexpectedly without prior appointment; 'take after' = to inherit physical traits or personality resemblances from an older relative.",
+        "exp_om": "Deebii Sirrii: A! Phrasal Verbs Addaan Hin Baane (Inseparable) (HU Handout): Jechoota kana keessatti maqaan ykn bakka-bu'aan maqaa (pronoun) YEROO HUNDA booda dhufa ('got over it' malee 'got it over' hin jedhamu). Hiikota: 'get over' = dhukkuba/gadda irraa bayyanachuu; 'go over' = irra-deebiin qoruu; 'look after' = kunuunsuu; 'look into' = qorachuu (investigate); 'run into' = tasa wal-argu; 'take after' = maatii fakkaachuu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማይለያዩ ተሻጋሪ ፈሊጣዊ ግሶች (HU ማስታወሻ)፡ በእነዚህ ግሶች ውስጥ ተሳቢው (ስምም ሆነ ተውላጠ-ስም) ሁልጊዜ ከመስተዋድዱ በኋላ ይመጣል ('got over it' እንጂ 'got it over' አይባልም!)። ትርጉሞች፡ 'get over' = ከህመም ወይም ከሃዘን ማገገም፤ 'go over' = ደግሞ መመርመር/መከለስ፤ 'look after' = መንከባከብ፤ 'look into' = መመርመር/ማጣራት፤ 'run into' = ድንገት መገናኘት፤ 'take after' = ወላጅን/ዘመድን መምሰል።"
+      },
+      {
+        "id": "engl_ch4_hu_q10_three_word_phrasal_verbs_part_1",
+        "filter": "TF",
+        "source": "🏛️ Three-Word Phrasal Verbs Part 1 (HU Handout, Source 1498–1499)",
+        "q": "Three-word phrasal verbs contain a verb + particle + preposition and are ALWAYS inseparable. What are the definitions of 'come up with', 'cut down on', 'drop out of', 'get along with', and 'get away with'?",
+        "options": [
+          "A. 'come up with' = invent/contribute an idea or sum of money; 'cut down on' = reduce consumption/expenses; 'drop out of' = quit school/university before graduating; 'get along with' = enjoy a friendly relationship with; 'get away with' = escape blame or punishment for a wrongful act.",
+          "B. 'come up with' = climb a mountain; 'cut down on' = chop trees; 'drop out of' = fall from a window; 'get along with' = walk beside; 'get away with' = travel for holidays.",
+          "C. 'come up with' = spend all savings; 'cut down on' = sharpen knives; 'drop out of' = fail an exam; 'get along with' = argue constantly; 'get away with' = confess to police.",
+          "D. 'come up with' = disagree; 'cut down on' = increase prices; 'drop out of' = graduate with honors; 'get along with' = ignore neighbors; 'get away with' = be convicted."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Three-Word Phrasal Verbs Part 1 (HU Handout, Source 1498–1499): (1) Structure: Three-word phrasal verbs consist of: Verb + Adverbial Particle + Preposition (e.g., come + up + with). They are strictly transitive and completely INSEPARABLE; their object must follow the final preposition. (2) Definitions: (i) 'come up with': To generate, originate, or produce a viable solution, creative proposal, or necessary funding ('The engineering team came up with an ingenious design'); (ii) 'cut down on': To curtail, reduce, or lessen intake/expenditure ('The doctor warned him to cut down on sugar and fats'); (iii) 'drop out of': To prematurely withdraw from an educational institution without finishing the degree ('He dropped out of college to start a software venture'); (iv) 'get along with': To coexist peacefully and maintain amicable relations ('Do you get along with your dorm roommates?'); (v) 'get away with': To commit a misdeed, cheating, or crime without suffering disciplinary sanction or detection.",
+        "exp_om": "Deebii Sirrii: A! Phrasal Verbs Jechoota Sadii Qaban Kutaa 1 (HU Handout): (1) 'come up with' = fala ykn yaada haaraa burqisiisuu; (2) 'cut down on' = baasii ykn fayyadama hir'isuu (fakk. ashaboo); (3) 'drop out of' = barnoota addaan kutuu; (4) 'get along with' = waliigaluu fi nagayaan waliin jiraachuu; (5) 'get away with' = badii raawwatanii adabbii malee ba'uu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ባለ ሦስት ቃላት ፈሊጣዊ ግሶች ክፍል 1 (የሐረማያ ማስታወሻ)፡ (1) 'come up with' = አዲስ ሃሳብ፣ መፍትሔ ወይም ገንዘብ ማመንጨት፤ (2) 'cut down on' = አጠቃቀምን ወይም ወጪን መቀነስ፤ (3) 'drop out of' = ትምህርትን ሳያጠናቅቁ ማቋረጥ፤ (4) 'get along with' = ተግባብቶ በሰላም አብሮ መኖር፤ (5) 'get away with' = ጥፋት አጥፍቶ ካለቅጣት ማምለጥ።"
+      },
+      {
+        "id": "engl_ch4_hu_q11_three_word_phrasal_verbs_part_2",
+        "filter": "MID_2018",
+        "source": "🏛️ Three-Word Phrasal Verbs Part 2: put up with, look forward to, run out of (HU Handout, Source 1498–1499)",
+        "q": "In the second set of three-word phrasal verbs, what are the exact meanings of 'put up with', 'look forward to', 'look up to', 'look down on', and 'run out of'?",
+        "options": [
+          "A. 'put up with' = tolerate/endure unpleasant behavior; 'look forward to' = anticipate with eager pleasure (followed by a noun or gerund V-ing); 'look up to' = respect/admire vs. 'look down on' = despise/view as inferior; 'run out of' = exhaust a supply completely.",
+          "B. 'put up with' = build a shelter; 'look forward to' = look ahead physically; 'look up to' = stare at the ceiling; 'run out of' = sprint outside.",
+          "C. 'put up with' = applaud; 'look forward to' = predict the weather; 'look up to' = fear someone; 'run out of' = buy groceries.",
+          "D. 'put up with' = pay rent; 'look forward to' = regret past events; 'look down on' = look at shoes; 'run out of' = escape from jail."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Three-Word Phrasal Verbs Part 2 (HU Handout, Source 1498–1499): (1) 'put up with': To tolerate, endure, or bear patience with an irritating, uncomfortable situation or rude conduct ('I cannot put up with this unbearable noise any longer'). (2) 'look forward to': To anticipate a future event with joyful excitement. CRITICAL EXAM TRAP: The word 'to' here is a PREPOSITION, NOT an infinitive marker. Therefore, it must be followed by a noun or a GERUND (V-ing): 'I look forward to meeting you' (CORRECT) vs. 'I look forward to meet you' (INCORRECT). (3) 'look up to' vs. 'look down on': 'look up to' means to hold in deep reverence, admiration, and respect ('Students look up to inspiring professors'); 'look down on' means to regard with haughty contempt, condescension, and disdain. (4) 'run out of': To completely consume, deplete, or exhaust available reserves ('Our laboratory has run out of chemical reagents').",
+        "exp_om": "Deebii Sirrii: A! Phrasal Verbs Jechoota Sadii Kutaa 2 (HU Handout): (1) 'put up with' = danda'anii obsuu (tolerate); (2) 'look forward to' = gammachuun eeggachuu (yeroo hunda gerund 'V-ing' fudhata: 'look forward to seeing you'); (3) 'look up to' = kabajuu fi dinqisiifachuu vs 'look down on' = tuffachuu; (4) 'run out of' = qabeenyi jiru dhumachuu/dhabamuu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ባለ ሦስት ቃላት ፈሊጣዊ ግሶች ክፍል 2 (የሐረማያ ማስታወሻ)፡ (1) 'put up with' = አስቸጋሪ ሁኔታን ወይም ባህሪን ችሎ መታገስ፤ (2) 'look forward to' = በጉጉት መጠበቅ (ሁልጊዜ በስም ወይም በgerund 'V-ing' ይቀጥላል፡ 'look forward to meeting you')፤ (3) 'look up to' = ማክበርና አርአያ ማድረግ vs 'look down on' = በንቀት መመልከት፤ (4) 'run out of' = እቃ ወይም ስንቅ ሙሉ በሙሉ ማለቅ።"
+      },
+      {
+        "id": "engl_ch4_hu_q12_intransitive_phrasal_verbs",
+        "filter": "MID_2016",
+        "source": "🏛️ Intransitive Phrasal Verbs (Take NO Object — HU Handout, Source 1500–1501)",
+        "q": "Intransitive phrasal verbs take NO direct object. What are the definitions of 'break down', 'pass out' vs. 'come to', 'get by', 'show up', and 'show off'?",
+        "options": [
+          "A. 'break down' = stop functioning (machine/vehicle) or weep uncontrollably; 'pass out' = faint / lose consciousness vs. 'come to' = regain consciousness; 'get by' = survive/manage financially; 'show up' = arrive; 'show off' = boast/display ostentatiously.",
+          "B. 'break down' = demolish walls; 'pass out' = distribute papers; 'come to' = visit a city; 'get by' = walk past; 'show up' = turn on lights; 'show off' = extinguish lights.",
+          "C. 'break down' = digest food; 'pass out' = die; 'come to' = approach; 'get by' = travel by bus; 'show up' = illustrate diagrams; 'show off' = dress up.",
+          "D. All these verbs must take direct objects in standard academic prose."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Intransitive Phrasal Verbs (HU Handout, Source 1500–1501): Intransitive phrasal verbs do not govern a direct object; the action terminates with the verb phrase itself: (1) 'break down': Mechanical failure of an engine, vehicle, or electrical appliance ('The university bus broke down on the road to Harar'); also used psychologically for emotional collapse into weeping. (2) 'pass out' vs. 'come to': 'pass out' means to suddenly lose consciousness or faint due to dehydration, shock, or heat ('The student passed out during the marathon'); 'come to' means to recover and awaken from an unconscious state ('When she came to, she was in the campus clinic'). (3) 'get by': To manage to survive or subsist financially with modest resources ('On a meager student stipend, he barely gets by'). (4) 'show up': To arrive or appear at an appointed gathering ('He promised to attend, but he didn't show up'). (5) 'show off': To display one's wealth, abilities, or possessions boastfully to attract vanity attention.",
+        "exp_om": "Deebii Sirrii: A! Phrasal Verbs Intransitive (Darbe-hindeebine) (HU Handout): Gochimoonni kunniin xumura qabu malee object hin barbaadan: (1) 'break down' = maashiniin ykn konkolaataan hojii dhaabuu; (2) 'pass out' = of wallaaluu (faint) vs 'come to' = of barreessuu (dammaquu); (3) 'get by' = jiruu jiraachuu (manage); (4) 'show up' = bakka beellamaatti argamuu/dhufuu; (5) 'show off' = of tuuluu/of jajuu.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የማይሻገሩ ፈሊጣዊ ግሶች (Intransitive Phrasal Verbs) (የሐረማያ ማስታወሻ)፡ እነዚህ ግሶች ተሳቢ (object) አይፈልጉም፡ (1) 'break down' = መኪና ወይም ማሽን መስራት ማቆም/መበላሸት፤ (2) 'pass out' = ራስን መሳት (faint) vs 'come to' = ከራስ መሳት መንቃት፤ (3) 'get by' = በትንሽ ገቢ ኑሮን መግፋት፤ (4) 'show up' = ቀጠሮ ቦታ መድረስ/መገኘት፤ (5) 'show off' = ጉራ መንዛት/መኩራራት።"
+      }
+    ],
+    "5": [
+      {
+        "id": "engl_ch5_hu_q1_ethiopian_cultural_food_passive",
+        "filter": "MID_2018",
+        "source": "🏛️ Verbatim Sep 2021 HU Final Exam Part IV: Ethiopian Cultural Food (Sources 1199 & 1201, Q35–41)",
+        "q": "In the verbatim Sep 2021 HU Final Exam cloze passage on 'Ethiopian Cultural Food', which sequence of Present Simple Active and Passive verb forms correctly fills blanks 35 through 41?",
+        "options": [
+          "A. (35) is characterized, (36) is placed, (37) made, (38) is prepared, (39) is cooked, (40) are prepared, (41) make (active bare infinitive after help).",
+          "B. (35) characterizes, (36) places, (37) is making, (38) prepares, (39) cooks, (40) prepare, (41) to be made.",
+          "C. (35) was characterized, (36) placed, (37) makes, (38) prepared, (39) cooked, (40) were prepared, (41) making.",
+          "D. (35) has characterized, (36) is placing, (37) make, (38) will prepare, (39) is cooking, (40) have prepared, (41) made."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ethiopian Cultural Food Active/Passive Passage (Sep 2021 HU Exam Q35–41, Sources 1199 & 1201): (1) General Cultural Descriptions take Present Simple Passive ('is/are + past participle V3') because the actions are customary processes performed on the food items: (35) Dining on Ethiopian food 'is characterized' by sharing communal meals (passive verb agreeing with singular gerund 'dining'); (36) Injera 'is placed' on the large tray; (37) flat bread 'made' of teff (reduced relative participle clause = 'which is made of'); (38) Wot is a spicy stew which 'is prepared' using meat or legumes; (39) Wot 'is cooked' with Berbere paste; (40) Traditional dishes 'are prepared' (plural passive agreement) with aromatic spices. (2) Active Verb Rule: (41) 'To help you make the best dining choice' (the causative verb 'help' is followed by an object and an active bare infinitive: help + you + make).",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Sep 2021 Part IV Q35–41 Nyaata Aadaa: Ibsi aadaa kun Present Simple Passive fayyadama: (35) 'is characterized', (36) 'is placed', (37) 'made', (38) 'is prepared', (39) 'is cooked', (40) 'are prepared' (hedduu), fi (41) 'make' (gochima active 'help' faana dhufu).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ሴፕቴምበር 2021 ክፍል 4 የባህል ምግብ ንባብ (ጥያቄ 35–41)፡ የባህል አዘገጃጀትን ለመግለጽ Present Simple Passive ጥቅም ላይ ውሏል፡ (35) 'is characterized'፤ (36) 'is placed'፤ (37) 'made'፤ (38) 'is prepared'፤ (39) 'is cooked'፤ (40) 'are prepared' (ብዙ ቁጥር)፤ (41) 'make' (ከ'help' በኋላ የሚመጣ active ግስ) ይሆናል።"
+      },
+      {
+        "id": "engl_ch5_hu_q2_covid19_active_passive_intransitive_die",
+        "filter": "MID_2016",
+        "source": "🏛️ Verbatim March 2021 HU Final Exam Part Five: Spread of COVID-19 (Sources 1286 & 1287, Q46–50)",
+        "q": "In the March 2021 HU Final Exam cloze passage on 'The Spread of COVID-19', why is Q47 strictly 'died' rather than 'were died', and which sequence correctly completes items 46 through 50?",
+        "options": [
+          "A. (46) caused (past participle modifying outbreak), (47) died (ACTIVE — 'die' is an intransitive verb and has NO passive form in English!), (48) were reported (passive plural), (49) announced (active), (50) advised (active).",
+          "B. (46) causing, (47) were died (passive), (48) reported, (49) was announced, (50) was advised.",
+          "C. (46) was caused, (47) had died, (48) was reported, (49) announcing, (50) were advising.",
+          "D. (46) is caused, (47) are dying, (48) are reporting, (49) announce, (50) advise."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The COVID-19 Passage & The Intransitive 'Die' Rule (March 2021 HU Exam Q46–50, Sources 1286 & 1287): (1) The 'Die' Grammatical Trap (Q47): In English linguistics, verbs that do not take an object (intransitive verbs, such as die, arrive, fall, happen, exist, vanish) CAN NEVER BE USED IN THE PASSIVE VOICE. Therefore, 'were died' or 'was died' is a catastrophic grammatical violation! The correct form is the active simple past: 'of whom 342,070 died' (Q47 = died). (2) Other Items: (46) An outbreak 'caused' by a novel coronavirus (reduced relative clause = which was caused by); (48) 99,433 confirmed cases 'were reported' (passive voice because cases were reported by medical authorities); (49) Ethiopia 'announced' 582 cases (active: Ethiopia is the subject doing the announcing); (50) The WHO 'advised' all countries (active subject).",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Mar 2021 Q46–50 & Seera Gochima 'Die': (1) Gochimoonni intransitive ta'an (akka die, arrive, happen) matumaa passive hin qaban! Kanaafuu 'were died' jechuun dogoggora guddaadha; 'died' qofatu sirriidha (Q47). (2) Kanneen biroo: (46) 'caused', (48) 'were reported' (passive), (49) 'announced' (active), fi (50) 'advised' (active).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ማርች 2021 Q46–50 እና የማይሻገረው 'Die' ሰዋሰዋዊ ህግ፡ (1) የማይሻገሩ ግሶች (Intransitive verbs - እንደ die, arrive, happen) ተሳቢ ስለሌላቸው በፍጹም ተገብሮ (passive) ሊሆኑ አይችሉም! ስለዚህ 'were died' ማለት ፈጽሞ ስህተት ሲሆን 'died' ብቻ ትክክል ነው (Q47)። (2) ሌሎችም፡ (46) 'caused'፤ (48) 'were reported' (passive)፤ (49) 'announced' (active)፤ (50) 'advised' (active) ናቸው።"
+      },
+      {
+        "id": "engl_ch5_hu_q3_feb_2020_active_passive_arrive_die",
+        "filter": "MID_2014",
+        "source": "🏛️ Verbatim Feb 2020 HU Final Exam Part Five: Active vs. Passive (Source 1305, Q40–47)",
+        "q": "On the Feb 2020 HU Final Exam Part V (Q40–47), why must Q45 be the active form 'arrived' rather than 'was arrived', and what are the correct answers for all 8 blanks?",
+        "options": [
+          "A. (40) was given, (41) was, (42) was designed, (43) was completed, (44) was shipped, (45) arrived (ACTIVE — 'arrive' is intransitive and cannot take a passive voice!), (46) were put, (47) took.",
+          "B. (40) gave, (41) were, (42) designed, (43) completed, (44) shipped, (45) was arrived, (46) put, (47) was taken.",
+          "C. (40) has given, (41) is, (42) is designed, (43) is completed, (44) is shipped, (45) has arrived, (46) are put, (47) takes.",
+          "D. (40) was giving, (41) had been, (42) had designed, (43) had completed, (44) had shipped, (45) arriving, (46) were putting, (47) had taken."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Feb 2020 HU Final Exam Part Five Active/Passive (Source 1305, Q40–47): (1) The 'Arrive' Trap (Q45): Like 'die', 'arrive' is an intransitive verb indicating motion/arrival. It has no passive form in standard English. Writing 'was arrived' is completely incorrect; it must be active: 'the cargo arrived' (Q45 = arrived). (2) Complete Passage Analysis: The narrative describes an engineering project: (40) An official directive 'was given' (passive); (41) The deadline 'was' tight; (42) A prototype 'was designed' by structural engineers (passive); (43) Construction 'was completed' in record time (passive); (44) The modular unit 'was shipped' via railway (passive); (45) It 'arrived' at the site safely (active intransitive); (46) Components 'were put' together (passive); (47) The assembly 'took' four hours (active).",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Feb 2020 Part V Q40–47: (1) Gochimni 'arrive' intransitive waan ta'eef matumaa passive hin ta'u; 'arrived' qofatu sirriidha (Q45). (2) Cuunfaa deebii: (40) 'was given', (41) 'was', (42) 'was designed', (43) 'was completed', (44) 'was shipped', (45) 'arrived' (active), (46) 'were put', (47) 'took'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ፌብሩዋሪ 2020 ክፍል 5 (ጥያቄ 40–47)፡ (1) 'arrive' ተሳቢ-አልባ (intransitive) በመሆኑ ተገብሮ (passive) አይሆንም፤ 'was arrived' ሳይሆን 'arrived' ትክክል ነው (Q45)። (2) ሙሉ መልሶች፡ (40) 'was given'፤ (41) 'was'፤ (42) 'was designed'፤ (43) 'was completed'፤ (44) 'was shipped'፤ (45) 'arrived' (active)፤ (46) 'were put'፤ (47) 'took' ናቸው።"
+      },
+      {
+        "id": "engl_ch5_hu_q4_active_to_passive_tenses_imperatives",
+        "filter": "COC",
+        "source": "🏛️ Active-to-Passive Across Tenses & Imperatives (Module Page 74–77 & Source 1306–1310)",
+        "q": "What are the exact passive voice transformations for Present Continuous, Present Perfect, Future Perfect, and Imperative commands, and which tenses have NO passive form?",
+        "options": [
+          "A. Present Continuous passive = 'am/is/are + being + V3'; Present Perfect passive = 'have/has + been + V3'; Future Perfect passive = 'will have + been + V3'; Imperative passive = 'Let + Object + be + V3' ('Shut the door' -> 'Let the door be shut'); and Perfect Continuous tenses have NO passive voice.",
+          "B. Present Continuous passive = 'am/is/are + been + V3'; Imperatives use 'Must + V3'; and all 12 tenses have equal passive forms.",
+          "C. Present Perfect passive = 'have/has + being + V3'; Imperative passive = 'Do be + V3'.",
+          "D. Future Perfect passive uses 'will + being + V3'; and Simple Past has no passive voice."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Active-to-Passive Across Tenses & Imperatives (Module Page 74–77 & Source 1306–1310): (1) Continuous Passives: Require the auxiliary 'being': Present Continuous: 'am/is/are + being + V3' ('They are painting the wall' -> 'The wall is being painted'); Past Continuous: 'was/were + being + V3'. (2) Perfect Passives: Require the auxiliary 'been': Present Perfect: 'has/have + been + V3' ('Researchers have developed a model' -> 'A model has been developed'); Future Perfect: 'will have + been + V3'. (3) Imperative Transformation: Commands are transformed into passive using the formula: 'Let + Object + be + past participle V3' ('Close the window' -> 'Let the window be closed'; 'Shut the door' -> 'Let the door be shut'). (4) Untransformable Tenses: The four continuous-perfect tenses (Present Perfect Continuous, Past Perfect Continuous, Future Continuous, and Future Perfect Continuous) lack natural passive equivalents in English grammar.",
+        "exp_om": "Deebii Sirrii: A! Caasaa Active gara Passive Jijjiiruu (Fuula 74–77): (1) Present Continuous passive = 'am/is/are + being + V3'; (2) Present Perfect passive = 'have/has + been + V3'; (3) Future Perfect passive = 'will have + been + V3'; (4) Ajaja (Imperatives): 'Let + Object + be + V3' ('Shut the door' -> 'Let the door be shut'). (5) Tenses Perfect Continuous ta'an matumaa passive hin qaban.",
+        "exp_am": "ትክክለኛ መልስ፡ A! አድራጊን ወደ ተገብሮ (Active to Passive) የመቀየር ሕጎች (ገጽ 74–77)፡ (1) Present Continuous passive = 'am/is/are + being + V3'፤ (2) Present Perfect passive = 'have/has + been + V3'፤ (3) Future Perfect passive = 'will have + been + V3'፤ (4) የትዕዛዝ አረፍተ-ነገሮች (Imperatives) = 'Let + Object + be + V3' ('Shut the door' -> 'Let the door be shut')፤ (5) Perfect Continuous የሆኑ ጊዜያት ተገብሮ (passive) ቅርጽ የላቸውም!"
+      },
+      {
+        "id": "engl_ch5_hu_q5_dangling_modifiers_voice_shifts",
+        "filter": "TF",
+        "source": "🏛️ Dangling Modifiers & Unnecessary Passive Voice Shifts (Purdue OWL Handout, Source 1483–1484)",
+        "q": "Why is the sentence 'To save time, the paper was written on a computer' considered grammatically flawed in academic writing, and how should it be revised?",
+        "options": [
+          "A. 'To save time' is a dangling modifier because 'the paper' is the grammatical subject of the passive clause, but paper cannot consciously save time; it must be revised to active with the true agent: 'To save time, Kristin wrote the paper on a computer.'",
+          "B. The sentence is flawed because computers did not exist when grammar rules were codified.",
+          "C. 'was written' is flawed because academic writing prohibits all passive verbs under all circumstances.",
+          "D. The phrase 'on a computer' is an ungrammatical prepositional phrase that must be deleted."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Dangling Modifiers & Voice Shifts (Purdue OWL Handout, Source 1483–1484): (1) The Dangling Modifier Hazard: An introductory modifying phrase (like an infinitive 'To save time' or a participial phrase 'Having studied all night') must logically describe the subject that immediately follows the comma. In 'To save time, the paper was written on a computer', the paper cannot perform the action of saving time. Because the real actor/agent is absent or mismatched, the modifier 'dangles'. (2) Revision: Restoring the human agent as the subject restores clarity and grammatical logic: 'To save time, Kristin wrote the paper on a computer.' (3) Stylistic Rule: The passive voice should be reserved for contexts where the receiver of the action is the true focal point (e.g., scientific methodology), not as a tool that creates clumsy dangling modifiers or vague agency.",
+        "exp_om": "Deebii Sirrii: A! Dogoggora 'Dangling Modifier' fi Passive Voice (Purdue OWL Handout): Himni 'To save time, the paper was written on a computer' jedhu dogoggora 'dangling modifier' qaba; sababiin isaas waraqaan (the paper) ofiin yeroo qusachuu hin danda'u. Sirreeffamni isaa nama hojjete ifa baasuu qaba: 'To save time, Kristin wrote the paper on a computer'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የተንጠለጠለ ገላጭ (Dangling Modifier) ስህተት (የPurdue OWL ማስታወሻ)፡ 'To save time, the paper was written on a computer' በሚለው ዓረፍተ-ነገር ውስጥ ወረቀቱ በራሱ ጊዜን መቆጠብ ስለማይችል 'To save time' የሚለው አገላለጽ ያለ ባለቤት ተንጠልጥሏል። ትክክለኛው አጻጻፍ እውነተኛውን ባለቤት በማካተት፡ 'To save time, Kristin wrote the paper on a computer' መሆን አለበት።"
+      },
+      {
+        "id": "engl_ch5_hu_q6_collocations_population_definition",
+        "filter": "MID_2018",
+        "source": "🏛️ Collocation Definition & 'Population' Word Partners (Module Page 71–72)",
+        "q": "In English linguistics, what constitutes a 'collocation', and which words naturally collocate with 'population' in the Communicative English module reading?",
+        "options": [
+          "A. A collocation is a conventional combination of two or more words that habitually co-occur with natural frequency; 'population' naturally collocates with: 'population density, population pyramid, population growth, population explosion, urban/rural population'.",
+          "B. A collocation is a word with two opposite dictionary definitions; 'population' collocates only with 'sky' and 'liquid'.",
+          "C. Collocations are spelling errors made by non-native speakers; 'population' has no valid collocations.",
+          "D. A collocation is a rhyme scheme in English poetry; 'population' collocates with 'station' and 'nation'."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Collocations with 'Population' (Module Page 71–72): (1) Linguistic Definition: A collocation is a familiar grouping or habitual pairing of words that co-occur naturally through established convention in the language (e.g., we say 'fast food', not 'quick food'; 'make an effort', not 'do an effort'; 'heavy rain', not 'thick rain'). Native speakers intuitively recognize collocations, while non-collocating pairings sound awkward and unnatural. (2) Collocations of 'Population': The Module Unit 5 demographic text highlights key academic collocations: 'population density' (number of people per square kilometer), 'population pyramid' (age-sex distribution graph), 'population growth' (demographic expansion rate), 'population explosion' (rapid surge in human inhabitants), 'active population' (workforce), and 'urban/rural population'.",
+        "exp_om": "Deebii Sirrii: A! Hiika Collocation fi Jechoota 'Population' Faana Dhufan (Fuula 71–72): (1) Collocation jechuun jechoota aadaa fi afaaniin yeroo baay'ee wal-faana dhufanii hiika uumaniidha (fakk. 'fast food', 'heavy rain'). (2) Jechoonni 'population' faana walitti qindaa'an: 'population density', 'population pyramid', 'population growth', 'population explosion', fi 'urban/rural population'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የCollocation ምንነት እና ከ'Population' ጋር የሚጣመሩ ቃላት (ሞጁል ገጽ 71–72)፡ (1) Collocation ማለት በተፈጥሮአዊ የእንግሊዝኛ አጠቃቀም አብረው የሚሄዱ ቃላት ጥምረት ነው (ለምሳሌ 'fast food' እንጂ 'quick food' አንልም)። (2) ከ'population' ጋር የሚጣመሩ ቁልፍ ቃላት፡ 'population density' (የህዝብ ብዛት ጥግግት)፣ 'population pyramid'፣ 'population growth' (የህዝብ ቁጥር እድገት)፣ 'population explosion' እና 'urban/rural population' ናቸው።"
+      },
+      {
+        "id": "engl_ch5_hu_q7_twelve_core_verb_collocations_make_do",
+        "filter": "MID_2016",
+        "source": "🏛️ 12 Core Verb Collocations: make vs. do, pay, save, keep, break (Module Page 73)",
+        "q": "What is the rule distinguishing 'make' versus 'do', and which options reflect the verified collocations for 'pay', 'save', 'keep', 'break', 'catch', 'take', 'go', and 'get'?",
+        "options": [
+          "A. 'do' is used for actions, obligations, and repetitive tasks ('do business, do homework, do a favor'); 'make' is used for producing/creating an outcome ('make a noise, make an effort, make a mistake, make a decision, make progress'); other: 'pay attention, save time, keep a secret/promise, break a record/law, catch a cold, take notes, go bankrupt, get married'.",
+          "B. 'make' is used only for sports; 'do a mistake' and 'do a decision' are the standard expressions in university examinations.",
+          "C. 'do' is followed only by food items ('do coffee'); 'make homework' is the formal British standard.",
+          "D. 'make' and 'do' can be exchanged freely without any change in grammatical correctness."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 12 Core Verb Collocations (Module Page 73): (1) 'Make' vs. 'Do': (i) 'DO': Associated with jobs, duties, non-specific activities, and routine chores: 'do business', 'do research', 'do a favor', 'do homework', 'do your best', 'do harm'. (ii) 'MAKE': Associated with creating, constructing, originating, producing a tangible result, or making decisions: 'make a noise', 'make an effort', 'make a mistake' (NEVER 'do a mistake'!), 'make a decision', 'make money', 'make progress', 'make a phone call'. (2) High-Frequency University Collocations: (i) 'pay attention', 'pay a visit'; (ii) 'save time', 'save energy'; (iii) 'keep a promise', 'keep a secret'; (iv) 'break a habit', 'break the law', 'break a record'; (v) 'catch a cold', 'catch a disease', 'catch a bus'; (vi) 'take a break', 'take notes', 'take an exam'; (vii) 'go abroad', 'go bankrupt'; (viii) 'get angry', 'get married'.",
+        "exp_om": "Deebii Sirrii: A! Collocations 'Make' vs 'Do' fi Gochimoota 12n (Fuula 73): (1) 'DO' hojii fi dirqamaaf: do homework, do business, do a favor. (2) 'MAKE' bu'aa haaraa uumuuf: make a mistake (matumaa 'do a mistake' hin jedhamu!), make a decision, make an effort, make progress. (3) Kanneen biroo: pay attention, save time, keep a promise, break the law, catch a cold, take notes, go bankrupt, get married.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ'Make' እና 'Do' ልዩነት እንዲሁም 12ቱ ቁልፍ Collocations (ሞጁል ገጽ 73)፡ (1) 'DO' ለስራ፣ ለተግባርና ለግዴታ ያገለግላል፡ do business, do homework, do a favor። (2) 'MAKE' አዲስ ነገር ለመፍጠርና ለውጤት ያገለግላል፡ make a mistake (በፍጹም 'do a mistake' አይባልም!)፣ make a decision, make progress, make an effort። (3) ሌሎችም፡ pay attention, save time, keep a secret, break the law, catch a cold, take notes, go bankrupt, get married ናቸው።"
+      },
+      {
+        "id": "engl_ch5_hu_q8_reported_speech_backshifting_rules",
+        "filter": "MID_2014",
+        "source": "🏛️ Reported Speech Tense Backshifting & Time Deixis Rules (Sources 1316–1319 & 1513)",
+        "q": "When transforming Direct Speech into Indirect (Reported) Speech with a past reporting verb ('said / told'), what are the mandatory tense backshifting and time deixis rules?",
+        "options": [
+          "A. Present Simple -> Past Simple; Present Continuous -> Past Continuous; Simple Past & Present Perfect -> Past Perfect ('had + V3'); Past Perfect remains Past Perfect (no change!); 'will' -> 'would'; 'can' -> 'could'; 'must' -> 'had to'; and time/place words shift: 'today' -> 'that day', 'tomorrow' -> 'the next day', 'yesterday' -> 'the day before', 'this' -> 'that'.",
+          "B. All tenses shift forward into the future; 'yesterday' becomes 'tomorrow'; and 'can' becomes 'must'.",
+          "C. Tenses never change in reported speech; quotation marks are simply removed.",
+          "D. Past Perfect shifts backwards into Present Perfect; and 'will' shifts into 'shall'."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Reported Speech Backshifting & Time Deixis Rules (Sources 1316–1319 & 1513): (1) Tense Backshift (Sequence of Tenses): When the reporting verb is in the past tense (e.g., 'He said...', 'She told me...'), all verbs in the reported clause backshift one step into the past: (i) Present Simple -> Simple Past ('I work' -> 'he worked'); (ii) Present Continuous -> Past Continuous ('I am reading' -> 'she was reading'); (iii) Simple Past -> Past Perfect ('I saw him' -> 'he had seen him'); (iv) Present Perfect -> Past Perfect ('I have finished' -> 'she had finished'); (v) Past Perfect remains Past Perfect (it is already at the furthest past point!); (vi) Modals: will -> would, can -> could, may -> might, must -> had to. (2) Time and Place Deictic Shifts: today -> that day; tonight -> that night; tomorrow -> the next day / the following day; yesterday -> the day before / the previous day; now -> then; this -> that; these -> those; here -> there.",
+        "exp_om": "Deebii Sirrii: A! Seera Reported (Indirect) Speech (Sources 1316–1319 & 1513): Yeroo reporting verb darbe ('said') ta'u gochimoonni gara duubaatti tarkaanfii tokko deebi'u (backshift): (1) Present Simple -> Past Simple; (2) Present Continuous -> Past Continuous; (3) Simple Past fi Present Perfect -> Past Perfect ('had + V3'); (4) Past Perfect hin jijjiiramu; (5) will -> would, can -> could, must -> had to. (6) Yeroo: today -> that day, tomorrow -> the next day, yesterday -> the day before, this -> that.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የReported Speech (የተዘዋዋሪ ንግግር) የጊዜና የቃላት ለውጥ ሕጎች፡ አብሳሪው ግስ ባለፈ ጊዜ ሲሆን ('said/told')፡ (1) Present Simple ወደ Past Simple፤ (2) Present Continuous ወደ Past Continuous፤ (3) Simple Past እና Present Perfect ሁለቱም ወደ Past Perfect ('had + V3') ይቀየራሉ፤ (4) Past Perfect ራሱ ሆኖ ይቀራል (አይቀየርም)፤ (5) will ወደ would፣ can ወደ could፣ must ወደ had to፤ (6) የጊዜ አመልካቾች፡ today -> that day፣ tomorrow -> the next day፣ yesterday -> the day before፣ this -> that ይሆናሉ።"
+      },
+      {
+        "id": "engl_ch5_hu_q9_june_2020_last_song_indirect_speech",
+        "filter": "COC",
+        "source": "🏛️ Verbatim June 2020 HU Final Exam Part II-A: 'Last Song' Indirect Speech (Sources 1295 & 1298, Q23–34)",
+        "q": "In the June 2020 HU Final Exam Part II-A dialogue report between Dr. John Wales and Ms. N., which sequence of pronouns, auxiliary verbs, and possessives correctly completes blanks 23 through 34?",
+        "options": [
+          "A. (23) was, (24) that (this visit -> that visit), (25) him (me -> him), (26) her (you -> her), (27) he (you must -> he had to), (28) she, (29) was (are asking -> she was asking), (30) him, (31) their (our -> their), (32) they / had, (33) themselves (ourselves -> themselves), (34) their.",
+          "B. (23) is, (24) this, (25) me, (26) you, (27) you, (28) I, (29) am, (30) me, (31) our, (32) we, (33) ourselves, (34) our.",
+          "C. (23) were, (24) those, (25) us, (26) them, (27) they, (28) they, (29) were, (30) them, (31) its, (32) he, (33) myself, (34) mine.",
+          "D. (23) had been, (24) these, (25) him, (26) his, (27) she, (28) he, (29) had, (30) her, (31) his, (32) she, (33) herself, (34) yours."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! June 2020 HU Final Exam Indirect Speech Passage (Sources 1295 & 1298, Q23–34): In converting direct doctor-patient dialogue into a third-person reported narrative: (23) Present 'is' backshifts to past 'was'; (24) Demonstrative 'this visit' shifts to 'that visit'; (25) Direct first-person object 'me' shifts to 'him' (referring to Dr. Wales); (26) Direct second-person object 'you' shifts to 'her' (referring to Ms. N.); (27) Direct 'you must' shifts to third-person subject 'he' (he had to); (28) Subject pronoun 'she'; (29) Present continuous 'are asking' backshifts to 'she was asking'; (30) Object 'him'; (31) First-person plural possessive 'our' shifts to third-person 'their'; (32) Subject shifts to 'they had'; (33) Reflexive pronoun 'ourselves' shifts to 'themselves'; (34) Possessive 'their'.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Jun 2020 Part II-A Q23–34 Wal-dubbii Gara Reported Speechtti Jijjiiruu: (23) 'was', (24) 'that' (this -> that), (25) 'him' (me -> him), (26) 'her' (you -> her), (27) 'he', (28) 'she', (29) 'was' (are -> was), (30) 'him', (31) 'their' (our -> their), (32) 'they / had', (33) 'themselves' (ourselves -> themselves), fi (34) 'their'.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ጁን 2020 ክፍል 2-A ንግግርን ወደ Indirect Speech የመቀየር ፈተና (Q23–34)፡ (23) 'was'፤ (24) 'that' (this -> that)፤ (25) 'him' (me -> him)፤ (26) 'her' (you -> her)፤ (27) 'he'፤ (28) 'she'፤ (29) 'was' (are -> was)፤ (30) 'him'፤ (31) 'their' (our -> their)፤ (32) 'they/had'፤ (33) 'themselves' (ourselves -> themselves)፤ (34) 'their' ይሆናል።"
+      },
+      {
+        "id": "engl_ch5_hu_q10_june_2020_relative_pronouns_passive",
+        "filter": "TF",
+        "source": "🏛️ Verbatim June 2020 HU Final Exam Part II-B: Relative Pronouns & Passive (Sources 1296 & 1298, Q35–39)",
+        "q": "In the June 2020 HU Final Exam Part II-B cloze passages on 'Love versus Lust' and 'Pharmacology', which sequence correctly fills blanks 35 through 39?",
+        "options": [
+          "A. (35) It / Which (involves commitment), (36) who / whom (see a person for who he or she truly is), (37) where (branch of medicine where a drug is defined), (38) which (molecule which exerts a biochemical effect), (39) are considered (passive: they are considered pharmaceuticals).",
+          "B. (35) What, (36) whose, (37) when, (38) who, (39) consider.",
+          "C. (35) Who, (36) which, (37) why, (38) where, (39) considering.",
+          "D. (35) Whose, (36) what, (37) that, (38) whom, (39) was considered."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Relative Pronouns & Passive Voice (June 2020 HU Exam Part II-B Q35–39, Sources 1296 & 1298): (1) 'Love vs. Lust' Passage: (35) 'It / Which involves emotional commitment and reciprocal care' (relative pronoun referring to genuine love); (36) True love enables one to perceive a partner for 'who / whom he or she truly is' (relative pronoun identifying a human individual). (2) 'Pharmacology' Passage: (37) Pharmacology is defined as a specialized discipline of medicine 'where' (locative relative adverb referring to the academic field/domain) a drug is analyzed; (38) A drug is any chemical substance or molecule 'which' (neuter relative pronoun referring to an inanimate molecule) exerts a physiological or biochemical effect; (39) If substances possess therapeutic medicinal properties, they 'are considered' (Present Simple Passive: are + V3) pharmaceutical agents.",
+        "exp_om": "Deebii Sirrii: A! Qormaata HU Jun 2020 Part II-B Q35–39: (35) 'It / Which' (jaalala dhugaa ibsa); (36) 'who / whom' (nama eenyummaa isaa agarsiisa); (37) 'where' (d damee qorichaa keessatti); (38) 'which' (molakiyuulii lubbuu hin qabneef); (39) 'are considered' (Present Simple Passive).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሐረማያ ፈተና ጁን 2020 ክፍል 2-B (Q35–39)፡ (35) 'It / Which' (ፍቅርን የሚገልጽ)፤ (36) 'who / whom' (ሰውን የሚገልጽ)፤ (37) 'where' (የፋርማኮሎጂን የትምህርት መስክ የሚያመለክት)፤ (38) 'which' (ግዑዝ የሆነን ሞለኪውል የሚገልጽ)፤ (39) 'are considered' (ተገብሮ ግስ - መድኃኒት ተብለው ይወሰዳሉ)።"
+      },
+      {
+        "id": "engl_ch5_hu_q11_writing_types_expository_vs_descriptive",
+        "filter": "MID_2018",
+        "source": "🏛️ 4 Main Types of Writing: Expository vs. Descriptive (HU Handout, Sources 1310–1312 & 1315)",
+        "q": "In academic discourse, what defines Expository writing versus Descriptive writing, and what are typical real-world examples of each?",
+        "options": [
+          "A. Expository writing explains, exposes, and informs readers about facts, figures, and step-by-step processes objectively without personal opinion (textbooks, recipes, how-to guides, scientific research papers); Descriptive writing paints a vivid picture of people, places, or objects using the five senses and sensory details (poetry, nature descriptions, descriptive fiction).",
+          "B. Expository writing tells fictional ghost stories; Descriptive writing aims to sell products through commercial advertisements.",
+          "C. Expository writing is always written in rhyming verse; Descriptive writing consists only of statistical mathematical tables.",
+          "D. Expository writing requires emotional manipulation; Descriptive writing strictly excludes adjectives and adverbs."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Expository vs. Descriptive Writing (HU Handout, Sources 1310–1312 & 1315): (1) Expository Writing: Derived from 'expose' (to uncover or reveal). Its primary purpose is to inform, elucidate, explain, instruct, or define a topic logically and objectively. The author does not include personal emotional opinions or bias. Structural devices include cause-and-effect, comparison-and-contrast, classification, and chronological step-by-step instructions. Key Examples: University textbooks, technical manuals, recipe cookbooks, encyclopedia articles, news reports, and scientific papers. (2) Descriptive Writing: Its primary purpose is to paint a rich, sensory word picture in the reader's imagination. It appeals intensely to the five physical senses (sight, sound, smell, taste, touch) using vivid adjectives, figurative language, similes, and metaphors. Key Examples: Nature sketches, sensory travel memoirs, poetry, and evocative descriptive scenes in novels.",
+        "exp_om": "Deebii Sirrii: A! Barreeffama Expository fi Descriptive (HU Handout): (1) Expository: Dhugaa, ragaa fi adeemsa tokko miira dhuunfaa malee haala loogawaa ta'een ibsa (fakk. kitaaba barnootaa, qajeelfama nyaata bilcheessuu, qorannoo saayinsii). (2) Descriptive: Miirawwan afran (arguu, dhagahuu, foolii, dhandhamuu, tuquu) fayyadamee suuraa sammuu keessatti uuma (fakk. walaloo, ibsa uumamaa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የጽሑፍ ዓይነቶች፡ ገላጭ (Expository) እና ስዕላዊ (Descriptive) (የሐረማያ ማስታወሻ)፡ (1) Expository (ገላጭ ጽሑፍ)፡ እውነታዎችን፣ አሃዞችንና ቅደም ተከተሎችን ያለ ግላዊ ስሜትና አስተያየት በግልጽ የሚያስረዳ ጽሑፍ ነው (ለምሳሌ፡ የመማሪያ መጻሕፍት፣ የምግብ አዘገጃጀት መመሪያዎች፣ ሳይንሳዊ ምርምሮች)። (2) Descriptive (ስዕላዊ ጽሑፍ)፡ አምስቱን ህዋሳት (ማየት፣ መስማት፣ ማሽተት፣ መቅመስ፣ መዳሰስ) በመጠቀም አንባቢው በዓይነ-ህሊናው ስዕሉን እንዲያየው አድርጎ የሚስል ጽሑፍ ነው (ለምሳሌ፡ ግጥሞች፣ የተፈጥሮ ገለጻዎች)።"
+      },
+      {
+        "id": "engl_ch5_hu_q12_writing_types_persuasive_vs_narrative",
+        "filter": "MID_2016",
+        "source": "🏛️ 4 Main Types of Writing: Persuasive vs. Narrative (HU Handout, Sources 1312–1315)",
+        "q": "What defines Persuasive (Argumentative) writing versus Narrative writing, and what are their defining structural characteristics?",
+        "options": [
+          "A. Persuasive writing aims to convince the reader to accept the author's viewpoint or take action using reasons, evidence, and emotional appeals (editorials, advertisements, debate speeches, reviews, complaint letters); Narrative writing tells a story in chronological sequence featuring characters, conflict, dialogue, and a plot (novels, short stories, biographies, personal anecdotes).",
+          "B. Persuasive writing lists ingredients for cooking; Narrative writing lists mathematical proofs without characters.",
+          "C. Persuasive writing is forbidden from using facts; Narrative writing must never contain any dialogue or conflict.",
+          "D. Persuasive writing is exclusively used by defense lawyers; Narrative writing is used only in elementary school poetry."
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Persuasive vs. Narrative Writing (HU Handout, Sources 1312–1315): (1) Persuasive Writing (Argumentation): The writer's central goal is to persuade, convince, influence, or motivate the audience to adopt an opinion, agree with a thesis, or take a concrete real-world action. It combines logical argumentation (logos), credible character (ethos), emotional resonance (pathos), and counter-argument refutations. Key Examples: Newspaper editorials, product advertisements, political speeches, cover letters for job applications, formal letters of complaint/recommendation, and critical book/film reviews. (2) Narrative Writing: The writer tells a story (either fictional or factual). Its hallmark elements are: plot development (exposition, rising action, climax, falling action, resolution), defined characters, setting, conflict, dialogue, and chronological narrative arc. Key Examples: Novels, epic poems, short stories, autobiographies, historical biographies, and personal anecdotes.",
+        "exp_om": "Deebii Sirrii: A! Barreeffama Persuasive fi Narrative (HU Handout): (1) Persuasive (Amansiisaa): Yaada barreessaa akka fudhataniif ragaa fi mormii fayyadamee dubbisaa amansiisa (fakk. beeksisa daldalaa, barruu ejjennoo gaazeexaa, xalayaa komii). (2) Narrative (Seenessaa): Seenaa yeroo eeggatee raawwatame kan jaargoofessaa (characters), waldhabdee (conflict) fi seenaa (plot) qabu himee dabarsa (fakk. asoosama, seenaa jireenyaa).",
+        "exp_am": "ትክክለኛ መልስ፡ A! አሳማኝ (Persuasive) እና ተራኪ (Narrative) የጽሑፍ ዓይነቶች (የሐረማያ ማስታወሻ)፡ (1) Persuasive (አሳማኝ ጽሑፍ)፡ አንባቢው የጸሐፊውን አቋም እንዲቀበል ወይም እርምጃ እንዲወስድ በማስረጃ፣ በምክንያትና በማግባባት የሚቀርብ ጽሑፍ ነው (ለምሳሌ፡ የጋዜጣ ኤዲቶሪያሎች፣ ማስታወቂያዎች፣ የቅሬታ ደብዳቤዎች)። (2) Narrative (ተራኪ ጽሑፍ)፡ ገጸ-ባህሪያት፣ ግጭት፣ ሴራ (plot) እና መቼት ያለው በቅደም ተከተል የሚነገር ታሪክ ነው (ለምሳሌ፡ ልብ-ወለዶች፣ አጫጭር ታሪኮች፣ የሕይወት ታሪክ ማስታወሻዎች)።"
+      }
+    ]
+  }
+}

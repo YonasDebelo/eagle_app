@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "ANTH 1012",
+    "is_free_hook": false,
+    "title": {
+      "en": "Unit 4: Marginalized, Minorities, and Vulnerable Groups",
+      "om": "Yuunitii 4: Gareewwan Dhiibamoo, Xiqqeeyyii fi Miidhamoo Ta'an",
+      "am": "ዩኒት 4፡ የተገለሉ፣ አናሳ እና ተጋላጭ የኅብረተሰብ ክፍሎች"
+    },
+    "mission": {
+      "en": "Master the concepts of Marginalization, Vulnerability, and Minority groups, Gender-Based Marginalization (FGM & Child Marriage), Age-Based Vulnerability (Ageism targeting children and older adults), Marginalization of Occupational Groups (Spatial, Economic, Social, and Cultural discrimination against craft workers), and the Human Rights approaches (CRC & CEDAW) combatting these practices.",
+      "om": "Yaad-rimeewwan Marginalization, Vulnerability fi Minority, Dhiibbaa Saalaa (FGM fi Gaa'ela Ijoollee), Miidhama Umurii (Ageism daa'immanii fi maanguddootaa), Dhiibbaa Hojjettoota Aadaa (Spatial, Economic, Social fi Cultural), fi mirgoota namoomaa (CRC fi CEDAW) sirriitti hubadhu.",
+      "am": "የMarginalization፣ Vulnerability እና Minority ጽንሰ-ሐሳቦችን፣ ጾታን መሠረት ያደረገ መገለል (FGM እና ያለዕድሜ ጋብቻ)፣ ዕድሜን መሠረት ያደረገ ተጋላጭነት (ሕፃናትና አረጋውያን ላይ የሚደርስ Ageism)፣ የዕደ-ጥበብ ባለሙያዎች መገለልን (Spatial, Economic, Social, Cultural) እና እነዚህን የሚቃወሙ የሰብዓዊ መብት መርሆዎችን (CRC, CEDAW) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Unit 4 is highly tested on Haramaya Final Exams! Examiners repeatedly test the 'Paradox' of craft workers (marginalized yet their products are highly demanded), Spatial marginalization (selling goods at the outskirts of markets), Ageism (stereotyping based on age), and the fact that vulnerable groups are exposed to harm/attack (unlike the trap question claiming they are 'free from attack'!).",
+      "om": "Kutaan 4 qormaata Final Haramaayaa irratti bal'inaan dhufa! Hojjettoonni aadaa oomishni isaanii barbaadamaa ta'ee osoo jiruu dhiibamuu isaanii (Paradox), gabaa daarii irra taa'uu (Spatial marginalization), fi Ageism (dhiibbaa umurii) yeroo hunda gaafatamu!",
+      "am": "ክፍል 4 በሐረማያ ፋይናል ፈተናዎች ላይ በስፋት ይጠየቃል! የዕደ-ጥበብ ባለሙያዎች ምርታቸው እየተፈለገ እነሱ ግን መገለላቸው (Paradox)፣ በገበያ ዳርቻ መሸጣቸው (Spatial marginalization)፣ ዕድሜን መሠረት ያደረገ አድልዎ (Ageism) እና ተጋላጭ (vulnerable) ቡድኖች ለጥቃት የተጋለጡ መሆናቸው በተደጋጋሚ ይወጣል!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "⚖️",
+        "title_en": "1. Core Concepts: Marginalization, Vulnerability & Minority Groups",
+        "title_om": "1. Yaad-rimeewwan Ijoo: Marginalization, Vulnerability fi Minority",
+        "title_am": "1. መሠረታዊ ጽንሰ-ሐሳቦች፦ መገለል፣ ተጋላጭነት እና አናሳ ቡድኖች"
+      },
+      {
+        "icon": "👩",
+        "title_en": "2. Gender-Based Marginalization (FGM, Child Marriage & Harmful Traditional Practices)",
+        "title_om": "2. Dhiibbaa Saalaa (FGM, Gaa'ela Ijoollee fi Aadaa Miidhaa Geessisan)",
+        "title_am": "2. ጾታን መሠረት ያደረገ መገለል (FGM፣ ያለዕድሜ ጋብቻ እና ጎጂ ልማዳዊ ድርጊቶች)"
+      },
+      {
+        "icon": "🏺",
+        "title_en": "3. Marginalized Occupational Groups (Spatial, Economic, Social & Cultural Discrimination)",
+        "title_om": "3. Dhiibbaa Hojjettoota Aadaa (Spatial, Economic, Social fi Cultural)",
+        "title_am": "3. የተገለሉ የሙያ ቡድኖች (ቦታ ነክ፣ ኢኮኖሚያዊ፣ ማኅበራዊ እና ባህላዊ አድልዎ)"
+      },
+      {
+        "icon": "👴",
+        "title_en": "4. Age-Based Vulnerability (Children & Older Persons: Ageism) & Human Rights",
+        "title_om": "4. Miidhama Umurii (Daa'immanii fi Maanguddoota: Ageism) fi Mirga Namoomaa",
+        "title_am": "4. ዕድሜን መሠረት ያደረገ ተጋላጭነት (ሕፃናትና አረጋውያን፦ Ageism) እና ሰብዓዊ መብቶች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Q1 & Q31!)",
+      "question": {
+        "en": "Part 1: Craft workers are segregated at market places and they sell their goods at the outskirts of markets. This indicates ____?\nPart 2: Which of the following statements matches the idea that craft workers lead a 'life of paradoxes'?",
+        "om": "Kutaa 1: Hojjettoonni aadaa gabaa keessatti adda baafamanii daarii gabaatti meeshaa isaanii gurguru. Kun maal agarsiisa?\nKutaa 2: Hojjettoonni aadaa 'jireenya faallaa/paradox' jiraatu yaada jedhuuf kamtu sirriidha?",
+        "am": "ክፍል 1፦ የዕደ-ጥበብ ባለሙያዎች በገበያ ቦታዎች ተገልለው ምርቶቻቸውን በገበያው ዳርቻ ይሸጣሉ። ይህ ምንን ያሳያል?\nክፍል 2፦ የዕደ-ጥበብ ባለሙያዎች 'የፓራዶክስ (የተቃርኖ) ሕይወት' ይመራሉ ከሚለው ሐሳብ ጋር የሚስማማው የቱ ነው?"
+      },
+      "options": [
+        "A) Part 1: Economic marginalization; Part 2: Craftwork is a skill which is naturally impure.",
+        "B) Part 1: Spatial marginalization; Part 2: Craft workers are marginalized yet their products are used by others.",
+        "C) Part 1: Cultural marginalization; Part 2: Craft workers prefer to live at the outskirts of a village.",
+        "D) Part 1: Social marginalization; Part 2: Craft workers do not want to intermarry."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Directly from the Haramaya Final Exams:\n1. **Spatial Marginalization:** Dictates *where* marginalized groups can go. Selling goods at the outskirts of markets, living near forests/poor land, and walking on the lower side of the road are all SPATIAL marginalization.\n2. **The Life of Paradoxes:** Craft workers (like weavers and potters) produce items that are highly demanded and used by everyone in society, YET the workers themselves are despised and marginalized!",
+        "om": "✅ Deebii Sirrii: B! Qormaata Final Haramaayaa irraa:\n1. **Spatial Marginalization:** Iddoo isaan jiraachuu ykn gurguruu qaban daangessa (fkn, daarii gabaatti gurguruu).\n2. **Life of Paradoxes:** Oomishni hojjettoota aadaa hawaasa hundaaf baay'ee barbaachisaa ta'ee osoo jiruu, hojjettoonni ofii isaanii tuffatamuu fi dhiibamuu isaaniiti!",
+        "am": "✅ ትክክለኛ መልስ፡ B! ከሐረማያ ፋይናል ፈተናዎች በቀጥታ፦\n1. **Spatial Marginalization (ቦታ ነክ መገለል)፦** በገበያ ዳርቻ መሸጥ፣ ጫካ አካባቢ መኖር እና መንገድ ሲሄዱ ከታች በኩል መጓዝን ያጠቃልላል።\n2. **የፓራዶክስ ሕይወት፦** የዕደ-ጥበብ ባለሙያዎች የሚያመርቱት ዕቃ በኅብረተሰቡ ዘንድ በከፍተኛ ሁኔታ የሚፈለግና ጥቅም ላይ የሚውል ሆኖ ሳለ፣ እነሱ ራሳቸው ግን መገለላቸው የተቃርኖ ሕይወት ያደርገዋል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "anth_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Marginalized Occupational Groups & The 4 Forms of Discrimination",
+          "om": "Barnoota 1: Hojjettoota Aadaa Dhiibamoo fi Bifa Loogii 4n",
+          "am": "ትምህርት 1፡ የተገለሉ የሙያ ቡድኖች እና 4ቱ የአድልዎ ዓይነቶች"
+        },
+        "real_life_hook": {
+          "en": "In many Ethiopian cultures, tanners, potters, weavers, and ironsmiths lead a 'life of paradoxes'. Weavers produce beautiful cultural clothes worn at every major festival, yet they face severe marginalization. Anthropologists classify this into 4 distinct types of marginalization!",
+          "om": "Aadaa Itoophiyaa hedduu keessatti faaqqii, dhooftuu, fi tumtuun 'jireenya faallaa' jiraatu. Dhooftuun uffata aadaa bareedaa ayyaana hunda irratti uffatamu oomishus, dhiibbaa guddaatu irra ga'a. Antirooppooloojistoonni dhiibbaa kana bakka 4tti qoodu!",
+          "am": "በብዙ የኢትዮጵያ ባህሎች ሸማኔዎች، ፋቂዎች፣ ሸክላ ሠሪዎች እና አንጥረኞች 'የተቃርኖ ሕይወት' ይመራሉ። ሸማኔዎች በበዓላት የሚለበሱ ውብ የባሕል ልብሶችን ቢያመርቱም፣ ከፍተኛ መገለል ይደርስባቸዋል። አንትሮፖሎጂስቶች ይህንን መገለል በ4 ይከፍሉታል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏺 4.3 Occupational Marginalization: The 4 Forms",
+            "en": "• **Spatial Marginalization:** Dictates geography/location. Examples: Settling on the outskirts of villages, near forests, on poor land; being **segregated at market places** (selling goods at the outskirts); being expected to give way and walk on the lower side of roads.\n• **Economic Marginalization:** Excluded from certain economic activities/exchanges; not allowed to cultivate crops; having limited access to land ownership.\n• **Social Marginalization:** Excluded from intermarriage; not sharing burial places; excluded from community associations (like *Iddirs*); forced to sit separately on the floor near the door at social events.\n• **Cultural Marginalization:** Manifested in **negative stereotyping** and labels. Examples: Accused of being impure/polluting, eating animals died without being slaughtered, or considered lacking morality/respect/shame.",
+            "om": "• **Spatial:** Daarii magaalaa/gabaatti qofa jiraachuu/gurguruu; karaa gadi aanaa irra deemuu.\n• **Economic:** Qabeenya lafaa dhabuu; qonna irraa dhorkamuu.\n• **Social:** Fuudhaa fi heeruma irraa dhorkamuu; awwaalcha addaa; Iddir keessaa baafamuu.\n• **Cultural:** Maqaa badaa kennuu (fkn: xuraa'aadha, horii ofiin du'e nyaatu jedhanii hamachuu).",
+            "am": "• **Spatial (ቦታ ነክ)፦** በመንደር ወይም በገበያ ዳርቻ መገፋት፤ መንገድ ሲሄዱ ከታች በኩል መጓዝ።\n• **Economic (ኢኮኖሚያዊ)፦** ከመሬት ባለቤትነት መነፈግ፤ አዝዕርት እንዳያመርቱ መከልከል።\n• **Social (ማኅበራዊ)፦** ከጋብቻ መገለል፤ የመቃብር ቦታ መለየት፤ ከእድርና መሰል ማኅበራት መገለል።\n• **Cultural (ባህላዊ)፦** አሉታዊ ስያሜዎችና የተሳሳቱ አመለካከቶች (ለምሳሌ፦ ርኩስ ናቸው ወይም የሞተ እንስሳ ይበላሉ ብሎ ማሰብ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If the exam asks about 'stereotypes manifested through negative labels', it is **Cultural Marginalization**. If it asks about 'selling at the outskirts of markets', it is **Spatial Marginalization**!",
+          "om": "🦅 Furtuu Qormaataa: 'Maqaa badaa fi ilaalcha dogoggoraa' yoo jedhe **Cultural Marginalization** dha. 'Daarii gabaatti gurguruu' yoo jedhe **Spatial Marginalization** dha!",
+          "am": "🦅 የፈተና ቁልፍ፦ ጥያቄው 'አሉታዊ ስያሜዎችና የተሳሳተ አመለካከት' ካለ **Cultural Marginalization** ነው። 'በገበያ ዳርቻ መሸጥ' ካለ ደግሞ **Spatial Marginalization** ነው!"
+        }
+      },
+      {
+        "lesson_id": "anth_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Vulnerability, Ageism & Gender-Based Marginalization",
+          "om": "Barnoota 2: Miidhama, Dhiibbaa Umurii fi Dhiibbaa Saalaa",
+          "am": "ትምህርት 2፡ ተጋላጭነት፣ ዕድሜንና ጾታን መሠረት ያደረገ መገለል"
+        },
+        "real_life_hook": {
+          "en": "Vulnerability refers to the state of being exposed to physical or emotional injuries. Vulnerable groups (like children and the elderly) face specific prejudices—such as 'Ageism'. Furthermore, gender inequality leads to harmful traditional practices (HTPs) like child marriage and Female Genital Cutting (FGC).",
+          "om": "Miidhamni (Vulnerability) saaxilamummaa miidhaa qaamaa ykn xiinsammuu ibsa. Gareewwan miidhamoo (daa'imman fi maanguddoota) loogii umuriitiif ('Ageism') saaxilamu. Dabalataan, wal-qixxummaa dhabuun saalaa aadaa miidhaa geessisan akka gaa'ela ijoollee fi FGC fida.",
+          "am": "ተጋላጭነት (Vulnerability) ለአካላዊ ወይም ስሜታዊ ጉዳቶች መጋለጥን ያመለክታል። ተጋላጭ ቡድኖች (ሕፃናትና አረጋውያን) ለዕድሜ አድልዎ ('Ageism') ይጋለጣሉ። በተጨማሪም የጾታ እኩልነት አለመኖር እንደ ያለዕድሜ ጋብቻ እና FGC ላሉ ጎጂ ልማዳዊ ድርጊቶች ያጋልጣል።"
+        },
+        "key_points": [
+          {
+            "badge": "👩 4.1–4.6 Vulnerability, Ageism, Gender & Human Rights",
+            "en": "• **Vulnerability:** Being exposed to possibilities of attack, harm, or mistreatment. (Exam Trap: Stating they are 'free from possibilities of attack' is FALSE!).\n• **Ageism:** Stereotyping, prejudice, and discrimination against people based strictly on their **age** (affecting children and older adults).\n• **Gender-Based Marginalization:** Arises primarily from **socio-cultural norms**, not biology. Manifests globally as exclusion from education, unequal property rights, and violence.\n• **Early/Child Marriage:** Driven by social norms (valuing chastity/virginity to protect family reputation) and economic factors (access to land/resources). It is a clear violation of human rights that inhibits personal development.\n• **Human Rights vs. Cultural Relativism:** Anthropologists appreciate cultural diversity but DO NOT support harmful practices (FGC, forced marriage) in the name of cultural relativism. Universal human rights (like **CRC** for children and **CEDAW** for women) supersede local customs that violate physical integrity.",
+            "om": "• **Vulnerability:** Miidhaaf saaxilamuu (Exam Trap: 'Miidhaa irraa bilisa' jechuun SOBA!).\n• **Ageism:** Loogii fi ilaalcha dogoggoraa umurii irratti hundaa'e.\n• **Dhiibbaa Saalaa:** Irra caalaatti aadaa fi hawaasa irraa madda. \n• **Gaa'ela Ijoollee:** Safuu hawaasaa (qulqullummaa eeguu) fi sababa dinagdeetiin raawwatama. Mirga namoomaa cabsa.\n• **Mirga Namoomaa:** Antirooppooloojistoonni aadaa ni kabaju, garuu aadaa miidhaa geessisu (akka FGM) maqaa *cultural relativism* tiin hin deeggaran!",
+            "am": "• **Vulnerability (ተጋላጭነት)፦** ለጥቃት ወይም ጉዳት መጋለጥ (የፈተና ወጥመድ፡ 'ከጥቃት ነፃ ናቸው' ማለት ሐሰት ነው!)።\n• **Ageism፦** ዕድሜን መሠረት ያደረገ አድልዎና የተሳሳተ አመለካከት (ሕፃናትና አረጋውያን ላይ)።\n• **ጾታን መሠረት ያደረገ መገለል፦** በዋናነት ከማኅበረሰባዊ ልማዶች የሚመነጭ እንጂ ተፈጥሯዊ አይደለም።\n• **ያለዕድሜ ጋብቻ፦** በማኅበራዊ እሴቶች (ድንግልናን በመጠበቅ የቤተሰብን ክብር ለማስጠበቅ) እና በኢኮኖሚያዊ ምክንያቶች ይበረታታል። ይህ ግልጽ የሰብዓዊ መብት ጥሰት ነው።\n• **ሰብዓዊ መብቶች፦** አንትሮፖሎጂስቶች የባሕል ብዝኃነትን ያከብራሉ፣ ነገር ግን በ*cultural relativism* ስም ጎጂ ልማዳዊ ድርጊቶችን (FGM) አይደግፉም!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Fill-in-the-blank exam questions frequently ask for **Ageism** ('stereotyping, prejudice, and discrimination based on age') and **Vulnerability** ('susceptibility to attack, physical injuries, and emotional harms').",
+          "om": "🦅 Furtuu Qormaataa: Gaaffiin bakka duwwaa guutuu yeroo hunda **Ageism** (loogii umurii) fi **Vulnerability** (miidhaaf saaxilamuu) gaafata.",
+          "am": "🦅 የፈተና ቁልፍ፦ ክፍት ቦታ ሙላ ጥያቄዎች በተደጋጋሚ **Ageism** (ዕድሜን መሠረት ያደረገ አድልዎ) እና **Vulnerability** (ለጉዳት መጋለጥን) ይጠይቃሉ።"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Ageism & The 4 Marginalization Types)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) Define Ageism. (2) Name the 4 distinct forms of occupational marginalization in Ethiopia and give one concrete example of each.",
+          "om": "(1) Ageism jechuun maal? (2) Bifa dhiibbaa hojjettoota aadaa 4n eerii tokkoon tokkoon isaaniif fakkeenya kenni.",
+          "am": "(1) Ageism ምን እንደሆነ ግለጽ። (2) 4ቱን የዕደ-ጥበብ ባለሙያዎች መገለል ዓይነቶች ዘርዝረህ ለእያንዳንዳቸው ምሳሌ ስጥ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Ageism:** Stereotyping, prejudice, and discrimination based strictly on chronological age (affecting children and elders).\n(2) The 4 forms:\n• **Spatial:** Being forced to sell at the outskirts of markets or live near forests.\n• **Economic:** Exclusion from land ownership or agricultural cultivation.\n• **Social:** Exclusion from intermarriage, burial associations (*Iddirs*), and commensality.\n• **Cultural:** Negative labels (accusing craft workers of being impure or evil-eyed *buda*).",
+          "om": "✅ (1) **Ageism:** Loogii fi ilaalcha dogoggoraa umurii irratti hundaa'edha.\n(2) Bifa 4n:\n• **Spatial:** Daarii gabaatti meeshaa gurguruu fi qarqaraatti jiraachuu.\n• **Economic:** Mirga qabeenya lafaa dhabuu.\n• **Social:** Fuudhaa-heerumaa fi Iddir keessaa dhiibamuu.\n• **Cultural:** Maqaa badaa kennuu (xuraa'oodha, budaadha jedhanii hamachuu).",
+          "am": "✅ (1) **Ageism፦** ዕድሜን ብቻ መሠረት ያደረገ የተሳሳተ አመለካከትና አድልዎ (በሕፃናትና አረጋውያን ላይ)።\n(2) 4ቱ የመገለል ዓይነቶች፦\n• **ቦታ ነክ (Spatial)፦** በገበያ ዳርቻ መሸጥና ከመንደር ርቆ ጫካ አቅራቢያ መኖር።\n• **ኢኮኖሚያዊ (Economic)፦** ከመሬት ባለቤትነትና ከእርሻ መገለል።\n• **ማኅበራዊ (Social)፦** ከጋብቻ፣ ከእድርና ከመብላት መገለል።\n• **ባህላዊ (Cultural)፦** አሉታዊ ስያሜዎች (ርኩስ ወይም ቡዳ እንደሆኑ መፈረጅ)።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (The Life of Paradoxes)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a peer why anthropologists state that Ethiopian tanners, potters, and weavers lead a \"life of paradoxes.\"",
+          "om": "Hojjettoonni aadaa (faaqqiin, dhooftuun, tumtuun) maaliif \"jireenya faallaa/paradox\" jiraatu jedhama?",
+          "am": "አንትሮፖሎጂስቶች ሸክላ ሠሪዎች፣ ፋቂዎችና ሸማኔዎች \"የተቃርኖ (paradox) ሕይወት\" ይመራሉ የሚሉት ለምን እንደሆነ ለጓደኛህ አብራራ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Because of the stark contradiction between the utility of their products and their social status: Weavers produce prestigious national garments (*tibeb*), potters make cooking pots used by every household, and tanners make leather beds and saddles—yet the actual producers are treated as untouchables, forced to eat separately and banned from intermarrying with the dominant community.",
+          "om": "✅ Oomishni isaanii (uffata aadaa, eelee, meeshaa gogaa) hawaasa hunda biratti baay'ee kan barbaadamu ta'ee osoo jiruu, namoonni oomishan ofii isaanii garuu tuffatamoo, fuudhaa-heeruma kan hin qabne, fi qarqara gabaatti kan dhiibamaniidha.",
+          "am": "✅ የሚያመርቷቸው ውጤቶች (የባህል ልብስ፣ ምጣድ፣ ሸክላ፣ የቆዳ ውጤቶች) በማኅበረሰቡ ውስጥ እጅግ ተፈላጊና አስፈላጊ ሆነው ሳለ፣ አምራቾቹ ግን እንደ ርኩስ ተቆጥረው አብሮ እንዳይበሉና እንዳይጋቡ ተገልለው ስለሚኖሩ ነው።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Spatial Discrimination Interventions)",
+        "can_skip": true,
+        "prompt": {
+          "en": "In an eastern Ethiopian town, craft workers are told they can only sell pots and leather at the muddy outskirts of the open market. Identify the type of marginalization and formulate 2 legal and community interventions.",
+          "om": "Gabaa tokko keessatti dhooftuun daarii qofaatti meeshaa akka gurguraniif dirqisiifamuun gosa dhiibbaa isa kami? Furtuu seeraa fi hawaasaa 2 kenni.",
+          "am": "በአንድ ገበያ ውስጥ ሸክላ ሠሪዎች በገበያው ዳርቻ በጭቃ ውስጥ ብቻ እንዲሸጡ መገደዳቸው የየትኛው መገለል ዓይነት ነው? 2 ሕጋዊና ማኅበረሰባዊ መፍትሔዎችን አቅርብ።"
+        },
+        "ideal_answer": {
+          "en": "✅ This is **Spatial Marginalization**. Interventions: (1) Municipal enforcement of equal market stall allocation without occupational segregation, and (2) Public awareness campaigns and cooperative associations integrating craft workers into mainstream trade councils.",
+          "om": "✅ Kun **Spatial Marginalization** dha. Furmaata: (1) Mootummaan iddoo gabaa wal-qixa osoo addaan hin baasin kennuu, (2) Hawaasa keessatti barsiisuun waldaalee daldalaa keessatti akka hirmaatan gochuu.",
+          "am": "✅ ይህ **ቦታ ነክ መገለል (Spatial Marginalization)** ነው። መፍትሔዎች፦ (1) ማዘጋጃ ቤቱ ያለአድልዎ እኩል የገበያ ቦታዎችን እንዲመድብ ማድረግ፣ (2) የግንዛቤ ማስጨበጫ ትምህርት በመስጠት ከሌሎች ነጋዴዎች ጋር በእኩል እንዲሳተፉ ማድረግ።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": [],
+    "misconception_destroyer": [
+      {
+        "id": "anth_ch4_m1",
+        "claim": {
+          "en": "Myth #1: Vulnerable demographic groups (such as young children and elderly persons) are naturally protected and free from possibilities of attack and harm.",
+          "om": "Hubannoo Dogoggoraa #1: Gareewwan miidhamoon (daa'imman fi maanguddoonni) uumamaan eegumsa qabu, miidhaa fi balaa irraas bilisa.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ ተጋላጭ የኅብረተሰብ ክፍሎች (ለምሳሌ ሕፃናትና አረጋውያን) በተፈጥሯቸው የተጠበቁና ከጥቃትና ከጉዳት ነፃ ናቸው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Exam Trap directly from Haramaya exams! By anthropological definition, vulnerability means susceptibility to attack, injury, and structural mistreatment. Children and the elderly face severe systemic prejudices such as Ageism and lack of defense mechanisms.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Haramaayaa irraa kan ba'e kiyyoowwan beekamaa! Vulnerability jechuun miidhaa fi balaaf saaxilamuu jechuudha. Daa'immanii fi maanguddoonni loogii umurii (Ageism) fi miidhaaf bal'inaan saaxilamu.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሐረማያ ፈተናዎች በተደጋጋሚ የሚወጣ ወጥመድ! ተጋላጭነት (vulnerability) ማለት ለጥቃት፣ ለአካላዊና ሥነ-ልቦናዊ ጉዳት መጋለጥ ማለት ነው። ሕፃናትና አረጋውያን ለዕድሜ አድልዎ (Ageism) እና ጥቃቶች በከፍተኛ ሁኔታ የተጋለጡ ናቸው።"
+        }
+      },
+      {
+        "id": "anth_ch4_m2",
+        "claim": {
+          "en": "Myth #2: Craft workers (potters, tanners, weavers, smiths) are marginalized because their handmade products are useless and unwanted by surrounding societies.",
+          "om": "Hubannoo Dogoggoraa #2: Hojjettoonni aadaa (dhooftuun, faaqqiin, tumtuun) kan dhiibamaniif oomishni isaanii faayidaa waan hin qabneef.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ የዕደ-ጥበብ ባለሙያዎች (ሸክላ ሠሪዎች፣ ፋቂዎች፣ አንጥረኞች) የተገለሉት ምርቶቻቸው በማኅበረሰቡ ዘንድ የማይፈለጉና የማይጠቅሙ ስለሆኑ ነው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Anthropologists call this the \"Life of Paradoxes\"! Craft workers produce essential utilitarian goods used and purchased by everyone in society, YET the workers themselves are socially, economically, and spatially despised and excluded!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Antirooppooloojistoonni kana \"Jireenya Faallaa (Life of Paradoxes)\" jedhu! Oomishni isaanii hawaasa hundaaf barbaachisaa ta'ee osoo jiruu, oomishtoonni ofii isaanii garuu ni tuffatamu, ni dhiibamu!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ አንትሮፖሎጂስቶች ይህንን \"የፓራዶክስ/የተቃርኖ ሕይወት\" ይሉታል! የዕደ-ጥበብ ባለሙያዎች ምርቶች በኅብረተሰቡ ዘንድ እጅግ አስፈላጊና ተፈላጊ ሆነው ሳለ፣ ባለሙያዎቹ ግን በማኅበራዊ፣ ኢኮኖሚያዊ እና ቦታ ነክ መገለል ይደርስባቸዋል!"
+        }
+      },
+      {
+        "id": "anth_ch4_m3",
+        "claim": {
+          "en": "Myth #3: Cultural Relativism requires anthropologists to support and justify harmful traditional practices like Female Genital Mutilation (FGM) and child marriage.",
+          "om": "Hubannoo Dogoggoraa #3: Ilaalchi Cultural Relativism gochoota miidhaa geessisan akka FGM fi gaa'ela ijoollee deeggaruu gaafata.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ የባህል አንጻራዊነት (Cultural Relativism) ጎጂ ልማዳዊ ድርጊቶችን (እንደ FGM እና ያለዕድሜ ጋብቻ) አንትሮፖሎጂስቶች እንዲደግፉ ያስገድዳል።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): While cultural relativism emphasizes understanding cultures within their own context, it does NOT condone practices that inflict bodily harm or violate fundamental human rights (such as CRC for child rights and CEDAW for women's rights).",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Cultural Relativism aadaa hubachuuf gargaara malee aadaalee miidhaa qaamaa geessisan (FGM fi gaa'ela ijoollee) hin deeggaru! Mirgoonni namoomaa (CRC fi CEDAW) gocha kana ni balaaleffatu.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ባህልን ከራሱ አውድ መረዳት ጠቃሚ ቢሆንም፣ በባህል አንጻራዊነት ስም አካላዊ ጉዳት የሚያስከትሉ ጎጂ ልማዶችን አንትሮፖሎጂስቶች አይደግፉም! ዓለም አቀፍ የሰብዓዊ መብት ስምምነቶች (CRC እና CEDAW) እነዚህን ድርጊቶች ያወግዛሉ።"
+        }
+      }
+    ]
+  }
+}

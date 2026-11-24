@@ -1,0 +1,216 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "MATH 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3: Functions (Relations, Polynomials, Rational, Exp/Log, Trig & Hyperbolic)",
+      "om": "Boqonnaa 3: Fankishinoota (Relations, Polynomials, Rational, Exp/Log, Trig & Hyperbolic)",
+      "am": "ምዕራፍ 3፡ ፈንክሽኖች (Relations, Polynomials, Rational, Exp/Log, Trig & Hyperbolic)"
+    },
+    "mission": {
+      "en": "Master Cartesian Products & Relations (Domain, Range, Inverse R⁻¹), Functions & Operations (Sum, Quotient, Composition (f ∘ g)(x)), 1-to-1, Onto, Bijective & Inverse Functions f⁻¹(x), Polynomial Theorems (Remainder, Factor, Location, Conjugate Roots, Rational Root), Rational Functions (Vertical, Horizontal & Oblique Asymptotes + Holes), and Exponential, Logarithmic, Trigonometric & Hyperbolic Functions (cosh²x - sinh²x = 1).",
+      "om": "Cartesian Product fi Relations (Domain, Range, Inverse R⁻¹), Functions fi Operations ((f ∘ g)(x)), 1-to-1, Onto fi Inverse Functions f⁻¹(x), Ti'oorimoota Polynomial (Remainder, Factor, Location, Conjugate Roots, Rational Root), Rational Functions (VA, HA, OA fi Holes), akkasumas Exponential, Logarithmic, Trigonometric fi Hyperbolic Functions (cosh²x - sinh²x = 1) sirriitti hubadhu.",
+      "am": "ካርቴዥያን ብዜትና ሪሌሽን (Domain, Range, Inverse R⁻¹)፣ ፈንክሽኖችና ስሌቶቻቸው ((f ∘ g)(x))፣ 1-ለ-1፣ Onto እና ተገላቢጦሽ ፈንክሽኖች f⁻¹(x)፣ የፖሊኖሚያል ቲዎረሞች (Remainder, Factor, Location, Conjugate Roots, Rational Root)፣ ራሽናል ፈንክሽኖች (VA, HA, OA እና Holes) እንዲሁም ኤክስፖ넨ሻል፣ ሎጋሪዝም፣ ትሪጎኖሜትሪክና ሃይፐርቦሊክ ፈንክሽኖችን (cosh²x - sinh²x = 1) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 3 is the largest chapter in Mathematics for Natural Sciences (Math 1011) and accounts for 50% of the Haramaya University Final Exam! Every Final Exam tests finding the domain and composition of functions, finding all roots of a polynomial using the Conjugate Roots and Rational Root theorems, finding Vertical, Horizontal, and Oblique Asymptotes (and 'holes'!) of rational functions, solving logarithmic/exponential equations, and hyperbolic identities!",
+      "om": "Boqonnaan 3 koorsii Math 1011 keessatti boqonnaa isa guddaa yoo ta'u, qormaata Final Yuunivarsiitii Haramaayaa keessaa %50 qabata! Qormaanni Final hundi Domain & Composition, hundeewwan Polynomial (Conjugate & Rational Root theorems), Asymptotes (VA, HA, OA fi Holes), fi Exponential/Logarithmic/Hyperbolic functions irratti xiyyeeffata!",
+      "am": "ምዕራፍ 3 በMath 1011 ውስጥ ትልቁ ምዕራፍ ሲሆን፣ በሐረማያ ዩኒቨርሲቲ የፋይናል ፈተና 50% የሚሆነውን ድርሻ ይይዛል! ሁሉም የፋይናል ፈተናዎች Domain እና Composition፣ የፖሊኖሚያል ሩቶችን (Conjugate & Rational Root theorems)፣ የራሽናል ፈንክሽን አሲምፕቶቶችን (VA, HA, OA እና Holes) እና የሎጋሪዝም/ሃይፐርቦሊክ ፈንክሽኖችን በስፋት ይጠይቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🔗",
+        "title_en": "1. Relations, Functions, Domain/Range, Operations, Composition (f ∘ g) & Inverse f⁻¹",
+        "title_om": "1. Relations, Functions, Domain/Range, Composition (f ∘ g) fi Inverse f⁻¹",
+        "title_am": "1. ሪሌሽን፣ ፈንክሽን፣ Domain/Range፣ Composition (f ∘ g) እና ተገላቢጦሽ f⁻¹"
+      },
+      {
+        "icon": "📈",
+        "title_en": "2. Polynomial Functions: Remainder, Factor, Location, Conjugate & Rational Root Theorems",
+        "title_om": "2. Polynomial Functions: Remainder, Factor, Location, Conjugate fi Rational Root Theorems",
+        "title_am": "2. ፖሊኖሚያል ፈንክሽኖች፦ Remainder, Factor, Location, Conjugate እና Rational Root ቲዎረሞች"
+      },
+      {
+        "icon": "📉",
+        "title_en": "3. Rational Functions: Domain, Intercepts, Holes & Asymptotes (VA, HA, OA)",
+        "title_om": "3. Rational Functions: Domain, Intercepts, Holes fi Asymptotes (VA, HA, OA)",
+        "title_am": "3. ራሽናል ፈንክሽኖች፦ Domain, Intercepts, Holes እና አሲምፕቶቶች (VA, HA, OA)"
+      },
+      {
+        "icon": "🌊",
+        "title_en": "4. Exponential, Logarithmic, Trigonometric & Hyperbolic Functions (sinh x, cosh x)",
+        "title_om": "4. Exponential, Logarithmic, Trigonometric fi Hyperbolic Functions (sinh x, cosh x)",
+        "title_am": "4. ኤክስፖ넨ሻል፣ ሎጋሪዝም፣ ትሪጎኖሜትሪክ እና ሃይፐርቦሊክ ፈንክሽኖች (sinh x, cosh x)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final Exam Asymptote & Hole Trap!)",
+      "question": {
+        "en": "Consider the rational function g(x) = (x² + 3x + 2) / (x² - 1) (Module Example 3.28b, Page 86). What are the Vertical Asymptote(s) and Horizontal Asymptote of g(x)?",
+        "om": "Fankishinii rational g(x) = (x² + 3x + 2) / (x² - 1) ilaali (Fakkeenya Moojulii 3.28b, Fuula 86). Vertical Asymptote (VA) fi Horizontal Asymptote (HA) fankishinii kanaa eenyu?",
+        "am": "የራሽናል ፈንክሽኑን g(x) = (x² + 3x + 2) / (x² - 1) ተመልከት (የሞጁሉ ምሳሌ 3.28b፣ ገጽ 86)። የዚህ ፈንክሽን ቀጥተኛ አሲምፕቶት (VA) እና አግድም አሲምፕቶት (HA) እነማን ናቸው?"
+      },
+      "options": [
+        "A) VA: x = 1 and x = -1; HA: y = 1",
+        "B) VA: x = 1 only (with a 'hole' at x = -1); HA: y = 1",
+        "C) VA: x = -1 only; HA: y = 0",
+        "D) VA: x = -2 and x = -1; HA: y = 2"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Classic Haramaya Final Exam Trap! Both numerator and denominator equal 0 at x = -1: factoring gives g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)] = (x + 2) / (x - 1) for x ≠ -1! While Dom(g) = ℝ \\ {1, -1}, the factor (x + 1) cancels out—creating a **'hole' at x = -1**, leaving **ONLY x = 1 as the Vertical Asymptote (VA)**, and **y = 1/1 = 1 as the Horizontal Asymptote (HA)**!",
+        "om": "✅ Deebii Sirrii: B! Kiyyoo Qormaata Final HU! Irraa fi jalli lamaanuu yeroo x = -1 ta'u 0 ta'u: g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)] = (x + 2) / (x - 1), x ≠ -1! Sababa (x + 1) wal-balleessuuf, x = -1 irratti **'hole' (qaawwa)** uuma malee VA hin ta'u! Kanaafuu **VA = x = 1 QOFA**, fi **HA = y = 1** dha!",
+        "am": "✅ ትክክለኛ መልስ፡ B! የሐረማያ ፋይናል ፈተና ወጥመድ! ላዩንም ታቹንም ስንበትነው g(x) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)] = (x + 2) / (x - 1) (ለx ≠ -1) ይሆናል! (x + 1) ስለሚጠፋ በx = -1 ላይ **'ቀዳዳ' (hole)** ይፈጥራል እንጂ VA አይሆንም! ስለዚህ **VA = x = 1 ብቻ** ሲሆን **HA = y = 1** ነው!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "math_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Relations, Functions, Operations, Composition (f ∘ g) & Inverse f⁻¹",
+          "om": "Barnoota 1: Relations, Functions, Operations, Composition (f ∘ g) fi Inverse f⁻¹",
+          "am": "ትምህርት 1፡ ሪሌሽን፣ ፈንክሽን፣ ስሌቶች፣ Composition (f ∘ g) እና ተገላቢጦሽ f⁻¹"
+        },
+        "real_life_hook": {
+          "en": "🔄 Domain vs. Range of R⁻¹ & The Codomain Trap (Source 551 Part I Q6): For any relation R from A into B, B is called the **codomain**, and Range(R) is ALWAYS a subset of B (**Range(R) ⊆ B**), while Domain(R) is a subset of A (**Dom(R) ⊆ A**)! On Source 551 T/F Q6, the exam asked: *'For any relation R, Dom(R) is a subset of the codomain of R.'* ➔ **FALSE!** And when you take the inverse relation **R⁻¹ = {(y, x) : (x, y) ∈ R}**, the domain and range swap: **Dom(R⁻¹) = Range(R)** and **Range(R⁻¹) = Dom(R)**!",
+          "om": "🔄 Kiyyoo Domain, Range fi Codomain (Source 551 T/F Q6): Relation R tuuta A irraa gara B'tti yoo ta'e, **Dom(R) ⊆ A** fi **Range(R) ⊆ B (Codomain)** dha! Kanaafuu *'Dom(R) subset codomain R ti'* kan jedhu **SOBA (FALSE)**! Akkasumas Inverse Relation **R⁻¹** keessatti: **Dom(R⁻¹) = Range(R)** fi **Range(R⁻¹) = Dom(R)**!",
+          "am": "🔄 የDomain, Range እና Codomain ወጥመድ (Source 551 T/F Q6)፦ ከA ወደ B ለተሰጠ ማንኛውም Relation R፣ **Dom(R) ⊆ A** እና **Range(R) ⊆ B (Codomain)** ነው! ስለዚህ *'Dom(R) የCodomain ንዑስ ስብስብ ነው'* የሚለው **ሐሰት (FALSE)** ነው! እንዲሁም በተገላቢጦሽ ሪሌሽን **R⁻¹** ውስጥ፦ **Dom(R⁻¹) = Range(R)** እና **Range(R⁻¹) = Dom(R)**!"
+        },
+        "key_points": [
+          {
+            "badge": "🔗 3.1–3.2 Relations, Functions, Domain/Range & Composition (f ∘ g)(x)",
+            "en": "• **Cartesian Product:** A × B = {(a, b) : a ∈ A and b ∈ B}. In general, A × B ≠ B × A. Two ordered pairs (a, b) = (c, d) iff a = c and b = d.\n• **Relation R from A into B:** Any subset of A × B (R ⊆ A × B).\n  - **Dom(R)** = {a ∈ A : (a, b) ∈ R} (first coordinates).\n  - **Range(R)** = {b ∈ B : (a, b) ∈ R} (second coordinates; Range(R) ⊆ B, where B is the **codomain**).\n  - **3 Special Relations on Set A (Page 68):** (i) **Universal relation:** R = A × A; (ii) **Identity relation:** R = {(a, a) : a ∈ A}; (iii) **Void/Empty relation:** R = ∅.\n  - **Inverse Relation:** R⁻¹ = {(y, x) : (x, y) ∈ R}, where **Dom(R⁻¹) = Range(R)** and **Range(R⁻¹) = Dom(R)**.\n• **Function f : A → B (Two Strict Conditions — Page 69):**\n  1. **Dom(f) = A** (every element in A must be used as a first coordinate!).\n  2. **Well-defined / Single-valued:** No element of A is mapped to more than one element in B (if (x, y) ∈ f and (x, z) ∈ f, then y = z).\n• **Operations on Functions & Domains (Page 71–73):**\n  - Dom(f + g) = Dom(f - g) = Dom(f · g) = **Dom(f) ∩ Dom(g)**.\n  - Dom(f / g) = **[Dom(f) ∩ Dom(g)] \\ {x : g(x) = 0}**.\n  - **Composition (f ∘ g)(x) = f(g(x)):** Domain is **{x ∈ Dom(g) : g(x) ∈ Dom(f)}**!\n  - **Equality of Two Functions (f = g — Page 74):** f = g iff (i) **Dom(f) = Dom(g)** AND (ii) **f(x) = g(x)** for all x in the domain. (e.g., f(x) = (x² - 25)/(x - 5) and g(x) = x + 5 are **NOT equal** because Dom(f) = ℝ \\ {5} ≠ ℝ = Dom(g)!).",
+            "om": "• **Relation R ⊆ A × B**: **Dom(R)** = koordineetii 1ffaa; **Range(R)** = koordineetii 2ffaa; **R⁻¹** = {(y, x) : (x, y) ∈ R} (**Dom(R⁻¹) = Range(R)**).\n• **Function f : A → B (Ulaagaalee 2 — Fuula 69)**:\n  1. **Dom(f) = A** (miseensi A hundi jiraachuu qaba!).\n  2. **Single-valued**: Miseensi A tokko miseensa B lamaaf kennamuu hin qabu!\n• **Domain Operations & Composition**:\n  - Dom(f ± g) = Dom(f · g) = **Dom(f) ∩ Dom(g)**.\n  - Dom(f / g) = **[Dom(f) ∩ Dom(g)] \\ {x : g(x) = 0}**.\n  - **(f ∘ g)(x) = f(g(x))**: Dom(f ∘ g) = **{x ∈ Dom(g) : g(x) ∈ Dom(f)}**!\n• **Wal-qixxummaa Fankishinoota Lamaa (f = g)**: f = g kan ta'u yoo **Dom(f) = Dom(g)** fi **f(x) = g(x)** ta'e QOFA!",
+            "am": "• **Relation R ⊆ A × B**፦ **Dom(R)** = የመጀመሪያዎቹ አባላት፤ **Range(R)** = የሁለተኞቹ አባላት፤ **R⁻¹** = {(y, x) : (x, y) ∈ R} (**Dom(R⁻¹) = Range(R)**)።\n• **ፈንክሽን f : A → B (2 መስፈርቶች — ገጽ 69)**፦\n  1. **Dom(f) = A** (ሁሉም የA አባላት መካተት አለባቸው!)።\n  2. **Single-valued**፦ አንድ የA አባል ከአንድ በላይ የB አባል ጋር መዛመድ የለበትም!\n• **የDomain ሕጎችና Composition**፦\n  - Dom(f ± g) = Dom(f · g) = **Dom(f) ∩ Dom(g)**።\n  - Dom(f / g) = **[Dom(f) ∩ Dom(g)] \\ {x : g(x) = 0}**።\n  - **(f ∘ g)(x) = f(g(x))**፦ Dom(f ∘ g) = **{x ∈ Dom(g) : g(x) ∈ Dom(f)}**!\n• **የሁለት ፈንክሽኖች እኩልነት (f = g)**፦ f = g የሚሆነው **Dom(f) = Dom(g)** እና **f(x) = g(x)** ሲሆን ብቻ ነው!"
+          },
+          {
+            "badge": "🔑 3.3 One-to-One (1–1), Onto, 1–1 Correspondence & Inverse Function f⁻¹(x)",
+            "en": "• **1. One-to-One (Injective / 1–1):** f(x₁) = f(x₂) ⇒ x₁ = x₂ for all x₁, x₂ ∈ A (no two elements of A map to the same element of B).\n• **2. Onto (Surjective):** Range(f) = B (every element of the codomain B is the image of at least one element in A).\n  - *Finite Set Theorem (Example 3.16 #2, Page 76):* If A is a **finite set** and f : A → A is onto, then f is automatically 1–1!\n• **3. One-to-One Correspondence (Bijective):** Both **1–1 AND onto**.\n• **4. Inverse of a Function f⁻¹(x) (Page 76–77):**\n  - **Only 1–1 functions have an inverse function!**\n  - **2-Step Formula to Find f⁻¹(x):** (1) Interchange x and y in y = f(x); (2) Solve for y = f⁻¹(x). Note: **Dom(f⁻¹) = Range(f)** and **Range(f⁻¹) = Dom(f)**.\n  - **Worked Example (Page 77):** If f(x) = x / (x + 2), interchange x and y: x = y / (y + 2) ⇒ xy + 2x = y ⇒ 2x = y(1 - x) ⇒ **f⁻¹(x) = 2x / (1 - x)**!\n  - ⚠️ Notation Warning: f⁻¹(x) is the inverse function, NOT the reciprocal [f(x)]⁻¹ = 1/f(x)!",
+            "om": "• **1-to-One (1–1)**: f(x₁) = f(x₂) ⇒ x₁ = x₂.\n• **Onto**: Range(f) = B (Codomain).\n• **1–1 Correspondence**: 1–1 fi Onto lamaanuu yoo ta'e.\n• **Inverse Function f⁻¹(x) (Fuula 76–77)**:\n  - Fankishinii **1–1** qofatu inverse function qaba!\n  - Mala barbaacha f⁻¹(x): (1) x fi y wal-jijjiiri, (2) y'f furi! Fakkeenya: y = x / (x + 2) ➔ x = y / (y + 2) ➔ **f⁻¹(x) = 2x / (1 - x)**!",
+            "am": "• **1-ለ-1 (1–1)**፦ f(x₁) = f(x₂) ⇒ x₁ = x₂።\n• **Onto**፦ Range(f) = B (Codomain)።\n• **1–1 Correspondence**፦ 1–1 እና Onto ሲሆን።\n• **ተገላቢጦሽ ፈንክሽን f⁻¹(x) (ገጽ 76–77)**፦\n  - ተገላቢጦሽ ፈንክሽን ያላቸው **1–1** ፈንክሽኖች ብቻ ናቸው!\n  - f⁻¹(x)ን ለማግኘት፦ (1) x እና yን አቀያይር፣ (2) ለy ፍታ! ምሳሌ፦ y = x / (x + 2) ➔ x = y / (y + 2) ➔ **f⁻¹(x) = 2x / (1 - x)**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Example 3.9 #3, Page 71): Find the domain of **y = √(3x - x²)**:\nWe need 3x - x² ≥ 0 ⇒ x(3 - x) ≥ 0. Sign chart between roots 0 and 3 is positive on **[0, 3]**, so **Dom(y) = [0, 3]**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 71): Domain **y = √(3x - x²)** barbaadi: 3x - x² ≥ 0 ⇒ x(3 - x) ≥ 0 ⇒ **Dom(y) = [0, 3]**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 71)፦ የ**y = √(3x - x²)** Domain ፈልግ፦ 3x - x² ≥ 0 ⇒ x(3 - x) ≥ 0 ⇒ **Dom(y) = [0, 3]**!"
+        }
+      },
+      {
+        "lesson_id": "math_ch3_l2",
+        "title": {
+          "en": "Lesson 2: Polynomial Functions & The 7 Root Theorems",
+          "om": "Barnoota 2: Fankishinoota Polynomial fi Ti'oorimoota Hundee (Roots) 7n",
+          "am": "ትምህርት 2፡ ፖሊኖሚያል ፈንክሽኖች እና 7ቱ የሩት (Roots) ቲዎረሞች"
+        },
+        "real_life_hook": {
+          "en": "🧮 Finding All 4 Roots When Given 1 Complex Root (Module Example 3.23, Page 81): Let r(x) = x⁴ + 2x³ - 9x² + 26x - 20. Given that **1 - √3 i** is a zero, how do you find the other three zeros?\n1. By the **Conjugate Roots Theorem**, its conjugate **1 + √3 i** is ALSO a zero!\n2. Multiply their factors: [x - (1 - √3 i)][x - (1 + √3 i)] = (x - 1)² + 3 = **x² - 2x + 4**.\n3. Divide r(x) by (x² - 2x + 4) to get **x² + 4x - 5 = (x + 5)(x - 1)**.\n4. All 4 zeros are: **1 - √3 i, 1 + √3 i, -5, and 1**!",
+          "om": "🧮 Hundeewwan Polynomial 4n Barbaaduu (Fakkeenya Moojulii 3.23, Fuula 81): r(x) = x⁴ + 2x³ - 9x² + 26x - 20 keessatti **1 - √3 i** zero yoo ta'e:\n1. **Conjugate Roots Theorem**'dhaan **1 + √3 i**'s zero dha!\n2. [x - (1 - √3 i)][x - (1 + √3 i)] = **x² - 2x + 4**.\n3. r(x) ÷ (x² - 2x + 4) = **x² + 4x - 5 = (x + 5)(x - 1)**.\n4. Zeros 4n: **1 - √3 i, 1 + √3 i, -5, fi 1**!",
+          "am": "🧮 አንድ ኮምፕሌክስ ሩት ሲሰጥ ሌሎቹን መፈለግ (ምሳሌ 3.23፣ ገጽ 81)፦ ለr(x) = x⁴ + 2x³ - 9x² + 26x - 20 **1 - √3 i** አንድ ሩት ቢሆን፦\n1. በ**Conjugate Roots Theorem** መሠረት **1 + √3 i** ደግሞ ሌላው ሩት ነው!\n2. [x - (1 - √3 i)][x - (1 + √3 i)] = **x² - 2x + 4**።\n3. r(x)ን ለ(x² - 2x + 4) ስናካፍል **x² + 4x - 5 = (x + 5)(x - 1)** ይሰጣል።\n4. 4ቱ ሩቶች፦ **1 - √3 i, 1 + √3 i, -5 እና 1** ናቸው!"
+        },
+        "key_points": [
+          {
+            "badge": "📈 3.4 Polynomial Definition, Properties & Division / Remainder / Factor / Location Theorems",
+            "en": "• **Definition 3.13:** p(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ... + a₁x + a₀, where **n is a non-negative integer** (n ∈ {0, 1, 2, ...}), each aᵢ ∈ ℝ, and aₙ ≠ 0 (leading coefficient).\n  - ⚠️ Exam Trap: Expressions with negative exponents (x⁻²), fractional exponents (√x = x¹/²), or variables in the denominator are **NOT polynomials**!\n• **4 Key Properties of a Degree-n Polynomial (Page 77–78):**\n  1. Domain is always **ℝ**, and its graph is a **smooth, unbroken curve** (no sharp corners or breaks).\n  2. Has **at most n real zeros**.\n  3. Its graph has **at most n - 1 turning points** (e.g., degree 5 has at most **4 turning points**!).\n  4. As |x| → ∞, |y| → ∞.\n• **The 7 Core Polynomial Theorems (Pages 78–82):**\n  1. **Division Algorithm:** p(x) = d(x) · q(x) + R(x), where R(x) = 0 or **deg(R(x)) < deg(d(x))**.\n  2. **Remainder Theorem:** When p(x) is divided by **(x - r)**, the remainder is **R = p(r)**!\n  3. **Factor Theorem:** **(x - r)** is a factor of p(x) if and only if **p(r) = 0**.\n  4. **Location Theorem (Intermediate Value):** If a < b and **f(a) · f(b) < 0** (opposite signs!), then f has **at least one zero between a and b**.\n  5. **Fundamental Theorem of Algebra (Carl Friedrich Gauss):** Every polynomial of degree n ≥ 1 with complex coefficients has at least one zero in ℂ.\n  6. **Linear Factorization Theorem:** Every polynomial of degree n ≥ 1 has **exactly n zeros in ℂ** (counting multiplicity k): p(x) = aₙ(x - r₁)(x - r₂)...(x - rₙ).\n  7. **Conjugate Roots Theorem:** If p(x) has **REAL coefficients** and **a + bi** is a zero, then its conjugate **a - bi** is ALSO a zero!\n  8. **Rational Root Theorem:** If p(x) = aₙxⁿ + ... + a₀ has **INTEGER coefficients** and **p/q** (in lowest terms, GCF(p, q) = 1) is a rational root, then:\n     👉 **p divides the constant term a₀**, and **q divides the leading coefficient aₙ**!",
+            "om": "• **Amaloota Polynomial Sadarkaa (Degree) n**:\n  - Domain = **ℝ**; giraafiin isaa laafaa fi wal-irraa hin cinne (smooth unbroken curve).\n  - Zeros baay'inaan **hanga n (at most n)** qaba.\n  - **Turning points** baay'inaan **hanga n - 1 (at most n - 1)** qaba (fkn: degree 5 turning points ≤ 4 qaba!).\n• **Ti'oorimoota Polynomial Ijoo**:\n  1. **Remainder Theorem**: p(x) ÷ (x - r) yoo hiramu hafteen (remainder) **p(r)** dha!\n  2. **Factor Theorem**: (x - r) factor p(x) kan ta'u yoo **p(r) = 0** ta'e qofa.\n  3. **Location Theorem**: Yoo **f(a) · f(b) < 0** (mallattoo faallaa qabaatan), a fi b gidduu zero 1 fi isaa oltu jira.\n  4. **Conjugate Roots Theorem**: Coefficient'n isaa REAL yoo ta'ee fi **a + bi** zero yoo ta'e, **a - bi**'s zero dha!\n  5. **Rational Root Theorem**: Hundeen rational **p/q** yoo jiraate, **p'n a₀ (constant term) hira**, **q'n immoo aₙ (leading coefficient) hira**!",
+            "am": "• **የዲግሪ n ፖሊኖሚያል ባህሪያት**፦\n  - Domain = **ℝ**፤ ግራፉ ለስላሳና የማይቋረጥ (smooth unbroken curve) ነው።\n  - ቢበዛ **n ዜሮዎች (at most n zeros)** አሉት።\n  - ቢበዛ **n - 1 መታጠፊያ ነጥቦች (turning points)** አሉት (ለምሳሌ፦ ዲግሪ 5 ቢበዛ 4 መታጠፊያ አለው!)።\n• **ዋና ዋና የፖሊኖሚያል ቲዎረሞች**፦\n  1. **Remainder Theorem**፦ p(x) ለ(x - r) ሲካፈል ቀሪው **p(r)** ነው!\n  2. **Factor Theorem**፦ (x - r) የp(x) አካፋይ የሚሆነው **p(r) = 0** ሲሆን ብቻ ነው።\n  3. **Location Theorem**፦ **f(a) · f(b) < 0** (ተቃራኒ ምልክት) ከሆነ፣ በa እና b መካከል ቢያንስ አንድ ሩት አለ።\n  4. **Conjugate Roots Theorem**፦ ኮኢፊሸንቶቹ ሪል ሆነው **a + bi** ሩት ከሆነ፣ **a - bi** ደግሞ ሩት ይሆናል!\n  5. **Rational Root Theorem**፦ ራሽናል ሩት **p/q** ካለ፣ **p ቋሚ ቁጥሩን (a₀) ያካፍላል**፣ **q ደግሞ የመጀመሪያውን ኮኢፊሸንት (aₙ) ያካፍላል**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Example 3.22, Page 80–81): Build a polynomial f(x) with zeros **-1 (multiplicity 3), 2 (multiplicity 4), and 5 (multiplicity 2)** such that **f(1) = 32**:\nWrite **f(x) = k(x + 1)³(x - 2)⁴(x - 5)²**. Plug in x = 1: f(1) = k(2)³(-1)⁴(-4)² = k(8)(1)(16) = 128k = 32 ⇒ **k = 32/128 = 1/4**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 80–81): Zeros **-1 (mult. 3), 2 (mult. 4), 5 (mult. 2)** fi **f(1) = 32** yoo jedhame: **f(x) = k(x + 1)³(x - 2)⁴(x - 5)²** ➔ 128k = 32 ⇒ **k = 1/4**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 80–81)፦ ሩቶቹ **-1 (mult. 3), 2 (mult. 4), 5 (mult. 2)** ሆነው **f(1) = 32** ከሆነ፦ **f(x) = k(x + 1)³(x - 2)⁴(x - 5)²** ➔ 128k = 32 ⇒ **k = 1/4**!"
+        }
+      },
+      {
+        "lesson_id": "math_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Rational Functions, Holes & Asymptotes (VA, HA, OA)",
+          "om": "Barnoota 3: Fankishinoota Rational, Holes fi Asymptotes (VA, HA, OA)",
+          "am": "ትምህርት 3፡ ራሽናል ፈንክሽኖች፣ Holes እና አሲምፕቶቶች (VA, HA, OA)"
+        },
+        "real_life_hook": {
+          "en": "📐 The 3-Case Asymptote Master Rule (Module Pages 84–86): For any rational function f(x) = n(x) / d(x) (after canceling common factors!):\n1. **deg(n) < deg(d):** Horizontal Asymptote is **y = 0 (the x-axis)**.\n2. **deg(n) = deg(d):** Horizontal Asymptote is **y = aₙ / bₙ** (ratio of leading coefficients).\n3. **deg(n) = deg(d) + 1:** No HA—instead it has an **Oblique Asymptote (OA) y = ax + b** found by long division!",
+          "om": "📐 Seera Asymptotes (HA vs. OA — Fuula 84–86): Fankishinii rational f(x) = n(x) / d(x) keessatti:\n1. **deg(n) < deg(d)** ➔ **HA: y = 0 (x-axis)**.\n2. **deg(n) = deg(d)** ➔ **HA: y = aₙ / bₙ** (leading coefficients walitti hiruu).\n3. **deg(n) = deg(d) + 1** ➔ **Oblique Asymptote (OA): y = ax + b** (long division hojjechuun bu'aa/quotient fudhadhu)!",
+          "am": "📐 የአሲምፕቶቶች (HA እና OA) 3 ሕጎች (ገጽ 84–86)፦ ለf(x) = n(x) / d(x)፦\n1. **deg(n) < deg(d)** ➔ **HA: y = 0 (x-axis)**።\n2. **deg(n) = deg(d)** ➔ **HA: y = aₙ / bₙ** (የመጀመሪያዎቹ ኮኢፊሸንቶች ንጽጽር)።\n3. **deg(n) = deg(d) + 1** ➔ **Oblique Asymptote (OA): y = ax + b** (በማካፈል የሚገኘው ውጤት/quotient)!"
+        },
+        "key_points": [
+          {
+            "badge": "📉 3.4 Rational Functions f(x) = n(x) / d(x): Domain, Zeros, Holes & Asymptotes",
+            "en": "• **1. Domain (Before Simplifying!):** **Dom(f) = {x ∈ ℝ : d(x) ≠ 0}** (NEVER cancel factors before writing the domain!).\n• **2. Zeros / x-intercepts (After Simplifying!):** Values of x where **n(x) = 0 AND d(x) ≠ 0** (e.g., for f(x) = (3x - 5)/(x² - x - 12), Dom(f) = ℝ \\ {-3, 4} and the only zero is **x = 5/3**).\n• **3. y-intercept:** Set x = 0 to get **(0, f(0))** (if 0 ∈ Dom(f)).\n• **4. Vertical Asymptotes (VA) vs. 'Holes' (Removable Discontinuities — Page 85–86):**\n  - If **d(a) = 0 and n(a) ≠ 0**, then the vertical line **x = a is a Vertical Asymptote (VA)**.\n  - If **BOTH d(a) = 0 AND n(a) = 0**, factor and simplify f(x) first! If (x - a) cancels out from the denominator in simplest form, then x = a is a **'hole' (NOT a VA)**!\n• **5. Horizontal Asymptote (HA) vs. Oblique Asymptote (OA):**\n  - **Case 1 (deg(n) < deg(d)):** **HA is y = 0**.\n  - **Case 2 (deg(n) = deg(d) = n):** **HA is y = aₙ / bₙ**.\n  - **Case 3 (deg(n) = deg(d) + 1):** Perform long division n(x) ÷ d(x) = (ax + b) + R(x)/d(x). Then **y = ax + b is the Oblique Asymptote (OA)**! (e.g., Exercise 3 Q13c: for f(x) = (x² + 1)/x = x + 1/x, the VA is **x = 0** and the OA is **y = x**!).",
+            "om": "• **Tartiiba Xiinxala Rational Function f(x) = n(x) / d(x)**:\n  1. **Domain**: Osoo hin salphisin dura **d(x) ≠ 0** barbaadi!\n  2. **Zeros / x-intercept**: Erga salphistee booda **n(x) = 0** (kan d(x) ≠ 0 ta'e).\n  3. **VA vs. Hole**: Yoo d(a) = 0 fi n(a) ≠ 0 ta'e **x = a VA** dha. Yoo d(a) = 0 fi n(a) = 0 ta'ee erga salphifamee booda jalaa bade **x = a Hole (qaawwa)** ta'a!\n  4. **HA vs. OA**: deg(n) < deg(d) ⇒ **y = 0** | deg(n) = deg(d) ⇒ **y = aₙ/bₙ** | deg(n) = deg(d) + 1 ⇒ **OA: y = ax + b**!",
+            "am": "• **የራሽናል ፈንክሽን f(x) = n(x) / d(x) ትንተና ቅደም ተከተል**፦\n  1. **Domain**፦ ሳታቃልል በፊት **d(x) ≠ 0** ፈልግ!\n  2. **Zeros / x-intercept**፦ ካቃለልክ በኋላ **n(x) = 0** (እና d(x) ≠ 0)።\n  3. **VA እና Hole**፦ d(a) = 0 እና n(a) ≠ 0 ከሆነ **x = a VA** ነው። ሁለቱም 0 ሆነው ሲቃለል ከጠፋ ግን **x = a Hole (ቀዳዳ)** ይሆናል!\n  4. **HA እና OA**፦ deg(n) < deg(d) ⇒ **y = 0** | deg(n) = deg(d) ⇒ **y = aₙ/bₙ** | deg(n) = deg(d) + 1 ⇒ **OA: y = ax + b**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Can a rational function have BOTH a Horizontal Asymptote and an Oblique Asymptote at the same time? **NEVER!** HA requires deg(n) ≤ deg(d), while OA requires deg(n) = deg(d) + 1!",
+          "om": "🦅 Furtuu Qormaataa: Rational function tokko altokkotti HA fi OA qabaachuu HIN danda'u!",
+          "am": "🦅 የፈተና ቁልፍ፦ አንድ ራሽናል ፈንክሽን በአንድ ጊዜ HA እና OA ሊኖረው በፍጹም አይችልም!"
+        }
+      },
+      {
+        "lesson_id": "math_ch3_l4",
+        "title": {
+          "en": "Lesson 4: Exponential, Logarithmic, Trigonometric & Hyperbolic Functions",
+          "om": "Barnoota 4: Exponential, Logarithmic, Trigonometric fi Hyperbolic Functions",
+          "am": "ትምህርት 4፡ ኤክስፖ넨ሻል፣ ሎጋሪዝም፣ ትሪጎኖሜትሪክ እና ሃይፐርቦሊክ ፈንክሽኖች"
+        },
+        "real_life_hook": {
+          "en": "🌊 Why Are They Called 'Hyperbolic' Functions, and How Do You Calculate sinh(ln 2)? (Module Pages 102–107):\n1. Just as (cos θ, sin θ) lies on the unit circle **x² + y² = 1**, the point (cosh θ, sinh θ) lies on the unit hyperbola **x² - y² = 1** because **cosh²x - sinh²x = 1**!\n2. On Exercise 3 Q34 (Page 107), Haramaya asks for the exact numerical value of **sinh(ln 2)** and **cosh(-ln 3)**:\n   • Since e^(ln 2) = 2 and e^(-ln 2) = 1/2, **sinh(ln 2) = (2 - 1/2) / 2 = (3/2) / 2 = 3/4**!\n   • Since e^(-ln 3) = 1/3 and e^(ln 3) = 3, **cosh(-ln 3) = (1/3 + 3) / 2 = (10/3) / 2 = 5/3**!",
+          "om": "🌊 Hyperbolic Functions & Herrega sinh(ln 2) (Fuula 102–107):\n1. Akkuma sin²x + cos²x = 1 ta'e, hyperbolic functions keessatti **cosh²x - sinh²x = 1** dha!\n2. Gaaffii Gilgaala 3 Q34 (Fuula 107):\n   • **sinh(ln 2)** = [e^(ln 2) - e^(-ln 2)] / 2 = (2 - 1/2) / 2 = **3/4**!\n   • **cosh(-ln 3)** = [e^(-ln 3) + e^(ln 3)] / 2 = (1/3 + 3) / 2 = **5/3**!",
+          "am": "🌊 ሃይፐርቦሊክ ፈንክሽኖች እና የsinh(ln 2) ስሌት (ገጽ 102–107)፦\n1. በትሪጎኖሜትሪ sin²x + cos²x = 1 እንደሆነ ሁሉ፣ በሃይፐርቦሊክ ፈንክሽኖች ደግሞ **cosh²x - sinh²x = 1** ነው!\n2. የመልመጃ 3 ጥያቄ 34 (ገጽ 107)፦\n   • **sinh(ln 2)** = [e^(ln 2) - e^(-ln 2)] / 2 = (2 - 1/2) / 2 = **3/4**!\n   • **cosh(-ln 3)** = [e^(-ln 3) + e^(ln 3)] / 2 = (1/3 + 3) / 2 = **5/3**!"
+        },
+        "key_points": [
+          {
+            "badge": "🚀 3.5.1–3.5.2 Exponential (y = bˣ) vs. Logarithmic Functions (y = log_b x)",
+            "en": "• **Exponential Function y = f(x) = bˣ (b > 0, b ≠ 1 — Page 87–90):**\n  - **Domain:** ℝ = (-∞, ∞) | **Range:** (0, ∞) (positive real numbers).\n  - **y-intercept:** (0, 1) | **x-intercept:** None | **Horizontal Asymptote:** y = 0 (x-axis).\n  - **Growth vs. Decay:** Exponential **growth** (increasing) if **b > 1**; exponential **decay** (decreasing) if **0 < b < 1**.\n  - **Shifted Example (Page 90):** For **h(x) = -9⁻ˣ + 3**: Dom = ℝ, **Range = (-∞, 3)**, **HA: y = 3**, y-intercept = -9⁰ + 3 = **2**, and x-intercept: 9⁻ˣ = 3 ⇒ 3⁻²ˣ = 3¹ ⇒ **x = -1/2**!\n• **Logarithmic Function y = log_b(x) ⇔ x = bʸ (Inverse of bˣ — Page 90–95):**\n  - **Domain:** **(0, ∞)** (input inside a logarithm MUST be strictly positive: **u(x) > 0**!) | **Range:** ℝ.\n  - **x-intercept:** (1, 0) | **y-intercept:** None | **Vertical Asymptote:** **x = 0 (y-axis)**.\n  - **Shifted Example (Page 93–94):** For **f(x) = 1 + log₃(x - 2)**: need x - 2 > 0 ⇒ **Dom(f) = (2, ∞)**, Range = ℝ, **VA: x = 2**, and x-intercept (set y = 0): log₃(x - 2) = -1 ⇒ x - 2 = 3⁻¹ = 1/3 ⇒ **x = 7/3**!\n  - **6 Properties of Logarithms:**\n    1. log_b(uv) = log_b(u) + log_b(v) *(Warning: log_b(x + y) CANNOT be simplified!)*\n    2. log_b(u/v) = log_b(u) - log_b(v)\n    3. log_b(uʳ) = r · log_b(u)\n    4. log_b(bˣ) = x and b^(log_b x) = x\n    5. **Change of Base:** log_a(b) = log_c(b) / log_c(a)\n    6. Common log: **log x = log₁₀ x** | Natural log: **ln x = log_e x**.",
+            "om": "• **Exponential (y = bˣ) vs. Logarithmic (y = log_b x)**:\n  - **bˣ**: Dom = ℝ, Range = (0, ∞), y-intercept = (0, 1), **HA: y = 0** (b > 1 = growth; 0 < b < 1 = decay).\n  - **log_b(x)**: Dom = **(0, ∞)** (wanti log keessa jiru **> 0** ta'uu qaba!), Range = ℝ, x-intercept = (1, 0), **VA: x = 0**.\n  - **Fakkeenya Moojulii (Fuula 93–94)**: f(x) = 1 + log₃(x - 2) ➔ **Dom = (2, ∞)**, **VA: x = 2**, x-intercept: log₃(x - 2) = -1 ⇒ x - 2 = 1/3 ⇒ **x = 7/3**!\n  - **Fakkeenya Gilgaala 3 Q20e**: log₅(log₃ 243) = log₅(log₃ 3⁵) = log₅(5) = **1**!",
+            "am": "• **ኤክስፖ넨ሻል (y = bˣ) እና ሎጋሪዝም (y = log_b x)**፦\n  - **bˣ**፦ Dom = ℝ፣ Range = (0, ∞)፣ y-intercept = (0, 1)፣ **HA: y = 0** (b > 1 = እድገት፤ 0 < b < 1 = መቀነስ)።\n  - **log_b(x)**፦ Dom = **(0, ∞)** (በlog ውስጥ ያለው ነገር ምንጊዜም **> 0** መሆን አለበት!)፣ Range = ℝ፣ x-intercept = (1, 0)፣ **VA: x = 0**።\n  - **የሞጁሉ ምሳሌ (ገጽ 93–94)**፦ f(x) = 1 + log₃(x - 2) ➔ **Dom = (2, ∞)**፣ **VA: x = 2**፣ x-intercept፦ log₃(x - 2) = -1 ⇒ x - 2 = 1/3 ⇒ **x = 7/3**!\n  - **የመልመጃ 3 ጥያቄ 20e**፦ log₅(log₃ 243) = log₅(log₃ 3⁵) = log₅(5) = **1**!"
+          },
+          {
+            "badge": "🌊 3.5.3 Trigonometric Functions & 3.5.4 Hyperbolic Functions (sinh x, cosh x)",
+            "en": "• **Trigonometric Functions (Periodic — Page 96–101):**\n  - **Basic Periods:** Period of **sin x, cos x, csc x, sec x** is **2π**; Period of **tan x and cot x** is **π**.\n  - **For y = A sin(Bx) or y = A cos(Bx):**\n    • **Amplitude:** **|A| = ½[max f(x) - min f(x)]**.\n    • **Period:** **p = 2π / |B|**.\n    • **Frequency** (number of complete cycles in an interval of length 2π): **f = 2π / p = |B|**! (e.g., for **y = sin(2x)**, Amplitude = **1**, Period = **π**, and Frequency = **2**!).\n  - **Domains:** Dom(sin x) = Dom(cos x) = ℝ; Dom(tan x) = Dom(sec x) = **{x : x ≠ π/2 + nπ}**; Dom(cot x) = Dom(csc x) = **{x : x ≠ nπ}**.\n• **Hyperbolic Functions (NOT Periodic! — Page 102–105):**\n  - **1. Hyperbolic Sine ('cinch x'):**\n    $$\\sinh x = \\frac{e^x - e^{-x}}{2}$$\n    • **Odd function** (sinh(-x) = -sinh x, symmetric about the origin, passes through **(0, 0)**); **Domain = ℝ, Range = ℝ**.\n  - **2. Hyperbolic Cosine ('kosh x'):**\n    $$\\cosh x = \\frac{e^x + e^{-x}}{2}$$\n    • **Even function** (cosh(-x) = cosh x, symmetric about the y-axis, y-intercept **(0, 1)**); **Domain = ℝ, Range = [1, ∞)**; and **cosh x > sinh x** for all x ∈ ℝ (since e⁻ˣ > 0)!\n  - **3. Other 4 Hyperbolic Functions:** tanh x = sinh x / cosh x (Dom = ℝ); coth x = cosh x / sinh x (Dom = ℝ \\ {0}); sech x = 1 / cosh x (Dom = ℝ); csch x = 1 / sinh x (Dom = ℝ \\ {0}).\n  - **5 Core Hyperbolic Identities (Page 105):**\n    1. **cosh²x - sinh²x = 1** *(Notice the minus sign!)*\n    2. **1 - tanh²x = sech²x**\n    3. **coth²x - 1 = csch²x**\n    4. **sinh(x ± y) = sinh x cosh y ± cosh x sinh y**\n    5. **cosh(x ± y) = cosh x cosh y ± sinh x sinh y**",
+            "om": "• **Trigonometric Functions (y = A sin(Bx))**:\n  - **Amplitude** = **|A|** | **Period** = **2π / |B|** | **Frequency** (cycles in 2π) = **|B|** (Fkn: y = sin(2x) ➔ Amplitude = 1, Period = π, Frequency = 2!).\n• **Hyperbolic Functions (Periodic MITI! — Fuula 102–105)**:\n  - **sinh x = (eˣ - e⁻ˣ) / 2**: **Odd function**, (0, 0) keessa darba, Dom = ℝ, **Range = ℝ**.\n  - **cosh x = (eˣ + e⁻ˣ) / 2**: **Even function**, y-intercept = (0, 1), Dom = ℝ, **Range = [1, ∞)**; yeroo hunda **cosh x > sinh x**!\n  - **Identities Ijoo**: **cosh²x - sinh²x = 1**, **1 - tanh²x = sech²x**, fi **coth²x - 1 = csch²x**!",
+            "am": "• **ትሪጎኖሜትሪክ ፈንክሽኖች (y = A sin(Bx))**፦\n  - **Amplitude** = **|A|** | **Period** = **2π / |B|** | **Frequency** (በ2π ውስጥ ያለው ዙር ብዛት) = **|B|** (ምሳሌ፦ ለy = sin(2x) ➔ Amplitude = 1, Period = π, Frequency = 2!)።\n• **ሃይፐርቦሊክ ፈንክሽኖች (Periodic አይደሉም! — ገጽ 102–105)**፦\n  - **sinh x = (eˣ - e⁻ˣ) / 2**፦ **Odd function**፣ በ(0, 0) ያልፋል፣ Dom = ℝ፣ **Range = ℝ**።\n  - **cosh x = (eˣ + e⁻ˣ) / 2**፦ **Even function**፣ y-intercept = (0, 1)፣ Dom = ℝ፣ **Range = [1, ∞)**፤ ምንጊዜም **cosh x > sinh x**!\n  - **ዋና ዋና እኩልነቶች**፦ **cosh²x - sinh²x = 1**፣ **1 - tanh²x = sech²x** እና **coth²x - 1 = csch²x**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Exercise 3 Q25, Page 107): How do you find the inverse of **f(x) = sinh x = (eˣ - e⁻ˣ)/2**?\nLet y = (eˣ - e⁻ˣ)/2 ⇒ 2y = eˣ - 1/eˣ ⇒ (eˣ)² - 2y(eˣ) - 1 = 0. By the quadratic formula for eˣ > 0, eˣ = y + √(y² + 1) ⇒ x = ln(y + √(y² + 1)), so **f⁻¹(x) = sinh⁻¹(x) = ln(x + √(x² + 1))**!",
+          "om": "🦅 Furtuu Qormaataa (Gilgaala 3 Q25): Inverse **f(x) = (eˣ - e⁻ˣ)/2 = sinh x** eenyu? **f⁻¹(x) = ln(x + √(x² + 1))**!",
+          "am": "🦅 የፈተና ቁልፍ (መልመጃ 3 Q25)፦ የ**f(x) = (eˣ - e⁻ˣ)/2 = sinh x** ተገላቢጦሽ (inverse) ማን ነው? **f⁻¹(x) = ln(x + √(x² + 1))**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "math_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'Like sine and cosine, the hyperbolic functions sinh x and cosh x are periodic functions with period 2π, and cosh²x + sinh²x = 1.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Akkuma sin x fi cos x, fankishinoonni sinh x fi cosh x periodic dha, akkasumas cosh²x + sinh²x = 1 dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ልክ እንደ sin x እና cos x፣ ሃይፐርቦሊክ ፈንክሽኖቹ sinh x እና cosh x ፔሪዮዲክ (periodic) ናቸው፤ እንዲሁም cosh²x + sinh²x = 1 ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Page 102 explicitly states: *'In contrast to sine and cosine, the hyperbolic functions are NOT periodic!'* And the fundamental hyperbolic identity has a **MINUS sign**: **cosh²x - sinh²x = 1** (whereas cosh²x + sinh²x = cosh(2x))!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): Fuulli 102 ifatti: *'Hyperbolic functions periodic MITI!'* jedha. Akkasumas foormulaan isaa mallattoo HIR'ISUU (-) qaba: **cosh²x - sinh²x = 1**!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ በገጽ 102 ላይ በግልጽ እንደተቀመጠው ሃይፐርቦሊክ ፈንክሽኖች **Periodic አይደሉም**! እንዲሁም ቀመሩ የመቀነስ ምልክት (-) አለው፦ **cosh²x - sinh²x = 1**!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Domain of Composition, Inverse & Hyperbolic Value",
+        "prompt": {
+          "en": "(1) If f(x) = 3x² - 4x + 2 and g(x) = √(x + 5) (Source 557 Workout Q3), find Dom(f + g) and (f ∘ g)(x). (2) Find the inverse of f(x) = eˣ + 1. (3) Evaluate tanh(2 ln 3).",
+          "om": "(1) Yoo f(x) = 3x² - 4x + 2 fi g(x) = √(x + 5) ta'e (Source 557 Q3), Dom(f + g) fi (f ∘ g)(x) barbaadi. (2) Inverse f(x) = eˣ + 1 barbaadi. (3) tanh(2 ln 3) herregi.",
+          "am": "(1) f(x) = 3x² - 4x + 2 እና g(x) = √(x + 5) ቢሆኑ (Source 557 Q3)፣ Dom(f + g) እና (f ∘ g)(x) ፈልግ። (2) የf(x) = eˣ + 1 ተገላቢጦሽ ፈልግ። (3) tanh(2 ln 3) አስላ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) Dom(f + g) = ℝ ∩ [-5, ∞) = **[-5, ∞)**; and (f ∘ g)(x) = 3(√(x + 5))² - 4√(x + 5) + 2 = **3x + 17 - 4√(x + 5)** (for x ≥ -5).\n(2) **f⁻¹(x) = ln(x - 1)**.\n(3) Let u = 2 ln 3 = ln 9, so eᵘ = 9 and e⁻ᵘ = 1/9. Thus tanh(ln 9) = (9 - 1/9) / (9 + 1/9) = (80/9) / (82/9) = **40/41**!",
+          "om": "✅ (1) Dom(f + g) = **[-5, ∞)**; (f ∘ g)(x) = **3x + 17 - 4√(x + 5)**.\n(2) **f⁻¹(x) = ln(x - 1)**.\n(3) u = ln 9 ⇒ eᵘ = 9, e⁻ᵘ = 1/9 ⇒ tanh(ln 9) = (9 - 1/9)/(9 + 1/9) = **40/41**!",
+          "am": "✅ (1) Dom(f + g) = **[-5, ∞)**፤ (f ∘ g)(x) = **3x + 17 - 4√(x + 5)**።\n(2) **f⁻¹(x) = ln(x - 1)**።\n(3) u = ln 9 ⇒ eᵘ = 9, e⁻ᵘ = 1/9 ⇒ tanh(ln 9) = (9 - 1/9)/(9 + 1/9) = **40/41**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

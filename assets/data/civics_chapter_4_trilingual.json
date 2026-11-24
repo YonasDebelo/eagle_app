@@ -1,0 +1,262 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "MCED 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Constitution, Democracy and Human Rights",
+      "om": "Boqonnaa 4: Heera Mootummaa, Demokraasii fi Mirga Namoomaa",
+      "am": "ምዕራፍ 4፡ ሕገ-መንግሥት፣ ዲሞክራሲ እና ሰብዓዊ መብቶች"
+    },
+    "mission": {
+      "en": "Master the Peculiar Features of a Constitution (Supremacy, Permanence, Generality), Constitutionalism vs. Nominal Constitutions, the Chronology of the 4 Ethiopian Written Constitutions (1931, 1955, 1987, 1995 FDRE), Core Principles of Modern Democracy (Majority Rule + Minority Rights, Popular Sovereignty Article 8), Democratization Actors, Karel Vasak's 3 Generations of Human Rights, and Public Emergency Derogations vs. Non-Derogable Human Rights.",
+      "om": "Amaloota Heera Mootummaa (Olaantummaa, Dhaabbatummaa, Waliigalummaa), Constitutionalism, Seenaa Heerota Itoophiyaa 4n (1931, 1955, 1987, 1995 FDRE), Qajeeltoowwan Demokraasii Ammayyaa, Dhaloota Mirga Namoomaa Karel Vasak 3n, fi Mirgoota Gonkumaa Hin Mulqamne (Non-Derogable Rights) sirriitti hubadhu.",
+      "am": "የሕገ-መንግሥት ልዩ ባህርያትን (የበላይነት፣ ቋሚነት፣ አጠቃላይነት)፣ Constitutionalismን፣ 4ቱን የኢትዮጵያ የጽሑፍ ሕገ-መንግሥታት (1923፣ 1948፣ 1979፣ 1987 ኢፌዴሪ)፣ የዘመናዊ ዲሞክራሲ መርሆዎችን፣ 3ቱን የካሬል ቫሳክ የሰብዓዊ መብት ትውልዶች እና በማናቸውም ሁኔታ የማይጣሱ መብቶችን (Non-Derogable Rights) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 is the crowning module of Moral & Citizenship Education on the Haramaya Final Exam! Exam priorities include: (1) Having a written constitution does NOT equal constitutionalism—nominal constitutions lack constitutionalism; (2) Ethiopia has had 4 written constitutions: 1931 (1st written), 1955 (prompted by Eritrea federation), 1987 (1st to officially separate state and religion), and 1995 (Article 8: Popular Sovereignty rests in Nations, Nationalities and Peoples); (3) Karel Vasak's 3 Generations: 1st Gen = Liberty, 2nd Gen = Equality, 3rd Gen = Solidarity; and (4) Non-derogable rights (Right to life, prohibition of torture, freedom from slavery, freedom of thought/religion, non-retroactivity) can NEVER be suspended during a state of emergency!",
+      "om": "Boqonnaan 4 qormaata Final HU irratti murteessaadha! (1) Heera qabaachuun qofti Constitutionalism hin ta'u; (2) Itoophiyaan heerota barreeffamaa 4 qabdi: 1931 (isa jalqabaa), 1955 (federeeshinii Eertiraaf), 1987 (Dargii: amantii fi mootummaa adda baase), 1995 (Heera FDRE: Abbaa aangoo uummata); (3) Dhaloota mirga namoomaa Karel Vasak 3n; fi (4) Mirgoonni Labsii Yeroo Muddamaa keessatti illee hin dhorkamne (Non-derogable: lubbuun jiraachuu, reebicha dhabuu, garbummaa dhabuu, amantii/sammuu bilisaa)!",
+      "am": "ምዕራፍ 4 በሐረማያ ፋይናል ፈተና ላይ ወሳኝ ነው! (1) ሕገ-መንግሥት መኖር ብቻውን Constitutionalismን አያረጋግጥም፤ (2) ኢትዮጵያ 4 የጽሑፍ ሕገ-መንግሥታት አሏት፦ 1923 (የመጀመሪያው የጽሑፍ)፣ 1948 (የኤርትራ ፌዴሬሽን ምክንያት)፣ 1979 (ደርግ፡ መንግሥትና ሃይማኖትን ለመጀመሪያ ጊዜ የለየ)፣ 1987 (ኢፌዴሪ፡ አንቀጽ 8 የሕዝቦች ሉዓላዊነት)፤ (3) 3ቱ የካሬል ቫሳክ የሰብዓዊ መብት ትውልዶች፤ እና (4) በድንገተኛ ጊዜ አዋጅ እንኳን የማይገፈፉ መብቶች (ሕይወት፣ ከግርፋትና ባርነት ነፃ መሆን፣ የሕሊና/ሃይማኖት ነፃነት)!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "📜",
+        "title_en": "1. Constitution Defined, Peculiar Features (Supremacy, Generality, Permanence) & Classifications",
+        "title_om": "1. Hiika Heeraa, Amaloota Bu'uuraa (Olaantummaa, Dhaabbatummaa) fi Ramaddii Heerotaa",
+        "title_am": "1. የሕገ-መንግሥት ትርጉም፣ ልዩ ባህርያት (የበላይነት፣ አጠቃላይነት፣ ቋሚነት) እና ምደባዎች"
+      },
+      {
+        "icon": "🇪🇹",
+        "title_en": "2. Ethiopian Constitutional Evolution (1931, 1955, 1987 PDRE & 1995 FDRE Popular Sovereignty)",
+        "title_om": "2. Seenaa Heerota Itoophiyaa (1931, 1955, 1987 Dargii fi 1995 FDRE)",
+        "title_am": "2. የኢትዮጵያ ሕገ-መንግሥታት ታሪክ (1923፣ 1948፣ 1979 ደርግ እና 1987 ኢፌዴሪ)"
+      },
+      {
+        "icon": "🗳️",
+        "title_en": "3. Principles of Modern Democracy (Majority Rule + Minority Rights) & Democratization Actors",
+        "title_om": "3. Qajeeltoowwan Demokraasii Ammayyaa fi Qaamolee Ce'umsa Demokraasii",
+        "title_am": "3. የዘመናዊ ዲሞክራሲ መርሆዎች (የአብላጫ ድምፅና የአናሳ መብቶች) እና የዴሞክራሲ ግንባታ ተዋናዮች"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "4. Human Rights: Karel Vasak's 3 Generations, Derogation in Emergencies & Non-Derogable Rights",
+        "title_om": "4. Mirga Namoomaa: Dhaloota 3n Karel Vasak, Labsii Yeroo Muddamaa fi Mirgoota Hin Mulqamne",
+        "title_am": "4. ሰብዓዊ መብቶች፦ 3ቱ የካሬል ቫሳክ ትውልዶች፣ የድንገተኛ ጊዜ ገደቦች እና የማይጣሱ መብቶች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Final Exam Q8 & T/F Q6!)",
+      "question": {
+        "en": "Part 1 (HU Final Exam Q8, Source 1329): Which Ethiopian constitution was the first in the nation's history to officially separate state and religion?\nPart 2 (HU Final Exam T/F Q6, Source 1327): True or False: During a constitutionally declared state of emergency, all human rights without exception can be legally suspended by executive derogation.",
+        "om": "Kutaa 1 (Qormaata Final HU Q8): Heerota Itoophiyaa keessaa mootummaa fi amantii ifatti kan addaan baase isa kam?\nKutaa 2 (Qormaata Final HU T/F Q6): Dhugaa moo Soba: Yeroo labsii yeroo muddamaatti mirgoonni namoomaa hundi osoo hin hafne dhorkamuu danda'u.",
+        "am": "ክፍል 1 (የሐረማያ ፋይናል ፈተና Q8)፦ በኢትዮጵያ ታሪክ ለመጀመሪያ ጊዜ መንግሥትና ሃይማኖትን በግልጽ የለየው የትኛው ሕገ-መንግሥት ነው?\nክፍል 2 (የሐረማያ ፋይናል ፈተና T/F Q6)፦ እውነት ወይም ሐሰት፦ በድንገተኛ ጊዜ አዋጅ ወቅት ሁሉም ሰብዓዊ መብቶች ያለምንም ልዩነት ሊታገዱ ይችላሉ።"
+      },
+      "options": [
+        "A) Part 1: The 1987 PDRE (Derg) Constitution; Part 2: FALSE (certain core rights—right to life, freedom from torture, freedom from slavery, and freedom of thought/religion—are strictly non-derogable!).",
+        "B) Part 1: The 1931 Constitution; Part 2: True.",
+        "C) Part 1: The 1955 Revised Constitution; Part 2: True.",
+        "D) Part 1: The Fetha Negest; Part 2: False."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A!\n1. **HU Final Exam Q8 (Source 1329):** The **1987 Constitution of the People's Democratic Republic of Ethiopia (PDRE)** was the first constitution to officially establish a secular socialist state, legally separating state and religion for the first time in Ethiopian history!\n2. **HU Final Exam T/F Q6 (Source 1327):** **FALSE**! Even under maximum national security crises, **Non-Derogable Rights** (Right to Life, freedom from torture and degrading treatment, prohibition of slavery/servitude, freedom of thought/conscience/religion, and non-retroactivity of criminal law under FDRE Art. 93(4)) CAN NEVER be suspended!",
+        "om": "✅ Deebii Sirrii: A!\n1. **HU Final Exam Q8:** Heera Mootummaa Dargii **1987 (PDRE)** seenaa Itoophiyaa keessatti amantii fi mootummaa adda baasuun seera isa duraati!\n2. **HU Final Exam T/F Q6:** **SOBA (FALSE)**! Mirgoonni bu'uuraa akka lubbuun jiraachuu, reebicha dhabuu, fi garbummaa dhabuu labsii muddamaa keessattis gonkumaa hin dhorkaman!",
+        "am": "✅ ትክክለኛ መልስ፡ A!\n1. **የሐረማያ ፋይናል Q8፦** የ**1979 (1987 እ.ኤ.አ) የኢሕዲሪ (ደርግ) ሕገ-መንግሥት** በኢትዮጵያ ታሪክ ለመጀመሪያ ጊዜ መንግሥትና ሃይማኖትን በሕግ የለየ ሕገ-መንግሥት ነው!\n2. **የሐረማያ ፋይናል T/F Q6፦** **ሐሰት (FALSE)**! በአስቸኳይ ጊዜ አዋጅ ወቅት እንኳን የማይታገዱ የማይገፈፉ መብቶች (የሕይወት መብት፣ ከግርፋትና ኢሰብዓዊ አያያዝ ነፃ መሆን፣ ከባርነት ነፃ መሆን እና የሕሊና/ሃይማኖት ነፃነት) አሉ!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "civics_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Peculiar Features & Classifications of Constitutions",
+          "om": "Barnoota 1: Amaloota Addaa fi Ramaddii Heerota Mootummaa",
+          "am": "ትምህርት 1፡ የሕገ-መንግሥት ልዩ ባህርያት እና ምደባዎች"
+        },
+        "real_life_hook": {
+          "en": "📜 Why Is a Constitution Called the 'Mother of All Laws'? (Module Page 149–158 & HU Exam 1 Q12): Unlike ordinary parliamentary statutes that change with every political cycle, a constitution is the supreme legal framework of a sovereign nation. Any ordinary proclamation, regulation, or customary practice that contradicts the constitution is automatically null and void! Furthermore, having a constitution on paper does NOT guarantee Constitutionalism if the government violates the text at will!",
+          "om": "📜 Heera Mootummaa Maaliif 'Haadha Seera Hundaa' Jedhama? (Fuula 149–158): Seeronni biyya tokkoo hundi heera wajjin walsimuu qabu; seera heerichaan wal-dhabe gatii hin qabu! Heera qabaachuun qofti Constitutionalism hin ta'u yoo mootummaan seeraan hin bitamne!",
+          "am": "📜 ሕገ-መንግሥት ለምን 'የሕጎች ሁሉ እናት' ተባለ? (ገጽ 149–158)፦ ማንኛውም አዋጅ፣ ደንብ ወይም ልማድ ከሕገ-መንግሥቱ ጋር ከተጋጨ ዋጋ የለውም! በተጨማሪም በወረቀት ላይ ሕገ-መንግሥት መኖር ብቻውን ሕገ-መንግሥታዊ ሥርዓትን (Constitutionalism) አያረጋግጥም!"
+        },
+        "key_points": [
+          {
+            "badge": "📜 Peculiar Features & Classifications (Module Page 149–158)",
+            "en": "• **Peculiar Features:**\n  1. **Generality:** Provides broad principles and enduring structures, leaving fine administrative details to statutory law.\n  2. **Permanence:** Designed to stand the test of time across regimes and historical epochs.\n  3. **Supremacy:** Mother of all laws; occupies the pinnacle of the legal pyramid (FDRE Art. 9).\n• **Classifications:**\n  - *Written (Codified)* vs. *Unwritten (Uncodified, e.g. United Kingdom, New Zealand, Israel)*.\n  - *Rigid* (amendment requires special supermajority/referendum, e.g. USA, Ethiopia) vs. *Flexible* (ordinary simple majority in parliament, e.g. UK).\n  - *Effective* (governed strictly by constitutionalism) vs. *Nominal* (decorative paper constitution ignored by authoritarians).",
+            "om": "• **Amaloota Addaa:** Waliigalummaa (Generality), Dhaabbatummaa (Permanence), Olaantummaa (Supremacy).\n• **Ramaddii:** Barreeffamaa vs. Kan Hin Barreeffamin (UK), Jabaa/Rigid (fooyyessuun rakkisaa) vs. Lallaafaa/Flexible (UK), Hojii irra kan oolu (Effective) vs. Maqaa qofa (Nominal).",
+            "am": "• **ልዩ ባህርያት፦** አጠቃላይነት (Generality)፣ ቋሚነት (Permanence)፣ የበላይነት (Supremacy - የሕጎች ሁሉ እናት)።\n• **ምደባዎች፦** የተጻፈ እና ያልተጻፈ (እንግሊዝ)፤ ጠንካራ/Rigid (ለማሻሻል አስቸጋሪ) እና ልል/Flexible (እንግሊዝ)፤ ተፈጻሚ (Effective) እና የስም ብቻ (Nominal)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Does a country having a written formal constitution automatically prove that it practices constitutionalism? **NO (FALSE)!** A country may have a nominal constitution with zero constitutionalism (Page 158)!",
+          "om": "🦅 Furtuu Qormaataa: Heera barreeffamaa qabaachuun qofti Constitutionalism agarsiisaa? **LAKKI (SOBA)!** Heerri maqaa qofaa (nominal) jiraachuu danda'a!",
+          "am": "🦅 የፈተና ቁልፍ፦ የተጻፈ ሕገ-መንግሥት መኖር ብቻውን ሕገ-መንግሥታዊ ሥርዓት እንዳለ ያረጋግጣል? **አያረጋግጥም (ሐሰት)!** የስም ብቻ (nominal) ሕገ-መንግሥት ሊኖር ይችላል!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Evolution of Ethiopian Constitutions (1931, 1955, 1987 & 1995 FDRE)",
+          "om": "Barnoota 2: Seenaa Heerota Itoophiyaa 4n (1931, 1955, 1987 fi 1995 FDRE)",
+          "am": "ትምህርት 2፡ የኢትዮጵያ ሕገ-መንግሥታት ታሪክ (1923፣ 1948፣ 1979 እና 1987 ኢፌዴሪ)"
+        },
+        "real_life_hook": {
+          "en": "🇪🇹 From Imperial Absolutism to Federal Popular Sovereignty! (Module Page 158–168): Ethiopia is not without constitutional experience—it has had 4 written constitutions! The 1931 constitution formalized absolute imperial sovereignty. In 1955, the constitution was revised primarily to accommodate the federation of Eritrea with Ethiopia under UN Resolution 390A. In 1987, the Derg enacted the first constitution separating church and state. Finally, in 1995, the FDRE Constitution declared that ultimate sovereignty resides in the Nations, Nationalities and Peoples of Ethiopia!",
+          "om": "🇪🇹 Seenaa Heerota Itoophiyaa 4n (Fuula 158–168): Itoophiyaan seenaa heeraa barreeffamaa 4 qabdi: 1931 heera barreeffamaa isa jalqabaa; 1955 sababa federeeshinii Eertiraatiin kan fooyya'e; 1987 heera Dargii amantii fi mootummaa kan addaan baase; 1995 heera FDRE Keeyyata 8 abbaa aangoo Sabaa fi Sab-lammoota kan godhe!",
+          "am": "🇪🇹 ከንጉሣዊ ፍፁም ሥልጣን ወደ ፌዴራላዊ የሕዝቦች ሉዓላዊነት! (ገጽ 158–168)፦ ኢትዮጵያ 4 የጽሑፍ ሕገ-መንግሥታት አሏት፦ 1923 (የመጀመሪያው የጽሑፍ)፤ 1948 (የኤርትራ ከኢትዮጵያ ጋር በፌዴሬሽን መቀላቀል ምክንያት የተሻሻለ)፤ 1979 (ደርግ፡ ሃይማኖትና መንግሥትን የለየ)፤ 1987 (ኢፌዴሪ፡ አንቀጽ 8 ሉዓላዊ ሥልጣን የብሔሮች፣ ብሔረሰቦችና ሕዝቦች መሆኑን ያወጀ)!"
+        },
+        "key_points": [
+          {
+            "badge": "🇪🇹 Chronology of the 4 Ethiopian Written Constitutions (HU Exam 1 Q8, T/F Q1, Q4)",
+            "en": "• **1931 Constitution:** First written constitution in Ethiopian history, introduced under Emperor Haile Selassie I; consolidated monarchical power.\n• **1955 Revised Constitution:** Prompted by the UN-sponsored federation of Eritrea with Ethiopia (1952); expanded nominal civil rights and established an elected Chamber of Deputies.\n• **1987 PDRE Constitution (Derg):** First constitution to officially proclaim Ethiopia as a secular socialist state, legally separating state and religion (HU Exam 1 Q8!).\n• **1995 FDRE Constitution:**\n  - Established an ethnic-based multinational federalism.\n  - **Article 8 (Popular Sovereignty):** Legitimate power emanates from the Nations, Nationalities, and Peoples of Ethiopia!\n  - Uniquely devotes nearly one-third of its provisions (Articles 13–44) to Human and Democratic Rights.",
+            "om": "• **Heera 1931:** Heera barreeffamaa isa duraa Itoophiyaa.\n• **Heera 1955:** Federeeshinii Eertiraa fi Itoophiyaa hordofee kan fooyya'e.\n• **Heera 1987 (Dargii):** Seenaa keessatti amantii fi mootummaa ifatti kan addaan baase isa duraa.\n• **Heera 1995 (FDRE):** Keeyyata 8 abbaa aangoo olaanaa Sabaa fi Sab-lammoota godhe!",
+            "am": "• **የ1923 ሕገ-መንግሥት፦** በኢትዮጵያ ታሪክ የመጀመሪያው የጽሑፍ ሕገ-መንግሥት።\n• **የ1948 የተሻሻለው ሕገ-መንግሥት፦** የኤርትራ ከኢትዮጵያ ጋር መዋሃድን ተከትሎ የተሻሻለ።\n• **የ1979 የኢሕዲሪ (ደርግ) ሕገ-መንግሥት፦** ለመጀመሪያ ጊዜ መንግሥትና ሃይማኖትን በሕግ የለየ።\n• **የ1987 የኢፌዴሪ ሕገ-መንግሥት፦** አንቀጽ 8 የሉዓላዊ ሥልጣን ባለቤቶች የኢትዮጵያ ብሔሮች፣ ብሔረሰቦችና ሕዝቦች መሆናቸውን ያወጀ!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If an exam asks: 'What prompted the revision of the 1931 Ethiopian Constitution in 1955?' Answer immediately: **The federation of Eritrea with Ethiopia under UN auspices!**",
+          "om": "🦅 Furtuu Qormaataa: Heera 1931 gara 1955tti akka fooyya'u kan taasise: **Federeeshinii Eertiraa fi Itoophiyaa** ti!",
+          "am": "🦅 የፈተና ቁልፍ፦ የ1923ቱ ሕገ-መንግሥት በ1948 እንዲሻሻል ያደረገው ምክንያት፡ **የኤርትራ ከኢትዮጵያ ጋር በፌዴሬሽን መተሳሰር** ነው!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Principles of Modern Democracy & Democratization Actors",
+          "om": "Barnoota 3: Qajeeltoowwan Demokraasii fi Qaamolee Ce'umsa Demokraasii",
+          "am": "ትምህርት 3፡ የዘመናዊ ዲሞክራሲ መርሆዎች እና የዴሞክራሲ ግንባታ ተዋናዮች"
+        },
+        "real_life_hook": {
+          "en": "🗳️ Does Democracy Mean the Majority Can Do Whatever It Wants? (Module Page 168–176 & HU Exam 1 Q17, Q19): NO! True modern constitutional democracy is based on two inseparable pillars: Majority Rule AND Protection of Minority Rights! If a majority votes to strip a minority of their life, religion, or property, it is tyranny, not democracy! Furthermore, individual liberty is always bounded by the rule of law—liberty never means absolute license!",
+          "om": "🗳️ Demokraasiin Jechuun Garri Caalu Wanta Barbaade Raawwachuu Danda'aa? (Fuula 168–176): Lakki! Demokraasiin qajeeltoowwan lama qaba: Sagalee Caalmaa (Majority Rule) fi Kabaja Mirga Muraasaa (Minority Rights)! Walabummaan daangaa seeraa qaba malee wanta namaaf tole hunda gochuu miti!",
+          "am": "🗳️ ዲሞክራሲ ማለት አብላጫው የፈለገውን ማድረግ ይችላል ማለት ነው? (ገጽ 168–176)፦ አይደለም! ዘመናዊ ዲሞክራሲ በአብላጫ ድምፅ ውሳኔ (Majority Rule) እና በአናሳ መብቶች ጥበቃ (Minority Rights) ላይ የቆመ ነው! እንዲሁም የግል ነፃነት በሕግ የተገደበ እንጂ ፍጹም ፍቃደኝነት አይደለም!"
+        },
+        "key_points": [
+          {
+            "badge": "🗳️ Core Democratic Principles & Democratization Actors (Page 168–176)",
+            "en": "• **Core Principles of Democracy:**\n  1. **Popular Sovereignty:** Supreme power resides in the people.\n  2. **Majority Rule & Minority Rights:** Decisions made by majority, but minority rights (speech, religion, culture) can NEVER be voted away.\n  3. **Periodic Competitive Elections:** Free and fair elections held at designated constitutional intervals (e.g., 5-year cycles in Ethiopia).\n  4. **Separation of Powers & Rule of Law:** Division between Legislative (law-making), Executive (law-enforcing), and Judiciary (law-interpreting).\n• **Democratization Actors (HU Exam 1 Fill-in Q3):**\n  - The transition process from authoritarianism to democratic governance.\n  - 3 Key Institutional Actors: (1) Political Parties, (2) Free & Independent Media, and (3) Civic Society Organizations (CSOs).",
+            "om": "• **Qajeeltoowwan Demokraasii:** Aangoo Uummataa, Sagalee Caalmaa fi Eegumsa Mirga Muraasaa, Qoodiinsa Aangoo (Seera Baastuu, Raawwachiistuu, fi Seera Hiiktuu).\n• **Qaamolee Ce'umsa Demokraasii:** Paartilee Siyaasaa, Miidiyaa Walabaa, fi Dhaabbilee Hawaasa Siiviikii (CSOs).",
+            "am": "• **የዲሞክራሲ መርሆዎች፦** የሕዝብ ሉዓላዊነት፣ የአብላጫ ድምፅና የአናሳ መብቶች ጥበቃ፣ ወቅታዊና ተአማኒ ምርጫ (በየ5 ዓመቱ)፣ የሥልጣን ክፍፍል (ሕግ አውጪ፣ ሕግ አስፈጻሚ፣ ሕግ ተርጓሚ)።\n• **የዴሞክራሲ ግንባታ ተዋናዮች፦** የፖለቲካ ፓርቲዎች፣ ነፃ ሚዲያ እና የሲቪል ማኅበረሰብ ድርጅቶች (CSOs)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If asked: 'Who are the primary institutional actors in the process of democratization?' Answer: **Political Parties, Independent Media, and Civic Society Organizations!**",
+          "om": "🦅 Furtuu Qormaataa: Qaamolee ce'umsa demokraasii: **Paartilee Siyaasaa, Miidiyaa Walabaa, fi Dhaabbilee Siiviikii!**",
+          "am": "🦅 የፈተና ቁልፍ፦ የዴሞክራሲ ግንባታ ቁልፍ ተዋናዮች፡ **የፖለቲካ ፓርቲዎች፣ ነፃ ሚዲያ እና የሲቪል ማኅበራት!**"
+        }
+      },
+      {
+        "lesson_id": "civics_ch4_l4",
+        "title": {
+          "en": "Lesson 4: Karel Vasak's 3 Generations of HR & Non-Derogable Rights",
+          "om": "Barnoota 4: Dhaloota Mirga Namoomaa 3n Karel Vasak fi Mirgoota Hin Mulqamne",
+          "am": "ትምህርት 4፡ 3ቱ የካሬል ቫሳክ የሰብዓዊ መብት ትውልዶች እና በማናቸውም ሁኔታ የማይጣሱ መብቶች"
+        },
+        "real_life_hook": {
+          "en": "⚖️ Which Human Rights Can Never Be Suspended Even in War? (Module Page 184–190 & HU Exam 1 Q14, T/F Q2, Q6): In 1979, Czech-French jurist Karel Vasak categorized human rights into 3 generations inspired by the French Revolution motto: Liberty, Equality, and Fraternity! While states may temporarily suspend ('derogate') certain civil liberties during public emergencies to save the nation, **Non-Derogable Rights**—such as the right to life and freedom from torture—can NEVER be suspended under any circumstance!",
+          "om": "⚖️ Waraana Keessattis Mirgoonni Hin Mulqamne Kamfa'i? (Fuula 184–190): Karel Vasak mirgoota namoomaa dhaloota 3tti qoode: Liberty (Bilisummaa), Equality (Qixxummaa), fi Fraternity (Obbolummaa)! Yeroo muddamaatti mootummaan mirgoota tokko tokko daangessuu danda'us, mirgoonni tokko tokko (Non-derogable) gonkumaa hin tuqaman!",
+          "am": "⚖️ በጦርነት ጊዜ እንኳን የማይታገዱ ሰብዓዊ መብቶች የትኞቹ ናቸው? (ገጽ 184–190)፦ ካሬል ቫሳክ ሰብዓዊ መብቶችን በ3 ትውልድ ከፍሏቸዋል፦ ነፃነት (Liberty)፣ እኩልነት (Equality) እና ወንድማማችነት (Fraternity)! መንግሥታት በአስቸኳይ ጊዜ አዋጅ ወቅት አንዳንድ መብቶችን ሊገድቡ (derogate) ቢችሉም፣ የማይገፈፉ መብቶች (Non-derogable rights) ግን በማናቸውም ሁኔታ አይታገዱም!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ Karel Vasak's 3 Generations & Non-Derogable Rights (Page 184–190)",
+            "en": "• **Karel Vasak's 3 Generations of Human Rights:**\n  1. **First-Generation (Liberty / Civil & Political Rights):** Negative rights shielding citizens from state tyranny (Right to life, liberty, fair trial, freedom of speech, assembly).\n  2. **Second-Generation (Equality / Socio-Economic & Cultural Rights):** Positive rights requiring state resource investment (Right to work, education, healthcare, fair wages, housing).\n  3. **Third-Generation (Fraternity / Solidarity Rights):** Collective group rights (Right to development, self-determination, clean environment, and peace).\n• **Derogation vs. Non-Derogable Rights (FDRE Art. 93(4)):**\n  - *Derogation:* Temporary suspension of specific rights during declared national emergencies.\n  - *Strictly Non-Derogable Human Rights (CAN NEVER BE SUSPENDED):*\n    1. Right to life (freedom from arbitrary killing).\n    2. Freedom from torture, cruel, inhuman, or degrading punishment.\n    3. Freedom from slavery or servitude.\n    4. Freedom of thought, conscience, and religion.\n    5. Prohibition against retroactive criminal law (*nulla poena sine lege*).",
+            "om": "• **Dhaloota Mirgoota Namoomaa 3n:**\n  1. **1st Gen (Liberty):** Mirga Siyaasaa fi Siivilii (lubbuu, yaada bilisaa, wal-ga'ii).\n  2. **2nd Gen (Equality):** Mirga Diinagdee fi Hawaasummaa (hojii, barumsa, yaala).\n  3. **3rd Gen (Fraternity):** Mirga Gamtaa (nageenya, misooma, qulqullina naannoo).\n• **Mirgoota Hin Dhorkamne (Non-Derogable):** Lubbuun jiraachuu, reebicha/gidiraa dhabuu, garbummaa dhabuu, amantii/sammuu bilisaa, fi seera duubatti deebi'uun adabamuu dhabuu.",
+            "am": "• **3ቱ የሰብዓዊ መብት ትውልዶች፦**\n  1. **1ኛ ትውልድ (ነፃነት/ሲቪልና ፖለቲካ)፦** የሕይወት፣ የነፃነት፣ የፍትሐዊ ፍርድ፣ የንግግርና የመሰብሰብ መብቶች።\n  2. **2ኛ ትውልድ (እኩልነት/ኢኮኖሚና ማኅበራዊ)፦** የሥራ፣ የትምህርት፣ የጤና እና የፍትሐዊ ክፍያ መብቶች።\n  3. **3ኛ ትውልድ (ወንድማማችነት/አንድነት)፦** የጋራ መብቶች (የልማት፣ የአካባቢ ጥበቃና የሰላም መብት)።\n• **በፍጹም የማይገፈፉ መብቶች (Non-Derogable)፦** የሕይወት መብት፣ ከግርፋትና ኢሰብዓዊ አያያዝ ነፃ መሆን፣ ከባርነት ነፃ መሆን፣ የሕሊናና ሃይማኖት ነፃነት፣ እና የሕግ ወደኋላ ያለመመለስ መርህ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: If an exam question asks: 'Which human right is classified as a second-generation socio-economic right?' Answer: **The right to work, fair wages, education, or healthcare!** (HU Final Exam T/F Q2)",
+          "om": "🦅 Furtuu Qormaataa: Mirga dhaloota 2ffaa (socio-economic) isa kam: **Mirga hojii argachuu, barachuu, fi yaalamuu!**",
+          "am": "🦅 የፈተና ቁልፍ፦ ከሁለተኛ ትውልድ ማኅበራዊና ኢኮኖሚያዊ መብቶች የሚመደበው የትኛው ነው ከተባለ፡ **የሥራ የማግኘት፣ የመማር ወይም የሕክምና መብት!**"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "civics_ch4_m1",
+        "claim": {
+          "en": "Myth #1: Having a written formal constitution automatically proves that a nation practices constitutionalism and democracy.",
+          "om": "Hubannoo Dogoggoraa #1: Heera barreeffamaa qabaachuun qofti biyyi tokko constitutionalism fi demokraasii qabaachuu ishee mirkaneessa.",
+          "am": "የተሳሳተ ግንዛቤ #1፡ የተጻፈ ሕገ-መንግሥት መኖር ብቻውን አንድ አገር ሕገ-መንግሥታዊ ሥርዓትን (constitutionalism) እና ዴሞክራሲን እንደሚከተል ያረጋግጣል።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 158 of the module highlights that having a constitution on paper does NOT equal constitutionalism! Authoritarian regimes often adopt \"nominal constitutions\" as decorative legal facades while ruling with absolute, unchecked executive power.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 158 heera qabaachuun constitutionalism akka hin taane ifatti ibsa! Mootummoonni abbaa-irree heera maqaa qofaa (nominal constitution) qabaachuu danda'u garuu aangoo daangaa hin qabneen bulchu.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የሞጁሉ ገጽ 158 በግልጽ እንደሚያስቀምጠው በወረቀት ላይ ሕገ-መንግሥት መኖር constitutionalism አይደለም! አምባገነን መንግሥታት ለይስሙላ የጽሑፍ ሕገ-መንግሥት (nominal constitution) ይዘው ያልተገደበ አምባገነናዊ ሥልጣን ሊያንቀሳቅሱ ይችላሉ።"
+        }
+      },
+      {
+        "id": "civics_ch4_m2",
+        "claim": {
+          "en": "Myth #2: During a constitutionally declared State of Emergency, all human rights without exception can be legally suspended by executive derogation.",
+          "om": "Hubannoo Dogoggoraa #2: Yeroo labsii yeroo muddamaatti mirgoonni namoomaa hundi osoo hin hafne dhorkamuu danda'u.",
+          "am": "የተሳሳተ ግንዛቤ #2፡ በአስቸኳይ ጊዜ አዋጅ ወቅት ሁሉም ሰብዓዊ መብቶች ያለምንም ልዩነት በሕግ ሊታገዱ (derogate) ይችላሉ።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Under FDRE Constitution Article 93(4) and international human rights law, core Non-Derogable Rights can NEVER be suspended under any emergency: Right to life, freedom from torture, freedom from slavery, and freedom of thought/religion!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Heera FDRE Keeyyata 93(4) jalatti mirgoonni hin mulqamne (non-derogable rights) akka lubbuun jiraachuu, reebicha dhabuu, garbummaa dhabuu fi amantii bilisaa labsii yeroo muddamaa keessattis gonkumaa hin dhorkaman!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በኢፌዴሪ ሕገ-መንግሥት አንቀጽ 93(4) መሠረት በማናቸውም ሁኔታ የማይገፈፉ መብቶች (non-derogable rights) ለምሳሌ የሕይወት መብት፣ ከግርፋትና ባርነት ነፃ መሆን፣ እና የሕሊና/ሃይማኖት ነፃነት በድንገተኛ ጊዜ አዋጅም ቢሆን በፍጹም ሊታገዱ አይችሉም!"
+        }
+      },
+      {
+        "id": "civics_ch4_m3",
+        "claim": {
+          "en": "Myth #3: Second-generation human rights (socio-economic rights like education and healthcare) are negative rights requiring the state to merely refrain from interference.",
+          "om": "Hubannoo Dogoggoraa #3: Mirgoonni dhaloota lammaffaa (mirga dinagdee fi hawaasummaa) mirgoota negative mootummaan gidduu akka hin seenne qofa gaafatanidha.",
+          "am": "የተሳሳተ ግንዛቤ #3፡ ሁለተኛ ትውልድ ሰብዓዊ መብቶች (የትምህርትና የጤና ማኅበራዊ መብቶች) መንግሥት ጣልቃ እንዳይገባ ብቻ የሚከለክሉ አሉታዊ (negative) መብቶች ናቸው።"
+        },
+        "correct_verdict": false,
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): First-generation civil and political rights are negative rights (shielding against state interference). Second-generation socio-economic rights are POSITIVE rights that require the state to proactively invest resources and build schools, clinics, and social security!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Mirgoonni 1st generation negative rights yoo ta'an, mirgoonni 2nd generation socio-economic garuu positive rights dha—mootummaan baajata ramadee mana barumsaa, fayyaa fi hojii babal'isuu qaba!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ የመጀመሪያው ትውልድ መብቶች negative ሲሆኑ፣ የሁለተኛ ትውልድ ማኅበራዊና ኢኮኖሚያዊ መብቶች ግን መንግሥት ሀብት መድቦ ትምህርት ቤቶችንና ሆስፒታሎችን እንዲገነባ የሚያስገድዱ አዎንታዊ (positive rights) ናቸው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Level 1: Quick Recall (Features, Constitutions & Generations)",
+        "can_skip": true,
+        "prompt": {
+          "en": "(1) List the 3 peculiar features of a constitution. (2) Name the 4 Ethiopian written constitutions and state what prompted the 1955 revision. (3) State Karel Vasak's 3 generations of human rights.",
+          "om": "(1) Amaloota addaa heera mootummaa 3n eerii. (2) Heerota barreeffamaa Itoophiyaa 4n tarreessee, heera 1955 maaltu akka fooyyessise himi. (3) Dhaloota mirga namoomaa Karel Vasak 3n ibsi.",
+          "am": "(1) 3ቱን የሕገ-መንግሥት ልዩ ባህርያት ጥቀስ። (2) 4ቱን የኢትዮጵያ የጽሑፍ ሕገ-መንግሥታት ዘርዝረህ የ1948ቱ (1955) መሻሻል ምክንያት ምን እንደነበር ግለጽ። (3) 3ቱን የካሬል ቫሳክ የሰብዓዊ መብት ትውልዶች ጥቀስ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Generality, Permanence, and Supremacy** (mother of all laws).\n(2) **1931** (1st written), **1955** (prompted by the UN federation of Eritrea with Ethiopia), **1987 PDRE** (1st secular socialist constitution), and **1995 FDRE** (popular sovereignty in nations, nationalities, and peoples).\n(3) **1st Gen** = Liberty (Civil/Political), **2nd Gen** = Equality (Socio-Economic), **3rd Gen** = Solidarity/Fraternity (Development, Peace, Environment).",
+          "om": "✅ (1) **Generality, Permanence, fi Supremacy** (olaantummaa heeraa).\n(2) **1931** (isa jalqabaa), **1955** (federeeshinii Eertiraatiin kan dhufe), **1987 PDRE** (amantii fi mootummaa kan addaan baase), fi **1995 FDRE** (aangoo sabaa fi sab-lammootaa).\n(3) **1st Gen:** Liberty, **2nd Gen:** Equality, **3rd Gen:** Solidarity/Fraternity.",
+          "am": "✅ (1) **አጠቃላይነት (Generality)፣ ቋሚነት (Permanence) እና የበላይነት (Supremacy)**።\n(2) **1923** (የመጀመሪያው የጽሑፍ)፣ **1948** (የኤርትራ ከኢትዮጵያ ጋር በፌዴሬሽን መተሳሰር ምክንያት)፣ **1979** (ደርግ፡ መንግሥትና ሃይማኖትን የለየ)፣ እና **1987** (ኢፌዴሪ፡ የሕዝቦች ሉዓላዊነት)።\n(3) **1ኛ ትውልድ፦** ነፃነት (Liberty)፣ **2ኛ ትውልድ፦** እኩልነት (Equality)፣ **3ኛ ትውልድ፦** ወንድማማችነት/አንድነት (Solidarity)።"
+        }
+      },
+      {
+        "badge": "🤝 Level 2: Explain to a Friend (Majority Rule vs Minority Rights)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Explain to a classmate why modern democracy is NOT simply \"majority rule,\" and what happens to individual liberty if minority rights are not constitutionally protected.",
+          "om": "Hiriyaa keetti demokraasiin ammayyaa sagalee caalmaa (majority rule) qofa maaliif akka hin taanee fi eegumsa mirga muraasaa (minority rights) malee maaltu akka uumamu ibsi.",
+          "am": "ዘመናዊ ዲሞክራሲ የአብላጫ ድምፅ (majority rule) ብቻ እንዳልሆነ እና አናሳ መብቶች (minority rights) ጥበቃ ካልተደረገላቸው የግል ነፃነት ምን እንደሚገጥመው ለጓደኛህ አብራራ።"
+        },
+        "ideal_answer": {
+          "en": "✅ Pure unconstrained majority rule becomes \"tyranny of the majority,\" where 51% could vote to strip the 49% of life, worship, or speech. True modern democracy balances **Majority Rule** in legislative governance with strict constitutional protection of **Minority Rights** that cannot be abrogated by any vote.",
+          "om": "✅ Sagaleen caalmaa daangaa hin qabne \"cunqursaa gar-caalmaa\" (tyranny of the majority) fida; garri caalu mirga amantii fi lubbuu isa kaanii dhabamsiisuu danda'a. Demokraasiin ammayyaa sagalee caalmaa fi kabaja mirga muraasaa wal-qixa qabata.",
+          "am": "✅ ፍጹም ያልተገደበ የአብላጫ ድምፅ ወደ \"የአብላጫው አምባገነንነት\" (tyranny of the majority) ያመራል፤ 51% የሆነው ወገን የ49%ን ሕይወትና እምነት በድምፅ ሊነጥቅ ይችላል። እውነተኛ ዲሞክራሲ የአብላጫ ውሳኔንና በማናቸውም ድምፅ የማይሻሩ የአናሳ መብቶችን ሚዛን የጠበቀ ጥበቃ ያካትታል።"
+        }
+      },
+      {
+        "badge": "⚡ Level 3: Connect & Apply (Emergency Derogations)",
+        "can_skip": true,
+        "prompt": {
+          "en": "Analyze the constitutional doctrine of derogation: What gives a state the power to limit rights during public emergencies, and which rights remain strictly non-derogable under FDRE Article 93(4)?",
+          "om": "Labsii Yeroo Muddamaa keessatti mootummaan mirgoota tokko tokko maaliif daangessuu danda'a? Keeyyata 93(4) jalatti mirgoonni gonkumaa hin mulqamne (non-derogable) kamfa'i?",
+          "am": "የአስቸኳይ ጊዜ አዋጅ ገደቦችን (derogation) ተንትን፦ መንግሥት በድንገተኛ ጊዜያት መብቶችን እንዲገድብ የሚያስችለው መርህ ምንድን ነው? በኢፌዴሪ አንቀጽ 93(4) መሠረት በማናቸውም ሁኔታ የማይገፈፉ (non-derogable) መብቶች የትኞቹ ናቸው?"
+        },
+        "ideal_answer": {
+          "en": "✅ States may temporarily limit certain civil liberties (assembly, movement) during existential threats to preserve public safety and state survival. However, **Non-Derogable Rights** are absolute and inviolable under Article 93(4): (1) Right to life (no arbitrary extrajudicial execution), (2) Freedom from torture or cruel punishment, (3) Freedom from slavery/servitude, (4) Freedom of thought, conscience, and religion, and (5) Non-retroactivity of criminal law.",
+          "om": "✅ Mootummaan nageenya biyyaa eegsisuuf wal-ga'ii fi sochiilee daangessuu danda'a. Haa ta'u malee, Keeyyata 93(4) jalatti: (1) Lubbuun jiraachuu, (2) Reebicha/gidiraa dhabuu, (3) Garbummaa dhabuu, (4) Sammuu fi amantii bilisaa, fi (5) Seera duubatti deebi'uun adabamuu dhabuun gonkumaa hin dhorkaman!",
+          "am": "✅ መንግሥት የሕዝብን ደህንነትና የአገርን ህልውና ለመጠበቅ የመሰብሰብና የመንቀሳቀስ መብቶችን በጊዜያዊነት ሊገድብ ይችላል። ነገር ግን በአንቀጽ 93(4) መሠረት ፍጹም የማይገፈፉ (non-derogable) መብቶች፦ (1) የሕይወት መብት፣ (2) ከግርፋትና ኢሰብዓዊ አያያዝ ነፃ መሆን፣ (3) ከባርነት ነፃ መሆን፣ (4) የሕሊናና ሃይማኖት ነፃነት፣ እና (5) የሕግ ወደኋላ ያለመመለስ መርህ ናቸው።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

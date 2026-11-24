@@ -1,0 +1,979 @@
+{
+  "course_code": "HIST 1012",
+  "chapters": {
+    "1": [
+      {
+        "id": "hist_ch1_hu_q1_primary_secondary_sources",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Sources 1496 & 1499, Q5 & Q10)",
+        "q": "Which of the following correctly pairs an example of a Secondary Historical Source with an example of a Primary Historical Source?",
+        "options": [
+          "A. Secondary: Biography written by a modern historian; Primary: The original 'Kebra Nagast' manuscript or a 15th-century imperial royal decree",
+          "B. Secondary: Ancient gold coin of King Endubis; Primary: A 2024 university history textbook",
+          "C. Secondary: Eyewitness letter written from the battlefield of Adwa; Primary: A historical novel published in London",
+          "D. Secondary: Fossil skull of Lucy (Dinkinesh); Primary: A modern classroom lecture slide"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Primary vs. Secondary Sources (HU Midterm Sources 1496 & 1499): A primary source is an original, firsthand eyewitness document or material artifact created at the time under study (e.g., the Kebra Nagast manuscript, original government decrees, royal inscriptions). A secondary source is written after the fact by analyzing primary materials (e.g., a modern biography or history textbook).",
+        "exp_om": "Deebii Sirrii: A! Madda Seenaa 1ffaa fi 2ffaa (HU Midterm Q5 & Q10): Maddi lammaffaan (Secondary) kitaaba biograafii dhihoo barreeffame yoo ta'u; Maddi jalqabaa (Primary) immoo sanada yeroo sana qophaa'e (Kebra Nagast, labsii mootii durii, saantii Aksum) dha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመጀመሪያና ሁለተኛ ደረጃ የታሪክ ምንጮች (HU Midterm Q5 & Q10)፦ የሁለተኛ ደረጃ ምንጭ (Secondary) በቅርቡ የተጻፈ ባዮግራፊ ወይም የታሪክ መጽሐፍ ሲሆን፤ የመጀመሪያ ደረጃ ምንጭ (Primary) ደግሞ በወቅቱ የተዘጋጀ ኦሪጅናል ሰነድ (እንደ ክብረ ነገሥት ብራና፣ የንጉሥ አዋጅ ወይም ሳንቲም) ነው።"
+      },
+      {
+        "id": "hist_ch1_hu_q2_history_storehouse_of_information",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1497 & 1499, Q7 & Q11)",
+        "q": "Why is history regarded as the only significant and indispensable storehouse of information for human societies?",
+        "options": [
+          "A. It allows laboratory experiments to mathematically predict future stock markets",
+          "B. It proves that human biology completely changes every century",
+          "C. It is essential for understanding the origins of current problems, discerning how people behaved and acted in the past, and making informed decisions",
+          "D. It exists solely to entertain politicians with mythological legends"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! History as the Storehouse of Information (HU Midterm Sources 1497 & 1499): Human societies cannot be tested in laboratories. History is the only empirical storehouse recording how humans organized, behaved, confronted crises, and governed, making it vital for diagnosing the roots of contemporary issues and making informed choices.",
+        "exp_om": "Deebii Sirrii: C! Seenaan Kuusaa Odeeffannoo Isa Guddaadha (HU Midterm Q7 & Q11): Seenaan qorannoo laabraatoorii keessatti yaalamu waan hin taaneef, hawaasni ilma namaa kanaan dura akkamitti akka jiraate, rakkoo akkamitti akka furee fi murtoo sirrii har'aa murteessuuf kuusaa odeeffannoo isa qofaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ታሪክ የሰው ልጅ ዕውቀት ማከማቻ መሆኑ (HU Midterm Q7 & Q11)፦ የሰው ልጅ በላቦራቶሪ ሊፈተን ስለማይችል፣ በታሪክ ውስጥ ያለፈው የሰው ልጅ ባሕሪ፣ ያጋጠሙት ችግሮችና የተፈቱበት መንገድ ዛሬ ላይ ተጨባጭ ውሳኔ ለመስጠት ብቸኛው እውነተኛ የዕውቀት ማከማቻ ነው።"
+      },
+      {
+        "id": "hist_ch1_hu_q3_periodization_use",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1498, Q8)",
+        "q": "How might a professional historian properly use periodization in historical study?",
+        "options": [
+          "A. By assuming that identical dates and milestones apply universally to all human societies",
+          "B. By removing all chronological references to make history purely abstract",
+          "C. By examining the continuous process of change in political, economic, and social systems over time and dividing the past into distinct epochs",
+          "D. By treating the ancient, medieval, and modern eras as having identical socioeconomic structures"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Use of Periodization (HU Midterm Source 1498, Q8): Periodization is the historiographical method of categorizing the continuum of the past into discrete temporal blocks (e.g., ancient, medieval, modern) by analyzing major qualitative shifts in political regimes, economic formations, and social relations.",
+        "exp_om": "Deebii Sirrii: C! Fayyadamina Periodization (HU Midterm Q8): Hayyoonni seenaa yeroo darbe qooduun (periodization) jijjiirama fi itti fufiinsa (continuity and change) sirna siyaasaa fi hawaasummaa hubachuuf yeroo boqonnaalee adda addaatti qoodu.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ፔሪዮዳይዜሽን በታሪክ ጥናት (HU Midterm Q8)፦ ታሪክ ጸሐፊዎች ቀጣይነት ያለውን የታሪክ ለውጥና ሂደት በመመርመር ዘመናትን በተጨባጭ የፖለቲካና ማኅበራዊ ለውጥ መሠረት በክፍለ-ዘመናት ከፋፍለው ያጠናሉ።"
+      },
+      {
+        "id": "hist_ch1_hu_q4_continuities_and_change_misconception",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1498, Q9)",
+        "q": "Which of the following statements is INCORRECT regarding continuities and change in history?",
+        "options": [
+          "A. Historical change can occur rapidly through revolutions or gradually over centuries",
+          "B. When historians talk about continuities, they imply that a particular pattern applies to everyone in the world",
+          "C. Continuities represent enduring institutional, linguistic, or cultural patterns across generations",
+          "D. Both continuity and change operate simultaneously throughout the history of Ethiopia and the Horn"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Misconception on Continuities (HU Midterm Source 1498, Q9): When historians analyze continuities, they examine specific institutional, cultural, or religious patterns within a given society. Stating that a continuity implies a pattern applying universally to everyone in the world is completely INCORRECT!",
+        "exp_om": "Deebii Sirrii: B! Yaada Dogoggoraa 'Continuity and Change' (HU Midterm Q9): 'Itti-fufiinsi (continuity) seenaa keessatti addunyaa guutuu irratti bifa wal-fakkaataan hunda irratti raawwatama' jechuun DOGOGGORA guddaadha! Hawaasni hundi aadaa fi seenaa mataa isaatiin adda.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ቀጣይነትና ለውጥን በተመለከተ የተሳሳተው (HU Midterm Q9)፦ የታሪክ ቀጣይነት በዓለም ላይ ላሉ ሕዝቦች በሙሉ በተመሳሳይ መልኩ ተፈጻሚ ይሆናል የሚለው አባባል በፍፁም ስህተት ነው!"
+      },
+      {
+        "id": "hist_ch1_hu_q5_external_vs_internal_criticism",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1497, Q14)",
+        "q": "In historical methodology, what is the crucial distinction between 'External Criticism' and 'Internal Criticism' of historical sources?",
+        "options": [
+          "A. External criticism checks the authenticity and genuineness of a document; Internal criticism determines its credibility, accuracy, and meaning of the contents",
+          "B. External criticism is performed only on foreign languages; Internal criticism is performed only on domestic languages",
+          "C. External criticism judges the morality of the author; Internal criticism counts the number of pages",
+          "D. External criticism evaluates secondary sources only; Internal criticism evaluates oral traditions only"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! External vs. Internal Criticism (HU Midterm Source 1497, Q14): External criticism (lower criticism) examines the provenance, material authenticity, physical age, and authorship of the source. Internal criticism (higher criticism) investigates the truthfulness, reliability, bias, and context of the actual message or contents inside the document.",
+        "exp_om": "Deebii Sirrii: A! External vs. Internal Criticism (HU Midterm): Qeeqni alaa (External criticism) sanadichi dhuguma kan eenyuu fi yoom akka barreeffame (authenticity) qorata; Qeeqni keessaa (Internal criticism) ammoo odeeffannoon sanadicha keessa jiru hangam amanamusaa fi dhugaa ta'uusaa (credibility) sakatta'a.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የውጭ እና የውስጥ ሂስ (External vs. Internal Criticism)፦ የውጭ ሂስ (External criticism) የሰነዱን ትክክለኛነትና አመጣጥ (authenticity) ሲመረምር፤ የውስጥ ሂስ (Internal criticism) ደግሞ በሰነዱ ውስጥ ያለው መረጃ ምን ያህል እውነተኛ፣ አስተማማኝና ተዓማኒ እንደሆነ (credibility) ይመረምራል።"
+      },
+      {
+        "id": "hist_ch1_hu_q6_objectivity_in_history",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1499, Q15)",
+        "q": "Why can complete, absolute objectivity in historical writing never be perfectly attained by any historian?",
+        "options": [
+          "A. Because all ancient manuscripts have been forged",
+          "B. Because historians must select specific facts, interpret evidence through their linguistic and cultural frameworks, and cannot witness all past events firsthand",
+          "C. Because computers have replaced historical writing entirely",
+          "D. Because governments forbid historians from writing any true facts"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Subjectivity & Objectivity in History (HU Midterm Source 1499, Q15): Total objectivity is impossible because historians inevitably select which facts to include, interpret incomplete sources, and are shaped by their personal background, language, and worldview. Professional historians strive for relative objectivity through rigorous, critical evaluation of evidence.",
+        "exp_om": "Deebii Sirrii: B! Loogii Maleessa Ta'uu Seenaa (Objectivity): Hayyoonni seenaa ragaa keessaa filachuun waan hiikaniif, ragaan hundi guutuu waan hin taaneef, fi ilaalchi namaa dhiibbaa waan qabuuf loogii maleessa guutuu (100% objective) ta'uun hin danda'amu; garuu madaallii qabatamaatti dhiyaachuuf carraaqqii taasisu.",
+        "exp_am": "ትክክለኛ መልስ፡ B! በታሪክ ጽሕፈት ፍጹም ገለልተኛ (Absolute Objectivity) አለመሆን፦ የታሪክ ተመራማሪዎች መረጃዎችን መርጠው የሚተነትኑ በመሆናቸው፣ የታሪክ ምንጮች ሙሉ ባለመሆናቸውና የሰው ልጅ አስተሳሰብና ባህል ተጽዕኖ ስለሚያሳድር ፍጹም ገለልተኝነት አይገኝም፤ ይሁን እንጂ አንጻራዊ ገለልተኝነትን በጥንቃቄ ምርምር ያሳካሉ።"
+      },
+      {
+        "id": "hist_ch1_hu_q7_oral_traditions_nature",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1500, Q16)",
+        "q": "Which of the following is a key limitation of Oral Traditions as a source of history in Ethiopia and the Horn?",
+        "options": [
+          "A. They are completely useless and forbidden from academic research",
+          "B. They may suffer from loss of memory over generations, exaggerations, and telescoping (shortening) of chronological time",
+          "C. They can only be recorded using electronic audio devices",
+          "D. They were only invented after the Italian occupation of 1936"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Limitations of Oral Tradition (HU Midterm Source 1500, Q16): While oral tradition is indispensable for unwritten histories in the Horn, its primary weaknesses include memory fade over generational transmission, deliberate embellishment or omissions by informants, and chronological distortions such as telescoping (compressing events into fewer generations).",
+        "exp_om": "Deebii Sirrii: B! Hanqina Afoola Seenaa (Oral Tradition): Afoolli dhalootaa dhalootatti yeroo darbu dagatamuu, yeroo dheeraa gabaabsuu (telescoping), fi odeeffannoo mi'eessuun (exaggeration) dhiibbaa uumuu danda'a.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአፈ-ታሪክ ድክመት፦ አፈ-ታሪክ ከትውልድ ወደ ትውልድ ሲተላለፍ የመረሳት፣ የማጋነን እንዲሁም የዘመናትን ቅደም ተከተል የማሳጠር (telescoping) ክፍተቶች ሊያጋጥሙት ይችላሉ።"
+      },
+      {
+        "id": "hist_ch1_hu_q8_history_etymology",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1495, Q1A)",
+        "q": "The term 'History' is derived from the classical Greek word 'istoria', which originally meant:",
+        "options": [
+          "A. The memorization of fictional poetry",
+          "B. Inquiry, investigation, or learning by knowledge acquired through questioning",
+          "C. The worship of ancient royal statues",
+          "D. The mathematical prediction of celestial eclipses"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Etymology of History (HU Midterm Source 1495, Q1A): 'History' derives from the ancient Greek 'istoria', meaning inquiry, knowledge acquired through investigation, or asking questions. Herodotus of Halicarnassus (5th century B.C.) used it to systematically document the Greco-Persian wars, earning the title 'Father of History'.",
+        "exp_om": "Deebii Sirrii: B! Madda Jecha Seenaa (History): Jechi 'History' jedhu afaan Giriikii durii 'istoria' jedhurraa dhufe; hiikni isaas 'qorannoo, sakatta'iinsa, ykn gaaffii fi deebiidhaan beekumsa argachuu' jechuudha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የታሪክ ቃል አመጣጥ (Etymology)፦ 'History' የሚለው ቃል 'ኢስቶሪያ' (istoria) ከሚለው ጥንታዊ የግሪክ ቃል የተገኘ ሲሆን ትርጉሙም 'ምርመራ፣ ጥናት፣ ወይም በመጠየቅ የተገኘ ዕውቀት' ማለት ነው።"
+      }
+    ],
+    "2": [
+      {
+        "id": "hist_ch2_hu_q1_ardipithecus_kadabba",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1495, Q1)",
+        "q": "Ardipithecus ramidus kadabba (dated to 5.8–5.2 million years B.P.) was discovered in which of the following paleoanthropological sites?",
+        "options": [
+          "A. Hadar in the Afar Depression",
+          "B. Melka Kunture prehistoric site",
+          "C. Fejej in the Lower Omo Valley",
+          "D. Middle Awash valley"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Ardipithecus ramidus kadabba (HU Midterm Source 1495, Q1): Discovered in the Middle Awash valley by Ethiopian paleoanthropologist Yohannes Haile-Selassie in 1997 and dated to 5.8–5.2 million years BP. It represents one of the earliest hominid ancestors showing bipedal walking, preceding Ardipithecus ramidus ramidus (4.4 million BP at Aramis).",
+        "exp_om": "Deebii Sirrii: D! Ardipithecus ramidus kadabba (HU Midterm Q1, Source 1495): Sulula Awaash Giddu-galeessaa (Middle Awash) keessatti argame. Dh.K.D waggoota miliyoona 5.8–5.2 dura kan jiraate yoo ta'u, fosiilii nama durii miila lamaan adeemuuf ragaa jalqabaa isa guddaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ D! አርዲፒቲከስ ራሚደስ ካዳባ (HU Midterm Q1, Source 1495)፦ በመካከለኛው አዋሽ (Middle Awash) ሸለቆ በዶ/ር ዮሐንስ ኃይለ-ሥላሴ የተገኘ ሲሆን ዕድሜውም ከ5.8-5.2 ሚሊዮን ዓመታት በፊት ነው። በሁለት እግሩ የሚራመድ የሰው ልጅ የቀደመ ቅድመ-አያት ነው።"
+      },
+      {
+        "id": "hist_ch2_hu_q2_neolithic_gobodara",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1495, Q2)",
+        "q": "Which of the following archaeological discoveries provides definitive evidence for the existence of Neolithic material culture in northern Ethiopia?",
+        "options": [
+          "A. The Oldowan chopper pebble tools of Melka Kunture",
+          "B. The Gobodara rock shelter near Adigrat / Aksum",
+          "C. The Acheulean handaxes of Konso-Gardula",
+          "D. The Bouri animal bone cut marks in Middle Awash"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Neolithic Material Culture (HU Midterm Source 1495, Q2): The Gobodara rock shelter near Adigrat/Aksum provides decisive archaeological evidence of Neolithic material culture, yielding ground stone axes, pottery fragments, and grinding stones used for processing domesticated grains.",
+        "exp_om": "Deebii Sirrii: B! Aadaa Meeshaalee Neolithic (HU Midterm Q2): Holqa dhagaa Gobodara (Gobodara rock shelter) Adigraat / Aksum dhiyotti argametu ragaa qabatamaa meeshaalee bara dhagaa haaraa (Neolithic) kan akka dhagaa soqamee fi suphee agarsiisa.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኒዮሊቲክ ቁሳዊ ባሕል ማስረጃ (HU Midterm Q2)፦ በአዲግራት / አክሱም አቅራቢያ የሚገኘው የጎቦደራ ዋሻ (Gobodara rock shelter) የተፈጩ የድንጋይ መሣሪያዎችንና የሸክላ ሥራዎችን በማውጣት ለኒዮሊቲክ ዘመን ግብርናና ቁሳዊ ባሕል ቁልፍ ማስረጃ ነው።"
+      },
+      {
+        "id": "hist_ch2_hu_q3_australopithecus_garhi",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1495, Q3)",
+        "q": "Australopithecus garhi (meaning 'surprise' in the Afar language), dated to approximately 2.5 million years B.P., was discovered at:",
+        "options": [
+          "A. Bouri, Middle Awash",
+          "B. Hadar",
+          "C. Omo Kibish",
+          "D. Porc Epic near Dire Dawa"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Australopithecus garhi (HU Midterm Source 1495, Q3): Discovered at Bouri in the Middle Awash in 1999 by a team led by Berhane Asfaw and Tim White. Dated to 2.5 million BP, 'garhi' means 'surprise' in the Afar language, and it was found in association with the earliest butchered animal bones bearing stone cut marks.",
+        "exp_om": "Deebii Sirrii: A! Australopithecus garhi (HU Midterm Q3): Bakka Bouri (Middle Awash) keessatti argame. 'Garhi' jechuun afaan Affaariin 'raajii/ajaa'iba' jechuudha. Waggoota miliyoona 2.5 dura jiraate; lafee bineensaa irratti mallattoon meeshaa dhagaa ittiin qalamuu waliin argame.",
+        "exp_am": "ትክክለኛ መልስ፡ A! አውስትራሎፒቲከስ ጋርሂ (HU Midterm Q3)፦ በመካከለኛው አዋሽ ቡሪ (Bouri) በተባለ ቦታ የተገኘ ሲሆን ዕድሜውም 2.5 ሚሊዮን ዓመታት ነው። 'ጋርሂ' በአፋርኛ 'ድንቅ/ሰርፕራይዝ' ማለት ሲሆን የድንጋይ መሣሪያዎችን ተጠቅሞ ሥጋ የመቁረጥ የመጀመሪያ ማስረጃ ተገኝቶበታል።"
+      },
+      {
+        "id": "hist_ch2_hu_q4_semitic_languages_only",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1496, Q4)",
+        "q": "Which of the following language groups belongs to the Semitic family ONLY?",
+        "options": [
+          "A. Oromo, Somali, Sidama, Afar",
+          "B. Wolayta, Gamo, Kafa, Ari",
+          "C. Zay, Harari, Silte, Wolane",
+          "D. Anywa, Nuer, Gumuz, Berta"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Ethio-Semitic Languages (HU Midterm Source 1496, Q4): Zay (islands of Lake Ziway), Harari, Silte, and Wolane are strictly South Ethio-Semitic languages. Option A belongs to Cushitic; Option B belongs to Omotic; Option D belongs to Nilo-Saharan.",
+        "exp_om": "Deebii Sirrii: C! Afaanota Semitic Qofa (HU Midterm Q4): Zay, Harari, Silte, fi Wolane maatii afaanii Semitic (South Ethio-Semitic) keessatti ramadamu. Oromiffaa/Somaaliffaan Cushitic dha; Wolayta/Kafa Omotic dha; Anywa/Gumuz ammoo Nilo-Saharan dha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የሴማዊ ቋንቋዎች ብቻ (HU Midterm Q4)፦ ዛይ (Zay)፣ ሐረሪ (Harari)፣ ስልጤ (Silte)፣ እና ወላኔ (Wolane) ሁሉም በደቡብ ኢትዮ-ሴማዊ የቋንቋ ቅርንጫፍ ብቻ ይመደባሉ።"
+      },
+      {
+        "id": "hist_ch2_hu_q5_paleolithic_labor_division",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1497, Q6)",
+        "q": "The period of stone tool usage during which an elementary division of labor based on sex and age emerged (males hunting big game while females and children gathered wild plant foods) was the:",
+        "options": [
+          "A. Neolithic period (New Stone Age)",
+          "B. Chalcolithic copper metallurgy age",
+          "C. Bronze Age urban civilization",
+          "D. Paleolithic period (Old Stone Age)"
+        ],
+        "ans": 3,
+        "exp_en": "Correct Answer: D! Paleolithic Division of Labor (HU Midterm Source 1497, Q6): During the Paleolithic (Old Stone Age, 2.6 million to 10,000 BP), hunter-gatherer human bands evolved an elementary division of labor structured by sex and age: adult men conducted hunting, while women and children gathered edible roots, wild fruits, and seeds.",
+        "exp_om": "Deebii Sirrii: D! Bara Dhagaa Duriiti (Paleolithic): Bara kana meeshaalee dhagaa bu'uuraatiin fayyadamuun qoodinsi hojii saalaa fi umuriin jalqabame (dhiironni adamsituu ta'an, dubartootaa fi daa'imman ammoo firii mukaa fi qullubbii buqqisuun walitti qabu).",
+        "exp_am": "ትክክለኛ መልስ፡ D! የፓሊዮሊቲክ ዘመን፦ በቀዳሚው የድንጋይ ዘመን በጾታና በእድሜ ላይ የተመሠረተ የሥራ ክፍፍል ተጀመረ (ወንዶች አደን ሲያድኑ፣ ሴቶችና ልጆች ደግሞ እፅዋትንና ፍራፍሬዎችን ይሰበስቡ ነበር)።"
+      },
+      {
+        "id": "hist_ch2_hu_q6_cushitic_language_family",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1499, Q12)",
+        "q": "Which of the following statements is TRUE about the Cushitic language family in Ethiopia and the Horn?",
+        "options": [
+          "A. It is confined exclusively to the high Simien mountain peaks",
+          "B. It is the largest language family in Ethiopia and the Horn in terms of speaker population and geographical distribution",
+          "C. It migrated to Ethiopia from Southern Africa in the 18th century",
+          "D. It belongs to the Niger-Congo language superfamily"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Cushitic Language Family (HU Midterm Source 1499, Q12): Cushitic is the largest and most widely dispersed language family in Ethiopia and the Horn of Africa, comprising major branches such as Lowland East Cushitic (Oromo, Somali, Afar, Saho), Highland East Cushitic (Sidama, Hadiyya, Gedeo, Kembata), and Central Cushitic (Agaw).",
+        "exp_om": "Deebii Sirrii: B! Maatii Afaanota Cushitic (HU Midterm Q12): Afaanonni Kuush (Cushitic) baay'ina dubbattootaa fi bal'ina lafaatiin Itoophiyaa fi Gaanfa Afrikaa keessatti maatii afaanii isa guddaadha (Oromiffaa, Somaaliffaa, Affaar, Sidaamu Afoo, Hadiyya, kkf).",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኩሻዊ ቋንቋ ቤተሰብ (HU Midterm Q12)፦ በኢትዮጵያና በአፍሪካ ቀንድ በተናጋሪ ቁጥርም ሆነ በቆዳ ስፋት ትልቁ የቋንቋ ቤተሰብ ኩሻዊ ነው (ኦሮምኛ፣ ሶማሊኛ፣ አፋርኛ፣ ሲዳምኛ፣ ወዘተ)።"
+      },
+      {
+        "id": "hist_ch2_hu_q7_paleolithic_to_neolithic_transition",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1500, Q13)",
+        "q": "The transition from the Paleolithic to the Neolithic in human prehistory was primarily marked by:",
+        "options": [
+          "A. The discovery of electricity and iron plows",
+          "B. The start of animal domestication and plant cultivation",
+          "C. The manufacturing of firearms and bronze shields",
+          "D. Total dependence on nomadic cave dwelling"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Neolithic Revolution (HU Midterm Source 1500, Q13): The fundamental transformation that defined the Neolithic was the Agricultural Revolution—the domestication of animals (cattle, sheep, goats) and the cultivation of indigenous plants (teff, enset, finger millet), transitioning humans from nomadic foraging to sedentary agricultural communities.",
+        "exp_om": "Deebii Sirrii: B! Cehumsa Paleolithic gara Neolithic (HU Midterm Q13): Cehumsi kun qonna jalqabuu (biqiltoota mi'eessuu fi oomishuu) fi beeylada manaa horsiisuu (domestication) jalqabamuun kan beekamu warraaqsa qonnaati.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ከፓሊዮሊቲክ ወደ ኒዮሊቲክ የተደረገው ሽግግር (HU Midterm Q13)፦ የኒዮሊቲክ አብዮት መሠረታዊ መለያው የግብርና ጅማሮ፦ እፅዋትን ማልማት (እንደ ጤፍ፣ እንሰት) እና እንስሳትን ማላመድ (Domestication) መጀመሩ ነው።"
+      },
+      {
+        "id": "hist_ch2_hu_q8_hominid_meaning_and_fire",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Sources 1501 & 1505, Q17 & Q27)",
+        "q": "Which of the following pairs correctly identifies the biological scope of 'Hominid' and the hominin species that first learned to use and control fire?",
+        "options": [
+          "A. 'Hominid' refers to all modern humans and their extinct ancestors; Homo erectus was the first to use and control fire",
+          "B. 'Hominid' refers only to modern Homo sapiens; Homo habilis was the first to control fire",
+          "C. 'Hominid' includes only arboreal primates; Australopithecus garhi was the first to control fire",
+          "D. 'Hominid' refers exclusively to Neanderthals; Ardipithecus was the first to control fire"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Hominid Scope and Control of Fire (HU Midterm Sources 1501 & 1505): In paleoanthropology, 'Hominid' encompasses modern humans and all extinct bipedal human ancestors. Homo erectus (originating ~1.9 million BP) was the milestone species that achieved the systematic control of fire, enabling cooking, protection, and migration out of Africa.",
+        "exp_om": "Deebii Sirrii: A! Hiika Hominid fi Abidda Too'achuu (HU Midterm Q17 & Q27): 'Hominid' jechuun nama ammayyaa fi dhaloota nama durii miila lamaan adeeman hunda kan hammatudha. Homo erectus ammoo sanyii namaa isa jalqaba abidda qabsiisuu fi itti fayyadamuu baratedha.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሆሚኒድ ትርጓሜ እና እሳትን መቆጣጠር (HU Midterm Q17 & Q27)፦ 'ሆሚኒድ' ማለት ዘመናዊውን ሰውና በሁለት እግር የሚራመዱ የሰው ልጅ ቅድመ-አያቶችን በሙሉ ያጠቃልላል። እሳትን ለመጀመሪያ ጊዜ የተቆጣጠረውና የተጠቀመበት ሆሞ ኢሬክተስ (Homo erectus) ነው።"
+      }
+    ],
+    "3": [
+      {
+        "id": "hist_ch3_hu_q1_aksum_decline_cause",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q1)",
+        "q": "What was the principal cause for the decline of the Aksumite Kingdom after the 7th century A.D.?",
+        "options": [
+          "A. Direct colonization by the Roman Empire",
+          "B. The sudden dried up flow of the Blue Nile river",
+          "C. Loss of control over the Red Sea maritime trade routes and rebellions of Beja and Agaw peoples",
+          "D. Complete military conquest by the Zagwe Kingdom in the 4th century"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Decline of the Aksumite Kingdom (HU Midterm Source 1508, Q1): The primary external factor was the loss of control over the Red Sea maritime trade following the rise and expansion of the Muslim Caliphate, which destroyed Adulis port. Internally, this economic isolation was worsened by destructive rebellions of the northern Beja pastoralists and central Agaw populations.",
+        "exp_om": "Deebii Sirrii: C! Sababa Kufiinsa Aksum (HU Midterm Q1): Babal'ina Islaamaatiin daldalli Galaana Diimaa to'annaa Aksum jalaa ba'uu fi dooniileen Adulis dhabamuu; akkasumas fincilli ummata Beja fi Agaw keessaan ka'eedha.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የአክሱም መንግሥት ውድቀት ምክንያት (HU Midterm Q1)፦ ዋናው የውጭ ምክንያት አክሱም በቀይ ባሕርና በአዱሊስ ወደብ በኩል የነበራትን የባሕር ንግድ የበላይነት ማጣቷ ሲሆን፤ ይህም ከውስጥ ከተነሳው የቤጃና የአገው ሕዝቦች አመጽ ጋር ተዳምሮ አክሱምን አዳከመው።"
+      },
+      {
+        "id": "hist_ch3_hu_q2_false_about_daamat",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q2)",
+        "q": "Which of the following statements is FALSE regarding the pre-Aksumite northern polity of Da'amat?",
+        "options": [
+          "A. Its rulers used the politico-religious South Arabian title 'Mukarib'",
+          "B. Its premier religious and political center was located at Yeha",
+          "C. Inscriptions of its ruler written in Ge'ez language indicated its strong relation with Egypt",
+          "D. It engaged in extensive trade and cultural exchange across the Red Sea with South Arabia"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Falsehood regarding Da'amat (HU Midterm Source 1508, Q2): Claiming that inscriptions of its rulers written in Ge'ez indicated strong relations with Egypt is completely FALSE! Da'amat inscriptions were inscribed in South Arabian Sabaean script, its rulers bore the South Arabian title Mukarib, and their documented relations were with South Arabia, not Egypt.",
+        "exp_om": "Deebii Sirrii: C! Da'amat Ilaalchisee Isa Dogoggora Ta'e (HU Midterm Q2): 'Barreeffamni Da'amat afaan Ge'ez tiin barreeffamee Gibtsi (Egypt) waliin hariiroo qabaachuu agarsiisa' jechuun SOBA! Da'amat barreeffama South Arabia fi maqaa Mukarib jedhu fayyadamaa turte.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ስለ ዳአማት የተሳሳተው (HU Midterm Q2)፦ የዳአማት ገዥዎች ጽሑፍ በግዕዝ ቋንቋ ተጽፎ ከግብጽ ጋር የነበራትን ግንኙነት ያሳያል የሚለው ፈጽሞ ስህተት ነው! የዳአማት ጽሑፎች በደቡብ ዓረብ (Sabaean) ፊደላት የተጻፉ ሲሆኑ ግንኙነቷም ከደቡብ ዓረብ ጋር ነበር።"
+      },
+      {
+        "id": "hist_ch3_hu_q3_zagwe_founder",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q3)",
+        "q": "The founder of the Zagwe Kingdom in the mid-12th century was:",
+        "options": [
+          "A. King Lalibela",
+          "B. King Yekuno Amlak",
+          "C. Mera Teklehaimanot",
+          "D. King Caleb"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Founder of Zagwe (HU Midterm Source 1508, Q3): Mera Teklehaimanot, an Agaw military general who married the daughter of the last Aksumite king Dil Na'od, established the Zagwe dynasty around 1150 AD with its political center at Adafa in Bugna/Lasta.",
+        "exp_om": "Deebii Sirrii: C! Hundeeffamaa Zagwe (HU Midterm Q3): Mera Teklehaimanot intala mootii Aksum Dil Na'od fuudhuun bara 1150 Dh.K.B naannoo Bugna/Lasta Adafaatti mootummaa Zagwe hundeesse.",
+        "exp_am": "ትክክለኛ መልስ፡ C! የዛግዌ ሥርወ-መንግሥት መሥራች (HU Midterm Q3)፦ ሜራ ተክለሃይማኖት የመጨረሻውን የአክሱም ንጉሥ (ድል ነዓድ) ልጅ በማግባት በ1150 ዓ.ም አካባቢ በላስታ ቡግና አዳፋ ላይ የዛግዌን ሥርወ-መንግሥት መሠረተ።"
+      },
+      {
+        "id": "hist_ch3_hu_q4_shewa_sultanate_and_zeila",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q5 & Q6)",
+        "q": "Which was the earliest recorded Muslim Sultanate in the Ethiopian interior, and what was the main coastal gateway for the entry of Islam into Ethiopia and the Horn?",
+        "options": [
+          "A. Sultanate of Adal; Port of Massawa",
+          "B. Sultanate of Shewa (Makhzumite dynasty); Zeila in the Gulf of Aden",
+          "C. Sultanate of Dahlak; Port of Mogadishu",
+          "D. Sultanate of Ifat; Port of Berbera"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Shewa Sultanate & Zeila Gateway (HU Midterm Source 1508, Q5 & Q6): The Sultanate of Shewa (founded in 896 AD by the Makhzumite dynasty) was the earliest interior Muslim state in Ethiopia. Zeila on the Gulf of Aden coast was the primary commercial seaport and caravan gateway through which Islam expanded peacefully inland.",
+        "exp_om": "Deebii Sirrii: B! Sulxaanummaa Shawaa fi Zeila (HU Midterm Q5 & Q6): Sulxaanummaan Shawaa (Makhzumite) bara 896 Dh.K.B hundeeffamee sulxaanummaa Musliimaa isa jalqabaati. Zeila (Galaana Eedan) immoo karaan daldalaa fi amantiin Islaamaa ittiin seene isa guddaadha.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ቀዳሚው ሡልጣኔት እና ዘይላ (HU Midterm Q5 & Q6)፦ የሸዋ ሡልጣኔት (በ896 ዓ.ም በመክዙማዊ ሥርወ-መንግሥት የተመሠረተ) ቀዳሚው የውስጥ ሙስሊም መንግሥት ሲሆን፣ የኤደን ባሕረ-ሰላጤ ወደብ የሆነችው ዘይላ (Zeila) እስልምና ወደ ቀንድ አፍሪካ የገባበት ዋነኛ በር ነበረች።"
+      },
+      {
+        "id": "hist_ch3_hu_q5_roving_political_center",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q7)",
+        "q": "Late Aksumite and Zagwe rulers were institutionally similar in that both:",
+        "options": [
+          "A. Governed from an unmovable permanent capital city in Harar",
+          "B. Used roving political centers (mobile royal tent capitals) to rule",
+          "C. Prohibited Orthodox Christianity across their domains",
+          "D. Relied exclusively on maritime naval fleets"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Roving Political Center (HU Midterm Source 1508, Q7): Both late Aksumite monarchs and Zagwe rulers used roving political centers (mobile royal tent camps) rather than permanent stone palace capitals, moving across regional provinces to extract tribute, dispense justice, and maintain military control.",
+        "exp_om": "Deebii Sirrii: B! Wiirtuu Siyaasaa Joortuu (Roving Political Center) (HU Midterm Q7): Bulchitoonni Aksum isa boodaa fi mootonni Zagwe lamaanuu teessoo dhaabbataa osoo hin taane, 'Roving political center' (dunkaana mootii bakkaa bakkatti socho'u) fayyadamuun gibira sassaabaa turan.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ቋሚ ያልሆነ የፖለቲካ ማዕከል (HU Midterm Q7)፦ የኋለኞቹ የአክሱምና የዛግዌ ነገሥታት ቋሚ ከተማ ሳይኖራቸው ተንቀሳቃሽ የድንኳን ከተሞችን (roving political centers) በመጠቀም ግብር ይሰበስቡና ግዛታቸውን ይቆጣጠሩ ነበር።"
+      },
+      {
+        "id": "hist_ch3_hu_q6_estifanosites_movement",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q8)",
+        "q": "Which 15th-century religious movement within the Ethiopian Orthodox Church strictly emphasized apostolic poverty, self-subsistence through manual labor, and complete independence from secular royal authorities?",
+        "options": [
+          "A. The Ewostatewos Movement",
+          "B. The Estifanosites Movement",
+          "C. The Jesuit Mission of Pedro Paez",
+          "D. The Council of Chalcedon"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! The Estifanosites Movement (HU Midterm Source 1508, Q8): Initiated by Abba Estifanos in the 15th century, the Estifanosites championed apostolic poverty, community self-subsistence through physical work, strict fidelity to scripture, and uncompromising defiance of secular imperial interference, refusing to prostrate before Emperor Zara Yaqob.",
+        "exp_om": "Deebii Sirrii: B! Sochii Estifanos (HU Midterm Q8): Sochiin Abbaa Isxifaanos Jaarraa 15ffaa keessa hiyyummaa qulqulluu, of dandeessanii hojjechuu fi mootii addunyaawaa (Zara Yaqob) dura sagaduu diduu irratti hundaa'e.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የእስጢፋኖሳውያን እንቅስቃሴ (HU Midterm Q8)፦ በ15ኛው መቶ ክፍለ ዘመን በአባ እስጢፋኖስ የተመሠረተው ይህ እንቅስቃሴ ሐዋርያዊ ድህነትን፣ በራስ ጉልበት ማደርን እና ለምድራዊ ንጉሥ (ለዓፄ ዘርዐ ያዕቆብ) አለመንበርከክን አጥብቆ አስተምሯል።"
+      },
+      {
+        "id": "hist_ch3_hu_q7_christian_egypt_religion",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q9)",
+        "q": "What was the main base for the diplomatic and institutional relationship between the Christian Kingdom of Ethiopia and the Sultan of Egypt during the medieval era?",
+        "options": [
+          "A. A mutual defense treaty against the Roman Empire",
+          "B. Religion (securing the appointment of the Ethiopian Abun from Alexandria while protecting Muslim subjects and Nile waters)",
+          "C. A joint currency union based on Egyptian silver dirhams",
+          "D. Combined naval expeditions in the Atlantic Ocean"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Religion as the Base of Relations (HU Midterm Source 1508, Q9): Religion was the diplomatic cornerstone. The Ethiopian Christian monarch required the Coptic Patriarch of Alexandria (residing under Egyptian Muslim rule) to consecrate and dispatch the Abun (metropolitan bishop). In turn, Ethiopian kings guaranteed the security of Muslims in the Horn and wielded diplomatic leverage over the Nile river.",
+        "exp_om": "Deebii Sirrii: B! Amantii (Religion) (HU Midterm Q9): Mootummaan Kiristaanaa Itoophiyaa fi Gibtsi (Mamluk) hariiroo amantii qabu turan: Phaaphaasii (Abun) Iskandariyaa irraa erguu fi Itoophiyaan ammoo dhimma madda Laga Abbayyaa fi eegumsa Musliimotaa irratti qabdu turte.",
+        "exp_am": "ትክክለኛ መልስ፡ B! ሃይማኖት (HU Midterm Q9)፦ በመካከለኛው ዘመን በኢትዮጵያ ክርስቲያን መንግሥትና በግብጽ ማምሉኮች መካከል የነበረው ግንኙነት ዋና መሠረት ሃይማኖት ነበር፦ ጳጳስ ከእስክንድርያ ፓትሪያርክ ማምጣት፣ በምላሹም የሙስሊሞች ደኅንነትና የአባይ ወንዝ ዲፕሎማሲ።"
+      },
+      {
+        "id": "hist_ch3_hu_q8_kebra_nagast_role",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q10)",
+        "q": "Which document played a major ideological role in the restoration of the 'Solomonic dynasty' under Yekuno Amlak in 1270 A.D.?",
+        "options": [
+          "A. Fetha Nagast",
+          "B. Ser'ata Mengist",
+          "C. Kebre Negest (Glory of the Kings)",
+          "D. Periplus of the Erythrean Sea"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Kebre Negest (HU Midterm Source 1508, Q10): The Kebre Negest ('Glory of the Kings') canonized the narrative of Queen Makeda and King Solomon fathering Menelik I. It provided the supreme ideological and constitutional legitimacy for Yekuno Amlak's 1270 restoration, delegitimizing the Zagwe rulers as non-Solomonic usurpers.",
+        "exp_om": "Deebii Sirrii: C! Kebre Negest (HU Midterm Q10): Sanada beekamaa bara 1270 mootummaa Solomonic Yekuno Amlak jala deebisuuf sababa ta'edha. Seenaa Nigist Maakidaa fi Mooticha Solomoon wal-qabsiisuun sirna mootummaa sanaaf fudhatama kenne.",
+        "exp_am": "ትክክለኛ መልስ፡ C! ክብረ ነገሥት (HU Midterm Q10)፦ በ1270 ዓ.ም ይኩኖ አምላክ የሰለሞናዊውን ሥርወ-መንግሥት ሲመልስ ፖለቲካዊና ሃይማኖታዊ ቅቡልነትን ለማረጋገጥ የማክዳና የንጉሥ ሰለሞንን ታሪክ የያዘው ክብረ ነገሥት ወሳኝ ሚና ተጫውቷል።"
+      },
+      {
+        "id": "hist_ch3_hu_q9_zemene_mesafint_except",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1512, Q16)",
+        "q": "The Era of the Princes (Zemene Mesafint, 1769–1855) was marked by all of the following EXCEPT:",
+        "options": [
+          "A. Continuous civil wars between rival regional lords (Rases and Dejazmaches)",
+          "B. Religious doctrinal controversies within the Ethiopian Orthodox Church",
+          "C. The complete abolition and destruction of the central monarchical institution in Gondar",
+          "D. Dominance of the Yejju dynasty over the imperial court"
+        ],
+        "ans": 2,
+        "exp_en": "Correct Answer: C! Zemene Mesafint Characteristic (HU Midterm Source 1512, Q16): The central monarchical throne in Gondar was NOT abolished! Emperors continued to be enthroned, but they were reduced to powerless figureheads/puppets while actual sovereignty was divided among regional lords.",
+        "exp_om": "Deebii Sirrii: C! Zaana Zemene Mesafint Kan Hin Taane (HU Midterm Q16): Sirni mootummaa Gondar keessaa guutummaatti hin haqamne! Mootonni akka meeshaa siyaasaatti (puppets) ta'anii taayitaa dhabanis maqaan mootummaa tureera.",
+        "exp_am": "ትክክለኛ መልስ፡ C! በዘመነ መሳፍንት ያልነበረው (HU Midterm Q16)፦ የጎንደር ንጉሠ-ነገሥት ተቋም ሙሉ በሙሉ አልፈረሰም! ነገሥታቱ ሥልጣን አልባ አሻንጉሊት (puppets) ሆነው ቢቀመጡም ሥርዓቱ ግን አልተሻረም ነበር።"
+      },
+      {
+        "id": "hist_ch3_hu_q10_susenyos_abdication_1632",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512, Q17)",
+        "q": "Why did Emperor Susenyos abdicate his throne in favor of his son, Fasiladas, in 1632?",
+        "options": [
+          "A. The existing controversies, popular bloodshed, and widespread rebellions against his religious policy (imposition of Catholicism)",
+          "B. Defeat in foreign war against the Ottoman Empire",
+          "C. Abdication demanded by the Zagwe revivalists",
+          "D. Peaceful retirement without any internal discord"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Abdication of Emperor Susenyos (HU Midterm Source 1512, Q17): After formally converting to Roman Catholicism in 1622 under Jesuit Patriarch Afonso Mendes and forcibly banning Orthodox practices, Susenyos faced unrelenting civil war and bloodshed. Distraught by the thousands of Christian casualties, he revoked Catholicism, restored the Orthodox faith, and abdicated in 1632.",
+        "exp_om": "Deebii Sirrii: A! Sababa Mootichi Susenyos Taayitaa Gadhiise (HU Midterm Q17): Amantii Kaatolikii uummata irratti dirqisiisuu isaatiin waraanni sivil duratti hin argamne uumamee dhiigni dhangala'e. Kanaan kan ka'e amantii Ortodoksii deebisee ilma isaa Faasiiladasitti taayitaa kenne.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዓፄ ሱስንዮስ ሥልጣን የለቀቁበት ምክንያት (HU Midterm Q17)፦ የካቶሊክን ሃይማኖት በመንግሥት ደረጃ በማወጃቸው የተነሳ ከፍተኛ የእርስ በርስ ጦርነትና ደም መፋሰስ በመፈጠሩ፣ የኦርቶዶክስ ሃይማኖትን መልሰው በ1632 ዓ.ም ለልጃቸው ለፋሲለደስ ሥልጣኑን አስረከቡ።"
+      },
+      {
+        "id": "hist_ch3_hu_q11_gragn_war_consequences_false",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1512, Q18)",
+        "q": "Which of the following is NOT TRUE about the historical consequences of the war of Ahmad Gragn (1529–1543)?",
+        "options": [
+          "A. The Christian kingdom emerged economically, territorially, and militarily stronger than ever before",
+          "B. Both the Christian Kingdom and the Adal Sultanate suffered immense material destruction and mutual exhaustion",
+          "C. The war opened the gates for military intervention by foreign powers (Portugal and the Ottoman Turks)",
+          "D. The exhaustion of both contending powers facilitated the large-scale population movement of the Oromo"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Ahmad Gragn War Outcomes (HU Midterm Source 1512, Q18): Stating that the Christian kingdom emerged stronger than ever before is completely FALSE! The wars depleted both the Christian Kingdom and the Adal Sultanate of manpower and wealth, leaving a massive power vacuum in the Horn of Africa.",
+        "exp_om": "Deebii Sirrii: A! Bu'aa Waraana Ahmad Giraany Kan Hin Taane (HU Midterm Q18): 'Mootummaan Kiristaanaa waraana booda dinagdee fi waraanaan daran cimee ba'e' jechuun DOGOGGORA! Lamaan isaaniyyuu waan laafaniif sochiin ummata Oromoo saffise.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ስለ አህመድ ግራኝ ጦርነት ውጤት የተሳሳተው (HU Midterm Q18)፦ 'የክርስቲያን መንግሥት ከጦርነቱ በኋላ ከመቼውም ጊዜ በላይ ጠንክሮ ወጣ' የሚለው ፈጽሞ ስህተት ነው! ሁለቱም ኃይሎች በከፍተኛ ሁኔታ ስለደከሙ ለኦሮሞ ሕዝብ እንቅስቃሴ ምቹ ሁኔታ ተፈጠረ።"
+      },
+      {
+        "id": "hist_ch3_hu_q12_jesuit_mission_and_mikael_sehul",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q21 & Q22)",
+        "q": "Which pair correctly identifies the aim of the Jesuit mission in 1557 and the Tigrayan warlord invited to Gondar by Empress Mintewab to counter Wollo Oromo court power?",
+        "options": [
+          "A. Aim: Establish modern secular schools; Warlord: Emperor Tewodros II",
+          "B. Aim: Expand Catholicism contrary to the traditional Monophysite/Miaphysite theology of the EOC; Warlord: Ras Mikael Sehul",
+          "C. Aim: Translate the Quran into Latin; Warlord: Mera Teklehaimanot",
+          "D. Aim: Build maritime shipyards in Massawa; Warlord: King Lalibela"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Jesuit Mission & Ras Mikael Sehul (HU Midterm Source 1510, Q21 & Q22): (1) The Jesuit mission of 1557 aimed to convert Ethiopia to Roman Catholicism contrary to traditional Alexandrian Orthodox theology. (2) Empress Mintewab invited the powerful Tigrayan warlord Ras Mikael Sehul to Gondar in 1768 to counterbalance Wollo Oromo influence. In 1769, Sehul had King Iyoas killed, inaugurating the Zemene Mesafint!",
+        "exp_om": "Deebii Sirrii: B! Ergama Jesuit fi Ras Mikael Sehul (HU Midterm Q21 & Q22): Ergama Kaatolikii babal'isuu ture; Giiftii Mintewab immoo dhiibbaa Oromoo Wollo qolachuuf Ras Mikael Sehul Tigraay irraa waamte. Innis bara 1769 mooticha ajjeesuun Zemene Mesafint eegalchiise.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢየሱሳውያን ተልዕኮ እና ራስ ሚካኤል ስሑል (HU Midterm Q21 & Q22)፦ የ1557ቱ የኢየሱሳውያን ተልዕኮ ካቶሊክን ማስፋፋት ሲሆን፤ እቴጌ ምንትዋብ የወሎ ኦሮሞዎችን ተጽዕኖ ለመግታት የጋበዙት ራስ ሚካኤል ስሑልን ነበር። እሳቸውም በ1769 ንጉሡን ኢዮአስን በመግደል ዘመነ መሳፍንትን ጀመሩ።"
+      }
+    ],
+    "4": [
+      {
+        "id": "hist_ch4_hu_q1_solomonic_restoration_kebra_nagast",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1508 & 1510, Q10 & T/F Q1)",
+        "q": "In 1270, Yekuno-Amlak overthrew the Zagwe dynasty claiming legitimacy through which historic rationale and canonical text?",
+        "options": [
+          "A. Tracing unbroken blood descent from King Solomon and Queen Makeda (Queen of Sheba) via the Kebra Nagast",
+          "B. Direct apostolic descent from Saint Mark authorized by the Alexandrian Patriarchate in Cairo",
+          "C. Divine election confirmed through the legal codex Fetha Nagast during King Lalibela's reign",
+          "D. Military alliance with the Mamluk Sultanate of Egypt recorded in the Book of Aksum"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Solomonic Restoration & Kebra Nagast (HU Exam Q10 & T/F Q1): In 1270, Yekuno-Amlak overthrew the last Zagwe monarch (Yetbarek) and established the \"Solomonic\" dynasty. The ideological legitimacy of this restoration was anchored in the Kebra Nagast (\"Glory of Kings\"), which asserted that Ethiopian monarchs possessed divine royal lineage descending directly from King Solomon of Israel and Queen Makeda (the Queen of Sheba) through their son Menelik I.",
+        "exp_om": "Deebii Sirrii: A! Deebisanii Dhaabuu Solomoonikii fi Kebra Nagast (HU Exam Q10 & T/F Q1): Bara 1270tti Yekuno-Amlak mootummaa Zaaguwee kuffiisuun mootummaa \"Solomoonik\" hundeesse. Bu'uura amantii fi seera qabeessummaa kan ta'e kitaaba Kebra Nagast (\"Ulfina Moototaa\") yoo ta'u, dhiiga mooticha Solomoon fi Giiftii Maakidaa (Nigist Saabaa) ilma isaanii Minilik 1ffaa irraa dhalootaan dhufuu ibsa.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሰለሞናዊ ሥርወ-መንግሥት ተሃድሶና ክብረ ነገሥት (HU Exam Q10 & T/F Q1)፦ በ1270 ዓ.ም ይኩኖ-አምላክ የዛግዌን መንግሥት ጥሎ \"ሰለሞናዊ\" የተሰኘውን ሥርወ-መንግሥት መሠረተ። ለዚህም እንደ ርዕዮተ-ዓለማዊ ሕጋዊነት ማረጋገጫ የተጠቀመው ክብረ ነገሥትን ሲሆን፤ ይህም ነገሥታቱ ከእስራኤሉ ንጉሥ ሰሎሞንና ከንግሥት ማክዳ (የሳባ ንግሥት) በልጃቸው ቀዳማዊ ምኒልክ በኩል የመጣ ያልተቋረጠ የዘር ሐረግ እንዳላቸው ያትታል።"
+      },
+      {
+        "id": "hist_ch4_hu_q2_royal_prison_amba_gishen",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q12)",
+        "q": "Which medieval monarch established the royal mountain prison at Amba-Gishen around 1300, and for what primary purpose?",
+        "options": [
+          "A. Amde-Tsion; to confine rebel Muslim governors of Ifat and Adal",
+          "B. Widim-Ra'ad; to detain male descendants of Yekuno-Amlak and prevent dynastic succession civil wars",
+          "C. Zara-Yaqob; to isolate heretical Stephanite monks who rejected royal authority",
+          "D. Yekuno-Amlak; to store church treasures and royal gold bullion away from pastoralists"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Royal Prison at Amba-Gishen (HU Exam Q12): Around 1300, Emperor Widim-Ra'ad (r. 1299–1314) established the royal prison at the inaccessible flat-topped mountain of Amba-Gishen in Wollo. All male princes of the Solomonic bloodline—except the reigning monarch and his immediate heir—were detained there to avert fratricidal succession struggles and palace civil wars upon a monarch's demise.",
+        "exp_om": "Deebii Sirrii: B! Mana Hidhaa Moototaa Amba-Gishen (HU Exam Q12): Naannoo bara 1300tti Mootichi Widim-Ra'ad (1299–1314) mana hidhaa moototaa gaara Amba-Gishen irratti hundeesse. Ilmaan dhiiraa sanyii mootummaa hundi akka hin lolleniif achitti akka hidhaman taasifame, kunis lola sivil dhaloota mootota gidduutti uumamu ittisuuf ture.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የአምባ ግሽን ንጉሣዊ እስር ቤት (HU Exam Q12)፦ በ1300 ገደማ ዓፄ ውድም-ራዕድ (1299–1314) በአምባ ግሽን ተራራ ላይ ንጉሣዊ እስር ቤትን አቋቋመ። ዋና ዓላማውም የሰለሞናዊ ዘር ያላቸው የወንድ ልዑላን በዙፋን ውድድር የእርስ በርስ ጦርነት እንዳይቀሰቅሱ እዚያ እንዲታሰሩ በማድረግ የሥልጣን ሽግግር ቀውሶችን ለመከላከል ነበር።"
+      },
+      {
+        "id": "hist_ch4_hu_q3_ewostatewos_vs_estifanosites",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1508, Q8 & T/F Q9)",
+        "q": "How did the reform movement of Abba Ewostatewos differ essentially from that of the Estifanosites (Stephanites)?",
+        "options": [
+          "A. Ewostatians rejected monasticism; Estifanosites accepted Roman Catholic papal supremacy",
+          "B. Ewostatians advocated strict observance of the Saturday Sabbath; Estifanosites stressed extreme poverty, self-subsistence, equality, and total independence from secular state authority",
+          "C. Ewostatians allied with Muslim traders in Zeila; Estifanosites demanded an aggressive crusade against Adal",
+          "D. Ewostatians supported pagan practices in Damot; Estifanosites authored the text Metsafe-Birhan"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Ewostatewos vs. Estifanosites Movements (HU Exam Q8 & T/F Q9): The Ewostatian movement (14th C.) demanded strict observance of both the Saturday Sabbath and Sunday. In contrast, the Estifanosites (followers of Abba Estifanos in the 15th C.) championed rigorous monastic poverty, labor self-subsistence, socio-spiritual equality, and absolute non-compliance with secular imperial authority (notably refusing to prostrate or bow before Emperor Zara-Yaqob).",
+        "exp_om": "Deebii Sirrii: B! Sochiilee Ewosxaatewoos fi Isxifaanoosotaa (HU Exam Q8 & T/F Q9): Sochii Ewosxaatewoos (jaarraa 14ffaa) Sanbata duraa (Dilbata waliin) kabajuu irratti ciche. Gama biraatiin, Isxifaanoosotni (jaarraa 15ffaa) hiyyummaa cimaa, hojiin of danda'uu, walqixxummaa fi mootummaa biyya lafaaf jilbeeffachuu diduu (Zara-Yaqobiif sujuuda diduu) irratti cichan.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኤዎስጣቴዎስና የእስጢፋኖሳውያን ንቅናቄዎች (HU Exam Q8 & T/F Q9)፦ የኤዎስጣቴዎስ ንቅናቄ (በ14ኛው ክ/ዘ) የቀዳሚት ሰንበትን ከእሁድ እኩል በጥብቅ ማክበርን አስተማረ። በተቃራኒው እስጢፋኖሳውያን (የ15ኛው ክ/ዘ የአባ እስጢፋኖስ ተከታዮች) ፍጹም መንፈሳዊ ድህነትን፣ በጉልበት ራስን መቻልን፣ እኩልነትንና ለዓለማዊ ንጉሣዊ ሥልጣን አለመንበርከክን (ለንጉሥ ዘርዓ ያዕቆብ አንሰግድም ማለትን) አጥብቀው አስተምረዋል።"
+      },
+      {
+        "id": "hist_ch4_hu_q4_zara_yaqob_reforms_diplomacy",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q11)",
+        "q": "Which set of accomplishments accurately characterizes the reign of Emperor Zara-Yaqob (1434–1468)?",
+        "options": [
+          "A. Reconciled Ewostatians at Council of Debre Mitmaq, authored Metsafe-Birhan, defeated Sultan Ahmad Badlay at Yeguba (1445), and sent Pietro Rombulo to Europe (1450)",
+          "B. Expelled all European Jesuits, established Gondar as permanent capital, and adopted the Closed-Door policy",
+          "C. Converted to Roman Catholicism, abolished the Alexandrian abun, and signed the Treaty of Addis Ababa",
+          "D. Founded the Sultanate of Ifat, built the Jegol wall, and introduced firearms from Portugal"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Emperor Zara-Yaqob's Reforms (HU Exam Q11): Emperor Zara-Yaqob (1434–1468) consolidated church-state administration by settling the Sabbath controversy at the Council of Debre Mitmaq (1450) reconciling Ewostatians, authored influential theological books including Metsafe-Birhan (\"Book of Light\"), crushed Sultan Ahmad Badlay of Adal at the Battle of Yeguba (1445), and dispatched the Sicilian envoy Pietro Rombulo to European courts in 1450 to foster artisan and technical ties.",
+        "exp_om": "Deebii Sirrii: A! Haaromsa Mooticha Zara-Yaqob (HU Exam Q11): Mootiin Zara-Yaqob (1434–1468) falmii Sanbataa Yaa'ii Dabra Mitmaaq (1450) irratti araarse, kitaaba Metsafe-Birhan barreesse, lola Yeguubaa (1445) irratti Sulxaan Ahmad Badlaay mo'e, fi bara 1450tti ergamaa Pietro Rombulo gara Awrooppaatti erge.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዓፄ ዘርዓ ያዕቆብ ማሻሻያዎችና ዲፕሎማሲ (HU Exam Q11)፦ ዓፄ ዘርዓ ያዕቆብ (1434–1468) በደብረ ምጥማቅ ጉባኤ (1450) የሰንበትን ክርክር በማስታረቅ ኤዎስጣቴዎሳውያንን አንድ አደረገ፤ መጽሐፈ ብርሃንን ደረሰ፤ በ1445 በየጉባ ጦርነት የአዳልን ሱልጣን አህመድ በድላይን ድል አደረገ፤ እንዲሁም በ1450 ፒዬትሮ ሮምቡሎን የቴክኒክ ዕውቀት ለማምጣት ወደ አውሮፓ ላከ።"
+      },
+      {
+        "id": "hist_ch4_hu_q5_cause_christian_muslim_conflicts",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1508, T/F Q2 & Q3)",
+        "q": "According to verified Haramaya University exam records, what was the primary, fundamental cause of military clashes between the medieval Christian Kingdom and Muslim Sultanates?",
+        "options": [
+          "A. Inherent irreconcilable religious and theological animosity between Christianity and Islam",
+          "B. Economic rivalry over control of lucrative long-distance trade routes and commerce passing through the port of Zeila",
+          "C. Colonial territorial conquest orchestrated by Ottoman Turkish pashas in the 14th century",
+          "D. Clashes resulting from Portuguese Catholic missions enforcing baptism in the coastal lowlands"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Cause of Christian-Muslim Conflicts (HU Exam T/F Q2 & Q3): A central HU exam concept is that religious differences served primarily as an ideological banner of mobilization; the fundamental driving cause was economic competition for hegemony over the Zeila trade route connecting southwestern riches (gold, civet, ivory, slaves) to the Red Sea and Gulf of Aden. Trade was both the engine for the rise of Muslim sultanates and the vital lifeline sought by Christian monarchs.",
+        "exp_om": "Deebii Sirrii: B! Sababa Walitti Bu'iinsa Kiristaana fi Muslimaa (HU Exam T/F Q2 & Q3): Qabxiin qormaataa HU inni guddaan: amantiin akka meeshaa kakaasutti fayyade malee, sababni bu'uuraa dorgommii dinagdee karaa daldala dheeraa buufata Zeylaa to'achuu irratti ture. Daldalli ka'umsa sulxaanotaatiifis ta'ee bulchiinsa mootota kiristaanaatiif bu'uura madaallii dinagdee ture.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የክርስቲያን-ሙስሊም ግጭት ዋነኛ መንስኤ (HU Exam T/F Q2 & Q3)፦ የሐረማያ ፈተናዎች የሚያረጋግጡት መሠረታዊ እውነታ፡ ሃይማኖታዊ ልዩነቶች የቅስቀሳ ሽፋን ነበሩ እንጂ፤ ዋናውና መሠረታዊው የግጭቶቹ መንስኤ በዘይላ ወደብ በኩል የሚያልፈውን የሩቅ ንግድ መስመርና ገቢን ለመቆጣጠር የተደረገው የኢኮኖሚ ፉክክር ነው። ንግድ ለሙስሊም ሱልጣኔቶች መነሳትም ሆነ ለክርስቲያኑ መንግሥት ህልውና ወሳኝ ነበር።"
+      },
+      {
+        "id": "hist_ch4_hu_q6_rise_ifat_and_adal_walasma",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q13)",
+        "q": "Which statement accurately describes the origins of the Walasma dynasty and the chronological transition from Ifat to Adal?",
+        "options": [
+          "A. Umar Walasma founded Ifat in 1285; facing Highland Christian pressure, a branch relocated southeast to Dakar near Harar in 1367 to establish Adal",
+          "B. Ahmad Gragn founded the Walasma dynasty in Harar in 1529, later expanding northward to annex Ifat",
+          "C. The Walasma dynasty originated in Dahlak island and established Zeila as their sole capital throughout the 13th century",
+          "D. Widim-Ra'ad established Ifat as a tributary province under Amba-Gishen supervision in 1300"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Rise of Ifat and Adal (Walasma Dynasty) (HU Exam): Umar Walasma established the Sultanate of Ifat in 1285 in the eastern foothills of Shoa, consolidating Muslim trade hegemony. After heavy military confrontations with Emperor Amde-Tsion and subsequent Christian rulers, members of the Walasma ruling clan retreated southeastward in 1367 and established the Sultanate of Adal, initially centered at Dakar near Harar, before later shifting to Harar.",
+        "exp_om": "Deebii Sirrii: A! Ka'umsa Ifaat fi Adaal (Warra Walaasmaa) (HU Exam): Umar Walaasmaa bara 1285tti Sulxaanummaa Ifaat hundeesse. Dhiibbaa waraana mootota kiristaanaa (keessumaa Amde-Tsion) booda, qomoon Walaasmaa bara 1367tti gara kibba-bahaatti socho'uun Daakar (naannoo Harar) irratti Sulxaanummaa Adaal hundeessan.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኢፋትና አዳል መነሳት (የዋላስማ ሥርወ-መንግሥት) (HU Exam)፦ ዑመር ዋላስማ በ1285 የኢፋት ሱልጣኔትን በምሥራቅ ሸዋ መሠረተ። ከዓፄ ዐምደ-ጽዮንና ተከታይ የክርስቲያን ነገሥታት ጋር ከተደረጉ ጦርነቶች በኋላ፣ የዋላስማ ገዢ ቤተሰብ በ1367 ወደ ደቡብ-ምሥራቅ በማፈግፈግ በዳካር (ሐረር አቅራቢያ) የአዳል ሱልጣኔትን አቋቋመ።"
+      },
+      {
+        "id": "hist_ch4_hu_q7_medieval_market_centers_massawa_zeila",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q13)",
+        "q": "Which medieval entrepots served as the principal inland trading market centers for the Massawa route and the Zeila route respectively?",
+        "options": [
+          "A. Massawa Route: Dabarwa and Asmara; Zeila Route: Gandabalo, Weez-Gebeya, and Wasel",
+          "B. Massawa Route: Ankober and Harar; Zeila Route: Matara and Adulis",
+          "C. Massawa Route: Bonga and Jimma; Zeila Route: Axum and Yeha",
+          "D. Massawa Route: Gondar and Gorgora; Zeila Route: Gambella and Metemma"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Medieval Market Centers (HU Exam Q13): In the hinterland connecting to the northern port of Massawa, the two major commercial entrepots were Dabarwa (the political seat of the Bahre-Negash) and Asmara. For the eastern long-distance route leading to the Gulf of Aden port of Zeila, the critical inland market junctions were Gandabalo, Weez-Gebeya, and Wasel.",
+        "exp_om": "Deebii Sirrii: A! Wiirtuulee Gabaa Jiddu-galeessaa (HU Exam Q13): Karaa buufata kaabaa Masawaa geessu irratti wiirtuuleen daldalaa Dabarwaa (teessoo Bahre-Nagaash) fi Asmaraa turan. Karaa buufata bahaa Zeylaa geessu irratti immoo Gandabaaloo, Weez-Gabaa, fi Waasel wiirtuulee gabaa gurguddoo turan.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የመካከለኛው ዘመን የገበያ ማዕከላት (HU Exam Q13)፦ ወደ ሰሜኑ የምጽዋ ወደብ በሚወስደው የውስጥ መስመር ላይ ሁለቱ ዋና የንግድ ማዕከላት ዳባርዋ (የባሕረ-ነጋሽ መቀመጫ) እና አስመራ ነበሩ። ወደ ምሥራቁ የዘይላ ወደብ በሚያመራው የንግድ መስመር ላይ ደግሞ ጋንዳባሎ፣ ዊዝ-ገበያ እና ዋሰል ወሳኝ የገበያ ከተሞች ነበሩ።"
+      },
+      {
+        "id": "hist_ch4_hu_q8_ethio_european_relations_queen_elleni",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q14 & Matching Q1)",
+        "q": "What primary factor stimulated 15th-century Ethiopian-European contacts, and what pivotal role was played by Queen Elleni in 1512?",
+        "options": [
+          "A. Motivated by European imperial scramble for African colonies; Queen Elleni surrendered coastal ports to England",
+          "B. Motivated by the Legend of Prester John and Ethiopian royal requests for technical/military artisans; Queen Elleni dispatched envoy Mathew to Portugal",
+          "C. Driven by Venetian demands for coffee monopolies; Queen Elleni signed an exclusive naval pact with the Ottoman Empire",
+          "D. Stimulated by Alexandrian decrees to crush Islam; Queen Elleni led an army into Cairo"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! 15th-Century Ethio-European Relations & Queen Elleni (HU Exam Q14 & Matching Q1): Fifteenth-century contact was driven by the myth of Prester John (a powerful Christian king in the East) and Ethiopian emperors seeking European firearm artisans, stonemasons, and craftsmen (NOT modern European colonialism!). In 1512, Queen Mother/Regent Elleni (acting for the young Libne-Dingil) dispatched the Armenian envoy Mathew (Matewos) to King Manuel I of Portugal, initiating the strategic alliance that culminated in the 1541 military expedition.",
+        "exp_om": "Deebii Sirrii: B! Walitti Dhufeenya Itoophiyaa-Awrooppaa fi Giiftii Elenii (HU Exam Q14 & Matching Q1): Jaarraa 15ffaatti walitti dhufeenyi Oduu Durii Piresiter Joon (Prester John) fi fedhii mootota Itoophiyaa ogeessota teeknikaa fi meeshaa lolaa Awrooppaa irraa argachuu irratti hundaa'e (kolonii miti!). Bara 1512tti Giiftiin Elenii ergamaa Armeeniyaa Maatewoos gara mooticha Poorchugaalitti erguun walta'iinsa waraanaa jalqabsiiste.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የ15ኛው ክ/ዘ የኢትዮ-አውሮፓ ግንኙነትና ንግሥት እሌኒ (HU Exam Q14 & Matching Q1)፦ የ15ኛው ክ/ዘ ግንኙነት በፕሬስተር ጆን (የቀሲስ ዮሐንስ) አፈ-ታሪክ እና የኢትዮጵያ ነገሥታት በፈለጉት የቴክኒክና የጦር መሣሪያ ባለሙያዎች ፍላጎት የተመሠረተ እንጂ (የቅኝ ግዛት ፍላጎት አልነበረም!)። በ1512 ንግሥት እሌኒ (የልብነ-ድንግል ሞግዚት) አርመናዊውን መልእክተኛ ማቴዎስን ወደ ፖርቱጋል በመላክ ወታደራዊ ጥምረቱን ጀመረች።"
+      }
+    ],
+    "5": [
+      {
+        "id": "hist_ch5_hu_q1_shimbra_kure_woina_dega",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Sources 1508 & 1512, Matching Q2, Q3, Q5, T/F Q5)",
+        "q": "Which statement accurately presents the decisive encounters of the Adal-Christian war, including key figures involved?",
+        "options": [
+          "A. Imam Ahmad defeated Libne-Dingil at Shimbra Kure in 1529; Gelawdewos, advised by Queen Mother Seble-Wongel, defeated and killed Ahmad at Woina-Dega on February 25, 1543",
+          "B. Imam Ahmad defeated Gelawdewos at Shimbra Kure in 1329; Cristovao da Gama defeated Ahmad single-handedly at Massawa in 1530",
+          "C. Libne-Dingil crushed Imam Ahmad at Woina-Dega in 1529; Bati Del Wanbera surrendered the Adal Sultanate to Portugal",
+          "D. Mahfuz killed Gelawdewos at Shimbra Kure in 1543; Emperor Susenyos restored peace through Jesuit baptism"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Battles of Shimbra Kure & Woina-Dega (HU Exam Matching Q2, Q3, Q5, T/F Q5): At Shimbra Kure in 1529 (HU exams frequently trap students with 1329—which is FALSE!), Imam Ahmad Ibrahim al-Ghazi (Gragn) decisively defeated Emperor Libne-Dingil. His wife Bati Del Wanbera (daughter of Mahfuz) provided strong political-military backing. On February 25, 1543, Emperor Gelawdewos—tactically advised by Queen Mother Seble-Wongel and reinforced by surviving Portuguese musketeers—defeated and killed Imam Ahmad at the Battle of Woina-Dega near Lake Tana.",
+        "exp_om": "Deebii Sirrii: A! Lolawwan Shimbra Kuree fi Wayna-Dagaa (HU Exam Matching Q2, Q3, Q5, T/F Q5): Bara 1529tti (qormaanni HU yeroo baay'ee 1329 jedhee soba kaa'a!) Imam Ahmad Giraany Shimbra Kuree irratti Libne-Dingil injifate. Haati warraa isaa Baatii Dambal-Wambaraa (intala Mahfuz) gargaarsa guddaa goote. Guraandhala 25, 1543tti Mootichi Galaawdewos — gorsa Haadha Mootii Sabla-Wangeel fi musketeerota Poorchugaaliin — lola Wayna-Dagaa irratti Ahmadiin ajjeese.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የሺምብራ ኩሬና የወይና ደጋ ጦርነቶች (HU Exam Matching Q2, Q3, Q5, T/F Q5)፦ በ1529 (የሐረማያ ፈተና በ1329 በማለት በተደጋጋሚ ያታልላል!) ኢማም አህመድ ግራኝ በሺምብራ ኩሬ ልብነ-ድንግልን አሸነፈ። ሚስቱ ባቲ ድል ወንበራ (የመሐፉዝ ልጅ) ወሳኝ ድጋፍ ነበራት። የካቲት 25, 1543 ዓፄ ገላውዴዎስ — በእቴጌ ሰብለ-ወንጌል ወታደራዊ ምክርና በፖርቱጋል ወታደሮች ታግዞ — በወይና ደጋ ጦርነት አህመድ ግራኝን ገደለ።"
+      },
+      {
+        "id": "hist_ch5_hu_q2_consequences_gragn_war_emir_nur",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1512, Q18 & Matching Q6)",
+        "q": "Which proposition is FALSE regarding the consequences of Imam Ahmad's wars, and what was Emir Nur ibn Mujahid's historical legacy?",
+        "options": [
+          "A. FALSE proposition: \"The Christian kingdom emerged from the war economically, demographically, and militarily stronger than ever\"",
+          "B. TRUE legacy: Both Adal and the Christian kingdom were severely exhausted, paving the way for the Oromo population movement",
+          "C. TRUE legacy: Emir Nur ibn Mujahid killed Emperor Gelawdewos in 1559 and fortified Harar by constructing the walled Jegol",
+          "D. FALSE proposition: \"Emir Nur surrendered Harar to the Portuguese fleet in 1559 and converted to Catholicism\""
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Consequences of Ahmad Gragn's War & Emir Nur (HU Exam Q18 & Matching Q6): It is completely FALSE to state that the Christian kingdom emerged stronger; in reality, both the Christian Kingdom and Muslim Adal were utterly exhausted, creating a demographic and military vacuum that facilitated the great Oromo population movement. In 1559, Adal leader Emir Nur ibn Mujahid defeated and killed Emperor Gelawdewos at the Battle of Fatagar, and he constructed the protective Jegol wall enclosing Harar.",
+        "exp_om": "Deebii Sirrii: A! Miidhaa Waraana Ahmad Giraany fi Amiir Nuur (HU Exam Q18 & Matching Q6): \"Mootummaan kiristaanaa waraanicha booda dinagdeefi waraanaan daran cimee ba'e\" jechuun gonkumaa SOBA dha! Lamaan isaaniyyuu waan laafaniif sochiin uummata Oromoo bal'inaan raawwatame. Amiir Nuur bara 1559tti Mooticha Galaawdewos ajjeesuun dallaa Jaagol Harar ijaare.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የግራኝ ጦርነት ውጤቶችና አሚር ኑር (HU Exam Q18 & Matching Q6)፦ \"የክርስቲያን መንግሥት ከጦርነቱ በኋላ በኢኮኖሚና በውትድርና ከመቼውም ጊዜ በላይ በልጽጎና ጠንክሮ ወጣ\" የሚለው ፈጽሞ ውሸት ነው! ሁለቱም ኃይሎች በከፍተኛ ሁኔታ ስለደከሙ ለኦሮሞ ሕዝብ እንቅስቃሴ አመቺ ሁኔታ ተፈጠረ። አሚር ኑር ኢብን ሙጃሂድ በ1559 ዓፄ ገላውዴዎስን ገደለ፤ የሐረርን የጀጎል ግንብም አሠራ።"
+      },
+      {
+        "id": "hist_ch5_hu_q3_jesuit_mission_susenyos_abdication",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q17 & Q21)",
+        "q": "Why did Emperor Susenyos formally abdicate the imperial throne in 1632?",
+        "options": [
+          "A. Following defeat by Ottoman naval bombardments at the coastal port of Massawa",
+          "B. Devastating civil wars, popular massacres, and peasant and noble rebellions provoked by his imposition of Roman Catholicism",
+          "C. Formal peace treaties orchestrated by Patriarch Afonso Mendes with the Oromo Gadaa council",
+          "D. Pressure from Protestant missionaries requiring adherence to Calvinist doctrine"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Jesuit Mission (1557) & Susenyos's Abdication (1632) (HU Exam Q17, Q21 & Matching Q4, Q7): The 1557 Jesuit mission led by Andre de Oviedo promoted Dyophysite Catholicism against Monophysite/Miaphysite Orthodoxy. Emperor Ze-Dingil secretly converted first, but Emperor Susenyos declared Catholicism state religion in 1622 under Patriarch Mendes. This sparked bloody uprisings, culminating in the battle of Denqez. Shaken by the slaughter of his own subjects, Susenyos reinstated Orthodoxy and abdicated in 1632 in favor of his son Fasiledes.",
+        "exp_om": "Deebii Sirrii: B! Ergama Jesuit fi Gadhiifama Aangoo Susinyoos (1632) (HU Exam Q17, Q21): Ergamni Jesuit 1557 Kaatolikii babal'isuuf dhufe. Susinyoos bara 1622tti amantii Kaatolikii amantii mootummaa taasise. Kunis fincila qotee bulaa fi qondaaltotaa uumuun dhiigni dhangala'e. Susinyoos dhiiga dhangala'etti gaddiin amantii Ortodoksii deebisee bara 1632tti ilma isaa Faasiiladasitti taayitaa dabarsee gadhiise.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የኢየሱሳውያን ተልዕኮና የሱስንዮስ ዙፋን መልቀቅ (1632) (HU Exam Q17, Q21)፦ የ1557ቱ የኢየሱሳውያን ተልዕኮ ካቶሊክን ለማስፋፋት መጣ። ዘ-ድንግል በድብቅ ተጠመቀ፤ ሱስንዮስ በ1622 ካቶሊክን የመንግሥት ሃይማኖት አደረገ። ይህም ከፍተኛ የሕዝብ፣ የገበሬና የመኳንንት ደም አፋሳሽ አመጽ አስከተለ። በመጨረሻም በፈሰሰው ደም የተጸጸቱት ሱስንዮስ ኦርቶዶክስን መልሰው በ1632 ዙፋኑን ለልጃቸው ፋሲለደስ አስረከቡ።"
+      },
+      {
+        "id": "hist_ch5_hu_q4_fasiledes_closed_door_gondar",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Which major policies and institutions were initiated by Emperor Fasiledes (1632–1667)?",
+        "options": [
+          "A. Restored Orthodox Tewahedo faith, expelled Jesuit missionaries, founded Gondar (1636), moved the royal prison to Amba Wahni, and enforced the Closed-Door Policy",
+          "B. Established an alliance with Spain, built Catholic cathedrals at Debre Libanos, and decentralized power to regional ras",
+          "C. Converted the capital to Harar, integrated the Gadaa system into imperial law, and ceded Massawa to Egypt",
+          "D. Created the Leba Shay detection method, signed the Hewett Treaty, and modernized artillery at Gafat"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Emperor Fasiledes & The Closed-Door Policy (1632–1667): Upon ascending the throne in 1632, Fasiledes immediately restored the Ethiopian Orthodox Tewahedo Church, expelled Portuguese and Spanish Jesuits, established Gondar as a magnificent permanent capital in 1636, instituted Amba Wahni as the new royal mountain prison for contentious princes, and established diplomatic ties with neighboring Muslim states (Yemen, Swahili, Mogadishu) to enforce a strict Closed-Door Policy against European entry.",
+        "exp_om": "Deebii Sirrii: A! Mooticha Faasiiladas fi Imaammata Cufaa (HU Exam): Faasiiladas bara 1632tti amantii Ortodoksii Tewahido deebise, ergoota Jesuit biyyaa baase, bara 1636tti Gondar akka magaalaa guddittiitti hundeesse, mana hidhaa moototaa gara Amba Wahniitti jijjiire, akkasumas Awrooppaanonni akka hin seenne Imaammata Balbala Cufaa (Closed-Door Policy) hojiirra oolche.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ዓፄ ፋሲለደስና የዝግ-በር ፖሊሲ (1632–1667) (HU Exam)፦ ፋሲለደስ በ1632 ዙፋን እንደያዙ የኦርቶዶክስ ተዋሕዶ ሃይማኖትን መለሱ፤ የኢየሱሳውያን ሚስዮናውያንን አባረሩ፤ በ1636 ጎንደርን ቋሚ ዋና ከተማ አድርገው መሠረቱ፤ የልዑላንን እስር ቤት ወደ አምባ ዋህኒ አዛወሩ፤ እንዲሁም አውሮፓውያን እንዳይገቡ የዝግ-በር ፖሊሲን (Closed-Door Policy) አወጁ።"
+      },
+      {
+        "id": "hist_ch5_hu_q5_gadaa_system_luba_grade",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q19 & Q20)",
+        "q": "Which institutional features correctly define the Oromo Gadaa system, particularly regarding the Luba grade?",
+        "options": [
+          "A. Hereditary dynasty where leaders retain absolute authority for life",
+          "B. Eight-year periodic power succession, elected democratic leadership, and power-sharing, with the Luba grade (ages 41–48) forming the governing council",
+          "C. Military oligarchy dominated by retired Qallu ritual leaders who rule indefinitely",
+          "D. Feudal landlord tenure where land allocations determine hereditary rank in the Chaffe assembly"
+        ],
+        "ans": 1,
+        "exp_en": "Correct Answer: B! Gadaa System Features & Luba Grade (HU Exam Q19, Q20): The Gadaa system is structured on periodic generational cohort progression every 8 years, collective decision-making, and peaceful democratic transfer of authority—leadership is NEVER held for life! The Luba grade (composed of individuals aged roughly 41 to 48) is the executive governing grade, headed by the elected Abba Gadaa and his council, who administer the polity during their specific 8-year term.",
+        "exp_om": "Deebii Sirrii: B! Amaloota Sirna Gadaa fi Sadarkaa Luubaa (HU Exam Q19, Q20): Sirni Gadaa waggaa 8n aangoo nagaan walharkaa fuudhuu, hoggana dimokiraatawaa filannoon dhufu fi qoodiinsa aangoo qaba — gonkumaa aangoo umurii guutuu miti! Sadarkaan Luubaa (waggaa 41–48) sadarkaa mootummaa fi bulchiinsa Gadaa ta'ee Abbaa Gadaatiin durfama.",
+        "exp_am": "ትክክለኛ መልስ፡ B! የጋዳ ሥርዓትና የሉባ ደረጃ (HU Exam Q19, Q20)፦ የጋዳ ሥርዓት በየ 8 ዓመቱ በሰላማዊ መንገድ ሥልጣን የሚተላለፍበት፣ ዲሞክራሲያዊ የምርጫ አመራርና የሥልጣን ክፍፍል ያለው ሥርዓት ነው — የዕድሜ ልክ አመራር ፈጽሞ የለም! የሉባ ደረጃ (ከ41–48 ዓመት) በአባ ጋዳ የሚመራውና መንግሥቱን ለ8 ዓመታት የሚያስተዳድረው የሥራ አስፈጻሚ እርከን ነው።"
+      },
+      {
+        "id": "hist_ch5_hu_q6_oromo_integration_guddifachaa_moggaasaa",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1508, T/F Q8 & Q10)",
+        "q": "Through which social adoption mechanisms did the Oromo integrate non-Oromo populations with full egalitarian citizenship rights?",
+        "options": [
+          "A. Through Guddifachaa (individual/child adoption) and Moggaasaa (clan adoption into the gosa), fostering mutual cultural and linguistic exchange",
+          "B. Through forced religious baptism and chattel enslavement under hereditary landowners",
+          "C. Through military isolation wards that barred intermarriage and trade across the Gibe river",
+          "D. Through the Naftegna-Gabbar administrative registration system supervised by the Abba Qoro"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Oromo Integration Mechanisms (HU Exam T/F Q8 & Q10): The Oromo incorporated diverse groups as equal members via two principal institutions: Guddifachaa (adoption of an individual child/person by a foster parent with equal inheritance rights) and Moggaasaa (formal adoption of an entire non-Oromo clan into an Oromo gosa with oath ceremonies). These mechanisms fostered bidirectional acculturation, linguistic integration, and societal unity.",
+        "exp_om": "Deebii Sirrii: A! Tooftaalee Walitti-Makinsa Oromoo (HU Exam T/F Q8 & Q10): Uummanni Oromoo sabaafi sablammoota biraa mirga guutuun ofitti makuuf Guddifachaa (mucaa/nama dhuunfaa gosaan guddisuu) fi Moggaasaa (gosa guutuu gara gosa Oromootti makuu) fayyadama ture. Kunis jijjiirraa aadaa fi afaanii waloo gabbise.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኦሮሞ ውህደት ሥርዓቶች (ጉዲፈቻና ሞገሳ) (HU Exam T/F Q8 & Q10)፦ የኦሮሞ ሕዝብ ሌሎች ማህበረሰቦችን በእኩል ዜግነት ለማዋሃድ ጉዲፈቻን (የግለሰብን ወይም የሕፃንን ማደጎ ከእኩል ውርስ ጋር) እና ሞገሳን (ሙሉ ጎሣን ወደ ኦሮሞ ጎሳ በማካተት) ተጠቅሟል። ይህም የጋራ ባህላዊና ቋንቋዊ መስተጋብርን አዳብሯል።"
+      },
+      {
+        "id": "hist_ch5_hu_q7_southern_polities_mikretcho_zara_yaqob",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q4 & Q15)",
+        "q": "In the southwestern kingdoms of Enarya and Kafa, where did executive governing authority lie? And who authored the 17th-century rationalist treatise \"Hatata\"?",
+        "options": [
+          "A. Enarya/Kafa power: The council of Mikretcho; Philosophical treatise author: Zara Ya'iqob",
+          "B. Enarya/Kafa power: Solely the Kato divine king; Philosophical treatise author: Emperor Menelik I",
+          "C. Enarya/Kafa power: Jesuit bishops; Philosophical treatise author: Walda Heywat",
+          "D. Enarya/Kafa power: The Portuguese fleet captain; Philosophical treatise author: Widim-Ra'ad"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Southern Polities & Zara Ya'iqob (HU Exam Q4 & Q15): In the states of Enarya and Kafa, the monarch was not absolute; real governing checks rested with the Mikretcho (state advisory council of ministers). Separately, the renowned 17th-century Ethiopian philosopher who championed rationalist skepticism, religious tolerance, and human equality in his work \"Hatata\" (\"Inquiry\") was Zara Ya'iqob (1599–1692).",
+        "exp_om": "Deebii Sirrii: A! Mootummoota Kibbaa fi Zara Ya'iqob (HU Exam Q4 & Q15): Mootummoota Inaariyaa fi Kafaa keessatti aangoon dhugaa mana-marii gorsitootaa kan ta'e Mikretcho harka ture. Akkasumas, jaarraa 17ffaatti barreeffama falaasamaa \"Hatata\" (Qorannoo Sammuu) kan barreesse falaasama beekamaa Zara Ya'iqob ture.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የደቡብ መንግሥታት ሚክሬትቾና የዘርዓ ያዕቆብ ሐተታ (HU Exam Q4 & Q15)፦ በኤናርያና በካፋ መንግሥታት ውስጥ ትክክለኛው የሥልጣን ማመጣጠኛ በሚክሬትቾ (የአማካሪዎች ምክር ቤት) እጅ ነበር። እንዲሁም በ17ኛው መቶ ክፍለ ዘመን ምክንያታዊ ምርምርንና እኩልነትን የሰበከውን \"ሐተታ\" የተሰኘውን የፍልስፍና ድርሰት የጻፈው ፈላስፋው ዘርዓ ያዕቆብ (1599–1692) ነው።"
+      },
+      {
+        "id": "hist_ch5_hu_q8_mentewab_mikael_sehul_zemene_mesafint",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510, Q16 & Q22; Matching Q8-Q10)",
+        "q": "What political crisis in Gondar catalyzed the onset of the Zemene Mesafint (1769–1855), and what defined this era?",
+        "options": [
+          "A. Empress Mentewab invited Ras Mikael Sehul to counter Wubit Amito; Sehul assassinated King Iyoas in 1769, initiating an era of puppet kings, regional lords, and Yejju Oromo hegemony",
+          "B. The complete abolition of the monarchy and central throne by invading Ottoman armies",
+          "C. The immediate unification of all provinces under Emperor Tewodros II following the Battle of Derasge",
+          "D. The restoration of Zagwe rule in Roha orchestrated by Tigrayan governors"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Mentewab, Mikael Sehul & Zemene Mesafint (HU Exam Q16, Q22 & Matching Q8-Q10): Empress Mentewab (ruling 1728–1768) invited Tigray's formidable general Ras Mikael Sehul to Gondar to counter Queen Mother Wubit Amito and the Wollo Oromo court nobility. In 1769, Mikael Sehul deposed and assassinated King Iyoas, inaugurating the Zemene Mesafint (\"Era of the Princes\"). This era was characterized by powerless figurehead Solomonic emperors, de facto regional lords (Mesafint), and long-running Yejju Oromo dynastic regency (the Warra Sheh), but NOT complete abolition of the imperial monarchy.",
+        "exp_om": "Deebii Sirrii: A! Giiftii Mintiwab, Ras Mikaa'el Sihuul fi Zemene Mesafint (HU Exam Q16, Q22): Giiftiin Mintiwab dhiibbaa Wuubit Amitoo fi Oromoo Wallo madaalsisuuf Ras Mikaa'el Sihuul Tigraay irraa waamte. Mikaa'el Sihuul bara 1769tti Mooticha Iyo'aas ajjeesuun Zemene Mesafint eegalchiise. Barri kun mootota fakkeessaa, aanga'oota kutaalee, fi olaantummaa Warra Sheeh (Yajjuu) kan qabu ture.",
+        "exp_am": "ትክክለኛ መልስ፡ A! እቴጌ ምንትዋብ፣ ራስ ሚካኤል ስሑልና ዘመነ መሳፍንት (HU Exam Q16, Q22 & Matching Q8-Q10)፦ እቴጌ ምንትዋብ (1728–1768) የወቢት አሚቶንና የወሎ ኦሮሞ መኳንንትን ተጽዕኖ ለመቋቋም ራስ ሚካኤል ስሑልን ከትግራይ ጠሩ። ራስ ሚካኤል በ1769 ንጉሥ ኢዮአስን በማስገደል ዘመነ መሳፍንትን ጀመሩ። ዘመኑ በይስሙላ ነገሥታት፣ በክልላዊ መሳፍንት ፉክክርና በየጁ (ወረ ሼህ) የበላይነት የሚታወቅ እንጂ ዘውዱ ፈጽሞ አልተሻረም።"
+      }
+    ],
+    "6": [
+      {
+        "id": "hist_ch6_hu_q1_gibe_monarchies_leeqaa",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Which Gibe Oromo kingdom was established first, and who founded the western kingdom of Leeqaa-Naqamtee?",
+        "options": [
+          "A. Limmu-Enarya (founded by Bofo/Abba Gomol; peak under Ibsa/Abba Bagibo); Leeqaa-Naqamtee was founded by Bakaree Godana",
+          "B. Jimma (founded by Abba Jifar II); Leeqaa-Naqamtee was founded by Kumsa Moroda",
+          "C. Gera; Leeqaa-Naqamtee was founded by Moroda Bakaree",
+          "D. Gomma; Leeqaa-Naqamtee was founded by Emperor Tewodros II"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 5 Gibe Oromo Monarchies & Leeqaa States (HU Exam): The five Gibe monarchies that replaced traditional Gadaa councils in the southwest were Limmu-Enarya, Gumaa, Gomma, Jimma, and Gera. Limmu-Enarya was the earliest, founded by Bofo (Abba Gomol) and reaching its zenith under King Ibsa (Abba Bagibo). Further west in Wollega, the prosperous state of Leeqaa-Naqamtee was established by Bakaree Godana.",
+        "exp_om": "Deebii Sirrii: A! Mootummoota Gibee Shananii fi Leeqaa (HU Exam): Mootummoota Gibee shanan keessaa Limmu-Inaariyaan ishee jalqabaa yoo taatu, Bofoo (Abbaa Gomol) hundeeffamtee bara Ibsaa (Abbaa Baagiboo) daran badhaate. Gama dhihaatiin ammoo mootummaan Leeqaa-Naqamtee Bakaree Godanaatiin hundeeffame.",
+        "exp_am": "ትክክለኛ መልስ፡ A! አምስቱ የጊቤ ኦሮሞ መንግሥታትና ሌቃ (HU Exam)፦ በደቡብ-ምዕራብ ከተመሠረቱት አምስት የጊቤ መንግሥታት (ሊሙ-ኤናርያ፣ ጉማ፣ ጎማ፣ ጅማ፣ ገራ) መካከል ቀዳሚዋ ሊሙ-ኤናርያ ስትሆን የተመሠረተችው በቦፎ (አባ ጎሞል) ሲሆን በኢብሳ (አባ ባጊቦ) ዘመን ከፍተኛ ደረጃ ላይ ደረሰች። በወለጋ ደግሞ የሌቃ-ነቀምቴ መንግሥት በባካሬ ጎዳና ተመሠረተ።"
+      },
+      {
+        "id": "hist_ch6_hu_q2_nineteenth_century_trade_jabarti_afqala",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "Which two merchant associations dominated 19th-century Ethiopian long-distance trade, and what media of exchange were employed?",
+        "options": [
+          "A. Jabarti (northern Muslim merchants) and Afqala (southwestern Oromo Muslim merchants), utilizing Amole salt-bars and Maria Theresa Thalers (MTT)",
+          "B. Armenian maritime agents and Portuguese traders, utilizing paper bank notes and cowrie shells",
+          "C. French concessionaires and Egyptian caravans, utilizing Ethiopian gold dinars exclusively",
+          "D. Mahdist fighters and British consuls, utilizing bartered ivory only"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 19th-Century Long-Distance Trade (HU Exam): The two major indigenous trading groups were the Jabarti (northern Muslim merchants operating between Bonga, Gondar, and Massawa) and the Afqala (southwestern Oromo Muslim merchants operating routes connecting Jiren/Jimma to Zeila and the coast). Principal circulating media of exchange included Amole (bars of crystallized rock salt from the Afar depression) and Maria Theresa Thalers (silver Austrian coins).",
+        "exp_om": "Deebii Sirrii: A! Daldala Dheeraa Jaarraa 19ffaa (HU Exam): Gareewwan daldalaa ijoo lamaan: Jabaartii (daldaltoota Muslimaa kaabaa kan Boongaa, Gondar fi Masawaa gidduutti) fi Afqalaa (daldaltoota Muslimaa Oromoo kibba-lixaa kan Jiireen/Jimmaa irraa gara Zeylaatti) turan. Meeshaaleen sharafaa ijoo Amoolee (soogidda Afaar) fi Saantima Meetii Mariyaa Terezaa (MTT) turan.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ19ኛው መቶ ክፍለ ዘመን የሩቅ ንግድ (HU Exam)፦ ሁለቱ ዋና የንግድ ማኅበረሰቦች ጀበርቲ (የሰሜኑ መስመር ሙስሊም ነጋዴዎች ከቦንጋ እስከ ምጽዋ) እና አፍቀላ (የደቡብ-ምዕራብ የኦሮሞ ሙስሊም ነጋዴዎች ከጅሬን እስከ ዘይላ) ነበሩ። ዋነኞቹ መገበያያ ገንዘቦች ደግሞ አሞሌ ጨው (ከአፋር የሚመጣ) እና የማሪያ ቴሬዛ የብር ሳንቲም (MTT) ነበሩ።"
+      },
+      {
+        "id": "hist_ch6_hu_q3_kasa_hailu_four_battles_tewodros",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Which chronological sequence correctly orders the four military victories of Kasa Hailu that culminated in his coronation as Emperor Tewodros II?",
+        "options": [
+          "A. Gur Amba (Nov 1852) -> Gorgora Bichen/Togusa (Apr 1853) -> Ayshal (June 1853) -> Derasge (Feb 8, 1855)",
+          "B. Derasge (1852) -> Ayshal (1853) -> Gur Amba (1854) -> Gorgora (1855)",
+          "C. Metemma (1852) -> Gundet (1853) -> Gura (1854) -> Embabo (1855)",
+          "D. Shimbra Kure (1852) -> Woina-Dega (1853) -> Adwa (1854) -> Maqdela (1855)"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Kasa Hailu's 4 Battles Ending Zemene Mesafint (1852–1855): Kasa Hailu ended the Zemene Mesafint through 4 successive triumphs: (1) Defeated Dejjazmach Goshu Zewde of Gojjam at Gur Amba (Nov 1852); (2) Defeated 4 allied Yejju generals under Birru Aligaz at Gorgora Bichen/Togusa (Apr 1853); (3) Crushed the last Yejju regent Ras Ali II at Ayshal (June 1853); (4) Defeated Dejjazmach Wube of Tigray and Semien at Derasge (Feb 8, 1855), crowned the next day as Tewodros II.",
+        "exp_om": "Deebii Sirrii: A! Lolawwan 4 Kasaa Haayiluu (HU Exam): Kasaa Haayiluun Zemene Mesafint xumuruuf lola afur mo'e: (1) Gur Ambaa (Sadaasa 1852tti Goshuu Zawdee mo'e); (2) Gorgoraa Bican/Xoogusaa (Ebla 1853tti Birruu Aliigaaz mo'e); (3) Ayshaal (Waxabajjii 1853tti Ras Alii 2ffaa mo'e); (4) Daraasgee (Guraandhala 8, 1855tti Dejjazmach Wubee mo'e), sana booda Mootii Teewodroos 2ffaa jedhamee muudame.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የካሳ ኃይሉ 4 ወሳኝ ጦርነቶች (1852–1855)፦ ካሳ ኃይሉ ዘመነ መሳፍንትን ለማክተም 4 ተከታታይ ጦርነቶችን አሸነፈ፡ (1) በጉር አምባ (ህዳር 1852 የጎጃሙን ደጃዝማች ጎሹ ዘውዴን)፤ (2) በጎርጎራ ቢቸን/ጦጉሳ (ሚያዝያ 1853 ብሩ አሊጋዝን)፤ (3) በአይሻል (ሰኔ 1853 የየጁን ራስ ዓሊ 2ኛን)፤ (4) በደራስጌ (የካቲት 8, 1855 ደጃዝማች ውቤን) በማሸነፍ በማግስቱ ዓፄ ቴዎድሮስ 2ኛ ተብሎ ነገሠ።"
+      },
+      {
+        "id": "hist_ch6_hu_q4_tewodros_gafat_maqdela",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "What military defeat inspired Tewodros II's arms manufacture at Gafat, and how did his reign conclude at Maqdela?",
+        "options": [
+          "A. Defeat at Dabarki (1848) against Egyptian forces inspired casting cannons (\"Sebastopol\") at Gafat; defeated by Napier's expedition at Aroghe, he committed suicide at Maqdela on April 13, 1868",
+          "B. Defeat at Adwa against Italy; he was captured alive and imprisoned in London",
+          "C. Defeat at Metemma against Mahdists; he abdicated peacefully to Yohannes IV",
+          "D. Defeat at Embabo against Gojjam; he signed the Wuchale Treaty and retired to Begemder"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Tewodros II's Modernization at Gafat & Battle of Maqdela (1868): As a shifta in 1848, Kasa's defeat at Dabarki by disciplined, artillery-backed Egyptian forces proved that traditional valor was helpless against modern technology. At Gafat, he forced European craftsmen to forge cannons, including the mortar \"Sebastopol\". After diplomatic friction and Cameron's imprisonment, Sir Robert Napier led a British expedition; following the battle of Aroghe, Tewodros committed suicide on April 13, 1868, at Maqdela to avoid capture.",
+        "exp_om": "Deebii Sirrii: A! Teewodroos 2ffaa Gaafaat fi Maqdalaa (HU Exam): Lola Dabaarkii (1848) irratti waraana Gibxiin mo'amuun isaa teeknooloojii waraanaa ammayyaa akka barbaadu Teewodroositti agarsiise. Gaafaatitti ogeeyyii Awrooppaatiin madaafa \"Sebastopol\" hojjechiise. Booda waraana Biriitish Sir Robert Napier'n lola Aroogee irratti mo'amee, Ebla 13, 1868tti Maqdalaa irratti of ajjeese.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የቴዎድሮስ የጋፋት ቴክኖሎጂና የመቅደላ ፍጻሜ (1868)፦ በ1848 በደባርኪ ጦርነት በግብጽ ጦር መድፍ መሸነፉ ዘመናዊ ቴክኖሎጂ እንደሚያስፈልገው አሳመነው። በጋፋት \"ሴባስቶፖል\" የተሰኘውን ታላቅ መድፍ አሠራ። በእንግሊዝ ቆንስል ካሜሮን መታሰር ምክንያት በሰር ሮበርት ናፒየር የተመራው ጦር አሮጌ ላይ ድል ካደረገ በኋላ፣ ቴዎድሮስ እጅ ላለመስጠት ሚያዝያ 13, 1868 መቅደላ ላይ ራሱን አጠፋ።"
+      },
+      {
+        "id": "hist_ch6_hu_q5_yohannes_gundet_gura_hewett_metemma",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Which historical milestones correctly delineate the reign of Emperor Yohannes IV (1872–1889)?",
+        "options": [
+          "A. Defeated Egyptian invasions at Gundet (1875) and Gura (1876), signed Hewett Treaty (1884), and fell at Battle of Metemma against Mahdists (March 9, 1889)",
+          "B. Defeated British forces at Maqdela, ceded Eritrea to Italy, and founded Addis Ababa in 1886",
+          "C. Converted to Catholicism at Council of Boru Meda, lost Battle of Embabo, and surrendered to Khedive Ismail",
+          "D. Abolished the Naftegna-Gabbar system, signed the Treaty of Addis Ababa, and introduced Maria Theresa Thalers"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Yohannes IV Battles & Hewett Treaty (HU Exam): Yohannes IV crushed Egypt's expansionist forces under Khedive Ismail at Gundet (1875) and Gura (1876). In 1884, he signed the Hewett (Adwa) Treaty with Rear Admiral Hewett, allowing safe evacuation of Egyptian garrisons trapped in eastern Sudan; in return, Britain promised Massawa to Ethiopia but treacherously handed it to Italy in 1885, while Mahdists attacked Ethiopia for assisting Egypt. Yohannes was martyred at Metemma fighting the Mahdists on March 9, 1889.",
+        "exp_om": "Deebii Sirrii: A! Mooticha Yohaannis 4ffaa (HU Exam): Yohaannis 4ffaan waraana weerara Gibxii Gundat (1875) fi Guraa (1876) irratti barbadeesse. Bara 1884tti Waliigaltee Hewett mallatteessee waraana Gibxii baase; Biriitaaniyaan immoo dabarsitee Masawaa Xaaliyaaniif kennite, Mahdistootnis Itoophiyaa weeraran. Yohaannis Bitootessa 9, 1889tti lola Matammaa irratti wareegame.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የዓፄ ዮሐንስ 4ኛ ጦርነቶችና የሂዌት ውል (HU Exam)፦ ዮሐንስ 4ኛ የግብጽን ወራሪ ጦር በጉንደት (1875) እና በጉራዕ (1876) ደመሰሱ። በ1884 የሂዌት (አድዋ) ውልን ፈርመው በሱዳን የተከበበውን የግብጽ ጦር በኢትዮጵያ በኩል እንዲወጣ አደረጉ፤ እንግሊዝ ምጽዋን ለኢትዮጵያ እሰጣለሁ ብላ በ1885 ለጣሊያን አሳልፋ ሰጠች፣ ማህዲስቶችም ኢትዮጵያን ወረሩ። በመጨረሻም ዮሐንስ መጋቢት 9, 1889 በመተማ ጦርነት ተሰው።"
+      },
+      {
+        "id": "hist_ch6_hu_q6_menelik_expansion_embabo_qalad",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "How did Menelik II structure his territorial expansion following the Battle of Embabo (1882)?",
+        "options": [
+          "A. Embabo opened the southwest; peaceful submitters paid fixed Qurt-Gibbir, while resisting regions (Arssi, Harar, Wolayta, Kafa) faced the Naftegna-Gabbar and Qalad systems",
+          "B. All regions were granted unconditional regional autonomy without military taxation",
+          "C. Embabo resulted in Gojjam annexing Shoa and establishing direct French protectorates",
+          "D. Resisting regions were exempted from land measurement and given Maria Theresa Thalers"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Menelik II's Territorial Expansion (HU Exam): Menelik's victory at Embabo (June 6, 1882) over Negus Tekle-Haymanot of Gojjam secured Shoan supremacy over southwestern trade. Rulers who submitted peacefully (e.g., Jimma Abba Jifar II, Leeqaa) retained internal autonomy by paying fixed tribute (Qurt-Gibbir). In regions mounting fierce armed resistance—such as Arssi (Azule, 1886), Harar (Chalanqo, 1887), Wolayta (1894), and Kafa (1897)—Menelik imposed the garrison-settler (Naftegna-Gabbar) system and later the Qalad land-measurement system (1909/10).",
+        "exp_om": "Deebii Sirrii: A! Babal'ina Minilik 2ffaa fi Sirna Qalad (HU Exam): Injifannoon Minilik lola Imbaaboo (1882) irratti Gojjaam mo'e kibba-lixaa to'achuuf isa dandeessise. Mootummootni nagaan harka kennatan gibira murtaa'aa Qurt-Gibbir kaffalan. Naannooleen waraanaan falmatan (Arsii, Harar, Wolayita, Kafa) sirna Nafxanyaa-Gabbaraa fi safara lafaa Qalad (1909/10) jala galan.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የምኒልክ 2ኛ ግዛት ማስፋፋትና ቃላድ (HU Exam)፦ በኤምባቦ ጦርነት (1882) ምኒልክ የጎጃሙን ንጉሥ ተክለ-ሃይማኖትን በማሸነፍ የደቡብ-ምዕራብን መስመር ተቆጣጠረ። በሰላም እጅ የሰጡ (እንደ ጅማና ሌቃ) ራስ-ገዝነታቸውን ጠብቀው ቁርጥ-ግብር ከፈሉ። በጦርነት የተጋፈጡ ግን (አርሲ፣ ሐረር፣ ወላይታ፣ ካፋ) የነፍጠኛ-ገባር ሥርዓትና የቃላድ (1909/10) የመሬት ልኬት ተጣለባቸው።"
+      },
+      {
+        "id": "hist_ch6_hu_q7_wuchale_article_17_adwa",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "What linguistic deception was embedded in Article XVII of the Treaty of Wuchale (1889), and what was the outcome at Adwa in 1896?",
+        "options": [
+          "A. Amharic text stated Ethiopia \"may\" use Italian good offices, whereas Italian text made it mandatory (\"shall\"), claiming a protectorate; Ethiopian victory at Adwa (March 1, 1896) annulled it",
+          "B. Italian text recognized Ethiopian sovereignty over Massawa, while Amharic text ceded Shoa to Italy; resolved through the Hewett Treaty",
+          "C. Amharic text granted Italy control over the Blue Nile; reversed after the Battle of Embabo",
+          "D. Discrepancy concerned gold currency exchange rates; resolved peacefully at the Berlin Conference"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Wuchale Treaty (1889) & Battle of Adwa (1896) (HU Exam): Article XVII of the Treaty of Wuchale (May 2, 1889) had contradictory versions: the Amharic version stated that the Emperor \"could/may\" employ Italy for foreign relations (optional), while the Italian version made it obligatory (\"consente\"), effectively reducing Ethiopia to an Italian protectorate. When diplomacy failed, Menelik mobilized at Amba-Alage, Mekelle, and decisively crushed the Italian army at Adwa on March 1, 1896. The Treaty of Addis Ababa (October 1896) officially repealed Wuchale and recognized Ethiopia's absolute independence.",
+        "exp_om": "Deebii Sirrii: A! Waliigaltee Wucaalee fi Lola Adwaa (HU Exam): Keewwata 17ffaa Waliigaltee Wucaalee (1889) keessatti: Afaan Amaaraan Itoophiyaan biyyoota alaa waliin qunnamtii gochuuf Xaaliyaanitti fayyadamuu \"ni dandeessi\" yoo jedhu, Afaan Xaaliyaaniin garuu \"dirqama\" jedhee koloneeffachuu yaale. Minilik kana dideet lola Adwaa irratti Bitootessa 1, 1896tti Xaaliyaanii barbadeesse. Waliigalteen Addis Ababaa (1896) birmadummaa guutuu beekamtii kenne.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የውጫሌ ውል አንቀጽ 17 እና የአድዋ ድል (HU Exam)፦ በውጫሌ ውል (1889) አንቀጽ 17 የአማርኛው ቅጂ ኢትዮጵያ በውጭ ግንኙነቷ በጣሊያን በኩል መገናኘት \"ትችላለች\" (አማራጭ) ሲል፣ የጣሊያንኛው ግን \"ይገባታል\" (ግዴታ) በማለት ኢትዮጵያን የጣሊያን ጥገኝነት ሥር ለማድረግ ሞከረ። ምኒልክ ይህን ውል ውድቅ በማድረግ በመጋቢት 1, 1896 በአድዋ ጦርነት ጣሊያንን ድል አደረገ። በጥቅምት 1896ቱ የአዲስ አበባ ውል የኢትዮጵያን ነፃነት አረጋገጠ።"
+      },
+      {
+        "id": "hist_ch6_hu_q8_lij_iyasu_fascist_occupation",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "Which pair correctly identifies the reforms of Lij Iyasu (1913–1916) and administrative features of the Fascist Italian occupation (1936–1941)?",
+        "options": [
+          "A. Iyasu abolished Quragna and Leba Shay and created Tirnbulle police; Fascist Italy partitioned Italian East Africa into 6 governorates until liberation on May 5, 1941",
+          "B. Iyasu signed the Treaty of Wuchale; Mussolini divided Ethiopia into 14 constitutional monarchies",
+          "C. Iyasu established the Gadaa system in Tigray; Graziani built the Franco-Ethiopian railway",
+          "D. Iyasu joined the Axis powers; the Duke of Aosta crowned Haile Selassie in Rome"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Lij Iyasu's Reforms & Fascist Occupation (HU Exam): Lij Iyasu (1913–1916) introduced progressive social reforms: abolishing the abusive Quragna (chaining debtor to creditor) and Leba Shay (magical thief detection), and establishing the Tirnbulle municipal police. Following the Walwal incident (1934) and the 1935 invasion, Fascist Italy occupied Ethiopia (1936–1941), organizing Italian East Africa (AOI) into 6 administrative governorates (Eritrea, Amhara, Galla-Sidama, Harar, Scioa, Somalia) under Badoglio, Graziani, and the Duke of Aosta, until patriotic resistance and British support brought liberation on May 5, 1941.",
+        "exp_om": "Deebii Sirrii: A! Haaromsa Lij Iyaasuu fi Weerara Faashistii Xaaliyaanii (HU Exam): Lij Iyaasuu (1913–1916) sirna cunqursaa Quraanyaa fi Hattu-baastuu (Leba Shay) haquun poolisii magaalaa Xirimbullee hundeesse. Walitti bu'iinsa Walwal (1934) booda, Faashistiin Xaaliyaanii (1936–1941) Baha Afrikaa Xaaliyaanii kutaalee bulchiinsaa 6tti qooddee bulchite; hanga gootonni biyyaa fi Biriitish Caamsaa 5, 1941tti bilisa baasanitti.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የልጅ ኢያሱ ማሻሻያዎችና የፋሺስት ጣሊያን ወረራ (HU Exam)፦ ልጅ ኢያሱ (1913–1916) አሰቃቂውን የቁራኛ ሥርዓትና ሌባ ሻይን አስቀረ፤ የጥርንቡሌ ማዘጋጃ ቤት ፖሊስን አቋቋመ። ከዋልዋል ግጭት (1934) በኋላ ፋሺስት ጣሊያን ኢትዮጵያን ወሮ (1936–1941) የጣሊያን ምሥራቅ አፍሪካን ወደ 6 አስተዳደራዊ ክፍሎች ከፍሎ ገዛ፤ በመጨረሻም በአርበኞችና በእንግሊዝ ጦር ግንቦት 5, 1941 ነፃነት ተመለሰ።"
+      }
+    ],
+    "7": [
+      {
+        "id": "hist_ch7_hu_q1_anglo_ethiopian_us_alliance",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "How did Emperor Haile Selassie transition Ethiopian foreign security dependencies from Great Britain to the United States after 1941?",
+        "options": [
+          "A. The 1942 agreement subordinated Ethiopia to British control; the 1944 treaty restored railway autonomy; he then allied with the US via the Point Four Agreement (1952) and 1953 Kagnew Station pact",
+          "B. He expelled all Western diplomats in 1941 and signed immediate Warsaw Pact alliances with the Soviet Union",
+          "C. Britain retained exclusive colonial trusteeship until 1991 under UN Resolution 390-V",
+          "D. He ceded the Ogaden to Somalia in exchange for American naval protection in Massawa"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Post-1941 Anglo-Ethiopian Agreements vs. US Alliance (HU Exam): Following liberation in 1941, the 1942 Anglo-Ethiopian Agreement placed Ethiopia virtually under British military protectorate status. The subsequent 1944 Agreement restored administrative autonomy, including control over the Franco-Ethiopian railway. To counterbalance lingering British pressure, Haile Selassie aligned with the United States, concluding the Point Four technical agreement (1952) and the landmark 1953 Mutual Defense Assistance Agreement (granting the US military base rights at Kagnew Station in Asmara in exchange for arms and military training).",
+        "exp_om": "Deebii Sirrii: A! Waliigaltee Biriitish-Itoophiyaa fi Tumsa Ameerikaa (HU Exam): Bilisummaa 1941 booda, waliigalteen 1942 Itoophiyaa to'annoo Biriitish jala galche. Waliigalteen 1944 bilisummaa sarara baaburaa dabalatee deebise. Dhiibbaa Biriitish madaalsisuuf, Hayla Sillaaseen Ameerikaa waliin Waliigaltee Qabxii Afurii (1952) fi Buufata Waraanaa Kaagnew Asmaraa (1953) mallatteessee meeshaa fi leenjii waraanaa argate.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የእንግሊዝ-ኢትዮጵያ ስምምነቶችና የአሜሪካ ጥምረት (HU Exam)፦ ከ1941 ነፃነት በኋላ የ1942ቱ የእንግሊዝ-ኢትዮጵያ ስምምነት ኢትዮጵያን በብሪታንያ ወታደራዊ ሞግዚትነት ሥር አደረገ። የ1944ቱ ስምምነት የባቡር መስመሩን ጨምሮ ሉዓላዊነትን መለሰ። ንጉሠ ነገሥቱ የእንግሊዝን ጫና ለመግታት ወደ አሜሪካ በማዘንበል የ1952ቱን የፖይንት ፎር ስምምነትና በ1953 የካግኒው ጣቢያ ወታደራዊ ስምምነትን ተፈራረሙ።"
+      },
+      {
+        "id": "hist_ch7_hu_q2_eritrea_federation_annexation_conflict",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "What constitutional instrument federated Eritrea with Ethiopia, and what event triggered the 30-year armed liberation struggle?",
+        "options": [
+          "A. UN Resolution 390-V (1950/1952) federated Eritrea; dissolving the federation in November 1962 sparked the 30-year armed conflict led by ELF and EPLF",
+          "B. The Treaty of Addis Ababa annexed Eritrea; the 1960 coup attempt initiated the EPLF",
+          "C. The Hewett Treaty federated Eritrea; British withdrawal in 1941 sparked the armed conflict",
+          "D. The 1987 PDRE Constitution granted Eritrea independence; Siad Barre's invasion sparked the war"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Federation (1952) & Annexation (1962) of Eritrea (HU Exam): In December 1950, UN General Assembly Resolution 390-V decreed that Eritrea be federated with Ethiopia as an autonomous unit under the sovereignty of the Ethiopian Crown (effective September 1952), which also necessitated the 1955 Revised Constitution. Imperial encroachment steadily eroded Eritrean autonomy until November 1962, when the imperial regime unilaterally dissolved the federation, annexing Eritrea as a province. This triggered the 30-year Eritrean armed conflict, initially waged by the Eritrean Liberation Front (ELF) and later the EPLF.",
+        "exp_om": "Deebii Sirrii: A! Federeeshinii fi Dabalamuu Eritriyaa (HU Exam): Murtii Dhaabbata Mootummoota Gamtoomanii (UN) 390-V (1950/1952) Eritriyaa mootummaa Itoophiyaa jalatti akka of-bulchitu taasisee federeeshiiniin walitti qabsiise. Haa ta'u malee, Sadaasa 1962tti mootummaan federeeshinii kana diigee Eritriyaa kutaalee biyyaatti makuun isaa qabsoo hidhannoo waggaa 30 (ELF fi booda EPLF) kaase.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የኤርትራ ፌዴሬሽንና ውህደት (HU Exam)፦ የተመድ የውሳኔ ሐሳብ 390-V (1950/1952) ኤርትራ ከኢትዮጵያ ዘውድ ሥር ራስ-ገዝ ሆና በፌዴሬሽን እንድትተዳደር ወሰነ (ይህም የ1955ቱን የተሻሻለ ሕገ-መንግሥት አስከተለ)። ሆኖም በህዳር 1962 ፌዴሬሽኑ ተሽሮ ኤርትራ ጠቅላይ ግዛት ሆና በኃይል እንድትጠቃለል መደረጉ ለ30 ዓመታት የተካሄደውን የኤርትራ የትጥቅ ትግል (በጀብሃ/ELF እና ሻዕቢያ/EPLF) ቀሰቀሰ።"
+      },
+      {
+        "id": "hist_ch7_hu_q3_december_1960_coup_attempt",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Who were the principal leaders of the abortive December 1960 coup attempt, and what was Emperor Haile Selassie's location when it occurred?",
+        "options": [
+          "A. Brigadier General Mengistu Neway and Girmame Neway; the Emperor was on an official state visit to Brazil",
+          "B. General Aman Andom and Mengistu Hailemariam; the Emperor was attending the OAU summit in Cairo",
+          "C. General Tadesse Birru and Mamo Mezemir; the Emperor was in exile in Bath, England",
+          "D. Blatta Haile-Mariam Redda and Waqo Gutu; the Emperor was inaugurating Kagnew Station"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The December 1960 Coup Attempt (HU Exam): The dramatic December 1960 coup attempt was organized by Brigadier General Mengistu Neway (commander of the elite Imperial Bodyguard - Kebur Zabagna) and his US-educated brother Girmame Neway. They declared Crown Prince Asfaw Wossen as constitutional monarch while Emperor Haile Selassie was on an official visit to Brazil. Supported by the Army under General Merid Mengesha and the Air Force, loyalist forces crushed the coup, but it irreversibly shattered the aura of imperial infallibility.",
+        "exp_om": "Deebii Sirrii: A! Yaalii Fonqolcha Mootummaa Muddee 1960 (HU Exam): Yaaliin fonqolcha mootummaa Muddee 1960 Biriigaadeer Jeneraal Mangistuu Niwaay (ajajaa Eegduu Mootichaa) fi obboleessa isaa Giraamaamee Niwaayiin geggeeffame. Yeroo sana Mootichi Hayla Sillaaseen daawwannaa hojiitiif biyya Biraaziil ture. Loltoonni eegduu mootichaa humna qilleensaa fi raayyaa ittisaan mo'amanii fonqolchi fashale.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የታህሳስ 1960 የመፈንቅለ መንግሥት ሙከራ (HU Exam)፦ የታህሳስ 1960 መፈንቅለ መንግሥት በክብር ዘበኛ አዛዥ ብርጋዴር ጄኔራል መንግሥቱ ንዋይ እና በአስተዳዳሪው ወንድማቸው ገርማሜ ንዋይ ተመርቶ ተካሄደ። በወቅቱ ንጉሠ ነገሥቱ በብራዚል ይፋዊ ጉብኝት ላይ ነበሩ። በጄኔራል መሪድ መንገሻ የሚመራው ጦር ሠራዊትና አየር ኃይል ሙከራውን ቢያከሽፉትም፣ የንጉሠ ነገሥቱን አገዛዝ የማይነካካነት ቅዠት ሰበረው።"
+      },
+      {
+        "id": "hist_ch7_hu_q4_peasant_rebellions_woyane_bale_gojjam",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "Which sequence correctly pairs major pre-1974 Ethiopian peasant rebellions with their prominent leaders and underlying grievances?",
+        "options": [
+          "A. First Woyane (1943, Blatta Haile-Mariam Redda); Bale (1963–1970, General Waqo Gutu against land alienation); Gojjam (1968, against the 1967 agricultural income tax)",
+          "B. First Woyane (1968, Waqo Gutu); Bale (1943, Wallelign Mekonnen); Gojjam (1974, Mengistu Neway against land reform)",
+          "C. First Woyane (1960, Girmame Neway); Bale (1975, Derg); Gojjam (1955, ELF against Kagnew Station)",
+          "D. First Woyane (1991, Meles Zenawi); Bale (1977, Siad Barre); Gojjam (1963, Tadesse Birru)"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Peasant Rebellions (HU Exam): Major peasant uprisings challenged imperial autocracy: (1) First Woyane (1943) in eastern Tigray, led by Blatta Haile-Mariam Redda against oppressive maladministration and tax hikes, suppressed with British RAF aerial bombardment; (2) Bale Peasant Rebellion (1963–1970), led by General Waqo Gutu against land dispossession, religious discrimination, and land grants to northern settlers; (3) Gojjam Peasant Rebellion (1968), where peasants violently resisted tax assessment and the 1967 Agricultural Income Tax law.",
+        "exp_om": "Deebii Sirrii: A! Fincilawwan Qotee Bulaa (HU Exam): Fincilawwan qotee bulaa gurguddoo sadan: (1) Woyyaanee 1ffaa (1943tti Tigraayitti Bilaattaa Hayla-Maariyaam Raddaan durfame); (2) Fincila Qotee Bulaa Baalee (1963–1970tti Jeneraal Waaqo Guutuutiin saaminsa lafaafi gibira mormuun durfame); (3) Fincila Gojjaam (1968tti seerri gibira galii qonnaa 1967 akka haqamuuf mormuun ka'e).",
+        "exp_am": "ትክክለኛ መልስ፡ A! የገበሬዎች አመጽ (ቀዳማይ ወያነ፣ ባሌ፣ ጎጃም) (HU Exam)፦ በንጉሣዊው አገዛዝ ላይ የተቀሰቀሱ ሦስቱ ታላላቅ የገበሬ አመጾች፡ (1) ቀዳማይ ወያነ (1943 በትግራይ በብላታ ኃይለ-ማርያም ረዳ የተመራና በእንግሊዝ አየር ኃይል የታፈነ)፤ (2) የባሌ የገበሬዎች አመጽ (1963–1970 በጄኔራል ዋቆ ጉቱ የተመራ የመሬት ነጠቃና ግብርን የተቃወመ)፤ (3) የጎጃም የገበሬዎች አመጽ (1968 የ1967ቱን የግብርና ገቢ ግብር አዋጅ በመቃወም የተቀሰቀሰ)።"
+      },
+      {
+        "id": "hist_ch7_hu_q5_maccaa_tuulamaa_student_movement",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Which statement accurately identifies key leaders of the Maccaa-Tuulamaa Association (1963) and the core ideological demand of the Ethiopian Student Movement (ESM)?",
+        "options": [
+          "A. Maccaa-Tuulamaa: Led by Gen. Tadesse Birru, Haile-Mariam Gamada, and Mamo Mezemir; ESM (Wallelign Mekonnen, Tilahun Gizaw) demanded \"Land to the Tiller!\"",
+          "B. Maccaa-Tuulamaa: Led by Blatta Haile-Mariam Redda; ESM demanded restoration of the 1955 imperial constitution",
+          "C. Maccaa-Tuulamaa: Led by Mengistu Hailemariam; ESM demanded privatization of banks and rural real estate",
+          "D. Maccaa-Tuulamaa: Formed exclusively as an armed wing of the ELF; ESM rejected the Question of Nationalities"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Maccaa-Tuulamaa Association & Student Movement (HU Exam): The Maccaa-Tuulamaa Self-Help Association (MTA), established in 1963 by Oromo leaders including General Tadesse Birru, Colonel Alemu Qixxessa, Haile-Mariam Gamada, and Mamo Mezemir, championed Oromo educational, health, and cultural revival before being ruthlessly suppressed in 1966–67. Simultaneously, the Ethiopian Student Movement (ESM), energized by leaders like Wallelign Mekonnen (1969 \"Question of Nationalities\") and Tilahun Gizaw, championed revolutionary Marxism and the iconic battle-cry: \"Land to the Tiller!\"",
+        "exp_om": "Deebii Sirrii: A! Waldaa Maccaa-Tuulamaa fi Sochii Barattootaa (HU Exam): Waldaan Wal-gargaarsa Maccaa-Tuulamaa (1963) Jeneraal Taddasaa Birruu, Hayla-Maariyaam Gammadaa, fi Maammoo Mazamir fa'aan hundeeffamee mirga barnootaa fi aadaa Oromootiif falme. Sochii Barattoota Itoophiyaa (ESM) immoo Walalliny Makonniin fi Xilaahuun Gizaw fa'aan durfamuun \"Lafti Qotee Bulaaf!\" jechuun qabsaa'e.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የድራጎን ማኅበር (መጫ-ቱለማ) እና የተማሪዎች ንቅናቄ (HU Exam)፦ የመጫና ቱለማ የራስ-እርዳታ ማኅበር (1963) በጄኔራል ታደሰ ብሩ፣ ኃይለ-ማርያም ገመዳ እና ማሞ መዘምር ተመርቶ ለኦሮሞ ቋንቋ፣ ትምህርትና ባህል መብት ታገለ። በተመሳሳይ ጊዜ የኢትዮጵያ ተማሪዎች ንቅናቄ (ዋለልኝ መኮንንና ጥላሁን ግዛው) ማርክሲዝምን በመከተል \"መሬት ላራሹ!\" የሚለውን ታሪካዊ መፈክር አነገቡ።"
+      },
+      {
+        "id": "hist_ch7_hu_q6_revolution_1974_derg_land_reform",
+        "filter": "MID_2016",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "Following the deposition of Emperor Haile Selassie on September 12, 1974, which two proclamations constituted the Derg's radical 1975 land reforms?",
+        "options": [
+          "A. Proclamation No. 31 (March 4, 1975) nationalized rural land creating Peasant Associations; Proclamation No. 47 (July 26, 1975) nationalized urban land/extra houses creating Kebeles",
+          "B. Proclamation No. 1 privatized all agricultural lands; Proclamation No. 10 restored crown lands to the Orthodox Church",
+          "C. Proclamation No. 390 federated rural estates; Proclamation No. 1955 abolished tenant peasant farming",
+          "D. Proclamation No. 1974 established commercial coffee monopolies; Proclamation No. 1987 banned municipal Kebele structures"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! The 1974 Revolution & Derg Land Reform Proclamations (1975) (HU Exam): After toppling Haile Selassie on September 12, 1974, the military council (Derg) issued two foundational socialist decrees: Proclamation No. 31 (March 4, 1975) nationalized all rural land without compensation, abolished tenancy and landlordism, and organized farmers into Peasant Associations (PAs). Proclamation No. 47 (July 26, 1975) nationalized all urban land and extra housing, establishing neighborhood Kebeles (Urban Dwellers' Associations).",
+        "exp_om": "Deebii Sirrii: A! Warraaqsa 1974 fi Labsiiwwan Jijjiirama Lafaa Dargii (HU Exam): Dargiin Fulbaana 12, 1974tti Hayla Sillaasee taayitaarraa erga buusee booda labsiiwwan lama baase: Labsii Lak. 31 (Bitootessa 4, 1975) lafa baadiyyaa biyyoolessaa gochuun kireeffannaa haqe, Waldaa Qotee Bulaas hundeesse; Labsii Lak. 47 (Adoolessa 26, 1975) ammoo lafa magaalaafi manneen dabalataa biyyoolessaa gochuun Qubeelee (Kebele) hundeesse.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ1974ቱ አብዮትና የደርግ የመሬት ዐዋጆች (1975) (HU Exam)፦ ደርግ መስከረም 12, 1974 ንጉሠ ነገሥቱን ከሥልጣን ካወረደ በኋላ ሁለት መሠረታዊ አዋጆችን አወጣ፡ ዐዋጅ ቁጥር 31 (መጋቢት 4, 1975) የገጠር መሬትን የሕዝብ ንብረት አደረገ፣ ጭሰኝነትን አስቀረ፣ የገበሬ ማኅበራትን አቋቋመ፤ ዐዋጅ ቁጥር 47 (ሐምሌ 26, 1975) ደግሞ የከተማ ቦታና ትርፍ ቤቶችን በመውረስ ቀበሌዎችን አቋቋመ።"
+      },
+      {
+        "id": "hist_ch7_hu_q7_red_terror_ethio_somali_war",
+        "filter": "MID_2014",
+        "source": "🏛️ HU Midterm Exam (Source 1510)",
+        "q": "Which statement accurately describes the urban Red Terror campaign and the international dynamics of the 1977–78 Ethio-Somali War?",
+        "options": [
+          "A. Red Terror (1977–78) targeted EPRP in urban warfare; Somalia invaded Ogaden in July 1977, and Ethiopia—backed by USSR, Cuba, and South Yemen—defeated Somalia at Karamara in March 1978",
+          "B. Red Terror was launched by MEISON against the Derg; Somalia captured Addis Ababa until US troops intervened",
+          "C. Red Terror targeted the Imperial Bodyguard; Somalia defeated Ethiopia at Karamara securing permanent control of the Ogaden",
+          "D. Red Terror was a peaceful literacy program; Cuba supported Somalia against the Soviet Union"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! Red Terror & Ethio-Somali War (1977–78) (HU Exam): The brutal Red Terror (Qey Shibir, 1977–78) was unleashed by the Derg under Mengistu Hailemariam to annihilate the civilian opposition, predominantly the Ethiopian People's Revolutionary Party (EPRP). Concurrently, in July 1977, Siad Barre's Somali army invaded the Ogaden to realize \"Greater Somalia\". Ethiopia executed a Cold War realignment from the US to the Soviet bloc; with massive Soviet arms shipments and Cuban combat troops (under Gen. Arnaldo Ochoa), Ethiopian forces decisively routed the Somali invaders at Karamara in March 1978.",
+        "exp_om": "Deebii Sirrii: A! Shororkeessummaa Diimaa fi Waraana Itoophiyaa-Somaaliyaa (1977–78) (HU Exam): Duulli Shororkeessummaa Diimaa (1977–78) Dargiin EPRP fi mormitoota dhabamsiisuuf magaalaatti geggeeffame. Yeroo walfakkaatutti, Adoolessa 1977tti Siyaad Baareen Ogaadeen weerare. Itoophiyaan tumsa Gamtaa Sooviyeet, Kuubaa, fi Yaman Kibbaatiin Bitootessa 1978tti lola Karraamaraa irratti waraana Somaaliyaa barbadeessite.",
+        "exp_am": "ትክክለኛ መልስ፡ A! ቀይ ሽብር እና የኢትዮ-ሶማሊ ጦርነት (1977–78) (HU Exam)፦ ቀይ ሽብር (1977–78) በደርግ መንግሥት ኢሕአፓንና የከተማ ተቃዋሚዎችን ለማጥፋት የታወጀ አሰቃቂ የጅምላ ጭፍጨፋ ነበር። በዚያው ወቅት ሐምሌ 1977 ሲያድ ባሬ ኦጋዴንን ወረረ። ኢትዮጵያ ከሶቪየት ኅብረት፣ ከኩባ እና ከደቡብ የመን ባገኘችው መጠነ-ሰፊ ወታደራዊ ዕርዳታ መጋቢት 1978 በካራማራ ጦርነት የሶማሊያን ጦር አከርካሪ ሰበረችው።"
+      },
+      {
+        "id": "hist_ch7_hu_q8_pdre_fall_derg_transition",
+        "filter": "MID_2018",
+        "source": "🏛️ HU Midterm Exam (Source 1512)",
+        "q": "Which landmark developments marked the culmination of the Derg era and the 1991–1994 political transition?",
+        "options": [
+          "A. 1987 PDRE Constitution separated church and state for the first time; Derg fell in May 1991; July 1991 Transitional Charter established TGE, leading to 1993 Eritrean referendum and Dec 8, 1994 FDRE Constitution",
+          "B. 1987 PDRE Constitution re-established the Solomonic crown; Haile Selassie returned to power in May 1991; EPLF dissolved itself in 1993",
+          "C. Derg fell in 1987; the 1991 London Conference restored the 1931 Constitution; Kagnew Station was reopened",
+          "D. Siad Barre captured Harar in 1991; the Transitional Charter established an American naval base in Massawa"
+        ],
+        "ans": 0,
+        "exp_en": "Correct Answer: A! 1987 PDRE Constitution, Fall of the Derg & 1991–1994 Transition (HU Exam): The 1987 Constitution of the People's Democratic Republic of Ethiopia (PDRE) formally separated church and state for the first time in Ethiopian constitutional history. Intensifying insurgencies by the EPRDF and EPLF culminated in the collapse of the Derg and Mengistu's flight in May 1991. The July 1991 Peace and Democracy Conference adopted the Transitional Charter establishing the Transitional Government of Ethiopia (TGE), facilitated the April 1993 UN-monitored referendum confirming Eritrean independence, and produced the FDRE Constitution adopted on December 8, 1994, inaugurating ethnic federalism.",
+        "exp_om": "Deebii Sirrii: A! Heera PDRE 1987, Kufaatii Dargii fi Ce'umsa 1991–1994 (HU Exam): Heera PDRE bara 1987tti seenaa Itoophiyaa keessatti yeroo jalqabaaf amantii fi mootummaa gargar baase. Dargiin Caamsaa 1991tti qabsoo EPRDF fi EPLF'n kufe. Chaartariin Ce'umsaa Adoolessa 1991 TGE hundeesse; kunis refarandamii birmadummaa Eritriyaa (1993) fi Heera FDRE Muddee 8, 1994 federaalizimii sabummaa raggaasise.",
+        "exp_am": "ትክክለኛ መልስ፡ A! የ1987 የኢሕዲሪ ሕገ-መንግሥት፣ የደርግ ውድቀትና የ1991–1994 ሽግግር (HU Exam)፦ የ1987ቱ የኢሕዲሪ (PDRE) ሕገ-መንግሥት በኢትዮጵያ ታሪክ ለመጀመሪያ ጊዜ ቤተ-ክህነትንና መንግሥትን ለየ። በኢሕአዴግና ሻዕቢያ ትግል ደርግ ግንቦት 1991 ወደቀ። የሐምሌ 1991 የሽግግር ቻርተር የሽግግር መንግሥቱን (TGE) መሠረተ፤ ይህም ለ1993ቱ የኤርትራ ነፃነት ሪፈረንደም እና ለታህሳስ 8, 1994ቱ የኢፌዲሪ ሕገ-መንግሥት መጽደቅ በር ከፈተ።"
+      }
+    ]
+  }
+}

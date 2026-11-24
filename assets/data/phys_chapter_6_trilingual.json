@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 6,
+    "course_code": "PHYS 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 6: Electromagnetism and Electronics",
+      "om": "Boqonnaa 6: Elektiroomaagneetizimii fi Elektirooniksii (Electromagnetism & Electronics)",
+      "am": "ምዕራፍ 6፡ ኤሌክትሮማግኔቲዝም እና ኤሌክትሮኒክስ (Electromagnetism & Electronics)"
+    },
+    "mission": {
+      "en": "Master Coulomb's Law (F = kq₁q₂/r²), Electric Field (E = F/q₀ = kq/r²) & Electric Potential (V = U/q = kq/r), Current (I = ΔQ/Δt), Resistivity & Ohm's Law (V = IR), Electric Power (P = IV = I²R = V²/R), Series/Parallel Resistors & Kirchhoff's Junction and Loop Rules, Magnetic Force (F = qvB sin θ), Magnetic Flux (Φ = BA cos θ), Faraday's & Lenz's Laws (ε = -N ΔΦ/Δt), Semiconductor Physics (Band Gaps, Intrinsic vs. Extrinsic N-Type & P-Type Doping), P-N Junction Diodes (0.7 V Si, 0.3 V Ge, Forward/Reverse Bias, Half & Full-Wave Rectifiers), Transistors (PNP/NPN, I_E = I_B + I_C, β = I_C/I_B, CE 180° Phase Shift), and Logic Gates (AND, OR, NOT, NAND, NOR).",
+      "om": "Seera Coulomb (F = kq₁q₂/r²), Electric Field (E = F/q₀) fi Potential (V = U/q), Current (I = ΔQ/Δt), Ohm's Law (V = IR), Power (P = IV = I²R = V²/R), Resistors (Series/Parallel) fi Seerota Kirchhoff, Magnetic Force (F = qvB sin θ), Flux (Φ = BA) fi Faraday's/Lenz's Laws (ε = -N ΔΦ/Δt), Semiconductors (Band Gap, N-type vs. P-type Doping), P-N Diode (0.7 V Si, 0.3 V Ge, Rectifiers), Transistors (I_E = I_B + I_C, β = I_C/I_B), fi Logic Gates sirriitti hubadhu.",
+      "am": "የኩሎምብ ሕግ (F = kq₁q₂/r²)፣ የኤሌክትሪክ መስክ (E = F/q₀) እና ፖเทንሻል (V = U/q)፣ ጅረት (I = ΔQ/Δt)፣ የኦም ሕግ (V = IR)፣ Power (P = IV = I²R = V²/R)፣ ሬዚስተሮች (Series/Parallel) እና የኪርቾፍ ሕጎች፣ የማግኔት ኃይል (F = qvB sin θ)፣ Flux (Φ = BA) እና የፋራዳይ/ሌንዝ ሕጎች (ε = -N ΔΦ/Δt)፣ ሴሚኮንዳክተሮች (Band Gap, N-type vs. P-type Doping)፣ ዳዮድ (0.7 V Si, 0.3 V Ge, Rectifiers)፣ ትራንዚስተር (I_E = I_B + I_C, β = I_C/I_B) እና ሎጂክ ጌቶችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 6 is the #1 largest Final Exam chapter in General Physics (Pages 119–165, 10 Sub-units)! Every Haramaya Final Exam and Lab Exam tests Coulomb's Law, Electric Field & Potential, Kirchhoff's Loop/Junction circuits, magnetic flux when B is parallel to the plane of a coil (Φ = 0 — Review Q5, Page 165!), Faraday's Law induced emf, Energy Band Gaps (>3 eV Insulator, <3 eV Semiconductor [1.1 eV Si], overlapping Conductor), Pentavalent N-type vs. Trivalent P-type doping, Si (0.7 V) vs. Ge (0.3 V) diode barrier, transistor gain (I_E = I_B + I_C, β = I_C/I_B), and Logic Gates!",
+      "om": "Boqonnaan 6 qormaata Final General Physics keessatti boqonnaa isa guddaadha (Fuula 119–165)! Qormaata Final fi Laabii HU irratti Coulomb's Law, Kirchhoff's Rules, Magnetic Flux (yeroo B dirra loop'f parallel ta'u Φ = 0 — Fuula 165 Q5!), Faraday's Law, Energy Band Gap (>3 eV Insulator, <3 eV Semiconductor [1.1 eV Si]), N-type vs. P-type Doping, Diode (0.7 V Si, 0.3 V Ge), Transistor (I_E = I_B + I_C, β = I_C/I_B), fi Logic Gates yeroo hunda gaafatamu!",
+      "am": "ምዕራፍ 6 በGeneral Physics የፋይናል ፈተና ውስጥ ትልቁ ምዕራፍ ነው (ገጽ 119–165)! በፋይናልና በላብራቶሪ ፈተናዎች ላይ የኩሎምብ ሕግ፣ የኪርቾፍ ሕጎች፣ Magnetic Flux (B ለሉፑ ወለል ትይዩ ሲሆን Φ = 0 — ገጽ 165 Q5!)፣ የፋራዳይ ሕግ፣ Energy Band Gap (>3 eV ኢንሱሌተር፣ <3 eV ሴሚኮንዳክተር [1.1 eV Si])፣ N-type እና P-type Doping፣ ዳዮድ (0.7 V Si, 0.3 V Ge)፣ ትራንዚስተር (I_E = I_B + I_C, β = I_C/I_B) እና ሎጂክ ጌቶች በስፋት ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "⚡",
+        "title_en": "1. Electrostatics: Coulomb's Law, Electric Field (E = kq/r²), Potential Energy & Voltage (V = U/q)",
+        "title_om": "1. Electrostatics: Seera Coulomb, Electric Field (E = kq/r²), Potential Energy fi Voltage (V = U/q)",
+        "title_am": "1. ኤሌክትሮስታቲክስ፦ የኩሎምብ ሕግ፣ Electric Field (E = kq/r²)፣ Potential Energy እና ቮልቴጅ (V = U/q)"
+      },
+      {
+        "icon": "🔋",
+        "title_en": "2. DC Circuits: Current, Resistivity, Ohm's Law, Power, Series/Parallel Resistors & Kirchhoff's Rules",
+        "title_om": "2. DC Circuits: Current, Resistivity, Ohm's Law, Power, Series/Parallel fi Seerota Kirchhoff",
+        "title_am": "2. የDC ሰርኪዩቶች፦ ጅረት፣ Resistivity, Ohm's Law, Power, Series/Parallel እና የኪርቾፍ ሕጎች"
+      },
+      {
+        "icon": "🧲",
+        "title_en": "3. Magnetism & Induction: Magnetic Force (qvB sin θ), Magnetic Flux (Φ = BA) & Faraday's/Lenz's Laws",
+        "title_om": "3. Maagneetizimii: Magnetic Force (qvB sin θ), Flux (Φ = BA) fi Seera Faraday / Lenz (ε = -N ΔΦ/Δt)",
+        "title_am": "3. ማግኔቲዝም፦ የማግኔት ኃይል (qvB sin θ)፣ Flux (Φ = BA) እና የፋራዳይ / ሌንዝ ሕግ (ε = -N ΔΦ/Δt)"
+      },
+      {
+        "icon": "💻",
+        "title_en": "4. Electronics: Band Gaps, N/P Semiconductors, Diodes, Rectifiers, Transistors & Logic Gates",
+        "title_om": "4. Elektirooniksii: Band Gaps, N/P Doping, Diodes, Rectifiers, Transistors fi Logic Gates",
+        "title_am": "4. ኤሌክትሮኒክስ፦ Band Gaps, N/P Doping, ዳዮዶች, Rectifiers, ትራንዚስተሮች እና Logic Gates"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Chapter 6 Review Question 5, Page 165!)",
+      "question": {
+        "en": "A rectangular coil of dimensions 5.40 cm × 8.50 cm is placed in a uniform magnetic field of magnitude B = 0.350 T that is directed PARALLEL to the plane of the loop (Chapter 6 Review Q5, Page 165). What is the magnetic flux Φ through the rectangular loop?",
+        "om": "rituun (coil) 5.40 cm × 8.50 cm dirree maagneetii B = 0.350 T kan dirra loop sanaaf PARALLEL (waltarree) ta'e keessa kaa'ame (Fuula 165 Q5). Magnetic flux Φ loop sana keessa darbu meeqa?",
+        "am": "5.40 cm × 8.50 cm ስፋት ያለው አራት ማዕዘን ጥቅልል (coil) ከሉፑ ወለል ጋር ትይዩ (PARALLEL) በሆነ B = 0.350 T የማግኔት መስክ ውስጥ ተቀመጠ (ገጽ 165 Q5)። በሉፑ ውስጥ የሚያልፈው Magnetic flux Φ ስንት ነው?"
+      },
+      "options": [
+        "A) 1.61 × 10⁻³ Wb",
+        "B) 16.1 Wb",
+        "C) ZERO (0 Wb)!",
+        "D) 0.350 Wb"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (ZERO — 0 Wb)! Classic Haramaya Physics Exam Trap! Magnetic flux is the number of magnetic field lines **passing through** the loop (**Φ = B_⊥ · A**)! When the magnetic field B is **PARALLEL to the plane of the loop**, ZERO magnetic field lines pass through the loop (the angle with the normal vector is 90°, and cos 90° = 0), so **Φ = 0 Wb**! (Φ = BA only when B is **perpendicular** to the plane of the loop, Page 144!).",
+        "om": "✅ Deebii Sirrii: C (ZERO — 0 Wb)! Kiyyoo Qormaata HU! Magnetic flux (Φ) sararoota maagneetii dirra loop sanaa **QAXAAMURANII darban** lakkaa'a (**Φ = B_⊥ A**). Yeroo B'n dirra loop'f **PARALLEL** ta'u, sararri tokkollee loop sana keessa hin darbu, kanaafuu **Φ = 0 Wb**! (Φ = BA kan ta'u yeroo B'n dirra loop'f **perpendicular** ta'u qofaadha, Fuula 144!).",
+        "am": "✅ ትክክለኛ መልስ፡ C (ዜሮ — 0 Wb)! የሐረማያ ፊዚክስ ፈተና ወጥመድ! Magnetic flux (Φ) በሉፑ ወለል ውስጥ **ሰንጥቀው የሚያልፉትን** የማግኔት መስመሮች ይለካል (**Φ = B_⊥ A**)። የማግኔት መስኩ B ከሉፑ ወለል ጋር **ትይዩ (PARALLEL)** ሲሆን፣ አንድም መስመር በሉፑ ውስጥ ስለማያልፍ **Φ = 0 Wb** ነው! (Φ = BA የሚሆነው B ለሉፑ ወለል **ቀጥተኛ/perpendicular** ሲሆን ብቻ ነው፣ ገጽ 144!)።"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "phys_ch6_l1",
+        "title": {
+          "en": "Lesson 1: Coulomb's Law, Electric Field (E) & Electric Potential (V = U/q)",
+          "om": "Barnoota 1: Seera Coulomb, Electric Field (E) fi Electric Potential (V = U/q)",
+          "am": "ትምህርት 1፡ የኩሎምብ ሕግ፣ የኤሌክትሪክ መስክ (E) እና የኤሌክትሪክ ፖเทንሻል (V = U/q)"
+        },
+        "real_life_hook": {
+          "en": "⚡ Solving All 3 Electrostatics Review Problems on Page 165 in Seconds:\n1. **Review Q1:** Two balloons have identical charges **q₁ = q₂ = -0.0025 C (-2.5 × 10⁻³ C)** separated by **r = 8 m**:\n   • **F = k |q₁q₂| / r² = (9.0 × 10⁹)(2.5 × 10⁻³)² / 8² = 56,250 / 64 = 878.9 N**!\n2. **Review Q2:** A charge **q₀ = 2 × 10⁻⁸ C** experiences an upward force **F = 4 × 10⁻⁶ N**:\n   • **(A) Electric field:** **E = F / q₀ = (4 × 10⁻⁶) / (2 × 10⁻⁸) = 200 N/C upward**!\n   • **(B) Force on q = -1.0 × 10⁻⁸ C placed there:** **F = |q|E = (1.0 × 10⁻⁸)(200) = 2.0 × 10⁻⁶ N DOWNWARD** (opposite to E⃗ because q is negative!)!\n3. **Review Q3:** Two parallel conducting plates separated by **l = 1.00 cm = 0.01 m** have potential difference **V = 1.5 V**:\n   • By Equation 6.19 (Page 134), **E = V / l = 1.5 V / 0.01 m = 150 V/m (150 N/C)**!",
+          "om": "⚡ Furmaata Gaaffilee Gilgaala Boqonnaa 6 Q1–Q3 (Fuula 165):\n1. **Q1**: q₁ = q₂ = -2.5 × 10⁻³ C, r = 8 m ➔ **F = kq² / r² = (9 × 10⁹)(6.25 × 10⁻⁶) / 64 = 878.9 N**!\n2. **Q2**: q₀ = 2 × 10⁻⁸ C, F = 4 × 10⁻⁶ N (upward) ➔ **(A) E = F / q₀ = 200 N/C upward**; **(B)** Chaarjii negaatiivii q = -1.0 × 10⁻⁸ C irratti **F = 2.0 × 10⁻⁶ N DOWNWARD (gara gadiitti)**!\n3. **Q3**: l = 0.01 m, V = 1.5 V ➔ **E = V / l = 1.5 / 0.01 = 150 V/m (N/C)**!",
+          "am": "⚡ የምዕራፍ 6 ክለሳ ጥያቄዎች Q1–Q3 መፍትሔ (ገጽ 165)፦\n1. **Q1**፦ q₁ = q₂ = -2.5 × 10⁻³ C, r = 8 m ➔ **F = kq² / r² = (9 × 10⁹)(6.25 × 10⁻⁶) / 64 = 878.9 N**!\n2. **Q2**፦ q₀ = 2 × 10⁻⁸ C, F = 4 × 10⁻⁶ N (ወደ ላይ) ➔ **(A) E = F / q₀ = 200 N/C ወደ ላይ**፤ **(B)** በq = -1.0 × 10⁻⁸ C ላይ **F = 2.0 × 10⁻⁶ N ወደ ታች (DOWNWARD)**!\n3. **Q3**፦ l = 0.01 m, V = 1.5 V ➔ **E = V / l = 1.5 / 0.01 = 150 V/m (N/C)**!"
+        },
+        "key_points": [
+          {
+            "badge": "⚡ 6.1–6.2 Electric Charge, Coulomb's Law, Electric Field & Electric Potential (Page 120–130)",
+            "en": "• **Electric Charge (Q or q):** SI unit: **Coulomb (C)**. Elementary charge: **1e = 1.6 × 10⁻¹⁹ C** (1 C = **6.25 × 10¹⁸ electrons**!). Like charges repel; unlike charges attract.\n• **Coulomb's Law (Page 121):**\n  **F = k |q₁q₂| / r² = (1 / 4πε₀) |q₁q₂| / r²**\n  (where **k = 9.0 × 10⁹ N·m²/C²** and permittivity of free space **ε₀ = 8.85 × 10⁻¹² C²/(N·m²)**). *Note: Electric force obeys Newton's 3rd Law (**F⃗₁₂ = -F⃗₂₁**) and the **Principle of Superposition**.*\n• **Electric Field (E⃗ — Vector property of the SOURCE charge, Page 123–125):**\n  **E⃗ = F⃗ / q₀ = (kq / r²) r̂**  (SI unit: **N/C** or **V/m**).\n  - **Independent of the test charge q₀!**\n  - **Direction:** Points **radially OUTWARD (away)** from a **positive (+)** source charge, and **radially INWARD (toward)** a **negative (-)** source charge! *(Self-Diagnostic Q2, Page 123: During fair weather, Earth's electric field points downward toward the ground, meaning **Earth is negatively charged**!).*\n• **Electric Potential Energy (U) & Electric Potential / Voltage (V) (Scalars — Page 126–130):**\n  - **Electric Potential Energy of two point charges:** **U₁₂ = k q₁q₂ / r₁₂** (SI unit: **Joule [J]**; keep the `+` or `-` signs of the charges!).\n  - **Electric Potential (V — Potential energy per unit charge):**\n    **V = U / q = kq / r**   and   **U = qV**  (SI unit: **Volt [V] = 1 Joule / Coulomb [J/C]**).\n  - **Uniform Field Between Parallel Plates of Separation l:** **E = V / l**.",
+            "om": "• **Electric Charge**: Yuunitiin SI **Coulomb (C)** dha; **1e = 1.6 × 10⁻¹⁹ C** (1 C = elektiroonota **6.25 × 10¹⁸**).\n• **Coulomb's Law**: **F = k |q₁q₂| / r²** (**k = 9.0 × 10⁹ N·m²/C²**, **ε₀ = 8.85 × 10⁻¹² C²/N·m²**).\n• **Electric Field (E⃗ = F⃗ / q₀ = kq / r² — Vector, Yuunitii: N/C ykn V/m)**:\n  - Test charge q₀ irratti **HIN hundaa'u**!\n  - Chaarjii **poozatiivii (+)** irraa **gara alaatti (outward)** ba'a; chaarjii **negaatiivii (-)**'tti immoo **gara keessaatti (inward)** seena!\n• **Electric Potential Energy (U) vs. Electric Potential / Voltage (V) (Scalars)**:\n  - **U = k q₁q₂ / r = qV** (Yuunitii: **Joule [J]**).\n  - **V = U / q = kq / r** (Yuunitii: **Volt [V] = J/C**); dirree walfakkaataa keessatti **E = V / l**!",
+            "am": "• **የኤሌክትሪክ ቻርጅ**፦ የSI አሃዱ **Coulomb (C)** ነው፤ **1e = 1.6 × 10⁻¹⁹ C** (1 C = **6.25 × 10¹⁸** ኤሌክትሮኖች)።\n• **የኩሎምብ ሕግ**፦ **F = k |q₁q₂| / r²** (**k = 9.0 × 10⁹ N·m²/C²**, **ε₀ = 8.85 × 10⁻¹² C²/N·m²**)።\n• **የኤሌክትሪክ መስክ (E⃗ = F⃗ / q₀ = kq / r² — ቬክተር፣ አሃድ፦ N/C ወይም V/m)**፦\n  - በሙከራ ቻርጁ (test charge q₀) ላይ **አይወሰንም**!\n  - ከ**ፖዘቲቭ (+)** ቻርጅ **ወደ ውጭ (outward)** ይወጣል፤ ወደ **ኔጌቲቭ (-)** ቻርጅ ደግሞ **ወደ ውስጥ (inward)** ይገባል!\n• **Electric Potential Energy (U) እና Electric Potential / Voltage (V) (Scalars)**፦\n  - **U = k q₁q₂ / r = qV** (አሃድ፦ **Joule [J]**)።\n  - **V = U / q = kq / r** (አሃድ፦ **Volt [V] = J/C**)፤ በትይዩ ፕሌቶች መካከል **E = V / l**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Activity, Page 123 & Page 130):\n1. **Page 123 Activity:** Two neutral bodies are separated by r = 1 cm (0.01 m). Electrons are transferred from one to the other until F = 1 × 10⁻⁶ N. How many electrons N were transferred? First find q = √(Fr² / k) = √[(10⁻⁶)(10⁻⁴) / (9 × 10⁹)] = **3.33 × 10⁻¹⁰ C**. Then **N = q / e = (3.33 × 10⁻¹⁰) / (1.6 × 10⁻¹⁹) ≈ 2.08 × 10⁹ electrons**!\n2. **Page 130 Activity:** A 12.0-V car battery powers a 30.0-W headlight. How many electrons pass through it each second? Current **I = P / V = 30.0 / 12.0 = 2.50 A (C/s)** ⇒ **N = (2.50 C/s) / (1.6 × 10⁻¹⁹ C/e) = 1.56 × 10¹⁹ electrons/s**!",
+          "om": "🦅 Furtuu Activity Fuula 130: Batariin 12.0-V ampuulii 30.0-W yoo ibse, **I = P / V = 30 / 12 = 2.50 A** ➔ sekondii tokkotti elektiroonota **N = 2.50 / (1.6 × 10⁻¹⁹) = 1.56 × 10¹⁹** tu darba!",
+          "am": "🦅 የገጽ 130 ተግባር ቁልፍ፦ የ12.0-V ባትሪ የ30.0-W መብራት ሲያበራ፣ **I = P / V = 30 / 12 = 2.50 A** ➔ በሰከንድ **N = 2.50 / (1.6 × 10⁻¹⁹) = 1.56 × 10¹⁹ ኤሌክትሮኖች** ያልፋሉ!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch6_l2",
+        "title": {
+          "en": "Lesson 2: Current, Resistivity, Ohm's Law, Power & Kirchhoff's Circuit Rules",
+          "om": "Barnoota 2: Current, Resistivity, Ohm's Law, Power fi Seerota Kirchhoff",
+          "am": "ትምህርት 2፡ ጅረት (Current)፣ Resistivity, Ohm's Law, Power እና የኪርቾፍ ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "🔌 Which Conservation Laws Underlie Kirchhoff's Two Circuit Rules? (Module Pages 135–138 — Guaranteed MCQ!):\n1. **Kirchhoff's First Rule (Junction / Node Rule: ∑ I_in = ∑ I_out):** Based on **CONSERVATION OF ELECTRIC CHARGE**!\n2. **Kirchhoff's Second Rule (Loop Rule: ∑ V = 0 around any closed loop):** Based on **CONSERVATION OF ENERGY**!",
+          "om": "🔌 Seeronni Kirchhoff Lamaan Seera Conservation Kami Irratti Hundaa'u? (Fuula 135–138 — Gaaffii MCQ!):\n1. **Kirchhoff's First Rule (Junction Rule: ∑ I_in = ∑ I_out):** **CONSERVATION OF CHARGE** irratti hundaa'a!\n2. **Kirchhoff's Second Rule (Loop Rule: ∑ V = 0):** **CONSERVATION OF ENERGY** irratti hundaa'a!",
+          "am": "🔌 ሁለቱ የኪርቾፍ ሕጎች በየትኞቹ የConservation ሕጎች ላይ የተመሠረቱ ናቸው? (ገጽ 135–138 — ተደጋጋሚ የMCQ ጥያቄ!)፦\n1. **የኪርቾፍ 1ኛ ሕግ (Junction Rule: ∑ I_in = ∑ I_out)፦** በ**CONSERVATION OF CHARGE** ላይ የተመሠረተ ነው!\n2. **የኪርቾፍ 2ኛ ሕግ (Loop Rule: ∑ V = 0)፦** በ**CONSERVATION OF ENERGY** ላይ የተመሠረተ ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🔋 6.3–6.5 Electric Current, Resistivity, Ohm's Law, Power & Series/Parallel Circuits",
+            "en": "• **Electric Current (I = ΔQ / Δt — Page 131–132):** Rate of flow of charge; SI unit: **Ampere (1 A = 1 C/s = 6.25 × 10¹⁸ electrons/s)**.\n  - *Truck Battery Example (Page 132):* ΔQ = 720 C in Δt = 4.00 s ⇒ **I = 720 / 4.00 = 180 A**; time for 1.00 C is t = Q/I = 1 / 180 = **5.56 ms**!\n• **Conductivity (σ), Resistivity (ρ) & Ohm's Law (Page 133):**\n  - Microscopic Ohm's Law: **J⃗ = σE⃗** and **ρ = 1 / σ = E / J** (SI unit of resistivity ρ: **Ω·m**; unit of conductivity σ: **(Ω·m)⁻¹**).\n  - Macroscopic Ohm's Law: **V = I · R** (SI unit of resistance R: **Ohm [1 Ω = 1 V/A]**).\n  - Good conductors have **high conductivity σ and low resistivity ρ**; good insulators have **low σ and high ρ**.\n• **6.4 Electrical Energy & Power (Page 134):**\n  - Electrical Energy / Work: **U = W = QV = IVt** (in Joules).\n  - **Electrical Power:** **P = IV = I²R = V² / R** (in Watts).\n• **6.5 Resistors in Series vs. Parallel (Page 134–135):**\n  1. **Series Connection:** **Current I is the SAME** through every resistor; voltages add up:\n     **R_eq = R₁ + R₂ + ... + R_N**\n  2. **Parallel Connection:** **Voltage drop V is the SAME** across every resistor; currents add up:\n     **1 / R_eq = 1 / R₁ + 1 / R₂ + ... + 1 / R_N** (For two resistors: **R_eq = (R₁R₂) / (R₁ + R₂)**!).\n• **Worked Kirchhoff Circuit Example (Figure 6.6, Page 136–138):**\n  12 V battery connected to R₁ = 4 Ω in series with the parallel combination of R₂ = 6 Ω and R₃ = 12 Ω:\n  - Parallel equivalent of 6 Ω and 12 Ω is (6 × 12)/(6 + 12) = **4 Ω**; total resistance R_T = 4 + 4 = **8 Ω**.\n  - Total current **I₁ = I_T = 12 V / 8 Ω = 1.5 A**, which splits into **I₂ = 1.0 A** (through 6 Ω) and **I₃ = 0.5 A** (through 12 Ω)!",
+            "om": "• **Electric Current**: **I = ΔQ / Δt** (1 A = 1 C/s).\n• **Conductivity (σ) & Resistivity (ρ)**: **J⃗ = σE⃗**, **ρ = 1 / σ** (Yuunitii ρ: **Ω·m**); **Ohm's Law: V = IR**.\n• **Electrical Power (Fuula 134)**: **P = IV = I²R = V² / R**.\n• **Resistors in Series vs. Parallel (Fuula 135)**:\n  - **Series** (Current I wal-qixa): **R_eq = R₁ + R₂ + ... + R_N**.\n  - **Parallel** (Voltage V wal-qixa): **1 / R_eq = 1 / R₁ + 1 / R₂ + ... + 1 / R_N**.\n• **Fakkeenya Kirchhoff Fuula 136–138**: V = 12 V, R₁ = 4 Ω, R₂ = 6 Ω ∥ R₃ = 12 Ω ➔ **I₁ = 1.5 A**, **I₂ = 1.0 A**, fi **I₃ = 0.5 A**!",
+            "am": "• **የኤሌክትሪክ ጅረት (Current)**፦ **I = ΔQ / Δt** (1 A = 1 C/s)።\n• **Conductivity (σ) እና Resistivity (ρ)**፦ **J⃗ = σE⃗**, **ρ = 1 / σ** (የρ አሃድ፦ **Ω·m**)፤ **Ohm's Law: V = IR**።\n• **Electrical Power (ገጽ 134)**፦ **P = IV = I²R = V² / R**።\n• **Series እና Parallel ሬዚስተሮች (ገጽ 135)**፦\n  - **Series** (Current I እኩል ነው)፦ **R_eq = R₁ + R₂ + ... + R_N**።\n  - **Parallel** (Voltage V እኩል ነው)፦ **1 / R_eq = 1 / R₁ + 1 / R₂ + ... + 1 / R_N**።\n• **የገጽ 136–138 የKirchhoff ምሳሌ**፦ V = 12 V, R₁ = 4 Ω, R₂ = 6 Ω ∥ R₃ = 12 Ω ➔ **I₁ = 1.5 A**, **I₂ = 1.0 A** እና **I₃ = 0.5 A**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Chapter 6 Review Q4, Page 165): Look at the single-loop circuit on Page 165 with **V₁ = 12 V** and **V₂ = 24 V** opposing each other (both `+` terminals at the top) and five resistors in series (**R₁ = 10 kΩ, R₂ = 20 kΩ, R₃ = 10 kΩ, R₄ = 10 kΩ, R₅ = 10 kΩ**):\n• Total resistance **R_tot = 10 + 20 + 10 + 10 + 10 = 60 kΩ**.\n• Net voltage **V_net = 24 V - 12 V = 12 V** ⇒ Loop current **I = 12 V / 60 kΩ = 0.20 mA**!\n• **(a) Voltage across each resistor:** V_R1 = V_R3 = V_R4 = V_R5 = (0.2 mA)(10 kΩ) = **2.0 V**, and V_R2 = (0.2 mA)(20 kΩ) = **4.0 V** (sum = 12.0 V)!\n• **(b) Net power dissipated by resistors:** **P = I²R_tot = (0.2 mA)²(60 kΩ) = 2.4 mW**!",
+          "om": "🦅 Furtuu Gilgaala Boqonnaa 6 Q4 (Fuula 165): R_tot = 60 kΩ, V_net = 24 - 12 = 12 V ⇒ **I = 12 V / 60 kΩ = 0.20 mA**! Voltage: R₂ irratti **4.0 V**, kanneen hafan 10 kΩ hunda irratti **2.0 V**; Power = **2.4 mW**!",
+          "am": "🦅 የምዕራፍ 6 ክለሳ ጥያቄ 4 ቁልፍ (ገጽ 165)፦ R_tot = 60 kΩ, V_net = 24 - 12 = 12 V ⇒ **I = 12 V / 60 kΩ = 0.20 mA**! ቮልቴጅ፦ በR₂ ላይ **4.0 V**፣ በሌሎቹ 10 kΩ ላይ **2.0 V**፤ Power = **2.4 mW**!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch6_l3",
+        "title": {
+          "en": "Lesson 3: Magnetic Field, Magnetic Flux & Faraday's / Lenz's Laws of Induction",
+          "om": "Barnoota 3: Dirree Maagneetii, Magnetic Flux fi Seerota Induction Faraday & Lenz",
+          "am": "ትምህርት 3፡ የማግኔት መስክ፣ Magnetic Flux እና የፋራዳይ / ሌንዝ የኢንዳክሽን ሕጎች"
+        },
+        "real_life_hook": {
+          "en": "🧲 Solving Review Questions 6, 7 & 8 on Page 165:\n1. **Review Q6:** A proton (q = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg) moves at **v = 8.0 × 10⁶ m/s** enters **B = 2.5 T** at angle **θ = 60°**:\n   • **F = qvB sin 60° = (1.6 × 10⁻¹⁹)(8.0 × 10⁶)(2.5)(0.866) = 2.77 × 10⁻¹² N**!\n   • **a = F / m_p = (2.77 × 10⁻¹² N) / (1.67 × 10⁻²⁷ kg) = 1.66 × 10¹⁵ m/s²**!\n2. **Review Q7 (Cyclotron Orbit Speed):** A proton moves in a circle of radius **r = 14 cm = 0.14 m** perpendicular to **B = 0.35 T**. Since magnetic force provides centripetal force (**qvB = mv² / r**):\n   • **v = qBr / m_p = (1.6 × 10⁻¹⁹ × 0.35 × 0.14) / (1.67 × 10⁻²⁷) = 4.69 × 10⁶ m/s**!\n3. **Review Q8:** *Does the induced emf in a stationary coil depend on the actual value of B?* **NO!** By Faraday's Law (**ε = -N ΔΦ/Δt**), induced emf depends ONLY on the **rate of CHANGE of magnetic flux (ΔB/Δt)**, NOT on how large B is!",
+          "om": "🧲 Furmaata Gaaffilee Gilgaala Boqonnaa 6 Q6, Q7 & Q8 (Fuula 165):\n1. **Q6**: q = 1.6 × 10⁻¹⁹ C, v = 8.0 × 10⁶ m/s, B = 2.5 T, θ = 60° ➔ **F = qvB sin 60° = 2.77 × 10⁻¹² N** fi **a = F / m_p = 1.66 × 10¹⁵ m/s²**!\n2. **Q7 (Circular Orbit)**: qvB = mv² / r ⇒ **v = qBr / m_p = 4.69 × 10⁶ m/s**!\n3. **Q8**: Induced emf guddina B irratti hundaa'aa? **LAKKI!** Saffisa **JIJJIIRAMA magnetic flux (ΔΦ/Δt)** irratti QOFA hundaa'a!",
+          "am": "🧲 የምዕራፍ 6 ክለሳ ጥያቄዎች Q6, Q7 እና Q8 መፍትሔ (ገጽ 165)፦\n1. **Q6**፦ q = 1.6 × 10⁻¹⁹ C, v = 8.0 × 10⁶ m/s, B = 2.5 T, θ = 60° ➔ **F = qvB sin 60° = 2.77 × 10⁻¹² N** እና **a = F / m_p = 1.66 × 10¹⁵ m/s²**!\n2. **Q7 (Circular Orbit)**፦ qvB = mv² / r ⇒ **v = qBr / m_p = 4.69 × 10⁶ m/s**!\n3. **Q8**፦ የሚፈጠረው Induced emf በB ትልቅነት ላይ ይወሰናል? **አይወሰንም!** በማግኔቲክ ፍለክሱ **የለውጥ ፍጥነት (ΔΦ/Δt)** ላይ ብቻ ይወሰናል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧲 6.6–6.7 Magnetic Field (B), Magnetic Flux (Φ) & Faraday's / Lenz's Laws (Page 140–146)",
+            "en": "• **Magnetic Force on a Moving Charge (Page 141–142):**\n  **F⃗ = q(v⃗ × B⃗)**   ⇒   **Magnitude: F = |q| v B sin θ**\n  - **SI Unit of Magnetic Field B:** **Tesla (1 T = 1 N / [A·m])**. Smaller CGS unit: **1 Gauss (G) = 10⁻⁴ T** (Earth's surface magnetic field is ≈ **0.5 G = 5 × 10⁻⁵ T**).\n  - **When is Magnetic Force ZERO?** (1) When the charge is **stationary (v = 0)**, or (2) when the charge moves **parallel or anti-parallel to B⃗ (θ = 0° or 180°)**!\n  - **Right-Hand Rule 1 (RHR-1):** Fingers sweep from **v⃗ to B⃗**; thumb points in the direction of **F⃗** on a **positive (+)** charge (**reverse** the direction for a **negative [-]** charge!). Because **F⃗ ⊥ v⃗**, a magnetic force does **ZERO work** on a moving charge!\n• **Properties of Magnetic Field Lines (Page 142–143):**\n  - Emerge from the **North (N) pole** and enter the **South (S) pole** outside the magnet, continuing through the interior of the magnet to form **continuous CLOSED loops** (unlike electric field lines, which start on `+` and end on `-`, because **isolated magnetic monopoles do NOT exist**!).\n  - Field lines **NEVER cross**.\n• **Magnetic Flux (Φ — Page 143–144):**\n  **Φ = B_⊥ · A = B · A cos φ**  (SI unit: **Weber [1 Wb = 1 T·m²]**).\n• **6.7 Electromagnetic Induction (Michael Faraday, 1831 — Page 144–146):**\n  1. **Faraday's Law:** The magnitude of induced electromotive force (emf) in a coil of N turns is proportional to the **rate of change of magnetic flux**:\n     **ε = -N (ΔΦ / Δt)**\n  2. **Lenz's Law (Explains the Minus Sign `-`):** The direction of the induced emf (and induced current) is always such as to **OPPOSE the change in magnetic flux** that produces it!\n  - *Worked Example (Page 145–146):* Square coil of side l = 0.2 m (A = l² = 0.04 m²), N = 200 turns, R = 5.0 Ω, and ΔB/Δt = -0.04 T/s:\n    • **(a) |ε| = N · A · |ΔB/Δt| = 200 × (0.2)² × 0.04 = 0.32 V** *(Note: Page 146 wrote 0.5 V due to rounding, while exact multiplication 200 × 0.04 × 0.04 = **0.32 V**; know both **0.32 V** and **0.5 V**!)*. \n    • **(b) I = ε / R** (0.5 V / 5 Ω = **0.1 A**, or 0.32 V / 5 Ω = **0.064 A**).",
+            "om": "• **Magnetic Force**: **F⃗ = q(v⃗ × B⃗) ⇒ F = |q|vB sin θ** (Yuunitii B: **Tesla [T]**; **1 Gauss [G] = 10⁻⁴ T**).\n  - Chaarjiin yoo dhaabbate (**v = 0**) ykn B⃗'f parallel yoo deeme (**θ = 0° ykn 180°**), **F = 0**!\n• **Magnetic Field Lines vs. Electric Field Lines (Fuula 143)**: Sararoonni maagneetii **closed loops** uumu (sababiin isaas *magnetic monopoles* hin jiran; N fi S gargar hin ba'an!).\n• **Magnetic Flux**: **Φ = BA** (yeroo B dirra loop'f perpendicular ta'u; Yuunitii: **Weber [Wb = T·m²]**).\n• **Faraday's Law & Lenz's Law (Fuula 145)**:\n  **ε = -N (ΔΦ / Δt)** (Mallattoon `-` **Seera Lenz** agarsiisa: induced emf jijjiirama flux isa uume ni **morma / opposes**!).",
+            "am": "• **የማግኔት ኃይል**፦ **F⃗ = q(v⃗ × B⃗) ⇒ F = |q|vB sin θ** (የB አሃድ፦ **Tesla [T]**፤ **1 Gauss [G] = 10⁻⁴ T**)።\n  - ቻርጁ ከቆመ (**v = 0**) ወይም ከB⃗ ጋር ትይዩ ከተጓዘ (**θ = 0° ወይም 180°**)፣ **F = 0**!\n• **የማግኔት መስመሮች (ገጽ 143)**፦ የማግኔት መስመሮች ምንጊዜም **ዝግ ሉፕ (closed loops)** ይፈጥራሉ (ምክንያቱም ነጠላ የማግኔት ዋልታ/*magnetic monopole* የለም!)።\n• **Magnetic Flux**፦ **Φ = BA** (B ለሉፑ ወለል ቀጥተኛ ሲሆን፤ አሃድ፦ **Weber [Wb = T·m²]**)።\n• **የፋራዳይ እና የሌንዝ ሕግ (ገጽ 145)**፦\n  **ε = -N (ΔΦ / Δt)** (`-` ምልክቱ **የሌንዝን ሕግ** ያሳያል፦ የተፈጠረው emf የፈጠረውን የፍለክስ ለውጥ **ይቃወማል / opposes**!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What is the key difference between **Electric Field Lines** and **Magnetic Field Lines** (Self-Diagnostic Q3, Page 140 & Page 143)?\nElectric field lines **begin on positive charges and end on negative charges** (open lines), whereas magnetic field lines **form continuous CLOSED loops** with no beginning or end because magnetic monopoles do not exist!",
+          "om": "🦅 Furtuu Qormaataa: Electric field lines chaarjii `+` irraa jalqabanii `-` irratti xumuramu; Magnetic field lines garuu **closed loops** jalqabaa fi dhuma hin qabne uumu!",
+          "am": "🦅 የፈተና ቁልፍ፦ የኤሌክትሪክ መስክ መስመሮች ከ`+` ቻርጅ ተነስተው በ`-` ቻርጅ ላይ ያበቃሉ፤ የማግኔት መስክ መስመሮች ግን መጀመሪያና መጨረሻ የሌላቸው **ዝግ ሉፖች (closed loops)** ናቸው!"
+        }
+      },
+      {
+        "lesson_id": "phys_ch6_l4",
+        "title": {
+          "en": "Lesson 4: Semiconductors, Diodes, Rectifiers, Transistors & Logic Gates",
+          "om": "Barnoota 4: Semiconductors, Diodes, Rectifiers, Transistors fi Logic Gates",
+          "am": "ትምህርት 4፡ ሴሚኮንዳክተሮች፣ ዳዮዶች፣ ሬክቲፋየሮች፣ ትራንዚስተሮች እና Logic Gates"
+        },
+        "real_life_hook": {
+          "en": "💻 The 20-Second Electronics Master Cheat Sheet (Module Pages 148–163):\n1. **Forbidden Energy Gap (Band Gap):** **Conductors:** Valence & Conduction bands **overlap (0 eV gap)**; **Semiconductors:** **< 3 eV** (**1.1 eV for Silicon**); **Insulators:** **> 3 eV** (**6 eV for Diamond**)!\n2. **Temperature Effect on Conductivity:** Increasing temperature **DECREASES** conductivity of **conductors**, but **INCREASES** conductivity of **semiconductors**!\n3. **Doping (1 : 10⁶):**\n   • **N-type:** Doped with **Pentavalent (Group V — 5 valence e⁻: As, Sb)** **Donor** impurities ⇒ **Electrons are majority carriers**, holes are minority; Fermi level is near the **Conduction Band**.\n   • **P-type:** Doped with **Trivalent (Group III — 3 valence e⁻: Al, B, In)** **Acceptor** impurities ⇒ **Holes are majority carriers**, electrons are minority; Fermi level is near the **Valence Band**.\n4. **P-N Junction Diode Barrier Voltage:** **0.7 V for Silicon (Si)** and **0.3 V for Germanium (Ge)**!",
+          "om": "💻 Cuunfaa Elektirooniksii Sekondii 20 Keessatti (Fuula 148–163 — Gaaffilee Qormaata Final!): \n1. **Band Gap**: **Conductors** = **Overlap (0 eV)**; **Semiconductors** = **< 3 eV (Silicon = 1.1 eV)**; **Insulators** = **> 3 eV (Diamond = 6 eV)**!\n2. **Ho'iyyaan Yoo Dabale**: Conductivity **Conductors NI HIR'ATA**, kan **Semiconductors garuu NI DABALA**!\n3. **Doping**:\n   • **N-type**: **Pentavalent (As, Sb — Donor)** ➔ Majority carriers = **Electrons**.\n   • **P-type**: **Trivalent (Al, B, In — Acceptor)** ➔ Majority carriers = **Holes**.\n4. **Potential Barrier Diode**: **Silicon (Si) = 0.7 V**, **Germanium (Ge) = 0.3 V**!",
+          "am": "💻 የ20 ሰከንድ የኤሌክትሮኒክስ ማጠቃለያ (ገጽ 148–163 — የፋይናል ፈተና ጥያቄዎች!)፦\n1. **Band Gap**፦ **Conductors** = **Overlap (0 eV)**፤ **Semiconductors** = **< 3 eV (ለሲሊከን = 1.1 eV)**፤ **Insulators** = **> 3 eV (ለአልማዝ = 6 eV)**!\n2. **ሙቀት ሲጨምር**፦ የ**Conductors** አስተላላፊነት **ይቀንሳል**፣ የ**Semiconductors** ግን **ይጨምራል**!\n3. **Doping**፦\n   • **N-type**፦ **Pentavalent (As, Sb — Donor)** ➔ Majority carriers = **ኤሌክትሮኖች (Electrons)**።\n   • **P-type**፦ **Trivalent (Al, B, In — Acceptor)** ➔ Majority carriers = **ቀዳዳዎች (Holes)**።\n4. **የዳዮድ Potential Barrier**፦ **ለሲሊከን (Si) = 0.7 V**፣ **ለጀርማኒየም (Ge) = 0.3 V**!"
+        },
+        "key_points": [
+          {
+            "badge": "🔬 6.8–6.9 Conductors, Insulators, Semiconductors, Diodes & Rectifiers (Page 146–158)",
+            "en": "• **Energy Band Comparison (Page 148–151):**\n  1. **Conductors (Cu, Al, Ag, Au):** Valence band (V.B.) and Conduction band (C.B.) **overlap**; conductivity **10⁴ to 10⁷ Ω⁻¹m⁻¹**; conductance **decreases** with temperature.\n  2. **Insulators (Glass, wood, plastic, mica, diamond):** Forbidden energy gap **> 3 eV** (6 eV in diamond); conductivity **10⁻²⁰ to 10⁻¹⁰ Ω⁻¹m⁻¹**.\n  3. **Semiconductors (Si, Ge):** Forbidden energy gap **< 3 eV** (**1.1 eV for Silicon**); conductivity **10⁻⁶ to 10⁴ Ω⁻¹m⁻¹**; conductance **increases** with temperature and doping.\n• **Intrinsic (Pure) vs. Extrinsic (Doped, 1:10⁶ ratio) Semiconductors (Page 151–154):**\n  - **N-type:** Pentavalent **donor** impurity (**Arsenic [As], Antimony [Sb]**). Majority = **electrons** (~10²⁴ at 300 K), minority = **holes** (~10⁸); Fermi level near C.B.\n  - **P-type:** Trivalent **acceptor** impurity (**Indium [In], Aluminum [Al], Boron [B]**). Majority = **holes**, minority = **electrons**; Fermi level near V.B.\n• **6.9 P-N Junction Diode & Rectification (Page 154–158):**\n  - **Depletion Region:** Width **10⁻⁴ to 10⁻⁶ cm**, containing immobile ions (no mobile charge carriers). Internal potential barrier: **0.7 V for Si**, **0.3 V for Ge**.\n  - **Forward Bias (`+` to P, `-` to N):** Depletion layer **narrows/disappears**, diode is **ON (low resistance)**, current flows in **milliamperes (mA)**.\n  - **Reverse Bias (`-` to P, `+` to N):** Depletion layer **widens**, diode is **OFF (high resistance)**, only tiny minority leakage current in **microamperes (μA)**.\n  - **Rectifier (Converts AC to unidirectional DC):**\n    • **Half-Wave Rectifier:** Uses **1 diode**; conducts only during the positive half-cycle.\n    • **Full-Wave Bridge Rectifier:** Uses **4 diodes** in a bridge; conducts during **both** half-cycles (2 diodes in series conduct on each half-cycle).",
+            "om": "• **Diode Forward vs. Reverse Bias (Fuula 155–157)**:\n  - **Forward Bias (`+` gara P, `-` gara N)**: Depletion layer ni **dhiphata/bada**, diode **ON** ta'a, current **mA**'n yaa'a.\n  - **Reverse Bias (`-` gara P, `+` gara N)**: Depletion layer ni **bal'ata**, diode **OFF** ta'a, minority current xiqqoo **μA** qofatu yaa'a.\n• **Rectifier (AC gara DC jijjiira — Fuula 157–158)**:\n  - **Half-Wave Rectifier**: Diode **1** fayyadama.\n  - **Full-Wave Bridge Rectifier**: Diode **4** fayyadama (marsaa walakkaa tokko keessatti diodes **2** wal-duukaa [in series] dabarsu!).",
+            "am": "• **የዳዮድ Forward እና Reverse Bias (ገጽ 155–157)**፦\n  - **Forward Bias (`+` ወደ P, `-` ወደ N)**፦ Depletion layer **ይጠባል/ይጠፋል**፣ ዳዮዱ **ON** ይሆናል፣ ጅረት በ**mA** ይፈሳል።\n  - **Reverse Bias (`-` ወደ P, `+` ወደ N)**፦ Depletion layer **ይሰፋል**፣ ዳዮዱ **OFF** ይሆናል፣ በጣም ትንሽ የminority ጅረት በ**μA** ብቻ ይፈሳል።\n• **Rectifier (ACን ወደ DC ይቀይራል — ገጽ 157–158)**፦\n  - **Half-Wave Rectifier**፦ **1** ዳዮድ ይጠቀማል።\n  - **Full-Wave Bridge Rectifier**፦ **4** ዳዮዶችን ይጠቀማል (በእያንዳንዱ ግማሽ ዙር **2** ዳዮዶች በSeries ያስተላልፋሉ!)።"
+          },
+          {
+            "badge": "🎛️ 6.10 Transistors (PNP & NPN) and Logic Gates (Page 158–163)",
+            "en": "• **Bipolar Junction Transistor (BJT — Used for Amplification & Switching, Page 158–162):**\n  - Three doped regions forming two back-to-back P-N junctions (**NPN** or **PNP**):\n    1. **Emitter (E):** **Heavily doped** (supplies majority carriers). On the schematic symbol, the **arrow is ALWAYS on the Emitter** pointing from **P to N** (PNP = arrow points **IN**; NPN = arrow points **OUT** — *'Not Pointing iN'*!).\n    2. **Base (B):** Middle section, **very thin and lightly doped**.\n    3. **Collector (C):** Collects carriers.\n  - **Proper Biasing for Active Amplification (Page 160):** **Input (Emitter-Base) junction is FORWARD biased**, and **Output (Collector-Base) junction is REVERSE biased**!\n  - **Fundamental Transistor Current Equations (Page 160–161):**\n    **I_E = I_B + I_C**   and   **Current Gain: β = I_C / I_B   ⇒   I_C = β · I_B**\n    *(Worked Examples, Page 161: (1) If I_E = 1 mA and I_C = 0.95 mA, then **I_B = 1 - 0.95 = 0.05 mA**! (2) If β = 50 and I_B = 20 μA = 0.02 mA, then **I_C = 50 × 0.02 = 1.0 mA** and **I_E = 1.0 + 0.02 = 1.02 mA**!).*\n  - **3 Configurations:** Common Base (CB), **Common Emitter (CE — most widely used: high input impedance, low output resistance, high voltage & power gain, and produces a 180° phase reversal between input and output!)**, and Common Collector (CC).\n• **Logic Gates (Digital Circuits — `0` = Low, `1` = High, Page 162–163):**\n  1. **AND Gate (A · B):** Output is `1` **ONLY when BOTH inputs are `1`**.\n  2. **NAND Gate (NOT-AND):** Output is `0` **ONLY when BOTH inputs are `1`** (all other combinations give `1`).\n  3. **OR Gate (A + B):** Output is `1` when **at least one input is `1`** (`0` only when both are `0`).\n  4. **NOR Gate (NOT-OR):** Output is `1` **ONLY when BOTH inputs are `0`**.\n  5. **NOT Gate (Inverter):** Flips `0 → 1` and `1 → 0`.",
+            "om": "• **Transistor (PNP fi NPN — Amplification'f Oola, Fuula 158–162)**:\n  - Kutaalee 3: **Emitter (E)** = **heavily doped** (xiyyi yeroo hunda Emitter irra taa'a: PNP = gara keessaatti, NPN = gara alaatti); **Base (B)** = **lightly doped**; **Collector (C)**.\n  - **Biasing Sirrii (Amplifier)**: Input junction = **Forward biased**, Output junction = **Reverse biased**!\n  - **Foormulaa Current**: **I_E = I_B + I_C** fi **β = I_C / I_B ⇒ I_C = βI_B**.\n  - **Common Emitter (CE) Amplifier**: Output signal fi input signal **180° out of phase** dha!\n• **Logic Gates (Fuula 162–163)**:\n  - **AND**: Lamaanuu `1` yoo ta'an qofa `1`.\n  - **NAND**: Lamaanuu `1` yoo ta'an qofa `0`.\n  - **OR**: Yoo xiqqaate tokko `1` yoo ta'e `1`.\n  - **NOR**: Lamaanuu `0` yoo ta'an qofa `1`.\n  - **NOT**: `0 ↔ 1`.",
+            "am": "• **ትራንዚስተር (PNP እና NPN — ለAmplification ያገለግላል፣ ገጽ 158–162)**፦\n  - 3 ክፍሎች፦ **Emitter (E)** = **heavily doped** (ቀስቱ ምንጊዜም በEmitter ላይ ይቀመጣል፦ PNP = ወደ ውስጥ፣ NPN = ወደ ውጭ)፤ **Base (B)** = **lightly doped**፤ **Collector (C)**።\n  - **ትክክለኛ Biasing (ለAmplifier)**፦ Input junction = **Forward biased**፣ Output junction = **Reverse biased**!\n  - **የጅረት ቀመሮች**፦ **I_E = I_B + I_C** እና **β = I_C / I_B ⇒ I_C = βI_B**።\n  - **Common Emitter (CE) Amplifier**፦ የውጤቱ ሲግናል ከግብዓቱ ጋር የ**180° የፌዝ ልዩነት (phase reversal)** አለው!\n• **ሎጂክ ጌቶች (Logic Gates — ገጽ 162–163)**፦\n  - **AND**፦ ሁለቱም `1` ሲሆኑ ብቻ `1`።\n  - **NAND**፦ ሁለቱም `1` ሲሆኑ ብቻ `0`።\n  - **OR**፦ ቢያንስ አንዱ `1` ሲሆን `1`።\n  - **NOR**፦ ሁለቱም `0` ሲሆኑ ብቻ `1`።\n  - **NOT**፦ `0 ↔ 1`።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Notice the sentence on Page 162 for the OR gate where the module had a typo (*'high if either or both of the inputs are low'*)—in standard digital electronics and your Physics Lab Experiment #10, an **OR gate (A + B)** output is **HIGH (`1`) if either or both inputs are HIGH (`1`)**, and LOW (`0`) only when both inputs are LOW (`0`)!",
+          "om": "🦅 Furtuu Qormaataa: **OR gate** keessatti input tokko ykn lamaanuu **HIGH (`1`)** yoo ta'e output **HIGH (`1`)** ta'a!",
+          "am": "🦅 የፈተና ቁልፍ፦ በ**OR gate** ውስጥ አንዱ ወይም ሁለቱም ግብዓቶች **HIGH (`1`)** ሲሆኑ ውጤቱ **HIGH (`1`)** ይሆናል!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "phys_ch6_m1",
+        "claim": {
+          "en": "Myth #1: 'An N-type semiconductor has a net negative electric charge, and a P-type semiconductor has a net positive electric charge.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Semiconductor N-type chaarjii negaatiivii qaba, P-type immoo chaarjii poozatiivii qaba.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'የN-type ሴሚኮንዳክተር የተጣራ ኔጌቲቭ ቻርጅ አለው፤ P-type ደግሞ የተጣራ ፖዘቲቭ ቻርጅ አለው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Both N-type and P-type semiconductors are **electrically NEUTRAL overall**! Why? Because the pentavalent (As) or trivalent (In) impurity atoms added during doping are **neutral atoms** with equal numbers of protons and electrons! 'N-type' and 'P-type' refer ONLY to the sign of the **majority mobile charge carriers** (electrons vs. holes), NOT the net charge of the crystal!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): N-type fi P-type lamaanuu guutummaatti **NEUTRAL (chaarjii hin qaban)**! Atoomonni doping keessatti dabalaman ofii isaanii neutral waan ta'aniif, 'N-type' fi 'P-type' gosa **majority mobile carriers** (electrons vs. holes) qofa ibsa!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ N-typeም ሆነ P-type ሴሚኮንዳክተሮች በአጠቃላይ **ገለልተኛ (electrically NEUTRAL)** ናቸው! በDoping ወቅት የሚጨመሩት አቶሞች ራሳቸው ገለልተኛ ስለሆኑ፣ 'N-type' እና 'P-type' የሚያመለክቱት የ**Majority charge carriers**ን (ኤሌክትሮኖች ወይስ ቀዳዳዎች) ብቻ ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Kirchhoff Rules, Semiconductor Doping & Transistor Gain",
+        "prompt": {
+          "en": "(1) State the conservation laws behind Kirchhoff's 1st and 2nd rules. (2) Contrast N-type and P-type semiconductors (dopant valency, donor/acceptor, majority carrier). (3) If β = 50 and I_B = 20 μA, find I_C and I_E.",
+          "om": "(1) Seeronni Kirchhoff 1ffaa fi 2ffaan seera conservation kam irratti hundaa'u? (2) N-type fi P-type wal-bira qabi. (3) Yoo β = 50 fi I_B = 20 μA ta'e, I_C fi I_E barbaadi.",
+          "am": "(1) የኪርቾፍ 1ኛ እና 2ኛ ሕጎች በየትኞቹ የConservation ሕጎች ላይ የተመሠረቱ ናቸው? (2) N-type እና P-type አነጻጽር። (3) β = 50 እና I_B = 20 μA ቢሆኑ፣ I_C እና I_E ፈልግ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **1st (Junction) Rule = Conservation of Charge**; **2nd (Loop) Rule = Conservation of Energy**.\n(2) **N-type:** Pentavalent (As, Sb) **donor**, majority = **electrons**; **P-type:** Trivalent (In, Al, B) **acceptor**, majority = **holes**.\n(3) **I_C = βI_B = 50 × 20 μA = 1,000 μA = 1.0 mA**, and **I_E = I_B + I_C = 1.02 mA**!",
+          "om": "✅ (1) **1st Rule = Conservation of Charge**; **2nd Rule = Conservation of Energy**.\n(2) **N-type:** Pentavalent donor, majority = **electrons**; **P-type:** Trivalent acceptor, majority = **holes**.\n(3) **I_C = 1.0 mA** fi **I_E = 1.02 mA**!",
+          "am": "✅ (1) **1ኛው ሕግ = Conservation of Charge**፤ **2ኛው ሕግ = Conservation of Energy**።\n(2) **N-type፦** Pentavalent donor, majority = **electrons**፤ **P-type፦** Trivalent acceptor, majority = **holes**።\n(3) **I_C = 1.0 mA** እና **I_E = 1.02 mA**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

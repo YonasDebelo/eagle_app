@@ -1,0 +1,204 @@
+{
+  "chapter": {
+    "chapter_number": 2,
+    "course_code": "MCED 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 2: Approaches to Ethics (Normative & Non-Normative / Meta-Ethics)",
+      "om": "Boqonnaa 2: Tooftaalee Falaasama Naamusaa (Normative & Meta-Ethics)",
+      "am": "ምዕራፍ 2፡ የሥነ-ምግባር አቀራረቦች (Normative & Non-Normative / Meta-Ethics)"
+    },
+    "mission": {
+      "en": "Master Teleological / Consequentialist Ethics (Ethical Egoism vs. Psychological Egoism & Altruism; Utilitarianism: Bentham's Quantitative Hedonic Calculus vs. Mill's Qualitative Eudaimonia, Act vs. Rule Utilitarianism), Deontological Ethics (Divine Command, Natural Rights Theory, Kant's Categorical Imperative & 3 Formulations, W.D. Ross's 7 Prima Facie Duties), Aristotle's Virtue Ethics (The Golden Mean), and Meta-Ethics (Cognitivism vs. Non-Cognitivism).",
+      "om": "Teleological Ethics (Ethical Egoism, Altruism, Utilitarianism: Bentham Hedonic Calculus vs. Mill Eudaimonia, Act vs. Rule), Deontological Ethics (Divine Command, Natural Rights, Kant Categorical Imperative, W.D. Ross Prima Facie Duties 7n), Aristotle Virtue Ethics (Golden Mean), fi Meta-Ethics sirriitti hubadhu.",
+      "am": "ቴሌኦሎጂካል/ውጤት-ተኮር ሥነ-ምግባርን (Ethical Egoism, Altruism, Utilitarianism: Bentham Hedonic Calculus vs. Mill Eudaimonia, Act vs. Rule)፣ ዲኦንቶሎጂካል/ግዴታ-ተኮር ሥነ-ምግባርን (Divine Command, Natural Rights, Kant Categorical Imperative, W.D. Ross 7ቱ Prima Facie Duties)፣ የአርስቶትል Virtue Ethics (Golden Mean) እና Meta-Ethicsን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 2 is the most heavily tested chapter on the Haramaya University Midterm Exam (accounting for 60% to 70% of Midterm questions, Sources 1329–1333)! Every exam tests: (1) Teleology ('the end justifies the means') vs. Deontology ('the means justifies the end'); (2) Bentham (quantity over quality) vs. Mill (quality over quantity: 'Better Socrates dissatisfied than a fool satisfied'); (3) W.D. Ross's 7 Prima Facie Duties matching; (4) Aristotle's Golden Mean virtues and vices table; and (5) The Software Engineer Missile Dilemma!",
+      "om": "Boqonnaan 2 qormaata Mid Yuunivarsiitii Haramaayaa keessaa %60 hanga %70 qabata (Sources 1329–1333)! Teleology ('the end justifies the means') vs. Deontology ('the means justifies the end'), Bentham (quantity) vs. Mill (quality: 'Better Socrates dissatisfied than a fool satisfied'), Prima Facie Duties W.D. Ross 7n, Gabatee Aristotle Golden Mean, fi Gaaffii Software Engineer Missile Launch qormaata hunda irratti dhufu!",
+      "am": "ምዕራፍ 2 በሐረማያ ዩኒቨርሲቲ የሚድ ፈተና ላይ ከ60% እስከ 70% ድርሻ ያለው እጅግ ወሳኝ ምዕራፍ ነው (Sources 1329–1333)! Teleology ('the end justifies the means') እና Deontology ('the means justifies the end')፣ Bentham (quantity) እና Mill (quality)፣ የW.D. Ross 7ቱ Prima Facie Duties፣ የአርስቶትል Golden Mean ሰንጠረዥ እና የSoftware Engineer የሚሳኤል አጣብቂኝ ሁልጊዜ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🎯",
+        "title_en": "1. Teleological (Consequentialist) Ethics: Egoism, Altruism & Utilitarianism (Bentham vs. Mill)",
+        "title_om": "1. Teleological Ethics: Egoism, Altruism fi Utilitarianism (Bentham vs. Mill, Act vs. Rule)",
+        "title_am": "1. ቴሌኦሎጂካል (ውጤት-ተኮር) ሥነ-ምግባር፦ Egoism, Altruism እና Utilitarianism (Bentham vs. Mill)"
+      },
+      {
+        "icon": "📜",
+        "title_en": "2. Deontological (Non-Consequentialist) Ethics: Divine Command, Rights & Kant's Categorical Imperative",
+        "title_om": "2. Deontological Ethics: Divine Command, Rights fi Categorical Imperative Immanuel Kant",
+        "title_am": "2. ዲኦንቶሎጂካል (ግዴታ-ተኮር) ሥነ-ምግባር፦ Divine Command, Rights እና የካንት Categorical Imperative"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "3. W.D. Ross's 7 Prima Facie Duties (Fidelity, Reparation, Gratitude, Justice, Beneficence, etc.)",
+        "title_om": "3. Dirqamoota Prima Facie W.D. Ross 7n (Fidelity, Reparation, Gratitude, Justice, Beneficence, fi kkf)",
+        "title_am": "3. 7ቱ የW.D. Ross የPrima Facie ግዴታዎች (Fidelity, Reparation, Gratitude, Justice, Beneficence, ወዘተ)"
+      },
+      {
+        "icon": "👑",
+        "title_en": "4. Aristotle's Virtue Ethics (Golden Mean Table) & Meta-Ethics (Cognitivism vs. Non-Cognitivism)",
+        "title_om": "4. Virtue Ethics Aristootil (Gabatee Golden Mean) fi Meta-Ethics (Cognitivism vs. Non-Cognitivism)",
+        "title_am": "4. የአርስቶትል Virtue Ethics (የGolden Mean ሰንጠረዥ) እና Meta-Ethics (Cognitivism vs. Non-Cognitivism)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Verbatim HU Midterm Q20, Q21 & Q22, Source 1331!)",
+      "question": {
+        "en": "Part 1 (HU Midterm Q20, Source 1331): 'It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.' This famous statement by John Stuart Mill implies:\nPart 2 (HU Midterm Case Q21–22, Source 1331): Suppose you are a software engineer and learn that a nuclear missile is about to launch that might start a war. You can hack the network and cancel the launch, but it violates your professional code of ethics to break into any system without permission. How would (Q21) Deontologists and (Q22) Utilitarians advise you?",
+        "om": "Kutaa 1 (HU Midterm Q20, Source 1331): 'It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied' jechuun J.S. Mill maal agarsiisa?\nKutaa 2 (HU Midterm Q21–22, Source 1331): Software engineer taatee osoo jirtuu missaayiliin waraana guddaa kaasu tokko akka dhuka'uuf jiru barte. Network hack gochuun dhukaasa dhaabuu dandeessa, garuu heyyama malee hack gochuun koodii naamusa ogummaa kee cabsa. (Q21) Deontologists fi (Q22) Utilitarians maal akka gootu si gorsu?",
+        "am": "ክፍል 1 (የሐረማያ ሚድ ፈተና Q20፣ Source 1331)፦ 'ከተረካ አሳማ ይልቅ ያልተረካ የሰው ልጅ መሆን ይሻላል፤ ከተረካ ሞኝ ይልቅ ያልተረካ ሶክራተስ መሆን ይሻላል' የሚለው የጆን ስቱዋርት ሚል አባባል ምንን ያመለክታል?\nክፍል 2 (የሐረማያ ሚድ ፈተና Q21–22፣ Source 1331)፦ የሶፍትዌር መሃንዲስ ሆነህ የኑክሌር ሚሳኤል ሊተኮስ እንደሆነ አወቅህ። ሲስተሙን hack በማድረግ ማስቆም ትችላለህ ነገር ግን ያለፈቃድ hack ማድረግ የሙያ ሥነ-ምግባርህን ይጥሳል። (Q21) Deontologists እና (Q22) Utilitarians ምን እንድታደርግ ይመክሩሃል?"
+      },
+      "options": [
+        "A) Q20: Quantity over quality; Q21: Hack to save lives; Q22: Follow the rules.",
+        "B) Q20: Quality over quantity of pleasure (A); Q21: Follow the code/formal rules whatever the war results (B); Q22: Thousands will die, so you have to hack the network to produce the best consequences (B)!",
+        "C) Q20: Lower order pleasures; Q21: Hack only if you get money; Q22: Do nothing.",
+        "D) Q20: Proportionate pleasure; Q21: Follow intuition; Q22: Follow egoism."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! Straight from the Haramaya University Midterm Exam key (Sources 1331 & 1333):\n1. **Q20 (Source 1331 & 1333):** J.S. Mill's quote emphasizes **Quality over Quantity of pleasure** (higher intellectual/moral pleasures are superior to base sensual pleasures, Page 40)!\n2. **Q21 (Source 1331 & 1333):** **Deontologists (Duty-based / Non-consequentialist)** hold that 'the means justifies the end' and rules are binding regardless of consequences ➔ **Follow the code/formal rules whatever the war results (B)**!\n3. **Q22 (Source 1331 & 1333):** **Utilitarians (Consequentialist)** hold that 'the end justifies the means' and aim for the greatest good for the greatest number ➔ **In letting the missile launch, thousands will die, so you MUST hack to prevent disaster (B)**!",
+        "om": "✅ Deebii Sirrii: B! Qormaata Mid Yuunivarsiitii Haramaayaa (Sources 1331 & 1333) irraa:\n1. **Q20:** J.S. Mill qulqullina gammachuu (**Quality over Quantity of pleasure**, Fuula 40) agarsiisa!\n2. **Q21 (Deontologists):** Seeraa fi dirqama hordofuu irratti waan xiyyeeffataniif ➔ **Follow the code/formal rules whatever the war results (B)**!\n3. **Q22 (Utilitarians):** Bu'aa oomishu irratti waan xiyyeeffataniif lubbuu kumaatamaa baraaruuf ➔ **Thousands will die, so you have to hack (B)**!",
+        "am": "✅ ትክክለኛ መልስ፡ B! ከሐረማያ ዩኒቨርሲቲ የሚድ ፈተና (Sources 1331 & 1333) የተወሰደ፦\n1. **Q20፦** ጆን ስቱዋርት ሚል የደስታን ጥራት (**Quality over Quantity of pleasure**፣ ገጽ 40) ያመለክታል!\n2. **Q21 (Deontologists)፦** በግዴታና ሕግ ላይ ስለሚያተኩሩ ➔ **Follow the code/formal rules whatever the war results (B)**!\n3. **Q22 (Utilitarians)፦** በውጤት ላይ ስለሚያተኩሩና ለብዙሃኑ መልካም ስለሚሹ ➔ **Thousands will die, so you have to hack (B)**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "civics_ch2_l1",
+        "title": {
+          "en": "Lesson 1: Teleological Ethics (Egoism, Altruism & Utilitarianism: Bentham vs. Mill)",
+          "om": "Barnoota 1: Teleological Ethics (Egoism, Altruism fi Utilitarianism: Bentham vs. Mill)",
+          "am": "ትምህርት 1፡ ቴሌኦሎጂካል ሥነ-ምግባር (Egoism, Altruism እና Utilitarianism: Bentham vs. Mill)"
+        },
+        "real_life_hook": {
+          "en": "⚽ The Dying Millionaire's Dilemma: Ethiopian Coffee Club vs. Red Cross Society (Module Page 36–37): A dying football fan gives you 2 million USD to buy players for Ethiopian Coffee Club. You arrive in Addis Ababa and see a Red Cross appeal: 2 million USD will save 100,000 starving people! A Deontologist says: 'Keep your promise to the dying man!' A Utilitarian says: 'Give the money to the Red Cross—saving 100,000 lives produces infinitely greater utility!'",
+          "om": "⚽ Dhaamsa Dureessa Du'aa: Kilabii Buna Itoophiyaa moo Red Cross? (Fuula 36–37): Dureessi du'u tokko doolaara miliyoona 2 Kilabii Buna Itoophiyaatiif akka kennitu si kadhata. Finfinnee yeroo geessu Red Cross lammiilee 100,000 beelaan dhumaniif maallaqa sana gaafata. Deontologist: 'Waadaa kee eegi!' jedha; Utilitarian: 'Red Cross'f kenni—lubbuu 100,000 baraaruun bu'aa guddaa fida!' jedha.",
+          "am": "⚽ የሟቹ ባለሀብት አጣብቂኝ፦ ለኢትዮጵያ ቡና ክለብ ወይስ ለቀይ መስቀል? (ገጽ 36–37)፦ አንድ ደጋፊ ለኢትዮጵያ ቡና ተጫዋች መግዣ 2 ሚሊዮን ዶላር ይሰጥሃል። አዲስ አበባ ስትደርስ ቀይ መስቀል በረሃብ የተጠቁ 100,000 ሰዎችን ለማዳን 2 ሚሊዮን ዶላር ይፈልጋል! Deontologist 'የገባኸውን ቃል ጠብቅ!' ሲል፤ Utilitarian ደግሞ 'ለቀይ መስቀል ስጥ—የ100,000 ሰዎችን ሕይወት ማዳን እጅግ የላቀ ደስታን ያመጣል!' ይላል።"
+        },
+        "key_points": [
+          {
+            "badge": "🎯 2.3.1–2.3.3 Teleological Principles, Egoism, Altruism & Utilitarianism (Page 28–41)",
+            "en": "• **Teleological (Consequentialist) Ethics ('The End Justifies the Means'):** The moral rightness or wrongness of an action is determined **solely by its results/consequences**.\n• **Ethical Egoism vs. Psychological Egoism & Altruism (Page 31–36 & HU Midterm T/F Q2, Q28):**\n  - **Ethical Egoism (Normative):** One **ought** always to do what maximizes one's own self-interest (Epicurus, Hobbes, Nietzsche).\n  - **Psychological Egoism (Descriptive):** Human nature is built so that everyone **always does** act in self-interest.\n  - **Psychological Altruism (Bishop Butler — HU Midterm T/F Q2 = True!):** Humans have an innate capacity for other-centered benevolence.\n• **Utilitarianism (Universal Teleology — Greatest Happiness for Greatest Number, HU Midterm Q14, Q28):**\n  - **Jeremy Bentham (Quantitative Hedonism — HU Midterm Q18, Q26):** **Quantity over Quality**; invented the **Hedonic Calculus** (7 variables: intensity, duration, certainty, propinquity/nearness, fecundity/fruitfulness, purity, extent).\n  - **John Stuart Mill (Qualitative Eudaimonism — HU Midterm Q19, Q20):** **Quality over Quantity**; higher intellectual/moral pleasures are superior to lower bodily pleasures (eating, drinking, sexuality, titillation).\n  - **Act-Utilitarianism:** Apply utility to each individual act. **Rule-Utilitarianism:** Follow rules that maximize utility for society if universally accepted.",
+            "om": "• **Teleological Ethics ('The end justifies the means'):** Sirriinummaan gocha tokkoo **bu'aa (consequences)** isaatiin murtaa'a.\n• **Egoism fi Altruism (Fuula 31–36):** **Ethical Egoism** = ofittummaa qofa hordofuu; **Psychological Altruism (Butler)** = uumamaan namoota biroof yaaduu (**Midterm T/F Q2 = True**!).\n• **Utilitarianism (Fuula 38–41 & Midterm Q14, Q26):**\n  - **Jeremy Bentham:** **Quantity over Quality** (Hedonic Calculus qabxii 7: intensity, duration, certainty, nearness, fruitfulness, purity, extent).\n  - **John Stuart Mill:** **Quality over Quantity** (gammachuu sammuu/inteellektualii kan qaamaa caala; *'Better Socrates dissatisfied than a fool satisfied'*).\n  - **Act-Utilitarianism** vs. **Rule-Utilitarianism**.",
+            "am": "• **ቴሌኦሎጂካል ሥነ-ምግባር ('The end justifies the means')፦** የአንድ ድርጊት ትክክለኛነት የሚወሰነው በ**ውጤቱ (consequences)** ብቻ ነው።\n• **Egoism እና Altruism (ገጽ 31–36)፦** **Ethical Egoism** = የራስን ጥቅም ብቻ ማሳደድ፤ **Psychological Altruism (Butler)** = በተፈጥሮ ለሌሎች ማሰብ (**Midterm T/F Q2 = True**!)።\n• **Utilitarianism (ገጽ 38–41 & Midterm Q14, Q26)፦**\n  - **Jeremy Bentham፦** **Quantity over Quality** (Hedonic Calculus በ7 መለኪያዎች፦ intensity, duration, certainty, nearness, fruitfulness, purity, extent)።\n  - **John Stuart Mill፦** **Quality over Quantity** (የአእምሮ ደስታ ከሥጋዊ ደስታ ይበልጣል፤ *'ከተረካ ሞኝ ይልቅ ያልተረካ ሶክራተስ መሆን ይሻላል'*)።\n  - **Act-Utilitarianism** vs. **Rule-Utilitarianism**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Q18 & Q19, Source 1330): Who articulated utilitarianism as **Quantity over Quality**? ➔ **Jeremy Bentham**! Who articulated it as **Quality over Quantity**? ➔ **John Stuart Mill**! Which is NOT in Bentham's Hedonic Calculus? ➔ **Rude (C)**! Which is NOT a Mill lower pleasure? ➔ **Health (D)**!",
+          "om": "🦅 Furtuu Qormaataa: **Quantity over Quality** = **Jeremy Bentham**; **Quality over Quantity** = **John Stuart Mill**! Hedonic Calculus keessa kan hin jirre = **Rude**; Mill's lower pleasure kan hin taane = **Health**!",
+          "am": "🦅 የፈተና ቁልፍ፦ **Quantity over Quality** = **Jeremy Bentham**፤ **Quality over Quantity** = **John Stuart Mill**! በHedonic Calculus ውስጥ የሌለው = **Rude**፤ በMill lower pleasure ውስጥ የማይካተተው = **Health**!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch2_l2",
+        "title": {
+          "en": "Lesson 2: Deontological Ethics (Divine Command, Rights & Kant's Categorical Imperative)",
+          "om": "Barnoota 2: Deontological Ethics (Divine Command, Rights fi Categorical Imperative Kant)",
+          "am": "ትምህርት 2፡ ዲኦንቶሎጂካል ሥነ-ምግባር (Divine Command, Rights እና የካንት Categorical Imperative)"
+        },
+        "real_life_hook": {
+          "en": "🪓 The Inquiring Axe-Murderer at Your Door (Module Page 58): A crazed murderer knocks and asks where your children are. Can you lie to save them? Kant's strict deontology says: 'NO! You cannot lie, because if everyone lied, truth and language would collapse!' For Kant, morality is about duty and rational consistency ('the means justifies the end')—regardless of consequences!",
+          "om": "🪓 Ajjeesaa Qottoo Qabatee Balbala Kee Rukutu! (Fuula 58): Ajjeesaan tokko dhufee ijoolleen kee eessa akka jiran si gaafata. Ijoollee kee baraaruuf sobuu dandeessaa? Falaasama Kant keessatti: 'LAKKI! Sobuun tasuma hin danda'amu!' Sababiin isaas seera bu'uuraa (*categorical imperative*) waan cabsuufi!",
+          "am": "🪓 መጥረቢያ የያዘ ነፍሰ-ገዳይ በደጅህ ሲቆም! (ገጽ 58)፦ ነፍሰ-ገዳይ መጥቶ ልጆችህ የት እንዳሉ ቢጠይቅህ፣ እነሱን ለማዳን መዋሸት ትችላለህ? የካንት ዲኦንቶሎጂ፦ 'በፍጹም መዋሸት አትችልም!' ይላል። ምክንያቱም መዋሸት የሞራል ሕግን ስለሚጥስ የቱንም ያህል ጉዳት ቢመጣ መዋሸት አይፈቀድም!"
+        },
+        "key_points": [
+          {
+            "badge": "📜 2.3.4 Deontological Theories, John Locke's Rights & Kant's Formulations (Page 49–58)",
+            "en": "• **Deontology ('The Means Justifies the End' — HU Midterm Q27):** Morality is based on **duty, moral principles, and good will**, independent of consequences.\n• **Samuel Pufendorf (Page 50):** Classified duties into: Duties to God, Duties to Oneself (soul & body), and Duties to Others (absolute & conditional).\n• **Divine Command Theory (Page 50–52):** An act is right iff commanded by God.\n• **Rights Theory (John Locke, Page 52):** Natural, universal, equal, and inalienable rights: **Life, Liberty, and Property** (Thomas Jefferson: Life, Liberty, pursuit of Happiness).\n• **Immanuel Kant's Categorical Imperative (Page 52–58 & HU Midterm Q17):**\n  - Only thing good without qualification is a **Good Will** (acting out of duty, not inclination).\n  - **Hypothetical Imperative** (conditional: *'If you want X, do Y'*) vs. **Categorical Imperative** (unconditional command of reason: *'Do X!'*).\n  - **Autonomy vs. Heteronomy:** Autonomy is moral self-legislation using reason.\n  - **The 3 Formulations:**\n    1. **Principle of Universality:** Act only on maxims you can will to become a universal law without contradiction (**Perfect duties** [no suicide, no lying/stealing] vs. **Imperfect duties** [cultivating talents, charity]).\n    2. **Principle of Humanity as an End:** Treat humanity, in yourself and others, **always as an END, NEVER merely as a MEANS** (condemns slavery, prostitution, exploitation).\n    3. **Principle of Autonomy (Kingdom of Ends):** Act as a legislating member in a universal kingdom of ends.",
+            "om": "• **Deontology ('The means justifies the end' — Midterm Q27):** Bu'aa osoo hin taane **dirqamaa fi seera sirrii** hordofuu.\n• **Rights Theory (John Locke):** Mirgoota uumamaa: **Lubbuu, Bilisummaa, fi Qabeenya** (*Life, Liberty, Property*).\n• **Categorical Imperative Immanuel Kant (Fuula 52–58 & Midterm Q17):**\n  - Wanti guutummaatti gaarii ta'e **Good Will** qofaadha.\n  - **Formulations 3n:** (1) **Universality:** Seera addunyaa hundaaf ta'u hordofuu; (2) **Humanity as an End:** Ilma namaa akka meeshaatti (*means*) osoo hin taane akka galmaatti (*end*) kabajuu; (3) **Kingdom of Ends:** Bilisummaa sammuu (*autonomy*).",
+            "am": "• **ዲኦንቶሎጂ ('The means justifies the end' — Midterm Q27)፦** በውጤት ሳይሆን በ**ግዴታና ትክክለኛ ሕግ** ላይ የተመሠረተ ሥነ-ምግባር።\n• **የጆን ሎክ የመብት ንድፈ-ሐሳብ፦** የተፈጥሮ መብቶች፦ **ሕይወት፣ ነፃነት እና ንብረት** (*Life, Liberty, Property*)።\n• **የኢማኑኤል ካንት Categorical Imperative (ገጽ 52–58 & Midterm Q17)፦**\n  - ያለምንም ቅድመ-ሁኔታ ጥሩ የሆነው **Good Will** (በግዴታ ላይ የተመሠረተ ቅን ልብ) ብቻ ነው።\n  - **3ቱ መርሆዎች፦** (1) **Universality፦** ለሁሉም ሰው የሚሠራ አጠቃላይ ሕግ መሆን፤ (2) **Humanity as an End፦** ሰውን እንደ መጠቀሚያ ሳይሆን እንደ ክቡር ፍጡር መመልከት፤ (3) **Kingdom of Ends፦** የሕሊና ነፃነት (*autonomy*)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Q17, Source 1330): Identify Kant's categorical imperative that everyone should act and follow: (A) Good will, (B) Universal law, (C) Reason & Autonomy ➔ **D. ALL**!",
+          "om": "🦅 Furtuu Qormaata Mid HU Q17: Categorical imperative Kant hunda waan hammatuuf deebiin **D. ALL** dha!",
+          "am": "🦅 የሐረማያ ሚድ ፈተና Q17 ቁልፍ፦ የካንት Categorical imperative ሁሉንም ስለሚያካትት መልሱ **D. ALL** ነው!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch2_l3",
+        "title": {
+          "en": "Lesson 3: W.D. Ross's 7 Prima Facie Duties (Matching Section on HU Midterm!)",
+          "om": "Barnoota 3: Dirqamoota Prima Facie W.D. Ross 7n (Kutaa Matching Qormaata Mid HU!)",
+          "am": "ትምህርት 3፡ 7ቱ የW.D. Ross የPrima Facie ግዴታዎች (የሐረማያ ሚድ ፈተና Matching ጥያቄዎች!)"
+        },
+        "real_life_hook": {
+          "en": "📋 100% Full-Marks Solution to HU Midterm Exam Part II Matching Q6–11 (Source 1329 & 1333):\nLook at how W.D. Ross's Prima Facie duties were tested verbatim on the Haramaya Midterm:\n• **Q6. Duties of Justice** ➔ **B. One distributes benefits and burdens fairly**!\n• **Q7. Duties of Gratitude** ➔ **E. The duty to thank those who help us**!\n• **Q8. Duties of Reparation** ➔ **C. Duty to make up for injury / compensate wrongful acts**!\n• **Q9. Duty of Non-Maleficence** ➔ **F. Duty of non-injury to others**!\n• **Q10. Duties of Beneficence** ➔ **A. Duty to improve the conditions of others**!\n• **Q11. Duties of Fidelity** ➔ **D. The duty to keep promises and not to lie**!",
+          "om": "📋 Furmaata Guutuu Qormaata Mid HU Kutaa II Matching Q6–11 (Sources 1329 & 1333):\n• **Q6. Duties of Justice** ➔ **B** (bu'aa fi ba'aa haqummaan qooduu)\n• **Q7. Duties of Gratitude** ➔ **E** (warra nu gargaaran galateeffachuu)\n• **Q8. Duties of Reparation** ➔ **C** (miidhaa geessisan beenyaa kaffaluu)\n• **Q9. Duty of Non-maleficence** ➔ **F** (nama miidhuu dhiisuu / non-injury)\n• **Q10. Duties of Beneficence** ➔ **A** (haala jireenya namoota biroo fooyyessuu)\n• **Q11. Duties of Fidelity** ➔ **D** (waadaa eeguu fi sobuu dhiisuu)!",
+          "am": "📋 የሐረማያ ሚድ ፈተና ክፍል II Matching Q6–11 ሙሉ መፍትሔ (Sources 1329 & 1333)፦\n• **Q6. Duties of Justice** ➔ **B** (ጥቅምና ሸክምን በፍትሐዊነት ማከፋፈል)\n• **Q7. Duties of Gratitude** ➔ **E** (ለረዱን ሰዎች ምስጋና ማቅረብ)\n• **Q8. Duties of Reparation** ➔ **C** (ላደረስነው ጉዳት ካሳ መክፈል)\n• **Q9. Duty of Non-maleficence** ➔ **F** (ሰውን ካለመጉዳት መቆጠብ / non-injury)\n• **Q10. Duties of Beneficence** ➔ **A** (የሌሎችን ደህንነት ማሻሻል)\n• **Q11. Duties of Fidelity** ➔ **D** (ቃልን መጠበቅና አለመዋሸት)!"
+        },
+        "key_points": [
+          {
+            "badge": "📋 2.3.4.4 Sir William David Ross's 7 Prima Facie Duties (Page 59–61)",
+            "en": "• **Prima Facie Duty ('At first sight / on the surface'):** A conditional duty that is binding *other things being equal*, unless overridden by a conflicting stronger duty in a specific situation.\n• **Actual Duty:** The concrete action one ought to perform after weighing all conflicting prima facie duties.\n• **The 7 Categories of Prima Facie Duties (Page 60–61):**\n  1. **Fidelity:** Duty to keep promises and contracts and not to engage in deception (not to lie).\n  2. **Reparation:** Duty to make restitution/compensate for previous wrongful injury.\n  3. **Gratitude:** Duty to thank and assist those who have helped us.\n  4. **Justice:** Duty to distribute benefits and burdens fairly and prevent unjust distributions.\n  5. **Beneficence:** Duty to improve the condition of others in virtue, intelligence, or pleasure.\n  6. **Self-Improvement:** Duty to promote one's own virtue, health, knowledge, and happiness.\n  7. **Non-Maleficence (Non-Injury):** Duty not to harm others physically, emotionally, or psychologically.",
+            "om": "• **Prima Facie Duty:** Dirqama jalqaba irratti nama dirqisiisu, garuu yoo dirqamni caalu dhufe jijjiiramuu danda'u.\n• **Dirqamoota 7n:** (1) **Fidelity** (waadaa eeguu), (2) **Reparation** (beenyaa kaffaluu), (3) **Gratitude** (galateeffachuu), (4) **Justice** (haqummaa), (5) **Beneficence** (toltummaa), (6) **Self-improvement** (of fooyyessuu), fi (7) **Non-maleficence** (miidhuu dhiisuu).",
+            "am": "• **Prima Facie Duty፦** በመነሻ ደረጃ አስገዳጅ የሆነ፣ ነገር ግን የበለጠ አስገዳጅ ግዴታ ሲመጣ ሊተካ የሚችል ግዴታ።\n• **7ቱ ግዴታዎች፦** (1) **Fidelity** (ቃልን መጠበቅ)፣ (2) **Reparation** (ካሳ መክፈል)፣ (3) **Gratitude** (ማመስገን)፣ (4) **Justice** (ፍትሕ)፣ (5) **Beneficence** (ደግነት)፣ (6) **Self-improvement** (ራስን ማሻሻል) እና (7) **Non-maleficence** (አለመጉዳት)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Q13, Source 1330): Which statement is correctly ordered? ➔ **C. Duties of non-maleficence: the duty of non-injury to others** (Answer = C)!",
+          "om": "🦅 Furtuu Qormaata Mid HU Q13: Himni sirriitti wal-fakkaatu: **C. Duties of non-maleficence: the duty of non-injury to others** dha!",
+          "am": "🦅 የሐረማያ ሚድ ፈተና Q13 ቁልፍ፦ በትክክል የተጣመረው፦ **C. Duties of non-maleficence: the duty of non-injury to others** ነው!"
+        }
+      },
+      {
+        "lesson_id": "civics_ch2_l4",
+        "title": {
+          "en": "Lesson 4: Aristotle's Virtue Ethics (Golden Mean Table) & Meta-Ethics Overview",
+          "om": "Barnoota 4: Virtue Ethics Aristootil (Gabatee Golden Mean) fi Meta-Ethics",
+          "am": "ትምህርት 4፡ የአርስቶትል Virtue Ethics (የGolden Mean ሰንጠረዥ) እና የMeta-Ethics አጠቃላይ እይታ"
+        },
+        "real_life_hook": {
+          "en": "👑 Virtue as the Golden Mean Between Excess and Deficiency (Module Pages 62–67 & HU Midterm Q16, Q24): In the *Nicomachean Ethics*, Aristotle defines virtue as a balance (mean) between two vices. Courage is the mean between Cowardice (deficiency) and Rashness/Foolhardiness (excess)! On the HU Midterm, Q24 asked: 'The normative ethical approach that asserts what kind of person we are and should be, rather than what we ought to do, is:' ➔ **D. Virtue Ethics**!",
+          "om": "👑 Naamusni Giddu-Galeessa Hammeenyoota Lamaaniiti! (Fuula 62–67 & Midterm Q16, Q24): Aristootil akka jedhutti gootummaan (courage) doofummaa/sodaa (cowardice) fi garmalee utaaluu (foolhardiness) gidduu jira. Gaaffiin Midterm Q24: 'Gochima osoo hin taane nama akkamiiti ta'uu qabna kan jedhu: **Virtue Ethics** dha!'",
+          "am": "👑 ምግባር በሁለት ጽንፎች መካከል ያለ ሚዛን ነው! (ገጽ 62–67 & Midterm Q16, Q24)፦ አርስቶትል ጀግንነትን (Courage) በፍርሃት (Cowardice) እና በሞኝነት ግልፍተኛነት (Foolhardiness) መካከል ያለ ሚዛን አድርጎ ይገልጸዋል። የሚድ ፈተናው Q24፦ 'ከምናደርገው ድርጊት ይልቅ ምን ዓይነት ሰው መሆን እንዳለብን የሚጠይቀው የቱ ነው?' ➔ **D. Virtue Ethics**!"
+        },
+        "key_points": [
+          {
+            "badge": "👑 2.3.5 Aristotle's Virtue Ethics & 2.4 Meta-Ethics (Page 62–75 & HU Midterm Q16, Q24)",
+            "en": "• **Aristotle's Virtue Ethics (Page 62–67):**\n  - Focuses on **moral character and virtues** rather than consequences or rules (*'Eudaimonia'* = human flourishing/happiness via rational virtuous activity).\n  - **The Golden Mean Table (Page 64):**\n    • Fear: Cowardice (Defect) ↔ **Courage (Mean)** ↔ Foolhardiness (Excess)\n    • Pleasure: Insensibility (Defect) ↔ **Temperance (Mean)** ↔ Self-indulgence (Excess)\n    • Giving: Tight-fisted/Stinginess (Defect) ↔ **Liberality (Mean)** ↔ Prodigality/Wastefulness (Excess)\n    • Social: Boorishness (Defect) ↔ **Wittiness (Mean)** ↔ Buffoonery (Excess)\n  - **Cardinal Virtues:** Wisdom, Courage, Temperance, Justice (Compassion is a theological/Christian virtue — HU Midterm Q16 = C/D!).\n• **Meta-Ethics (Second-Order Inquiry — Page 68–75):**\n  - Analyzes the meaning, metaphysics, and epistemology of moral concepts (*'What does Good mean?'*).\n  - **Cognitivism:** Moral judgments express **beliefs** that can be true or false (Moral Realism, Naturalism, Non-Naturalism, Mackie's Error Theory).\n  - **Non-Cognitivism:** Moral judgments express **emotions or desires** and are not truth-apt (Ayer's Emotivism: *'Boo-Hurrah theory'*).",
+            "om": "• **Virtue Ethics Aristootil (Fuula 62–67):** Amala gaarii qabaachuu irratti xiyyeeffata. **Golden Mean:** Gootummaan sodaa fi doofummaa gidduutti argama.\n• **Meta-Ethics (Fuula 68–75):** Hiika jechoota naamusaa qorata (*'Wanti gaariin maali?'*). **Cognitivism** = dhugaa ykn soba ta'uu danda'a; **Non-Cognitivism (Emotivism)** = miira qofa calaqqisiisa.",
+            "am": "• **የአርስቶትል Virtue Ethics (ገጽ 62–67)፦** በሰብዕናና በደካማነት ላይ ያተኩራል። **Golden Mean፦** ጀግንነት በፍርሃትና በግልፍተኛነት መካከል ያለ ሚዛን ነው።\n• **Meta-Ethics (ገጽ 68–75)፦** የሞራል ቃላትን ትርጉም ይመረምራል (*'ጥሩ ማለት ምን ማለት ነው?'*)። **Cognitivism** = እውነት ወይም ሐሰት ሊሆን ይችላል፤ **Non-Cognitivism (Emotivism)** = ስሜትን ብቻ ይገልጻል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (HU Midterm Q25, Source 1331): W.D. Ross is to Prima Facie Ethics as Bishop Butler is to Altruism, as Aristotle is to Virtue Ethics, as John Locke is to Rights Theory ➔ **D. ALL ARE CORRECT**!",
+          "om": "🦅 Furtuu Qormaata Mid HU Q25: Ross = Prima Facie, Butler = Altruism, Aristotle = Virtue, Locke = Rights waan ta'eef deebiin **D. ALL** dha!",
+          "am": "🦅 የሐረማያ ሚድ ፈተና Q25 ቁልፍ፦ Ross = Prima Facie፣ Butler = Altruism፣ Aristotle = Virtue፣ Locke = Rights ስለሆኑ መልሱ **D. ALL ARE CORRECT** ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "civics_ch2_m1",
+        "claim": {
+          "en": "Myth #1: 'Act-Utilitarianism and Rule-Utilitarianism are identical, and Mill believed that pleasure is purely a matter of quantity.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Act fi Rule Utilitarianism tokkuma, akkasumas Mill gammachuun lakkoofsa (quantity) qofa jedhee amana.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'Act እና Rule Utilitarianism አንድ ናቸው፤ እንዲሁም ሚል ደስታ የሚለካው በመጠን ብቻ ነው ብሎ ያምናል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (BOTH ARE FALSE!): Act-utilitarianism evaluates each single act, while Rule-utilitarianism evaluates sets of general rules! Furthermore, **Bentham advocated Quantity over Quality**, whereas **J.S. Mill advocated Quality over Quantity** (Pages 39–41)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (LAMAANUU SOBA!): Act gocha tokko qofa madaala, Rule immoo seera waliigalaa madaala! Akkasumas **Bentham Quantity** jedhe, **Mill immoo Quality** jedhe!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሁለቱም ሐሰት ናቸው!)፦ Act ነጠላ ድርጊትን ሲገመግም፣ Rule አጠቃላይ ሕጎችን ይገመግማል! በተጨማሪም **Bentham Quantity** ሲል፣ **Mill ደግሞ Quality** ነው ያለው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Bentham vs. Mill, Kant's Imperative & Ross's Duties",
+        "prompt": {
+          "en": "(1) Contrast Bentham's and Mill's utilitarianism. (2) State the 2nd formulation of Kant's Categorical Imperative. (3) List 5 of W.D. Ross's Prima Facie duties.",
+          "om": "(1) Utilitarianism Bentham fi Mill wal-bira qabi. (2) Formulation 2ffaa Categorical Imperative Kant himi. (3) Dirqamoota Prima Facie Ross 5 tarreessi.",
+          "am": "(1) የBentham እና Mill Utilitarianismን አነጻጽር። (2) የካንትን 2ኛ Categorical Imperative መርህ ጥቀስ። (3) 5ቱን የRoss Prima Facie ግዴታዎች ዘርዝር።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Bentham:** Quantitative Hedonism (Hedonic Calculus); **Mill:** Qualitative Eudaimonism ('Quality over Quantity').\n(2) ***'Act in such a way that you treat humanity, whether in your own person or in that of another, always as an end and never merely as a means.'***\n(3) **Fidelity, Reparation, Gratitude, Justice, Beneficence** (plus Self-Improvement and Non-Maleficence).",
+          "om": "✅ (1) **Bentham:** Quantity; **Mill:** Quality.\n(2) ***'Ilma namaa yeroo hunda akka galmaatti (end) malee akka meeshaatti (means) hin fayyadamin.'***\n(3) **Fidelity, Reparation, Gratitude, Justice, Beneficence**.",
+          "am": "✅ (1) **Bentham፦** Quantity፤ **Mill፦** Quality።\n(2) ***'ሰውን ምንጊዜም እንደ ክቡር ፍጡር እንጂ እንደ መጠቀሚያ አትመልከት።'***\n(3) **Fidelity, Reparation, Gratitude, Justice, Beneficence**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

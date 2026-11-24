@@ -1,0 +1,324 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "PHIL 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4: Basic Concepts of Critical Thinking",
+      "om": "Boqonnaa 4: Yaad-rimeewwan Bu'uuraa Xiinxala Sammuu (Critical Thinking)",
+      "am": "ምዕራፍ 4፡ የሂሳዊ አስተሳሰብ (Critical Thinking) መሠረታዊ ጽንሰ-ሐሳቦች"
+    },
+    "mission": {
+      "en": "Master the chapter authored by Haramaya University's own Mr. Zelalem Mamo: the 5 philosopher definitions of Critical Thinking, the 8 Intellectual Standards, the 5 Principles of Good Arguments, the 7 Principles of Critical Thinking, Critical vs. Uncritical traits, and the 5 Major Barriers to Critical Thinking.",
+      "om": "Boqonnaa barsiisaa Yuunivarsiitii Haramaayaa Obbo Zalaalam Maammootiin qophaa'e kana guutummaatti hubadhu: hiika hayyoota 5n, Ulaagaalee Xiinxala Sammuu 8n, Qajeelfamoota Falmii Gaarii 5n, Qajeelfamoota Critical Thinking 7n, fi Gufuuwwan Xiinxala Sammuu 5n.",
+      "am": "በሐረማያ ዩኒቨርሲቲው መምህር አቶ ዘላለም ማሞ የተዘጋጀውን ይህን ምዕራፍ በሚገባ ተረዳ፦ የ5ቱን ፈላስፎች ትርጉም፣ 8ቱን የሂሳዊ አስተሳሰብ መስፈርቶች፣ 5ቱን የጥሩ ሙግት መርሆዎች፣ 7ቱን የሂሳዊ አስተሳሰብ መርሆዎች እና 5ቱን የሂሳዊ አስተሳሰብ እንቅፋቶች።"
+    },
+    "root_foundation": {
+      "en": "In high school, education often focuses on 'lower-order thinking'—passively absorbing facts and repeating them on tests. In university, the focus shifts to 'higher-order thinking': actively evaluating ideas, testing evidence, and thinking for yourself. As Martin Luther King Jr. said, 'The function of education is to teach one to think intensively and to think critically.' Chapter 4 gives you the intellectual standards, ethical codes of discussion, and psychological defenses against bias (like Egocentrism and Sociocentrism) required to think independently.",
+      "om": "Mana barumsaa sadarkaa 2ffaa keessatti barnoonni irra caalaa odeeffannoo callisanii fudhachuu ('lower-order thinking') irratti xiyyeeffata. Yuunivarsiitii keessatti garuu gara 'higher-order thinking'—yaada ofumaan xiinxaluu, ragaa madaaluu fi of-danda'anii yaaduutti ce'a. Boqonnaan 4 ulaagaalee sammuu, naamusa marii fi of-eeggannoo loogii (Egocentrism fi Sociocentrism) irraa bilisa nama taasisan si barsiisa.",
+      "am": "በሁለተኛ ደረጃ ትምህርት ቤት ትምህርት ብዙውን ጊዜ መረጃን በዝምታ ተቀብሎ መሸምደድ ('lower-order thinking') ላይ ያተኩራል። በዩኒቨርሲቲ ግን ትኩረቱ ወደ ከፍተኛ አስተሳሰብ ('higher-order thinking') ማለትም ሐሳቦችን በንቃት መመዘንና ራስን ችሎ ማሰብ ላይ ይሸጋገራል። ምዕራፍ 4 ከአድልዎ ነፃ ሆኖ ለማሰብ የሚያስፈልጉ መስፈርቶችንና መርሆዎችን ያስጨብطሃል።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🧠",
+        "title_en": "1. Meaning of Critical Thinking (Dewey, Glaser, Ennis, Paul, Scriven)",
+        "title_om": "1. Maalummaa Critical Thinking (Dewey, Glaser, Ennis, Paul, Scriven)",
+        "title_am": "1. የሂሳዊ አስተሳሰብ ምንነት (ዲዊ፣ ግላሰር፣ ኤኒስ፣ ፖል፣ ስክሪቨን)"
+      },
+      {
+        "icon": "📏",
+        "title_en": "2. The 8 Intellectual Standards of Critical Thinking",
+        "title_om": "2. Ulaagaalee Xiinxala Sammuu 8n (Standards of Critical Thinking)",
+        "title_am": "2. 8ቱ የሂሳዊ አስተሳሰብ መስፈርቶች (Standards)"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "3. Codes of Intellectual Conduct (5 Argument & 7 CT Principles)",
+        "title_om": "3. Qajeelfamoota Marii (Falmii Gaarii 5n fi Critical Thinking 7n)",
+        "title_am": "3. የውይይት መርሆዎች (5 የጥሩ ሙግት እና 7 የCT መርሆዎች)"
+      },
+      {
+        "icon": "🔍",
+        "title_en": "4. Traits of Critical Thinkers vs. Uncritical Thinkers",
+        "title_om": "4. Amaloota Namoota Xiinxalanii vs. Namoota Hin Xiinxallee",
+        "title_am": "4. የሂሳዊ አሳቢዎች እና ሂሳዊ ያልሆኑ ሰዎች ባህሪያት"
+      },
+      {
+        "icon": "🚧",
+        "title_en": "5. The 5 Major Barriers to Critical Thinking & Benefits in Life",
+        "title_om": "5. Gufuuwwan Xiinxala Sammuu 5n fi Faayidaalee Isaa",
+        "title_am": "5. 5ቱ የሂሳዊ አስተሳሰብ እንቅፋቶች እና ጥቅሞቹ"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU 2022 COC Entrance Q29)",
+      "question": {
+        "en": "On the 2022 Haramaya University Natural Science Entrance (COC) Exam, Question 29 asked: 'In which barrier of critical thinking is CONFORMISM (the tendency to unthinkingly follow the crowd or authority) a part?'",
+        "om": "Qormaata Seensaa (COC) Yuunivarsiitii Haramaayaa bara 2022 Gaaffii 29 irratti: 'CONFORMISM (osoo hin xiinxalin jamaa ykn abbaa aangoo hordofuun) gufuu xiinxala sammuu kam jalatti ramadama?' jedhamee gaafatame.",
+        "am": "በ2022 የሐረማያ ዩኒቨርሲቲ የመግቢያ (COC) ፈተና ጥያቄ 29 ላይ፦ 'CONFORMISM (ሳያመዛዝኑ ሕዝብን ወይም ባለሥልጣንን መከተል) በየትኛው የሂሳዊ አስተሳሰብ እንቅፋት ሥር ይመደባል?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) Egocentrism (Self-centered thinking)",
+        "B) Sociocentrism (Group-centered thinking)",
+        "C) Relativistic thinking",
+        "D) Wishful thinking"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B (Sociocentrism)! In Lesson 5 of Chapter 4, Mr. Zelalem Mamo divides Sociocentrism (group-centered thinking) into two main forms: (1) Group Bias (seeing one's own tribe, nation, or peer group as inherently superior) and (2) Conformism (following the crowd or authority unthinkingly). Meanwhile, Egocentrism is divided into Self-Interested Thinking and Superiority Bias!",
+        "om": "✅ Deebii Sirrii: B (Sociocentrism)! Boqonnaa 4 Barnoota 5 keessatti Sociocentrism (yaada garee irratti xiyyeeffate) bakka lamatti qoodama: (1) Group Bias (garee/saba ofii caalchisuu) fi (2) Conformism (jamaa ykn aangoo osoo hin xiinxalin hordofuu). Egocentrism immoo Self-Interested Thinking fi Superiority Bias jedhamee bakka lamatti qoodama!",
+        "am": "✅ ትክክለኛ መልስ፡ B (Sociocentrism)! በምዕራፍ 4 ትምህርት 5 ላይ ሶሺዮሴንትሪዝም (ቡድን-ተኮር አስተሳሰብ) በሁለት ይከፈላል፦ (1) Group Bias (የራስን ቡድን/ብሔር አብልጦ ማየት) እና (2) Conformism (ሳያመዛዝኑ ሕዝብን ወይም ባለሥልጣንን መከተል)። ኢጎሴንትሪዝም ደግሞ በSelf-Interested Thinking እና Superiority Bias ይከፈላል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "ch4_l1",
+        "title": {
+          "en": "Lesson 1: Meaning of Critical Thinking & 5 Philosopher Definitions",
+          "om": "Barnoota 1: Maalummaa Critical Thinking fi Hiika Hayyoota 5n",
+          "am": "ትምህርት 1፡ የሂሳዊ አስተሳሰብ ምንነት እና የ5ቱ ፈላስፎች ትርጉም"
+        },
+        "real_life_hook": {
+          "en": "📱 Campus Department Choice: When you choose your university department or evaluate a rumor on Telegram, do you just copy what your dorm-mates say (passive thinking), or do you actively investigate the grounds and consequences for yourself? John Dewey called that shift from passive to active investigation the heart of Critical Thinking!",
+          "om": "📱 Filannoo Muummee (Department): Yeroo muummee barnootaa filattu ykn oduu Telegram irraa dhageessu, callistee waan hiriyoonni kee jedhan hordofta (passive thinking) moo ofuma keetiin ragaa fi bu'aa isaa qoratta (active thinking)? John Dewey jijjiirama kana wiirtuu Critical Thinking jedhee waame!",
+          "am": "📱 የዲፓርትመንት ምርጫ፦ በዩኒቨርሲቲ ዲፓርትመንት ስትመርጥ ወይም በቴሌግራም የሰማኸውን ወሬ ስትመዝን፣ ጓደኞችህ የሚሉትን በዝምታ ትከተላለህ (passive) ወይስ ምክንያቱንና ውጤቱን በራስህ ትመረምራለህ (active)? ጆን ዲዊ ይህንን ንቁ ምርመራ የሂሳዊ አስተሳሰብ ልብ ብሎታል!"
+        },
+        "key_points": [
+          {
+            "badge": "🎯 Core Meaning & 'Criticocreative' Thinking",
+            "en": "• Critical Thinking: A wide range of cognitive skills and intellectual dispositions needed to effectively identify, analyze, and evaluate arguments and truth claims.\n• Being Smart != Critical Thinking: Simply being intelligent is not enough; critical thinking is a disciplined process of thinking clearly, fairly, rationally, objectively, and independently.\n• Why 'Criticocreative' Thinking? Because 'critical' sounds negative (merely finding faults), whereas evaluating arguments requires imagining alternative possibilities and scenarios (creativity + criticism).",
+            "om": "• Critical Thinking: Dandeettii sammuu fi amala falmiiwwanii fi himoota dhugaa adda baasuuf, xiinxaluuf fi madaaluuf barbaachisudha.\n• Qaroomee Dhalachuun Qofti Ga'aa Miti: Critical thinking adeemsa ifaan, haqaan, sababaan fi bilisaan yaaduuti.\n• Maaliif 'Criticocreative' Jedhame? Sababiin isaas dogoggora namaa qeequu qofa osoo hin taane, filannoowwan haaraa kalaquu (creativity) waan dabalatuufi.",
+            "am": "• Critical Thinking፦ ሙግቶችንና የእውነት አባባሎችን በብቃት ለመለየት፣ ለመተንተንና ለመመዘን የሚያስፈልጉ የአእምሮ ክህሎቶችና ዝንባሌዎች ስብስብ ነው።\n• 'Criticocreative' Thinking፦ ስህተትን መተቸት ብቻ ሳይሆን አማራጭ ሐሳቦችን በፈጠራ ማመንጨትን ስለሚያካትት የተሰጠ ስያሜ ነው።"
+          },
+          {
+            "badge": "🏛️ The 5 Classic Philosopher Definitions (High-Yield Exam Matching!)",
+            "en": "1. John Dewey (The 'Active' Pioneer — HU 2021 COC Q14): 'Active, persistent, and careful consideration of a belief or supposed form of knowledge in the light of the GROUNDS which support it and the further CONCLUSIONS to which it tends.' (Contrasts active thinking with passive reception!).\n2. Edward Glaser (The 3 Pillars): Builds on Dewey by adding (1) an ATTITUDE/disposition to thoughtfully consider problems, (2) KNOWLEDGE of logical inquiry methods, and (3) SKILL in applying those methods.\n3. Robert Ennis (Decision-Making Focus): 'Reasonable, reflective thinking that is focused on DECIDING what to believe or DO.'\n4. Richard Paul (Meta-Cognition Focus): Mode of thinking in which the thinker improves the quality of thinking by skillfully taking charge of the structures inherent in thinking and imposing intellectual standards ('thinking about one's thinking').\n5. Michael Scriven (Academic Competency): 'Skilled and active INTERPRETATION and EVALUATION of observations and communications, information and argumentation.'",
+            "om": "1. John Dewey (HU 2021 COC Q14): 'Adeemsa dammaqaa (ACTIVE), walirraa hin cinne (persistent) fi of-eeggannoo qabu kan amantaa ykn beekumsa tokko RAGAA (grounds) isaa fi XUMURA (conclusions) inni geessisuun madaaludha.'\n2. Edward Glaser: Wantoota 3 walitti fida: (1) Ilaalcha (Attitude), (2) Beekumsa maloota loojikii (Knowledge), fi (3) Dandeettii hojiirra oolchuu (Skill).\n3. Robert Ennis: 'Yaada sababaa fi xiinxala qabu kan waan amanan ykn HOJJETAN MURTEESSUU (deciding what to believe or do) irratti xiyyeeffatu.'\n4. Richard Paul: 'Waa'ee yaada ofii yaaduu' (Meta-cognition) fi ulaagaalee sammuu irratti fe'uu.\n5. Michael Scriven: 'Hiika (interpretation) fi madaallii (evaluation) ogummaa qabu kan odeeffannoo fi falmii.'",
+            "am": "1. John Dewey (2021 COC Q14)፦ 'አንድን እምነት ወይም ዕውቀት በሚደግፉት መነሻዎች (grounds) እና በሚያስከትለው መደምደሚያ አንጻር በንቃት (ACTIVE)፣ በጽናትና በጥንቃቄ የመመርመር ሂደት ነው።'\n2. Edward Glaser፦ 3 ነገሮችን ያካትታል፦ (1) ዝንባሌ (Attitude)፣ (2) የሎጂክ ዘዴዎች ዕውቀት (Knowledge)፣ እና (3) ክህሎት (Skill)።\n3. Robert Ennis፦ 'ምን ማመን ወይም ማድረግ እንዳለብን በመወሰን (DECIDING what to believe or do) ላይ ያተኮረ ምክንያታዊ አስተሳሰብ።'\n4. Richard Paul፦ 'ስለ ራስ አስተሳሰብ ማሰብ' (Meta-cognition) እና የአስተሳሰብ ጥራትን ማሻሻል።\n5. Michael Scriven፦ 'የምልከታዎችን፣ የመረጃዎችንና የሙግቶችን ትርጓሜ (interpretation) እና ምዘና (evaluation) የያዘ ክህሎት።'"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Keyword Key: See 'grounds & further conclusions' -> Pick DEWEY! See 'attitude + knowledge + skill' -> Pick GLASER! See 'deciding what to believe or do' -> Pick ENNIS! See 'thinking about one's thinking (meta-cognition)' -> Pick PAUL! See 'interpretation and evaluation' -> Pick SCRIVEN!",
+          "om": "🦅 Furtuu Qormaataa Risaa: 'Grounds & conclusions' -> DEWEY! 'Attitude + knowledge + skill' -> GLASER! 'Deciding what to believe or do' -> ENNIS! 'Meta-cognition / structures of thinking' -> PAUL! 'Interpretation & evaluation' -> SCRIVEN!",
+          "am": "🦅 የፈተና ቁልፍ ቃላት፦ 'Grounds & conclusions' -> DEWEY! 'Attitude + knowledge + skill' -> GLASER! 'Deciding what to believe or do' -> ENNIS! 'Meta-cognition' -> PAUL! 'Interpretation & evaluation' -> SCRIVEN!"
+        }
+      },
+      {
+        "lesson_id": "ch4_l2",
+        "title": {
+          "en": "Lesson 2: The 8 Intellectual Standards of Critical Thinking",
+          "om": "Barnoota 2: Ulaagaalee Xiinxala Sammuu 8n (Standards of Critical Thinking)",
+          "am": "ትምህርት 2፡ 8ቱ የሂሳዊ አስተሳሰብ መስፈርቶች (Standards)"
+        },
+        "real_life_hook": {
+          "en": "💻 'Garbage In, Garbage Out': In software engineering, if you feed corrupted data into even the fastest algorithm, you get corrupted output. Human thinking works the exact same way—without the standard of ACCURACY (true information) and CONSISTENCY, even a genius will make terrible decisions!",
+          "om": "💻 'Garbage In, Garbage Out': Saayinsii kompiitaraa keessatti odeeffannoo dogoggoraa kompiitaraaf yoo kennite, bu'aa dogoggoraa siif baasa. Sammuun namaas akkasuma—odeeffannoo dhugaa (ACCURACY) fi walsimannaa (CONSISTENCY) malee murtii sirrii irra ga'uun hin danda'amu!",
+          "am": "💻 'Garbage In, Garbage Out'፦ በኮምፒውተር ሳይንስ የተሳሳተ መረጃ ካስገባህ የተሳሳተ ውጤት ታገኛለህ። የሰው አስተሳሰብም እንዲሁ ነው—ትክክለኛ መረጃ (ACCURACY) እና ወጥነት (CONSISTENCY) ከሌለ ምንም ያህል ብልህ ብትሆን የተሳሳተ ውሳኔ ላይ ትደርሳለህ!"
+        },
+        "key_points": [
+          {
+            "badge": "📏 Standards 1 to 4: Clarity, Precision, Accuracy & Relevance",
+            "en": "1. Clarity (The Gateway Standard!): Clear understanding of concepts and expressing them free of obscurity and vagueness. If a statement is unclear, we cannot test whether it is accurate or relevant.\n2. Precision: Being exact, accurate, and careful with specific details (cutting through confusion by asking 'What exactly is the problem and what are the exact alternatives?').\n3. Accuracy: Having genuine, correct, and timely information ('Truth is the first virtue of systems of thought' — John Rawls; avoids 'Garbage in, garbage out').\n4. Relevance: Focusing only on ideas and information that have a logical connection to the issue at hand (avoiding debaters' tricks that distract the audience with side issues).",
+            "om": "1. Clarity (Ulaagaa Balbalaa / Gateway Standard): Yaada ifaa fi bitaacha'insa irraa bilisa ta'een ibsuu. Himni tokko ifaa ta'uu baannaan dhugummaa isaa madaaluun hin danda'amu.\n2. Precision: Odeeffannoo murtaa'aa fi sirrii ta'e gadi fageenyaan tarreessuu.\n3. Accuracy: Odeeffannoo dhugaa fi qabatamaa qabaachuu ('Garbage in, garbage out' hanbisuuf).\n4. Relevance: Dhimmoota mata-duree marii waliin hidhata loojikii qaban qofa irratti xiyyeeffachuu.",
+            "am": "1. Clarity (ግልጽነት - መግቢያ በር/Gateway Standard)፦ ሐሳብን ከብዥታ ነፃ በሆነ ቋንቋ በግልጽ ማስቀመጥ።\n2. Precision (ትክክለኛነት/ዝርዝርነት)፦ ለጥያቄዎች ዝርዝርና ቁርጥ ያለ መልስ መስጠት።\n3. Accuracy (እውነተኛነት)፦ ትክክለኛና እውነተኛ መረጃ መያዝ ('Garbage in, garbage out')።\n4. Relevance (ተዛማጅነት)፦ ከ زیرው ጉዳይ ጋር ሎጂካዊ ግንኙነት ባላቸው ነጥቦች ላይ ብቻ ማተኮር።"
+          },
+          {
+            "badge": "⚖️ Standards 5 to 8: Consistency, Logical Correctness, Completeness & Fairness",
+            "en": "5. Consistency: Not holding conflicting beliefs. Logic identifies TWO types of inconsistency:\n  • Logical Inconsistency: Saying or believing two things that cannot both be true at the same time (e.g., claiming 'all morality is relative' while also holding views that imply objective moral rules).\n  • Practical Inconsistency (Hypocrisy / Self-Deception): Saying one thing and doing another (e.g., Harold Kushner's example of a person who says 'family is more important than money' but spends all their time working for money).\n6. Logical Correctness: Reasoning correctly—drawing well-founded conclusions that logically follow from accurate beliefs.\n7. Completeness: Preferring deep and thorough thinking over shallow and superficial thinking.\n8. Fairness: Being open-minded, impartial, and free of distorting biases and preconceptions—treating all viewpoints alike.",
+            "om": "5. Consistency (Walsimannaa): Yaada wal-faalleessu qabaachuu dhiisuu. Gosoota Consistency dhabuu LAMA:\n  • Logical Inconsistency: Yaadota lama kan altokkotti dhugaa ta'uu hin dandeenye amanuu.\n  • Practical Inconsistency (Fakkeessummaa): Afaaniin waan tokko jedhanii gochaan faallaa isaa hojjechuu (fkn: 'Maatiin maallaqa naaf caala' jedhanii yeroo hunda maallaqa qofaaf fiiguu).\n6. Logical Correctness: Ragaa dhugaa irraa xumura loojikiidhaan hordofu baasuu.\n7. Completeness: Yaada gubbaa-gubbaa (shallow) dhiisanii gadi fageenyaa fi guutummaan xiinxaluu.\n8. Fairness: Loogii (bias) irraa bilisa ta'uun yaada namoota biroo haqaan madaaluu.",
+            "am": "5. Consistency (ወጥነት)፦ እርስ በርስ የሚቃረኑ ሐሳቦችን አለመያዝ። ሁለት ዓይነት የወጥነት ጉድለቶች አሉ፦\n  • Logical Inconsistency፦ በአንድ ጊዜ እውነት ሊሆኑ የማይችሉ ሁለት ተቃራኒ እምነቶችን መያዝ።\n  • Practical Inconsistency (ግብዝነት)፦ አንድ ነገር እየተናገሩ በተግባር ግን ተቃራኒውን መፈጸም (ለምሳሌ፦ 'ከገንዘብ ቤተሰብ ይበልጥብኛል' እያሉ ሙሉ ጊዜን ለገንዘብ ማዋል)።\n6. Logical Correctness፦ ከእውነተኛ መነሻዎች ተገቢ መደምደሚያ ላይ መድረስ።\n7. Completeness (ምሉዕነት)፦ ከላይ ከላይ ሳይሆን በጥልቀትና በተሟላ ሁኔታ ማሰብ።\n8. Fairness (ፍትሐዊነት)፦ ከወገንተኝነትና ከቅድመ-ፍርድ ነፃ ሆኖ ሁሉንም አመለካከቶች በእኩልነት መመዘን።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap: Watch out for questions comparing LOGICAL Inconsistency (contradictory beliefs) vs. PRACTICAL Inconsistency (words conflicting with deeds/actions)!",
+          "om": "🦅 Kiyyoo Qormaataa Risaa: Garaagarummaa LOGICAL Inconsistency (amantaa wal-faalleessu) fi PRACTICAL Inconsistency (jechaa fi gochi wal-dhabuu) sirriitti addaan baafadhu!",
+          "am": "🦅 የፈተና ወጥመድ፦ የLOGICAL Inconsistency (የሚቃረኑ እምነቶች) እና የPRACTICAL Inconsistency (የቃልና የተግባር መቃረን) ልዩነትን በሚገባ ለይ!"
+        }
+      },
+      {
+        "lesson_id": "ch4_l3",
+        "title": {
+          "en": "Lesson 3: Codes of Intellectual Conduct (5 Argument & 7 CT Principles)",
+          "om": "Barnoota 3: Qajeelfamoota Falmii Gaarii 5n fi Critical Thinking 7n",
+          "am": "ትምህርት 3፡ 5ቱ የጥሩ ሙግት መርሆዎች እና 7ቱ የሂሳዊ አስተሳሰብ መርሆዎች"
+        },
+        "real_life_hook": {
+          "en": "🗣️ Dorm Debate Rule: Have you ever debated someone who says, 'Prove that aliens haven't visited Haramaya—since you can't disprove it, I'm right!'? They just violated the BURDEN OF PROOF Principle (and committed the fallacy of arguing from ignorance)!",
+          "om": "🗣️ SeeraFalmii Doormii: Namni tokko 'Waan ani jedhe kana soba ta'uu isaa mirkaneessuu waan hin dandeenyeef kan koo dhugaadha!' yoo siin jedhe, Qajeelfama BURDEN OF PROOF cabseera (dogoggora arguing from ignorance hojjeteera)!",
+          "am": "🗣️ የዶርም ክርክር ሕግ፦ አንድ ሰው 'እኔ ያልኩት ሐሰት መሆኑን ማረጋገጥ ስላልቻልክ የኔ ሐሳብ እውነት ነው!' ቢልህ፣ የማስረጃ ማቅረብ ግዴታን (BURDEN OF PROOF Principle) ጥሷል!"
+        },
+        "key_points": [
+          {
+            "badge": "🏛️ The 5 Principles of a Good Argument (S-R-A-S-R)",
+            "en": "1. The Structural Principle: Must meet fundamental structural requirements—no contradictory premises, no conclusion contradicting a premise (violates law of non-contradiction), and no invalid deductive inferences.\n2. The Relevance Principle: Set forth only reasons whose truth provides genuine evidence for the conclusion.\n3. The Acceptability Principle: Provide reasons likely to be accepted by a mature, rational person. (Why is 'Acceptable' preferred over 'True'? For 4 reasons: [1] Agreement on conclusions requires mutual acceptance of premises, [2] Absolute truth is often impractical to establish, [3] 'True' in ordinary courtroom/daily contexts means 'accepted as true', and [4] Technical truth is useless if the audience cannot understand/access it).\n4. The Sufficiency Principle: Reasons must be sufficient in number and WEIGHT to drive one to the conclusion (no missing crucial evidence or faulty causal analysis).\n5. The Rebuttal Principle: Must anticipate and effectively refute the strongest serious criticisms and alternative positions (without using diversionary tactics like straw man, ridicule, or attacking the critic).",
+            "om": "1. Structural Principle: Caasaa falmii sirrii qabaachuu (ragaa wal-faalleessu ykn xumura ragaa faalleessu dhiisuu).\n2. Relevance Principle: Ragaa xumurichaaf dhugumaan hidhata qabu qofa dhiyeessuu.\n3. Acceptability Principle: Ragaa namni sababaawaa ta'e fudhachuu danda'u dhiyeessuu (Jechi 'Acceptable' jedhu 'True' irra sababa 4'f filatama).\n4. Sufficiency Principle: Ragaan dhiyaatu baay'inaa fi ulfaatinaan (weight) xumuricha mirkaneessuuf ga'aa ta'uu qaba.\n5. Rebuttal Principle: Qeeqawwan ciccimoo falmicha irratti ka'uu danda'an dursanii deebii quubsaa itti kennuu.",
+            "am": "1. Structural Principle፦ መሠረታዊ የሙግት ቅርጽን መጠበቅ (እርስ በርስ የሚቃረኑ መነሻዎች አለመጠቀም)።\n2. Relevance Principle፦ ለመደምደሚያው ተዛማጅ የሆኑ ማስረጃዎችን ብቻ ማቅረብ።\n3. Acceptability Principle፦ ምክንያታዊ ሰው ሊቀበላቸው የሚችሉ መነሻዎችን ማቅረብ (በ4 ምክንያቶች 'True' ከሚለው ይልቅ 'Acceptable' የሚለው ይመረጣል)።\n4. Sufficiency Principle፦ በብዛትና በክብደት (weight) መደምደሚያውን ለማረጋገጥ በቂ የሆኑ ማስረጃዎችን ማቅረብ።\n5. Rebuttal Principle፦ ሊነሱ የሚችሉ ጠንካራ ተቃውሞዎችን አስቀድሞ በአግባቡ ውድቅ ማድረግ።"
+          },
+          {
+            "badge": "🧭 The 7 Principles of Critical Thinking (F-T-C-B-C-S-R)",
+            "en": "1. The Fallibility Principle: Consciously acknowledging that your own initial view may be wrong or not the most defensible position.\n2. The Truth Seeking Principle: Being committed to earnestly searching for the truth by examining alternative positions and welcoming criticism.\n3. The Clarity Principle: Formulating all positions, defenses, and attacks free of linguistic confusion.\n4. The Burden of Proof Principle: The obligation to provide evidence rests on the participant who sets forth the position (shifting this burden commits the fallacy of 'arguing from ignorance'). Exception: well-established/uncontroversial claims.\n5. The Principle of Charity: If you reformulate an opponent's argument, express it in its STRONGEST possible version consistent with their original intention (give them the benefit of the doubt!).\n6. The Suspension of Judgment Principle: If no position is defended by a good argument, or two positions have equal strength, suspend judgment until more evidence is found.\n7. The Resolution Principle: An issue is considered resolved if one position has a structurally sound argument with relevant, acceptable, sufficient reasons and an effective rebuttal (and must be reopened if new evidence emerges).",
+            "om": "1. Fallibility Principle: Yaadni koo inni jalqabaa dogoggora ta'uu mala jedhanii amanuu.\n2. Truth Seeking Principle: Dhugaa barbaaduuf jecha yaada namoota biroo dhaggeeffachuu.\n3. Clarity Principle: Ilaalcha ofii afaan ifaa ta'een ibsuu.\n4. Burden of Proof Principle: Namni hima tokko dhiyeesse ragaa dhiyeessuuf dirqama qaba (dirqama kana nama biraatti naannessuun fallacy of 'arguing from ignorance' jedhama).\n5. Principle of Charity: Falmii morkataa keetii yeroo irra deebitee ibsitu, bifa isa CIMAA (strongest version) ta'een kaa'iif!\n6. Suspension of Judgment Principle: Ragaan ga'aan yoo dhibe ykn falmiin lamaan walqixa yoo ta'an murtii kennuu tursiisuu.\n7. Resolution Principle: Falmiin tokko ulaagaalee 5n guutnaan dhimmi sun furmaata argateera jedhanii fudhachuu.",
+            "am": "1. Fallibility Principle፦ የራስ የመጀመሪያ አቋም ሊሳሳት እንደሚችል አምኖ መቀበል።\n2. Truth Seeking Principle፦ እውነትን ለማግኘት አማራጭ ሐሳቦችን በቅንነት መመርመር።\n3. Clarity Principle፦ አቋምን ከቋንቋ ውዥንብር ነፃ በሆነ መንገድ ማቅረብ።\n4. Burden of Proof Principle፦ አንድን ሐሳብ ያቀረበ ሰው ማስረጃ የማቅረብ ግዴታ አለበት (ይህን ግዴታ ወደ ሌላ ሰው መግፋት 'arguing from ignorance' ይባላል)።\n5. Principle of Charity፦ የተቃዋሚህን ሙግት ስትገልጽ በተቻለ መጠን በጠንካራው መልኩ (strongest version) አቅርበው!\n6. Suspension of Judgment Principle፦ በቂ ማስረጃ ከሌለ ወይም ሁለት ሐሳቦች እኩል ጥንካሬ ካላቸው ውሳኔን ማቆየት።\n7. Resolution Principle፦ አንድ ሙግት 5ቱን የጥሩ ሙግት መርሆዎች ካሟላ ጉዳዩ እልባት እንዳገኘ መቀበል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Favorite: Never confuse the REBUTTAL Principle (part of the 5 Principles of Good Argument—refuting strong criticisms) with the Principle of CHARITY (part of the 7 Principles of Critical Thinking—stating your opponent's argument in its strongest form)!",
+          "om": "🦅 Kiyyoo Qormaataa: REBUTTAL Principle (qeeqa morkataa deebisuu) fi Principle of CHARITY (falmii morkataa keetii bifa cimaadhaan ibsuu) walitti hin makin!",
+          "am": "🦅 የፈተና ማስታወሻ፦ REBUTTAL Principle (ተቃውሞን ውድቅ ማድረግ) እና Principle of CHARITY (የተቃዋሚን ሙግት በጠንካራው መልኩ ማቅረብ) እንዳይምታቱብህ!"
+        }
+      },
+      {
+        "lesson_id": "ch4_l4",
+        "title": {
+          "en": "Lesson 4: Traits of Critical Thinkers vs. Uncritical Thinkers",
+          "om": "Barnoota 4: Amaloota Namoota Xiinxalanii vs. Hin Xiinxallee",
+          "am": "ትምህርት 4፡ የሂሳዊ አሳቢዎች እና ሂሳዊ ያልሆኑ ሰዎች ባህሪያት"
+        },
+        "real_life_hook": {
+          "en": "🪞 Mirror Check: When someone disagrees with you in a study group, is your very first thought 'How can I understand their point?' (Critical Thinker) or 'How can I crush and refute them to protect my ego?' (Uncritical Thinker)?",
+          "om": "🪞 Of-Madaallii: Garee qo'annoo keessatti namni tokko yaada kee yoo morme, battaluma 'Maal jechuu barbaade?' jettee dhaggeeffatta (Critical Thinker) moo 'Akkamiinaan isa salphisee of-ittisa?' jettee yaadda (Uncritical Thinker)?",
+          "am": "🪞 ራስን መፈተሽ፦ በጥናት ቡድን ውስጥ አንድ ሰው በሐሳብህ ባይስማማ፣ የመጀመሪያ ምላሽህ 'ሐሳቡን እንዴት ልረዳው?' የሚል ነው (Critical Thinker) ወይስ 'እንዴት አድርጌ ልርታው?' የሚል ነው (Uncritical Thinker)?"
+        },
+        "key_points": [
+          {
+            "badge": "✅ 7 Key Intellectual Traits of Critical Thinkers",
+            "en": "• Intellectually honest with themselves—acknowledging what they don't know and recognizing their limitations.\n• Regard problems and controversial issues as exciting challenges.\n• Strive for understanding, keep curiosity alive, remain patient with complexity.\n• Base judgments on evidence rather than personal preferences (deferring judgment when evidence is insufficient and revising when new evidence reveals error).\n• Open-mindedly listen to other people's ideas even when they disagree.\n• Avoid extreme views, practice fair-mindedness, and seek a balanced view.\n• Practice restraint—controlling their feelings rather than being controlled by them, and thinking independently (refusing 'groupthink').",
+            "om": "• Waan hin beeknee fi hanqina ofii amanuu (Intellectual honesty).\n• Rakkoolee fi dhimmoota falmisiisoo akka carraa gaariitti ilaaluu.\n• Hubachuuf carraaquu fi wantoota walxaxoo obsaan xiinxaluu.\n• Murtii ofii fedhii dhuunfaa osoo hin taane RAGAA (evidence) irratti hundaa'uun kennuu.\n• Yaada namoota biroo sammuu banaadhaan dhaggeeffachuu.\n• Ilaalcha fiixee (extreme views) irraa fagaachuun madaallii eeguu.\n• Miira ofii to'achuu fi 'groupthink' (yaada jamaa) irraa bilisa ta'anii yaaduu.",
+            "am": "• የማያውቁትንና ውስንነታቸውን በታማኝነት አምነው ይቀበላሉ።\n• ውስብስብ ችግሮችን በትዕግሥትና በጉጉት ይመረምራሉ።\n• ውሳኔያቸውን በስሜት ሳይሆን በማስረጃ (evidence) ላይ ይመሠርታሉ።\n• ለተቃራኒ ሐሳቦች ክፍት አእምሮ አላቸው።\n• ከጽንፈኛ አመለካከቶች (extreme views) በመራቅ ሚዛናዊነትን ይከተላሉ።\n• በስሜት አይነዱም፤ ከመንጋ አስተሳሰብ ('groupthink') ነፃ ሆነው በራሳቸው ያስባሉ።"
+          },
+          {
+            "badge": "❌ 7 Traits of Uncritical Thinkers",
+            "en": "• Pretend they know more than they do, ignore limitations, and assume their views are error-free.\n• Regard problems and controversial issues as nuisances or threats to their ego.\n• Impatient with complexity—preferring to remain confused rather than make the effort to understand.\n• Base judgments on first impressions and gut reactions; cling to views steadfastly.\n• Preoccupied with themselves and their own opinions (at the first sign of disagreement, they think 'How can I refute this?').\n• Ignore balance and give preference only to views that support their established beliefs.\n• Follow their feelings, act impulsively, and fall into 'groupthink' (uncritically following the crowd).",
+            "om": "• Waan beekan caalaa akka beekanitti of-fakkeessuu fi yaadni koo dogoggora hin qabu jedhanii yaaduu.\n• Yaada falmisiisaa akka doorsisa ego isaaniitti ilaaluu.\n• Wantoota walxaxoo obsaan xiinxaluu dadhabuu.\n• Ragaa osoo hin taane miira jalqabaa (gut reactions) irratti hundaa'uun murteessuu.\n• Yaada ofii qofa dhaggeeffachuu ('Akkamiinaan kana diiga?' jedhanii yaaduu).\n• Miiraan oofamuu fi yaada jamaa ('groupthink') osoo hin xiinxalin hordofuu.",
+            "am": "• ከሚያውቁት በላይ እንደሚያውቁ ያስመስላሉ፤ ሐሳባቸው እንከን የለሽ እንደሆነ ያስባሉ።\n• ውስብስብ ጉዳዮችን በትዕግሥት መመርመር ይሰለቻቸዋል።\n• በማስረጃ ሳይሆን በደመ-ነፍስ (gut reactions) ይወስናሉ።\n• ከራሳቸው ሐሳብ ውጭ መስማት አይፈልጉም።\n• በስሜት ይነዳሉ፤ የመንጋ አስተሳሰብን ('groupthink') ሳያመዛዝኑ ይከተላሉ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Summary: Critical thinkers have intellectual perseverance and courage to face ideas that challenge their basic beliefs; uncritical thinkers fear and resist challenging ideas.",
+          "om": "🦅 Cuunfaa Risaa: Critical thinkers ija-jabeenya sammuu (intellectual courage) fi obsa qabu; uncritical thinkers garuu yaada amantaa isaanii qoru ni sodaatu.",
+          "am": "🦅 ማጠቃለያ፦ ሂሳዊ አሳቢዎች እምነታቸውን የሚፈትኑ ሐሳቦችን ለመጋፈጥ የአእምሮ ድፍረት (intellectual courage) አላቸው፤ ሂሳዊ ያልሆኑት ግን ይፈራሉ።"
+        }
+      },
+      {
+        "lesson_id": "ch4_l5",
+        "title": {
+          "en": "Lesson 5: The 5 Major Barriers to Critical Thinking & Benefits in Life",
+          "om": "Barnoota 5: Gufuuwwan Xiinxala Sammuu 5n fi Faayidaalee Isaa",
+          "am": "ትምህርት 5፡ 5ቱ የሂሳዊ አስተሳሰብ እንቅፋቶች እና የሕይወት ጥቅሞቹ"
+        },
+        "real_life_hook": {
+          "en": "🚧 Why Smart People Think Badly: Even professors, doctors, and top students fall into mental traps when their self-interest, tribe/peer group, stereotypes, or wishes get involved. Knowing the exact names of these 5 Barriers guarantees points on Haramaya Finals and COC exams!",
+          "om": "🚧 Namoonni Baratan Maaliif Dogoggoru? Piroofeesaroonni, doktoroonni fi barattoonni ciccimoon illee yeroo faayidaan dhuunfaa, gareen, ykn hawwiin gidduu seenu kiyyoo sammuu keessatti kufu. Gufuuwwan 5n kana addaan baasuun qormaata Final fi COC irratti qabxii mirkaneessa!",
+          "am": "🚧 የተማሩ ሰዎች ለምን ይሳሳታሉ? ፕሮፌሰሮችና ዶክተሮች እንኳ የግል ጥቅም፣ የቡድን ስሜት ወይም ምኞት ሲገባ ለአስተሳሰብ ወጥመድ ይጋለጣሉ። እነዚህን 5 እንቅፋቶች መለየት በፈተና ላይ የተረጋገጠ ነጥብ ያስገኛል!"
+        },
+        "key_points": [
+          {
+            "badge": "🚧 Barrier 1 & 2: Egocentrism vs. Sociocentrism (HU 2022 COC Q29)",
+            "en": "1. Egocentrism (Self-Centered Thinking): Seeing reality as centered on oneself. Manifests in TWO common forms:\n  • Self-Interested Thinking: Accepting and defending beliefs that harmonize with one's personal self-interest ('This benefits me, therefore it must be good'—e.g., doctors opposing malpractice suits).\n  • Superiority Bias (Illusory Superiority / Better-Than-Average Effect): Overrating oneself—seeing oneself as better or more immune to self-deception than one actually is.\n2. Sociocentrism (Group-Centered Thinking): Focusing excessively on the group. Manifests in TWO main forms:\n  • Group Bias: Seeing one's own group (nation, tribe, sect, peer group) as inherently better than 'outsiders' ('mine-is-better' thinking).\n  • Conformism (HU 2022 COC Q29!): Our tendency to follow the crowd—conforming unthinkingly to authority or group standards out of a desire to belong.",
+            "om": "1. Egocentrism (Of-Giddugaleessa Godhachuu): Bifa LAMA qaba:\n  • Self-Interested Thinking: Yaada faayidaa dhuunfaa ofii deeggaru qofa fudhachuu ('Kun anaaf ni tola, kanaafuu gaariidha').\n  • Superiority Bias (Better-Than-Average Effect): Namoota kaan irra of-caalchisanii of-ilaaluu.\n2. Sociocentrism (Garee-Giddugaleessa Godhachuu): Bifa LAMA qaba:\n  • Group Bias: Saba, garee ykn amantaa ofii kan namoota biroo irra caalchisuu ('kan kiyyatu caala').\n  • Conformism (Qormaata HU COC 2022 Q29!): Fedhii garee keessatti fudhatama argachuutiin osoo hin xiinxalin jamaa (crowd) ykn abbaa aangoo hordofuu.",
+            "am": "1. Egocentrism (ራስ-ተኮር አስተሳሰብ)፦ በሁለት መልኩ ይገለጻል፦\n  • Self-Interested Thinking፦ ከራስ ጥቅም ጋር የሚስማማን ሐሳብ ብቻ መቀበል ('ይህ ይጠቅመኛል፣ ስለዚህ ትክክል ነው')።\n  • Superiority Bias፦ ራስን ከሌሎች አብልጦ መመልከት።\n2. Sociocentrism (ቡድን-ተኮር አስተሳሰብ)፦ በሁለት መልኩ ይገለጻል፦\n  • Group Bias፦ የራስን ቡድን (ብሔር፣ ሃይማኖት፣ ጓደኛ) ከሌሎች አብልጦ ማየት።\n  • Conformism (የ2022 COC Q29!)፦ ከቡድኑ ላለመነጠል ሲባል ሳያመዛዝኑ መንጋውን ወይም ባለሥልጣንን መከተል።"
+          },
+          {
+            "badge": "🚧 Barriers 3, 4 & 5: Unwarranted Assumptions, Relativism & Wishful Thinking",
+            "en": "3. Unwarranted Assumptions & Stereotypes:\n  • Warranted Assumption: Taking something for granted with good reason (e.g., going to class assuming the professor will be there).\n  • Unwarranted Assumption: Taking something for granted WITHOUT good reason. Its most common form is a STEREOTYPE (assuming all members of a group are stamped from one plate, arrived at via HASTY GENERALIZATION from a small sample).\n4. Relativistic Thinking: The view that truth is merely a matter of opinion:\n  • Subjectivism: Truth is a matter of INDIVIDUAL opinion ('Whatever Abdella believes is true for Abdella').\n  • Cultural Relativism: Truth is a matter of SOCIAL/CULTURAL opinion.\n  • Moral Relativism: Comes in two forms—Moral Subjectivism (right/good is whatever an individual believes) and Cultural Moral Relativism (right/good is whatever a society believes). ⚠️ Two Flaws of Cultural Moral Relativism: (1) Deep disagreement does NOT prove there is no objective truth, and (2) It fails to support tolerance if a society itself is intolerant!\n5. Wishful Thinking: Believing something not because you have good evidence, but simply because you WISH it were true (healing crystals, quack cures, comforting myths).",
+            "om": "3. Unwarranted Assumptions & Stereotypes: Ragaa ga'aa malee waan tokko dhugaa fudhachuu. Bifti isaa inni beekamaan STEREOTYPE dha—namoota garee tokkoo hunda iddattoo xiqqoo irraa ka'uun (Hasty Generalization) tokko godhanii farrajuu.\n4. Relativistic Thinking: Dhugaan yaada namaa qofa jedhanii yaaduu:\n  • Subjectivism: Dhugaan yaada nama DHUUNFAAti.\n  • Cultural Relativism: Dhugaan yaada AADAA/HAWAASAAti.\n  • Moral Relativism: Moral Subjectivism fi Cultural Moral Relativism jedhamee qoodama.\n5. Wishful Thinking: Ragaa qabatamaa osoo hin qabaatin waan HAWWAN qofaaf dhugaa jedhanii amanuu.",
+            "am": "3. Unwarranted Assumptions & Stereotypes፦ ያለ በቂ ምክንያት አንድን ነገር እንደ እውነት መውሰድ። ዋናው መገለጫው STEREOTYPE (ከጥቂት ናሙና ተነስቶ በHasty Generalization የአንድን ቡድን አባላት ሁሉ አንድ ዓይነት አድርጎ መፈረጅ) ነው።\n4. Relativistic Thinking (አንጻራዊ አስተሳሰብ)፦ እውነት እንደየሰዉ አስተያየት ይለያያል የሚል አመለካከት፦\n  • Subjectivism፦ እውነት የግለሰብ አስተያየት ነው።\n  • Cultural Relativism፦ እውነት የባህል/የማኅበረሰብ እምነት ነው።\n  • Moral Relativism፦ Moral Subjectivism እና Cultural Moral Relativism በመባል በሁለት ይከፈላል።\n5. Wishful Thinking (የምኞት አስተሳሰብ)፦ ማስረጃ ሳይኖር እንዲሆን ስለተመኘነው ብቻ እውነት ነው ብሎ ማመን።"
+          },
+          {
+            "badge": "🎓 Lesson 6: Benefits of Critical Thinking (Classroom & Life)",
+            "en": "• In the Classroom: Teaches how to (1) understand arguments/beliefs of others, (2) critically evaluate them, and (3) develop/defend your own well-supported arguments. It is a TRANSFERABLE thinking skill across all courses!\n• In Life (3 Major Benefits): (1) Helps avoid making foolish personal decisions (career, relationships), (2) Plays a vital role in promoting democratic processes (informed citizens combat corruption and conflict), and (3) Personal liberation—freeing us from unexamined assumptions to live an 'examined' life.",
+            "om": "• Daree Keessatti: Falmii namootaa hubachuu, madaaluu fi falmii ofii ijaaruu barsiisa (Transferable skill).\n• Jireenya Keessatti (Faayidaalee 3): (1) Murtii dhuunfaa gowwummaa irraa nama eega, (2) Sirna dimokiraasii cimsa, fi (3) Bilisummaa sammuu (personal liberation) nama gonfachiisa.",
+            "am": "• በክፍል ውስጥ፦ የሌሎችን ሙግት የመረዳት፣ የመመዘንና የራስን ሙግት የመገንባት ችሎታን ያዳብራል (ወደ ሌሎች ትምህርቶች የሚሸጋገር ክህሎት/Transferable skill ነው)።\n• በሕይወት ውስጥ (3 ጥቅሞች)፦ (1) ከተሳሳተ የግል ውሳኔ ይጠብቃል፣ (2) ዲሞክራሲያዊ ሂደትን ያጎለብታል፣ እና (3) ከጭፍን ልማድ ነፃ በማውጣት የተመረመረ ሕይወት እንድንኖር ያስችላል።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Master Breakdown:\n• Egocentrism = Self-Interested Thinking + Superiority Bias.\n• Sociocentrism = Group Bias + Conformism.\n• Stereotype = Unwarranted Assumption arrived at by Hasty Generalization!",
+          "om": "🦅 Cuunfaa Gooroo Risaa:\n• Egocentrism = Self-Interested Thinking + Superiority Bias.\n• Sociocentrism = Group Bias + Conformism.\n• Stereotype = Unwarranted Assumption kan Hasty Generalization irraa dhufu!",
+          "am": "🦅 ዋና ማጠቃለያ፦\n• Egocentrism = Self-Interested Thinking + Superiority Bias.\n• Sociocentrism = Group Bias + Conformism.\n• Stereotype = በHasty Generalization የሚመጣ Unwarranted Assumption!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "ch4_m1",
+        "claim": {
+          "en": "Myth #1 (HU 2021 COC Q14): 'Critical thinking is a passive process where students depend on the guidance of their teacher to absorb facts.'",
+          "om": "Hubannoo Dogoggoraa #1 (Qormaata HU COC 2021 Q14): 'Critical thinking adeemsa barattoonni callisanii (passive) barsiisaa isaanii irraa odeeffannoo fudhatanidha.'",
+          "am": "የተሳሳተ ግንዛቤ #1 (የ2021 COC Q14)፡ 'ሂሳዊ አስተሳሰብ ተማሪዎች በዝምታ (passive) በመምህራቸው ላይ ጥገኛ የሚሆኑበት ሂደት ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): As John Dewey emphasized, critical thinking is fundamentally an ACTIVE process in which you think things through for yourself, raise questions yourself, and evaluate evidence yourself—contrasted directly with passive learning!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Akka John Dewey ibsetti, critical thinking adeemsa DAMMAQAA (ACTIVE process) kan barataan ofuma isaatiin gaaffii kaasuu fi ragaa qoratudha—callisanii fudhachuu (passive) faallaa isaati!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ጆን ዲዊ እንዳስቀመጠው፣ ሂሳዊ አስተሳሰብ በራስ ጥረት ጥያቄ የሚጠየቅበትና ማስረጃ የሚመዘንበት ንቁ ሂደት (ACTIVE process) እንጂ ተቀባይነት (passive) አይደለም!"
+        }
+      },
+      {
+        "id": "ch4_m2",
+        "claim": {
+          "en": "Myth #2 (HU 2022 COC Q29): 'Conformism and Group Bias are forms of Egocentrism.'",
+          "om": "Hubannoo Dogoggoraa #2 (Qormaata HU COC 2022 Q29): 'Conformism fi Group Bias gosoota Egocentrism ti.'",
+          "am": "የተሳሳተ ግንዛቤ #2 (የ2022 COC Q29)፡ 'Conformism እና Group Bias የEgocentrism ዓይነቶች ናቸው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Group Bias and Conformism belong to SOCIOCENTRISM (group-centered thinking)! Egocentrism (self-centered thinking) consists of Self-Interested Thinking and Superiority Bias.",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Group Bias fi Conformism dameewwan SOCIOCENTRISM ti! Dameewwan Egocentrism immoo Self-Interested Thinking fi Superiority Bias jedhamu.",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Group Bias እና Conformism የSOCIOCENTRISM (ቡድን-ተኮር አስተሳሰብ) ክፍሎች ናቸው! የEgocentrism ክፍሎች ግን Self-Interested Thinking እና Superiority Bias ናቸው።"
+        }
+      },
+      {
+        "id": "ch4_m3",
+        "claim": {
+          "en": "Myth #3: 'In the Burden of Proof Principle, if someone makes a controversial claim, it is the listener's job to prove that the claim is false.'",
+          "om": "Hubannoo Dogoggoraa #3: 'Qajeelfama Burden of Proof keessatti, namni tokko hima falmisiisaa yoo dhiyeesse, soba ta'uu isaa mirkaneessuun dirqama nama dhaggeeffatuuti.'",
+          "am": "የተሳሳተ ግንዛቤ #3፡ 'በBurden of Proof መርህ መሠረት፣ አንድ ሰው አከራካሪ ሐሳብ ሲያቀርብ ሐሰት መሆኑን ማረጋገጥ የአድማጩ ግዴታ ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): The Burden of Proof rests on the person who SETS FORTH the position! Demanding that others accept your claim unless they can prove it false commits the fallacy of 'arguing from ignorance'!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Dirqamni ragaa dhiyeessuu (Burden of Proof) nama yaadicha DHIYEESSE irra jira! 'Yoo soba ta'uu isaa mirkaneessite malee kan koo dhugaadha' jechuun dogoggora 'arguing from ignorance' jedhama!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ማስረጃ የማቅረብ ግዴታ (Burden of Proof) ያለበት ሐሳቡን ያቀረበው ሰው ላይ ነው! ይህን ግዴታ ወደ ሌላ ሰው መግፋት 'arguing from ignorance' የሚባል የሎጂክ ስህተት ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Logical vs. Practical Inconsistency",
+        "prompt": {
+          "en": "What is the exact difference between Logical Inconsistency and Practical Inconsistency under the 5th Standard of Critical Thinking?",
+          "om": "Ulaagaa 5ffaa (Consistency) jalatti garaagarummaan Logical Inconsistency fi Practical Inconsistency maali?",
+          "am": "በ5ኛው መስፈርት (Consistency) ሥር የLogical Inconsistency እና Practical Inconsistency ልዩነት ምንድን ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ Logical Inconsistency involves saying or believing two contradictory things that cannot both be true at the same time. Practical Inconsistency involves saying one thing and doing another (hypocrisy or unconscious self-deception, like claiming family comes first while spending all your time chasing money).",
+          "om": "✅ Logical Inconsistency jechuun yaadota wal-faalleessan lama kan altokkotti dhugaa ta'uu hin dandeenye amanuudha. Practical Inconsistency jechuun immoo afaaniin waan tokko dubbachaa gochaan faallaa isaa hojjechuudha.",
+          "am": "✅ Logical Inconsistency በአንድ ጊዜ እውነት ሊሆኑ የማይችሉ ሁለት ተቃራኒ እምነቶችን መያዝ ሲሆን፣ Practical Inconsistency ደግሞ አንድ ነገር እየተናገሩ በተግባር ተቃራኒውን ማድረግ (የቃልና የተግባር አለመጣጣም) ነው።"
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #2: Egocentrism vs. Sociocentrism Sub-types",
+        "prompt": {
+          "en": "List the 2 sub-types of Egocentrism and the 2 sub-types of Sociocentrism.",
+          "om": "Dameewwan Egocentrism 2n fi dameewwan Sociocentrism 2n tarreessi.",
+          "am": "የEgocentrism 2 ንዑስ ክፍሎችን እና የSociocentrism 2 ንዑስ ክፍሎችን ዘርዝር።"
+        },
+        "ideal_answer": {
+          "en": "✅ Egocentrism = (1) Self-Interested Thinking and (2) Superiority Bias.\nSociocentrism = (1) Group Bias and (2) Conformism.",
+          "om": "✅ Egocentrism = (1) Self-Interested Thinking fi (2) Superiority Bias.\nSociocentrism = (1) Group Bias fi (2) Conformism.",
+          "am": "✅ Egocentrism = (1) Self-Interested Thinking እና (2) Superiority Bias.\nSociocentrism = (1) Group Bias እና (2) Conformism."
+        }
+      },
+      {
+        "badge": "🧠 Active Recall #3: Acceptability vs. Truth Principle",
+        "prompt": {
+          "en": "Why do logicians prefer the 'Acceptability Principle' over calling it the 'Truth Principle' when evaluating good arguments?",
+          "om": "Qajeelfama Falmii Gaarii keessatti maaliif 'Truth Principle' jechuu irra 'Acceptability Principle' jedhamee filatame?",
+          "am": "በጥሩ ሙግት መርሆዎች ውስጥ 'Truth Principle' ከማለት ይልቅ 'Acceptability Principle' መባሉ ለምን ተመረጠ?"
+        },
+        "ideal_answer": {
+          "en": "✅ Because (1) convincing an opponent requires starting from premises they accept, (2) establishing absolute truth is often impractical, (3) in ordinary contexts 'true' means 'accepted as true' by reasonable people, and (4) even an absolutely true premise is useless if it is too technical for the audience to verify.",
+          "om": "✅ Sababiin isaas: (1) morkataa amansiisuuf ragaa inni fudhatu irraa ka'uu gaafata, (2) dhugaa dhumaa (absolute truth) mirkaneessuun rakkisaadha, (3) jireenya guyyuu keessatti 'dhugaa' jechuun kan namni sababaawaa fudhatu jechuudha, fi (4) dhugaan dhokataan dhaggeeffataan hubachuu hin dandeenye falmii hin gargaaru.",
+          "am": "✅ ምክንያቱም፦ (1) ተቃዋሚን ለማሳመን እሱ ከሚቀበለው መነሻ መጀመር ስለሚያስፈልግ፣ (2) ፍጹም እውነትን ማረጋገጥ አዳጋች ስለሆነ፣ (3) በዕለት ተዕለት ንግግር 'እውነት' ማለት ምክንያታዊ ሰው የሚቀበለው ማለት ስለሆነ፣ እና (4) አድማጩ ሊረዳው የማይችለው ቴክኒካዊ እውነት ሙግቱን ስለማያግዝ ነው።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "chapter": {
+    "chapter_number": 3,
+    "course_code": "MATH 1011-SS",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 3 (Social Science): Matrices, Determinants & Systems of Linear Equations",
+      "om": "Boqonnaa 3 (Social Science): Maatiriksii, Determinant fi Sirna Walqixxaattoo Sararaawaa",
+      "am": "ምዕራፍ 3 (ሶሻል ሳይንስ)፡ ማትሪክስ፣ ዲተርሚናንት እና የመስመራዊ እኩልታዎች ሥርዓት"
+    },
+    "mission": {
+      "en": "Master Matrix Algebra (Addition, Scalar Multiplication, Matrix Multiplication AB ≠ BA), Special Matrices (Identity, Diagonal, Scalar, Triangular, Transpose Aᵗ, Symmetric A = Aᵗ), Elementary Row Operations, Row Echelon Form (REF), Reduced Row Echelon Form (RREF) & Rank, Determinants (det(A), Minors Mᵢⱼ, Cofactors Cᵢⱼ), Adjoint & Inverse (A⁻¹ = Adj(A)/det(A) & Gauss-Jordan), and Solving Linear Systems (Gaussian Elimination, Cramer's Rule & Inverse Method x = A⁻¹b).",
+      "om": "Aljebraa Maatiriksii (Ida'uu, Baay'isuu AB ≠ BA), Gosoota Maatiriksii (Identity, Diagonal, Scalar, Triangular, Transpose Aᵗ, Symmetric A = Aᵗ), Tarkaanfiiwwan Tarree (Elementary Row Operations, REF, RREF fi Rank), Determinants (Minors Mᵢⱼ, Cofactors Cᵢⱼ), Adjoint fi Inverse (A⁻¹ = Adj(A)/det(A)), fi Sirna Walqixxaattoo Sararaawaa Furmaata (Gaussian Elimination, Cramer's Rule fi Inverse Method x = A⁻¹b) sirriitti hubadhu.",
+      "am": "የማትሪክስ አልጀብራን (መደመር፣ ማባዛት AB ≠ BA)፣ ልዩ ማትሪክሶችን (Identity, Diagonal, Scalar, Triangular, Transpose Aᵗ, Symmetric A = Aᵗ)፣ የረድፍ ስሌቶችን (Elementary Row Operations, REF, RREF እና Rank)፣ ዲተርሚናንት (Minors Mᵢⱼ, Cofactors Cᵢⱼ)፣ Adjoint እና Inverse (A⁻¹ = Adj(A)/det(A))፣ እንዲሁም የመስመራዊ እኩልታዎችን አፈታት (Gaussian Elimination, Cramer's Rule እና Inverse Method x = A⁻¹b) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 3 is the centerpiece of Mathematics for Social Sciences for Business, Economics, Law, and Social Science freshmen at Haramaya University! Every Social Science Final Exam heavily tests Matrix Multiplication dimensions, RREF and Rank consistency of linear systems, determinant properties (especially det(cA) = cⁿ det(A) and row swaps!), finding A⁻¹ via Cofactors/Adjoint or Gauss-Jordan, and solving 3×3 systems using Cramer's Rule and Gaussian Elimination!",
+      "om": "Boqonnaan 3 barattoota Social Science, Business fi Economics Yuunivarsiitii Haramaayaatiif lafee dugdaa qormaata Final ti! Qormaanni Final hundi baay'isuu maatiriksii, RREF fi Rank, amaloota Determinant (keessattuu det(cA) = cⁿ det(A)!), Adjoint fi Inverse A⁻¹, akkasumas Cramer's Rule fi Gaussian Elimination irratti xiyyeeffata!",
+      "am": "ምዕራፍ 3 በሐረማያ ዩኒቨርሲቲ የሶሻል ሳይንስ፣ ቢዝነስና ኢኮኖሚክስ ተማሪዎች የፋይናል ፈተና ዋነኛ ትኩረት ነው! ሁሉም የፋይናል ፈተናዎች የማትሪክስ ብዜት፣ RREF እና Rank፣ የዲተርሚናንት ባህሪያትን (በተለይ det(cA) = cⁿ det(A)!)፣ Adjoint እና Inverse A⁻¹፣ እንዲሁም Cramer's Rule እና Gaussian Eliminationን በስፋት ይጠይቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🔢",
+        "title_en": "1. Matrix Definition, Algebra (AB ≠ BA) & Special Matrices (Triangular, Transpose, Symmetric)",
+        "title_om": "1. Hiika Maatiriksii, Aljebraa (AB ≠ BA) fi Gosoota Maatiriksii (Triangular, Transpose, Symmetric)",
+        "title_am": "1. የማትሪክስ ትርጉም፣ አልጀብራ (AB ≠ BA) እና ልዩ ማትሪክሶች (Triangular, Transpose, Symmetric)"
+      },
+      {
+        "icon": "🪜",
+        "title_en": "2. Elementary Row Operations, Row Echelon Form (REF), RREF & Rank of a Matrix",
+        "title_om": "2. Elementary Row Operations, REF, RREF fi Sadarkaa Maatiriksii (Rank)",
+        "title_am": "2. የረድፍ ስሌቶች (Elementary Row Operations)፣ REF, RREF እና የማትሪክስ Rank"
+      },
+      {
+        "icon": "📐",
+        "title_en": "3. Determinants (Minors Mᵢⱼ, Cofactors Cᵢⱼ), Properties & Adjoint / Inverse Matrix A⁻¹",
+        "title_om": "3. Determinants (Minors Mᵢⱼ, Cofactors Cᵢⱼ), Amalootaa fi Adjoint / Inverse A⁻¹",
+        "title_am": "3. ዲተርሚናንት (Minors Mᵢⱼ, Cofactors Cᵢⱼ)፣ ባህሪያት እና Adjoint / Inverse A⁻¹"
+      },
+      {
+        "icon": "⚖️",
+        "title_en": "4. Systems of Linear Equations (Ax = b): Rank Test, Gaussian Elimination, Cramer's Rule & Inverse Method",
+        "title_om": "4. Sirna Walqixxaattoo (Ax = b): Rank Test, Gaussian Elimination, Cramer's Rule fi Inverse Method",
+        "title_am": "4. የመስመራዊ እኩልታዎች ሥርዓት (Ax = b)፦ Rank Test, Gaussian Elimination, Cramer's Rule እና Inverse"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Social Science Final Exam Favorite!)",
+      "question": {
+        "en": "Let A be a 3 × 3 square matrix with det(A) = -2 (Module Example 3.37, Page 132–133). If every entry of matrix A is multiplied by 4 to form matrix B = 4A, what is det(B) = det(4A)?",
+        "om": "A'n maatiriksii iskuweerii 3 × 3 kan det(A) = -2 ta'e haa jennu (Fakkeenya Moojulii 3.37, Fuula 132–133). Yoo miseensi A hundi 4'n baay'ifamee B = 4A uumame, det(B) = det(4A) meeqa ta'a?",
+        "am": "A det(A) = -2 የሆነ ባለ 3 × 3 ስኩዌር ማትሪክስ ቢሆን (የሞጁሉ ምሳሌ 3.37፣ ገጽ 132–133)፣ የA አባላት በሙሉ በ4 ተባዝተው B = 4A ቢፈጠር፣ det(B) = det(4A) ስንት ይሆናል?"
+      },
+      "options": [
+        "A) -8",
+        "B) -24",
+        "C) -128",
+        "D) 128"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (-128)! Classic Haramaya Exam Trap! Multiplying a SINGLE row by 4 multiplies the determinant by 4 (-8). But multiplying the ENTIRE 3 × 3 matrix A by 4 multiplies all 3 rows by 4! By Theorem 3.9 (Page 133), for an n × n matrix, **det(cA) = cⁿ · det(A)**! Here n = 3 and c = 4, so **det(4A) = 4³ · det(A) = 64 × (-2) = -128**!",
+        "om": "✅ Deebii Sirrii: C (-128)! Kiyyoo Qormaata HU! Tarree (row) TOKKO qofa 4'n baay'isuun det(A) 4'n baay'isa (-8). Garuu maatiriksii 3 × 3 GUUTUU 4'n baay'isuun tarree 3n'uu 4'n baay'isa! Foormulaa (Fuula 133): **det(cA) = cⁿ · det(A)**! Asitti n = 3 fi c = 4 waan ta'eef: **det(4A) = 4³ × (-2) = 64 × (-2) = -128**!",
+        "am": "✅ ትክክለኛ መልስ፡ C (-128)! የሐረማያ ፈተና ወጥመድ! አንድን ረድፍ (row) ብቻ በ4 ማባዛት ዲተርሚናንቱን በ4 ያባዛዋል (-8)። ነገር ግን ሙሉውን 3 × 3 ማትሪክስ በ4 ማባዛት ሦስቱንም ረድፎች በ4 ያባዛል! ቀመር (ገጽ 133)፦ **det(cA) = cⁿ · det(A)**! እዚህ n = 3 እና c = 4 ስለሆነ፦ **det(4A) = 4³ × (-2) = 64 × (-2) = -128**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "math_ss_ch3_l1",
+        "title": {
+          "en": "Lesson 1: Matrix Definition, Algebra (AB ≠ BA) & Special Types of Matrices",
+          "om": "Barnoota 1: Hiika Maatiriksii, Aljebraa (AB ≠ BA) fi Gosoota Maatiriksii Addaa",
+          "am": "ትምህርት 1፡ የማትሪክስ ትርጉም፣ አልጀብራ (AB ≠ BA) እና ልዩ የማትሪክስ ዓይነቶች"
+        },
+        "real_life_hook": {
+          "en": "🔄 Why Does (AB)ᵗ = BᵗAᵗ in Reverse Order? (Theorem 3.5, Page 119): Just like putting on socks then shoes requires taking off shoes first then socks, the transpose of a matrix product reverses the order: **(AB)ᵗ = BᵗAᵗ** (and the inverse of a product also reverses order: **(AB)⁻¹ = B⁻¹A⁻¹**)!",
+          "om": "🔄 Maaliif (AB)ᵗ = BᵗAᵗ fi (AB)⁻¹ = B⁻¹A⁻¹ Tartiiba Jijjiiru? (Fuula 119 & 138): Baay'ina maatiriksii lamaa irratti Transpose ykn Inverse yeroo fudhatamu tartiibni isaa ni گارagala: **(AB)ᵗ = BᵗAᵗ** fi **(AB)⁻¹ = B⁻¹A⁻¹**!",
+          "am": "🔄 ለምን (AB)ᵗ = BᵗAᵗ እና (AB)⁻¹ = B⁻¹A⁻¹ ቅደም ተከተላቸው ይቀየራል? (ገጽ 119 & 138)፦ የሁለት ማትሪክሶች ብዜት Transpose ወይም Inverse ሲወሰድ ቅደም ተከተሉ ይገለበጣል፦ **(AB)ᵗ = BᵗAᵗ** እና **(AB)⁻¹ = B⁻¹A⁻¹**!"
+        },
+        "key_points": [
+          {
+            "badge": "🔢 3.1–3.2 Matrix Size m × n, Addition, Scalar Multiplication & Matrix Multiplication",
+            "en": "• **Matrix A = [aᵢⱼ]_(m×n):** A rectangular array with **m horizontal rows** and **n vertical columns**. Entry aᵢⱼ sits at the intersection of Row i and Column j.\n  - **Column Vector:** n × 1 matrix | **Row Vector:** 1 × n matrix.\n  - **Equality (A = B):** Must have the **same size m × n** AND **aᵢⱼ = bᵢⱼ** for all i, j.\n• **Addition (A + B) & Subtraction (A - B):** Defined ONLY when A and B have the **exact same size m × n** (add/subtract corresponding entries: [aᵢⱼ ± bᵢⱼ]).\n• **Scalar Multiplication (αA):** Multiply EVERY entry of A by α: **αA = [αaᵢⱼ]**.\n• **Matrix Multiplication (AB — Definition 3.8, Page 113):**\n  - **Dimension Rule:** If A is **m × n** and B is **n × p**, the product **AB is defined ONLY if the inner dimensions match** (# of columns of A = # of rows of B = n), and the resulting matrix **AB has size m × p**!\n  - **Formula:** [AB]ᵢⱼ = Row i of A · Column j of B = aᵢ₁b₁ⱼ + aᵢ₂b₂ⱼ + ... + aᵢₙbₙⱼ.\n  - ⚠️ **3 Critical Matrix Multiplication Warnings (Page 114–115):**\n    1. **NOT Commutative:** In general, **AB ≠ BA** (even when both are defined!).\n    2. **Zero-Divisor Trap:** **AB = 0 does NOT imply A = 0 or B = 0!** Non-zero matrices can multiply to give the zero matrix!\n    3. **Associative & Distributive:** A(BC) = (AB)C and A(B + C) = AB + AC hold.",
+            "om": "• **Maatiriksii m × n**: Tarree dalgee (rows) **m** fi tarree dhaabbataa (columns) **n** qaba.\n• **Ida'uu fi Hir'isuu (A ± B)**: Maatiriksoonni lamaan guddina (size) WALFAKKAA **m × n** yoo qabaatan qofa hojjetama.\n• **Baay'isuu Maatiriksii (AB — Fuula 113)**:\n  - Yoo A'n **m × n** fi B'n **n × p** ta'e, **AB** kan hojjetamu yoo lakkoofsi column A (= n) fi lakkoofsi row B (= n) WAL-QIXA ta'e qofa! Bu'aan **AB guddina m × p** qaba!\n  - ⚠️ **Of-eeggannoo 2**: (1) **AB ≠ BA** (commutative miti!); (2) **AB = 0** ta'uun A = 0 ykn B = 0 jechuu MITI!",
+            "am": "• **ማትሪክስ m × n**፦ **m** አግድም ረድፎች (rows) እና **n** ቋሚ አምዶች (columns) አሉት።\n• **መደመርና መቀነስ (A ± B)**፦ ሁለቱ ማትሪክሶች ተመሳሳይ መጠን (**m × n**) ሲኖራቸው ብቻ ይሰላል።\n• **የማትሪክስ ብዜት (AB — ገጽ 113)**፦\n  - A መጠኑ **m × n** እና B መጠኑ **n × p** ከሆነ፣ **AB** የሚሰላው የA አምዶች ብዛት (= n) ከB ረድፎች ብዛት (= n) ጋር እኩል ሲሆን ብቻ ነው! የውጤቱ መጠን **m × p** ይሆናል!\n  - ⚠️ **2 ወሳኝ ማስጠንቀቂያዎች**፦ (1) በአጠቃላይ **AB ≠ BA**፤ (2) **AB = 0** መሆኑ A = 0 ወይም B = 0 ማለት አይደለም!"
+          },
+          {
+            "badge": "🏛️ 3.3 Special Types of Matrices, Transpose (Aᵗ) & Symmetric Matrices (Page 116–119)",
+            "en": "1. **Square Matrix of Size n:** m = n (same number of rows and columns; main diagonal entries are a₁₁, a₂₂, ..., aₙₙ).\n2. **Diagonal Matrix (D):** Square matrix where all entries OFF the main diagonal are zero (**dᵢⱼ = 0 for all i ≠ j**). *Note: Any two diagonal matrices of the same size commute (AB = BA)!*\n3. **Scalar Matrix:** A diagonal matrix in which **all main diagonal entries are equal** (e.g., cIₙ).\n4. **Identity Matrix (Iₙ):** A scalar/diagonal matrix with **1s on the main diagonal** and 0s everywhere else (AIₙ = IₙA = A).\n5. **Triangular Matrices (Page 117–118):**\n   • **Upper Triangular Matrix:** All entries **BELOW** the main diagonal are zero (**aᵢⱼ = 0 whenever i > j**).\n   • **Lower Triangular Matrix:** All entries **ABOVE** the main diagonal are zero (**aᵢⱼ = 0 whenever i < j**).\n   *(Note: Any diagonal matrix is BOTH upper and lower triangular!)*\n6. **Transpose of a Matrix (Aᵗ — Page 118):** Obtained by interchanging rows and columns: if A = [aᵢⱼ]_(m×n), then **Aᵗ = [aⱼᵢ]_(n×m)**.\n   • **4 Laws of Transpose (Theorem 3.5):** (1) **(Aᵗ)ᵗ = A** | (2) **(A + B)ᵗ = Aᵗ + Bᵗ** | (3) **(αA)ᵗ = αAᵗ** | (4) **(AB)ᵗ = BᵗAᵗ**!\n7. **Symmetric Matrix (Definition 3.15, Page 119):** A square matrix A such that **A = Aᵗ** (i.e., aᵢⱼ = aⱼᵢ across the main diagonal). *Fact (Review Ex. Q1, p. 154): For EVERY square matrix A, **A + Aᵗ is always symmetric**!*",
+            "om": "• **Gosoota Maatiriksii Ijoo (Fuula 116–119)**:\n  - **Diagonal Matrix**: Miseensonni main diagonal ala jiran hundi 0 (**aᵢⱼ = 0 yeroo i ≠ j**).\n  - **Scalar Matrix**: Diagonal matrix kan miseensonni main diagonal hundi wal-qixa ta'an.\n  - **Identity Matrix (Iₙ)**: Main diagonal irratti **1**, bakka kaanitti **0**.\n  - **Upper Triangular**: Main diagonal JALA kan jiran hundi 0 (**aᵢⱼ = 0 yeroo i > j**).\n  - **Lower Triangular**: Main diagonal OLI kan jiran hundi 0 (**aᵢⱼ = 0 yeroo i < j**).\n  - **Transpose (Aᵗ)**: Tarree (row) gara column'tti jijjiiruu (**(**AB**)ᵗ = BᵗAᵗ**).\n  - **Symmetric Matrix**: **A = Aᵗ** (Maatiriksii iskuweerii A kamiifuu **A + Aᵗ yeroo hunda symmetric** dha!).",
+            "am": "• **ዋና ዋና የማትሪክስ ዓይነቶች (ገጽ 116–119)**፦\n  - **Diagonal Matrix**፦ ከዋናው ዲያጎናል ውጭ ያሉት አባላት በሙሉ 0 የሆኑ (**aᵢⱼ = 0 ለi ≠ j**)።\n  - **Scalar Matrix**፦ በዋናው ዲያጎናል ላይ ያሉት አባላት በሙሉ እኩል የሆኑበት Diagonal ማትሪክስ።\n  - **Identity Matrix (Iₙ)**፦ በዋናው ዲያጎናል ላይ **1**፣ ሌላው ቦታ **0** የሆነ።\n  - **Upper Triangular**፦ ከዋናው ዲያጎናል **በታች** ያሉት በሙሉ 0 የሆኑ (**aᵢⱼ = 0 ለi > j**)።\n  - **Lower Triangular**፦ ከዋናው ዲያጎናል **በላይ** ያሉት በሙሉ 0 የሆኑ (**aᵢⱼ = 0 ለi < j**)።\n  - **Transpose (Aᵗ)**፦ ረድፎችን ወደ አምዶች መቀየር (**(**AB**)ᵗ = BᵗAᵗ**)።\n  - **Symmetric Matrix**፦ **A = Aᵗ** (ለማንኛውም ስኩዌር ማትሪክስ A፣ **A + Aᵗ ምንጊዜም Symmetric** ነው!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Exercise 3.2 Q3, Page 115): Given A = [[1, 2], [3, 4]] and B = [[1, 2], [1, c]], for what value of c does **AB = BA**?\n• AB = [[1+2, 2+2c], [3+4, 6+4c]] = [[3, 2+2c], [7, 6+4c]].\n• BA = [[1+6, 2+8], [1+3c, 2+4c]] = [[7, 10], [1+3c, 2+4c]].\nSince the (1,1) entry of AB is **3** and the (1,1) entry of BA is **7** (3 ≠ 7), **NO value of c can make AB = BA**!",
+          "om": "🦅 Furtuu Qormaataa (Gilgaala 3.2 Q3, Fuula 115): A = [[1, 2], [3, 4]] fi B = [[1, 2], [1, c]] keessatti [AB]₁₁ = 3 fi [BA]₁₁ = 7 (3 ≠ 7) waan ta'eef, gatiin c kan AB = BA taasisu **HIN JIRU**!",
+          "am": "🦅 የፈተና ቁልፍ (መልመጃ 3.2 Q3፣ ገጽ 115)፦ ለA = [[1, 2], [3, 4]] እና B = [[1, 2], [1, c]]፣ [AB]₁₁ = 3 እና [BA]₁₁ = 7 (3 ≠ 7) ስለሆነ AB = BA የሚያደርግ **ምንም የc ዋጋ የለም**!"
+        }
+      },
+      {
+        "lesson_id": "math_ss_ch3_l2",
+        "title": {
+          "en": "Lesson 2: Elementary Row Operations, REF, RREF & Rank of a Matrix",
+          "om": "Barnoota 2: Elementary Row Operations, REF, RREF fi Rank Maatiriksii",
+          "am": "ትምህርት 2፡ የረድፍ ስሌቶች (Elementary Row Operations)፣ REF, RREF እና የማትሪክስ Rank"
+        },
+        "real_life_hook": {
+          "en": "🪜 REF vs. RREF in 10 Seconds (Module Page 122): A matrix is in **Row Echelon Form (REF)** if (1) all zero rows are at the bottom, (2) each leading nonzero entry (pivot) is to the right of the leading entry above it, and (3) all entries *below* each pivot are 0. To become **Reduced Row Echelon Form (RREF)**, it must satisfy **2 extra rules**: (4) every leading entry is **1**, and (5) each leading 1 is the **ONLY nonzero entry in its entire column** (zeros both *above* and *below* it)!",
+          "om": "🪜 Garaagarummaa REF fi RREF Sekondii 10 Keessatti (Fuula 122): **REF** keessatti tarreen 0 hundi jala jira, leading entry'n gara mirgaatti siqa, lakkoofsi leading entry JALA jiru hundi 0 dha. **RREF** ta'uuf immoo seera **2** dabalata: (4) leading entry hundi **1** ta'uu qaba, (5) column leading 1 qabu keessatti **OLI fi JALA isaa hundi 0** ta'uu qaba!",
+          "am": "🪜 የREF እና RREF ልዩነት በ10 ሰከንድ (ገጽ 122)፦ በ**REF** ውስጥ የ0 ረድፎች ከታች ይሆናሉ፣ የመጀመሪያው ዜሮ ያልሆነ ቁጥር (leading entry) ወደ ቀኝ ይሸጋገራል፣ ከበታቹ ያሉት በሙሉ 0 ይሆናሉ። **RREF** ለመሆን ግን **2 ተጨማሪ ሕጎች** አሉት፦ (4) እያንዳንዱ መሪ ቁጥር **1** መሆን አለበት፣ (5) ከመሪው 1 **በላይም ሆነ በታች ያሉት የአምዱ አባላት በሙሉ 0** መሆን አለባቸው!"
+        },
+        "key_points": [
+          {
+            "badge": "🪜 3.4–3.6 Elementary Row Operations, REF vs. RREF & Rank(A)",
+            "en": "• **The 3 Elementary Row Operations (Definition 3.16, Page 120):**\n  1. **Interchanging two rows:** Rᵢ ↔ Rⱼ.\n  2. **Scaling (Multiplying a row by a NON-ZERO scalar α ≠ 0):** Rᵢ → αRᵢ.\n  3. **Replacement (Adding a scalar multiple of one row to another):** Rᵢ → Rᵢ + αRⱼ.\n  - Two matrices are **row equivalent** if one can be obtained from the other by elementary row operations.\n• **Row Echelon Form (REF — 3 Conditions) vs. Reduced Row Echelon Form (RREF — 5 Conditions, Page 122):**\n  - **REF (Conditions 1–3):** (1) Nonzero rows are above any all-zero rows; (2) Leading entry of each row is to the right of the leading entry of the row above it; (3) All entries below a leading entry are 0.\n  - **RREF (Adds Conditions 4–5):** (4) Leading entry in each nonzero row is **1** (leading 1); (5) Each leading 1 is the **only nonzero entry in its column**.\n  - **Theorem 3.6:** Every matrix is row equivalent to **one and only one unique RREF matrix**!\n• **3.6 Rank of a Matrix (rank(A) — Page 125 & 134):**\n  - **Row Definition:** **rank(A)** is the **number of nonzero rows** in the row echelon form (or RREF) of A.\n  - **Determinant Definition (Page 134):** **rank(A) = r**, where r is the **largest size** of an r × r square submatrix of A that has a **nonzero determinant (det ≠ 0)**!\n  - **Key Properties:** For an m × n matrix A, **rank(A) ≤ min(m, n)**, and **rank(A) = rank(Aᵗ)**!",
+            "om": "• **Elementary Row Operations 3n**: (1) **Interchanging** (Rᵢ ↔ Rⱼ), (2) **Scaling** (Rᵢ → αRᵢ, α ≠ 0), (3) **Replacement** (Rᵢ → Rᵢ + αRⱼ).\n• **Rank of a Matrix (rank(A) — Fuula 125 & 134)**:\n  - **Hiika 1ffaa**: Baay'ina tarreewwan zero hin taanee (nonzero rows) erga REF/RREF'tti jijjiiramee booda jiranii.\n  - **Hiika 2ffaa (Determinant)**: Guddina olaanaa submatrix iskuweerii r × r kan **det ≠ 0** qabuu!\n  - Yeroo hunda: **rank(A) = rank(Aᵗ)** fi **rank(A) ≤ min(m, n)**!",
+            "am": "• **3ቱ የረድፍ ስሌቶች (Elementary Row Operations)**፦ (1) **Interchanging** (Rᵢ ↔ Rⱼ)፣ (2) **Scaling** (Rᵢ → αRᵢ, α ≠ 0)፣ (3) **Replacement** (Rᵢ → Rᵢ + αRⱼ)።\n• **የማትሪክስ Rank (rank(A) — ገጽ 125 & 134)**፦\n  - **ትርጉም 1**፦ ማትሪክሱ ወደ REF/RREF ከተቀየረ በኋላ ያሉት **ዜሮ ያልሆኑ ረድፎች (nonzero rows) ብዛት**።\n  - **ትርጉም 2 (በDeterminant)**፦ **det ≠ 0** ያለው ትልቁ የr × r ስኩዌር ንዑስ-ማትሪክስ መጠን!\n  - ምንጊዜም፦ **rank(A) = rank(Aᵗ)** እና **rank(A) ≤ min(m, n)**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Exercise 3.5 Q1, Page 124): Check A = [[1, 2, 0], [0, 1, 7]] vs. B = [[1, 0, 0, 0], [0, 0, 1, 2], [0, 0, 0, 0]]:\n• **A is in REF, NOT RREF** (because above the leading 1 in Row 2 Column 2 sits a **2** instead of a 0!).\n• **B IS in RREF** (all leading entries are 1, moving right, with 0s above and below each leading 1, and the zero row at the bottom; **rank(B) = 2**)!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 124): A = [[1, 2, 0], [0, 1, 7]] **REF** dha malee RREF miti (gubbaa 1 irratti 2 waan jiruuf); B = [[1, 0, 0, 0], [0, 0, 1, 2], [0, 0, 0, 0]] garuu **RREF** sirriidha (**rank(B) = 2**)!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 124)፦ A = [[1, 2, 0], [0, 1, 7]] **REF** እንጂ RREF አይደለም (ከሁለተኛው ረድፍ 1 በላይ 2 ስላለ)፤ B = [[1, 0, 0, 0], [0, 0, 1, 2], [0, 0, 0, 0]] ግን ትክክለኛ **RREF** ነው (**rank(B) = 2**)!"
+        }
+      },
+      {
+        "lesson_id": "math_ss_ch3_l3",
+        "title": {
+          "en": "Lesson 3: Determinants (Minors, Cofactors, Properties) & Adjoint / Inverse A⁻¹",
+          "om": "Barnoota 3: Determinants (Minors, Cofactors, Amaloota) fi Adjoint / Inverse A⁻¹",
+          "am": "ትምህርት 3፡ ዲተርሚናንት (Minors, Cofactors, ባህሪያት) እና Adjoint / Inverse A⁻¹"
+        },
+        "real_life_hook": {
+          "en": "⚡ The 5-Second 2×2 Adjoint & Inverse Shortcut (Module Pages 136–137): For any 2 × 2 matrix **A = [[a, b], [c, d]]**:\n• **det(A) = ad - bc**.\n• **Adj(A) = [[d, -b], [-c, a]]** *(Swap the main diagonal entries a ↔ d, and negate the off-diagonal entries -b, -c!)*\n• **A⁻¹ = (1 / (ad - bc)) · [[d, -b], [-c, a]]**!\nAnd in Review Exercise Q5 (Page 154), when is A = [[3, x], [-2, -3]] equal to its own inverse (**A = A⁻¹ ⇔ A² = I₂**)? Since d = -a (-3 and 3), we just need **det(A) = 1** ⇒ 3(-3) - (-2)x = 1 ⇒ -9 + 2x = 1 ⇒ **x = 5** (or x = 4 if det(A) = -1 makes A⁻¹ = -A, wait: A = A⁻¹ requires Adj(A)/det(A) = A ⇒ [[-3, -x], [2, 3]] / det(A) = [[3, x], [-2, -3]] ⇒ **det(A) = -1** ⇒ -9 + 2x = -1 ⇒ **x = 4**! Let's check: for x = 4, A² = [[3, 4], [-2, -3]][[3, 4], [-2, -3]] = [[9-8, 12-12], [-6+6, -8+9]] = [[1, 0], [0, 1]] = I₂! Bingo: **x = 4**!).",
+          "om": "⚡ Tooftaa Salphaa 2×2 Adjoint, Inverse fi Gaaffii Review Ex. Q5 (Fuula 136 & 154):\n• Maatiriksii **A = [[a, b], [c, d]]** keessatti:\n  - **det(A) = ad - bc**\n  - **Adj(A) = [[d, -b], [-c, a]]** *(a fi d bakka wal-jijjiiri; b fi c mallattoo jijjiiri!)*\n  - **A⁻¹ = (1 / det(A)) · [[d, -b], [-c, a]]**!\n• **Review Ex. Q5a (Fuula 154)**: A = [[3, x], [-2, -3]] yoom **A = A⁻¹ (A² = I₂)** ta'a? Adj(A) = [[-3, -x], [2, 3]] = -A waan ta'eef, A⁻¹ = Adj(A)/det(A) = A akka ta'uuf **det(A) = -1** ta'uu qaba: 3(-3) - (-2)x = -1 ⇒ -9 + 2x = -1 ⇒ **x = 4**!",
+          "am": "⚡ የ2×2 Adjoint እና Inverse ፈጣን ዘዴ እና Review Ex. Q5 (ገጽ 136 & 154)፦\n• ለማንኛውም **A = [[a, b], [c, d]]**፦\n  - **det(A) = ad - bc**\n  - **Adj(A) = [[d, -b], [-c, a]]** *(a እና dን አቀያይር፤ የb እና cን ምልክት ቀይር!)*\n  - **A⁻¹ = (1 / det(A)) · [[d, -b], [-c, a]]**!\n• **Review Ex. Q5a (ገጽ 154)**፦ A = [[3, x], [-2, -3]] መቼ ከራሱ ተገላቢጦሽ ጋር እኩል ይሆናል (**A = A⁻¹ ⇔ A² = I₂**)? Adj(A) = [[-3, -x], [2, 3]] = -A ስለሆነ፣ A⁻¹ = A እንዲሆን **det(A) = -1** መሆን አለበት፦ 3(-3) - (-2)x = -1 ⇒ -9 + 2x = -1 ⇒ **x = 4**!"
+        },
+        "key_points": [
+          {
+            "badge": "📐 3.7 Determinants: Minors Mᵢⱼ, Cofactors Cᵢⱼ & Golden Properties (Page 126–134)",
+            "en": "• **Minor Mᵢⱼ(A):** Determinant of the (n - 1) × (n - 1) submatrix Aᵢⱼ obtained by deleting Row i and Column j: **Mᵢⱼ = det(Aᵢⱼ)**.\n• **Cofactor Cᵢⱼ(A):** Signed minor: **Cᵢⱼ = (-1)^(i+j) Mᵢⱼ** (same sign `+` if i + j is even; opposite sign `-` if i + j is odd).\n• **Cofactor Expansion (Theorem 3.7):** det(A) can be computed along ANY row i or column j (always pick the row/column with the **most zeros**!).\n• **8 High-Yield Properties of Determinants (Pages 131–134):**\n  1. **Zero Row/Column:** If an entire row or column is 0, **det(A) = 0**.\n  2. **Equal / Proportional Rows or Columns:** If two rows (or columns) are equal or one is a scalar multiple of another, **det(A) = 0**.\n  3. **Triangular & Diagonal Matrices:** If A is upper triangular, lower triangular, or diagonal, **det(A) is simply the product of the main diagonal entries**: **det(A) = a₁₁a₂₂...aₙₙ**!\n  4. **Transpose:** **det(Aᵗ) = det(A)**.\n  5. **Row Swap (Rᵢ ↔ Rⱼ):** Multiplies the determinant by **-1** (**det(B) = -det(A)**; after n swaps, det(B) = (-1)ⁿ det(A)).\n  6. **Row Scaling (Rᵢ → αRᵢ):** Multiplies the determinant by **α**. Scaling the **entire n × n matrix** by c gives **det(cA) = cⁿ · det(A)**!\n  7. **Row Replacement (Rᵢ → Rᵢ + αRⱼ):** Does **NOT change** the determinant (**det(B) = det(A)**)!\n  8. **Product & Inverse Rule (Theorem 3.10):** **det(AB) = det(A) · det(B)**, and if A is invertible, **det(A⁻¹) = 1 / det(A)**!",
+            "om": "• **Minor fi Cofactor**: **Mᵢⱼ = det(Aᵢⱼ)**; **Cᵢⱼ = (-1)^(i+j) Mᵢⱼ**.\n• **Amaloota Determinant 8n (Fuula 131–134)**:\n  1. Tarreen tokko guutummaatti 0 yoo ta'e ➔ **det(A) = 0**.\n  2. Tarreen lama wal-qixa ykn baay'ataa waliinii yoo ta'an ➔ **det(A) = 0**.\n  3. **Triangular / Diagonal Matrix** ➔ **det(A) = a₁₁ · a₂₂ · ... · aₙₙ** (baay'ina main diagonal!).\n  4. **det(Aᵗ) = det(A)**.\n  5. **Rᵢ ↔ Rⱼ (Interchanging)** ➔ **det(B) = -det(A)**.\n  6. **Scaling**: Tarree 1 c'n baay'isuun c · det(A); maatiriksii n × n guutuu c'n baay'isuun **det(cA) = cⁿ · det(A)**!\n  7. **Rᵢ → Rᵢ + αRⱼ (Replacement)** ➔ Determinant HIN jijjiiru (**det(B) = det(A)**)!\n  8. **Product Rule**: **det(AB) = det(A) · det(B)** fi **det(A⁻¹) = 1 / det(A)**!",
+            "am": "• **Minor እና Cofactor**፦ **Mᵢⱼ = det(Aᵢⱼ)**፤ **Cᵢⱼ = (-1)^(i+j) Mᵢⱼ**።\n• **8ቱ የዲተርሚናንት ወርቃማ ባህሪያት (ገጽ 131–134)**፦\n  1. አንድ ሙሉ ረድፍ ወይም አምድ 0 ከሆነ ➔ **det(A) = 0**።\n  2. ሁለት ረድፎች (ወይም አምዶች) እኩል ወይም ተመጣጣኝ ከሆኑ ➔ **det(A) = 0**።\n  3. **Triangular / Diagonal Matrix** ➔ **det(A) = a₁₁ · a₂₂ · ... · aₙₙ** (የዋናው ዲያጎናል አባላት ብዜት!)።\n  4. **det(Aᵗ) = det(A)**።\n  5. **Rᵢ ↔ Rⱼ (ረድፍ ማቀያየር)** ➔ **det(B) = -det(A)**።\n  6. **Scaling**፦ አንድ ረድፍ በc ሲባዛ c · det(A)፤ ሙሉው n × n ማትሪክስ በc ሲባዛ **det(cA) = cⁿ · det(A)**!\n  7. **Rᵢ → Rᵢ + αRⱼ (Replacement)** ➔ ዲተርሚናንቱን **አይቀይረውም (det(B) = det(A))**!\n  8. **Product Rule**፦ **det(AB) = det(A) · det(B)** እና **det(A⁻¹) = 1 / det(A)**!"
+          },
+          {
+            "badge": "🔑 3.8 Adjoint Adj(A) & Inverse Matrix A⁻¹ (2 Methods & Laws — Page 135–139)",
+            "en": "• **Adjoint Matrix (Definition 3.26, Page 136):** The **transpose** of the matrix of cofactors:\n  **Adj(A) = [Cᵢⱼ(A)]ᵗ** *(Never forget to take the transpose of the cofactor matrix!)*\n• **Invertible (Nonsingular) vs. Noninvertible (Singular):**\n  - A square matrix A is **invertible (nonsingular)** if and only if **det(A) ≠ 0**!\n  - If **det(A) = 0**, A is **singular (noninvertible)**.\n• **Two Methods to Compute A⁻¹:**\n  1. **Adjoint Formula (Theorem 3.11):**\n     **A⁻¹ = (1 / det(A)) · Adj(A)**\n  2. **Gauss-Jordan Elimination (Page 138–139):** Form the augmented matrix **[A | Iₙ]** and apply elementary row operations until the left side becomes Iₙ: **[Iₙ | A⁻¹]**!\n• **Laws of Inverse (Theorem 3.12):** (A⁻¹)⁻¹ = A | **(AB)⁻¹ = B⁻¹A⁻¹** | **(αA)⁻¹ = (1/α)A⁻¹** | **(Aᵗ)⁻¹ = (A⁻¹)ᵗ**.",
+            "om": "• **Adjoint Matrix**: **Adj(A) = [Cᵢⱼ(A)]ᵗ** (Maatiriksii Cofactors erga baastee booda **Transpose** gochuu hin irraanfatin!).\n• **Invertible (Nonsingular) ⇔ det(A) ≠ 0** | **Singular (Noninvertible) ⇔ det(A) = 0**.\n• **Foormulaa Inverse A⁻¹**:\n  1. **A⁻¹ = (1 / det(A)) · Adj(A)**\n  2. **Gauss-Jordan**: **[A | Iₙ] ➔ [Iₙ | A⁻¹]**.\n• **Seerota Inverse**: **(AB)⁻¹ = B⁻¹A⁻¹**, **(αA)⁻¹ = (1/α)A⁻¹**, fi **(Aᵗ)⁻¹ = (A⁻¹)ᵗ**.",
+            "am": "• **Adjoint Matrix**፦ **Adj(A) = [Cᵢⱼ(A)]ᵗ** (የCofactor ማትሪክሱን ካገኘህ በኋላ **Transpose** ማድረግ እንዳትረሳ!)።\n• **Invertible (Nonsingular) ⇔ det(A) ≠ 0** | **Singular (Noninvertible) ⇔ det(A) = 0**።\n• **የInverse A⁻¹ ቀመሮች**፦\n  1. **A⁻¹ = (1 / det(A)) · Adj(A)**\n  2. **Gauss-Jordan**፦ **[A | Iₙ] ➔ [Iₙ | A⁻¹]**።\n• **የInverse ሕጎች**፦ **(AB)⁻¹ = B⁻¹A⁻¹**፣ **(αA)⁻¹ = (1/α)A⁻¹** እና **(Aᵗ)⁻¹ = (A⁻¹)ᵗ**።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Exercise Q8, Page 155): For what values of α is A = [[1, 1, 0], [1, 0, 0], [1, 2, α]] invertible?\nExpand det(A) along Column 3 (which has two zeros!): det(A) = α · det([[1, 1], [1, 0]]) = α(0 - 1) = **-α**. Since A is invertible iff det(A) ≠ 0, A is invertible for **all α ≠ 0**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 155 Q8): A = [[1, 1, 0], [1, 0, 0], [1, 2, α]] yoom invertible ta'a? Column 3'n babal'isi: det(A) = α(0 - 1) = -α ≠ 0 ⇒ **α ≠ 0**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 155 Q8)፦ A = [[1, 1, 0], [1, 0, 0], [1, 2, α]] መቼ Invertible ይሆናል? በ3ኛው አምድ ስናሰላ det(A) = α(0 - 1) = -α ≠ 0 ⇒ **α ≠ 0**!"
+        }
+      },
+      {
+        "lesson_id": "math_ss_ch3_l4",
+        "title": {
+          "en": "Lesson 4: Systems of Linear Equations (Rank Test, Gaussian Elimination, Cramer's Rule & Inverse Method)",
+          "om": "Barnoota 4: Sirna Walqixxaattoo Sararaawaa (Rank, Gaussian Elimination, Cramer's Rule & Inverse)",
+          "am": "ትምህርት 4፡ የመስመራዊ እኩልታዎች ሥርዓት (Rank, Gaussian Elimination, Cramer's Rule እና Inverse)"
+        },
+        "real_life_hook": {
+          "en": "⚖️ How to Tell in 5 Seconds Whether a System Has 1 Solution, ∞ Solutions, or No Solution (Theorem 3.14, Page 147): For any system Ax = b with **n unknowns**:\n1. **rank(A) = rank([A | b]) = n (number of unknowns):** **Unique Solution** (1 solution — Consistent)!\n2. **rank(A) = rank([A | b]) < n:** **Infinitely Many Solutions** (has free variables — Consistent)!\n3. **rank(A) < rank([A | b])** (i.e., a row `[0  0 ... 0 | b]` with b ≠ 0 appears!): **No Solution** (Inconsistent)!",
+          "om": "⚖️ Seera Rank Theorem 3.14 (Fuula 147 — Qormaata Final Irratti Yeroo Hunda Gaafatama!): Sirna Ax = b kan jijjiiramtoota (unknowns) **n** qabu keessatti:\n1. **rank(A) = rank([A | b]) = n** ➔ **Furmaata Tokko Qofa (Unique Solution — Consistent)**!\n2. **rank(A) = rank([A | b]) < n** ➔ **Furmaata Daangaa Hin Qabne (Infinitely Many Solutions — Consistent)**!\n3. **rank(A) < rank([A | b])** (tarreen `[0  0 ... 0 | b]` kan b ≠ 0 ta'e yoo uumame) ➔ **Furmaata Hin Qabu (No Solution — Inconsistent)**!",
+          "am": "⚖️ የRank ቲዎረም 3.14 (ገጽ 147 — የፋይናል ፈተና ተወዳጅ ጥያቄ!)፦ **n** ተለዋዋጮች (unknowns) ላሉት ማንኛውም የAx = b ሥርዓት፦\n1. **rank(A) = rank([A | b]) = n** ➔ **አንድ ብቸኛ መፍትሔ (Unique Solution — Consistent)**!\n2. **rank(A) = rank([A | b]) < n** ➔ **ማለቂያ የሌላቸው መፍትሔዎች (Infinitely Many Solutions — Consistent)**!\n3. **rank(A) < rank([A | b])** (`[0  0 ... 0 | b]` ሆኖ b ≠ 0 የሆነ ረድፍ ሲመጣ) ➔ **ምንም መፍትሔ የለውም (No Solution — Inconsistent)**!"
+        },
+        "key_points": [
+          {
+            "badge": "⚖️ 3.9 Solving Linear Systems Ax = b: Gaussian Elimination, Cramer's Rule & Inverse Method",
+            "en": "• **3 Methods to Solve a Linear System Ax = b (Pages 143–153):**\n  1. **Gaussian Elimination (Works for ANY m × n system — Page 145):**\n     - Write the augmented matrix **[A | b]** ➔ row-reduce to **Row Echelon Form (REF)** ➔ use **back-substitution** to solve.\n  2. **Cramer's Rule (For n × n square systems with D = det(A) ≠ 0 — Theorem 3.15, Page 150):**\n     - Let **D = det(A)**, and let **Dⱼ** be the determinant obtained by **replacing the j-th column of A with the constant vector b**.\n     - Then the unique solution is:\n       **x₁ = D₁ / D,   x₂ = D₂ / D,   ...,   xₙ = Dₙ / D**!\n     - **Homogeneous System (Ax = 0 — Theorem 3.15b):** Always consistent! If **D = det(A) ≠ 0**, it has **ONLY the trivial solution** (x₁ = x₂ = ... = xₙ = 0). If **D = det(A) = 0**, it has **infinitely many nontrivial solutions**!\n  3. **Matrix Inversion Method (For n × n square systems with det(A) ≠ 0 — Theorem 3.16, Page 153):**\n     - Since Ax = b and A is invertible, multiply both sides on the left by A⁻¹:\n       **x = A⁻¹b** *(Warning: NEVER write bA⁻¹! Matrix multiplication is not commutative!)*. \n• **Worked Example by Cramer's Rule (Example 3.52, Page 150):**\n  Solve: **4x₁ - 2x₂ = 10** and **3x₁ - 5x₂ = 11**:\n  - **D** = det([[4, -2], [3, -5]]) = -20 - (-6) = **-14**.\n  - **D₁** = det([[10, -2], [11, -5]]) = -50 - (-22) = **-28**.\n  - **D₂** = det([[4, 10], [3, 11]]) = 44 - 30 = **14**.\n  - Solution: **x₁ = D₁ / D = -28 / -14 = 2**, and **x₂ = D₂ / D = 14 / -14 = -1**!",
+            "om": "• **Maloota Sirna Walqixxaattoo Ax = b Furan 3n (Fuula 143–153)**:\n  1. **Gaussian Elimination**: **[A | b]** gara REF'tti jijjiiruun *back-substitution* fayyadamuu.\n  2. **Cramer's Rule (Yeroo n × n fi D = det(A) ≠ 0 ta'e — Fuula 150)**:\n     - Column j-ffaa maatiriksii A gara b'tti jijjiiruun **Dⱼ** barbaadi:\n       **x₁ = D₁ / D,   x₂ = D₂ / D,   ...,   xₙ = Dₙ / D**!\n     - **Homogeneous System (Ax = 0)**: Yoo **det(A) ≠ 0** ta'e furmaata **trivial (x = 0) QOFA** qaba; yoo **det(A) = 0** ta'e furmaata **nontrivial (hedduu)** qaba!\n  3. **Inverse Method (Fuula 153)**: **x = A⁻¹b** (bitaa irraa A⁻¹'n baay'isi!).",
+            "am": "• **የመስመራዊ እኩልታዎችን (Ax = b) መፍቻ 3 ዘዴዎች (ገጽ 143–153)**፦\n  1. **Gaussian Elimination**፦ **[A | b]**ን ወደ REF በመቀየር በ*back-substitution* መፍታት።\n  2. **Cramer's Rule (ለn × n እና D = det(A) ≠ 0 — ገጽ 150)**፦\n     - የAን jኛ አምድ በb በመተካት **Dⱼ**ን አስላ፦\n       **x₁ = D₁ / D,   x₂ = D₂ / D,   ...,   xₙ = Dₙ / D**!\n     - **Homogeneous System (Ax = 0)**፦ **det(A) ≠ 0** ከሆነ **trivial መፍትሔ (x = 0) ብቻ** አለው፤ **det(A) = 0** ከሆነ ግን **nontrivial (ብዙ) መፍትሔዎች** አሉት!\n  3. **Inverse Method (ገጽ 153)**፦ **x = A⁻¹b**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Review Exercise Q12c & Q13c, Page 155–156): Look at the homogeneous system **4x₁ - 2x₂ + 3x₃ = 0, 2x₁ + 2x₂ + 5x₃ = 0, 8x₁ - 5x₂ - 2x₃ = 0**: Whenever the right-hand side is all zeros (b = 0), ALWAYS check **D = det(A)** first! If D ≠ 0, you don't need to calculate D₁, D₂, D₃—since D₁ = D₂ = D₃ = 0, the unique solution is immediately **(x₁, x₂, x₃) = (0, 0, 0)**!",
+          "om": "🦅 Tooftaa Salphaa (Fuula 156 Q13c): Sirna homogeneous **Ax = 0** keessatti yoo **det(A) ≠ 0** ta'e, furmaanni tokkichi battalumatti **(x₁, x₂, x₃) = (0, 0, 0)** dha!",
+          "am": "🦅 ፈጣን የፈተና ዘዴ (ገጽ 156 Q13c)፦ በHomogeneous ሥርዓት **Ax = 0** ውስጥ **det(A) ≠ 0** ከሆነ፣ ብቸኛው መፍትሔ ወዲያውኑ **(x₁, x₂, x₃) = (0, 0, 0)** ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "math_ss_ch3_m1",
+        "claim": {
+          "en": "Myth #1: 'For any two square matrices A and B, (AB)⁻¹ = A⁻¹B⁻¹, det(A + B) = det(A) + det(B), and AB = 0 implies A = 0 or B = 0.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Maatiriksii iskuweerii A fi B kamiifuu (AB)⁻¹ = A⁻¹B⁻¹, det(A + B) = det(A) + det(B), akkasumas AB = 0 yoo ta'e A = 0 ykn B = 0 ta'a.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'ለማናቸውም ሁለት ስኩዌር ማትሪክሶች A እና B፣ (AB)⁻¹ = A⁻¹B⁻¹፣ det(A + B) = det(A) + det(B)፣ እንዲሁም AB = 0 ከሆነ A = 0 ወይም B = 0 ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (ALL THREE ARE FALSE!): (1) **(AB)⁻¹ = B⁻¹A⁻¹** (reverse order!). (2) **det(AB) = det(A)det(B)** holds for multiplication, NOT addition (det(A + B) ≠ det(A) + det(B))! (3) Non-zero matrices can multiply to give the zero matrix (e.g., A = [[0, 1], [0, 0]] and B = [[1, 0], [0, 0]] give AB = 0 on Page 114)!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SADEENUU SOBA!): (1) **(AB)⁻¹ = B⁻¹A⁻¹** (tartiibni ni jijjiirama!). (2) **det(AB) = det(A)det(B)** baay'isuu irratti qofa hojjeta malee ida'uu irratti HIN hojjetu! (3) Maatiriksoonni zero hin taane lama yeroo baay'ifaman 0 kennuu ni danda'u (Fuula 114)!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሦስቱም ሐሰት ናቸው!)፦ (1) **(AB)⁻¹ = B⁻¹A⁻¹** (ቅደም ተከተሉ ይቀየራል!)። (2) **det(AB) = det(A)det(B)** ለብዜት እንጂ ለድምር አይሠራም! (3) ዜሮ ያልሆኑ ሁለት ማትሪክሶች ተባዝተው 0 ሊሰጡ ይችላሉ (ገጽ 114)!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Inverse of 2×2, Determinant Scaling & Rank Test",
+        "prompt": {
+          "en": "(1) Find A⁻¹ for A = [[2, -1], [3, 2]]. (2) If A is a 4 × 4 matrix with det(A) = 3, find det(2A) and det(A⁻¹). (3) When does Ax = b have no solution in terms of rank?",
+          "om": "(1) A = [[2, -1], [3, 2]]'f A⁻¹ barbaadi. (2) A'n maatiriksii 4 × 4 kan det(A) = 3 yoo ta'e, det(2A) fi det(A⁻¹) barbaadi. (3) Ax = b yoom furmaata dhaba (rank)?",
+          "am": "(1) ለA = [[2, -1], [3, 2]]፣ A⁻¹ ፈልግ። (2) A det(A) = 3 የሆነ 4 × 4 ማትሪክስ ቢሆን፣ det(2A) እና det(A⁻¹) ፈልግ። (3) Ax = b በRank መቼ መፍትሔ የለውም?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) det(A) = 4 - (-3) = 7, so **A⁻¹ = (1/7)[[2, 1], [-3, 2]] = [[2/7, 1/7], [-3/7, 2/7]]**.\n(2) **det(2A) = 2⁴ · det(A) = 16 × 3 = 48**, and **det(A⁻¹) = 1/3**.\n(3) When **rank(A) < rank([A | b])**!",
+          "om": "✅ (1) det(A) = 7 ⇒ **A⁻¹ = [[2/7, 1/7], [-3/7, 2/7]]**.\n(2) **det(2A) = 2⁴ × 3 = 48**, fi **det(A⁻¹) = 1/3**.\n(3) Yeroo **rank(A) < rank([A | b])** ta'u!",
+          "am": "✅ (1) det(A) = 7 ⇒ **A⁻¹ = [[2/7, 1/7], [-3/7, 2/7]]**።\n(2) **det(2A) = 2⁴ × 3 = 48** እና **det(A⁻¹) = 1/3**።\n(3) **rank(A) < rank([A | b])** ሲሆን!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

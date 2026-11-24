@@ -1,0 +1,210 @@
+{
+  "chapter": {
+    "chapter_number": 4,
+    "course_code": "MATH 1011-SS",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 4 (Social Science): Introduction to Calculus (Limits, Derivatives & Integrals)",
+      "om": "Boqonnaa 4 (Social Science): Seensa Kaalkulasii (Limits, Derivatives fi Integrals)",
+      "am": "ምዕራፍ 4 (ሶሻል ሳይንስ)፡ የካልኩለስ መግቢያ (Limits, Derivatives እና Integrals)"
+    },
+    "mission": {
+      "en": "Master Limits & One-Sided Limits, Squeeze Theorem & Special Trig Limits (lim (sin ax)/x = a, lim (cos x - 1)/x = 0), Special Euler Limit (lim (1 + a/x)ˣ = eᵃ), Continuity & Intermediate Value Theorem (IVT), Derivatives (Definition, Power/Product/Quotient/Chain Rules, Trig/Exp/Log & Higher Derivatives), Tangent & Normal Lines, Applications of Derivatives (Critical Points, 1st & 2nd Derivative Tests for Max/Min, Business Marginal Cost/Revenue/Profit), and Integrals (Indefinite, Substitution, By Parts, Definite Integrals & Area).",
+      "om": "Limits fi One-Sided Limits, Squeeze Theorem (lim (sin ax)/x = a), Euler Limit (lim (1 + a/x)ˣ = eᵃ), Continuity fi Intermediate Value Theorem (IVT), Derivatives (Power, Product, Quotient, Chain Rule, Tangent & Normal Lines), Applications of Derivatives (Max/Min, Marginal Cost/Revenue/Profit), fi Integrals (Indefinite, Substitution, By Parts, Definite Integrals fi Bal'ina/Area) sirriitti hubadhu.",
+      "am": "ሊሚት (Limits)፣ Squeeze Theorem (lim (sin ax)/x = a)፣ የኦይለር ሊሚት (lim (1 + a/x)ˣ = eᵃ)፣ Continuity እና Intermediate Value Theorem (IVT)፣ ዴሪቬቲቭ (Power, Product, Quotient, Chain Rule, Tangent & Normal Lines)፣ የዴሪቬቲቭ ተግባራዊነት (Max/Min, Marginal Cost/Revenue/Profit) እና ኢንቴግራል (Indefinite, Substitution, By Parts, Definite Integrals እና ስፋት/Area) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 4 is the heaviest chapter in Mathematics for Social Sciences (covering Pages 157–213 of the module)! On the Haramaya University Social Science Final Exam, questions directly test evaluating indeterminate 0/0 limits, trigonometric limits, Euler's eᵃ limit, piecewise continuity, finding equations of tangent and normal lines, the Chain Rule on exponential/logarithmic functions, finding local extrema (maximum profit / minimum cost), and evaluating definite and indefinite integrals!",
+      "om": "Boqonnaan 4 koorsii Mathematics for Social Sciences keessatti boqonnaa isa guddaadha (Fuula 157–213)! Qormaata Final Social Science Yuunivarsiitii Haramaayaa irratti gaaffileen Limits (0/0, sin ax / x, eᵃ), Continuity, Tangent & Normal lines, Chain Rule, Maximum/Minimum, fi Integrals kallattiin gaafatamu!",
+      "am": "ምዕራፍ 4 በMathematics for Social Sciences ውስጥ ትልቁ ምዕራፍ ነው (ገጽ 157–213)! በሐረማያ ዩኒቨርሲቲ የሶሻል ሳይንስ ፋይናል ፈተና ላይ የLimits (0/0, sin ax / x, eᵃ)፣ Continuity፣ Tangent & Normal lines፣ Chain Rule፣ Maximum/Minimum እና Integrals ጥያቄዎች በቀጥታ ይጠየቃሉ!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🎯",
+        "title_en": "1. Limits, One-Sided Limits, Trig Limits (sin ax / x), Euler Limit (eᵃ) & Continuity / IVT",
+        "title_om": "1. Limits, One-Sided Limits, Trig Limits (sin ax / x), Euler Limit (eᵃ) fi Continuity / IVT",
+        "title_am": "1. ሊሚት፣ የአንድ አቅጣጫ ሊሚት፣ ትሪጎኖሜትሪክና የኦይለር ሊሚት (eᵃ) እና Continuity / IVT"
+      },
+      {
+        "icon": "⚡",
+        "title_en": "2. Derivatives: Definition, Differentiation Rules, Chain Rule, Exp/Log & Higher Derivatives",
+        "title_om": "2. Derivatives: Hiika, Seerota Differentiation, Chain Rule, Exp/Log fi Higher Derivatives",
+        "title_am": "2. ዴሪቬቲቭ፦ ትርጉም፣ የዲፈረንሺዬሽን ሕጎች፣ Chain Rule, Exp/Log እና ከፍተኛ ዴሪቬቲቮች"
+      },
+      {
+        "icon": "📈",
+        "title_en": "3. Applications of Derivatives: Tangent/Normal Lines, Extrema (Max/Min) & Marginal Analysis",
+        "title_om": "3. Hojiirra Oolmaa Derivatives: Tangent/Normal Lines, Extrema (Max/Min) fi Marginal Analysis",
+        "title_am": "3. የዴሪቬቲቭ ተግባራዊነት፦ ታንጀንት/ኖርማል መስመሮች፣ Max/Min እና የቢዝነስ ትንተና"
+      },
+      {
+        "icon": "∫",
+        "title_en": "4. Integrals & Applications: Antiderivatives, Substitution, By Parts, Definite Integrals & Area",
+        "title_om": "4. Integrals: Antiderivatives, Substitution, By Parts, Definite Integrals fi Bal'ina (Area)",
+        "title_am": "4. ኢንቴግራል፦ Antiderivatives, Substitution, By Parts, Definite Integrals እና ስፋት (Area)"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (Module Example 4.27 & Exercise 4.1 Q6!)",
+      "question": {
+        "en": "Evaluate the special exponential limit: lim_(x → ∞) (1 - 5/x)ˣ (Module Example 4.27, Page 170).",
+        "om": "Limit addaa kana herregi: lim_(x → ∞) (1 - 5/x)ˣ (Fakkeenya Moojulii 4.27, Fuula 170).",
+        "am": "የሚከተለውን ልዩ ሊሚት አስላ፦ lim_(x → ∞) (1 - 5/x)ˣ (የሞጁሉ ምሳሌ 4.27፣ ገጽ 170)።"
+      },
+      "options": [
+        "A) 1",
+        "B) e⁵",
+        "C) e⁻⁵ = 1 / e⁵",
+        "D) -5e"
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: C (e⁻⁵ = 1 / e⁵)! By the Special Exponential Limit rule on Page 170, for ANY real number a:\n👉 **lim_(x → ±∞) (1 + a/x)ˣ = eᵃ**!\nHere a = -5, so **lim_(x → ∞) (1 - 5/x)ˣ = e⁻⁵ = 1 / e⁵**!",
+        "om": "✅ Deebii Sirrii: C (e⁻⁵ = 1 / e⁵)! Seera Fuula 170 irratti lakkoofsa real a kamiifuu:\n👉 **lim_(x → ±∞) (1 + a/x)ˣ = eᵃ**!\nAsitti a = -5 waan ta'eef, **lim_(x → ∞) (1 - 5/x)ˣ = e⁻⁵ = 1 / e⁵**!",
+        "am": "✅ ትክክለኛ መልስ፡ C (e⁻⁵ = 1 / e⁵)! በገጽ 170 መሠረት ለማንኛውም ሪል ቁጥር a፦\n👉 **lim_(x → ±∞) (1 + a/x)ˣ = eᵃ**!\nእዚህ a = -5 ስለሆነ **lim_(x → ∞) (1 - 5/x)ˣ = e⁻⁵ = 1 / e⁵**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "math_ss_ch4_l1",
+        "title": {
+          "en": "Lesson 1: Limits, Special Trig & Euler Limits, Continuity & Intermediate Value Theorem",
+          "om": "Barnoota 1: Limits, Trig & Euler Limits, Continuity fi Intermediate Value Theorem (IVT)",
+          "am": "ትምህርት 1፡ ሊሚት፣ ልዩ የትሪግና የኦይለር ሊሚቶች፣ Continuity እና Intermediate Value Theorem"
+        },
+        "real_life_hook": {
+          "en": "⚡ 5 Instant Limit Shortcuts From Pages 160–170 of the Module:\n1. **lim_(x → c) f(x) = L exists iff** Left-hand limit = Right-hand limit = L (**lim_(x → c⁻) f(x) = lim_(x → c⁺) f(x) = L**)!\n2. **lim_(x → 0) (sin ax) / x = a** and **lim_(x → 0) (sin ax) / (sin bx) = a / b** (e.g., Ex 4.1 Q3i: lim_(x → 0) (sin 3x)/(sin 4x) = **3/4**!).\n3. **lim_(x → 0) (cos x - 1) / x = 0** and **lim_(x → 0) (tan x) / x = 1**.\n4. **Squeeze Theorem Classic:** **lim_(x → 0) x² sin(1/x) = 0** (since -x² ≤ x² sin(1/x) ≤ x²).\n5. **Special Euler Limits:** **lim_(x → ±∞) (1 + a/x)ˣ = eᵃ**, **lim_(x → ±∞) (1 + 1/x)^(x + c) = e**, and **lim_(t → 0) (1 + t)^(1/t) = e**!",
+          "om": "⚡ Foormulaawwan Limit 5n Sekondii 5 Keessatti (Fuula 160–170):\n1. **lim_(x → c) f(x) = L** kan jiraatu yoo **lim_(x → c⁻) f(x) = lim_(x → c⁺) f(x) = L** ta'e qofa!\n2. **lim_(x → 0) (sin ax) / x = a** fi **lim_(x → 0) (sin ax) / (sin bx) = a / b** (fkn: (sin 3x)/(sin 4x) ➔ **3/4**!).\n3. **lim_(x → 0) (cos x - 1) / x = 0** fi **lim_(x → 0) (tan x) / x = 1**.\n4. **Squeeze Theorem**: **lim_(x → 0) x² sin(1/x) = 0**.\n5. **Euler Limits**: **lim_(x → ±∞) (1 + a/x)ˣ = eᵃ** fi **lim_(t → 0) (1 + t)^(1/t) = e**!",
+          "am": "⚡ 5ቱ ፈጣን የሊሚት ቀመሮች (ገጽ 160–170)፦\n1. **lim_(x → c) f(x) = L** የሚኖረው የግራና የቀኝ ሊሚቶች እኩል ሲሆኑ ብቻ ነው (**lim_(x → c⁻) f(x) = lim_(x → c⁺) f(x) = L**)!\n2. **lim_(x → 0) (sin ax) / x = a** እና **lim_(x → 0) (sin ax) / (sin bx) = a / b** (ምሳሌ፦ (sin 3x)/(sin 4x) ➔ **3/4**!)።\n3. **lim_(x → 0) (cos x - 1) / x = 0** እና **lim_(x → 0) (tan x) / x = 1**።\n4. **Squeeze Theorem**፦ **lim_(x → 0) x² sin(1/x) = 0**።\n5. **የኦይለር ሊሚቶች**፦ **lim_(x → ±∞) (1 + a/x)ˣ = eᵃ** እና **lim_(t → 0) (1 + t)^(1/t) = e**!"
+        },
+        "key_points": [
+          {
+            "badge": "🎯 4.1.1 Evaluating 0/0 Limits, One-Sided Limits & Limits at Infinity",
+            "en": "• **Indeterminate 0/0 Limits (Page 160):**\n  - **Method 1 (Factor & Cancel):** lim_(x → 2) (x² - 4)/(x - 2) = lim_(x → 2) (x + 2) = **4**.\n  - **Method 2 (Multiply by Conjugate for Radicals):** lim_(x → 1) (√x - 1)/(x - 1) = lim_(x → 1) 1/(√x + 1) = **1/2**!\n• **One-Sided Limits & Absolute Value Trap (Example 4.2, Page 161):**\n  - For **f(x) = |x| / x**: When x > 0, f(x) = 1 ⇒ **lim_(x → 0⁺) (|x|/x) = 1**; when x < 0, f(x) = -1 ⇒ **lim_(x → 0⁻) (|x|/x) = -1**. Since 1 ≠ -1, **lim_(x → 0) (|x|/x) does NOT exist**!\n• **Limits at Infinity & Asymptotes (Page 166–169):**\n  - **Vertical Asymptote (x = c):** lim_(x → c⁻) f(x) = ±∞ or lim_(x → c⁺) f(x) = ±∞.\n  - **Horizontal Asymptote (y = L):** lim_(x → +∞) f(x) = L or lim_(x → -∞) f(x) = L (e.g., Example 4.21: lim_(x → ∞) (3x² - x + 1)/(2x² + 5) = **3/2**, so **y = 3/2 is the HA**).\n  - **Oblique Asymptote (y = ax + b):** lim_(x → ±∞) [f(x) - (ax + b)] = 0 (Example 4.24: for f(x) = (4x² + 5x - 1)/(x + 3) = (4x - 7) + 20/(x + 3), VA is **x = -3** and OA is **y = 4x - 7**!).",
+            "om": "• **Limits 0/0 Furmaata**:\n  - **Factoring**: lim_(x → 2) (x² - 4)/(x - 2) = lim_(x → 2) (x + 2) = **4**.\n  - **Conjugate**: lim_(x → 1) (√x - 1)/(x - 1) = lim_(x → 1) 1/(√x + 1) = **1/2**.\n• **Kiyyoo |x| / x (Fuula 161)**: lim_(x → 0⁺) |x|/x = **1**, lim_(x → 0⁻) |x|/x = **-1** ⇒ 1 ≠ -1 waan ta'eef **lim_(x → 0) |x|/x HIN JIRU (does not exist)**!\n• **Limits at Infinity**: lim_(x → ∞) (3x² - x + 1)/(2x² + 5) = **3/2** (HA: y = 3/2).",
+            "am": "• **የ0/0 ሊሚቶችን መፍቻ**፦\n  - **በመበተን (Factoring)**፦ lim_(x → 2) (x² - 4)/(x - 2) = lim_(x → 2) (x + 2) = **4**።\n  - **በConjugate በማባዛት**፦ lim_(x → 1) (√x - 1)/(x - 1) = lim_(x → 1) 1/(√x + 1) = **1/2**።\n• **የ|x| / x ወጥመድ (ገጽ 161)**፦ lim_(x → 0⁺) |x|/x = **1**፣ lim_(x → 0⁻) |x|/x = **-1** ⇒ 1 ≠ -1 ስለሆነ **lim_(x → 0) |x|/x የለም (does not exist)**!\n• **Limits at Infinity**፦ lim_(x → ∞) (3x² - x + 1)/(2x² + 5) = **3/2** (HA: y = 3/2)።"
+          },
+          {
+            "badge": "🔗 4.1.2 Continuity at a Point (3 Conditions) & Intermediate Value Theorem (IVT)",
+            "en": "• **3 Conditions for f to be Continuous at x = c (Definition 4.10, Page 171):**\n  1. **f(c) is defined** (c ∈ Dom(f)).\n  2. **lim_(x → c) f(x) exists** (left-hand limit = right-hand limit).\n  3. **lim_(x → c) f(x) = f(c)**!\n  - All polynomials, rational functions, sin x, cos x, aˣ, eˣ, log_a x, and ln x are continuous on their domains!\n• **Intermediate Value Theorem (IVT — Theorem 4.9 & 4.10, Page 173–174):**\n  - If f is continuous on a closed interval **[a, b]** and L is any number between f(a) and f(b), then there exists at least one **c ∈ [a, b]** such that **f(c) = L**.\n  - **Root Location Corollary (Theorem 4.10):** If f is continuous on **[a, b]** and **f(a) and f(b) have OPPOSITE signs** (f(a) · f(b) < 0), then the equation **f(x) = 0 has at least one root c ∈ (a, b)**!\n  - *Example 4.38 (Page 174):* Show that y = eˣ and y = 3x intersect in [0, 1]: Let f(x) = eˣ - 3x. Since f is continuous on [0, 1] with **f(0) = 1 > 0** and **f(1) = e - 3 ≈ -0.28 < 0**, by IVT there is a root c ∈ (0, 1) where eᶜ = 3c!",
+            "om": "• **Ulaagaalee Continuity 3n Tuqaa x = c Irratti (Fuula 171)**:\n  (1) **f(c)** jiraachuu qaba, (2) **lim_(x → c) f(x)** jiraachuu qaba, (3) **lim_(x → c) f(x) = f(c)** ta'uu qaba!\n• **Intermediate Value Theorem (IVT — Fuula 173–174)**:\n  - Yoo f'n [a, b] irratti continuous ta'ee fi **f(a) fi f(b) mallattoo faallaa qabaatan (f(a)·f(b) < 0)**, a fi b gidduu yoo xiqqaate lakkoofsi c ∈ (a, b) tokko kan **f(c) = 0** taasisu ni jira!",
+            "am": "• **በነጥብ x = c ላይ ቀጣይ (Continuous) የመሆን 3 መስፈርቶች (ገጽ 171)**፦\n  (1) **f(c)** መኖር አለበት፣ (2) **lim_(x → c) f(x)** መኖር አለበት፣ (3) **lim_(x → c) f(x) = f(c)** መሆን አለበት!\n• **Intermediate Value Theorem (IVT — ገጽ 173–174)**፦\n  - f በዝግ ኢንተርቫል [a, b] ላይ Continuous ሆኖ **f(a) እና f(b) ተቃራኒ ምልክት ካላቸው (f(a)·f(b) < 0)**፣ በ(a, b) ውስጥ ቢያንስ አንድ **f(c) = 0** የሚያደርግ ሩት c አለ!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Exercise 4.1 Q3h, Page 175): Evaluate **lim_(x → 0) [sin(2x) · sin(3x)] / x²**:\nSplit the denominator x² into x · x: **[lim_(x → 0) (sin 2x)/x] × [lim_(x → 0) (sin 3x)/x] = 2 × 3 = 6**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 175 Q3h): **lim_(x → 0) [sin(2x) · sin(3x)] / x²** = [(sin 2x)/x] × [(sin 3x)/x] ➔ **2 × 3 = 6**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 175 Q3h)፦ **lim_(x → 0) [sin(2x) · sin(3x)] / x²** = [(sin 2x)/x] × [(sin 3x)/x] ➔ **2 × 3 = 6**!"
+        }
+      },
+      {
+        "lesson_id": "math_ss_ch4_l2",
+        "title": {
+          "en": "Lesson 2: Derivatives (Definition, Rules, Chain Rule, Trig/Exp/Log & Higher Derivatives)",
+          "om": "Barnoota 2: Derivatives (Hiika, Seerota, Chain Rule, Trig/Exp/Log fi Higher Derivatives)",
+          "am": "ትምህርት 2፡ ዴሪቬቲቭ (ትርጉም፣ ሕጎች፣ Chain Rule, Trig/Exp/Log እና ከፍተኛ ዴሪቬቲቮች)"
+        },
+        "real_life_hook": {
+          "en": "⚡ Master Table of Derivatives (Module Pages 178–183): Lock these 10 core derivatives into memory and you can differentiate any function on the Haramaya Final Exam:\n• **(c)' = 0** | **(xⁿ)' = n·xⁿ⁻¹** | **(√x)' = 1 / (2√x)** | **(1/x)' = -1 / x²**\n• **(sin x)' = cos x** | **(cos x)' = -sin x** | **(tan x)' = sec²x** | **(cot x)' = -csc²x**\n• **(sec x)' = sec x tan x** | **(csc x)' = -csc x cot x**\n• **(eˣ)' = eˣ** | **(aˣ)' = aˣ ln a** | **(ln x)' = 1 / x** | **(log_a x)' = 1 / (x ln a)**!",
+          "om": "⚡ Gabatee Foormulaawwan Derivative Ijoo (Fuula 178–183):\n• **(c)' = 0** | **(xⁿ)' = n·xⁿ⁻¹** | **(√x)' = 1 / (2√x)** | **(1/x)' = -1 / x²**\n• **(sin x)' = cos x** | **(cos x)' = -sin x** | **(tan x)' = sec²x** | **(cot x)' = -csc²x**\n• **(sec x)' = sec x tan x** | **(csc x)' = -csc x cot x**\n• **(eˣ)' = eˣ** | **(aˣ)' = aˣ ln a** | **(ln x)' = 1 / x** | **(log_a x)' = 1 / (x ln a)**!",
+          "am": "⚡ ዋና ዋና የዴሪቬቲቭ ቀመሮች ሰንጠረዥ (ገጽ 178–183)፦\n• **(c)' = 0** | **(xⁿ)' = n·xⁿ⁻¹** | **(√x)' = 1 / (2√x)** | **(1/x)' = -1 / x²**\n• **(sin x)' = cos x** | **(cos x)' = -sin x** | **(tan x)' = sec²x** | **(cot x)' = -csc²x**\n• **(sec x)' = sec x tan x** | **(csc x)' = -csc x cot x**\n• **(eˣ)' = eˣ** | **(aˣ)' = aˣ ln a** | **(ln x)' = 1 / x** | **(log_a x)' = 1 / (x ln a)**!"
+        },
+        "key_points": [
+          {
+            "badge": "⚡ 4.2 Definition of Derivative, Product/Quotient/Chain Rules & Higher Derivatives",
+            "en": "• **Definition 4.11 (Limit of the Difference Quotient — Page 177):**\n  **f'(c) = lim_(x → c) [f(x) - f(c)] / (x - c) = lim_(h → 0) [f(c + h) - f(c)] / h**\n  *(Note: If f is differentiable at c, then f is automatically continuous at c—but the converse is FALSE! E.g., f(x) = |x| is continuous at 0, but NOT differentiable at 0 because its left derivative is -1 and right derivative is +1!).*\n• **Core Differentiation Rules (Theorem 4.11, Page 178):**\n  - **Linearity:** (kf)' = k·f' and (f ± g)' = f' ± g'.\n  - **Product Rule:** **(f · g)' = f'g + fg'** (For 3 functions: (fgh)' = f'gh + fg'h + fgh').\n  - **Quotient Rule:** **(f / g)' = (f'g - fg') / g²** (for g(x) ≠ 0).\n  - **The Chain Rule (Composite Functions):**\n    **(g ∘ f)'(x) = [g(f(x))]' = g'(f(x)) · f'(x)**\n    • **[u(x)ⁿ]' = n[u(x)]ⁿ⁻¹ · u'(x)**\n    • **[√u(x)]' = u'(x) / [2√u(x)]**\n    • **[e^(u(x))]' = e^(u(x)) · u'(x)**\n    • **[ln(u(x))]' = u'(x) / u(x)**\n• **Higher Derivatives (Page 183–184):**\n  - Second derivative: **f''(x) = d²f / dx² = [f'(x)]'**.\n  - Third derivative: **f'''(x) = d³f / dx³ = [f''(x)]'**.\n  - *Example 4.59d (Page 184):* For **g(x) = ln(3x)**, by Chain Rule **g'(x) = 3 / (3x) = 1 / x**, **g''(x) = -1 / x²**, and **g'''(x) = 2 / x³**!",
+            "om": "• **Hiika Derivative (Fuula 177)**: **f'(c) = lim_(h → 0) [f(c + h) - f(c)] / h**.\n  - ⚠️ Kiyyoo: Differentiable ⇒ Continuous (yeroo hunda dhugaadha!); garuu Continuous ⇒ Differentiable **SOBA** (fkn: f(x) = |x| tuqaa x = 0 irratti continuous dha garuu differentiable MITI!).\n• **Product Rule**: **(fg)' = f'g + fg'**\n• **Quotient Rule**: **(f/g)' = (f'g - fg') / g²**\n• **Chain Rule**: **[g(f(x))]' = g'(f(x)) · f'(x)**\n  - **[e^(u(x))]' = u'(x) · e^(u(x))** | **[ln(u(x))]' = u'(x) / u(x)**!",
+            "am": "• **የዴሪቬቲቭ ትርጉም (ገጽ 177)**፦ **f'(c) = lim_(h → 0) [f(c + h) - f(c)] / h**።\n  - ⚠️ ወጥመድ፦ Differentiable ከሆነ ምንጊዜም Continuous ነው! ነገር ግን Continuous መሆኑ Differentiable መሆኑን አያረጋግጥም (ለምሳሌ፦ f(x) = |x| በx = 0 ላይ Continuous ቢሆንም Differentiable ግን አይደለም!)።\n• **Product Rule**፦ **(fg)' = f'g + fg'**\n• **Quotient Rule**፦ **(f/g)' = (f'g - fg') / g²**\n• **Chain Rule**፦ **[g(f(x))]' = g'(f(x)) · f'(x)**\n  - **[e^(u(x))]' = u'(x) · e^(u(x))** | **[ln(u(x))]' = u'(x) / u(x)**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Exercise 4.2 Q5j, Page 185): Differentiate **g(x) = ln(ln x)**:\nBy the Chain Rule with outer function ln(u) and inner function u = ln x:\n**g'(x) = (1 / u) · u' = (1 / ln x) · (1 / x) = 1 / (x ln x)**!",
+          "om": "🦅 Furtuu Qormaataa (Fuula 185 Q5j): Derivative **g(x) = ln(ln x)** eenyu? Chain Rule'dhaan: **g'(x) = (1 / ln x) · (1 / x) = 1 / (x ln x)**!",
+          "am": "🦅 የፈተና ቁልፍ (ገጽ 185 Q5j)፦ የ**g(x) = ln(ln x)** ዴሪቬቲቭ ማን ነው? በChain Rule መሠረት፦ **g'(x) = (1 / ln x) · (1 / x) = 1 / (x ln x)**!"
+        }
+      },
+      {
+        "lesson_id": "math_ss_ch4_l3",
+        "title": {
+          "en": "Lesson 3: Applications of Derivatives (Tangent/Normal Lines, Extrema & Business Marginal Analysis)",
+          "om": "Barnoota 3: Hojiirra Oolmaa Derivatives (Tangent/Normal Lines, Max/Min fi Marginal Analysis)",
+          "am": "ትምህርት 3፡ የዴሪቬቲቭ ተግባራዊነት (ታንጀንት/ኖርማል መስመሮች፣ Max/Min እና የቢዝነስ ትንተና)"
+        },
+        "real_life_hook": {
+          "en": "💰 Marginal Cost, Marginal Revenue & Maximum Profit for Business/Economics Students: In Social Science & Economics:\n• **Marginal Cost** = **C'(x)** | **Marginal Revenue** = **R'(x)** | **Marginal Profit** = **P'(x) = R'(x) - C'(x)**!\n• When is Profit P(x) = R(x) - C(x) **MAXIMIZED**? At the critical production level x where **P'(x) = 0 ⇔ R'(x) = C'(x) (Marginal Revenue = Marginal Cost)** and **P''(x) < 0**!",
+          "om": "💰 Marginal Cost, Marginal Revenue fi Maximum Profit (Barattoota Economics & Business'f):\n• **Marginal Cost = C'(x)** | **Marginal Revenue = R'(x)** | **Marginal Profit = P'(x) = R'(x) - C'(x)**!\n• Bu'aan (Profit) P(x) = R(x) - C(x) yoom **OL-AANAA (Maximum)** ta'a? Yeroo **P'(x) = 0 ⇔ R'(x) = C'(x)** (Marginal Revenue = Marginal Cost) fi **P''(x) < 0** ta'u!",
+          "am": "💰 ለኢኮኖሚክስና ቢዝነስ ተማሪዎች፦ Marginal Cost, Marginal Revenue እና Maximum Profit፦\n• **Marginal Cost = C'(x)** | **Marginal Revenue = R'(x)** | **Marginal Profit = P'(x) = R'(x) - C'(x)**!\n• ትርፍ (Profit) P(x) = R(x) - C(x) መቼ **ከፍተኛ (Maximum)** ይሆናል? **P'(x) = 0 ⇔ R'(x) = C'(x)** (Marginal Revenue = Marginal Cost) እና **P''(x) < 0** ሲሆን!"
+        },
+        "key_points": [
+          {
+            "badge": "📏 Tangent & Normal Lines + 4.3 Increasing/Decreasing & Local Extrema (Max/Min)",
+            "en": "• **Equations of Tangent and Normal Lines to y = f(x) at Point (c, f(c)) (Page 180–181):**\n  1. **Slope of Tangent Line (T):** **m_T = f'(c)** ⇒ Equation: **y - f(c) = f'(c)(x - c)**.\n  2. **Slope of Normal Line (N ⊥ T):** **m_N = -1 / f'(c)** (for f'(c) ≠ 0) ⇒ Equation: **y - f(c) = [-1 / f'(c)](x - c)**.\n  - *Example (Exercise 4.2 Q2a):* For f(x) = x² + x - 1 at (2, 5): f'(x) = 2x + 1 ⇒ **m_T = f'(2) = 5** and **m_N = -1/5**. Tangent line: y - 5 = 5(x - 2) ⇒ **y = 5x - 5**; Normal line: **y - 5 = -(1/5)(x - 2)**!\n• **4.3 Monotonicity, Critical Numbers & Extrema Tests (Page 185+):**\n  - **Critical Number (c):** A number c in the domain of f where **f'(c) = 0 OR f'(c) does not exist**.\n  - **Monotonicity (Sign of f'(x)):**\n    • If **f'(x) > 0** on an interval, f is **strictly INCREASING** on that interval.\n    • If **f'(x) < 0** on an interval, f is **strictly DECREASING** on that interval.\n  - **First Derivative Test at a Critical Point c:**\n    • If f'(x) changes from **+ to -** at c ⇒ f(c) is a **Local (Relative) MAXIMUM**.\n    • If f'(x) changes from **- to +** at c ⇒ f(c) is a **Local (Relative) MINIMUM**.\n  - **Second Derivative Test at a Critical Point c (where f'(c) = 0):**\n    • If **f''(c) < 0** (concave down) ⇒ f(c) is a **Local MAXIMUM**!\n    • If **f''(c) > 0** (concave up) ⇒ f(c) is a **Local MINIMUM**!\n    • If **f''(c) = 0** ⇒ Test is inconclusive (use First Derivative Test). *(Point where concavity changes is an **Inflection Point**!).*\n  - **Absolute (Global) Max/Min on a Closed Interval [a, b]:** Evaluate f(x) at all **critical numbers in (a, b)** AND at the **endpoints x = a and x = b**; the largest value is the Absolute Maximum, and the smallest is the Absolute Minimum!",
+            "om": "• **Tangent Line vs. Normal Line Tuqaa (c, f(c)) Irratti (Fuula 180–181)**:\n  - **Tangent Line**: Slope **m_T = f'(c)** ➔ **y - f(c) = f'(c)(x - c)**.\n  - **Normal Line**: Slope **m_N = -1 / f'(c)** ➔ **y - f(c) = [-1 / f'(c)](x - c)**.\n• **Critical Points, Increasing/Decreasing & Max/Min Tests (Fuula 185+)**:\n  - **Critical Point c**: Tuqaa **f'(c) = 0** ykn **f'(c) hin jirre**.\n  - **f'(x) > 0** ➔ **Increasing** | **f'(x) < 0** ➔ **Decreasing**.\n  - **First Derivative Test**: f'(x) mallattoo **+ irraa gara -** yoo jijjiire = **Local Maximum**; **- irraa gara +** yoo jijjiire = **Local Minimum**.\n  - **Second Derivative Test (yeroo f'(c) = 0)**:\n    • **f''(c) < 0** ➔ **Local MAXIMUM**!\n    • **f''(c) > 0** ➔ **Local MINIMUM**!",
+            "am": "• **የታንጀንት (Tangent) እና የኖርማል (Normal) መስመሮች በነጥብ (c, f(c)) ላይ (ገጽ 180–181)**፦\n  - **Tangent Line**፦ ስሎፕ **m_T = f'(c)** ➔ **y - f(c) = f'(c)(x - c)**።\n  - **Normal Line**፦ ስሎፕ **m_N = -1 / f'(c)** ➔ **y - f(c) = [-1 / f'(c)](x - c)**።\n• **Critical Points, Increasing/Decreasing እና የMax/Min መለኪያዎች (ገጽ 185+)**፦\n  - **Critical Point c**፦ **f'(c) = 0** ወይም **f'(c) የሌለበት** ነጥብ።\n  - **f'(x) > 0** ➔ **Increasing (ይጨምራል)** | **f'(x) < 0** ➔ **Decreasing (ይቀንሳል)**።\n  - **First Derivative Test**፦ የf'(x) ምልክት **ከ+ ወደ -** ሲቀየር = **Local Maximum**፤ **ከ- ወደ +** ሲቀየር = **Local Minimum**።\n  - **Second Derivative Test (ለf'(c) = 0)**፦\n    • **f''(c) < 0** ➔ **Local MAXIMUM**!\n    • **f''(c) > 0** ➔ **Local MINIMUM**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key (Module Page 71 Revenue Model): A calculator company has demand price **p = 80 - x²** and revenue **R(x) = x·p = 80x - x³** (x in millions). At what sales level x > 0 is Revenue maximized?\nSet **R'(x) = 80 - 3x² = 0 ⇒ x² = 80/3 ⇒ x = √(80/3)** (since R''(x) = -6x < 0 for x > 0, it is a maximum)!",
+          "om": "🦅 Furtuu Qormaataa: Galii **R(x) = 80x - x³** ol-aanaa (maximum) gochuuf: **R'(x) = 80 - 3x² = 0 ⇒ x = √(80/3)**!",
+          "am": "🦅 የፈተና ቁልፍ፦ ገቢውን **R(x) = 80x - x³** ከፍተኛ (maximum) ለማድረግ፦ **R'(x) = 80 - 3x² = 0 ⇒ x = √(80/3)**!"
+        }
+      },
+      {
+        "lesson_id": "math_ss_ch4_l4",
+        "title": {
+          "en": "Lesson 4: Integrals & Applications (Indefinite, Substitution, By Parts, Definite Integrals & Area)",
+          "om": "Barnoota 4: Integrals (Indefinite, Substitution, By Parts, Definite Integrals fi Bal'ina/Area)",
+          "am": "ትምህርት 4፡ ኢንቴግራል (Indefinite, Substitution, By Parts, Definite Integrals እና ስፋት/Area)"
+        },
+        "real_life_hook": {
+          "en": "∫ Integration Is Reverse Differentiation! (Module Section 4.4, Pages 197–212):\n• If F'(x) = f(x), then **∫ f(x) dx = F(x) + C**!\n• And by the **Fundamental Theorem of Calculus**, the **Definite Integral** from x = a to x = b is:\n  **∫_a^b f(x) dx = [F(x)]_a^b = F(b) - F(a)**!",
+          "om": "∫ Integration Faallaa Differentiation Ti! (Kutaa 4.4, Fuula 197–212):\n• Yoo F'(x) = f(x) ta'e, **∫ f(x) dx = F(x) + C**!\n• **Fundamental Theorem of Calculus**: **∫_a^b f(x) dx = F(b) - F(a)**!",
+          "am": "∫ ኢንቴግሬሽን የዲፈረንሺዬሽን ተቃራኒ ነው! (ክፍል 4.4፣ ገጽ 197–212)፦\n• F'(x) = f(x) ከሆነ **∫ f(x) dx = F(x) + C**!\n• **Fundamental Theorem of Calculus**፦ **∫_a^b f(x) dx = F(b) - F(a)**!"
+        },
+        "key_points": [
+          {
+            "badge": "∫ 4.4 Indefinite Integrals, 3 Integration Techniques, Definite Integrals & Area",
+            "en": "• **Core Antiderivative / Indefinite Integral Formulas (Don't forget + C!):**\n  1. **Power Rule (for n ≠ -1):** **∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C**\n  2. **Reciprocal (n = -1):** **∫ (1 / x) dx = ln|x| + C**\n  3. **Exponential:** **∫ eˣ dx = eˣ + C** | **∫ e^(ax) dx = (1/a)e^(ax) + C** | **∫ aˣ dx = aˣ / (ln a) + C**\n  4. **Trigonometric:** **∫ cos x dx = sin x + C** | **∫ sin x dx = -cos x + C** | **∫ sec²x dx = tan x + C** | **∫ csc²x dx = -cot x + C**.\n• **3 Core Techniques of Integration:**\n  1. **u-Substitution (Reverse Chain Rule):** **∫ f(g(x)) · g'(x) dx = ∫ f(u) du** (where u = g(x), du = g'(x) dx).\n     - *Example:* ∫ 2x·e^(x²) dx: Let u = x² ⇒ du = 2x dx ⇒ ∫ eᵘ du = **e^(x²) + C**!\n     - *Logarithmic Shortcut:* **∫ [g'(x) / g(x)] dx = ln|g(x)| + C** (e.g., ∫ 2x/(x² + 1) dx = **ln(x² + 1) + C**!).\n  2. **Integration by Parts (Reverse Product Rule):**\n     **∫ u dv = u·v - ∫ v du**\n     *(Choose **u** using **LIATE**: **L**ogarithmic, **I**nverse trig, **A**lgebraic/polynomial, **T**rigonometric, **E**xponential!)*\n     - *Example:* ∫ x·eˣ dx: Let u = x (du = dx) and dv = eˣ dx (v = eˣ) ⇒ **x·eˣ - ∫ eˣ dx = x·eˣ - eˣ + C = eˣ(x - 1) + C**!\n  3. **Integration by Partial Fractions:** For rational functions P(x)/Q(x) where deg(P) < deg(Q), factor Q(x) = (x - a)(x - b) and split into **A/(x - a) + B/(x - b)**.\n• **Definite Integrals & Area Between Curves:**\n  - **Fundamental Theorem of Calculus:** **∫_a^b f(x) dx = F(b) - F(a)** (Note: ∫_a^a f(x) dx = 0, and ∫_b^a f(x) dx = -∫_a^b f(x) dx).\n  - **Area Bounded by y = f(x) ≥ 0 and the x-axis on [a, b]:** **Area = ∫_a^b f(x) dx**.\n  - **Area Between Two Curves y = f(x) (top) and y = g(x) (bottom) on [a, b]:** **Area = ∫_a^b [f(x) - g(x)] dx**!",
+            "om": "• **Foormulaawwan Integral Ijoo (+ C hin irraanfatin!)**:\n  - **∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C (n ≠ -1)** | **∫ (1/x) dx = ln|x| + C**\n  - **∫ e^(ax) dx = (1/a)e^(ax) + C** | **∫ cos x dx = sin x + C** | **∫ sin x dx = -cos x + C**.\n• **Maloota Integration 3n**:\n  1. **u-Substitution**: **∫ [g'(x) / g(x)] dx = ln|g(x)| + C** (fkn: ∫ 2x/(x²+1) dx = ln(x²+1) + C).\n  2. **Integration by Parts**: **∫ u dv = u·v - ∫ v du** (fkn: **∫ x·eˣ dx = x·eˣ - eˣ + C**).\n  3. **Partial Fractions**: 1/[(x-a)(x-b)] = A/(x-a) + B/(x-b).\n• **Definite Integral & Area**: **∫_a^b f(x) dx = F(b) - F(a)**; Bal'ina (Area) sararoota lama gidduu: **Area = ∫_a^b [f_top(x) - g_bottom(x)] dx**!",
+            "am": "• **ዋና ዋና የኢንቴግራል ቀመሮች (+ C አትርሳ!)**፦\n  - **∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C (n ≠ -1)** | **∫ (1/x) dx = ln|x| + C**\n  - **∫ e^(ax) dx = (1/a)e^(ax) + C** | **∫ cos x dx = sin x + C** | **∫ sin x dx = -cos x + C**።\n• **3ቱ የኢንቴግሬሽን ዘዴዎች**፦\n  1. **u-Substitution**፦ **∫ [g'(x) / g(x)] dx = ln|g(x)| + C** (ምሳሌ፦ ∫ 2x/(x²+1) dx = ln(x²+1) + C)።\n  2. **Integration by Parts**፦ **∫ u dv = u·v - ∫ v du** (ምሳሌ፦ **∫ x·eˣ dx = x·eˣ - eˣ + C**)።\n  3. **Partial Fractions**፦ 1/[(x-a)(x-b)] = A/(x-a) + B/(x-b)።\n• **Definite Integral እና ስፋት (Area)**፦ **∫_a^b f(x) dx = F(b) - F(a)**፤ በሁለት መስመሮች መካከል ያለ ስፋት፦ **Area = ∫_a^b [f_top(x) - g_bottom(x)] dx**!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What is the area of the region bounded by **y = x²** and **y = x**?\n1. Find intersection points: x² = x ⇒ x(x - 1) = 0 ⇒ **x = 0 and x = 1**.\n2. On [0, 1], **y = x** is on top of **y = x²**.\n3. **Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/2 - 1/3 = 1/6**!",
+          "om": "🦅 Furtuu Qormaataa: Bal'ina (Area) **y = x** fi **y = x²** gidduu jiru barbaadi: Tuqaa wal-qaxxaamuraa: x = 0 fi x = 1 ➔ **Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/2 - 1/3 = 1/6**!",
+          "am": "🦅 የፈተና ቁልፍ፦ በ**y = x** እና **y = x²** መካከል የተከበበውን ስፋት (Area) ፈልግ፦ የመገናኛ ነጥቦች x = 0 እና x = 1 ➔ **Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/2 - 1/3 = 1/6**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "math_ss_ch4_m1",
+        "claim": {
+          "en": "Myth #1: 'If a function f is continuous at x = c, then f is always differentiable at x = c.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Fankishiniin f tuqaa x = c irratti continuous yoo ta'e, yeroo hunda x = c irratti differentiable dha.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'አንድ ፈንክሽን f በነጥብ x = c ላይ ቀጣይ (continuous) ከሆነ፣ ምንጊዜም በx = c ላይ Differentiable ነው።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Differentiability implies continuity, **but Continuity does NOT imply differentiability!** Counterexample: **f(x) = |x|** is continuous at x = 0, but has a sharp corner at (0, 0) where the left derivative is -1 and the right derivative is +1, so **f'(0) does not exist**!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Differentiable ⇒ Continuous dhugaadha, garuu **Continuous ⇒ Differentiable SOBA**! Fakkeenya: **f(x) = |x|** tuqaa x = 0 irratti continuous dha, garuu f'(0) hin jiru!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ Differentiable ከሆነ Continuous ነው፤ ነገር ግን **Continuous መሆኑ Differentiable መሆኑን አያረጋግጥም**! ምሳሌ፦ **f(x) = |x|** በx = 0 ላይ Continuous ቢሆንም f'(0) ግን የለም!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Trig Limit, Tangent Line & Definite Integral",
+        "prompt": {
+          "en": "(1) Evaluate lim_(x → 0) (sin 5x) / x. (2) Find the slope of the tangent line to f(x) = 3x² + 5 at x = 1. (3) Evaluate ∫₀¹ (3x² + 2x) dx.",
+          "om": "(1) lim_(x → 0) (sin 5x) / x herregi. (2) Slope sarara tangent f(x) = 3x² + 5 tuqaa x = 1 irratti barbaadi. (3) ∫₀¹ (3x² + 2x) dx herregi.",
+          "am": "(1) lim_(x → 0) (sin 5x) / x አስላ። (2) ለf(x) = 3x² + 5 በx = 1 ላይ የታንጀንት መስመሩን ስሎፕ ፈልግ። (3) ∫₀¹ (3x² + 2x) dx አስላ።"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **5**.\n(2) f'(x) = 6x ⇒ **f'(1) = 6**.\n(3) **[x³ + x²]₀¹ = (1 + 1) - 0 = 2**!",
+          "om": "✅ (1) **5**.\n(2) f'(x) = 6x ⇒ **f'(1) = 6**.\n(3) **[x³ + x²]₀¹ = 2**!",
+          "am": "✅ (1) **5**።\n(2) f'(x) = 6x ⇒ **f'(1) = 6**።\n(3) **[x³ + x²]₀¹ = 2**!"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "chapter": {
+    "chapter_number": 5,
+    "course_code": "GEES 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 5: The Climate of Ethiopia and the Horn",
+      "om": "Boqonnaa 5: Qilleensa Baramaa Itoophiyaa fi Gaafa Afrikaa (Climate)",
+      "am": "ምዕራፍ 5፡ የኢትዮጵያና የአፍሪካ ቀንድ የአየር ንብረት (Climate)"
+    },
+    "mission": {
+      "en": "Master Weather vs. Climate, Elements vs. Controls of Weather & Climate, Equinoxes (March 21, Sept 23) & Solstices (June 21, Dec 22), the 3 Lapse Rates (Dry Adiabatic 10°C/km, Wet Adiabatic 5°C/km, Environmental 6.5°C/km), ITCZ Seasonal Shifts & 4 Rainfall Regions, the 5 Agro-Ecological Zones (Bereha, Kolla [52.94%], Weyna Dega [26.75%], Dega, Wurch), and Climate Change Causes & Response Mechanisms (Mitigation vs. Adaptation).",
+      "om": "Garaagarummaa Weather fi Climate, Elements fi Controls, Equinoxes fi Solstices, Lapse Rates 3n (Dry Adiabatic 10°C/km, Wet Adiabatic 5°C/km, Environmental 6.5°C/km), Sochii ITCZ fi Naannolee Roobaa 4n, Agro-Ecological Zones 5n (Bereha, Kolla [52.94%], Weyna Dega [26.75%], Dega, Wurch), fi Jijjiirama Qilleensaa (Mitigation vs. Adaptation) sirriitti hubadhu.",
+      "am": "የአየር ሁኔታና የአየር ንብረት ልዩነትን (Weather vs. Climate)፣ Elements እና Controls፣ Equinoxes እና Solstices፣ 3ቱን የሙቀት መቀነሻ ምጣኔዎች (Lapse Rates፦ 10°C፣ 5°C እና 6.5°C)፣ የITCZ እንቅስቃሴና 4ቱን የዝናብ ክልሎች፣ 5ቱን የአግሮ-ኢኮሎጂ ክልሎች (በረሃ፣ ቆላ [52.94%]፣ ወይና ደጋ [26.75%]፣ ደጋ፣ ውርጭ) እና የአየር ንብረት ለውጥ መፍትሔዎችን (Mitigation vs. Adaptation) በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "The climate of Ethiopia is mainly controlled by the seasonal migration of the Intertropical Convergence Zone (ITCZ) and the complex topography (altitude) of the country. Chapter 5 is a goldmine of Haramaya Final Exam and COC Entrance questions—especially the 3 Lapse Rates, the winds bringing summer vs. spring/autumn vs. winter rain, the 5 Agro-Ecological Zones table, and Mitigation vs. Adaptation!",
+      "om": "Qilleensi baramaa Itoophiyaa irra caalaatti sochii waqtii Intertropical Convergence Zone (ITCZ) fi teessuma lafaa (ol-ka'iinsa / altitude) biyyattiitiin to'atama. Boqonnaan 5 qormaata Final fi COC Yuunivarsiitii Haramaayaa irratti gaaffilee hedduu qaba!",
+      "am": "የኢትዮጵያ የአየር ንብረት በዋናነት የሚቆጣጠረው በIntertropical Convergence Zone (ITCZ) ወቅታዊ እንቅስቃሴ እና በአገሪቱ ውስብስብ መልክዓ ምድር (ከፍታ/altitude) ነው። ምዕራፍ 5 በሐረማያ ፋይናል እና COC ፈተናዎች ላይ በብዛት የሚጠየቅ ወሳኝ ምዕራፍ ነው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "☀️",
+        "title_en": "1. Weather vs. Climate, Elements vs. Controls, Equinoxes/Solstices & The 3 Lapse Rates",
+        "title_om": "1. Weather vs. Climate, Controls, Equinoxes/Solstices fi Lapse Rates 3n",
+        "title_am": "1. የአየር ሁኔታና ንብረት፣ ተቆጣጣሪዎች፣ Equinoxes/Solstices እና 3ቱ Lapse Rates"
+      },
+      {
+        "icon": "🌧️",
+        "title_en": "2. Spatiotemporal Temperature, ITCZ Shifts, 4 Seasons & 4 Rainfall Regions",
+        "title_om": "2. Faca'iinsa Ho'aa, Sochii ITCZ, Waqtiiwwan 4n fi Naannolee Roobaa 4n",
+        "title_am": "2. የሙቀት ስርጭት፣ የITCZ እንቅስቃሴ፣ 4ቱ ወቅቶች እና 4ቱ የዝናብ ክልሎች"
+      },
+      {
+        "icon": "🌾",
+        "title_en": "3. The 5 Traditional Agro-Ecological Zones (Wurch, Dega, Weyna Dega, Kolla, Bereha)",
+        "title_om": "3. Naannolee Qilleensaa (Agro-Ecological Zones) 5n: Wurch, Dega, Weyna Dega, Kolla, Bereha",
+        "title_am": "3. 5ቱ ባህላዊ የአየር ንብረት ክልሎች (ውርጭ፣ ደጋ፣ ወይና ደጋ፣ ቆላ፣ በረሃ)"
+      },
+      {
+        "icon": "🌍",
+        "title_en": "4. Climate Change Trends in Ethiopia, Causes, Consequences & Mitigation vs. Adaptation",
+        "title_om": "4. Jijjiirama Qilleensaa Itoophiyaa, Sababoota, Miidhaa fi Mitigation vs. Adaptation",
+        "title_am": "4. የአየር ንብረት ለውጥ በኢትዮጵያ፣ መንስኤዎች፣ ውጤቶች እና Mitigation vs. Adaptation"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final & COC Entrance Classic!)",
+      "question": {
+        "en": "Compare the three types of lapse rates in the troposphere (Dry Adiabatic, Wet Adiabatic, and Environmental/Atmospheric Lapse Rate). What are their exact cooling rates per 1,000 meters of ascent?",
+        "om": "Gosoota lapse rate sadeen (Dry Adiabatic, Wet Adiabatic, fi Environmental Lapse Rate) walbira qabi. Ol-ka'iinsa meetira 1,000 (1 km)tti hammam qabbanaa'u?",
+        "am": "ሦስቱን የLapse Rate ዓይነቶች (Dry Adiabatic, Wet Adiabatic እና Environmental Lapse Rate) አነጻጽር። በየ1,000 ሜትር (1 ኪ.ሜ) ከፍታ መጨመር የሙቀት መቀነሻ ምጣኔያቸው ስንት ነው?"
+      },
+      "options": [
+        "A) Dry Adiabatic = 5°C, Wet Adiabatic = 10°C, Environmental = 6.5°C",
+        "B) Dry Adiabatic = 10°C, Wet Adiabatic = 5°C, Environmental = 6.5°C",
+        "C) Dry Adiabatic = 6.5°C, Wet Adiabatic = 10°C, Environmental = 5°C",
+        "D) All three cool at exactly 6.5°C per 1,000 meters."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! On Module Pages 55–56:\n• **Dry Adiabatic Lapse Rate** (unsaturated air, RH < 100%): **10°C per 1,000m**.\n• **Wet (Moist) Adiabatic Lapse Rate** (saturated/precipitating air, cools slower because condensation releases latent heat): **5°C per 1,000m**.\n• **Environmental / Normal Atmospheric Lapse Rate** (actual observed change with altitude): **6.5°C per 1,000m**!",
+        "om": "✅ Deebii Sirrii: B! Fuula 55–56 moojulii irratti:\n• **Dry Adiabatic Lapse Rate** (qilleensa gogaa / unsaturated): **10°C / 1,000m**.\n• **Wet Adiabatic Lapse Rate** (qilleensa jiidhaa / saturated): **5°C / 1,000m**.\n• **Environmental / Normal Lapse Rate**: **6.5°C / 1,000m**!",
+        "am": "✅ ትክክለኛ መልስ፡ B! በሞጁሉ ገጽ 55–56 መሠረት፦\n• **Dry Adiabatic Lapse Rate** (ያልረጠበ አየር / unsaturated)፦ **10°C በየ1,000 ሜትሩ**።\n• **Wet Adiabatic Lapse Rate** (የረጠበ አየር / saturated)፦ **5°C በየ1,000 ሜትሩ**።\n• **Environmental / Normal Lapse Rate**፦ **6.5°C በየ1,000 ሜትሩ**!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch5_l1",
+        "title": {
+          "en": "Lesson 1: Weather vs. Climate, Controls, Equinoxes/Solstices & The 3 Lapse Rates",
+          "om": "Barnoota 1: Weather vs. Climate, To'attoota, Equinoxes/Solstices fi Lapse Rates 3n",
+          "am": "ትምህርት 1፡ የአየር ሁኔታና ንብረት፣ ተቆጣጣሪዎች፣ Equinoxes/Solstices እና 3ቱ Lapse Rates"
+        },
+        "real_life_hook": {
+          "en": "🏔️ Calculating Mountain Temperature Using Normal Lapse Rate: If the temperature at sea level (0m) is 30°C, what is the expected temperature at a highland town at 2,000m using the normal environmental lapse rate of **6.5°C per 1,000m**? For 2,000m (2 km), temperature drops by $2 \\times 6.5^\\circ\\text{C} = 13^\\circ\\text{C}$, so $30^\\circ\\text{C} - 13^\\circ\\text{C} = 17^\\circ\\text{C}$!",
+          "om": "🏔️ Herrega Ho'aa (Normal Lapse Rate = 6.5°C / 1,000m): Sadarkaa galaanaa (0m) irratti ho'i 30°C yoo ta'e, magaalaa ol-ka'iinsa 2,000m (2 km) irra jirtu keessatti ho'i meeqa ta'a? $2 \\times 6.5^\\circ\\text{C} = 13^\\circ\\text{C}$ hir'ata; kanaafuu $30^\\circ\\text{C} - 13^\\circ\\text{C} = 17^\\circ\\text{C}$ ta'a!",
+          "am": "🏔️ የሙቀት ስሌት (Normal Lapse Rate = 6.5°C / 1,000m)፦ በባሕር ወለል (0m) ሙቀቱ 30°C ቢሆን፣ በ2,000 ሜትር (2 ኪ.ሜ) ከፍታ ላይ ባለች ከተማ ሙቀቱ ስንት ይሆናል? $2 \\times 6.5^\\circ\\text{C} = 13^\\circ\\text{C}$ ይቀንሳል፤ ስለዚህ $30^\\circ\\text{C} - 13^\\circ\\text{C} = 17^\\circ\\text{C}$ ይሆናል!"
+        },
+        "key_points": [
+          {
+            "badge": "☀️ 5.1–5.2 Weather vs. Climate, Elements vs. Controls & Latitudinal Effects",
+            "en": "• Weather vs. Climate:\n  - **Weather:** Instantaneous or current state of the atmosphere (temperature, pressure, humidity, wind, cloudiness, precipitation) taking place in the **troposphere**.\n  - **Climate:** Composite state of the atmosphere over long time periods (**decades and more**, typically 30+ years), taking into account extremes and variations.\n• Two Main Controls of Ethiopian Climate: (1) Seasonal migration of the **Intertropical Convergence Zone (ITCZ)** and (2) Complex **Topography (Altitude)**.\n• Elements vs. Controls (Table 5.1, Page 52):\n  - **Elements:** Temperature, Precipitation & humidity, Winds & air pressure.\n  - **Controls:** Latitude/angle of the Sun, Land and water distribution, Winds and air pressure (Note: Winds & air pressure is BOTH an element and a control!), Altitude and mountain barriers, Ocean currents.\n• 3 Effects of Ethiopia's Latitudinal Location (Page 53):\n  1. High average temperatures.\n  2. **High daily range** and **small annual range** of temperature.\n  3. No significant variation in length of day and night between summer and winter.",
+            "om": "• **Weather** (Haala qilleensaa battalaa/guyyaa — troposphere keessatti) vs. **Climate** (Qilleensa baramaa waggoota kurnan hedduu / decades).\n• To'attoota Ijoo Qilleensa Itoophiyaa 2n: **ITCZ** fi **Topography (Altitude)**.\n• **Winds and air pressure** lachuu (**Element** fi **Control**) ta'ee tajaajila!\n• Bu'aa Latitude Itoophiyaa 3n: (1) Ho'a giddu-galeessaa olaanaa, (2) **Garaagarummaa ho'a guyyaa GUDDAA (high daily range)** fi **garaagarummaa waggaa XIQQAA (small annual range)**, (3) Dheerinni guyyaa fialkanii waqtii Bonaa fi Gannaa garaagarummaa guddaa hin qabu.",
+            "am": "• **Weather (የአየር ሁኔታ)**፦ በትሮፖስፌር (troposphere) ውስጥ የሚከሰት ወቅታዊ/ዕለታዊ የአየር ሁኔታ ሲሆን፣ **Climate (የአየር ንብረት)** ግን ለአሥርተ ዓመታት (decades) የተመዘገበ አማካይ የአየር ሁኔታ ነው።\n• የኢትዮጵያ የአየር ንብረት 2 ዋና ተቆጣጣሪዎች፦ **ITCZ** እና **ከፍታ (Topography/Altitude)**።\n• የኢትዮጵያ ኬክሮሳዊ መገኛ 3 ውጤቶች፦ (1) ከፍተኛ አማካይ ሙቀት፣ (2) **ከፍተኛ የዕለት የሙቀት ልዩነት (high daily range)** እና **አነስተኛ ዓመታዊ የሙቀት ልዩነት (small annual range)**፣ (3) በበጋና በክረምት መካከል የቀንና የሌሊት ርዝመት ብዙ አይለያይም።"
+          },
+          {
+            "badge": "🌍 Inclination of Earth's Axis (66½° / 23½°), Equinoxes/Solstices & The 3 Lapse Rates",
+            "en": "• Inclination of Earth's Axis: Tilted at **66½°** with the orbital plane, or **23½°** from the perpendicular to the ecliptic plane.\n• Two Equinoxes (Sun directly overhead at the Equator [0°] — equal day and night):\n  1. **Vernal (Spring) Equinox — March 21:** Sun's vertical rays cross the Equator moving **northward**.\n  2. **Autumn Equinox — September 23:** Sun's vertical rays cross the Equator moving **southward**.\n• Two Solstices (Unequal day and night):\n  1. **Summer Solstice — June 21:** Sun is directly overhead at **23½°N (Tropic of Cancer)**; longest daylight of the year in the Northern Hemisphere.\n  2. **Winter Solstice — December 22:** Sun is directly overhead at **23½°S (Tropic of Capricorn)**; shortest daylight and longest night in the Northern Hemisphere.\n• The 3 Lapse Rates in the Troposphere (Page 55–56):\n  1. **Dry Adiabatic Lapse Rate (10°C / 1,000m):** Internal temperature change from expansion/contraction of rising/sinking **unsaturated air** (relative humidity < 100%, no condensation). At 18,000 ft (5,486.22m), pressure is halved and volume doubles.\n  2. **Wet (Moist) Adiabatic Lapse Rate (5°C / 1,000m):** Applies to rising/sinking **saturated or precipitating air**; cools slower than dry air because condensation releases **latent heat**.\n  3. **Environmental / Atmospheric Lapse Rate (6.5°C / 1,000m):** Actual observed decrease in temperature upward from Earth's surface (because atmosphere is heated from the Earth's surface below, which is denser and holds more water vapor/dust). **Principal exception:** **Temperature Inversion**!",
+            "om": "• **Inclination of Axis**: **66½°** (orbital plane waliin) ykn **23½°** (perpendicular irraa).\n• **Equinoxes 2n** (Aduun Mudhii Lafaa [0°] irra dhaabbatti; guyyaa fi halkan wal-qixa):\n  - **Vernal (Spring) Equinox = March 21** (gara Kaabaatti).\n  - **Autumn Equinox = September 23** (gara Kibbaatti).\n• **Solstices 2n**:\n  - **Summer Solstice = June 21** (Tropic of Cancer **23½°N** — guyyaa dheeraa).\n  - **Winter Solstice = December 22** (Tropic of Capricorn **23½°S** — halkan dheeraa).\n• **Lapse Rates 3n**:\n  1. **Dry Adiabatic = 10°C / 1,000m** (unsaturated air, RH < 100%).\n  2. **Wet Adiabatic = 5°C / 1,000m** (saturated air — latent heat waan gadi-lakkisuuf suuta qabbanaa'a).\n  3. **Environmental / Normal = 6.5°C / 1,000m** (Exception = **Temperature Inversion**!).",
+            "am": "• **የምድር ዛቢያ መጋደል (Inclination)**፦ ከምক্ষዋሯ አንጻር **66½°** ወይም ከቀጥታ መስመር **23½°**።\n• **2ቱ Equinoxes** (ፀሐይ በምድር ወገብ [0°] አናት ላይ ትሆናለች፤ ቀንና ሌሊት እኩል ናቸው)፦\n  - **Vernal (Spring) Equinox = መጋቢት 21 (March 21)** (ወደ ሰሜን ስትሻገር)።\n  - **Autumn Equinox = መስከረም 23 (September 23)** (ወደ ደቡብ ስትሻገር)።\n• **2ቱ Solstices**፦\n  - **Summer Solstice = ሰኔ 21 (June 21)** (በካንሰር መስመር **23½°N** ላይ — ረጅሙ ቀን)።\n  - **Winter Solstice = ታኅሣሥ 22 (December 22)** (በካፕሪኮርን መስመር **23½°S** ላይ — ረጅሙ ሌሊት)።\n• **3ቱ Lapse Rates**፦\n  1. **Dry Adiabatic = 10°C / 1,000m** (ያልረጠበ አየር / unsaturated)።\n  2. **Wet Adiabatic = 5°C / 1,000m** (የረጠበ አየር / saturated — latent heat ስለሚለቅ በዝግታ ይቀዘቅዛል)።\n  3. **Environmental / Normal = 6.5°C / 1,000m** (ልዩ ሁኔታ/Exception = **Temperature Inversion**!)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: What is the principal exception to the Environmental Lapse Rate (where temperature increases with altitude instead of decreasing)? **Temperature Inversion** (Module Page 56)!",
+          "om": "🦅 Furtuu Qormaataa: Seera Environmental Lapse Rate keessatti exception guddaan maali? **Temperature Inversion** (Fuula 56)!",
+          "am": "🦅 የፈተና ቁልፍ፦ የEnvironmental Lapse Rate ዋነኛ ልዩ ሁኔታ (exception) ምንድን ነው? **Temperature Inversion** (ገጽ 56)!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch5_l2",
+        "title": {
+          "en": "Lesson 2: Spatiotemporal Temperature, ITCZ, 4 Seasons & 4 Rainfall Regions",
+          "om": "Barnoota 2: Faca'iinsa Ho'aa, ITCZ, Waqtiiwwan 4n fi Naannolee Roobaa 4n",
+          "am": "ትምህርት 2፡ የሙቀት ስርጭት፣ ITCZ፣ 4ቱ ወቅቶች እና 4ቱ የዝናብ ክልሎች"
+        },
+        "real_life_hook": {
+          "en": "🌬️ Which Winds Bring Rain to Ethiopia in Each Season? (#1 Haramaya Final Exam Favorite!):\n• **Summer (Kiremt — June, July, August):** **Equatorial Westerlies (Guinea Monsoon)** from the Atlantic Ocean + South Easterlies from the Indian Ocean.\n• **Autumn (Sept–Nov) & Spring (Belg — March–May):** **South Easterlies** from the Indian Ocean (raining on SE lowlands & central/SE highlands).\n• **Winter (Bega — Dec, Jan, Feb):** **Northeast Trade Winds** from Asia crossing the Red Sea (bringing a little rain ONLY to the **Afar lowlands and Red Sea coastal escarpments**)!",
+          "om": "🌬️ Bubbee Kamtu Waqtii Kamiin Rooba Itoophiyaatti Fida? (Qormaata Final Irratti Yeroo Hunda Dhufa!):\n• **Summer (Ganna / Kiremt — June, July, August)**: **Equatorial Westerlies (Guinea Monsoon)** Garba Atilaantikii irraa!\n• **Autumn (Birraa) & Spring (Arfaasaa/Belg)**: **South Easterlies** Garba Hindii irraa (60% Birraa, 40% Arfaasaa).\n• **Winter (Bona / Bega — Dec, Jan, Feb)**: **Northeast Trade Winds** Eeshiyaa irraa Galaana Diimaa qaxxaamuruun (**Afar lowlands fi qarqara Galaana Diimaa QOFA** irratti rooba fida)!",
+          "am": "🌬️ በየወቅቱ ለኢትዮጵያ ዝናብ የሚያመጡ ነፋሳት የትኞቹ ናቸው? (የፋይናል ፈተና ተወዳጅ ጥያቄ!)፦\n• **ክረምት (Summer — ሰኔ፣ ሐምሌ፣ ነሐሴ)**፦ **Equatorial Westerlies (Guinea Monsoon)** ከአትላንቲክ ውቅያኖስ!\n• **መጸው (Autumn) እና ጸደይ (Spring/በልግ)**፦ **South Easterlies** ከሕንድ ውቅያኖስ (60% በመጸው፣ 40% በጸደይ)።\n• **በጋ (Winter — ታኅሣሥ፣ ጥር፣ የካቲት)**፦ **Northeast Trade Winds** ከእስያ ተነስተው ቀይ ባሕርን ሲያቋርጡ (ለ**አፋር ቆላማ ቦታዎችና ለቀይ ባሕር ዳርቻዎች ብቻ** አነስተኛ ዝናብ ይሰጣሉ)!"
+        },
+        "key_points": [
+          {
+            "badge": "🌡️ 5.3.1 Spatiotemporal Distribution of Temperature in Ethiopia",
+            "en": "• Spatial Controls: Primarily determined by **Altitude and Latitude** (lowest mean annual temps recorded in the **Bale Mountains**; highest mean max temps in the **Afar Depression**).\n• Temporal Extremes:\n  - Highest temperatures in Ethiopia: **March to June**.\n  - Lowest temperatures in Ethiopia: **November to February**.\n  - Daily range is high (up to >37°C in lowlands vs. 10–15°C in highlands), while monthly/annual range is minimal.",
+            "om": "• To'attoota Ho'aa: **Altitude fi Latitude** (ho'i gadi-aanaan **Gaarreen Baalee** keessatti, ho'i ol-aanaan immoo **Afar Depression** keessatti galmaa'a).\n• Yeroo Ho'i Ol-ka'u: **Bitootessa hanga Waxabajjii (March to June)**; yeroo ho'i gadi-bu'u: **Sadaasa hanga Guraandhala (November to February)**.",
+            "am": "• የሙቀት ስርጭት ተቆጣጣሪዎች፦ በዋናነት **ከፍታና ኬክሮስ (Altitude & Latitude)** ናቸው (ዝቅተኛው አማካይ ሙቀት በ**ባሌ ተራሮች**፣ ከፍተኛው ደግሞ በ**አፋር ዝቅተኛ ቦታ** ይመዘገባል)።\n• ከፍተኛ ሙቀት የሚመዘገብባቸው ወራት፦ **ከመጋቢት እስከ ሰኔ (March to June)**፤ ዝቅተኛ ሙቀት የሚመዘገብባቸው ወራት፦ **ከኅዳር እስከ የካቲት (November to February)**።"
+          },
+          {
+            "badge": "🌧️ 5.3.2 ITCZ Oscillation & The 4 Rainfall Regions of Ethiopia (Page 58–61)",
+            "en": "• What is the ITCZ? The **Intertropical Convergence Zone** is a low-pressure zone formed by the convergence of the **Northeast Trade Winds** and the **Equatorial Westerlies**. Its seasonal oscillation north (July) and south (January) of the Equator controls Ethiopia's rainfall:\n  - **July:** ITCZ shifts north of the Equator ➔ Trade winds retreat ➔ moist **Equatorial Westerlies (Guinea Monsoon)** from the Atlantic Ocean invade Ethiopia.\n  - **January:** ITCZ shifts south to the Tropic of Capricorn ➔ dry **Northeast Trade Winds** from Asia dominate (bringing rain only to Afar & Red Sea coast).\n  - **March & September:** Sun is overhead at the Equator ➔ ITCZ is at the Equator ➔ moist **South Easterlies** from the Indian Ocean bring rain to central/SE highlands and SE lowlands.\n• The 4 Rainfall Regions of Ethiopia (Page 60–61):\n  1. **Summer Rainfall Region:** Covers almost all parts of the country EXCEPT the southeastern and northeastern lowlands (divided into dry and wet summer regions; wet = ≥1,000 mm).\n  2. **All Year-Round Rainfall Region:** **Southwestern part of Ethiopia** (has the most rainy days in the country, **1,400 to >2,200 mm/year**, driven by the **Guinea Monsoons / Equatorial Westerlies**).\n  3. **Autumn and Spring Rainfall Region:** **Southeastern lowlands** and adjacent highlands receiving rain from **South-Easterly winds** off the Indian Ocean (**60% in Autumn, 40% in Spring**; 500–1,000 mm).\n  4. **Winter Rainfall Region:** **Red Sea escarpments and parts of the Afar region** receiving main rain in winter from **Northeasterly winds**.",
+            "om": "• **Naannolee Roobaa Itoophiyaa 4n (Fuula 60–61)**:\n  1. **Summer Rainfall Region**: Gammoojjii Kibba-Bahaa fi Kaaba-Bahaa irraa kan hafe biyyattii hunda uwwisa (Equatorial Westerlies / Guinea Monsoon).\n  2. **All Year-Round Rainfall Region**: **Kibba-Dhiha Itoophiyaa (Southwestern part)** — waggaa guutuu rooba argata (**1,400 – >2,200 mm/year**; Guinea Monsoons).\n  3. **Autumn and Spring Rainfall Region**: **Gammoojjii Kibba-Bahaa (Southeastern lowlands)** — bubbee **South-Easterlies** Garba Hindii irraa (**60% Autumn, 40% Spring**).\n  4. **Winter Rainfall Region**: **Qarqara Galaana Diimaa fi Afar** — bubbee **Northeasterly winds** irraa.",
+            "am": "• **4ቱ የኢትዮጵያ የዝናብ ክልሎች (ገጽ 60–61)**፦\n  1. **የክረምት ዝናብ ክልል (Summer Rainfall Region)**፦ ከደቡብ ምሥራቅና ሰሜን ምሥራቅ ቆላዎች በስተቀር አብዛኛውን የአገሪቱን ክፍል ያካትታል (በGuinea Monsoon አማካኝነት)።\n  2. **ዓመቱን ሙሉ ዝናብ የሚያገኝ ክልል (All Year-Round)**፦ **ደቡብ ምዕራብ ኢትዮጵያ (Southwestern part)** — ከፍተኛ የዝናብ ቀናት ያሉት (**1,400 – >2,200 mm/year**፤ በGuinea Monsoons)።\n  3. **የመጸውና የጸደይ ዝናብ ክልል (Autumn & Spring)**፦ **የደቡብ ምሥራቅ ቆላማ ቦታዎች** — ከሕንድ ውቅያኖስ በሚነሱ **South-Easterlies** ነፋሳት (**60% በመጸው፣ 40% በጸደይ**)።\n  4. **የበጋ ዝናብ ክልል (Winter Rainfall Region)**፦ **የቀይ ባሕር ዳርቻዎችና የአፋር ክፍሎች** — በ**Northeasterly winds** አማካኝነት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: In the **Autumn and Spring Rainfall Region** (Southeastern lowlands), what percentage of the rain falls in Autumn vs. Spring? **60% in Autumn** and **40% in Spring** (Module Page 61)!",
+          "om": "🦅 Furtuu Qormaataa: Naannoo Rooba Birraa fi Arfaasaa (SE Lowlands) keessatti roobni **60% Birraa (Autumn)** fi **40% Arfaasaa (Spring)** rooba!",
+          "am": "🦅 የፈተና ቁልፍ፦ በመጸውና በጸደይ የዝናብ ክልል (ደቡብ ምሥራቅ ቆላ) ውስጥ **60% በመጸው (Autumn)** እና **40% በጸደይ (Spring)** ይዘንባል!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch5_l3",
+        "title": {
+          "en": "Lesson 3: The 5 Traditional Agro-Ecological Zones of Ethiopia (Table 5.2)",
+          "om": "Barnoota 3: Naannolee Qilleensaa (Agro-Ecological Zones) Itoophiyaa 5n",
+          "am": "ትምህርት 3፡ 5ቱ የኢትዮጵያ ባህላዊ የአግሮ-ኢኮሎጂ ክልሎች (ሰንጠረዥ 5.2)"
+        },
+        "real_life_hook": {
+          "en": "📊 Which Agro-Ecological Zone Covers Over Half of Ethiopia's Land Area? (Table 5.2, Page 62): Students often guess *Weyna Dega* because most people live and farm there—but in terms of **AREA SHARE (%)**, **Kolla (500–1,500m)** is #1 by far at **52.94%**, followed by **Weyna Dega (1,500–2,300m)** in 2nd place at **26.75%**!",
+          "om": "📊 Agro-Ecological Zone Kamtu Lafa Itoophiyaa Walakkaa Ol (52.94%) Uwwisa? (Gabatee 5.2, Fuula 62): Bal'ina lafaatiin **1ffaan Kolla (52.94%)** yoo ta'u, **2ffaan immoo Weyna Dega (26.75%)** dha! **Wurch** immoo isa xiqqaa (**0.98%**) dha!",
+          "am": "📊 ከኢትዮጵያ የመሬት ስፋት ከግማሽ በላይ (52.94%) የሚሸፍነው የአየር ንብረት ክልል የቱ ነው? (ሰንጠረዥ 5.2፣ ገጽ 62)፦ በቆዳ ስፋት **1ኛው ቆላ (Kolla = 52.94%)** ሲሆን፣ **2ኛው ወይና ደጋ (Weyna Dega = 26.75%)** ነው! ትንሹ ደግሞ **ውርጭ (Wurch = 0.98%)** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌾 5.4 The 5 Agro-Ecological Zones Master Table (Table 5.2, Page 61–63)",
+            "en": "1. **Wurch Zone (Cold to Moist):**\n   - Altitude: **>3,200m** (Table 1 on p. 57 says ≥3,300m) | Temp: **<10°C** | Rainfall: **900–2,200 mm** | Growing period: **211–365 days** | Area share: **0.98% (Smallest!)**.\n   - Examples: Ras Dashen, Guna, Megezez (North Shoa), Batu, Choke, Abune Yoseph.\n2. **Dega Zone (Cool to Humid / Cool Temperate):**\n   - Altitude: **2,300 – 3,200m** | Temp: **11.5°C – 17.5°C** (10–15°C in Table 1) | Rainfall: **900–1,200 mm** | Growing period: **121–210 days** | Area share: **9.94%**.\n   - Features: Long inhabited with dense human settlement due to reliable rainfall and **absence of vector-borne diseases such as malaria**.\n3. **Weyna Dega Zone (Cool Sub-Humid / Temperate):**\n   - Altitude: **1,500 – 2,300m** | Temp: **17.5°C – 20.0°C** (15–20°C) | Rainfall: **800–1,200 mm** | Growing period: **91–120 days** | Area share: **26.75% (2nd Largest!)**.\n   - Features: Highly suitable for the **majority of crops** grown in Ethiopia; includes **most of the agricultural land** and has **two growing seasons**!\n4. **Kolla Zone (Warm Semiarid / Warm Temperate):**\n   - Altitude: **500 – 1,500m** | Temp: **20.0°C – 27.5°C** (20–30°C in text) | Rainfall: **200–800 mm** (up to 1,500 mm in wet western lowlands of Gambella) | Growing period: **46–90 days** | Area share: **52.94% (#1 LARGEST area share!)**.\n5. **Bereha Zone (Hot Arid):**\n   - Altitude: **<500m** (below sea level in Danakil) | Temp: **>27.5°C** | Rainfall: **<200 mm** | Growing period: **0–45 days** | Area share: **9.39%**.\n   - Features: Strong wind, high temperature, low relative humidity, little cloud cover; **evapotranspiration is always in excess of rainfall**.",
+            "om": "• **Agro-Ecological Zones 5n (Gabatee 5.2, Fuula 62)**:\n  1. **Wurch (>3,200m)**: Ho'i **<10°C**, Roobni 900–2,200 mm, Bal'inni **0.98% (Isa Xiqqaa!)** — Ras Dashen, Guna, Batu, Choke.\n  2. **Dega (2,300–3,200m)**: Ho'i **11.5–17.5°C** (10–15°C), Roobni 900–1,200 mm, Bal'inni **9.94%** — dhibee busaa (malaria) irraa bilisa.\n  3. **Weyna Dega (1,500–2,300m)**: Ho'i **17.5–20°C**, Roobni 800–1,200 mm, Bal'inni **26.75% (2ffaa!)** — lafa qonnaa irra caalaa qabata; waqtii qonnaa 2 qaba!\n  4. **Kolla (500–1,500m)**: Ho'i **20–27.5°C**, Roobni 200–800 mm, Bal'inni **52.94% (1ffaa — Isa Guddaa!)**.\n  5. **Bereha (<500m)**: Ho'i **>27.5°C**, Roobni **<200 mm**, Bal'inni **9.39%** — hurki (evapotranspiration) yeroo hunda rooba ni caala!",
+            "am": "• **5ቱ የአግሮ-ኢኮሎጂ ክልሎች (ሰንጠረዥ 5.2፣ ገጽ 62)**፦\n  1. **ውርጭ (>3,200m)**፦ ሙቀት **<10°C**፣ ዝናብ 900–2,200 mm፣ የቆዳ ስፋት ድርሻ **0.98% (ትንሹ!)**።\n  2. **ደጋ (2,300–3,200m)**፦ ሙቀት **11.5–17.5°C** (10–15°C)፣ ዝናብ 900–1,200 mm፣ ስፋት **9.94%** — ከወባ (malaria) ነፃ የሆነ።\n  3. **ወይና ደጋ (1,500–2,300m)**፦ ሙቀት **17.5–20°C**፣ ዝናብ 800–1,200 mm፣ ስፋት **26.75% (2ኛው ትልቁ!)** — ለአብዛኞቹ ሰብሎች ተስማሚና 2 የምርት ወቅቶች ያሉት!\n  4. **ቆላ (500–1,500m)**፦ ሙቀት **20–27.5°C**፣ ዝናብ 200–800 mm፣ ስፋት **52.94% (1ኛው ትልቁ!)**።\n  5. **በረሃ (<500m)**፦ ሙቀት **>27.5°C**፣ ዝናብ **<200 mm**፣ ስፋት **9.39%** — ትነት (evapotranspiration) ምንጊዜም ከዝናብ ይበልጣል!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Area Share Order of Agro-Ecological Zones from Largest to Smallest:\n**Kolla (52.94%) ➔ Weyna Dega (26.75%) ➔ Dega (9.94%) ➔ Bereha (9.39%) ➔ Wurch (0.98%)**!",
+          "om": "🦅 Tartiiba Bal'ina Agro-Ecological Zones (Guddaa irraa gara Xiqqaatti):\n**Kolla (52.94%) ➔ Weyna Dega (26.75%) ➔ Dega (9.94%) ➔ Bereha (9.39%) ➔ Wurch (0.98%)**!",
+          "am": "🦅 የ5ቱ ክልሎች የቆዳ ስፋት ቅደም ተከተል (ከትልቁ ወደ ትንሹ)፦\n**ቆላ (52.94%) ➔ ወይና ደጋ (26.75%) ➔ ደጋ (9.94%) ➔ በረሃ (9.39%) ➔ ውርጭ (0.98%)**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch5_l4",
+        "title": {
+          "en": "Lesson 4: Climate Change Trends, Causes (Natural vs. Anthropogenic) & Response Mechanisms",
+          "om": "Barnoota 4: Jijjiirama Qilleensaa, Sababootaa fi Deebii (Mitigation vs. Adaptation)",
+          "am": "ትምህርት 4፡ የአየር ንብረት ለውጥ፣ መንስኤዎች እና የመፍትሔ እርምጃዎች (Mitigation vs. Adaptation)"
+        },
+        "real_life_hook": {
+          "en": " Do Volcanic Eruptions Cause Global Warming or Atmospheric Cooling? (Module Page 66 Trap!): Under **Natural Causes of Climate Change**, large volcanic eruptions release sulphur dioxide, dust, and ash into the atmosphere, which **increases planetary reflectivity (albedo) and causes ATMOSPHERIC COOLING**! Meanwhile, among **Anthropogenic Greenhouse Gases**, even though **Methane ($\\text{CH}_4$)** is less abundant in the atmosphere than $\\text{CO}_2$, **Methane is by far a MORE ACTIVE greenhouse gas than Carbon Dioxide**!",
+          "om": "🌋 Kiyyoo Qormaataa Lama (Fuula 66–67):\n1. **Volcanic Eruption** daaraa fi gaasii qilleensatti gadhiisuun ifa aduu waan deebisuuf (planetary reflectivity) qilleensa **NI QABBANAA'ISA (atmospheric cooling)**!\n2. Gaasota Greenhouse keessaa **Methane ($\\text{CH}_4$)** hammaan $\\text{CO}_2$ gadi ta'us, dandeettii ho'isuu isaatiin **Carbon Dioxide caalaa BAAY'EE ACTIVE** dha!",
+          "am": "🌋 ሁለት የፈተና ወጥመዶች (ገጽ 66–67)፦\n1. **የእሳተ ገሞራ ፍንዳታ (Volcanic Eruption)** አመድና ጋዝ ወደ ከባቢ አየር በመልቀቅ የፀሐይ ብርሃንን ስለሚያንጸባርቅ **ከባቢ አየርን ያቀዘቅዛል (atmospheric cooling)**!\n2. ከግሪንሀውስ ጋዞች ውስጥ **ሚቴን (Methane)** በመጠን ከካርቦን ዳይኦክሳይድ ($\text{CO}_2$) ቢያንስም፣ በማሞቅ ኃይሉ ግን **ከካርቦን ዳይኦክሳይድ በእጅጉ የበለጠ ንቁ (more active)** ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "📈 5.5.1 Climate Change Trends in Ethiopia & 5.5.2 Natural vs. Anthropogenic Causes",
+            "en": "• Current Climate Trends in Ethiopia (Page 64–65):\n  - Ethiopia ranked **5th out of 184 countries** in risk of drought (**12 extreme droughts** between 1900 and 2010; 7 occurred since 1980; 2015–2016 drought worsened by strong **El Niño**).\n  - Mean annual temperature rose by **0.2°C to 0.28°C per decade** over the last 40–50 years (a total rise of **~1.3°C between 1960 and 2006**; minimum temp rose by 0.37°C–0.4°C/decade).\n  - Spring and Summer rainfall in parts of S, SW, and SE Ethiopia declined by **15–20%** between 1975 and 2010.\n• Causes of Climate Change (Page 66–67):\n  1. **Natural Causes:**\n     - **Earth orbital changes:** Tilt of **23.5°** (more tilt = warmer summers and colder winters).\n     - **Energy Budget:** Sun's radiation has gradually increased by **20% to 30%** since its birth 4.5 billion years ago.\n     - **Volcanic eruptions:** Release $\\text{SO}_2$, ash, and dust ➔ increases planetary reflectivity ➔ causes **atmospheric cooling**.\n  2. **Anthropogenic (Man-made) Causes:**\n     - Industrial activities raised atmospheric $\\text{CO}_2$ from **280 ppm to 400 ppm** in the last 150 years.\n     - Major Greenhouse Gases: **Water vapor, Carbon dioxide ($\\text{CO}_2$), Methane ($\\text{CH}_4$ — less abundant, but far MORE ACTIVE than $\\text{CO}_2$!), Nitrous oxide ($\\text{N}_2\\text{O}$), and CFCs**.",
+            "om": "• Haala Jijjiirama Qilleensaa Itoophiyaa (Fuula 64–65):\n  - Balaa hongeetiin (drought risk) Itoophiyaan biyyoota 184 keessaa **5ffaa** irra jirti (bara 1900–2010 gidduutti hongee cimaa 12).\n  - Ho'i giddu-galeessaa waggaa 10tti **0.2°C – 0.28°C** dabaleera (bara 1960–2006 gidduutti **1.3°C** dabale).\n• Sababoota:\n  - **Natural Causes**: Earth orbital changes (23.5° tilt), Energy Budget (20–30%), fi Volcanic eruptions (atmospheric cooling).\n  - **Anthropogenic Causes**: $\\text{CO}_2$ **280 ppm irraa gara 400 ppm**tti ol-ka'e. Gaasonni Greenhouse: Water vapor, $\\text{CO}_2$, **Methane** ($\\text{CO}_2$ caalaa active dha!), Nitrous oxide, fi CFCs.",
+            "am": "• በኢትዮጵያ የአየር ንብረት ለውጥ አዝማሚያ (ገጽ 64–65)፦\n  - በድርቅ ተጋላጭነት ኢትዮጵያ ከ184 አገራት **5ኛ** ደረጃ ላይ ትገኛለች (ከ1900–2010 ባለው ጊዜ 12 ከባድ ድርቆች ተከስተዋል)።\n  - አማካይ ሙቀት በየአሥር ዓመቱ ከ**0.2°C – 0.28°C** ጨምሯል (ከ1960–2006 ባለው ጊዜ በአጠቃላይ **1.3°C** ጨምሯል)።\n• መንስኤዎች፦\n  - **ተፈጥሯዊ (Natural)**፦ የምድር ምህዋርና መጋደል ለውጥ (23.5°)، የፀሐይ ኃይል (Energy Budget) እና የእሳተ ገሞራ ፍንዳታ (አየርን ያቀዘቅዛል)።\n  - **ሰው ሠራሽ (Anthropogenic)**፦ የ$\\text{CO}_2$ መጠን ከ**280 ppm ወደ 400 ppm** አድጓል። ዋና ጋዞች፦ የውኃ ትነት፣ $\\text{CO}_2$፣ **ሚቴን** (ከ$\\text{CO}_2$ የበለጠ ንቁ ነው!)፣ ናይትረስ ኦክሳይድ እና CFCs።"
+          },
+          {
+            "badge": "🛡️ 5.5.4 Climate Response Mechanisms: Mitigation vs. Adaptation (Page 68)",
+            "en": "• 3 Major Response Mechanisms: **Mitigation, Adaptation, and Resilience**.\n• 1. **Mitigation (Reducing the CAUSE — Greenhouse Gases):**\n  - Actions taken to **reduce and control greenhouse gas emissions** or enhance **'sinks'** that store gases (oceans, forests, soil).\n  - Strategies: Practice energy efficiency, increase renewable energy (solar), and implement efficient electric public transport, bicycles, and shared cars.\n• 2. **Adaptation (Adjusting to the EFFECTS / Changing Climate):**\n  - Adjusting to actual or expected future climate to **reduce vulnerability** to harmful effects (floods, heatwaves, food insecurity).\n  - Strategies: Building flood defenses, installing water-permeable pavements, improving water storage, **landscape restoration and reforestation**, flexible/diverse crop cultivation, and evacuation/precautionary plans.",
+            "om": "• **Mitigation vs. Adaptation (Fuula 68 — Qormaata Final Irratti Yeroo Hunda Gaafatama!)**:\n  1. **Mitigation**: Madda gaasota Greenhouse **hir'isuu fi to'achuu** ykn kuuftuu gaasii ('sinks' — garba, bosona, biyyee) guddisuu (Fkn: humna aduu/solar fayyadamuu, geejjiba elektirikii fi biskileetii).\n  2. **Adaptation**: Jireenya qilleensa jijjiiramaa jiru waliin **madaqsuu** fi miidhaa isaa hir'isuu (Fkn: dawoo lolaa [flood defenses] ijaaruu, bishaan kuusuu, sanyii midhaanii jijjiiramaa fudhachuu, bosona deebisanii dhaabuu).",
+            "am": "• **Mitigation እና Adaptation (ገጽ 68 — የፋይናል ፈተና ቁልፍ!)**፦\n  1. **Mitigation (መንስኤውን መቀነስ)**፦ የግሪንሀውስ ጋዝ ልቀትን **መቀነስና መቆጣጠር** ወይም ጋዞቹን የሚመጥጡ 'sinks' (ውቅያኖስ፣ ደን፣ አፈር) ማሳደግ (ምሳሌ፦ የፀሐይ ኃይል መጠቀም፣ የኤሌክትሪክ ትራንስፖርት)።\n  2. **Adaptation (ከውጤቱ ጋር መላመድ)**፦ ከተቀየረው የአየር ንብረት ጋር **መላመድና ተጋላጭነትን መቀነስ** (ምሳሌ፦ የጎርፍ መከላከያ መገንባት፣ ውኃ ማጠራቀም፣ ድርቅን የሚቋቋሙ ሰብሎችን መዝራት)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Reducing greenhouse gas emissions (solar energy, electric transit) = **Mitigation**! Adjusting to survive climate impacts (flood defenses, drought-tolerant crops, water storage) = **Adaptation**!",
+          "om": "🦅 Furtuu Qormaataa: Gaasii Greenhouse hir'isuu (solar/electric transport) = **Mitigation**! Balaa qilleensaa dandamachuuf of-qopheessuu (flood defenses/water storage) = **Adaptation**!",
+          "am": "🦅 የፈተና ቁልፍ፦ የግሪንሀውስ ጋዝ ልቀትን መቀነስ (ሶላር፣ ኤሌክትሪክ ባቡር) = **Mitigation**! ከአደጋው ጋር ለመኖር መዘጋጀት (የጎርፍ መከላከያ፣ ውኃ ማጠራቀም) = **Adaptation**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch5_m1",
+        "claim": {
+          "en": "Myth #1: 'Saturated (wet) air cools faster than unsaturated (dry) air as it rises in the atmosphere.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Qilleensi jiidhaan (saturated/wet air) yeroo ol-ka'u qilleensa gogaa (dry air) caalaa ariitiidhaan qabbanaa'a.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'እርጥበት ያለው አየር (saturated air) ወደ ላይ ሲወጣ ከደረቅ አየር (dry air) በበለጠ ፍጥነት ይቀዘቅዛል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Look at Page 56: Rising saturated/wet air cools at a **SLOWER rate (5°C / 1,000m)** than unsaturated/dry air (**10°C / 1,000m**) because condensation of water vapor liberates **latent heat**, which warms the air parcel and slows down its cooling!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuula 56 ilaali: Qilleensi jiidhaan (Wet adiabatic = **5°C/1,000m**) qilleensa gogaa (Dry adiabatic = **10°C/1,000m**) caalaa **SUUTA** qabbanaa'a; sababiin isaas condensation'n **latent heat** waan gadi-lakkisuufi!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በገጽ 56 መሠረት እርጥብ አየር (Wet adiabatic = **5°C/1,000m**) ከደረቅ አየር (Dry adiabatic = **10°C/1,000m**) **በዝግታ** ይቀዘቅዛል፤ ምክንያቱም የውኃ ትነት ሲጤዝ **ድብቅ ሙቀት (latent heat)** ስለሚለቅ ነው!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: Winds, Agro-Ecology & Equinoxes",
+        "prompt": {
+          "en": "(1) Which winds bring summer rain to Ethiopian highlands? (2) Which agro-ecological zone has the largest area share (52.94%)? (3) On which dates do the Vernal and Autumn Equinoxes occur?",
+          "om": "(1) Bubbee kamtu rooba Gannaa (Summer) fida? (2) Agro-ecological zone kamtu bal'inaan 1ffaa dha (52.94%)? (3) Guyyaan Vernal fi Autumn Equinox yoomi?",
+          "am": "(1) የክረምት ዝናብ የሚያመጡት ነፋሳት እነማን ናቸው? (2) በቆዳ ስፋት 1ኛው (52.94%) አግሮ-ኢኮሎጂ ክልል የቱ ነው? (3) የVernal እና Autumn Equinox ቀናት መቼ ናቸው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **Equatorial Westerlies (Guinea Monsoon)** (plus South Easterlies).\n(2) **Kolla Zone (52.94%)**.\n(3) Vernal Equinox = **March 21**; Autumn Equinox = **September 23**.",
+          "om": "✅ (1) **Equatorial Westerlies (Guinea Monsoon)**.\n(2) **Kolla Zone (52.94%)**.\n(3) Vernal = **March 21**; Autumn = **September 23**.",
+          "am": "✅ (1) **Equatorial Westerlies (Guinea Monsoon)**።\n(2) **ቆላ (Kolla = 52.94%)**።\n(3) Vernal = **March 21**፤ Autumn = **September 23**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "chapter": {
+    "chapter_number": 7,
+    "course_code": "PSYC 1011",
+    "is_free_hook": false,
+    "title": {
+      "en": "Chapter 7: Introduction to Life Skills",
+      "om": "Boqonnaa 7: Seensa Dandeettiiwwan Jireenyaa (Introduction to Life Skills)",
+      "am": "ምዕራፍ 7፡ የሕይወት ክህሎቶች መግቢያ (Introduction to Life Skills)"
+    },
+    "mission": {
+      "en": "Master the official WHO and UNICEF definitions of Life Skills, the 10 Core Components of Life Skills (Critical Thinking, Self-Confidence, Self-Awareness, Self-Esteem, Decision-Making, Interpersonal Relationships, Reflective Communication, Peer Pressure Resistance, Knowing Rights & Duties, and Problem Solving), and the Goals & Positive Outcomes of applying Life Skills.",
+      "om": "Hiika WHO fi UNICEF Dandeettiiwwan Jireenyaaf kennan, Kutaalee Ijoo 10n (Critical Thinking, Self-Confidence, Self-Awareness, Self-Esteem, Decision-Making, Interpersonal Relationships, Reflective Communication, Peer Pressure Resistance, Knowing Rights & Duties, fi Problem Solving) fi Kaayyoolee isaa sirriitti hubadhu.",
+      "am": "የዓለም ጤና ድርጅት (WHO) እና የዩኒሴፍ (UNICEF) የሕይወት ክህሎት ትርጉሞችን፣ 10ሩን ዋና አካላት እና የሕይወት ክህሎት ግቦችንና ውጤቶችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Mastering academic formulas alone is not enough to handle daily hassles, workplace conflicts, or family life. As the module notes, without life skills for choosing the right course of action, 'life may be as difficult as crushing a stone with your teeth.' Chapter 7 introduces the practical toolkit that Chapters 8, 9, and 10 expand upon for the Haramaya University Final Exam and COC!",
+      "om": "Beekumsa daree keessaa qofaan rakkoolee jireenyaa, walitti bu'iinsa iddoo hojii fi maatii furuun hin danda'amu. Moojulichi akka jedhutti dandeettii jireenyaa malee 'jireenyi akka ilkaaniin dhagaa caccabsuutti ulfaata.' Boqonnaan 7 bu'uura qormaata Final fi COC ti!",
+      "am": "የቀለም ትምህርት ዕውቀት ብቻውን የዕለት ተዕለት የሕይወት ፈተናዎችን ለመፍታት በቂ አይደለም። ሞጁሉ እንደሚገልጸው የሕይወት ክህሎት ከሌለ 'ሕይወት በጥርስ ድንጋይ እንደ መስበር ከባድ ይሆናል።' ምዕራፍ 7 ለፋይናል እና ለCOC ፈተናዎች መሠረት ነው!"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌍",
+        "title_en": "1. Nature & Definitions of Life Skills (WHO vs. UNICEF)",
+        "title_om": "1. Maalummaa fi Hiika Life Skills (WHO vs. UNICEF)",
+        "title_am": "1. የሕይወት ክህሎቶች ምንነትና ትርጉም (WHO እና UNICEF)"
+      },
+      {
+        "icon": "🧩",
+        "title_en": "2. The 10 Core Components of Life Skills (Macmillan Framework)",
+        "title_om": "2. Kutaalee Ijoo Dandeettiiwwan Jireenyaa 10n (Components)",
+        "title_am": "2. 10ሩ የሕይወት ክህሎት ዋና አካላት (Components)"
+      },
+      {
+        "icon": "🎯",
+        "title_en": "3. Goals, Applications & Positive Effects of Developing Life Skills",
+        "title_om": "3. Kaayyoolee, Hojiirra Oolmaa fi Bu'aalee Life Skills",
+        "title_am": "3. የሕይወት ክህሎቶች ግቦች፣ ተግባራዊነት እና ውጤቶች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Final Exam Favorite)",
+      "question": {
+        "en": "How does UNICEF's definition of Life Skills specifically differ from the World Health Organization (WHO) definition in Section 7.1 of the module?",
+        "om": "Kutaa 7.1 moojulii keessatti hiikni UNICEF Dandeettiiwwan Jireenyaaf kennu hiika WHO irraa maaliin adda ba'a?",
+        "am": "በሞጁሉ ክፍል 7.1 ላይ የዩኒሴፍ (UNICEF) የሕይወት ክህሎት ትርጉም ከዓለም ጤና ድርጅት (WHO) ትርጉም በምን ይለያል?"
+      },
+      "options": [
+        "A) UNICEF defines it as genetic traits inherited at birth.",
+        "B) UNICEF defines it as a behavioral development approach designed to address a balance of three areas: knowledge, attitude, and skills.",
+        "C) UNICEF restricts life skills strictly to mathematics and physics.",
+        "D) UNICEF claims life skills are learned only once in childhood and never updated."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: B! While WHO defines life skills as 'abilities for adaptive and positive behavior that enable individuals to deal effectively with the demands and challenges of everyday life,' UNICEF defines it as 'a behavioral changes or behavioral development approach designed to address a balance of three areas: KNOWLEDGE, ATTITUDE, and SKILLS'!",
+        "om": "✅ Deebii Sirrii: B! WHO'n 'dandeettii amala gaarii fi madaqaa' jedhee yoo hiiku, UNICEF immoo madaallii wantoota sadii kan eegu: **KNOWLEDGE (Beekumsa), ATTITUDE (Ilaalcha), fi SKILLS (Dandeettii)** jedhee hiika!",
+        "am": "✅ ትክክለኛ መልስ፡ B! WHO 'የዕለት ተዕለት ፈተናዎችን በብቃት ለመወጣት የሚያስችሉ አዎንታዊ የባህሪ ችሎታዎች' ብሎ ሲተረጉመው፣ UNICEF ደግሞ የ3 ነገሮችን ሚዛን የሚጠብቅ አካሄድ፦ **KNOWLEDGE (ዕውቀት)፣ ATTITUDE (አመለካከት) እና SKILLS (ክህሎት)** ብሎ ይተረጉመዋል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "psyc_ch7_l1",
+        "title": {
+          "en": "Lesson 1: Nature & Definitions of Life Skills (WHO vs. UNICEF)",
+          "om": "Barnoota 1: Maalummaa fi Hiika Dandeettiiwwan Jireenyaa (WHO vs. UNICEF)",
+          "am": "ትምህርት 1፡ የሕይወት ክህሎቶች ምንነትና ትርጉም (WHO እና UNICEF)"
+        },
+        "real_life_hook": {
+          "en": "🦷 'Crushing a Stone With Your Teeth' (Module Page 75): Even if you are the #1 mathematics student in your class, academic formulas alone won't automatically resolve misunderstandings with your Haramaya dormmates or help you lead a harmonious family and workplace life. That is why Life Skills are essential!",
+          "om": "🦷 'Ilkaaniin Dhagaa Caccabsuu' (Fuula 75): Barnoota herregaatiin daree kee keessaa 1ffaa yoo taate illee, foormulaan herregaa qofti wal-dhabdee hiriyoota doormii kee waliin uumamu hin furu. Kanaafuu Life Skills murteessaadha!",
+          "am": "🦷 'በጥርስ ድንጋይ መስበር' (ገጽ 75)፦ በክፍልህ አንደኛ የሒሳብ ተማሪ ብትሆንም እንኳ፣ የሒሳብ ቀመር ብቻውን ከዶርም ጓደኞችህ ጋር የሚፈጠርን አለመግባባት አይፈታም። ለዚህም ነው የሕይወት ክህሎት አስፈላጊ የሚሆነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌍 7.1 Official WHO & UNICEF Definitions of Life Skills",
+            "en": "• World Health Organization (WHO) Definition: 'Abilities for adaptive and positive behavior that enable individuals to deal effectively with the demands and challenges of everyday life.'\n• UNICEF Definition: 'A behavioral changes or behavioral development approach designed to address a balance of three areas: KNOWLEDGE, ATTITUDE, and SKILLS.'\n• Core Purpose: Abilities that promote mental well-being and competence in young people as they face the realities of life, helping them take advantage of educational and employment opportunities.",
+            "om": "• Hiika WHO: 'Dandeettiiwwan amala madaqaa fi gaarii (adaptive and positive behavior) kan namoonni gaaffii fi qormaata jireenya guyyuu bu'a-qabeessummaan akka furan gargaaru.'\n• Hiika UNICEF: 'Adeemsa jijjiirama ykn guddina amalaa kan madaallii kutaalee sadii eegu: BEEKUMSA (Knowledge), ILAALCHA (Attitude), fi DANDEETTII (Skills).'",
+            "am": "• የWHO ትርጉም፦ 'ግለሰቦች የዕለት ተዕለት የሕይወት ተግዳሮቶችንና ፍላጎቶችን በብቃት እንዲወጡ የሚያስችሉ የመላመድና የአዎንታዊ ባህሪ ችሎታዎች ናቸው።'\n• የUNICEF ትርጉም፦ 'የሦስት መስኮችን ሚዛን ለመጠበቅ የተነደፈ የባህሪ ለውጥ ወይም የባህሪ ልማት አካሄድ ነው፦ ዕውቀት (Knowledge)፣ አመለካከት (Attitude) እና ክህሎት (Skills)።'"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• 'Adaptive and positive behavior... demands and challenges of everyday life' = **WHO Definition**.\n• 'Balance of three areas: knowledge, attitude, and skills' = **UNICEF Definition**!",
+          "om": "🦅 Furtuu Qormaataa:\n• 'Adaptive and positive behavior' = **WHO**.\n• 'Balance of knowledge, attitude, and skills' = **UNICEF**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• 'Adaptive and positive behavior' = **WHO**።\n• 'Balance of knowledge, attitude, and skills' = **UNICEF**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch7_l2",
+        "title": {
+          "en": "Lesson 2: The 10 Core Components of Life Skills",
+          "om": "Barnoota 2: Kutaalee Ijoo Dandeettiiwwan Jireenyaa 10n (Components)",
+          "am": "ትምህርት 2፡ 10ሩ የሕይወት ክህሎት ዋና አካላት (Components)"
+        },
+        "real_life_hook": {
+          "en": "🧩 Self-Confidence vs. Self-Awareness vs. Self-Esteem (Module Page 73–74): Haramaya Final Exams love testing the exact definitions of these 10 components! Let's lock down all 10 so you never mix them up.",
+          "om": "🧩 Self-Confidence vs. Self-Awareness vs. Self-Esteem (Fuula 73–74): Qormaanni Final HU hiika kutaalee 10n kanaa walbira qabuun gaafata!",
+          "am": "🧩 Self-Confidence፣ Self-Awareness እና Self-Esteem (ገጽ 73–74)፦ የሐረማያ ፋይናል ፈተና የእነዚህን 10 አካላት ትርጉም በማነጻጸር ይጠይቃል!"
+        },
+        "key_points": [
+          {
+            "badge": "🧠 Components 1 to 5: Thinking & Self-Perception Skills",
+            "en": "1. Critical Thinking: Thinking more effectively within curricular areas, understanding reasoning, assessing arguments independently, and making sound life decisions.\n2. Self-Confidence: The degree to which one can rely on/trust one's own ability, capacities, and judgments to perform a behavior alone or in public and face day-to-day challenges.\n3. Self-Awareness: Knowledge and understanding of one's own strengths and weaknesses by monitoring our inner world (thoughts, emotions, and beliefs); a major mechanism influencing personal development.\n4. Self-Esteem: The degree to which we perceive ourselves positively or negatively; our overall evaluative attitude toward ourselves (explicit or implicit).\n5. Decision-Making: Processes involved in combining and integrating available information to choose, implement, and evaluate ONE out of several possible courses of action.",
+            "om": "1. Critical Thinking: Sababa hubachuu, of-danda'anii madaaluu fi murtoo jireenyaa sirrii murteessuu.\n2. Self-Confidence (Ofitti Amanamummaa): Dandeettii fi murtii ofii irratti amantaa qabaachuu (kophaa ykn uummata duratti hojii raawwachuu).\n3. Self-Awareness (Of-Beekuu): Ciminaa fi hanqina ofii, akkasumas yaadaa fi miira keessoo ofii beekuu.\n4. Self-Esteem: Ilaalcha waliigalaa (gaarii ykn badaa) kan ofii keenyaaf qabnu.\n5. Decision-Making (Murtoo Kennuu): Odeeffannoo jiru walitti fiduun filannoowwan hedduu keessaa TOKKO filachuu, hojiirra oolchuu fi madaaluu.",
+            "am": "1. Critical Thinking (ሂሳዊ አስተሳሰብ)፦ ምክንያታዊነትን መረዳት፣ በነፃነት መመዘንና የሕይወት ውሳኔዎችን መወሰን።\n2. Self-Confidence (በራስ መተማመን)፦ በግል ወይም በሕዝብ ፊት ተግባራትን ለማከናወን በራስ ችሎታና ፍርድ ላይ መተማመን።\n3. Self-Awareness (ራስን ማወቅ)፦ የራስን ጥንካሬና ድክመት እንዲሁም ውስጣዊ ሐሳቦችንና ስሜቶችን መረዳት።\n4. Self-Esteem (ለራስ የሚሰጥ ግምት)፦ ራሳችንን በአዎንታዊ ወይም በአሉታዊ መልኩ የምንመለከትበት አጠቃላይ አመለካከት።\n5. Decision-Making (ውሳኔ አሰጣጥ)፦ መረጃዎችን በማቀናጀት ከብዙ አማራጮች ውስጥ አንዱን የመምረጥ፣ የመተግበርና የመገምገም ሂደት።"
+          },
+          {
+            "badge": "🤝 Components 6 to 10: Social, Civic & Problem-Solving Skills",
+            "en": "6. Interpersonal Relationships: Social associations, connections, or affiliations between two or more people having various levels of intimacy and sharing common ground.\n7. Reflective Communication: Attending to communications with thoughtful and due attention to reflect on one's own thinking, behaviors, and interaction with others.\n8. Peer Pressure Resistance: An individual's abilities and skills to confront and resist negative influences from group members.\n9. Knowing Rights and Duties: Knowledge and understanding of what individuals, groups, institutions, and nations are allowed to do or not do by law and/or culture.\n10. Problem Solving: Identifying a discrepancy (gap) between an ACTUAL state of affairs and a DESIRED state of affairs, and taking action to resolve the deficiency or seize the opportunity.",
+            "om": "6. Interpersonal Relationships: Hariiroo fi walitti dhufeenya hawaasummaa namoota lama ykn isaa ol gidduu jiru.\n7. Reflective Communication: Xiyyeeffannoo fi yaada gadi fagoodhaan dhaggeeffachuu fi dubbachuu.\n8. Peer Pressure Resistance: Dhiibbaa badaa hiriyoota/garee ofii irraa dhufu dura dhaabbachuu.\n9. Knowing Rights and Duties: Mirgaa fi dirqama seeraa fi aadaadhaan eeyyamame ykn dhorkame beekuu.\n10. Problem Solving: Garaagarummaa haala qabatamaan jiruu (actual state) fi haala barbaadamuu (desired state) gidduu jiru adda baasuun furmaata fiduu.",
+            "am": "6. Interpersonal Relationships (የእርስ በርስ ግንኙነት)፦ በሁለት ወይም ከዚያ በላይ በሆኑ ሰዎች መካከል የሚፈጠር ማኅበራዊ ትስስር።\n7. Reflective Communication፦ በጥልቅ ትኩረትና ማስተዋል መግባባት።\n8. Peer Pressure Resistance፦ ከጓደኞች የሚመጣን አሉታዊ ግፊት የመቋቋም ክህሎት።\n9. Knowing Rights and Duties፦ በሕግና በባህል የተፈቀዱ መብቶችንና ግዴታዎችን ማወቅ።\n10. Problem Solving (ችግር መፍታት)፦ አሁን ባለው ሁኔታ (actual state) እና በሚፈለገው ሁኔታ (desired state) መካከል ያለውን ክፍተት በመለየት መፍትሔ መውሰድ።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Identifying a discrepancy between ACTUAL and DESIRED state = **Problem Solving**.\n• Choosing ONE out of several possible courses of action = **Decision-Making**.\n• Knowing one's strengths and weaknesses = **Self-Awareness**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Garaagarummaa Actual fi Desired state = **Problem Solving**.\n• Filannoowwan keessaa TOKKO filachuu = **Decision-Making**.\n• Ciminaa fi hanqina ofii beekuu = **Self-Awareness**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• በActual እና Desired ሁኔታ መካከል ያለውን ክፍተት መፍታት = **Problem Solving**።\n• ከብዙ አማራጮች አንዱን መምረጥ = **Decision-Making**።\n• የራስን ጥንካሬና ድክመት ማወቅ = **Self-Awareness**!"
+        }
+      },
+      {
+        "lesson_id": "psyc_ch7_l3",
+        "title": {
+          "en": "Lesson 3: Goals, Applications & Positive Effects of Life Skills",
+          "om": "Barnoota 3: Kaayyoolee, Hojiirra Oolmaa fi Bu'aalee Life Skills",
+          "am": "ትምህርት 3፡ የሕይወት ክህሎቶች ግቦች፣ ተግባራዊነት እና ውጤቶች"
+        },
+        "real_life_hook": {
+          "en": "🦊 The Man, The Snake, and The Fox (Module Page 76): In the module's fable, a man helps a snake cross a river on his head, the snake refuses to come down, a fox tricks the snake down to save the man, and the man betrays the fox by sending a dog dressed in sheep's skin! The fable illustrates how lack of integrity, trust, and genuine interpersonal skills destroys relationships.",
+          "om": "🦊 Oduu Durii Nama, Bofaa fi Jeedaloo (Fuula 76): Namichi bofa mataa isaa irra kaa'ee laga ceesise, bofichi bu'uu dide, jeedaloon malaan boficha buustee namicha oolchite; namichi garuu hoolaa waadaa galeef dhiisee saree gogaa hoolaa uffisee erge! Kun gatii amanamummaa fi hariiroo dhugaa barsiisa.",
+          "am": "🦊 የሰውየው፣ የእባቡና የቀበሮዋ ታሪክ (ገጽ 76)፦ ሰውየው እባቡን በራሱ ላይ አድርጎ ወንዝ ካሻገረው በኋላ እባቡ አልወርድም አለ፤ ቀበሮዋ በዘዴ እባቡን አስወርዳ ሰውየውን ብታድነውም፣ ሰውየው ግን በበግ ቆዳ የተሸፈነ ውሻ ላከባት! ይህ በግንኙነት ውስጥ የታማኝነትንና የቅንነትን ዋጋ ያሳያል።"
+        },
+        "key_points": [
+          {
+            "badge": "🎯 7.2 Goals, Lifelong Nature & Applications of Life Skills",
+            "en": "• Primary Goal: To lead a smooth and successful life at home, at the workplace, and in social relationships—living in harmony with ourselves and others.\n• Lifelong Process: Life skills are NOT learned only for academic life; developing life skills is a LIFELONG process of continuously updating how we deal with life events.\n• Key Application Areas (Page 75):\n  - Health: Prevention of drug use, sexual violence, teenage pregnancy, HIV/AIDS prevention, and suicide prevention.\n  - Broader Society: Consumer education, environmental education, peace education, and livelihood/income generation.\n• Proven Positive Effects (Summary Page 77): Lessened violent behavior; increased pro-social behavior; decreased self-destructive behavior; improved ability to plan ahead; improved self-image, social/emotional adjustment, classroom behavior, self-control, coping with anxiety, and constructive conflict resolution.",
+            "om": "• Kaayyoo Ijoo: Mana keessatti, iddoo hojiitti fi hariiroo hawaasummaa keessatti jireenya milkaa'aa fi nagaa gaggeessuu.\n• Adeemsa Umurii Guutuu (Lifelong Process): Life skills barnoota qofaaf osoo hin taane umurii guutuu kan guddifamudha.\n• Iddoo Hojiirra Oolmaa: Ittisa araada qorichaa (drug use), miidhaa saalaa, ulfa umurii malee, HIV/AIDS fi of-ajjeesuu (suicide) ittisuu.",
+            "am": "• ዋና ግብ፦ በቤት፣ በሥራ ቦታና በማኅበራዊ ግንኙነት ስኬታማና ሰላማዊ ሕይወት መምራት።\n• የዕድሜ ልክ ሂደት (Lifelong Process)፦ የሕይወት ክህሎት ለትምህርት ቤት ብቻ ሳይሆን በሕይወት ዘመን ሁሉ የሚዳብር ሂደት ነው።\n• ተግባራዊ የሚሆንባቸው መስኮች፦ የአደንዛዥ ዕፅ መከላከል፣ የኤችአይቪ/ኤድስ መከላከል፣ ራስን መግደልን መከላከል፣ የሰላምና የአካባቢ ትምህርት።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Remember that developing Life Skills is a **lifelong process** applied across **academics, workplace, and social/health contexts** (not just university courses)!",
+          "om": "🦅 Furtuu Qormaataa: Life skills adeemsa **umurii guutuu (lifelong process)** ti!",
+          "am": "🦅 የፈተና ቁልፍ፦ የሕይወት ክህሎት ልማት **የዕድሜ ልክ ሂደት (lifelong process)** ነው!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "psyc_ch7_m1",
+        "claim": {
+          "en": "Myth #1: 'High academic achievement in technical subjects like mathematics automatically guarantees a smooth family and social life without needing life skills.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Barnoota akka herregaa irratti qabxii olaanaa fiduun qofti dandeettii jireenyaa (life skills) malee jireenya maatii fi hawaasummaa milkaa'aa ni mirkaneessa.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'እንደ ሒሳብ ባሉ ትምህርቶች ከፍተኛ ውጤት ማምጣት ብቻውን ያለ ሕይወት ክህሎት ስኬታማ የቤተሰብና የማኅበራዊ ሕይወትን ያረጋግጣል።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Page 75 explicitly uses the example of an excellent mathematics teacher to show that academic mastery of subject matter alone CANNOT handle daily interpersonal hassles, workplace colleagues, or family life!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Fuulli 75 fakkeenya barsiisaa herregaa ciccimaa fudhachuun, beekumsi qabiyyee barnootaa qofti rakkoo maatii, hojii fi hiriyootaa furuu akka HIN dandeenye ibsa!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ገጽ 75 የጎበዝ የሒሳብ መምህርን ምሳሌ በመጥቀስ፣ የትምህርት ዕውቀት ብቻውን የቤተሰብና የሥራ ቦታ ግንኙነቶችን ለመምራት በቂ እንዳልሆነ ያረጋግጣል!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: WHO vs. UNICEF & Problem Solving vs. Decision Making",
+        "prompt": {
+          "en": "(1) Which organization defines life skills as a balance of 'knowledge, attitude, and skills'? (2) Which component identifies a discrepancy between an actual and a desired state of affairs?",
+          "om": "(1) Dhaabbata kamtu life skills madaallii 'knowledge, attitude, and skills' jedhee hiika? (2) Kutaan garaagarummaa actual fi desired state adda baasu kami?",
+          "am": "(1) የሕይወት ክህሎትን የ'knowledge, attitude, and skills' ሚዛን ብሎ የተረጎመው ድርጅት የቱ ነው? (2) በActual እና Desired ሁኔታ መካከል ያለውን ክፍተት የሚለየው አካል የቱ ነው?"
+        },
+        "ideal_answer": {
+          "en": "✅ (1) **UNICEF**.\n(2) **Problem Solving**.",
+          "om": "✅ (1) **UNICEF**.\n(2) **Problem Solving**.",
+          "am": "✅ (1) **UNICEF**።\n(2) **Problem Solving**።"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}

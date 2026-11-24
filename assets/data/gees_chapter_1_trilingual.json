@@ -1,0 +1,241 @@
+{
+  "chapter": {
+    "chapter_number": 1,
+    "course_code": "GEES 1011",
+    "is_free_hook": true,
+    "title": {
+      "en": "Chapter 1: Introduction to Geography, Location, Shape, Size & Map Reading",
+      "om": "Boqonnaa 1: Seensa Ji'ograafii, Argama, Bocaa, Bal'inaa fi Dubbisa Kaartaa",
+      "am": "ምዕራፍ 1፡ የጂኦግራፊ መግቢያ፣ መገኛ፣ ቅርጽ፣ ስፋት እና የካርታ ንባብ"
+    },
+    "mission": {
+      "en": "Master the working definition and scope of Geography (4 spheres), the 2 continuums/approaches (Topical vs. Regional), the 5 Basic Themes (Location, Place, Human-Environment Interaction, Movement, Region), Ethiopia's Astronomical (3°N–15°N, 33°E–48°E) & Relative Location, Large Size (1,106,000 km²), 5 Country Shapes & 4 Indices of Compactness, and Map Reading Marginal Information.",
+      "om": "Hiikaa fi daangaa Ji'ograafii (spheres 4n), dhiyaannaa 2n (Topical vs. Regional), Dhaamsota Ijoo 5n (Location, Place, Human-Environment Interaction, Movement, Region), Argama Astronomikaalaa (3°N–15°N, 33°E–48°E) fi Wal-bira Qabiinsaa, Bal'ina Itoophiyaa (1,106,000 km²), Boca Biyyootaa 5n, Safartuulee Compactness 4n fi Odeeffannoo Qarree Kaartaa sirriitti hubadhu.",
+      "am": "የጂኦግራፊን ትርጉምና ወሰን (4ቱ ከባቢዎች)፣ 2ቱን አቀራረቦች (Topical vs. Regional)፣ 5ቱን መሠረታዊ ጭብጦች፣ የኢትዮጵያን አስትሮኖሚያዊ (3°N–15°N, 33°E–48°E) እና አንጻራዊ መገኛ፣ ስፋት (1,106,000 km²)፣ 5ቱን የአገራት ቅርጾችና 4ቱን የጥቅልልነት መለኪያዎች (Indices of Compactness) እንዲሁም የካርታ ንባብ ክህሎቶችን በሚገባ ተረዳ።"
+    },
+    "root_foundation": {
+      "en": "Chapter 1 is the foundation of Geography of Ethiopia and the Horn (GeES 1011) and accounts for 35% to 45% of every Haramaya University Midterm Exam! Every single HU Midterm tests the 5 Themes (especially Modification vs. Adaptation, Place vs. Region), the exact coordinates of Ethiopia (3°N–15°N and 33°E–48°E), the 5 Country Shapes (especially Protruded vs. Elongated vs. Perforated), the 4 Compactness Ratios (A/B, B/C, A/C, A/A'), and Marginal Information on Maps.",
+      "om": "Boqonnaan 1 bu'uura koorsii Geography of Ethiopia and the Horn (GeES 1011) yoo ta'u, qormaata Mid Yuunivarsiitii Haramaayaa keessaa %35 hanga %45 qabata! Qormaanni Mid hundi Dhaamsota 5n, Argama Itoophiyaa (3°N–15°N fi 33°E–48°E), Boca Biyyootaa 5n, fi Safartuulee Compactness 4n irratti xiyyeeffata.",
+      "am": "ምዕራፍ 1 የኢትዮጵያና የአፍሪካ ቀንድ ጂኦግራፊ (GeES 1011) መሠረት ሲሆን፣ በሐረማያ ዩኒቨርሲቲ የሚድ ፈተና ከ35% እስከ 45% የሚሆነውን ድርሻ ይይዛል! ሁሉም የሚድ ፈተናዎች 5ቱን ጭብጦች፣ የኢትዮጵያን መገኛ፣ 5ቱን የአገራት ቅርጾችና 4ቱን የCompactness መለኪያዎች በተደጋጋሚ ይጠይቃሉ።"
+    },
+    "knowledge_tree": [
+      {
+        "icon": "🌍",
+        "title_en": "1. Definition, Scope (4 Spheres), Approaches (Topical/Regional) & 5 Themes",
+        "title_om": "1. Hiika, Daangaa (Spheres 4n), Approaches fi Dhaamsota Ji'ograafii 5n",
+        "title_am": "1. ትርጉም፣ ወሰን (4ቱ ከባቢዎች)፣ አቀራረቦች እና 5ቱ የጂኦግራፊ ጭብጦች"
+      },
+      {
+        "icon": "🧭",
+        "title_en": "2. Astronomical (3°N–15°N, 33°E–48°E) & Relative Location + Implications",
+        "title_om": "2. Argama Astronomikaalaa fi Relative Itoophiyaa + Dhiibbaa Isaa",
+        "title_am": "2. የኢትዮጵያ አስትሮኖሚያዊ እና አንጻራዊ መገኛ + አንድምታዎቹ"
+      },
+      {
+        "icon": "📐",
+        "title_en": "3. Size (1,106,000 km²), 5 Country Shapes & 4 Indices of Compactness",
+        "title_om": "3. Bal'ina (1,106,000 km²), Boca 5n fi Safartuulee Compactness 4n",
+        "title_am": "3. ስፋት (1,106,000 km²)፣ 5ቱ የአገራት ቅርጾች እና 4ቱ የCompactness መለኪያዎች"
+      },
+      {
+        "icon": "🗺️",
+        "title_en": "4. Basic Skills of Map Reading: Types, 6 Marginal Elements & Principles",
+        "title_om": "4. Dandeettii Dubbisa Kaartaa: Gosoota, Odeeffannoo Qarree 6n fi Qajeelfamoota",
+        "title_am": "4. መሠረታዊ የካርታ ንባብ ክህሎት፦ ዓይነቶች፣ 6ቱ የጠርዝ መረጃዎች እና መርሆዎች"
+      }
+    ],
+    "pre_test": {
+      "badge": "🎯 30-Second Brain Activation Pre-Test (HU Midterm Exam Q10 & Q18)",
+      "question": {
+        "en": "On the Haramaya University Geography Midterm Exam, Question 18 asked: 'Which one of the following statements is NOT correct?'",
+        "om": "Qormaata Mid Ji'ograafii Yuunivarsiitii Haramaayaa Gaaffii 18 irratti: 'Himoota armaan gadii keessaa kamtu SIRRII MITI?' jedhamee gaafatame.",
+        "am": "በሐረማያ ዩኒቨርሲቲ የጂኦግራፊ ሚድ ፈተና ጥያቄ 18 ላይ፦ 'ከሚከተሉት ዓረፍተ ነገሮች ውስጥ ትክክል ያልሆነው የቱ ነው?' ተብሎ ተጠይቋል።"
+      },
+      "options": [
+        "A) Because of longitudinal extension, Ethiopia experiences a tropical climate.",
+        "B) Dinosaurs and birds evolved during the Mesozoic era.",
+        "C) The lower the Area-Boundary (A/B) ratio, the lower the degree of compactness.",
+        "D) A value approaching 1 in the Boundary-Circumference (B/C) ratio indicates a higher degree of compactness."
+      ],
+      "hook_reveal": {
+        "en": "✅ Correct Answer: A! Classic Haramaya Midterm Trap! Ethiopia experiences a tropical climate because of its LATITUDINAL extension (3°N to 15°N, between the Equator and Tropic of Cancer)—NOT its longitudinal extension! Longitudinal extension (33°E to 48°E = 15°) causes a 1-hour time difference between the easternmost and westernmost tips!",
+        "om": "✅ Deebii Sirrii: A! Kiyyoo Qormaata Mid HU! Itoophiyaan qilleensa baddadaree (tropical climate) kan argattu sababa LATITUDINAL extension (3°N–15°N) tiin malee longitudinal extension miti! Longitudinal extension (33°E–48°E = 15°) garaagarummaa sa'aatii 1 (1 hour) fida!",
+        "am": "✅ ትክክለኛ መልስ፡ A! የሐረማያ ሚድ ፈተና ወጥመድ! ኢትዮጵያ ሞቃታማ (tropical) የአየር ንብረት ያላት በLATITUDINAL መገኛዋ (3°N–15°N) ምክንያት እንጂ በLongitudinal መገኛዋ አይደለም! Longitudinal መገኛዋ (33°E–48°E = 15°) በምሥራቅና በምዕራብ ጫፎች መካከል የ1 ሰዓት ልዩነት ያመጣል!"
+      }
+    },
+    "lessons": [
+      {
+        "lesson_id": "gees_ch1_l1",
+        "title": {
+          "en": "Lesson 1: Meaning, Scope, Approaches & The 5 Themes of Geography",
+          "om": "Barnoota 1: Hiika, Daangaa, Dhiyaannaa fi Dhaamsota Ji'ograafii 5n",
+          "am": "ትምህርት 1፡ የጂኦግራፊ ትርጉም፣ ወሰን፣ አቀራረቦች እና 5ቱ ጭብጦች"
+        },
+        "real_life_hook": {
+          "en": "🌧️ Artificial Rain & Cloud Seeding (HU Midterm Q10): When science and technology enable humans to produce artificial rain, seed clouds, and inhabit extreme areas, is that Adaptation or Modification? On the HU Midterm, the official answer is **Modification**—because Modification allows humans to 'conquer' and alter the world for comfortable living, whereas **Adaptation** is modifying *ourselves*, our lifestyles, and our behavior to fit a new environment!",
+          "om": "🌧️ Rooba Nam-tolchee Uumuu (Qormaata Mid HU Q10): Saayinsii fi teeknooloojiin rooba nam-tolchee (artificial rain) uumuun **Modification** dha—sababiin isaas Modification uumama to'achuun jireenyaaf mijeeffachuudha; **Adaptation** immoo jireenyaa fi amala *ofii* naannoo haaraatti madaqsuudha!",
+          "am": "🌧️ ሰው ሠራሽ ዝናብ መፍጠር (የሐረማያ ሚድ ፈተና Q10)፦ በሳይንስና ቴክኖሎጂ አማካኝነት ሰው ሠራሽ ዝናብ መፍጠር **Modification** ነው (ተፈጥሮን ለኑሮ እንዲመች አድርጎ መቀየር)፤ **Adaptation** ግን የራስን የአኗኗር ዘይቤና ባህሪ ከአዲስ አካባቢ ጋር ማላመድ ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🌍 1.1.1 Working Definition, Scope (4 Spheres) & 2 Continuums/Approaches",
+            "en": "• Working Definition: 'Geography is the scientific study of the Earth that describes and analyses spatial and temporal variations of physical, biological and human phenomena, and their interrelationships and dynamism over the surface of the Earth.'\n• Scope of Geography: The surface of the Earth—the thin habitable interface zone where four spheres meet:\n  1. Atmosphere (air/weather)\n  2. Lithosphere (solid rock layer)\n  3. Hydrosphere (water bodies)\n  4. Biosphere (all living things — HU Midterm Fill-in-Blank Q27!).\n• Two Continuums / Approaches:\n  1. Human–Physical Continuum.\n  2. Topical (Systematic) vs. Regional Continuum:\n     - Topical (Systematic) Approach: Views particular categories of physical or human phenomena (e.g., climate, soil, or population) as distributed over the entire Earth (HU Midterm Q22!).\n     - Regional Approach: Concerned with associations and interrelationships of all or some elements within a specific region.",
+            "om": "• Hiika Hojiirra Oolu: 'Ji'ograafiin qo'annoo saayinsaawaa Lafaa kan garaagarummaa bakkaa fi yeroo (spatial and temporal variations) taateewwan fiizikaalaa, baayoloojikaalaa fi namoomaa, akkasumas walitti dhufeenya isaanii fuula lafaa irratti qoratudha.'\n• Daangaa (Scope): Fuula Lafaa—iddoo qubsuma ilma namaa kan spheres 4n walitti dhufan: Atmosphere, Lithosphere, Hydrosphere, fi **Biosphere** (lubbu-qabeeyyii hunda kan hammatu).\n• Dhiyaannaa (Approaches) 2n:\n  - **Topical (Systematic) Approach**: Taatee tokko (fkn: qilleensa ykn biyyee) guutummaa lafaa irratti akkamiin akka faca'e qorata (Qormaata Mid HU Q22!).\n  - **Regional Approach**: Naannoo murtaa'e tokko keessatti walitti dhufeenya wantoota hundaa qorata.",
+            "am": "• ትርጉም፦ 'ጂኦግራፊ በምድር ገጽ ላይ የሚገኙ አካላዊ፣ ሕይወታዊና ሰብአዊ ክስተቶችን የቦታና የጊዜ ልዩነት (spatial and temporal variations) እና የእርስ በርስ ግንኙነታቸውን የሚያጠና ሳይንስ ነው።'\n• ወሰን (Scope)፦ የምድር ገጽ—4ቱ ከባቢዎች የሚገናኙበት ቀጭን የመኖሪያ ክልል፦ Atmosphere (አየር)፣ Lithosphere (የድንጋይ ክፍል)፣ Hydrosphere (ውኃ) እና **Biosphere** (ሕያዋን ፍጡራንን ሁሉ የሚያካትት)።\n• 2ቱ አቀራረቦች (Approaches)፦\n  - **Topical (Systematic) Approach**፦ አንድን የተወሰነ ክስተት በመላው ምድር ላይ ያለውን ስርጭት ያጠናል (የሚድ ፈተና Q22!)።\n  - **Regional Approach**፦ በአንድ የተወሰነ ክልል ውስጥ ያሉ ክስተቶችን ትስስር ያጠናል።"
+          },
+          {
+            "badge": "🧭 1.1.2 The 5 Basic Themes of Geography (Tested on Every HU Midterm!)",
+            "en": "1. Location: A particular place or position on Earth. Two types: Absolute/Astronomical (latitude & longitude / GPS coordinates) and Relative/Vicinal.\n2. Place: The physical and human aspects that give a location its unique identity. Associated with 3 elements (HU Midterm Q4):\n   • Toponym: The name of a place.\n   • Site: The description of the internal features of the place.\n   • Situation: The environmental conditions / external position of the place.\n   (⚠️ HU Midterm Trap: Physical features = landforms, hydrology, biogeography, pedology [soils]; Human characteristics = language, religion, customs, urban centers. On HU Mid Q5, 'Landform' is the odd one out among human characteristics!).\n3. Human-Environment Interaction: Ceaseless interaction with 3 distinct aspects:\n   • Dependency: How humans depend on nature for a living.\n   • Adaptation: How humans modify THEMSELVES, their lifestyles, and their behavior to live in a new environment with new challenges (reflects their economic, technological & political capabilities — HU Mid T/F Q1 & Q5!).\n   • Modification: How humans alter/conquer the external world for comfortable living (e.g., artificial rain, cloud seeding, dams — HU Mid Q10!).\n4. Movement: Translocation of (1) human beings (enabled humans to inhabit all continents/islands), (2) goods (trade/transport), and (3) ideas (unifies human civilization and promotes its growth and prosperity — HU Mid Q3!).\n5. Region: A geographic area having unifying distinctive characteristics that distinguish it from adjacent space:\n   • Formal Region: Characterized by HOMOGENEITY in a phenomenon (soil, temperature, rainfall, language, religion — HU Mid Q13!).\n   • Functional (Nodal) Region: Characterized by functional interrelationships and spatial linkages binding phenomena together.",
+            "om": "1. Location (Argama): Absolute (latitude/longitude) fi Relative.\n2. Place (Bakka): Amaloota fiizikaalaa fi namoomaa bakka tokkoo. Kutaalee 3 qaba: **Toponym** (maqaa bakkaa), **Site** (amala keessoo bakkichaa), fi **Situation** (haala naannoo).\n   • ⚠️ Kiyyoo Qormaataa: 'Time' kutaalee Place MITI! Akkasumas Landform amala fiizikaalaati malee amala namoomaa (language, religion, urban centers) miti!\n3. Human-Environment Interaction (Kutaalee 3):\n   • **Dependency**: Jireenyaaf uumama irratti hirkachuu.\n   • **Adaptation**: Jireenyaa fi amala OFII naannoo haaraatti madaqsuu.\n   • **Modification**: Uumama jijjiiruun ('conquer' gochuun) jireenyaaf mijeeffachuu (fkn: rooba nam-tolchee uumuu).\n4. Movement (Sochii): Sochii namootaa, meeshaalee (daldala/geejiiba) fi **yaadaa (flow of ideas)** — yaadni qaroomina ilma namaa tokko taasisa!\n5. Region (Naannoo): **Formal Region** (walfakkeenya/homogeneity qaba) vs. **Functional / Nodal Region** (walitti hidhamiinsa hojii/functional linkages qaba).",
+            "am": "1. Location (መገኛ)፦ Absolute (ኬክሮስና ኬንትሮስ) እና Relative (አንጻራዊ)።\n2. Place (ቦታ)፦ አካላዊና ሰብአዊ ባህሪያት። ከ3 ነገሮች ጋር ይያያዛል፦ **Toponym** (የቦታው ስም)፣ **Site** (የቦታው ውስጣዊ ገጽታ) እና **Situation** (አካባቢያዊ ሁኔታ)። (⚠️ 'Time' የPlace መግለጫ አይደለም! Landform ደግሞ አካላዊ እንጂ ሰብአዊ ባህሪ አይደለም!)።\n3. Human-Environment Interaction (3 ገጽታዎች)፦\n   • **Dependency**፦ በተፈጥሮ ላይ ጥገኛ መሆን።\n   • **Adaptation**፦ ራስንና የአኗኗር ዘይቤን ከአዲስ አካባቢ ጋር ማላመድ።\n   • **Modification**፦ አካባቢን መቀየርና መቆጣጠር (ለምሳሌ፦ ሰው ሠራሽ ዝናብ)።\n4. Movement (እንቅስቃሴ)፦ የሰዎች፣ የሸቀጦችና **የሐሳብ ፍሰት (flow of ideas)** — የሐሳብ ፍሰት የሰውን ሥልጣኔ አንድ ያደርጋል!\n5. Region (ክልል)፦ **Formal Region** (ተመሳሳይነት/homogeneity ያለው) እና **Functional / Nodal Region** (በተግባራዊ ትስስር የተገናኘ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key:\n• Toponym + Site + Situation = **Place** (NOT 'Time'!).\n• Modifying YOURSELF/lifestyle = **Adaptation** | Modifying the WORLD (artificial rain/dams) = **Modification**.\n• Flow that unifies human civilization = **Flow of Ideas** (Movement).\n• Homogeneity = **Formal Region** | Spatial linkages = **Functional/Nodal Region**!",
+          "om": "🦅 Furtuu Qormaataa:\n• Toponym + Site + Situation = **Place**.\n• Of-madaqsuu = **Adaptation** | Addunyaa jijjiiruu (artificial rain) = **Modification**.\n• Qaroomina kan tokko godhu = **Flow of Ideas**.\n• Homogeneity = **Formal Region** | Linkages = **Functional Region**!",
+          "am": "🦅 የፈተና ቁልፍ፦\n• Toponym + Site + Situation = **Place**።\n• ራስን ማላመድ = **Adaptation** | ተፈጥሮን መቀየር (ሰው ሠራሽ ዝናብ) = **Modification**።\n• ሥልጣኔን አንድ የሚያደርግ = **Flow of Ideas**።\n• ተመሳሳይነት (Homogeneity) = **Formal Region** | ትስስር = **Functional Region**!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch1_l2",
+        "title": {
+          "en": "Lesson 2: Astronomical & Relative Location of Ethiopia and the Horn",
+          "om": "Barnoota 2: Argama Astronomikaalaa fi Relative Itoophiyaa fi Gaafa Afrikaa",
+          "am": "ትምህርት 2፡ የኢትዮጵያና የአፍሪካ ቀንድ አስትሮኖሚያዊ እና አንጻራዊ መገኛ"
+        },
+        "real_life_hook": {
+          "en": "📍 Harar's Absolute Location & Somalia's Border Trap (HU Midterm Q2 & Q13): On the Haramaya Midterm, Question 2 asked for the absolute location of Harar: **`Harar is located at approximately 9°N and 42°E`** (because absolute location ALWAYS uses latitude and longitude, never distance in km or driving minutes!). And Question 13 asked which statement is FALSE: claiming Ethiopia shares the *smallest* boundary line with Somalia is FALSE (Ethiopia shares its **longest** boundary with Somalia and its **shortest** boundary with Djibouti)!",
+          "om": "📍 Argama Harar fi Daangaa Somaaliyaa (Qormaata Mid HU Q2 & Q13): Qormaata Mid Haramaayaa irratti argamni absolute magaalaa Harar **`9°N fi 42°E`** dha (absolute location yeroo hunda latitude fi longitude fayyadama!). Akkasumas Itoophiyaan daangaa DHEERAA Somaaliyaa waliin, daangaa GABAABAA immoo Jibuutii waliin qooddatti!",
+          "am": "📍 የሐረር ፍጹማዊ መገኛ እና የሶማሊያ ድንበር ወጥመድ (የሚድ ፈተና Q2 & Q13)፦ በሐረማያ ሚድ ፈተና ላይ የሐረር ፍጹማዊ (absolute) መገኛ **`9°N እና 42°E`** ነው (በኪሎሜትር ወይም በደቂቃ አይገለጽም!)። እንዲሁም ኢትዮጵያ ትንሹን ድንበር የምትጋራው ከሶማሊያ ጋር ነው የሚለው ሐሰት ነው (ከሶማሊያ ጋር ረጅሙን፣ ከጅቡቲ ጋር ደግሞ አጭሩን ድንበር ትጋራለች)!"
+        },
+        "key_points": [
+          {
+            "badge": "🧭 1.2 The Horn of Africa & 1.2.1 Astronomical Location of Ethiopia",
+            "en": "• The Horn of Africa: Easternmost extension of African land that protrudes into the northern Indian Ocean, separating the Indian Ocean from the Gulf of Aden. Washed by the Red Sea, Gulf of Aden, and Indian Ocean.\n  - 4 Member Countries: Djibouti (SMALLEST), Eritrea, Ethiopia (LARGEST), and Somalia.\n• Astronomical (Absolute / Mathematical) Location of Ethiopia:\n  - Latitude (North–South): **3°N (Moyale)** in the south to **15°N (Bademe**, northernmost tip of Tigray) in the north ➔ **12° latitudinal span** (1,577 km N–S).\n  - Longitude (East–West): **33°E (Akobo)** in the west to **48°E (tip of Ogaden)** in the east ➔ **15° longitudinal span** (1,639 km E–W).\n  - Notice: The East–West distance (15° / 1,639 km) is LONGER than the North–South distance (12° / 1,577 km)!\n• Two Direct Implications of Astronomical Extension:\n  1. Latitudinal Extension (3°N–15°N): Gives Ethiopia a **TROPICAL CLIMATE** (between Equator and Tropic of Cancer).\n  2. Longitudinal Extension (33°E–48°E = 15°): Causes a **1-HOUR TIME DIFFERENCE** between the most easterly (Ogaden) and most westerly (Akobo) points (since 15° of longitude = 1 hour). Ethiopia uses the **+3 hours GMT** time zone nationwide for convenience.",
+            "om": "• Gaafa Afrikaa (Horn of Africa): Biyyoota 4 qaba: **Ethiopia** (isa GUDDAA), **Djibouti** (isa XIQQAA), Eritrea, fi Somalia. Galaana Diimaa, Galoo Galaana Eeden fi Garba Hindiitiin marfameera.\n• Argama Astronomikaalaa Itoophiyaa:\n  - **Latitude**: **3°N (Moyale)** hanga **15°N (Bademe)** ➔ garaagarummaa **12°** (1,577 km) ➔ **Qilleensa Baddadaree (Tropical Climate)** argamsiisa!\n  - **Longitude**: **33°E (Akobo)** hanga **48°E (Ogaden)** ➔ garaagarummaa **15°** (1,639 km) ➔ garaagarummaa **SA'AATII 1 (1 hour difference)** fiixee bahaa fi dhihaa gidduutti uuma! (Mijaa'inaaf sa'aatii +3 GMT fayyadamna).",
+            "am": "• የአፍሪካ ቀንድ፦ 4 አገራትን ያካትታል፦ **ኢትዮጵያ** (ትልቋ)፣ **ጅቡቲ** (ትንሿ)፣ ኤርትራ እና ሶማሊያ።\n• የኢትዮጵያ አስትሮኖሚያዊ መገኛ፦\n  - **ኬክሮስ (Latitude)**፦ ከ**3°N (ሞያሌ)** እስከ **15°N (ባድመ)** ➔ **12°** ስፋት (1,577 ኪ.ሜ) ➔ **ሞቃታማ የአየር ንብረት (Tropical Climate)** ያስገኛል!\n  - **ኬንትሮስ (Longitude)**፦ ከ**33°E (አኮቦ)** እስከ **48°E (ኦጋዴን ጫፍ)** ➔ **15°** ስፋት (1,639 ኪ.ሜ) ➔ በምሥራቅና በምዕራብ ጫፎች መካከል **የ1 ሰዓት ልዩነት (1 hour difference)** ይፈጥራል! (ለአመቺነት የ+3 ሰዓት የጊዜ ክልልን እንጠቀማለን)።"
+          },
+          {
+            "badge": "🗺️ Relative Location (Vicinal vs. Strategic/Water Bodies) & 3 Implications",
+            "en": "• Relative Location (Table 1.1, Page 4–5):\n  1. Vicinal Location (6 Neighboring Countries):\n     - Sudan: to the West and Northwest.\n     - South Sudan: to the Southwest.\n     - Kenya: to the South.\n     - Somalia: to the East and Southeast.\n     - Djibouti: to the East (Therefore, Ethiopia is WEST of Djibouti — HU Midterm Fill-in-Blank Q26!).\n     - Eritrea: to the North and Northeast.\n  2. In Relation to Water Bodies & Landmasses (Strategic/Geological):\n     - In the Horn of Africa | Southwest of the Arabian Peninsula | South of Europe | Northwest of the Indian Ocean | In the Nile Basin.\n• 3 Major Implications of Ethiopia's Location (Page 5):\n  a) Climate: Tropical climate (3°N–15°N) modified by altitude, plus influence of Indian/Atlantic Oceans and African/Asian landmasses.\n  b) Socio-Cultural: One of the earliest recipients of major world religions (Christianity, Islam, Judaism) due to proximity to the Middle East.\n  c) Political: Influenced by superpower geopolitics, adjacency to the Red Sea trade route, and Middle East dynamics—exposing Ethiopia to repeated external invasions, though it resisted foreign domination.",
+            "om": "• Vicinal Location (Biyyoota Ollaa 6n):\n  - Sudan (West & NW), South Sudan (SW), Kenya (South), Somalia (East & SE), Djibouti (East — kanaafuu Itoophiyaan Jibuutiurraa gara **DHIHAATTI [West]** argamti!), Eritrea (North & NE).\n• Water Bodies & Landmasses: Gaafa Afrikaa keessa, Kibba-dhiha Sa'uud Arabiyaa (SW of Arabian Peninsula), Kibba Awurooppaa, Kaaba-dhiha Garba Hindii, fi Sulula Abbayyaa (Nile Basin) keessa.\n• Dhiibbaa Argama Itoophiyaa 3n:\n  a) Qilleensa (Tropical climate).\n  b) Hawaas-Aadaa (Dhiyeenya Baha Giddu-galeessaatiin amantiiwwan gurguddoo Kiristaanummaa, Islaamummaa fi Yihudummaa jalqaba kan fudhatte).\n  c) Siyaasa (Dhiyeenya Galaana Diimaatiin weerara alaa hedduuf saaxilamuu).",
+            "am": "• አጎራባች መገኛ (Vicinal Location — 6 አጎራባች አገራት)፦\n  - ሱዳን (በምዕራብና ሰሜን ምዕራብ)፣ ደቡብ ሱዳን (በደቡብ ምዕራብ)፣ ኬንያ (በደቡብ)፣ ሶማሊያ (በምሥራቅና ደቡብ ምሥራቅ)፣ ጅቡቲ (በምሥራቅ — ስለዚህ ኢትዮጵያ ከጅቡቲ **በስተ ምዕራብ [West]** ትገኛለች!)፣ ኤርትራ (በሰሜንና ሰሜን ምሥራቅ)።\n• ከውኃ አካላትና የብስ አንጻር፦ በአፍሪካ ቀንድ፣ ከዓረብ ልሳነ ምድር በስተ ደቡብ ምዕራብ፣ ከአውሮፓ በስተ ደቡብ፣ ከሕንድ ውቅያኖስ በስተ ሰሜን ምዕራብ፣ በናይል ተፋሰስ ውስጥ።\n• 3ቱ አንድምታዎች፦ የአየር ንብረት (Climate)፣ ማኅበራዊ-ባህላዊ (ለመካከለኛው ምሥራቅ ቅርብ በመሆኗ ዋና ዋና ሃይማኖቶችን ቀድማ መቀበሏ) እና ፖለቲካዊ (ለቀይ ባሕር ቅርብ በመሆኗ ለውጭ ወረራዎች መጋለጧ)።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Trap (HU Midterm 2 Q7 & Midterm 3 Q6):\n1. 'Ethiopia is found in the Horn of Africa because of its *astronomical* location' = **FALSE!** (Being in the Horn of Africa is **Relative Location**, not Astronomical!).\n2. 'Vicinal location relates places to large landmasses and water bodies' = **FALSE!** (Vicinal location is strictly **neighboring countries**!).",
+          "om": "🦅 Kiyyoo Qormaata Mid HU:\n1. 'Itoophiyaan Gaafa Afrikaa keessa kan argamtu sababa astronomical location tiin' = **SOBA!** (Kun Relative location dha!).\n2. 'Vicinal location qaama bishaanii fi lafa gurguddaa ibsa' = **SOBA!** (Vicinal biyyoota ollaa 6n qofa ibsa!).",
+          "am": "🦅 የሐረማያ ሚድ ፈተና ወጥመድ፦\n1. 'ኢትዮጵያ በአፍሪካ ቀንድ የምትገኘው በአስትሮኖሚያዊ መገኛዋ ነው' = **ሐሰት!** (ይህ አንጻራዊ መገኛ ነው!)።\n2. 'Vicinal location ከትልልቅ የውኃ አካላት አንጻር ያለውን መገኛ ይገልጻል' = **ሐሰት!** (Vicinal የሚገልጸው 6ቱን አጎራባች አገራት ብቻ ነው!)።"
+        }
+      },
+      {
+        "lesson_id": "gees_ch1_l3",
+        "title": {
+          "en": "Lesson 3: Size, 5 Country Shapes & The 4 Indices of Compactness",
+          "om": "Barnoota 3: Bal'ina, Boca Biyyootaa 5n fi Safartuulee Compactness 4n",
+          "am": "ትምህርት 3፡ የኢትዮጵያ ስፋት፣ 5ቱ የአገራት ቅርጾች እና 4ቱ የCompactness መለኪያዎች"
+        },
+        "real_life_hook": {
+          "en": "📐 Protruded vs. Elongated vs. Perforated (Tested on ALL 3 HU Midterms!): Every Haramaya Geography Midterm tries to trick you on country shapes:\n• **Compact:** Distance from center to any border doesn't vary much (Ethiopia — best for defense and socio-economic integration!).\n• **Protruded:** Compact in one part, but has **one portion much more elongated** than the rest (**Myanmar and Eritrea** — HU Mid 1 Q3 & Mid 3 T/F Q4!).\n• **Elongated:** Geographically long and narrow (**Chile**).\n• **Perforated:** Completely surrounds another state (**South Africa** surrounding Lesotho).",
+          "om": "📐 Boca Biyyootaa 5n (Qormaata Mid HU 3n Irratti Gaafatame!):\n• **Compact**: Giddu-gala irraa gara daangaatti fageenyi wal-dhibdee guddaa hin qabu (**Itoophiyaa**).\n• **Protruded**: Kutaan tokko kan hafan caalaa dheeratee kan ba'e (**Eritrea fi Myanmar** — Qormaata Mid 1 Q3!).\n• **Elongated**: Dheeraa fi dhiphaa (**Chile**).\n• **Perforated**: Biyya biraa guutummaatti kan marse (**South Africa**).",
+          "am": "📐 5ቱ የአገራት ቅርጾች (በሦስቱም የሐረማያ ሚድ ፈተናዎች ላይ የተጠየቀ!)፦\n• **Compact (ክብ/ጥቅልል)**፦ ከመሃል ወደ ድንበር ያለው ርቀት ብዙ የማይለያይ (**ኢትዮጵያ** — ለመከላከያና ለኢኮኖሚ ትስስር ምቹ!)።\n• **Protruded**፦ አንዱ ክፍሏ ከሌላው በጣም ተطቶ የወጣ (**ኤርትራ እና ምያንማር** — የሚድ ፈተና Q3!)።\n• **Elongated (ረጅምና ቀጭን)**፦ እንደ **ቺሊ (Chile)**።\n• **Perforated**፦ ሌላ አገርን ሙሉ በሙሉ የከበበች (**ደቡብ አፍሪካ**)።"
+        },
+        "key_points": [
+          {
+            "badge": "📏 1.2.2 Size of Ethiopia: Facts, Advantages & Disadvantages (Table 1.2)",
+            "en": "• Total Area: Approximately **1,106,000 km²** — **8th largest in Africa** and **25th in the World**.\n• Dimensions: 1,639 km East–West and 1,577 km North–South. Water bodies cover **0.7%** of the country.\n• 6 Advantages of Ethiopia's Large Size:\n  1. Possesses diverse agro-ecological zones.\n  2. Variety of natural resources.\n  3. Owns extensive arable land.\n  4. Has a larger population size.\n  5. Home for diverse cultures.\n  6. Greater depth in defense against external invasion.\n• 4 Disadvantages of Ethiopia's Large Size (HU Midterm 2 Q8 Trap!):\n  1. Demands greater capital to construct infrastructural facilities.\n  2. **Requires a large army to protect its territory**.\n  3. Difficult for effective administration.\n  4. Difficult for socio-economic integration.",
+            "om": "• Bal'ina Waliigalaa: **1,106,000 km²** (Afrikaa keessaa **8ffaa**, Addunyaa irraa **25ffaa**). Qaamni bishaanii **0.7%** uwwisa.\n• Faayidaalee Bal'ina Itoophiyaa (6): Qilleensa (agro-ecology) garaagaraa, qabeenya uumamaa hedduu, lafa qonnaa bal'aa, uummata baay'ee, aadaa garaagaraa, fi ittisa biyyaatiif fageenya (depth) gaarii.\n• Miidhaa/Rakkoolee Bal'ina Itoophiyaa (4): Bu'uuraalee misoomaa ijaaruuf maallaqa guddaa gaafata, **daangaa eeguuf waraana (army) guddaa gaafata (Mid 2 Q8!)**, bulchiinsaa fi walitti hidhamiinsa diinagdeetiif ulfaataadha.",
+            "am": "• አጠቃላይ ስፋት፦ **1,106,000 ካሬ ኪ.ሜ** (ከአፍሪካ **8ኛ**፣ ከዓለም **25ኛ**)። የውኃ አካላት **0.7%** ይሸፍናሉ።\n• የስፋቷ 6 ጥቅሞች (Advantages)፦ የተለያዩ የአየር ንብረት ክልሎች፣ የተለያዩ የተፈጥሮ ሀብቶች፣ ሰፊ የእርሻ መሬት፣ ከፍተኛ የሕዝብ ቁጥር፣ የብዙ ባህሎች መኖሪያ እና ለውጭ ወረራ መከላከያ ጥልቀት መስጠቱ።\n• የስፋቷ 4 ጉዳቶች/ፈተናዎች (Disadvantages)፦ ለመሠረተ ልማት ከፍተኛ ካፒታል ይጠይቃል፣ **ድንበርን ለመጠበቅ ግዙፍ ሠራዊት ይጠይቃል (Mid 2 Q8!)**፣ ለአስተዳደርና ለኢኮኖሚ ትስስር አስቸጋሪ ነው።"
+          },
+          {
+            "badge": "📐 1.2.3 The 5 Shapes of Countries & 4 Indices of Compactness (Table 1.3)",
+            "en": "• The 5 Categories of Country Shapes:\n  1. Compact: Distance from geographic center to any border does not vary greatly (easier for defense, administration, and socio-economic integration — e.g., Ethiopia, Kenya).\n  2. Fragmented: Divided from other parts by water, land, or other countries (e.g., Philippines, Indonesia).\n  3. Elongated: Geographically long and relatively narrow (e.g., Chile, Gambia).\n  4. Perforated: Completely surrounds another country (e.g., Republic of South Africa surrounding Lesotho).\n  5. Protruded: Compact in one direction, but has one portion much more elongated than the rest (e.g., Myanmar and Eritrea).\n• The 4 Measures (Indices) of Compactness (How close a country is to a perfect circle):\n  1. Area-Boundary Ratio (A/B): Ratio of Area to Boundary length. 👉 **The HIGHER the A/B ratio, the GREATER the compactness!** (Ethiopia = 1,106,000 / 5,260 = **210.27**).\n  2. Boundary-Circumference Ratio (B/C): Ratio of Boundary length to Circumference of a circle with the same area. 👉 **The NEARER the B/C ratio to 1, the MORE compact!** (Ethiopia = **1.41**; Kenya = 1.33; Eritrea = 1.99).\n  3. Area-Circumference Ratio (A/C): Ratio of Area to Circumference of the smallest inscribing circle. 👉 **The HIGHER the A/C ratio, the GREATER the compactness!** (Ethiopia = **296.61**).\n  4. Area-Area Ratio (A/A'): Ratio of Actual Area to Area of the smallest inscribing circle (radius = half of longest distance between two extreme boundary points). 👉 **The NEARER the A/A' ratio to 1, the MORE compact!**",
+            "om": "• Safartuulee Compactness 4n (Furtuu Qormaata Mid HU!):\n  1. **Area-Boundary Ratio (A/B)**: 👉 A/B yeroo **OL-KA'U (Higher)**, compactness ni dabala! (Itoophiyaa = 210.27).\n  2. **Boundary-Circumference Ratio (B/C)**: 👉 B/C yeroo **1'tti DHIYAATU (Nearer to 1)**, compactness ni dabala! (Itoophiyaa = 1.41).\n  3. **Area-Circumference Ratio (A/C)**: 👉 A/C yeroo **OL-KA'U (Higher)**, compactness ni dabala! (Itoophiyaa = 296.61).\n  4. **Area-Area Ratio (A/A')**: 👉 A/A' yeroo **1'tti DHIYAATU (Nearer to 1)**, compactness ni dabala!",
+            "am": "• 4ቱ የጥቅልልነት መለኪያዎች (Indices of Compactness — የሚድ ፈተና ቁልፍ!)፦\n  1. **Area-Boundary Ratio (A/B)**፦ 👉 የA/B ውጤት **ከፍ ባለ ቁጥር (Higher)** አገሪቱ ይበልጥ Compact ናት! (ኢትዮጵያ = 210.27)።\n  2. **Boundary-Circumference Ratio (B/C)**፦ 👉 የB/C ውጤት **ወደ 1 በተጠጋ ቁጥር (Nearer to 1)** አገሪቱ ይበልጥ Compact ናት! (ኢትዮጵያ = 1.41)።\n  3. **Area-Circumference Ratio (A/C)**፦ 👉 የA/C ውጤት **ከፍ ባለ ቁጥር (Higher)** አገሪቱ ይበልጥ Compact ናት! (ኢትዮጵያ = 296.61)።\n  4. **Area-Area Ratio (A/A')**፦ 👉 የA/A' ውጤት **ወደ 1 በተጠጋ ቁጥር (Nearer to 1)** አገሪቱ ይበልጥ Compact ናት!"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Instant Memory Trick for the 4 Compactness Ratios:\n• **A/B** and **A/C** = **HIGHER** is more compact!\n• **B/C** and **A/A'** (same units: length/length and area/area) = **NEARER TO 1** is more compact!",
+          "om": "🦅 Tooftaa Salphaa Ratios 4n:\n• **A/B** fi **A/C** = **HIGHER (Ol-ka'aa)** ta'uu qaba!\n• **B/C** fi **A/A'** (yuunitii walfakkaataa) = **NEARER TO 1 (1'tti dhiyaachuu)** qaba!",
+          "am": "🦅 4ቱን ሬโชዎች በቀላሉ መያዣ ዘዴ፦\n• **A/B** እና **A/C** = **ከፍ ሲል (HIGHER)** ይበልጥ Compact ነው!\n• **B/C** እና **A/A'** (ተመሳሳይ አሃድ ያላቸው) = **ወደ 1 ሲጠጋ (NEARER TO 1)** ይበልጥ Compact ነው!"
+        }
+      },
+      {
+        "lesson_id": "gees_ch1_l4",
+        "title": {
+          "en": "Lesson 4: Basic Skills of Map Reading (Types, 6 Marginal Elements & Principles)",
+          "om": "Barnoota 4: Dandeettii Bu'uuraa Dubbisa Kaartaa (Gosoota, Qarree 6n fi Qajeelfamoota)",
+          "am": "ትምህርት 4፡ መሠረታዊ የካርታ ንባብ ክህሎት (ዓይነቶች፣ 6ቱ የጠርዝ መረጃዎች እና መርሆዎች)"
+        },
+        "real_life_hook": {
+          "en": "🗺️ Two HU Midterm Traps on Maps (Midterm 1 Fill-in Q1 & Midterm 3 Q9): On Midterm 1, Fill-in-the-blank Q1 asked: *'______ is a component of marginal information on a map constituting a list of all conventional signs and symbols along with their meanings.'* Answer: **Key (Legend)**! And on Midterm 3, Q9 asked which statement is FALSE about a map: *'A map is the EXACT representation of part or whole of the Earth's surface'* is **FALSE**—a map is a **two-dimensional SCALED (simplified/reduced) representation**, never exact 1:1 reality!",
+          "om": "🗺️ Kiyyoo Qormaata Mid HU Lama: (1) Odeeffannoo qarree kaartaa kan mallattoolee fi hiika isaanii tarreessu = **Key (Legend)**! (2) 'Map is the EXACT representation of the Earth's surface' kan jedhu **SOBA**—kaartaan fakkii **SCALED (gadi xiqqaate) fi 2-dimensional** dha!",
+          "am": "🗺️ ሁለት የሚድ ፈተና ወጥመዶች፦ (1) በካርታ ላይ የሚገኙ ምልክቶችንና ትርጉማቸውን የሚዘረዝር የጠርዝ መረጃ = **Key (Legend / መፍቻ)**! (2) 'ካርታ የምድር ገጽ ፍጹም ትክክለኛ (exact) ወካይ ነው' የሚለው **ሐሰት** ነው—ካርታ በልኬት የተቀነሰ (scaled) ባለ ሁለት አውታር (2D) ወካይ ነው!"
+        },
+        "key_points": [
+          {
+            "badge": "🗺️ 1.3 Definition, Types of Maps & The 4 Factors of Topographic Maps",
+            "en": "• Definition: A map is a two-dimensional SCALED representation of part or whole of the Earth's surface on a flat body (paper, board, wood, or cloth). Identifies both natural features (mountains, rivers, plateaus) and manmade features (roads, railways, dams, buildings).\n• Two Main Types of Maps Considered in This Course (Page 10):\n  1. Topographical Maps: Depict one or more natural and cultural features of an area (can be small, medium, or large scale).\n     - ⚠️ HU Midterm 2 Q12: The content of a topographic map depends on **4 factors**: (1) Purpose of the map, (2) Scale of the map, (3) Date of compilation, and (4) Nature of the land represented!\n  2. Special Purpose / Statistical Maps: Show the distribution of a specific aspect (e.g., temperature, rainfall, settlement, or vegetation).",
+            "om": "• Hiika Kaartaa: Fakkii 2-dimensional SCALED (safartuun gadi xiqqaate) kan kutaalee ykn guutummaa fuula Lafaa waraqaa ykn gabatee diriiraa irratti agarsiisudha.\n• Gosoota Kaartaa 2n:\n  1. **Topographical Maps**: Wantoota uumamaa fi nam-tolchee agarsiisa. Qabiyyeen isaa wantoota **4** irratti hundaa'a (Mid 2 Q12): (1) Purpose (kaayyoo), (2) Scale, (3) Date of compilation (guyyaa qophaa'e), fi (4) Nature of the land (haala lafichaa)!\n  2. **Special Purpose / Statistical Maps**: Faca'iinsa wanta tokkoo qofa agarsiisa (fkn: ho'a, rooba, qubsuma).",
+            "am": "• የካርታ ትርጉም፦ የምድርን ገጽ በከፊል ወይም በሙሉ በዝርግ ነገር ላይ በልኬት (scaled) የሚያሳይ ባለ ሁለት አውታር (2D) ምስል ነው።\n• 2ቱ ዋና የካርታ ዓይነቶች፦\n  1. **Topographical Maps**፦ የተፈጥሮና ሰው ሠራሽ ገጽታዎችን ያሳያሉ። ይዘታቸው በ**4 ነገሮች** ላይ ይወሰናል (Mid 2 Q12)፦ (1) በካርታው ዓላማ (purpose)፣ (2) በልኬቱ (scale)፣ (3) በተዘጋጀበት ቀን (date of compilation) እና (4) በመሬቱ ተፈጥሮ (nature of the land)!\n  2. **Special Purpose / Statistical Maps**፦ የአንድን የተወሰነ ነገር ስርጭት (ለምሳሌ፦ የሙቀት፣ የዝናብ ወይም የሕዝብ ስርጭት) ያሳያሉ።"
+          },
+          {
+            "badge": "🧭 The 6 Marginal Information Elements & Basic Principles of Map Reading",
+            "en": "• 6 Marginal Information Elements on Maps (Page 10):\n  a) Title: Heading telling what the map is all about.\n  b) Key (Legend): List of all conventional symbols and signs shown on the map with their meaning/interpretation (HU Midterm Fill-in Q1!).\n  c) Scale: Ratio between distance on the map and actual ground distance (expressed in 3 ways: Representative Fraction [RF], Statement/Verbal scale, and Linear/Graphic scale).\n  d) North Arrow: Indicates the north direction on a map to orient all other directions.\n  e) Margin: The outer frame showing the end of the mapped area.\n  f) Date of Compilation: Date of publication—tells whether the map is updated or outdated.\n• Basic Principles of Map Reading (Page 10–11):\n  1. Visualizing Symbols: Translating map symbols into real-world landscape images.\n  2. Knowledge of Directions: Determining North (the North Arrow) FIRST before locating features.\n  3. Grid Reference System: Using numbered grid lines (series of numbers) to accurately pinpoint locations on a map.",
+            "om": "• Odeeffannoo Qarree Kaartaa 6n (Marginal Information — Fuula 10):\n  a) **Title** (Mata-duree)\n  b) **Key / Legend** (Hiika mallattoolee — Qormaata Mid 1 Q1!)\n  c) **Scale** (Hariiroo fageenya kaartaa fi lafaa: RF, Statement, Linear)\n  d) **North Arrow** (Xiyya Kaabaa)\n  e) **Margin** (Daangaa kaartichaa)\n  f) **Date of Compilation** (Bara maxxanfame — haaromsamuu isaa beekuuf).\n• Qajeelfamoota Dubbisa Kaartaa 3n: (1) Mallattoolee gara fakkii lafaatti jijjiiruu, (2) Kallattii Kaabaa (North Arrow) DURA adda baafachuu, (3) **Grid Reference** (sararoota lakkoofsaa) fayyadamuu.",
+            "am": "• 6ቱ የካርታ ጠርዝ መረጃዎች (Marginal Information — ገጽ 10)፦\n  a) **Title** (ርዕስ)\n  b) **Key / Legend** (መፍቻ — የምልክቶች ዝርዝርና ትርጉም — Mid 1 Q1!)\n  c) **Scale** (ልኬት — በካርታውና በመሬት ላይ ያለው ርቀት ንጽጽር)\n  d) **North Arrow** (የሰሜን አቅጣጫ ጠቋሚ)\n  e) **Margin** (የካርታው ፍሬም/ድንበር)\n  f) **Date of Compilation** (የተዘጋጀበት ጊዜ — ወቅታዊ መሆኑን ለማወቅ)።\n• 3ቱ የካርታ ንባብ መርሆዎች፦ (1) ምልክቶችን በአእምሮ መሳል፣ (2) በቅድሚያ የሰሜን አቅጣጫን (North Arrow) መለየት፣ (3) **Grid Reference** (የቁጥር መስመሮችን) መጠቀም።"
+          }
+        ],
+        "eagle_tip": {
+          "en": "🦅 Eagle Exam Key: Before locating any feature on a map, what is the FIRST direction a map reader must determine? **North (using the North Arrow)**!",
+          "om": "🦅 Furtuu Qormaataa: Kaartaa dubbisuu jalqabuun dura kallattiin DURA adda baafamuu qabu kami? **Kaaba (North Arrow)**!",
+          "am": "🦅 የፈተና ቁልፍ፦ በካርታ ላይ ማንኛውንም ነገር ከመፈለግህ በፊት በቅድሚያ መለየት ያለብህ አቅጣጫ የቱ ነው? **ሰሜን (North Arrow)**!"
+        }
+      }
+    ],
+    "misconception_destroyer": [
+      {
+        "id": "gees_ch1_m1",
+        "claim": {
+          "en": "Myth #1: 'A country which has one portion much more elongated than the rest of the country is called an Elongated shape country.'",
+          "om": "Hubannoo Dogoggoraa #1: 'Biyti kutaan ishee tokko kutaalee hafan caalaa dheeratee ba'e Elongated shape country jedhamti.'",
+          "am": "የተሳሳተ ግንዛቤ #1፡ 'አንዱ ክፍሏ ከሌላው ክፍሏ በጣም ተطቶ የወጣ አገር Elongated shape country ትባላለች።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Tested directly on Haramaya Midterm 1 Q3 and Midterm 3 T/F Q4! A country that is compact in one part with ONE portion much more elongated than the rest (like Eritrea or Myanmar) is a **PROTRUDED shape country**! An **Elongated** country (like Chile) is long and narrow along its entire length!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qormaata Mid HU 1 Q3 fi Mid 3 T/F Q4 irratti gaafatameera! Biyti kutaan ishee tokko kan hafan caalaa dheeratee ba'e (fkn: Eritrea fi Myanmar) **PROTRUDED shape** jedhamti malee Elongated miti!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ በሐረማያ ሚድ ፈተና 1 Q3 እና ሚድ 3 T/F Q4 ላይ በቀጥታ የተጠየቀ ወጥመድ ነው! አንዱ ክፍሏ ከሌላው ተطቶ የወጣ አገር (እንደ ኤርትራና ምያንማር) **PROTRUDED shape** ትባላለች እንጂ Elongated አይደለችም!"
+        }
+      },
+      {
+        "id": "gees_ch1_m2",
+        "claim": {
+          "en": "Myth #2: 'Because of its longitudinal extension, Ethiopia experiences a tropical climate, and the length of time between its easternmost and westernmost tips is the same.'",
+          "om": "Hubannoo Dogoggoraa #2: 'Sababa longitudinal extension isheetiin Itoophiyaan qilleensa tropical qabdi, akkasumas sa'aatiin fiixee bahaa fi dhihaa ishee wal-qixa.'",
+          "am": "የተሳሳተ ግንዛቤ #2፡ 'ኢትዮጵያ በኬንትሮስ (longitudinal) መገኛዋ ምክንያት ሞቃታማ የአየር ንብረት አላት፤ እንዲሁም በምሥራቅና በምዕራብ ጫፎቿ መካከል የሰዓት ልዩነት የለም።'"
+        },
+        "destruction": {
+          "en": "🔥 TRAP DESTROYED (FALSE!): Both halves were tested as traps on HU Midterms (Mid 1 Q18 & Mid 3 Q10)! (1) Tropical climate is due to **LATITUDINAL** extension (3°N–15°N). (2) Because of its 15° **LONGITUDINAL** extension (33°E–48°E), there is a **1-HOUR time difference** between the easternmost and westernmost tips of Ethiopia!",
+          "om": "🔥 KIYYOON DIIGAMEERA (SOBA!): Qilleensi tropical sababa **LATITUDE (3°N–15°N)** tiin dhufa! Sababa **LONGITUDE (33°E–48°E = 15°)** tiin immoo fiixee bahaa fi dhihaa Itoophiyaa gidduu garaagarummaa **SA'AATII 1 (1 hour difference)** tu jira!",
+          "am": "🔥 ወጥመዱ ተሰብሯል (ሐሰት!)፦ ሞቃታማ የአየር ንብረት የተገኘው በ**LATITUDE (3°N–15°N)** ምክንያት ነው! በ15° **LONGITUDE (33°E–48°E)** ምክንያት ደግሞ በምሥራቅና በምዕራብ ጫፎች መካከል **የ1 ሰዓት ልዩነት** አለ!"
+        }
+      }
+    ],
+    "retrieval_prompts": [
+      {
+        "badge": "🧠 Active Recall #1: The 4 Extreme Points of Ethiopia",
+        "prompt": {
+          "en": "Name the exact 4 extreme points and degree coordinates of Ethiopia: South (3°N), North (15°N), West (33°E), and East (48°E).",
+          "om": "Fiixeewwan Itoophiyaa 4n maqaa fi digirii isaaniitiin himi: Kibba (3°N), Kaaba (15°N), Dhiha (33°E), fi Baha (48°E).",
+          "am": "የኢትዮጵያን 4ቱን ጫፎች ከነዲግሪያቸው ጥቀስ፦ ደቡብ (3°N)፣ ሰሜን (15°N)፣ ምዕራብ (33°E) እና ምሥራቅ (48°E)።"
+        },
+        "ideal_answer": {
+          "en": "✅ • South: **3°N — Moyale**\n• North: **15°N — Bademe** (northernmost tip of Tigray)\n• West: **33°E — Akobo**\n• East: **48°E — Tip of Ogaden**",
+          "om": "✅ • Kibba: **3°N — Moyale**\n• Kaaba: **15°N — Bademe**\n• Dhiha: **33°E — Akobo**\n• Baha: **48°E — Fiixee Ogaden**",
+          "am": "✅ • ደቡብ፦ **3°N — ሞያሌ**\n• ሰሜን፦ **15°N — ባድመ**\n• ምዕራብ፦ **33°E — አኮቦ**\n• ምሥራቅ፦ **48°E — የኦጋዴን ጫፍ**"
+        }
+      }
+    ],
+    "exam_intelligence_questions": []
+  }
+}
