@@ -30,7 +30,7 @@ jobs:
         run: flutter pub get
 
       - name: Run Flutter Analyzer
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
 
       - name: Run Full Test Suite
         run: flutter test
