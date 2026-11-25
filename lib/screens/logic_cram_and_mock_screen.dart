@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import '../main.dart' show EagleLang;
+import '../widgets/eagle_glass.dart';
 
 class LogicCramAndMockScreen extends StatefulWidget {
   final EagleLang lang;
@@ -129,12 +130,13 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: const Color(0xFF080B1A),
-      appBar: AppBar(
-        backgroundColor: const Color(0xFF0F172A),
-        foregroundColor: Colors.white,
-        elevation: 0,
+    return EagleAmbientBackground(
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        appBar: AppBar(
+          backgroundColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
+          foregroundColor: Colors.white,
+          elevation: 0,
         title: Text(
           _tr(
             '🔥 HU Exam Cram & Timed Simulator',
@@ -172,10 +174,10 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
           Container(
             padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
             decoration: BoxDecoration(
-              color: const Color(0xFF0F172A),
+              color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
               border: Border(
                 bottom: BorderSide(
-                  color: const Color(0xFF00F0FF).withValues(alpha: 0.25),
+                  color: EagleGlassColors.cyan.withValues(alpha: 0.25),
                 ),
               ),
             ),
@@ -233,6 +235,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
           ),
         ],
       ),
+      ),
     );
   }
 
@@ -277,14 +280,12 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
       itemBuilder: (context, index) {
         final card = cards[index];
         final Color color = card['color'] as Color;
-        return Container(
+        return EagleGlassCard(
           margin: const EdgeInsets.only(bottom: 16),
           padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: const Color(0xFF151B4A),
-            borderRadius: BorderRadius.circular(18),
-            border: Border.all(color: color.withValues(alpha: 0.55), width: 1.4),
-          ),
+          borderRadius: 18,
+          borderWidth: 1.3,
+          accentColor: color,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -354,15 +355,12 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
 
     if (!_examStarted) {
       return Center(
-        child: Padding(
+        child: SingleChildScrollView(
           padding: const EdgeInsets.all(24),
-          child: Container(
+          child: EagleGlassCard(
             padding: const EdgeInsets.all(24),
-            decoration: BoxDecoration(
-              color: const Color(0xFF151B4A),
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.5)),
-            ),
+            borderRadius: 20,
+            accentColor: EagleGlassColors.cyan,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -485,18 +483,15 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
               final correctIdx = q['ans'] as int;
               final userPick = _userAnswers[qIdx];
 
-              return Container(
+              return EagleGlassCard(
                 margin: const EdgeInsets.only(bottom: 16),
                 padding: const EdgeInsets.all(16),
-                decoration: BoxDecoration(
-                  color: const Color(0xFF151B4A),
-                  borderRadius: BorderRadius.circular(16),
-                  border: Border.all(
-                    color: _examSubmitted
-                        ? (userPick == correctIdx ? const Color(0xFF4ADE80) : const Color(0xFFF87171))
-                        : Colors.white24,
-                  ),
-                ),
+                borderRadius: 16,
+                accentColor: _examSubmitted
+                    ? (userPick == correctIdx
+                        ? const Color(0xFF4ADE80)
+                        : const Color(0xFFF87171))
+                    : EagleGlassColors.cyan,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [

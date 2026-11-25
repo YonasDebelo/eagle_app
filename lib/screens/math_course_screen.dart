@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
 class MathCourseScreen extends StatefulWidget {
@@ -109,27 +110,23 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
 
     final chapters = _isSocialScience ? socialChapters : naturalChapters;
 
-    return ListView(
-      padding: const EdgeInsets.all(18),
-      children: [
-        // 📐 Header Banner
-        Container(
-          padding: const EdgeInsets.all(18),
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: _isSocialScience
-                  ? const [Color(0xFF4C1D95), Color(0xFF0F172A)]
-                  : const [Color(0xFF0C4A6E), Color(0xFF0F172A)],
-            ),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(
-              color: (_isSocialScience
-                      ? const Color(0xFFA855F7)
-                      : const Color(0xFF38BDF8))
-                  .withValues(alpha: 0.6),
-            ),
-          ),
-          child: Column(
+    return EagleAmbientBackground(
+      child: ListView(
+        padding: const EdgeInsets.all(18),
+        children: [
+          // 📐 Header Banner
+          EagleGlassCard(
+            padding: const EdgeInsets.all(18),
+            borderRadius: 20,
+            accentColor: _isSocialScience
+                ? EagleGlassColors.purpleGlow
+                : const Color(0xFF38BDF8),
+            topColor: (_isSocialScience
+                    ? const Color(0xFF4C1D95)
+                    : const Color(0xFF0C4A6E))
+                .withValues(alpha: 0.72),
+            bottomColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.84),
+            child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
@@ -163,15 +160,10 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
         const SizedBox(height: 14),
 
         // 🔬 / ⚖️ 2-Pill Stream Selector
-        Container(
+        EagleGlassCard(
           padding: const EdgeInsets.all(4),
-          decoration: BoxDecoration(
-            color: const Color(0xFF0F172A),
-            borderRadius: BorderRadius.circular(14),
-            border: Border.all(
-              color: const Color(0xFF38BDF8).withValues(alpha: 0.25),
-            ),
-          ),
+          borderRadius: 14,
+          accentColor: const Color(0xFF38BDF8),
           child: Row(
             children: [
               Expanded(
@@ -255,22 +247,13 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
         const SizedBox(height: 14),
 
         // 📐 Milestone & Scope Card
-        Container(
+        EagleGlassCard(
           padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: _isSocialScience
-                  ? const [Color(0xFF581C87), Color(0xFF2E1065)]
-                  : const [Color(0xFF075985), Color(0xFF082F49)],
-            ),
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(
-              color: _isSocialScience
-                  ? const Color(0xFFA855F7)
-                  : const Color(0xFF38BDF8),
-              width: 1.5,
-            ),
-          ),
+          borderRadius: 16,
+          borderWidth: 1.4,
+          accentColor: _isSocialScience
+              ? EagleGlassColors.purpleGlow
+              : const Color(0xFF38BDF8),
           child: Row(
             children: [
               Icon(
@@ -337,19 +320,15 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
           final tag = ch['tag'] as String;
           final isMidterm = tag.contains('MIDTERM');
 
-          return Card(
-            color: const Color(0xFF14183E),
+          return EagleGlassCard(
             margin: const EdgeInsets.only(bottom: 12),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(16),
-              side: BorderSide(
-                color: unlocked
-                    ? (_isSocialScience
-                        ? const Color(0xFFA855F7).withValues(alpha: 0.5)
-                        : const Color(0xFF38BDF8).withValues(alpha: 0.5))
-                    : Colors.white12,
-              ),
-            ),
+            padding: EdgeInsets.zero,
+            borderRadius: 16,
+            accentColor: unlocked
+                ? (_isSocialScience
+                    ? EagleGlassColors.purpleGlow
+                    : const Color(0xFF38BDF8))
+                : null,
             child: ListTile(
               contentPadding: const EdgeInsets.all(16),
               leading: CircleAvatar(
@@ -433,6 +412,7 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
           );
         }),
       ],
+      ),
     );
   }
 
@@ -490,48 +470,11 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
   }
 
   void _showSemesterPassModal(BuildContext context) {
-    showDialog(
-      context: context,
-      builder: (_) => AlertDialog(
-        backgroundColor: const Color(0xFF14183E),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(22),
-          side: const BorderSide(color: Color(0xFF38BDF8)),
-        ),
-        title: const Text('🦅 Unlock Full EAGLE Semester Pass'),
-        content: const Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              AccessPolicy.premiumModalCopy,
-              style: TextStyle(color: Colors.white70, fontSize: 13),
-            ),
-            SizedBox(height: 14),
-            Text('💳 Semester Fee: 150 ETB (One-Time)'),
-            Text('📱 Telebirr / CBE Birr Ref: EAGLE-HU-8492'),
-            Text('🔒 Bound to Device Hardware ID (Offline-Ready)'),
-            Text('✈️ ${AccessPolicy.vipTelegramInfoText}'),
-          ],
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: const Text('Later'),
-          ),
-          ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: const Color(0xFF38BDF8),
-              foregroundColor: Colors.black,
-            ),
-            onPressed: () {
-              widget.onUnlockPremium();
-              Navigator.pop(context);
-            },
-            child: const Text('Simulate Admin Approval (Unlock Demo)'),
-          ),
-        ],
-      ),
+    showEagleSemesterPassDialog(
+      context,
+      onUnlockPremium: widget.onUnlockPremium,
+      accentColor: const Color(0xFF38BDF8),
+      buttonForegroundColor: Colors.black,
     );
   }
 }

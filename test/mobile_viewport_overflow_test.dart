@@ -216,5 +216,57 @@ void main() {
         expect(find.byType(LogicCramAndMockScreen), findsOneWidget);
       }
     });
+
+    testWidgets('Sprint 5: Amharic Hero Quote, Course Count (11), Stream Label & Single-Line Percentages', (tester) async {
+      tester.view.physicalSize = const Size(360, 800);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(() {
+        tester.view.resetPhysicalSize();
+        tester.view.resetDevicePixelRatio();
+      });
+
+      await tester.pumpWidget(
+        _wrapWithBudgetPhone(
+          MainShell(
+            lang: EagleLang.am,
+            onLangChanged: (_) {},
+            isPremium: false,
+            onUnlockPremium: () {},
+            eisScore: 250,
+            onAddEis: (_) {},
+            stream: 'Natural Science',
+            dreamDept: 'Software Engineering',
+            onReplayOrientation: () {},
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      // 1. Amharic Eagle Quote appears when EagleLang.am is active
+      expect(
+        find.text('ንስር ከሌሎች ወፎች ጋር አይፎካከርም፤ የተሻለ የራሱ ማንነት መሆን ላይ ብቻ ያተኩራል።'),
+        findsOneWidget,
+      );
+
+      // 2. Switch to Courses tab and verify clean stream filter & matching count (11)
+      await tester.tap(find.text('Courses').last);
+      await tester.pumpAndSettle();
+
+      expect(find.text('🌟 All Courses (11)'), findsOneWidget);
+      expect(find.text('🔬 Natural Science Stream • Sem 1'), findsOneWidget);
+      expect(find.textContaining('(11)'), findsWidgets);
+
+      // Tap Natural Science filter chip and verify header reflects 6 courses
+      await tester.tap(find.text('🔬 Natural Science Stream • Sem 1'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('6'), findsWidgets);
+
+      // 3. Verify Logic Ch.1 mission om no longer contains stray Arabic word
+      final raw = File('assets/data/logic_chapter_1_trilingual.json').readAsStringSync();
+      final data = jsonDecode(raw) as Map<String, dynamic>;
+      final missionOm = (data['chapter'] as Map<String, dynamic>)['mission']['om'] as String;
+      expect(missionOm, contains('sammuutti qabachuu (memorize)'));
+      expect(missionOm.contains('حفظ'), isFalse);
+    });
   });
 }

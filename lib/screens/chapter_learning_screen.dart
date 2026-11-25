@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/eagle_state_controller.dart';
 import '../widgets/beta_bug_reporter.dart';
+import '../widgets/eagle_glass.dart';
 import '../widgets/eagle_text_formatter.dart';
 import '../widgets/hu_exam_arena.dart';
 import '../widgets/logic_visual_diagrams.dart';
@@ -168,12 +169,13 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
             width: double.infinity,
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: const Color(0xFF0F172A).withValues(alpha: 0.85),
+              color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: _currentLang == EagleLang.om
-                    ? const Color(0xFF10B981)
-                    : const Color(0xFFF59E0B),
+                color: (_currentLang == EagleLang.om
+                        ? const Color(0xFF10B981)
+                        : EagleGlassColors.gold)
+                    .withValues(alpha: 0.65),
               ),
             ),
             child: buildFormattedText(
@@ -235,9 +237,12 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   @override
   Widget build(BuildContext context) {
     final chapter = (widget.data['chapter'] as Map<String, dynamic>?) ?? widget.data;
-    return Scaffold(
-      appBar: AppBar(
-        backgroundColor: const Color(0xFF0D1235),
+    return EagleAmbientBackground(
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        appBar: AppBar(
+          backgroundColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
+          elevation: 0,
         title: Text(
           widget.displayChapterNumber != null && chapter['title'] is Map
               ? _tr(chapter, 'title').replaceFirst(RegExp(r'Chapter \d+'), 'Chapter ${widget.displayChapterNumber}')
@@ -310,9 +315,16 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
               child: Container(
                 padding: const EdgeInsets.all(2),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF0B102E),
+                  gradient: LinearGradient(
+                    colors: [
+                      EagleGlassColors.surfaceTop.withValues(alpha: 0.78),
+                      EagleGlassColors.surfaceBottom.withValues(alpha: 0.88),
+                    ],
+                  ),
                   borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: Colors.white24),
+                  border: Border.all(
+                    color: EagleGlassColors.cyan.withValues(alpha: 0.35),
+                  ),
                 ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
@@ -348,6 +360,7 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
           _buildRetrievalTab(chapter),
           _buildExamTrapsTab(chapter),
         ],
+      ),
       ),
     );
   }
@@ -491,16 +504,11 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
       itemBuilder: (_, idx) {
         final lesson = (lessons[idx] as Map<String, dynamic>?) ?? {};
         final points = (lesson['key_points'] as List?) ?? [];
-        return Container(
+        return EagleGlassCard(
           margin: const EdgeInsets.only(bottom: 20),
           padding: const EdgeInsets.all(18),
-          decoration: BoxDecoration(
-            color: const Color(0xFF151B4A),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(
-              color: const Color(0xFF00F0FF).withValues(alpha: 0.35),
-            ),
-          ),
+          borderRadius: 20,
+          accentColor: EagleGlassColors.cyan,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -580,13 +588,10 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
       return Center(
         child: Padding(
           padding: const EdgeInsets.all(24.0),
-          child: Container(
+          child: EagleGlassCard(
             padding: const EdgeInsets.all(22),
-            decoration: BoxDecoration(
-              color: const Color(0xFF14183E),
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.35)),
-            ),
+            borderRadius: 20,
+            accentColor: EagleGlassColors.cyan,
             child: const Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -676,13 +681,10 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
       return Center(
         child: Padding(
           padding: const EdgeInsets.all(24.0),
-          child: Container(
+          child: EagleGlassCard(
             padding: const EdgeInsets.all(22),
-            decoration: BoxDecoration(
-              color: const Color(0xFF14183E),
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.35)),
-            ),
+            borderRadius: 20,
+            accentColor: EagleGlassColors.purpleGlow,
             child: const Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -777,14 +779,11 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _sectionCard(String badge, Widget child) {
-    return Container(
+    return EagleGlassCard(
       margin: const EdgeInsets.only(bottom: 16),
       padding: const EdgeInsets.all(18),
-      decoration: BoxDecoration(
-        color: const Color(0xFF151B4A),
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.3)),
-      ),
+      borderRadius: 20,
+      accentColor: EagleGlassColors.cyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

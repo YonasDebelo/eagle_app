@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../config/access_policy.dart';
 import '../services/eagle_state_controller.dart';
+import 'eagle_glass.dart';
 
 /// Lightweight 1-Tap Beta Bug Snapshot Sheet for QA testers and students.
 class BetaBugReporter {
@@ -33,18 +34,19 @@ class BetaBugReporter {
     await showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
-      backgroundColor: const Color(0xFF14183E),
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
-        side: BorderSide(color: Color(0xFF00F0FF), width: 1.0),
-      ),
-      builder: (ctx) => _BugReportSheetContent(
-        screenName: screenName,
-        courseCode: courseCode,
-        chapterNumber: chapterNumber,
-        activeTab: activeTab,
-        langStr: langStr,
-        viewportStr: '${width}x$height',
+      backgroundColor: Colors.transparent,
+      builder: (ctx) => EagleGlassModal(
+        borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
+        padding: EdgeInsets.zero,
+        accentColor: EagleGlassColors.cyan,
+        child: _BugReportSheetContent(
+          screenName: screenName,
+          courseCode: courseCode,
+          chapterNumber: chapterNumber,
+          activeTab: activeTab,
+          langStr: langStr,
+          viewportStr: '${width}x$height',
+        ),
       ),
     );
   }

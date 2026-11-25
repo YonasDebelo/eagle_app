@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
 class PhysicsCourseScreen extends StatelessWidget {
@@ -74,57 +75,49 @@ class PhysicsCourseScreen extends StatelessWidget {
       },
     ];
 
-    return ListView(
-      padding: const EdgeInsets.all(18),
-      children: [
-        // ⚡ Header Banner
-        Container(
-          padding: const EdgeInsets.all(18),
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF78350F), Color(0xFF0F172A)],
-            ),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(
-              color: const Color(0xFFF59E0B).withValues(alpha: 0.6),
-            ),
-          ),
-          child: const Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                '⚡ Haramaya University — PHYS 1011',
-                style: TextStyle(
-                  color: Color(0xFFFBBF24),
-                  fontWeight: FontWeight.bold,
+    return EagleAmbientBackground(
+      child: ListView(
+        padding: const EdgeInsets.all(18),
+        children: [
+          // ⚡ Header Banner
+          EagleGlassCard(
+            padding: const EdgeInsets.all(18),
+            borderRadius: 20,
+            accentColor: EagleGlassColors.gold,
+            topColor: const Color(0xFF78350F).withValues(alpha: 0.72),
+            bottomColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.84),
+            child: const Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  '⚡ Haramaya University — PHYS 1011',
+                  style: TextStyle(
+                    color: Color(0xFFFBBF24),
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
-              ),
-              SizedBox(height: 6),
-              Text(
-                'General Physics',
-                style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
-              ),
-              SizedBox(height: 6),
-              Text(
-                '⚡ Haramaya University — PHYS 1011: General Physics (7 Chapters • Midterm: Ch 1–3 • Final Exam: Ch 4–7 • Co-Authored by HU Physics Dept)',
-                style: TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 14),
-
-        // ⚡ Milestone & Scope Card
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF92400E), Color(0xFF451A03)],
+                SizedBox(height: 6),
+                Text(
+                  'General Physics',
+                  style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
+                ),
+                SizedBox(height: 6),
+                Text(
+                  '⚡ Haramaya University — PHYS 1011: General Physics (7 Chapters • Midterm: Ch 1–3 • Final Exam: Ch 4–7 • Co-Authored by HU Physics Dept)',
+                  style: TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
+                ),
+              ],
             ),
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: const Color(0xFFF59E0B), width: 1.5),
           ),
-          child: Row(
+          const SizedBox(height: 14),
+
+          // ⚡ Milestone & Scope Card
+          EagleGlassCard(
+            padding: const EdgeInsets.all(16),
+            borderRadius: 16,
+            borderWidth: 1.4,
+            accentColor: EagleGlassColors.gold,
+            child: Row(
             children: [
               const Icon(Icons.bolt_rounded, color: Color(0xFFFBBF24), size: 32),
               const SizedBox(width: 12),
@@ -170,17 +163,11 @@ class PhysicsCourseScreen extends StatelessWidget {
           final tag = ch['tag'] as String;
           final isMidterm = tag.contains('MIDTERM');
 
-          return Card(
-            color: const Color(0xFF14183E),
+          return EagleGlassCard(
             margin: const EdgeInsets.only(bottom: 12),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(16),
-              side: BorderSide(
-                color: unlocked
-                    ? const Color(0xFFF59E0B).withValues(alpha: 0.5)
-                    : Colors.white12,
-              ),
-            ),
+            padding: EdgeInsets.zero,
+            borderRadius: 16,
+            accentColor: unlocked ? EagleGlassColors.gold : null,
             child: ListTile(
               contentPadding: const EdgeInsets.all(16),
               leading: CircleAvatar(
@@ -258,6 +245,7 @@ class PhysicsCourseScreen extends StatelessWidget {
           );
         }),
       ],
+      ),
     );
   }
 
@@ -314,48 +302,11 @@ class PhysicsCourseScreen extends StatelessWidget {
   }
 
   void _showSemesterPassModal(BuildContext context) {
-    showDialog(
-      context: context,
-      builder: (_) => AlertDialog(
-        backgroundColor: const Color(0xFF14183E),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(22),
-          side: const BorderSide(color: Color(0xFFF59E0B)),
-        ),
-        title: const Text('🦅 Unlock Full EAGLE Semester Pass'),
-        content: const Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              AccessPolicy.premiumModalCopy,
-              style: TextStyle(color: Colors.white70, fontSize: 13),
-            ),
-            SizedBox(height: 14),
-            Text('💳 Semester Fee: 150 ETB (One-Time)'),
-            Text('📱 Telebirr / CBE Birr Ref: EAGLE-HU-8492'),
-            Text('🔒 Bound to Device Hardware ID (Offline-Ready)'),
-            Text('✈️ ${AccessPolicy.vipTelegramInfoText}'),
-          ],
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: const Text('Later'),
-          ),
-          ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: const Color(0xFFF59E0B),
-              foregroundColor: Colors.black,
-            ),
-            onPressed: () {
-              onUnlockPremium();
-              Navigator.pop(context);
-            },
-            child: const Text('Simulate Admin Approval (Unlock Demo)'),
-          ),
-        ],
-      ),
+    showEagleSemesterPassDialog(
+      context,
+      onUnlockPremium: onUnlockPremium,
+      accentColor: EagleGlassColors.gold,
+      buttonForegroundColor: Colors.black,
     );
   }
 }

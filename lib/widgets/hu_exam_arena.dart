@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/exam_repository.dart';
 import '../services/eagle_state_controller.dart';
+import 'eagle_glass.dart';
 import 'eagle_text_formatter.dart';
 
 class HuExamArena extends StatefulWidget {
@@ -167,9 +168,9 @@ class _HuExamArenaState extends State<HuExamArena> {
         Container(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
           decoration: BoxDecoration(
-            color: const Color(0xFF0F172A),
+            color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.74),
             border: Border(
-              bottom: BorderSide(color: const Color(0xFF00F0FF).withValues(alpha: 0.25)),
+              bottom: BorderSide(color: EagleGlassColors.cyan.withValues(alpha: 0.25)),
             ),
           ),
           child: Column(
@@ -303,13 +304,10 @@ class _HuExamArenaState extends State<HuExamArena> {
                   ? Center(
                       child: Padding(
                         padding: const EdgeInsets.all(24.0),
-                        child: Container(
+                        child: EagleGlassCard(
                           padding: const EdgeInsets.all(22),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF14183E),
-                            borderRadius: BorderRadius.circular(20),
-                            border: Border.all(color: Colors.amber.withValues(alpha: 0.6)),
-                          ),
+                          borderRadius: 20,
+                          accentColor: EagleGlassColors.goldBright,
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
@@ -348,19 +346,16 @@ class _HuExamArenaState extends State<HuExamArena> {
                         final answered = selectedIdx != null;
                         final badgeColor = _badgeColor(q['filter'] as String);
 
-                        return Container(
+                        return EagleGlassCard(
                           margin: const EdgeInsets.only(bottom: 18),
                           padding: const EdgeInsets.all(16),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF151B4A),
-                            borderRadius: BorderRadius.circular(18),
-                            border: Border.all(
-                              color: answered
-                                  ? (selectedIdx == correctIdx ? const Color(0xFF4ADE80) : const Color(0xFFF87171))
-                                  : badgeColor.withValues(alpha: 0.4),
-                              width: answered ? 1.8 : 1.0,
-                            ),
-                          ),
+                          borderRadius: 18,
+                          borderWidth: answered ? 1.6 : 1.0,
+                          accentColor: answered
+                              ? (selectedIdx == correctIdx
+                                  ? const Color(0xFF4ADE80)
+                                  : const Color(0xFFF87171))
+                              : badgeColor,
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -408,7 +403,7 @@ class _HuExamArenaState extends State<HuExamArena> {
                                 final isThisSelected = selectedIdx == optIdx;
                                 final isThisCorrect = optIdx == correctIdx;
 
-                                Color tileBg = const Color(0xFF0F172A);
+                                Color tileBg = EagleGlassColors.surfaceBottom.withValues(alpha: 0.62);
                                 Color borderCol = Colors.white24;
                                 IconData? trailingIcon;
                                 Color iconColor = Colors.white54;
@@ -472,9 +467,21 @@ class _HuExamArenaState extends State<HuExamArena> {
                                   width: double.infinity,
                                   padding: const EdgeInsets.all(12),
                                   decoration: BoxDecoration(
-                                    color: const Color(0xFF1E1B4B),
+                                    gradient: LinearGradient(
+                                      begin: Alignment.topLeft,
+                                      end: Alignment.bottomRight,
+                                      colors: [
+                                        EagleGlassColors.surfaceTop.withValues(alpha: 0.72),
+                                        EagleGlassColors.surfaceBottom.withValues(alpha: 0.85),
+                                      ],
+                                    ),
                                     borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.45)),
+                                    border: Border.all(
+                                      color: (selectedIdx == correctIdx
+                                              ? EagleGlassColors.cyan
+                                              : EagleGlassColors.goldBright)
+                                          .withValues(alpha: 0.55),
+                                    ),
                                   ),
                                   child: Column(
                                     crossAxisAlignment: CrossAxisAlignment.start,

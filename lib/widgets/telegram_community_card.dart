@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../config/access_policy.dart';
+import 'eagle_glass.dart';
 
 /// Reusable Community & Video Hub Card.
 ///
@@ -44,31 +45,11 @@ class TelegramCommunityCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return EagleGlassCard(
       margin: margin ?? const EdgeInsets.symmetric(vertical: 12),
-      decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            const Color(0xFF0B132B),
-            const Color(0xFF14183E).withValues(alpha: 0.95),
-          ],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: const Color(0xFF00F0FF).withValues(alpha: 0.35),
-          width: 1.2,
-        ),
-        boxShadow: [
-          BoxShadow(
-            color: const Color(0xFF00F0FF).withValues(alpha: 0.08),
-            blurRadius: 16,
-            spreadRadius: 2,
-          ),
-        ],
-      ),
       padding: const EdgeInsets.all(16),
+      borderRadius: 20,
+      accentColor: EagleGlassColors.cyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

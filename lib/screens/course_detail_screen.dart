@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 import 'logic_cram_and_mock_screen.dart';
 
@@ -76,22 +77,18 @@ class CourseDetailScreen extends StatelessWidget {
       },
     ];
 
-    return Material(
-      color: Colors.transparent,
-      child: ListView(
-        padding: const EdgeInsets.all(18),
-        children: [
-        Container(
+    return EagleAmbientBackground(
+      child: Material(
+        color: Colors.transparent,
+        child: ListView(
           padding: const EdgeInsets.all(18),
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF1E3A8A), Color(0xFF4C1D95)],
-            ),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(
-              color: const Color(0xFF00F0FF).withValues(alpha: 0.5),
-            ),
-          ),
+          children: [
+        EagleGlassCard(
+          padding: const EdgeInsets.all(18),
+          borderRadius: 20,
+          accentColor: EagleGlassColors.cyan,
+          topColor: const Color(0xFF1E3A8A).withValues(alpha: 0.72),
+          bottomColor: const Color(0xFF311B6B).withValues(alpha: 0.84),
           child: const Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -118,8 +115,11 @@ class CourseDetailScreen extends StatelessWidget {
         const SizedBox(height: 14),
 
         // Cram Sheet & Timed Mock Exam Banner (Split into Mid Ch 1-3, Final Ch 4-6 & COC)
-        InkWell(
-          borderRadius: BorderRadius.circular(16),
+        EagleGlassCard(
+          padding: const EdgeInsets.all(16),
+          borderRadius: 16,
+          borderWidth: 1.4,
+          accentColor: EagleGlassColors.cyan,
           onTap: () {
             Navigator.of(context).push(
               MaterialPageRoute(
@@ -130,50 +130,40 @@ class CourseDetailScreen extends StatelessWidget {
               ),
             );
           },
-          child: Container(
-            padding: const EdgeInsets.all(16),
-            decoration: BoxDecoration(
-              gradient: const LinearGradient(
-                colors: [Color(0xFF151B4A), Color(0xFF0F172A)],
-              ),
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: const Color(0xFF00F0FF), width: 1.5),
-            ),
-            child: Row(
-              children: [
-                const Icon(Icons.bolt_rounded, color: Color(0xFF00F0FF), size: 32),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        lang == EagleLang.om
-                            ? '🔥 Cuunfaa Qormaataa fi Mock (Mid / Final / COC)'
-                            : (lang == EagleLang.am
-                                ? '🔥 የፈተና ማጠቃለያ እና የሙከራ ፈተና (ሚድ / ፋይናል / COC)'
-                                : '🔥 Exam Cram Notes & Timed Mock (Mid / Final / COC)'),
-                        style: const TextStyle(
-                          color: Colors.white,
-                          fontSize: 13.5,
-                          fontWeight: FontWeight.w900,
-                        ),
+          child: Row(
+            children: [
+              const Icon(Icons.bolt_rounded, color: Color(0xFF00F0FF), size: 32),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      lang == EagleLang.om
+                          ? '🔥 Cuunfaa Qormaataa fi Mock (Mid / Final / COC)'
+                          : (lang == EagleLang.am
+                              ? '🔥 የፈተና ማጠቃለያ እና የሙከራ ፈተና (ሚድ / ፋይናል / COC)'
+                              : '🔥 Exam Cram Notes & Timed Mock (Mid / Final / COC)'),
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 13.5,
+                        fontWeight: FontWeight.w900,
                       ),
-                      const SizedBox(height: 4),
-                      Text(
-                        lang == EagleLang.om
-                            ? 'Mid (Boq 1–3), Final (Boq 4–6) fi COC addaan fo\'ameera!'
-                            : (lang == EagleLang.am
-                                ? 'ለሚድ (ምዕ 1–3)፣ ለፋይናል (ምዕ 4–6) እና ለCOC ለየብቻ የተዘጋጀ!'
-                                : 'Split strictly into Midterm (Ch 1–3), Final (Ch 4–6) & COC!'),
-                        style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5),
-                      ),
-                    ],
-                  ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      lang == EagleLang.om
+                          ? 'Mid (Boq 1–3), Final (Boq 4–6) fi COC addaan fo\'ameera!'
+                          : (lang == EagleLang.am
+                              ? 'ለሚድ (ምዕ 1–3)፣ ለፋይናል (ምዕ 4–6) እና ለCOC ለየብቻ የተዘጋጀ!'
+                              : 'Split strictly into Midterm (Ch 1–3), Final (Ch 4–6) & COC!'),
+                      style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5),
+                    ),
+                  ],
                 ),
-                const Icon(Icons.arrow_forward_ios_rounded, color: Color(0xFF00F0FF), size: 16),
-              ],
-            ),
+              ),
+              const Icon(Icons.arrow_forward_ios_rounded, color: Color(0xFF00F0FF), size: 16),
+            ],
           ),
         ),
         const SizedBox(height: 16),
@@ -183,17 +173,11 @@ class CourseDetailScreen extends StatelessWidget {
           final isFree = AccessPolicy.isChapterFree('PHIL 1011', chNum);
           final unlocked = AccessPolicy.canAccessChapter('PHIL 1011', chNum, isPremium);
           final badge = AccessPolicy.badgeLabel('PHIL 1011', chNum, isPremium);
-          return Card(
-            color: const Color(0xFF151B4A),
+          return EagleGlassCard(
             margin: const EdgeInsets.only(bottom: 12),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(16),
-              side: BorderSide(
-                color: unlocked
-                    ? const Color(0xFF00F0FF).withValues(alpha: 0.5)
-                    : Colors.white12,
-              ),
-            ),
+            padding: EdgeInsets.zero,
+            borderRadius: 16,
+            accentColor: unlocked ? EagleGlassColors.cyan : null,
             child: ListTile(
               contentPadding: const EdgeInsets.all(16),
               leading: CircleAvatar(
@@ -269,52 +253,16 @@ class CourseDetailScreen extends StatelessWidget {
         }),
       ],
     ),
+  ),
   );
 }
 
   void _showSemesterPassModal(BuildContext context) {
-    showDialog(
-      context: context,
-      builder: (_) => AlertDialog(
-        backgroundColor: const Color(0xFF14183E),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(22),
-          side: const BorderSide(color: Color(0xFF00F0FF)),
-        ),
-        title: const Text('🦅 Unlock Full EAGLE Semester Pass'),
-        content: const Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              AccessPolicy.premiumModalCopy,
-              style: TextStyle(color: Colors.white70, fontSize: 13),
-            ),
-            SizedBox(height: 14),
-            Text('💳 Semester Fee: 150 ETB (One-Time)'),
-            Text('📱 Telebirr / CBE Birr Ref: EAGLE-HU-8492'),
-            Text('🔒 Bound to Device Hardware ID (Offline-Ready)'),
-            Text('✈️ ${AccessPolicy.vipTelegramInfoText}'),
-          ],
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: const Text('Later'),
-          ),
-          ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: const Color(0xFF22C55E),
-              foregroundColor: Colors.black,
-            ),
-            onPressed: () {
-              onUnlockPremium();
-              Navigator.pop(context);
-            },
-            child: const Text('Simulate Admin Approval (Unlock Demo)'),
-          ),
-        ],
-      ),
+    showEagleSemesterPassDialog(
+      context,
+      onUnlockPremium: onUnlockPremium,
+      accentColor: EagleGlassColors.cyan,
+      buttonForegroundColor: Colors.black,
     );
   }
 }
