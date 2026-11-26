@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../theme/eagle_theme.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 import 'logic_cram_and_mock_screen.dart';
@@ -38,6 +39,7 @@ class CourseDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final chapters = [
       {
         'num': 1,
@@ -86,28 +88,33 @@ class CourseDetailScreen extends StatelessWidget {
         EagleGlassCard(
           padding: const EdgeInsets.all(18),
           borderRadius: 20,
-          accentColor: EagleGlassColors.cyan,
-          topColor: const Color(0xFF1E3A8A).withValues(alpha: 0.72),
-          bottomColor: const Color(0xFF311B6B).withValues(alpha: 0.84),
-          child: const Column(
+          enableBlur: true,
+          accentColor: c.accentCyan,
+          topColor: c.isLight
+              ? c.accentCyan.withValues(alpha: 0.14)
+              : const Color(0xFF1E3A8A).withValues(alpha: 0.52),
+          bottomColor: c.isLight
+              ? Colors.white.withValues(alpha: 0.72)
+              : const Color(0xFF311B6B).withValues(alpha: 0.52),
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
                 '🏛️ Haramaya University — PHIL 1011',
                 style: TextStyle(
-                  color: Color(0xFF00F0FF),
+                  color: c.accentCyan,
                   fontWeight: FontWeight.bold,
                 ),
               ),
-              SizedBox(height: 6),
+              const SizedBox(height: 6),
               Text(
                 'Logic and Critical Thinking',
-                style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
+                style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: c.textPrimary),
               ),
-              SizedBox(height: 6),
+              const SizedBox(height: 6),
               Text(
                 '🏆 Includes Verbatim Patrick Hurley Exercises + Past HU Midterms, Finals & 30% Placement COC Traps.',
-                style: TextStyle(color: Colors.white70, fontSize: 13),
+                style: TextStyle(color: c.textSecondary, fontSize: 13),
               ),
             ],
           ),
@@ -119,7 +126,7 @@ class CourseDetailScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           borderRadius: 16,
           borderWidth: 1.4,
-          accentColor: EagleGlassColors.cyan,
+          accentColor: c.accentCyan,
           onTap: () {
             Navigator.of(context).push(
               MaterialPageRoute(
@@ -132,7 +139,7 @@ class CourseDetailScreen extends StatelessWidget {
           },
           child: Row(
             children: [
-              const Icon(Icons.bolt_rounded, color: Color(0xFF00F0FF), size: 32),
+              Icon(Icons.bolt_rounded, color: c.accentCyan, size: 32),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(
@@ -144,8 +151,8 @@ class CourseDetailScreen extends StatelessWidget {
                           : (lang == EagleLang.am
                               ? '🔥 የፈተና ማጠቃለያ እና የሙከራ ፈተና (ሚድ / ፋይናል / COC)'
                               : '🔥 Exam Cram Notes & Timed Mock (Mid / Final / COC)'),
-                      style: const TextStyle(
-                        color: Colors.white,
+                      style: TextStyle(
+                        color: c.textPrimary,
                         fontSize: 13.5,
                         fontWeight: FontWeight.w900,
                       ),
@@ -157,12 +164,12 @@ class CourseDetailScreen extends StatelessWidget {
                           : (lang == EagleLang.am
                               ? 'ለሚድ (ምዕ 1–3)፣ ለፋይናል (ምዕ 4–6) እና ለCOC ለየብቻ የተዘጋጀ!'
                               : 'Split strictly into Midterm (Ch 1–3), Final (Ch 4–6) & COC!'),
-                      style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5),
+                      style: TextStyle(color: c.accentCyan, fontSize: 11.5),
                     ),
                   ],
                 ),
               ),
-              const Icon(Icons.arrow_forward_ios_rounded, color: Color(0xFF00F0FF), size: 16),
+              Icon(Icons.arrow_forward_ios_rounded, color: c.accentCyan, size: 16),
             ],
           ),
         ),
@@ -177,37 +184,37 @@ class CourseDetailScreen extends StatelessWidget {
             margin: const EdgeInsets.only(bottom: 12),
             padding: EdgeInsets.zero,
             borderRadius: 16,
-            accentColor: unlocked ? EagleGlassColors.cyan : null,
+            accentColor: unlocked ? c.accentCyan : null,
             child: ListTile(
               contentPadding: const EdgeInsets.all(16),
               leading: CircleAvatar(
                 backgroundColor: unlocked
-                    ? const Color(0xFF00F0FF).withValues(alpha: 0.2)
-                    : Colors.white10,
+                    ? c.accentCyan.withValues(alpha: 0.18)
+                    : c.divider.withValues(alpha: 0.25),
                 child: Icon(
                   unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
-                  color: unlocked ? const Color(0xFF00F0FF) : Colors.amber,
+                  color: unlocked ? c.accentCyan : c.accentGold,
                 ),
               ),
               title: Text(
                 ch['title'] as String,
-                style: const TextStyle(fontWeight: FontWeight.bold),
+                style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
               ),
               subtitle: Padding(
                 padding: const EdgeInsets.only(top: 6),
                 child: Text(
                   ch['sub'] as String,
-                  style: const TextStyle(color: Colors.white70, fontSize: 12),
+                  style: TextStyle(color: c.textSecondary, fontSize: 12),
                 ),
               ),
               trailing: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                 decoration: BoxDecoration(
                   color: isFree
-                      ? const Color(0xFF00F0FF).withValues(alpha: 0.2)
+                      ? c.accentCyan.withValues(alpha: 0.16)
                       : unlocked
-                          ? const Color(0xFF22C55E).withValues(alpha: 0.2)
-                          : const Color(0xFFF59E0B).withValues(alpha: 0.2),
+                          ? c.accentSuccess.withValues(alpha: 0.16)
+                          : c.accentGold.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Text(
@@ -216,10 +223,10 @@ class CourseDetailScreen extends StatelessWidget {
                     fontSize: 10.5,
                     fontWeight: FontWeight.bold,
                     color: isFree
-                        ? const Color(0xFF00F0FF)
+                        ? c.accentCyan
                         : unlocked
-                            ? const Color(0xFF4ADE80)
-                            : const Color(0xFFFBBF24),
+                            ? c.accentSuccess
+                            : c.accentGoldText,
                   ),
                 ),
               ),

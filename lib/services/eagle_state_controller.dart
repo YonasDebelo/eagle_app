@@ -33,6 +33,7 @@ class EagleStateController extends ChangeNotifier {
   final ValueNotifier<EagleLang> langNotifier = ValueNotifier<EagleLang>(EagleLang.om);
   final ValueNotifier<int> streakDaysNotifier = ValueNotifier<int>(1);
   final ValueNotifier<bool> isPremiumNotifier = ValueNotifier<bool>(false);
+  final ValueNotifier<bool> isLightModeNotifier = ValueNotifier<bool>(false);
 
   // Persisted fields
   bool completedOnboarding = true;
@@ -53,9 +54,13 @@ class EagleStateController extends ChangeNotifier {
   EagleLang get lang => langNotifier.value;
   int get streakDays => streakDaysNotifier.value;
   bool get isPremiumUnlocked => isPremiumNotifier.value;
+  bool get isLightMode => isLightModeNotifier.value;
   String get selectedLang => langNotifier.value == EagleLang.en
       ? 'en'
       : (langNotifier.value == EagleLang.am ? 'am' : 'om');
+  String get langDisplayCode => langNotifier.value == EagleLang.en
+      ? 'EN'
+      : (langNotifier.value == EagleLang.am ? 'AM' : 'AO');
 
   /// Initialize controller and hydrate from SharedPreferences
   Future<void> init() async {
@@ -80,6 +85,7 @@ class EagleStateController extends ChangeNotifier {
 
       eisScoreNotifier.value = prefs.getInt('eisScore') ?? 1450;
       isPremiumNotifier.value = prefs.getBool('isPremiumUnlocked') ?? false;
+      isLightModeNotifier.value = prefs.getBool('isLightMode') ?? false;
 
       final savedStreak = prefs.getInt('streakDays') ?? 1;
       lastStudyDateIso = prefs.getString('lastStudyDateIso');
@@ -174,6 +180,17 @@ class EagleStateController extends ChangeNotifier {
     _saveString('selectedLang', selectedLang);
     notifyListeners();
   }
+
+  /// Sets Light/Dark theme mode and persists via SharedPreferences
+  void setLightMode(bool value) {
+    if (isLightModeNotifier.value == value) return;
+    isLightModeNotifier.value = value;
+    _saveBool('isLightMode', value);
+    notifyListeners();
+  }
+
+  /// Toggles between Light Mode and Dark Mode
+  void toggleTheme() => setLightMode(!isLightModeNotifier.value);
 
   /// Unlocks premium offline & persists
   void unlockPremium() {

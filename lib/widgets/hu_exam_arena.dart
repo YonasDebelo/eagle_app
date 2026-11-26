@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/exam_repository.dart';
 import '../services/eagle_state_controller.dart';
+import '../theme/eagle_theme.dart';
 import 'eagle_glass.dart';
 import 'eagle_text_formatter.dart';
 
@@ -101,25 +102,26 @@ class _HuExamArenaState extends State<HuExamArena> {
     }
   }
 
-  Color _badgeColor(String filter) {
+  Color _badgeColor(String filter, EagleColors c) {
     switch (filter) {
       case 'MID_2018':
-        return const Color(0xFF22C55E);
+        return c.accentSuccess;
       case 'MID_2016':
-        return const Color(0xFF00F0FF);
+        return c.accentCyan;
       case 'MID_2014':
-        return const Color(0xFF38BDF8);
+        return c.isLight ? const Color(0xFF0369A1) : const Color(0xFF38BDF8);
       case 'COC':
-        return const Color(0xFFA855F7);
+        return c.accentPurple;
       case 'TF':
-        return const Color(0xFFFBBF24);
+        return c.accentGoldText;
       default:
-        return const Color(0xFF4ADE80);
+        return c.accentSuccess;
     }
   }
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final filteredQs = _selectedFilter == 'ALL'
         ? _allQuestions
         : _allQuestions.where((q) => q['filter'] == _selectedFilter).toList();
@@ -168,9 +170,9 @@ class _HuExamArenaState extends State<HuExamArena> {
         Container(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
           decoration: BoxDecoration(
-            color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.74),
+            color: c.appBarBg,
             border: Border(
-              bottom: BorderSide(color: EagleGlassColors.cyan.withValues(alpha: 0.25)),
+              bottom: BorderSide(color: c.accentCyan.withValues(alpha: 0.25)),
             ),
           ),
           child: Column(
@@ -245,19 +247,19 @@ class _HuExamArenaState extends State<HuExamArena> {
                                                             : (isPsyc
                                                                 ? '🦅 የተረጋገጡ የሐረማያ ዩኒቨርሲቲ የሥነ-ልቦና ፈተናዎች (ምዕራፍ $_chapterNum)'
                                                                 : '🦅 የተረጋገጡ የሐረማያ ዩኒቨርሲቲ ያለፉ ፈተናዎች (ምዕራፍ $_chapterNum)')))))))))),
-                      style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.w800),
+                      style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.w800),
                     ),
                   ),
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                     decoration: BoxDecoration(
-                      color: const Color(0xFF4ADE80).withValues(alpha: 0.18),
+                      color: c.accentSuccess.withValues(alpha: 0.16),
                       borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: const Color(0xFF4ADE80)),
+                      border: Border.all(color: c.accentSuccess),
                     ),
                     child: Text(
                       '🏆 $correctCount / ${_allQuestions.length}',
-                      style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 12, fontWeight: FontWeight.bold),
+                      style: TextStyle(color: c.accentSuccess, fontSize: 12, fontWeight: FontWeight.bold),
                     ),
                   ),
                 ],
@@ -274,14 +276,16 @@ class _HuExamArenaState extends State<HuExamArena> {
                         label: Text(
                           f['label']!,
                           style: TextStyle(
-                            color: isSelected ? Colors.black : Colors.white,
+                            color: isSelected
+                                ? (c.isLight ? Colors.white : Colors.black)
+                                : c.textPrimary,
                             fontSize: 11.5,
                             fontWeight: FontWeight.bold,
                           ),
                         ),
                         selected: isSelected,
-                        selectedColor: const Color(0xFF00F0FF),
-                        backgroundColor: const Color(0xFF1E293B),
+                        selectedColor: c.accentCyan,
+                        backgroundColor: c.chipBg,
                         onSelected: (_) => setState(() => _selectedFilter = f['key']!),
                       ),
                     );
@@ -295,9 +299,9 @@ class _HuExamArenaState extends State<HuExamArena> {
         // Question Cards List or Loading / Empty Diagnostic
         Expanded(
           child: _isLoading
-              ? const Center(
+              ? Center(
                   child: CircularProgressIndicator(
-                    valueColor: AlwaysStoppedAnimation<Color>(Color(0xFF00F0FF)),
+                    valueColor: AlwaysStoppedAnimation<Color>(c.accentCyan),
                   ),
                 )
               : (_allQuestions.isEmpty
@@ -307,27 +311,27 @@ class _HuExamArenaState extends State<HuExamArena> {
                         child: EagleGlassCard(
                           padding: const EdgeInsets.all(22),
                           borderRadius: 20,
-                          accentColor: EagleGlassColors.goldBright,
+                          accentColor: c.accentGold,
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              const Icon(Icons.quiz_outlined, size: 48, color: Colors.amber),
+                              Icon(Icons.quiz_outlined, size: 48, color: c.accentGold),
                               const SizedBox(height: 12),
-                              const Text(
+                              Text(
                                 'No Exam Bank Found',
-                                style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold),
+                                style: TextStyle(color: c.textPrimary, fontSize: 18, fontWeight: FontWeight.bold),
                               ),
                               const SizedBox(height: 8),
                               Text(
                                 'Unmatched Registry Key: [$_courseCode:CH$_chapterNum]\nRaw Code: "$_rawCourseCode" • Chapter: $_chapterNum',
                                 textAlign: TextAlign.center,
-                                style: const TextStyle(color: Colors.white70, fontSize: 13, height: 1.4),
+                                style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.4),
                               ),
                               const SizedBox(height: 14),
-                              const Text(
+                              Text(
                                 'Past exam questions for this specific module will be added in the next exam vault update.',
                                 textAlign: TextAlign.center,
-                                style: TextStyle(color: Colors.white54, fontSize: 12),
+                                style: TextStyle(color: c.textMuted, fontSize: 12),
                               ),
                             ],
                           ),
@@ -344,7 +348,7 @@ class _HuExamArenaState extends State<HuExamArena> {
                         final correctIdx = q['ans'] as int;
                         final selectedIdx = _selectedAnswers[qId];
                         final answered = selectedIdx != null;
-                        final badgeColor = _badgeColor(q['filter'] as String);
+                        final badgeColor = _badgeColor(q['filter'] as String, c);
 
                         return EagleGlassCard(
                           margin: const EdgeInsets.only(bottom: 18),
@@ -353,8 +357,8 @@ class _HuExamArenaState extends State<HuExamArena> {
                           borderWidth: answered ? 1.6 : 1.0,
                           accentColor: answered
                               ? (selectedIdx == correctIdx
-                                  ? const Color(0xFF4ADE80)
-                                  : const Color(0xFFF87171))
+                                  ? c.accentSuccess
+                                  : c.accentDanger)
                               : badgeColor,
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -385,7 +389,7 @@ class _HuExamArenaState extends State<HuExamArena> {
                                   const SizedBox(width: 8),
                                   Text(
                                     '#${idx + 1}',
-                                    style: const TextStyle(color: Colors.white54, fontSize: 12, fontWeight: FontWeight.bold),
+                                    style: TextStyle(color: c.textMuted, fontSize: 12, fontWeight: FontWeight.bold),
                                   ),
                                 ],
                               ),
@@ -394,7 +398,7 @@ class _HuExamArenaState extends State<HuExamArena> {
                               // Question Stem
                               buildFormattedText(
                                 q['q'] as String,
-                                style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w700, height: 1.4),
+                                style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.w700, height: 1.4),
                               ),
                               const SizedBox(height: 12),
 
@@ -403,22 +407,22 @@ class _HuExamArenaState extends State<HuExamArena> {
                                 final isThisSelected = selectedIdx == optIdx;
                                 final isThisCorrect = optIdx == correctIdx;
 
-                                Color tileBg = EagleGlassColors.surfaceBottom.withValues(alpha: 0.62);
-                                Color borderCol = Colors.white24;
+                                Color tileBg = c.optionBg;
+                                Color borderCol = c.borderSubtle;
                                 IconData? trailingIcon;
-                                Color iconColor = Colors.white54;
+                                Color iconColor = c.textMuted;
 
                                 if (answered) {
                                   if (isThisCorrect) {
-                                    tileBg = const Color(0xFF4ADE80).withValues(alpha: 0.18);
-                                    borderCol = const Color(0xFF4ADE80);
+                                    tileBg = c.accentSuccess.withValues(alpha: 0.16);
+                                    borderCol = c.accentSuccess;
                                     trailingIcon = Icons.check_circle_rounded;
-                                    iconColor = const Color(0xFF4ADE80);
+                                    iconColor = c.accentSuccess;
                                   } else if (isThisSelected) {
-                                    tileBg = const Color(0xFFF87171).withValues(alpha: 0.18);
-                                    borderCol = const Color(0xFFF87171);
+                                    tileBg = c.accentDanger.withValues(alpha: 0.16);
+                                    borderCol = c.accentDanger;
                                     trailingIcon = Icons.cancel_rounded;
-                                    iconColor = const Color(0xFFF87171);
+                                    iconColor = c.accentDanger;
                                   }
                                 }
 
@@ -449,7 +453,7 @@ class _HuExamArenaState extends State<HuExamArena> {
                                           Expanded(
                                             child: buildFormattedText(
                                               options[optIdx],
-                                              style: const TextStyle(color: Colors.white, fontSize: 13, fontWeight: FontWeight.w500),
+                                              style: TextStyle(color: c.textPrimary, fontSize: 13, fontWeight: FontWeight.w500),
                                             ),
                                           ),
                                           if (trailingIcon != null) Icon(trailingIcon, color: iconColor, size: 20),
@@ -470,17 +474,14 @@ class _HuExamArenaState extends State<HuExamArena> {
                                     gradient: LinearGradient(
                                       begin: Alignment.topLeft,
                                       end: Alignment.bottomRight,
-                                      colors: [
-                                        EagleGlassColors.surfaceTop.withValues(alpha: 0.72),
-                                        EagleGlassColors.surfaceBottom.withValues(alpha: 0.85),
-                                      ],
+                                      colors: [c.glassTop, c.glassBottom],
                                     ),
                                     borderRadius: BorderRadius.circular(12),
                                     border: Border.all(
                                       color: (selectedIdx == correctIdx
-                                              ? EagleGlassColors.cyan
-                                              : EagleGlassColors.goldBright)
-                                          .withValues(alpha: 0.55),
+                                              ? c.accentCyan
+                                              : c.accentGold)
+                                          .withValues(alpha: 0.65),
                                     ),
                                   ),
                                   child: Column(
@@ -491,19 +492,20 @@ class _HuExamArenaState extends State<HuExamArena> {
                                             ? _tr('✅ Correct! (+10 EIS) — Exam Breakdown:', '✅ Sirriidha! (+10 EIS) — Ibsa Qormaataa:', '✅ ትክክል! (+10 EIS) — የፈተና ማብራሪያ፦')
                                             : _tr('❌ Exam Trap Alert — Why that is wrong:', '❌ Kiyyoo Qormaataa — Sababa dogoggora ta\'eef:', '❌ የፈተና ወጥመድ — ለምን ስህተት እንደሆነ፦'),
                                         style: TextStyle(
-                                          color: selectedIdx == correctIdx ? const Color(0xFF4ADE80) : const Color(0xFFFBBF24),
+                                          color: selectedIdx == correctIdx ? c.accentSuccess : c.accentGoldText,
                                           fontWeight: FontWeight.bold,
                                           fontSize: 12,
                                         ),
                                       ),
                                       const SizedBox(height: 6),
-                                      buildFormattedText(
-                                        _tr(
+                                      EagleFormattedContent(
+                                        rawText: _tr(
                                           (q['exp_en'] as String?) ?? '',
                                           (q['exp_om'] as String?) ?? '',
                                           (q['exp_am'] as String?) ?? '',
                                         ),
-                                        style: const TextStyle(color: Colors.white, fontSize: 12, height: 1.4),
+                                        style: TextStyle(color: c.textPrimary, fontSize: 12.5, height: 1.45),
+                                        accentColor: selectedIdx == correctIdx ? c.accentCyan : c.accentGold,
                                       ),
                                     ],
                                   ),

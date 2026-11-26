@@ -1,6 +1,8 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../main.dart' show EagleLang;
+import '../theme/eagle_theme.dart';
+import '../widgets/eagle_glass.dart';
 import '../widgets/eagle_painters.dart';
 
 class OnboardingScreen extends StatefulWidget {
@@ -85,35 +87,37 @@ class _OnboardingScreenState extends State<OnboardingScreen>
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: const Color(0xFF070A1E),
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 860),
-            child: Column(
-              children: [
-                _buildHeaderProgressBar(),
-                Expanded(
-                  child: AnimatedSwitcher(
-                    duration: const Duration(milliseconds: 350),
-                    transitionBuilder: (child, animation) {
-                      return FadeTransition(
-                        opacity: animation,
-                        child: SlideTransition(
-                          position: Tween<Offset>(
-                            begin: const Offset(0.04, 0),
-                            end: Offset.zero,
-                          ).animate(animation),
-                          child: child,
-                        ),
-                      );
-                    },
-                    child: _buildCurrentStepView(),
+    return EagleAmbientBackground(
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        body: SafeArea(
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 860),
+              child: Column(
+                children: [
+                  _buildHeaderProgressBar(),
+                  Expanded(
+                    child: AnimatedSwitcher(
+                      duration: const Duration(milliseconds: 350),
+                      transitionBuilder: (child, animation) {
+                        return FadeTransition(
+                          opacity: animation,
+                          child: SlideTransition(
+                            position: Tween<Offset>(
+                              begin: const Offset(0.04, 0),
+                              end: Offset.zero,
+                            ).animate(animation),
+                            child: child,
+                          ),
+                        );
+                      },
+                      child: _buildCurrentStepView(),
+                    ),
                   ),
-                ),
-                _buildBottomNavControls(),
-              ],
+                  _buildBottomNavControls(),
+                ],
+              ),
             ),
           ),
         ),
@@ -122,16 +126,17 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   }
 
   Widget _buildHeaderProgressBar() {
+    final c = EagleColors.of(context);
     final progress = (_currentStep + 1) / 3.0;
     final stepTitles = ['Language & Vision', 'The Truth', 'Academic GPS'];
 
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
       decoration: BoxDecoration(
-        color: const Color(0xFF0D1235).withValues(alpha: 0.85),
+        color: c.appBarBg,
         border: Border(
           bottom: BorderSide(
-            color: const Color(0xFF00F0FF).withValues(alpha: 0.18),
+            color: c.accentCyan.withValues(alpha: 0.22),
           ),
         ),
       ),
@@ -143,9 +148,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                 padding: const EdgeInsets.all(6),
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: const Color(0xFF00F0FF).withValues(alpha: 0.15),
+                  color: c.accentCyan.withValues(alpha: 0.15),
                   border: Border.all(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.4),
+                    color: c.accentCyan.withValues(alpha: 0.4),
                   ),
                 ),
                 child: const Text('🦅', style: TextStyle(fontSize: 16)),
@@ -155,23 +160,23 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
+                    Text(
                       'EAGLE ORIENTATION',
                       style: TextStyle(
                         fontSize: 12,
                         fontWeight: FontWeight.w900,
                         letterSpacing: 1.2,
-                        color: Color(0xFF00F0FF),
+                        color: c.accentCyan,
                       ),
                     ),
                     Text(
                       'Step ${_currentStep + 1} of 3: ${stepTitles[_currentStep]}',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
-                        color: Colors.white,
+                        color: c.textPrimary,
                       ),
                     ),
                   ],
@@ -182,20 +187,20 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF14183E),
+                  color: c.chipBg,
                   borderRadius: BorderRadius.circular(16),
-                  border: Border.all(color: Colors.white24),
+                  border: Border.all(color: c.borderSubtle),
                 ),
                 child: Text(
                   _lang == EagleLang.om
-                      ? '🌳 OM'
+                      ? '🌳 AO'
                       : _lang == EagleLang.am
                           ? '🇪🇹 AM'
                           : '🇬🇧 EN',
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 11,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xFF00F0FF),
+                    color: c.accentCyan,
                   ),
                 ),
               ),
@@ -207,8 +212,8 @@ class _OnboardingScreenState extends State<OnboardingScreen>
             child: LinearProgressIndicator(
               value: progress,
               minHeight: 5,
-              backgroundColor: Colors.white10,
-              valueColor: const AlwaysStoppedAnimation<Color>(Color(0xFF00F0FF)),
+              backgroundColor: c.divider,
+              valueColor: AlwaysStoppedAnimation<Color>(c.accentCyan),
             ),
           ),
         ],
@@ -233,6 +238,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   // STEP 1 — Language & Welcome Hook
   // ═══════════════════════════════════════════════════════════════════════════
   Widget _buildStep1WelcomeAndLanguage() {
+    final c = EagleColors.of(context);
     return SingleChildScrollView(
       key: const ValueKey('step1'),
       padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
@@ -256,12 +262,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                 shape: BoxShape.circle,
                 boxShadow: [
                   BoxShadow(
-                    color: const Color(0xFFF59E0B).withValues(alpha: 0.22),
+                    color: c.accentGold.withValues(alpha: 0.22),
                     blurRadius: 36,
                     spreadRadius: 8,
                   ),
                   BoxShadow(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.20),
+                    color: c.accentCyan.withValues(alpha: 0.20),
                     blurRadius: 28,
                   ),
                 ],
@@ -279,35 +285,35 @@ class _OnboardingScreenState extends State<OnboardingScreen>
             decoration: BoxDecoration(
               gradient: LinearGradient(
                 colors: [
-                  const Color(0xFFF59E0B).withValues(alpha: 0.2),
-                  const Color(0xFFEC4899).withValues(alpha: 0.2),
+                  c.accentGold.withValues(alpha: 0.2),
+                  c.accentPink.withValues(alpha: 0.2),
                 ],
               ),
               borderRadius: BorderRadius.circular(20),
               border: Border.all(
-                color: const Color(0xFFFBBF24).withValues(alpha: 0.5),
+                color: c.accentGold.withValues(alpha: 0.55),
               ),
             ),
-            child: const Text(
+            child: Text(
               '⚡ THE TRANSFORMATION ENGINE',
               style: TextStyle(
                 fontSize: 11,
                 fontWeight: FontWeight.w900,
                 letterSpacing: 1.1,
-                color: Color(0xFFFDE68A),
+                color: c.accentGoldText,
               ),
             ),
           ),
           const SizedBox(height: 14),
 
           // Main Headline
-          const Text(
+          Text(
             'You were taught WHAT to learn.\nNow learn HOW to learn.',
             textAlign: TextAlign.center,
             style: TextStyle(
               fontSize: 24,
               fontWeight: FontWeight.w900,
-              color: Colors.white,
+              color: c.textPrimary,
               height: 1.25,
               letterSpacing: -0.3,
             ),
@@ -322,23 +328,23 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                     ? 'ለኢትዮጵያ ዩኒቨርሲቲ ተማሪዎች የተዘጋጀ የላቀ የጥናት ሥርዓት። በሸምደዳ ፈንታ በጥልቅ ግንዛቤ ውጤታማ ሁን።'
                     : 'The elite operating system for Ethiopian university students. Transform from passive memorizer to master.',
             textAlign: TextAlign.center,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 13.5,
-              color: Colors.white70,
+              color: c.textSecondary,
               height: 1.45,
             ),
           ),
           const SizedBox(height: 24),
 
           // Language Cards Title
-          const Align(
+          Align(
             alignment: Alignment.centerLeft,
             child: Text(
               'Select Your Study Language (Change anytime):',
               style: TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.bold,
-                color: Color(0xFF00F0FF),
+                color: c.accentCyan,
               ),
             ),
           ),
@@ -355,15 +361,14 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           _buildLanguageOptionCard(
             lang: EagleLang.om,
             flag: '🌳',
-            title: 'English + Afaan Oromoo',
+            title: 'EN+AO (English + Afaan Oromoo)',
             subtitle: 'English lecture notes paired with clear Afaan Oromoo breakdowns',
-            
           ),
           const SizedBox(height: 10),
           _buildLanguageOptionCard(
             lang: EagleLang.am,
             flag: '🇪🇹',
-            title: 'English + Amharic',
+            title: 'EN+AM (English + Amharic)',
             subtitle: 'English lecture notes paired with insightful Amharic explanations',
           ),
         ],
@@ -378,6 +383,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     required String subtitle,
     String? badge,
   }) {
+    final c = EagleColors.of(context);
     final isSelected = _lang == lang;
 
     return InkWell(
@@ -388,28 +394,28 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(
           gradient: isSelected
-              ? const LinearGradient(
-                  colors: [Color(0xFF16255E), Color(0xFF24164E)],
+              ? LinearGradient(
+                  colors: c.isLight
+                      ? [
+                          c.accentCyan.withValues(alpha: 0.14),
+                          c.accentPurple.withValues(alpha: 0.12),
+                        ]
+                      : [const Color(0xFF16255E), const Color(0xFF24164E)],
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 )
               : LinearGradient(
-                  colors: [
-                    const Color(0xFF14183E).withValues(alpha: 0.6),
-                    const Color(0xFF0B102E).withValues(alpha: 0.6),
-                  ],
+                  colors: [c.glassTop, c.glassBottom],
                 ),
           borderRadius: BorderRadius.circular(18),
           border: Border.all(
-            color: isSelected
-                ? const Color(0xFF00F0FF)
-                : Colors.white.withValues(alpha: 0.12),
+            color: isSelected ? c.accentCyan : c.borderSubtle,
             width: isSelected ? 1.8 : 1.0,
           ),
           boxShadow: isSelected
               ? [
                   BoxShadow(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.28),
+                    color: c.accentCyan.withValues(alpha: c.isLight ? 0.18 : 0.28),
                     blurRadius: 16,
                     offset: const Offset(0, 4),
                   ),
@@ -424,10 +430,10 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 color: isSelected
-                    ? const Color(0xFF00F0FF).withValues(alpha: 0.2)
-                    : Colors.white10,
+                    ? c.accentCyan.withValues(alpha: 0.2)
+                    : c.divider.withValues(alpha: 0.25),
                 border: Border.all(
-                  color: isSelected ? const Color(0xFF00F0FF) : Colors.transparent,
+                  color: isSelected ? c.accentCyan : Colors.transparent,
                 ),
               ),
               child: Center(
@@ -447,7 +453,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                           style: TextStyle(
                             fontSize: 15,
                             fontWeight: FontWeight.bold,
-                            color: isSelected ? Colors.white : Colors.white70,
+                            color: isSelected ? c.textPrimary : c.textSecondary,
                           ),
                         ),
                       ),
@@ -456,19 +462,19 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
                           decoration: BoxDecoration(
-                            color: const Color(0xFFF59E0B).withValues(alpha: 0.25),
+                            color: c.accentGold.withValues(alpha: 0.22),
                             borderRadius: BorderRadius.circular(8),
                             border: Border.all(
-                              color: const Color(0xFFF59E0B),
+                              color: c.accentGold,
                               width: 0.8,
                             ),
                           ),
                           child: Text(
                             badge,
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 9,
                               fontWeight: FontWeight.w900,
-                              color: Color(0xFFFDE68A),
+                              color: c.accentGoldText,
                             ),
                           ),
                         ),
@@ -478,9 +484,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                   const SizedBox(height: 3),
                   Text(
                     subtitle,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 11.5,
-                      color: Colors.white60,
+                      color: c.textMuted,
                       height: 1.3,
                     ),
                   ),
@@ -493,14 +499,14 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               height: 24,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: isSelected ? const Color(0xFF00F0FF) : Colors.transparent,
+                color: isSelected ? c.accentCyan : Colors.transparent,
                 border: Border.all(
-                  color: isSelected ? const Color(0xFF00F0FF) : Colors.white30,
+                  color: isSelected ? c.accentCyan : c.borderSubtle,
                   width: 1.6,
                 ),
               ),
               child: isSelected
-                  ? const Icon(Icons.check, size: 16, color: Colors.black)
+                  ? Icon(Icons.check, size: 16, color: c.isLight ? Colors.white : Colors.black)
                   : null,
             ),
           ],
@@ -513,6 +519,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   // STEP 2 — "Why Smart Students Fail" (The Truth Screen)
   // ═══════════════════════════════════════════════════════════════════════════
   Widget _buildStep2TruthScreen() {
+    final c = EagleColors.of(context);
     return SingleChildScrollView(
       key: const ValueKey('step2'),
       padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
@@ -524,13 +531,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               Container(
                 padding: const EdgeInsets.all(8),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFEF4444).withValues(alpha: 0.15),
+                  color: c.accentDanger.withValues(alpha: 0.15),
                   shape: BoxShape.circle,
                 ),
                 child: const Text('⚠️', style: TextStyle(fontSize: 18)),
               ),
               const SizedBox(width: 10),
-              const Expanded(
+              Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -539,12 +546,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w900,
-                        color: Colors.white,
+                        color: c.textPrimary,
                       ),
                     ),
                     Text(
                       'Tap each card to unveil the reality behind campus exams.',
-                      style: TextStyle(fontSize: 12, color: Colors.white70),
+                      style: TextStyle(fontSize: 12, color: c.textSecondary),
                     ),
                   ],
                 ),
@@ -635,6 +642,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     required String principle,
     required Color accentColor,
   }) {
+    final c = EagleColors.of(context);
     final isRevealed = _revealedCards.contains(index);
 
     return InkWell(
@@ -652,18 +660,22 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         duration: const Duration(milliseconds: 260),
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
-          color: const Color(0xFF14183E).withValues(alpha: 0.85),
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [c.glassTop, c.glassBottom],
+          ),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
             color: isRevealed
                 ? accentColor.withValues(alpha: 0.6)
-                : Colors.white.withValues(alpha: 0.14),
+                : c.borderSubtle,
             width: 1.3,
           ),
           boxShadow: isRevealed
               ? [
                   BoxShadow(
-                    color: accentColor.withValues(alpha: 0.22),
+                    color: accentColor.withValues(alpha: c.isLight ? 0.14 : 0.22),
                     blurRadius: 18,
                     offset: const Offset(0, 4),
                   ),
@@ -681,13 +693,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                   decoration: BoxDecoration(
                     color: isRevealed
-                        ? const Color(0xFF22C55E).withValues(alpha: 0.2)
-                        : const Color(0xFFEF4444).withValues(alpha: 0.2),
+                        ? c.accentSuccess.withValues(alpha: 0.18)
+                        : c.accentDanger.withValues(alpha: 0.18),
                     borderRadius: BorderRadius.circular(10),
                     border: Border.all(
                       color: isRevealed
-                          ? const Color(0xFF22C55E)
-                          : const Color(0xFFEF4444).withValues(alpha: 0.6),
+                          ? c.accentSuccess
+                          : c.accentDanger.withValues(alpha: 0.6),
                     ),
                   ),
                   child: Text(
@@ -695,9 +707,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                     style: TextStyle(
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
-                      color: isRevealed
-                          ? const Color(0xFF4ADE80)
-                          : const Color(0xFFFCA5A5),
+                      color: isRevealed ? c.accentSuccess : c.accentDanger,
                     ),
                   ),
                 ),
@@ -707,7 +717,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       isRevealed ? 'Hide Truth' : 'Tap to Reveal',
                       style: TextStyle(
                         fontSize: 11,
-                        color: isRevealed ? Colors.white60 : const Color(0xFF00F0FF),
+                        color: isRevealed ? c.textSecondary : c.accentCyan,
                         fontWeight: FontWeight.w600,
                       ),
                     ),
@@ -716,7 +726,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       isRevealed
                           ? Icons.keyboard_arrow_up_rounded
                           : Icons.keyboard_arrow_down_rounded,
-                      color: isRevealed ? Colors.white60 : const Color(0xFF00F0FF),
+                      color: isRevealed ? c.textSecondary : c.accentCyan,
                       size: 18,
                     ),
                   ],
@@ -731,9 +741,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               style: TextStyle(
                 fontSize: 14,
                 fontWeight: FontWeight.w600,
-                color: isRevealed ? Colors.white54 : Colors.white,
+                color: isRevealed ? c.textMuted : c.textPrimary,
                 decoration: isRevealed ? TextDecoration.lineThrough : null,
-                decorationColor: const Color(0xFFEF4444),
+                decorationColor: c.accentDanger,
                 decorationThickness: 2,
               ),
             ),
@@ -741,9 +751,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               const SizedBox(height: 4),
               Text(
                 mythLocal,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 12.5,
-                  color: Color(0xFFFDE68A),
+                  color: _lang == EagleLang.om ? c.aoText : c.amText,
                   height: 1.35,
                 ),
               ),
@@ -756,10 +766,10 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                 width: double.infinity,
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF0A0F2B),
+                  color: c.optionBg,
                   borderRadius: BorderRadius.circular(12),
                   border: Border.all(
-                    color: accentColor.withValues(alpha: 0.35),
+                    color: accentColor.withValues(alpha: 0.45),
                   ),
                 ),
                 child: Column(
@@ -767,10 +777,10 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                   children: [
                     Text(
                       truthEn,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 13.5,
                         fontWeight: FontWeight.bold,
-                        color: Colors.white,
+                        color: c.textPrimary,
                         height: 1.4,
                       ),
                     ),
@@ -780,9 +790,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                         truthLocal,
                         style: TextStyle(
                           fontSize: 12.5,
-                          color: _lang == EagleLang.om
-                              ? const Color(0xFF6EE7B7)
-                              : const Color(0xFFFDE68A),
+                          color: _lang == EagleLang.om ? c.aoText : c.amText,
                           height: 1.35,
                         ),
                       ),
@@ -791,15 +799,15 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                       decoration: BoxDecoration(
-                        color: const Color(0xFFF59E0B).withValues(alpha: 0.15),
+                        color: c.accentGold.withValues(alpha: 0.15),
                         borderRadius: BorderRadius.circular(6),
                       ),
                       child: Text(
                         '⚡ $principle',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 11,
                           fontWeight: FontWeight.bold,
-                          color: Color(0xFFFBBF24),
+                          color: c.accentGoldText,
                         ),
                       ),
                     ),
@@ -817,6 +825,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   // STEP 3 — Academic GPS Setup (University, Stream & Dream Department)
   // ═══════════════════════════════════════════════════════════════════════════
   Widget _buildStep3AcademicGPS() {
+    final c = EagleColors.of(context);
     return SingleChildScrollView(
       key: const ValueKey('step3'),
       padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
@@ -828,13 +837,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               Container(
                 padding: const EdgeInsets.all(8),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF00F0FF).withValues(alpha: 0.15),
+                  color: c.accentCyan.withValues(alpha: 0.15),
                   shape: BoxShape.circle,
                 ),
                 child: const Text('🧭', style: TextStyle(fontSize: 18)),
               ),
               const SizedBox(width: 10),
-              const Expanded(
+              Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -843,12 +852,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w900,
-                        color: Colors.white,
+                        color: c.textPrimary,
                       ),
                     ),
                     Text(
                       'Lock in your campus destination for targeted exam intelligence.',
-                      style: TextStyle(fontSize: 12, color: Colors.white70),
+                      style: TextStyle(fontSize: 12, color: c.textSecondary),
                     ),
                   ],
                 ),
@@ -858,28 +867,28 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           const SizedBox(height: 18),
 
           // 1. University Selector
-          const Text(
+          Text(
             'Target University:',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF00F0FF),
+              color: c.accentCyan,
             ),
           ),
           const SizedBox(height: 6),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
             decoration: BoxDecoration(
-              color: const Color(0xFF14183E),
+              color: c.chipBg,
               borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.4)),
+              border: Border.all(color: c.accentCyan.withValues(alpha: 0.4)),
             ),
             child: DropdownButtonHideUnderline(
               child: DropdownButton<String>(
                 value: _university,
                 isExpanded: true,
-                dropdownColor: const Color(0xFF14183E),
-                icon: const Icon(Icons.arrow_drop_down, color: Color(0xFF00F0FF)),
+                dropdownColor: c.isLight ? Colors.white : const Color(0xFF14183E),
+                icon: Icon(Icons.arrow_drop_down, color: c.accentCyan),
                 items: _universities.map((u) {
                   return DropdownMenuItem(
                     value: u,
@@ -888,8 +897,8 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                         const Text('🏛️ ', style: TextStyle(fontSize: 16)),
                         Text(
                           u,
-                          style: const TextStyle(
-                            color: Colors.white,
+                          style: TextStyle(
+                            color: c.textPrimary,
                             fontSize: 14,
                             fontWeight: FontWeight.w600,
                           ),
@@ -909,18 +918,18 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: BoxDecoration(
-              color: const Color(0xFF0B102E),
+              color: c.optionBg,
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: Colors.white12),
+              border: Border.all(color: c.borderSubtle),
             ),
-            child: const Row(
+            child: Row(
               children: [
-                Icon(Icons.info_outline_rounded, size: 14, color: Colors.white60),
-                SizedBox(width: 6),
+                Icon(Icons.info_outline_rounded, size: 14, color: c.textMuted),
+                const SizedBox(width: 6),
                 Expanded(
                   child: Text(
                     '1 free change allowed; afterwards verified via EAGLE Telegram Support.',
-                    style: TextStyle(fontSize: 11, color: Colors.white60),
+                    style: TextStyle(fontSize: 11, color: c.textMuted),
                   ),
                 ),
               ],
@@ -929,12 +938,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           const SizedBox(height: 18),
 
           // 2. Stream Toggle
-          const Text(
+          Text(
             'Freshman Stream:',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF00F0FF),
+              color: c.accentCyan,
             ),
           ),
           const SizedBox(height: 8),
@@ -960,12 +969,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           const SizedBox(height: 20),
 
           // 3. Dream Department Chips
-          const Text(
+          Text(
             'Dream Department Target (Sets your competitive bar):',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF00F0FF),
+              color: c.accentCyan,
             ),
           ),
           const SizedBox(height: 10),
@@ -983,15 +992,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               return ChoiceChip(
                 selected: isSelected,
                 showCheckmark: isSelected,
-                checkmarkColor: Colors.black,
-                backgroundColor: const Color(0xFF14183E),
-                selectedColor: const Color(0xFF00F0FF),
+                checkmarkColor: c.isLight ? Colors.white : Colors.black,
+                backgroundColor: c.chipBg,
+                selectedColor: c.accentCyan,
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16),
                   side: BorderSide(
-                    color: isSelected
-                        ? const Color(0xFF00F0FF)
-                        : Colors.white.withValues(alpha: 0.15),
+                    color: isSelected ? c.accentCyan : c.borderSubtle,
                     width: 1.2,
                   ),
                 ),
@@ -1006,7 +1013,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       style: TextStyle(
                         fontSize: 13,
                         fontWeight: FontWeight.bold,
-                        color: isSelected ? Colors.black : Colors.white,
+                        color: isSelected
+                            ? (c.isLight ? Colors.white : Colors.black)
+                            : c.textPrimary,
                       ),
                     ),
                   ],
@@ -1023,12 +1032,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           Container(
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
-              gradient: const LinearGradient(
-                colors: [Color(0xFF1C235A), Color(0xFF11163E)],
+              gradient: LinearGradient(
+                colors: [c.glassTop, c.glassBottom],
               ),
               borderRadius: BorderRadius.circular(16),
               border: Border.all(
-                color: const Color(0xFF60A5FA).withValues(alpha: 0.35),
+                color: c.accentCyan.withValues(alpha: 0.4),
               ),
             ),
             child: Row(
@@ -1036,10 +1045,10 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                 Container(
                   width: 42,
                   height: 42,
-                  decoration: const BoxDecoration(
+                  decoration: BoxDecoration(
                     shape: BoxShape.circle,
                     gradient: LinearGradient(
-                      colors: [Color(0xFF00F0FF), Color(0xFF7C3AED)],
+                      colors: [c.accentCyan, c.accentPurple],
                     ),
                   ),
                   child: const Center(
@@ -1053,18 +1062,18 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                     children: [
                       Text(
                         'Target: $_dreamDept',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
-                          color: Colors.white,
+                          color: c.textPrimary,
                         ),
                       ),
                       const SizedBox(height: 2),
                       Text(
                         '$_university • $_stream',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 12,
-                          color: Color(0xFF00F0FF),
+                          color: c.accentCyan,
                         ),
                       ),
                     ],
@@ -1083,6 +1092,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     required String value,
     required String subtitle,
   }) {
+    final c = EagleColors.of(context);
     final isSelected = _stream == value;
 
     return InkWell(
@@ -1093,13 +1103,11 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: isSelected
-              ? const Color(0xFF1E3A8A).withValues(alpha: 0.45)
-              : const Color(0xFF14183E).withValues(alpha: 0.6),
+              ? c.accentCyan.withValues(alpha: c.isLight ? 0.14 : 0.22)
+              : c.chipBg,
           borderRadius: BorderRadius.circular(16),
           border: Border.all(
-            color: isSelected
-                ? const Color(0xFF00F0FF)
-                : Colors.white.withValues(alpha: 0.12),
+            color: isSelected ? c.accentCyan : c.borderSubtle,
             width: isSelected ? 1.6 : 1.0,
           ),
         ),
@@ -1111,15 +1119,15 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               style: TextStyle(
                 fontSize: 13.5,
                 fontWeight: FontWeight.bold,
-                color: isSelected ? Colors.white : Colors.white70,
+                color: isSelected ? c.textPrimary : c.textSecondary,
               ),
             ),
             const SizedBox(height: 4),
             Text(
               subtitle,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 10.5,
-                color: Colors.white54,
+                color: c.textMuted,
                 height: 1.25,
               ),
             ),
@@ -1133,13 +1141,14 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   // BOTTOM NAVIGATION CONTROLS
   // ═══════════════════════════════════════════════════════════════════════════
   Widget _buildBottomNavControls() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
       decoration: BoxDecoration(
-        color: const Color(0xFF0B102E),
+        color: c.navBottom,
         border: Border(
           top: BorderSide(
-            color: const Color(0xFF00F0FF).withValues(alpha: 0.15),
+            color: c.borderSubtle,
           ),
         ),
       ),
@@ -1148,8 +1157,8 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           if (_currentStep > 0) ...[
             OutlinedButton.icon(
               style: OutlinedButton.styleFrom(
-                foregroundColor: Colors.white70,
-                side: const BorderSide(color: Colors.white24),
+                foregroundColor: c.textSecondary,
+                side: BorderSide(color: c.borderSubtle),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(18),
                 ),

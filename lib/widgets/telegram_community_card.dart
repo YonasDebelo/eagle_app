@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../config/access_policy.dart';
+import '../theme/eagle_theme.dart';
 import 'eagle_glass.dart';
 
 /// Reusable Community & Video Hub Card.
@@ -45,11 +46,12 @@ class TelegramCommunityCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       margin: margin ?? const EdgeInsets.symmetric(vertical: 12),
       padding: const EdgeInsets.all(16),
       borderRadius: 20,
-      accentColor: EagleGlassColors.cyan,
+      accentColor: c.accentCyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -59,15 +61,15 @@ class TelegramCommunityCard extends StatelessWidget {
                 padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: const Color(0xFF0284C7).withValues(alpha: 0.25),
+                  color: c.accentCyan.withValues(alpha: 0.16),
                   border: Border.all(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.6),
+                    color: c.accentCyan.withValues(alpha: 0.6),
                     width: 1.2,
                   ),
                 ),
-                child: const Icon(
+                child: Icon(
                   Icons.send_rounded,
-                  color: Color(0xFF00F0FF),
+                  color: c.accentCyan,
                   size: 20,
                 ),
               ),
@@ -75,23 +77,23 @@ class TelegramCommunityCard extends StatelessWidget {
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
+                  children: [
                     Text(
                       'Join EAGLE Haramaya',
                       style: TextStyle(
                         fontSize: 14.5,
                         fontWeight: FontWeight.bold,
-                        color: Colors.white,
+                        color: c.textPrimary,
                       ),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
-                    SizedBox(height: 3),
+                    const SizedBox(height: 3),
                     Text(
                       'Smart Study Videos, PDFs & Peer Network',
                       style: TextStyle(
                         fontSize: 11.5,
-                        color: Colors.white70,
+                        color: c.textSecondary,
                       ),
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
@@ -143,9 +145,9 @@ class TelegramCommunityCard extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                 ),
                 style: OutlinedButton.styleFrom(
-                  foregroundColor: const Color(0xFF00F0FF),
-                  side: const BorderSide(
-                    color: Color(0xFF00F0FF),
+                  foregroundColor: c.accentCyan,
+                  side: BorderSide(
+                    color: c.accentCyan,
                     width: 1.2,
                   ),
                   padding: const EdgeInsets.symmetric(

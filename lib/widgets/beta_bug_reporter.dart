@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../config/access_policy.dart';
 import '../services/eagle_state_controller.dart';
+import '../theme/eagle_theme.dart';
 import 'eagle_glass.dart';
 
 /// Lightweight 1-Tap Beta Bug Snapshot Sheet for QA testers and students.
@@ -29,7 +30,7 @@ class BetaBugReporter {
     final mediaQuery = MediaQuery.of(context);
     final width = mediaQuery.size.width.toInt();
     final height = mediaQuery.size.height.toInt();
-    final langStr = EagleStateController.instance.langNotifier.value.name;
+    final langStr = EagleStateController.instance.langDisplayCode;
 
     await showModalBottomSheet<void>(
       context: context,
@@ -133,6 +134,7 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final bottomInset = MediaQuery.of(context).viewInsets.bottom;
 
     return Padding(
@@ -148,11 +150,11 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
                   padding: const EdgeInsets.all(8),
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: const Color(0xFFEF4444).withValues(alpha: 0.2),
+                    color: c.accentDanger.withValues(alpha: 0.18),
                   ),
-                  child: const Icon(
+                  child: Icon(
                     Icons.bug_report_rounded,
-                    color: Color(0xFFF87171),
+                    color: c.accentDanger,
                     size: 22,
                   ),
                 ),
@@ -161,19 +163,19 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const Text(
+                      Text(
                         'Beta QA Bug Reporter',
                         style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
-                          color: Colors.white,
+                          color: c.textPrimary,
                         ),
                       ),
                       Text(
-                        '${widget.screenName} • ${widget.viewportStr}',
-                        style: const TextStyle(
+                        '${widget.screenName} • ${widget.viewportStr} • ${widget.langStr}',
+                        style: TextStyle(
                           fontSize: 11.5,
-                          color: Colors.white70,
+                          color: c.textSecondary,
                         ),
                       ),
                     ],
@@ -181,17 +183,17 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
                 ),
                 IconButton(
                   onPressed: () => Navigator.pop(context),
-                  icon: const Icon(Icons.close_rounded, color: Colors.white54),
+                  icon: Icon(Icons.close_rounded, color: c.textMuted),
                 ),
               ],
             ),
             const SizedBox(height: 14),
-            const Text(
+            Text(
               'Issue Category:',
               style: TextStyle(
                 fontSize: 12.5,
                 fontWeight: FontWeight.w600,
-                color: Colors.white70,
+                color: c.textSecondary,
               ),
             ),
             const SizedBox(height: 8),
@@ -207,16 +209,16 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
                       fontSize: 12,
                       fontWeight:
                           isSelected ? FontWeight.bold : FontWeight.normal,
-                      color: isSelected ? Colors.black : Colors.white70,
+                      color: isSelected
+                          ? (c.isLight ? Colors.white : Colors.black)
+                          : c.textSecondary,
                     ),
                   ),
                   selected: isSelected,
-                  selectedColor: const Color(0xFF00F0FF),
-                  backgroundColor: const Color(0xFF0F172A),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.chipBg,
                   side: BorderSide(
-                    color: isSelected
-                        ? const Color(0xFF00F0FF)
-                        : Colors.white24,
+                    color: isSelected ? c.accentCyan : c.borderSubtle,
                   ),
                   onSelected: (selected) {
                     if (selected) {
@@ -230,22 +232,21 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
             TextField(
               controller: _noteController,
               maxLines: 2,
-              style: const TextStyle(color: Colors.white, fontSize: 13),
+              style: TextStyle(color: c.textPrimary, fontSize: 13),
               decoration: InputDecoration(
                 hintText:
                     'Short note (e.g., text overflow on Amharic option B)',
-                hintStyle:
-                    const TextStyle(color: Colors.white38, fontSize: 12),
+                hintStyle: TextStyle(color: c.textMuted, fontSize: 12),
                 filled: true,
-                fillColor: const Color(0xFF0B132B),
+                fillColor: c.inputBg,
                 contentPadding: const EdgeInsets.all(12),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
-                  borderSide: const BorderSide(color: Colors.white24),
+                  borderSide: BorderSide(color: c.borderSubtle),
                 ),
                 focusedBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
-                  borderSide: const BorderSide(color: Color(0xFF00F0FF)),
+                  borderSide: BorderSide(color: c.accentCyan),
                 ),
               ),
             ),
@@ -272,9 +273,9 @@ class _BugReportSheetContentState extends State<_BugReportSheetContent> {
                   icon: const Icon(Icons.send_rounded, size: 18),
                   label: const Text('Copy & Send to EAGLE Support'),
                   style: OutlinedButton.styleFrom(
-                    foregroundColor: const Color(0xFF00F0FF),
-                    side: const BorderSide(
-                      color: Color(0xFF00F0FF),
+                    foregroundColor: c.accentCyan,
+                    side: BorderSide(
+                      color: c.accentCyan,
                       width: 1.2,
                     ),
                     padding: const EdgeInsets.symmetric(vertical: 12),

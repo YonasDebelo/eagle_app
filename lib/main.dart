@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'services/eagle_state_controller.dart';
 import 'services/chapter_repository.dart';
+import 'theme/eagle_theme.dart';
 import 'widgets/eagle_painters.dart';
 import 'screens/course_detail_screen.dart';
 import 'screens/psychology_course_screen.dart';
@@ -34,48 +35,48 @@ class EagleApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'EAGLE — Haramaya University',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData.dark().copyWith(
-        scaffoldBackgroundColor: EagleGlassColors.baseMidnightIndigo,
-        colorScheme: const ColorScheme.dark(
-          primary: EagleGlassColors.cyan,
-          secondary: EagleGlassColors.goldBright,
-          surface: EagleGlassColors.surfaceBottom,
-        ),
-      ),
-      home: ListenableBuilder(
-        listenable: EagleStateController.instance,
-        builder: (context, _) {
-          final controller = EagleStateController.instance;
-          if (!controller.completedOnboarding) {
-            return OnboardingScreen(
-              initialLang: controller.lang,
-              initialStream: controller.selectedStream,
-              initialDreamDept: controller.targetDepartment,
-              onComplete: (lang, stream, dreamDept) {
-                controller.completeOnboarding(
-                  lang: lang,
-                  stream: stream,
-                  dreamDept: dreamDept,
+    return ValueListenableBuilder<bool>(
+      valueListenable: EagleStateController.instance.isLightModeNotifier,
+      builder: (context, isLight, _) {
+        return MaterialApp(
+          title: 'EAGLE — Haramaya University',
+          debugShowCheckedModeBanner: false,
+          theme: EagleTheme.lightTheme,
+          darkTheme: EagleTheme.darkTheme,
+          themeMode: isLight ? ThemeMode.light : ThemeMode.dark,
+          home: ListenableBuilder(
+            listenable: EagleStateController.instance,
+            builder: (context, _) {
+              final controller = EagleStateController.instance;
+              if (!controller.completedOnboarding) {
+                return OnboardingScreen(
+                  initialLang: controller.lang,
+                  initialStream: controller.selectedStream,
+                  initialDreamDept: controller.targetDepartment,
+                  onComplete: (lang, stream, dreamDept) {
+                    controller.completeOnboarding(
+                      lang: lang,
+                      stream: stream,
+                      dreamDept: dreamDept,
+                    );
+                  },
                 );
-              },
-            );
-          }
-          return MainShell(
-            lang: controller.lang,
-            onLangChanged: controller.setLanguage,
-            isPremium: controller.isPremiumUnlocked,
-            onUnlockPremium: controller.unlockPremium,
-            eisScore: controller.eisScore,
-            onAddEis: controller.addEisPoints,
-            stream: controller.selectedStream,
-            dreamDept: controller.targetDepartment,
-            onReplayOrientation: controller.resetOnboarding,
-          );
-        },
-      ),
+              }
+              return MainShell(
+                lang: controller.lang,
+                onLangChanged: controller.setLanguage,
+                isPremium: controller.isPremiumUnlocked,
+                onUnlockPremium: controller.unlockPremium,
+                eisScore: controller.eisScore,
+                onAddEis: controller.addEisPoints,
+                stream: controller.selectedStream,
+                dreamDept: controller.targetDepartment,
+                onReplayOrientation: controller.resetOnboarding,
+              );
+            },
+          ),
+        );
+      },
     );
   }
 }
@@ -182,66 +183,73 @@ class _MainShellState extends State<MainShell>
   void _showOfflineDownloadModal() {
     showDialog<void>(
       context: context,
-      builder: (dialogCtx) => Dialog(
-        backgroundColor: Colors.transparent,
-        insetPadding: const EdgeInsets.symmetric(horizontal: 22, vertical: 24),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 420),
-          child: EagleGlassModal(
-            accentColor: EagleGlassColors.cyan,
-            padding: const EdgeInsets.all(22),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                const Row(
-                  children: [
-                    Icon(Icons.cloud_download_rounded, color: EagleGlassColors.cyan),
-                    SizedBox(width: 10),
-                    Expanded(
-                      child: Text(
-                        'Offline Dorm Pack Manager',
-                        style: TextStyle(
-                          fontSize: 17,
-                          fontWeight: FontWeight.w900,
-                          color: Colors.white,
+      builder: (dialogCtx) {
+        final c = EagleColors.of(dialogCtx);
+        return Dialog(
+          backgroundColor: Colors.transparent,
+          insetPadding: const EdgeInsets.symmetric(horizontal: 22, vertical: 24),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: EagleGlassModal(
+              accentColor: c.accentCyan,
+              padding: const EdgeInsets.all(22),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Icon(Icons.cloud_download_rounded, color: c.accentCyan),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(
+                          'Offline Dorm Pack Manager',
+                          style: TextStyle(
+                            fontSize: 17,
+                            fontWeight: FontWeight.w900,
+                            color: c.textPrimary,
+                          ),
                         ),
                       ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 12),
-                const Text(
-                  'Study in your Haramaya dorm or library with zero Wi-Fi or mobile data.',
-                  style: TextStyle(color: Colors.white70, fontSize: 13),
-                ),
-                const SizedBox(height: 14),
-                const ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(Icons.check_circle, color: Color(0xFF22C55E)),
-                  title: Text('Chapter 1: Introducing Philosophy'),
-                  subtitle: Text('Trilingual Notes + 5 HU Exam Traps • Downloaded (2.4 MB)'),
-                ),
-                const SizedBox(height: 14),
-                Align(
-                  alignment: Alignment.centerRight,
-                  child: ElevatedButton(
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: EagleGlassColors.cyan,
-                      foregroundColor: Colors.black,
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                    ),
-                    onPressed: () => Navigator.pop(dialogCtx),
-                    child: const Text('Done'),
+                    ],
                   ),
-                ),
-              ],
+                  const SizedBox(height: 12),
+                  Text(
+                    'Study in your Haramaya dorm or library with zero Wi-Fi or mobile data.',
+                    style: TextStyle(color: c.textSecondary, fontSize: 13),
+                  ),
+                  const SizedBox(height: 14),
+                  ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    leading: Icon(Icons.check_circle, color: c.accentSuccess),
+                    title: Text('Chapter 1: Introducing Philosophy',
+                        style: TextStyle(color: c.textPrimary)),
+                    subtitle: Text(
+                      'Trilingual Notes + 5 HU Exam Traps • Downloaded (2.4 MB)',
+                      style: TextStyle(color: c.textSecondary),
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: ElevatedButton(
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: c.accentCyan,
+                        foregroundColor: c.isLight ? Colors.white : Colors.black,
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                      ),
+                      onPressed: () => Navigator.pop(dialogCtx),
+                      child: const Text('Done'),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
-        ),
-      ),
+        );
+      },
     );
   }
 
@@ -250,94 +258,98 @@ class _MainShellState extends State<MainShell>
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
-      builder: (_) => EagleGlassModal(
-        borderRadius: const BorderRadius.vertical(top: Radius.circular(28)),
-        padding: EdgeInsets.zero,
-        accentColor: EagleGlassColors.cyan,
-        child: DraggableScrollableSheet(
-          expand: false,
-          initialChildSize: 0.82,
-          builder: (_, controller) => ListView(
-            controller: controller,
-            padding: const EdgeInsets.all(24),
-            children: [
-              Center(
-                child: Container(
-                  width: 50,
-                  height: 5,
-                  decoration: BoxDecoration(
-                    color: Colors.white24,
-                    borderRadius: BorderRadius.circular(10),
+      builder: (sheetCtx) {
+        final c = EagleColors.of(sheetCtx);
+        return EagleGlassModal(
+          borderRadius: const BorderRadius.vertical(top: Radius.circular(28)),
+          padding: EdgeInsets.zero,
+          accentColor: c.accentCyan,
+          child: DraggableScrollableSheet(
+            expand: false,
+            initialChildSize: 0.82,
+            builder: (_, controller) => ListView(
+              controller: controller,
+              padding: const EdgeInsets.all(24),
+              children: [
+                Center(
+                  child: Container(
+                    width: 50,
+                    height: 5,
+                    decoration: BoxDecoration(
+                      color: c.divider,
+                      borderRadius: BorderRadius.circular(10),
+                    ),
                   ),
                 ),
-              ),
-              const SizedBox(height: 16),
-              const Text(
-                '🦅 EAGLE CENTER: Why Smart Students Fail',
-                style: TextStyle(
-                  fontSize: 22,
-                  fontWeight: FontWeight.bold,
-                  color: EagleGlassColors.cyan,
+                const SizedBox(height: 16),
+                Text(
+                  '🦅 EAGLE CENTER: Why Smart Students Fail',
+                  style: TextStyle(
+                    fontSize: 22,
+                    fontWeight: FontWeight.bold,
+                    color: c.accentCyan,
+                  ),
                 ),
-              ),
-              const SizedBox(height: 8),
-              const Text(
-                'The problem is NEVER your intelligence. It is the learning strategy nobody taught you.',
-                style: TextStyle(color: Colors.white70, fontSize: 15),
-              ),
-              const SizedBox(height: 20),
-              _buildHowToLearnCard(
-                '1️⃣ The Illusion of Competence (Why Rereading Fails)',
-                'Staying awake until 3:00 AM rereading the same handout creates familiarity, NOT mastery. When you close the book and retrieve from memory, your brain builds permanent neural pathways.',
-                'Re-reading ≠ Learning. Retrieval = Mastery.',
-              ),
-              _buildHowToLearnCard(
-                '2️⃣ Root-First Learning (The Knowledge Tree)',
-                'Never memorize isolated definitions. Always ask WHY a chapter exists and what problem it solves first. Every concept is a branch connected to one root.',
-                'Understand the Root before memorizing the Leaves.',
-              ),
-              _buildHowToLearnCard(
-                '3️⃣ Forensic Exam Psychology (Teacher Traps)',
-                'University professors design distractors to catch passive memorizers. When you study WHY wrong choices were written, you see the exam through the instructor\'s eyes.',
-                'See What Other Students Miss.',
-              ),
-            ],
+                const SizedBox(height: 8),
+                Text(
+                  'The problem is NEVER your intelligence. It is the learning strategy nobody taught you.',
+                  style: TextStyle(color: c.textSecondary, fontSize: 15),
+                ),
+                const SizedBox(height: 20),
+                _buildHowToLearnCard(
+                  '1️⃣ The Illusion of Competence (Why Rereading Fails)',
+                  'Staying awake until 3:00 AM rereading the same handout creates familiarity, NOT mastery. When you close the book and retrieve from memory, your brain builds permanent neural pathways.',
+                  'Re-reading ≠ Learning. Retrieval = Mastery.',
+                ),
+                _buildHowToLearnCard(
+                  '2️⃣ Root-First Learning (The Knowledge Tree)',
+                  'Never memorize isolated definitions. Always ask WHY a chapter exists and what problem it solves first. Every concept is a branch connected to one root.',
+                  'Understand the Root before memorizing the Leaves.',
+                ),
+                _buildHowToLearnCard(
+                  '3️⃣ Forensic Exam Psychology (Teacher Traps)',
+                  'University professors design distractors to catch passive memorizers. When you study WHY wrong choices were written, you see the exam through the instructor\'s eyes.',
+                  'See What Other Students Miss.',
+                ),
+              ],
+            ),
           ),
-        ),
-      ),
+        );
+      },
     );
   }
 
   Widget _buildHowToLearnCard(String title, String body, String rule) {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       margin: const EdgeInsets.only(bottom: 16),
       padding: const EdgeInsets.all(18),
       borderRadius: 18,
-      accentColor: EagleGlassColors.cyan,
+      accentColor: c.accentCyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             title,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 16,
               fontWeight: FontWeight.bold,
-              color: Colors.white,
+              color: c.textPrimary,
             ),
           ),
           const SizedBox(height: 8),
-          Text(body, style: const TextStyle(color: Colors.white70, height: 1.4)),
+          Text(body, style: TextStyle(color: c.textSecondary, height: 1.4)),
           const SizedBox(height: 10),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
-              color: EagleGlassColors.gold.withValues(alpha: 0.18),
+              color: c.accentGold.withValues(alpha: 0.16),
               borderRadius: BorderRadius.circular(8),
             ),
             child: Text(
               '⚡ Law: $rule',
-              style: const TextStyle(
-                color: EagleGlassColors.goldBright,
+              style: TextStyle(
+                color: c.accentGoldText,
                 fontWeight: FontWeight.w600,
                 fontSize: 13,
               ),
@@ -350,6 +362,7 @@ class _MainShellState extends State<MainShell>
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final isMobile = MediaQuery.sizeOf(context).width < 600;
     final showConceptFrame = _compactConceptView && !isMobile;
 
@@ -375,22 +388,22 @@ class _MainShellState extends State<MainShell>
     }
 
     return Scaffold(
-      backgroundColor: EagleGlassColors.baseMidnightIndigo,
+      backgroundColor: c.scaffoldBase,
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 920),
           child: Container(
             margin: const EdgeInsets.symmetric(vertical: 10, horizontal: 8),
             decoration: BoxDecoration(
-              color: EagleGlassColors.baseMidnightIndigo,
+              color: c.scaffoldBase,
               borderRadius: BorderRadius.circular(28),
               border: Border.all(
-                color: EagleGlassColors.cyan.withValues(alpha: 0.35),
+                color: c.accentCyan.withValues(alpha: 0.35),
                 width: 1.4,
               ),
               boxShadow: [
                 BoxShadow(
-                  color: EagleGlassColors.cyan.withValues(alpha: 0.14),
+                  color: c.accentCyan.withValues(alpha: 0.14),
                   blurRadius: 36,
                   spreadRadius: 4,
                 ),
@@ -426,13 +439,14 @@ class _MainShellState extends State<MainShell>
   }
 
   Widget _buildCourseBackButton() {
+    final c = EagleColors.of(context);
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
       decoration: BoxDecoration(
-        color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
-        border: const Border(
-          bottom: BorderSide(color: Colors.white12, width: 1.0),
+        color: c.appBarBg,
+        border: Border(
+          bottom: BorderSide(color: c.borderSubtle, width: 1.0),
         ),
       ),
       child: Row(
@@ -445,27 +459,22 @@ class _MainShellState extends State<MainShell>
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
                 decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    colors: [
-                      EagleGlassColors.surfaceTop.withValues(alpha: 0.8),
-                      EagleGlassColors.surfaceBottom.withValues(alpha: 0.9),
-                    ],
-                  ),
+                  color: c.chipBg,
                   borderRadius: BorderRadius.circular(12),
                   border: Border.all(
-                    color: EagleGlassColors.cyan.withValues(alpha: 0.5),
+                    color: c.accentCyan.withValues(alpha: 0.5),
                     width: 1.2,
                   ),
                 ),
-                child: const Row(
+                child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Icon(Icons.arrow_back_rounded, color: EagleGlassColors.cyan, size: 18),
-                    SizedBox(width: 6),
+                    Icon(Icons.arrow_back_rounded, color: c.accentCyan, size: 18),
+                    const SizedBox(width: 6),
                     Text(
                       'All Courses (11)',
                       style: TextStyle(
-                        color: EagleGlassColors.cyan,
+                        color: c.accentCyan,
                         fontWeight: FontWeight.w900,
                         fontSize: 13,
                         letterSpacing: 0.2,
@@ -480,8 +489,8 @@ class _MainShellState extends State<MainShell>
           Expanded(
             child: Text(
               _getCourseTitleForIndex(_selectedCourseIndex ?? 0),
-              style: const TextStyle(
-                color: Colors.white70,
+              style: TextStyle(
+                color: c.textSecondary,
                 fontSize: 12,
                 fontWeight: FontWeight.w600,
                 overflow: TextOverflow.ellipsis,
@@ -653,6 +662,7 @@ class _MainShellState extends State<MainShell>
     required String streamId,
     required Color activeColor,
   }) {
+    final c = EagleColors.of(context);
     final isSelected = _selectedStreamFilter == streamId;
     return InkWell(
       borderRadius: BorderRadius.circular(20),
@@ -662,17 +672,17 @@ class _MainShellState extends State<MainShell>
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
         decoration: BoxDecoration(
           color: isSelected
-              ? activeColor.withValues(alpha: 0.22)
-              : EagleGlassColors.surfaceTop.withValues(alpha: 0.58),
+              ? activeColor.withValues(alpha: c.isLight ? 0.16 : 0.22)
+              : c.chipBg,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
-            color: isSelected ? activeColor : Colors.white.withValues(alpha: 0.16),
+            color: isSelected ? activeColor : c.borderSubtle,
             width: isSelected ? 1.5 : 1.0,
           ),
           boxShadow: isSelected
               ? [
                   BoxShadow(
-                    color: activeColor.withValues(alpha: 0.32),
+                    color: activeColor.withValues(alpha: c.isLight ? 0.18 : 0.32),
                     blurRadius: 10,
                     offset: const Offset(0, 2),
                   ),
@@ -688,7 +698,9 @@ class _MainShellState extends State<MainShell>
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  color: isSelected ? Colors.white : Colors.white70,
+                  color: isSelected
+                      ? (c.isLight ? c.textPrimary : Colors.white)
+                      : c.textSecondary,
                   fontSize: 12,
                   fontWeight: isSelected ? FontWeight.w900 : FontWeight.w600,
                 ),
@@ -977,6 +989,7 @@ class _MainShellState extends State<MainShell>
       ];
     }
 
+    final themeColors = EagleColors.of(context);
     final ctrl = EagleStateController.instance;
     for (final c in displayedCourses) {
       final code = c['code'] as String;
@@ -992,11 +1005,12 @@ class _MainShellState extends State<MainShell>
           margin: const EdgeInsets.only(bottom: 16),
           padding: const EdgeInsets.all(18),
           borderRadius: 20,
+          enableBlur: true,
           accentColor: _selectedStreamFilter == 'NATURAL'
-              ? const Color(0xFF10B981)
+              ? themeColors.accentSuccess
               : (_selectedStreamFilter == 'SOCIAL'
-                  ? EagleGlassColors.goldBright
-                  : EagleGlassColors.cyan),
+                  ? themeColors.accentGold
+                  : themeColors.accentCyan),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -1005,8 +1019,8 @@ class _MainShellState extends State<MainShell>
                   Icon(
                     Icons.school_rounded,
                     color: _selectedStreamFilter == 'SOCIAL'
-                        ? EagleGlassColors.goldBright
-                        : EagleGlassColors.cyan,
+                        ? themeColors.accentGoldText
+                        : themeColors.accentCyan,
                     size: 24,
                   ),
                   const SizedBox(width: 8),
@@ -1033,8 +1047,8 @@ class _MainShellState extends State<MainShell>
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         color: _selectedStreamFilter == 'SOCIAL'
-                            ? EagleGlassColors.goldBright
-                            : EagleGlassColors.cyan,
+                            ? themeColors.accentGoldText
+                            : themeColors.accentCyan,
                         fontWeight: FontWeight.bold,
                         fontSize: 13,
                       ),
@@ -1049,8 +1063,8 @@ class _MainShellState extends State<MainShell>
                     : (widget.lang == EagleLang.am
                         ? 'የመጀመሪያ ሴሚስተር ኮርሶች — ምዕራፎችን ይማሩ'
                         : 'Freshman Semester I — Tap any Course to Drill Down'),
-                style: const TextStyle(
-                  color: Colors.white,
+                style: TextStyle(
+                  color: themeColors.textPrimary,
                   fontSize: 17,
                   fontWeight: FontWeight.w900,
                 ),
@@ -1062,7 +1076,7 @@ class _MainShellState extends State<MainShell>
                     : (widget.lang == EagleLang.am
                         ? 'የተረጋገጡ ያለፉ ፈተናዎች፣ ጥልቅ ማብራሪያዎች እና ከፍተኛ ውጤት ለማስመዝገብ የተዘጋጀ።'
                         : 'Complete with root-first explanations, verified HU exam banks & interactive tools.'),
-                style: const TextStyle(color: Colors.white60, fontSize: 12),
+                style: TextStyle(color: themeColors.textSecondary, fontSize: 12),
               ),
             ],
           ),
@@ -1078,17 +1092,17 @@ class _MainShellState extends State<MainShell>
               _buildStreamFilterChip(
                 label: '🌟 All Courses (11)',
                 streamId: 'ALL',
-                activeColor: EagleGlassColors.cyan,
+                activeColor: themeColors.accentCyan,
               ),
               _buildStreamFilterChip(
                 label: '🔬 Natural Science Stream • Sem 1',
                 streamId: 'NATURAL',
-                activeColor: const Color(0xFF10B981),
+                activeColor: themeColors.accentSuccess,
               ),
               _buildStreamFilterChip(
                 label: '⚖️ Social Science Stream • Sem 1',
                 streamId: 'SOCIAL',
-                activeColor: EagleGlassColors.goldBright,
+                activeColor: themeColors.accentGold,
               ),
             ],
           ),
@@ -1146,7 +1160,7 @@ class _MainShellState extends State<MainShell>
                           Container(
                             padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
                             decoration: BoxDecoration(
-                              color: colors[0].withValues(alpha: 0.2),
+                              color: colors[0].withValues(alpha: themeColors.isLight ? 0.14 : 0.2),
                               borderRadius: BorderRadius.circular(6),
                               border: Border.all(
                                 color: colors[0].withValues(alpha: 0.6),
@@ -1156,7 +1170,7 @@ class _MainShellState extends State<MainShell>
                             child: Text(
                               c['code'] as String,
                               style: TextStyle(
-                                color: colors[1],
+                                color: themeColors.isLight ? colors[0] : colors[1],
                                 fontSize: 10.5,
                                 fontWeight: FontWeight.w800,
                               ),
@@ -1166,8 +1180,8 @@ class _MainShellState extends State<MainShell>
                           Expanded(
                             child: Text(
                               c['tag'] as String,
-                              style: const TextStyle(
-                                color: Colors.white54,
+                              style: TextStyle(
+                                color: themeColors.textMuted,
                                 fontSize: 10,
                                 fontWeight: FontWeight.bold,
                                 overflow: TextOverflow.ellipsis,
@@ -1179,8 +1193,8 @@ class _MainShellState extends State<MainShell>
                       const SizedBox(height: 5),
                       Text(
                         c['title'] as String,
-                        style: const TextStyle(
-                          color: Colors.white,
+                        style: TextStyle(
+                          color: themeColors.textPrimary,
                           fontWeight: FontWeight.bold,
                           fontSize: 14.5,
                         ),
@@ -1188,8 +1202,8 @@ class _MainShellState extends State<MainShell>
                       const SizedBox(height: 3),
                       Text(
                         c['stream'] as String,
-                        style: const TextStyle(
-                          color: Colors.white70,
+                        style: TextStyle(
+                          color: themeColors.textSecondary,
                           fontSize: 11.5,
                         ),
                       ),
@@ -1203,7 +1217,7 @@ class _MainShellState extends State<MainShell>
                               child: LinearProgressIndicator(
                                 value: progress,
                                 minHeight: 5,
-                                backgroundColor: Colors.white10,
+                                backgroundColor: themeColors.divider.withValues(alpha: 0.4),
                                 valueColor: AlwaysStoppedAnimation<Color>(colors[0]),
                               ),
                             ),
@@ -1215,8 +1229,8 @@ class _MainShellState extends State<MainShell>
                               '${(progress * 100).toInt()}%',
                               maxLines: 1,
                               softWrap: false,
-                              style: const TextStyle(
-                                color: Colors.white60,
+                              style: TextStyle(
+                                color: themeColors.textSecondary,
                                 fontSize: 10.5,
                                 fontWeight: FontWeight.bold,
                               ),
@@ -1234,9 +1248,9 @@ class _MainShellState extends State<MainShell>
                     color: colors[0].withValues(alpha: 0.15),
                     borderRadius: BorderRadius.circular(10),
                   ),
-                  child: const Icon(
+                  child: Icon(
                     Icons.arrow_forward_ios_rounded,
-                    color: EagleGlassColors.cyan,
+                    color: themeColors.accentCyan,
                     size: 14,
                   ),
                 ),
@@ -1251,19 +1265,15 @@ class _MainShellState extends State<MainShell>
   }
 
   PreferredSizeWidget _buildTopBar() {
+    final c = EagleColors.of(context);
     return PreferredSize(
       preferredSize: const Size.fromHeight(66),
       child: Container(
         decoration: BoxDecoration(
-          gradient: LinearGradient(
-            colors: [
-              EagleGlassColors.surfaceTop.withValues(alpha: 0.68),
-              EagleGlassColors.surfaceBottom.withValues(alpha: 0.78),
-            ],
-          ),
+          color: c.appBarBg,
           border: Border(
             bottom: BorderSide(
-              color: Colors.white.withValues(alpha: 0.12),
+              color: c.borderSubtle,
               width: 0.8,
             ),
           ),
@@ -1283,42 +1293,65 @@ class _MainShellState extends State<MainShell>
                   children: [
                     IconButton(
                       padding: EdgeInsets.zero,
-                      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                      constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
                       onPressed: _showEagleCenterHowToLearnModal,
-                      icon: const Icon(Icons.menu_rounded, color: Colors.white, size: 26),
+                      icon: Icon(Icons.menu_rounded, color: c.textPrimary, size: 24),
                     ),
                     const SizedBox(width: 4),
-                    Column(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        const Text(
-                          'EAGLE',
-                          style: TextStyle(
-                            fontWeight: FontWeight.w900,
-                            letterSpacing: 1.8,
-                            fontSize: 20,
-                            color: Colors.white,
-                            height: 1.0,
-                          ),
-                        ),
-                        if (!isVeryNarrow) ...[
-                          const SizedBox(height: 2),
-                          const Text(
-                            'Learn Smart. Soar Higher.',
-                            style: TextStyle(
-                              fontSize: 10,
-                              color: Colors.white70,
-                              letterSpacing: 0.3,
+                    Expanded(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: Alignment.centerLeft,
+                            child: Text(
+                              'EAGLE',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w900,
+                                letterSpacing: 1.6,
+                                fontSize: isVeryNarrow ? 18 : 20,
+                                color: c.textPrimary,
+                                height: 1.0,
+                              ),
                             ),
                           ),
+                          if (!isVeryNarrow) ...[
+                            const SizedBox(height: 2),
+                            Text(
+                              'Learn Smart. Soar Higher.',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                fontSize: 10,
+                                color: c.textSecondary,
+                                letterSpacing: 0.3,
+                              ),
+                            ),
+                          ],
                         ],
-                      ],
+                      ),
                     ),
-                    const Spacer(),
+                    const SizedBox(width: 4),
                     _buildLanguageSelector(compact: isMobile),
+                    const SizedBox(width: 2),
+                    IconButton(
+                      tooltip: c.isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode',
+                      padding: EdgeInsets.zero,
+                      constraints: const BoxConstraints(minWidth: 32, minHeight: 34),
+                      onPressed: () =>
+                          EagleStateController.instance.setLightMode(!c.isLight),
+                      icon: Icon(
+                        c.isLight
+                            ? Icons.dark_mode_rounded
+                            : Icons.light_mode_rounded,
+                        color: c.isLight ? c.accentPurple : c.accentGoldText,
+                        size: 20,
+                      ),
+                    ),
                     if (!isMobile) ...[
-                      const SizedBox(width: 8),
+                      const SizedBox(width: 4),
                       IconButton(
                         tooltip: 'Toggle Concept Frame / Full Width',
                         onPressed: () =>
@@ -1327,84 +1360,89 @@ class _MainShellState extends State<MainShell>
                           _compactConceptView
                               ? Icons.stay_current_portrait_rounded
                               : Icons.desktop_windows_rounded,
-                          color: const Color(0xFF00F0FF),
+                          color: c.accentCyan,
                           size: 20,
                         ),
                       ),
                       IconButton(
                         tooltip: 'Replay Orientation (Onboarding)',
                         onPressed: widget.onReplayOrientation,
-                        icon: const Icon(
+                        icon: Icon(
                           Icons.explore_rounded,
-                          color: Color(0xFF00F0FF),
+                          color: c.accentCyan,
                           size: 22,
                         ),
                       ),
                       IconButton(
                         tooltip: 'Offline Downloads',
                         onPressed: _showOfflineDownloadModal,
-                        icon: const Icon(
+                        icon: Icon(
                           Icons.cloud_download_outlined,
-                          color: Colors.white70,
+                          color: c.textSecondary,
                           size: 22,
                         ),
                       ),
                     ] else ...[
-                      PopupMenuButton<String>(
-                        icon: const Icon(Icons.more_vert_rounded, color: Colors.white70, size: 22),
-                        color: const Color(0xFF14183E),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(16),
-                          side: const BorderSide(color: Color(0xFF00F0FF), width: 0.8),
+                      SizedBox(
+                        width: 32,
+                        height: 34,
+                        child: PopupMenuButton<String>(
+                          padding: EdgeInsets.zero,
+                          icon: Icon(Icons.more_vert_rounded, color: c.textSecondary, size: 21),
+                          color: c.isLight ? Colors.white : const Color(0xFF14183E),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(16),
+                            side: BorderSide(color: c.accentCyan, width: 0.8),
+                          ),
+                          onSelected: (val) {
+                            if (val == 'orientation') widget.onReplayOrientation();
+                            if (val == 'offline') _showOfflineDownloadModal();
+                            if (val == 'how_to_learn') _showEagleCenterHowToLearnModal();
+                          },
+                          itemBuilder: (_) => [
+                            PopupMenuItem(
+                              value: 'orientation',
+                              child: Row(
+                                children: [
+                                  Icon(Icons.explore_rounded, color: c.accentCyan, size: 18),
+                                  const SizedBox(width: 10),
+                                  Text('Replay Orientation', style: TextStyle(fontSize: 13, color: c.textPrimary)),
+                                ],
+                              ),
+                            ),
+                            PopupMenuItem(
+                              value: 'offline',
+                              child: Row(
+                                children: [
+                                  Icon(Icons.cloud_download_outlined, color: c.textSecondary, size: 18),
+                                  const SizedBox(width: 10),
+                                  Text('Offline Downloads', style: TextStyle(fontSize: 13, color: c.textPrimary)),
+                                ],
+                              ),
+                            ),
+                            PopupMenuItem(
+                              value: 'how_to_learn',
+                              child: Row(
+                                children: [
+                                  Icon(Icons.psychology_rounded, color: c.accentGoldText, size: 18),
+                                  const SizedBox(width: 10),
+                                  Text('Eagle Center Principles', style: TextStyle(fontSize: 13, color: c.textPrimary)),
+                                ],
+                              ),
+                            ),
+                          ],
                         ),
-                        onSelected: (val) {
-                          if (val == 'orientation') widget.onReplayOrientation();
-                          if (val == 'offline') _showOfflineDownloadModal();
-                          if (val == 'how_to_learn') _showEagleCenterHowToLearnModal();
-                        },
-                        itemBuilder: (_) => [
-                          const PopupMenuItem(
-                            value: 'orientation',
-                            child: Row(
-                              children: [
-                                Icon(Icons.explore_rounded, color: Color(0xFF00F0FF), size: 18),
-                                SizedBox(width: 10),
-                                Text('Replay Orientation', style: TextStyle(fontSize: 13)),
-                              ],
-                            ),
-                          ),
-                          const PopupMenuItem(
-                            value: 'offline',
-                            child: Row(
-                              children: [
-                                Icon(Icons.cloud_download_outlined, color: Colors.white70, size: 18),
-                                SizedBox(width: 10),
-                                Text('Offline Downloads', style: TextStyle(fontSize: 13)),
-                              ],
-                            ),
-                          ),
-                          const PopupMenuItem(
-                            value: 'how_to_learn',
-                            child: Row(
-                              children: [
-                                Icon(Icons.psychology_rounded, color: Color(0xFFFBBF24), size: 18),
-                                SizedBox(width: 10),
-                                Text('Eagle Center Principles', style: TextStyle(fontSize: 13)),
-                              ],
-                            ),
-                          ),
-                        ],
                       ),
                     ],
-                    if (!isVeryNarrow) ...[ 
+                    if (!isVeryNarrow) ...[
                       const SizedBox(width: 4),
                       Stack(
                         children: [
-                          const Padding(
-                            padding: EdgeInsets.all(5.0),
+                          Padding(
+                            padding: const EdgeInsets.all(5.0),
                             child: Icon(
                               Icons.notifications_none_rounded,
-                              color: Colors.white70,
+                              color: c.textSecondary,
                               size: 22,
                             ),
                           ),
@@ -1414,8 +1452,8 @@ class _MainShellState extends State<MainShell>
                             child: Container(
                               width: 7,
                               height: 7,
-                              decoration: const BoxDecoration(
-                                color: Color(0xFFEF4444),
+                              decoration: BoxDecoration(
+                                color: c.accentDanger,
                                 shape: BoxShape.circle,
                               ),
                             ),
@@ -1428,8 +1466,8 @@ class _MainShellState extends State<MainShell>
                         height: 32,
                         decoration: BoxDecoration(
                           shape: BoxShape.circle,
-                          gradient: const LinearGradient(
-                            colors: [Color(0xFF00F0FF), Color(0xFF7C3AED)],
+                          gradient: LinearGradient(
+                            colors: [c.accentCyan, c.accentPurple],
                           ),
                           border: Border.all(color: Colors.white, width: 1.4),
                         ),
@@ -1452,31 +1490,41 @@ class _MainShellState extends State<MainShell>
   }
 
   Widget _buildLanguageSelector({bool compact = false}) {
+    final c = EagleColors.of(context);
     if (compact) {
       final code = widget.lang == EagleLang.om
-          ? 'OM'
+          ? 'AO'
           : widget.lang == EagleLang.am
               ? 'AM'
               : 'EN';
       return PopupMenuButton<EagleLang>(
         initialValue: widget.lang,
         onSelected: widget.onLangChanged,
-        color: const Color(0xFF0B102E),
+        color: c.isLight ? Colors.white : const Color(0xFF0B102E),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
-          side: const BorderSide(color: Color(0xFF00F0FF), width: 1.0),
+          side: BorderSide(color: c.accentCyan, width: 1.0),
         ),
-        itemBuilder: (_) => const [
-          PopupMenuItem(value: EagleLang.en, child: Text('🇬🇧 English (EN)')),
-          PopupMenuItem(value: EagleLang.om, child: Text('🌳 Afaan Oromoo (OM)')),
-          PopupMenuItem(value: EagleLang.am, child: Text('🇪🇹 Amharic (AM)')),
+        itemBuilder: (_) => [
+          PopupMenuItem(
+            value: EagleLang.en,
+            child: Text('🇬🇧 English (EN)', style: TextStyle(color: c.textPrimary)),
+          ),
+          PopupMenuItem(
+            value: EagleLang.om,
+            child: Text('🌳 Afaan Oromoo (AO)', style: TextStyle(color: c.textPrimary)),
+          ),
+          PopupMenuItem(
+            value: EagleLang.am,
+            child: Text('🇪🇹 Amharic (AM)', style: TextStyle(color: c.textPrimary)),
+          ),
         ],
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
-            color: const Color(0xFF0B102E),
+            color: c.chipBg,
             borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.6)),
+            border: Border.all(color: c.accentCyan.withValues(alpha: 0.6)),
           ),
           child: Row(
             mainAxisSize: MainAxisSize.min,
@@ -1485,13 +1533,13 @@ class _MainShellState extends State<MainShell>
               const SizedBox(width: 4),
               Text(
                 code,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 11,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xFF00F0FF),
+                  color: c.accentCyan,
                 ),
               ),
-              const Icon(Icons.arrow_drop_down, color: Color(0xFF00F0FF), size: 16),
+              Icon(Icons.arrow_drop_down, color: c.accentCyan, size: 16),
             ],
           ),
         ),
@@ -1500,15 +1548,15 @@ class _MainShellState extends State<MainShell>
     return Container(
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
-        color: const Color(0xFF0B102E),
+        color: c.chipBg,
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: Colors.white24),
+        border: Border.all(color: c.borderSubtle),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
           _langChip('EN', EagleLang.en),
-          _langChip('+OM', EagleLang.om),
+          _langChip('+AO', EagleLang.om),
           _langChip('+AM', EagleLang.am),
         ],
       ),
@@ -1516,6 +1564,7 @@ class _MainShellState extends State<MainShell>
   }
 
   Widget _langChip(String label, EagleLang value) {
+    final c = EagleColors.of(context);
     final active = widget.lang == value;
     return GestureDetector(
       onTap: () => widget.onLangChanged(value),
@@ -1523,8 +1572,8 @@ class _MainShellState extends State<MainShell>
         padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
         decoration: BoxDecoration(
           gradient: active
-              ? const LinearGradient(
-                  colors: [Color(0xFF00F0FF), Color(0xFF7C3AED)],
+              ? LinearGradient(
+                  colors: [c.accentCyan, c.accentPurple],
                 )
               : null,
           borderRadius: BorderRadius.circular(16),
@@ -1534,7 +1583,7 @@ class _MainShellState extends State<MainShell>
           style: TextStyle(
             fontSize: 11,
             fontWeight: FontWeight.bold,
-            color: active ? Colors.white : Colors.white70,
+            color: active ? Colors.white : c.textSecondary,
           ),
         ),
       ),
@@ -2084,27 +2133,33 @@ Widget _buildMobileHero() {
                 ),
               ),
               const SizedBox(width: 8),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    '${EagleStateController.instance.streakDays}',
-                    style: const TextStyle(
-                      fontSize: 30,
-                      fontWeight: FontWeight.w900,
-                      color: Colors.white,
-                      height: 1.0,
-                    ),
+              Expanded(
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${EagleStateController.instance.streakDays}',
+                        style: const TextStyle(
+                          fontSize: 30,
+                          fontWeight: FontWeight.w900,
+                          color: Colors.white,
+                          height: 1.0,
+                        ),
+                      ),
+                      const Text(
+                        'Day Streak',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
                   ),
-                  const Text(
-                    'Day Streak',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 12.5,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-                ],
+                ),
               ),
             ],
           ),
@@ -2171,19 +2226,21 @@ Widget _buildMobileHero() {
 
   /// MIDDLE LEFT: 3D Learning Strength Donut Card
   Widget _buildLearningStrengthCard() {
+    final c = EagleColors.of(context);
     final metrics = EagleStateController.instance.learningStrengthMetrics;
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 275),
       padding: const EdgeInsets.all(18),
       borderRadius: 22,
-      accentColor: EagleGlassColors.cyan,
+      enableBlur: true,
+      accentColor: c.accentCyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
           Row(
             children: [
-              const Flexible(
+              Flexible(
                 child: Text(
                   'Learning Strength',
                   maxLines: 1,
@@ -2191,7 +2248,7 @@ Widget _buildMobileHero() {
                   style: TextStyle(
                     fontSize: 17,
                     fontWeight: FontWeight.bold,
-                    color: Colors.white,
+                    color: c.textPrimary,
                   ),
                 ),
               ),
@@ -2201,15 +2258,15 @@ Widget _buildMobileHero() {
                 height: 18,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: Colors.white.withValues(alpha: 0.12),
+                  color: c.divider.withValues(alpha: 0.4),
                 ),
-                child: const Center(
+                child: Center(
                   child: Text(
                     'i',
                     style: TextStyle(
                       fontSize: 11,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white70,
+                      color: c.textSecondary,
                     ),
                   ),
                 ),
@@ -2229,14 +2286,14 @@ Widget _buildMobileHero() {
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          const Text(
+                          Text(
                             'Overall',
-                            style: TextStyle(color: Colors.white70, fontSize: 12),
+                            style: TextStyle(color: c.textSecondary, fontSize: 12),
                           ),
                           Text(
                             '${metrics.overall}%',
-                            style: const TextStyle(
-                              color: Colors.white,
+                            style: TextStyle(
+                              color: c.textPrimary,
                               fontSize: 26,
                               fontWeight: FontWeight.w900,
                             ),
@@ -2285,14 +2342,14 @@ Widget _buildMobileHero() {
             ],
           ),
           const SizedBox(height: 14),
-          const Row(
+          Row(
             children: [
-              Icon(Icons.auto_awesome, color: Color(0xFFFBBF24), size: 15),
-              SizedBox(width: 6),
+              Icon(Icons.auto_awesome, color: c.accentGoldText, size: 15),
+              const SizedBox(width: 6),
               Expanded(
                 child: Text(
                   'You are improving every day! Focus today, transform tomorrow.',
-                  style: TextStyle(color: Colors.white70, fontSize: 11.5),
+                  style: TextStyle(color: c.textSecondary, fontSize: 11.5),
                 ),
               ),
             ],
@@ -2308,6 +2365,7 @@ Widget _buildMobileHero() {
     String title,
     String value,
   ) {
+    final c = EagleColors.of(context);
     return Row(
       children: [
         Container(
@@ -2318,7 +2376,7 @@ Widget _buildMobileHero() {
             borderRadius: BorderRadius.circular(8),
             border: Border.all(color: color.withValues(alpha: 0.6)),
             boxShadow: [
-              BoxShadow(color: color.withValues(alpha: 0.25), blurRadius: 6),
+              BoxShadow(color: color.withValues(alpha: 0.2), blurRadius: 6),
             ],
           ),
           child: Icon(icon, size: 16, color: color),
@@ -2330,12 +2388,12 @@ Widget _buildMobileHero() {
             children: [
               Text(
                 title,
-                style: const TextStyle(color: Colors.white70, fontSize: 11),
+                style: TextStyle(color: c.textSecondary, fontSize: 11),
               ),
               Text(
                 value,
-                style: const TextStyle(
-                  color: Colors.white,
+                style: TextStyle(
+                  color: c.textPrimary,
                   fontWeight: FontWeight.w900,
                   fontSize: 14,
                 ),
@@ -2349,12 +2407,14 @@ Widget _buildMobileHero() {
 
   /// MIDDLE RIGHT: Course Progress Card with 3D Glossy Square Icons
   Widget _buildCourseProgressCard() {
+    final c = EagleColors.of(context);
     final ctrl = EagleStateController.instance;
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 275),
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
       borderRadius: 22,
-      accentColor: EagleGlassColors.goldBright,
+      enableBlur: true,
+      accentColor: c.accentGold,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
@@ -2362,7 +2422,7 @@ Widget _buildMobileHero() {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Flexible(
+              Flexible(
                 child: Text(
                   'Course Progress',
                   maxLines: 1,
@@ -2370,7 +2430,7 @@ Widget _buildMobileHero() {
                   style: TextStyle(
                     fontSize: 17,
                     fontWeight: FontWeight.bold,
-                    color: Colors.white,
+                    color: c.textPrimary,
                   ),
                 ),
               ),
@@ -2382,9 +2442,9 @@ Widget _buildMobileHero() {
                     _switchTab(1);
                   });
                 },
-                child: const Text(
+                child: Text(
                   'View All',
-                  style: TextStyle(color: Colors.white70, fontSize: 12.5),
+                  style: TextStyle(color: c.accentCyan, fontSize: 12.5, fontWeight: FontWeight.w600),
                 ),
               ),
             ],
@@ -2544,15 +2604,16 @@ Widget _buildMobileHero() {
     required double progress,
     VoidCallback? onTap,
   }) {
+    final c = EagleColors.of(context);
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(12),
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
         decoration: BoxDecoration(
-          color: EagleGlassColors.surfaceTop.withValues(alpha: 0.45),
+          color: c.optionBg,
           borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: Colors.white.withValues(alpha: 0.14)),
+          border: Border.all(color: c.borderSubtle),
         ),
         child: Row(
           children: [
@@ -2565,13 +2626,13 @@ Widget _buildMobileHero() {
                   end: Alignment.bottomRight,
                   colors: [
                     boxColor.withValues(alpha: 0.85),
-                    boxColor.withValues(alpha: 0.35),
+                    boxColor.withValues(alpha: 0.45),
                   ],
                 ),
                 borderRadius: BorderRadius.circular(10),
                 border: Border.all(color: boxColor, width: 1.2),
                 boxShadow: [
-                  BoxShadow(color: boxColor.withValues(alpha: 0.35), blurRadius: 8),
+                  BoxShadow(color: boxColor.withValues(alpha: 0.25), blurRadius: 8),
                 ],
               ),
               child: Center(
@@ -2594,10 +2655,10 @@ Widget _buildMobileHero() {
                     title,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontWeight: FontWeight.w600,
                       fontSize: 12.5,
-                      color: Colors.white,
+                      color: c.textPrimary,
                     ),
                   ),
                   const SizedBox(height: 5),
@@ -2606,7 +2667,7 @@ Widget _buildMobileHero() {
                     child: LinearProgressIndicator(
                       value: progress,
                       minHeight: 6,
-                      backgroundColor: Colors.black38,
+                      backgroundColor: c.divider.withValues(alpha: 0.45),
                       valueColor: AlwaysStoppedAnimation<Color>(boxColor),
                     ),
                   ),
@@ -2620,8 +2681,8 @@ Widget _buildMobileHero() {
                 '${(progress * 100).toInt()}%',
                 maxLines: 1,
                 softWrap: false,
-                style: const TextStyle(
-                  color: Colors.white,
+                style: TextStyle(
+                  color: c.textPrimary,
                   fontWeight: FontWeight.bold,
                   fontSize: 13,
                 ),
@@ -2663,24 +2724,29 @@ Widget _buildMobileHero() {
   }
 
   Widget _buildContinueLearningCard() {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 220),
       padding: const EdgeInsets.all(16),
       borderRadius: 22,
-      accentColor: EagleGlassColors.cyan,
+      accentColor: c.accentCyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Row(
+          Row(
             children: [
-              Icon(Icons.menu_book_rounded, color: Color(0xFF60A5FA), size: 18),
-              SizedBox(width: 6),
+              Icon(Icons.menu_book_rounded, color: c.accentCyan, size: 18),
+              const SizedBox(width: 6),
               Flexible(
                 child: Text(
                   'Continue Learning',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                    color: c.textPrimary,
+                  ),
                 ),
               ),
             ],
@@ -2745,34 +2811,32 @@ Widget _buildMobileHero() {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
+                    Text(
                       'Introducing Philosophy',
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                         fontSize: 13.5,
-                        color: Colors.white,
+                        color: c.textPrimary,
                       ),
                     ),
                     const SizedBox(height: 3),
-                    const Text(
+                    Text(
                       'Logic and Critical Thinking',
-                      style: TextStyle(color: Colors.white60, fontSize: 11),
+                      style: TextStyle(color: c.textMuted, fontSize: 11),
                     ),
                     const SizedBox(height: 10),
-                    const Text(
+                    Text(
                       '60% Completed',
-                      style: TextStyle(color: Colors.white70, fontSize: 10.5),
+                      style: TextStyle(color: c.textSecondary, fontSize: 10.5),
                     ),
                     const SizedBox(height: 4),
                     ClipRRect(
                       borderRadius: BorderRadius.circular(6),
-                      child: const LinearProgressIndicator(
+                      child: LinearProgressIndicator(
                         value: 0.60,
                         minHeight: 6,
-                        backgroundColor: Colors.black38,
-                        valueColor: AlwaysStoppedAnimation<Color>(
-                          Color(0xFF00F0FF),
-                        ),
+                        backgroundColor: c.divider.withValues(alpha: 0.45),
+                        valueColor: AlwaysStoppedAnimation<Color>(c.accentCyan),
                       ),
                     ),
                   ],
@@ -2822,33 +2886,38 @@ Widget _buildMobileHero() {
   }
 
   Widget _buildDailyChallengeCard() {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 220),
       padding: const EdgeInsets.all(16),
       borderRadius: 22,
-      accentColor: EagleGlassColors.goldBright,
+      accentColor: c.accentGold,
       child: Column(
         children: [
-          const Row(
+          Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text('🎯', style: TextStyle(fontSize: 16)),
-              SizedBox(width: 6),
+              const Text('🎯', style: TextStyle(fontSize: 16)),
+              const SizedBox(width: 6),
               Flexible(
                 child: Text(
                   'Daily Challenge',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                    color: c.textPrimary,
+                  ),
                 ),
               ),
             ],
           ),
           const SizedBox(height: 4),
-          const Text(
+          Text(
             'Test your understanding\ntoday and earn 20 XP!',
             textAlign: TextAlign.center,
-            style: TextStyle(color: Colors.white70, fontSize: 11, height: 1.25),
+            style: TextStyle(color: c.textSecondary, fontSize: 11, height: 1.25),
           ),
           const SizedBox(height: 10),
           SizedBox(
@@ -2895,6 +2964,7 @@ Widget _buildMobileHero() {
   }
 
   Widget _buildTopEaglesCard() {
+    final c = EagleColors.of(context);
     final ranks = [
       {'rank': '1', 'id': 'Eagle-7F3A', 'xp': '${EagleStateController.instance.eisScore} XP', 'medal': const Color(0xFFFBBF24)},
       {'rank': '2', 'id': 'Eagle-2B9D', 'xp': '1280 XP', 'medal': const Color(0xFFCBD5E1)},
@@ -2907,20 +2977,24 @@ Widget _buildMobileHero() {
       constraints: const BoxConstraints(minHeight: 220),
       padding: const EdgeInsets.all(14),
       borderRadius: 22,
-      accentColor: EagleGlassColors.gold,
+      accentColor: c.accentGold,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Row(
+          Row(
             children: [
-              Icon(Icons.leaderboard_rounded, color: Color(0xFF60A5FA), size: 17),
-              SizedBox(width: 6),
+              Icon(Icons.leaderboard_rounded, color: c.accentCyan, size: 17),
+              const SizedBox(width: 6),
               Expanded(
                 child: Text(
                   'Top Eagles This Week',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 14,
+                    color: c.textPrimary,
+                  ),
                 ),
               ),
             ],
@@ -2951,9 +3025,9 @@ Widget _buildMobileHero() {
                           : Center(
                               child: Text(
                                 r['rank'] as String,
-                                style: const TextStyle(
+                                style: TextStyle(
                                   fontSize: 11,
-                                  color: Colors.white60,
+                                  color: c.textMuted,
                                 ),
                               ),
                             ),
@@ -2967,17 +3041,15 @@ Widget _buildMobileHero() {
                           fontWeight: r['rank'] == '1'
                               ? FontWeight.bold
                               : FontWeight.normal,
-                          color: r['rank'] == '1'
-                              ? const Color(0xFFFDE68A)
-                              : Colors.white,
+                          color: r['rank'] == '1' ? c.accentGoldText : c.textPrimary,
                         ),
                       ),
                     ),
                     Text(
                       r['xp'] as String,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 11,
-                        color: Colors.white70,
+                        color: c.textSecondary,
                         fontWeight: FontWeight.w600,
                       ),
                     ),
@@ -2999,7 +3071,7 @@ Widget _buildMobileHero() {
             child: const Center(
               child: Text(
                 'See Full Leaderboard',
-                style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold),
+                style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: Colors.white),
               ),
             ),
           ),
@@ -3033,13 +3105,14 @@ Widget _buildMobileHero() {
   }
 
   Widget _buildEagleInsightBookCard() {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 148),
       padding: const EdgeInsets.all(18),
       borderRadius: 22,
-      accentColor: EagleGlassColors.goldBright,
-      topColor: const Color(0xFF23195A).withValues(alpha: 0.74),
-      bottomColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.84),
+      accentColor: c.accentGold,
+      topColor: c.isLight ? null : const Color(0xFF23195A).withValues(alpha: 0.74),
+      bottomColor: c.isLight ? null : EagleGlassColors.surfaceBottom.withValues(alpha: 0.84),
       child: Row(
         children: [
           Expanded(
@@ -3047,10 +3120,10 @@ Widget _buildMobileHero() {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                const Row(
+                Row(
                   children: [
-                    Text('💡', style: TextStyle(fontSize: 18)),
-                    SizedBox(width: 6),
+                    const Text('💡', style: TextStyle(fontSize: 18)),
+                    const SizedBox(width: 6),
                     Flexible(
                       child: Text(
                         'Eagle Insight',
@@ -3059,7 +3132,7 @@ Widget _buildMobileHero() {
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
                           fontSize: 16,
-                          color: Colors.white,
+                          color: c.textPrimary,
                         ),
                       ),
                     ),
@@ -3072,8 +3145,8 @@ Widget _buildMobileHero() {
                       : widget.lang == EagleLang.am
                           ? 'ደጋግሞ ማንበብ የማወቅ የውሸት ስሜትን ይፈጥራል።\nበትክክል ለመረዳት ራስን መጠየቅ (Retrieve) ተለማመድ!'
                           : 'Re-reading gives you a feeling of familiarity, not real understanding.\nRetrieve to truly learn.',
-                  style: const TextStyle(
-                    color: Colors.white70,
+                  style: TextStyle(
+                    color: c.textSecondary,
                     fontSize: 12,
                     height: 1.38,
                   ),
@@ -3099,7 +3172,7 @@ Widget _buildMobileHero() {
                 ),
                 boxShadow: [
                   BoxShadow(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.55),
+                    color: const Color(0xFF00F0FF).withValues(alpha: 0.45),
                     blurRadius: 18,
                     spreadRadius: 1,
                   ),
@@ -3178,6 +3251,7 @@ Widget _buildMobileHero() {
     required String label,
     required VoidCallback onTap,
   }) {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
       borderRadius: 16,
@@ -3195,9 +3269,9 @@ Widget _buildMobileHero() {
                 textAlign: TextAlign.center,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 10,
-                  color: Colors.white,
+                  color: c.textPrimary,
                   fontWeight: FontWeight.w600,
                   height: 1.15,
                 ),
@@ -3268,6 +3342,7 @@ Widget _buildMobileHero() {
   }
 
   Widget _navItem(int idx, IconData icon, String label, {bool isNarrow = false}) {
+    final c = EagleColors.of(context);
     final active = _currentIndex == idx;
     return GestureDetector(
       onTap: () => _switchTab(idx),
@@ -3281,19 +3356,19 @@ Widget _buildMobileHero() {
           gradient: active
               ? LinearGradient(
                   colors: [
-                    const Color(0xFF0284C7).withValues(alpha: 0.45),
-                    const Color(0xFF1E3A8A).withValues(alpha: 0.65),
+                    c.accentCyan.withValues(alpha: c.isLight ? 0.16 : 0.35),
+                    c.accentPurple.withValues(alpha: c.isLight ? 0.12 : 0.45),
                   ],
                 )
               : null,
           borderRadius: BorderRadius.circular(24),
           border: active
-              ? Border.all(color: const Color(0xFF00F0FF), width: 1.4)
+              ? Border.all(color: c.accentCyan, width: 1.4)
               : null,
           boxShadow: active
               ? [
                   BoxShadow(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.35),
+                    color: c.accentCyan.withValues(alpha: c.isLight ? 0.16 : 0.35),
                     blurRadius: 14,
                   ),
                 ]
@@ -3304,7 +3379,7 @@ Widget _buildMobileHero() {
           children: [
             Icon(
               icon,
-              color: active ? const Color(0xFF00F0FF) : Colors.white60,
+              color: active ? c.accentCyan : c.textSecondary,
               size: isNarrow ? 20 : 22,
             ),
             const SizedBox(height: 2),
@@ -3313,7 +3388,7 @@ Widget _buildMobileHero() {
               style: TextStyle(
                 fontSize: isNarrow ? 9.5 : 11,
                 fontWeight: active ? FontWeight.bold : FontWeight.normal,
-                color: active ? Colors.white : Colors.white60,
+                color: active ? c.textPrimary : c.textSecondary,
               ),
             ),
           ],
@@ -3323,6 +3398,7 @@ Widget _buildMobileHero() {
   }
 
   Widget _buildProgressScreen() {
+    final c = EagleColors.of(context);
     final ctrl = EagleStateController.instance;
     return Center(
       child: SingleChildScrollView(
@@ -3332,7 +3408,8 @@ Widget _buildMobileHero() {
           child: EagleGlassCard(
             padding: const EdgeInsets.all(24),
             borderRadius: 24,
-            accentColor: EagleGlassColors.goldBright,
+            enableBlur: true,
+            accentColor: c.accentGold,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -3341,17 +3418,17 @@ Widget _buildMobileHero() {
                 Text(
                   'Eagle Intelligence Score (EIS): ${ctrl.eisScore} XP',
                   textAlign: TextAlign.center,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 22,
                     fontWeight: FontWeight.bold,
-                    color: Colors.white,
+                    color: c.textPrimary,
                   ),
                 ),
                 const SizedBox(height: 8),
                 Text(
                   'Stage: Explorer → Navigator • Haramaya ${widget.dreamDept} Readiness: ${ctrl.cocReadinessPercent}%',
                   textAlign: TextAlign.center,
-                  style: const TextStyle(color: Colors.white70),
+                  style: TextStyle(color: c.textSecondary),
                 ),
                 const SizedBox(height: 16),
                 Row(
@@ -3360,29 +3437,29 @@ Widget _buildMobileHero() {
                       child: Container(
                         padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
                         decoration: BoxDecoration(
-                          color: EagleGlassColors.cyan.withValues(alpha: 0.12),
+                          color: c.accentCyan.withValues(alpha: 0.12),
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(
-                            color: EagleGlassColors.cyan.withValues(alpha: 0.35),
+                            color: c.accentCyan.withValues(alpha: 0.4),
                           ),
                         ),
                         child: Column(
                           children: [
-                            const Text(
+                            Text(
                               'STREAK',
                               style: TextStyle(
                                 fontSize: 10.5,
                                 fontWeight: FontWeight.w800,
-                                color: EagleGlassColors.cyan,
+                                color: c.accentCyan,
                               ),
                             ),
                             const SizedBox(height: 4),
                             Text(
                               '${ctrl.streakDays} Days',
-                              style: const TextStyle(
+                              style: TextStyle(
                                 fontSize: 15,
                                 fontWeight: FontWeight.w900,
-                                color: Colors.white,
+                                color: c.textPrimary,
                               ),
                             ),
                           ],
@@ -3394,29 +3471,29 @@ Widget _buildMobileHero() {
                       child: Container(
                         padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
                         decoration: BoxDecoration(
-                          color: EagleGlassColors.gold.withValues(alpha: 0.14),
+                          color: c.accentGold.withValues(alpha: 0.14),
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(
-                            color: EagleGlassColors.goldBright.withValues(alpha: 0.4),
+                            color: c.accentGold.withValues(alpha: 0.45),
                           ),
                         ),
                         child: Column(
                           children: [
-                            const Text(
+                            Text(
                               'COC READINESS',
                               style: TextStyle(
                                 fontSize: 10.5,
                                 fontWeight: FontWeight.w800,
-                                color: EagleGlassColors.goldBright,
+                                color: c.accentGoldText,
                               ),
                             ),
                             const SizedBox(height: 4),
                             Text(
                               '${ctrl.cocReadinessPercent}%',
-                              style: const TextStyle(
+                              style: TextStyle(
                                 fontSize: 15,
                                 fontWeight: FontWeight.w900,
-                                color: Colors.white,
+                                color: c.textPrimary,
                               ),
                             ),
                           ],
@@ -3434,36 +3511,44 @@ Widget _buildMobileHero() {
   }
 
   Widget _buildProfileScreen() {
+    final c = EagleColors.of(context);
+    final isLight = c.isLight;
     return ListView(
       padding: const EdgeInsets.all(24),
       children: [
         EagleGlassCard(
           padding: const EdgeInsets.all(14),
           borderRadius: 20,
-          accentColor: EagleGlassColors.cyan,
+          enableBlur: true,
+          accentColor: c.accentCyan,
           child: Column(
             children: [
               ListTile(
                 contentPadding: const EdgeInsets.symmetric(horizontal: 6),
-                leading: const CircleAvatar(
+                leading: CircleAvatar(
                   radius: 26,
-                  backgroundColor: EagleGlassColors.cyan,
-                  child: Text('🧑🏾‍🎓', style: TextStyle(fontSize: 24)),
+                  backgroundColor: c.accentCyan.withValues(alpha: 0.25),
+                  child: const Text('🧑🏾‍🎓', style: TextStyle(fontSize: 24)),
                 ),
-                title: const Text('Yonas Debelo (Eagle-7F3A)'),
+                title: Text(
+                  'Yonas Debelo (Eagle-7F3A)',
+                  style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
+                ),
                 subtitle: Text(
                   'Haramaya University • ${widget.stream} Stream • Target: ${widget.dreamDept}',
+                  style: TextStyle(color: c.textSecondary),
                 ),
               ),
-              const Divider(color: Colors.white24),
+              Divider(color: c.divider),
               ListTile(
                 contentPadding: const EdgeInsets.symmetric(horizontal: 6),
-                leading: const Icon(Icons.verified_user, color: Color(0xFF22C55E)),
-                title: const Text('Semester Pass Status'),
+                leading: Icon(Icons.verified_user, color: c.accentSuccess),
+                title: Text('Semester Pass Status', style: TextStyle(color: c.textPrimary)),
                 subtitle: Text(
                   widget.isPremium
                       ? '✅ PREMIUM UNLOCKED (All Chapters & HU COC Vault Active)'
                       : '🔓 Free Midterm Mode (All Midterm Chapters 100% Free)',
+                  style: TextStyle(color: c.textSecondary),
                 ),
               ),
             ],
@@ -3471,32 +3556,64 @@ Widget _buildMobileHero() {
         ),
         const SizedBox(height: 12),
         EagleGlassCard(
-          margin: const EdgeInsets.only(top: 4),
           padding: EdgeInsets.zero,
           borderRadius: 16,
-          accentColor: EagleGlassColors.cyan,
+          accentColor: isLight ? c.accentGold : c.accentCyan,
+          child: SwitchListTile(
+            value: isLight,
+            onChanged: (val) => EagleStateController.instance.setLightMode(val),
+            activeThumbColor: c.accentGold,
+            secondary: Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: (isLight ? c.accentGold : c.accentCyan).withValues(alpha: 0.16),
+              ),
+              child: Icon(
+                isLight ? Icons.light_mode_rounded : Icons.dark_mode_rounded,
+                color: isLight ? c.accentGoldText : c.accentCyan,
+              ),
+            ),
+            title: Text(
+              'Appearance (Light / Dark Mode)',
+              style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
+            ),
+            subtitle: Text(
+              isLight
+                  ? 'Daylight Glass / W3Schools Comfort active'
+                  : 'Dorm Night Glass active',
+              style: TextStyle(color: c.textSecondary, fontSize: 12),
+            ),
+          ),
+        ),
+        const SizedBox(height: 10),
+        EagleGlassCard(
+          margin: const EdgeInsets.only(top: 2),
+          padding: EdgeInsets.zero,
+          borderRadius: 16,
+          accentColor: c.accentCyan,
           onTap: widget.onReplayOrientation,
           child: ListTile(
             leading: Container(
               padding: const EdgeInsets.all(8),
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: EagleGlassColors.cyan.withValues(alpha: 0.15),
+                color: c.accentCyan.withValues(alpha: 0.15),
               ),
-              child: const Icon(Icons.replay_rounded, color: EagleGlassColors.cyan),
+              child: Icon(Icons.replay_rounded, color: c.accentCyan),
             ),
-            title: const Text(
+            title: Text(
               'Replay Orientation & GPS Setup',
-              style: TextStyle(fontWeight: FontWeight.bold),
+              style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
             ),
             subtitle: Text(
               'Current Goal: ${widget.dreamDept} (${widget.stream})',
-              style: const TextStyle(color: Colors.white70, fontSize: 12),
+              style: TextStyle(color: c.textSecondary, fontSize: 12),
             ),
-            trailing: const Icon(
+            trailing: Icon(
               Icons.arrow_forward_ios_rounded,
               size: 16,
-              color: Colors.white54,
+              color: c.textMuted,
             ),
           ),
         ),
@@ -3504,7 +3621,7 @@ Widget _buildMobileHero() {
           margin: const EdgeInsets.only(top: 10),
           padding: EdgeInsets.zero,
           borderRadius: 16,
-          accentColor: const Color(0xFFEF4444),
+          accentColor: c.accentDanger,
           onTap: () => BetaBugReporter.openReportSheet(
             context,
             screenName: 'ProfileScreen',
@@ -3514,25 +3631,25 @@ Widget _buildMobileHero() {
               padding: const EdgeInsets.all(8),
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: const Color(0xFFEF4444).withValues(alpha: 0.15),
+                color: c.accentDanger.withValues(alpha: 0.15),
               ),
-              child: const Icon(
+              child: Icon(
                 Icons.bug_report_rounded,
-                color: Color(0xFFF87171),
+                color: c.accentDanger,
               ),
             ),
-            title: const Text(
+            title: Text(
               'Report a Bug (Beta QA)',
-              style: TextStyle(fontWeight: FontWeight.bold),
+              style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
             ),
-            subtitle: const Text(
+            subtitle: Text(
               'Send 1-tap diagnostic snapshot to Telegram QA',
-              style: TextStyle(color: Colors.white70, fontSize: 12),
+              style: TextStyle(color: c.textSecondary, fontSize: 12),
             ),
-            trailing: const Icon(
+            trailing: Icon(
               Icons.arrow_forward_ios_rounded,
               size: 16,
-              color: Colors.white54,
+              color: c.textMuted,
             ),
           ),
         ),

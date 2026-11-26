@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../theme/eagle_theme.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -108,310 +109,300 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
       },
     ];
 
+    final c = EagleColors.of(context);
     final chapters = _isSocialScience ? socialChapters : naturalChapters;
+    final activeAccent = _isSocialScience ? c.accentPurple : c.accentCyan;
 
     return EagleAmbientBackground(
-      child: ListView(
-        padding: const EdgeInsets.all(18),
-        children: [
-          // 📐 Header Banner
-          EagleGlassCard(
-            padding: const EdgeInsets.all(18),
-            borderRadius: 20,
-            accentColor: _isSocialScience
-                ? EagleGlassColors.purpleGlow
-                : const Color(0xFF38BDF8),
-            topColor: (_isSocialScience
-                    ? const Color(0xFF4C1D95)
-                    : const Color(0xFF0C4A6E))
-                .withValues(alpha: 0.72),
-            bottomColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.84),
-            child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                _isSocialScience
-                    ? '⚖️ Haramaya University — MATH 1011-SS'
-                    : '📐 Haramaya University — MATH 1011',
-                style: TextStyle(
-                  color: _isSocialScience
-                      ? const Color(0xFFC084FC)
-                      : const Color(0xFF38BDF8),
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              const SizedBox(height: 6),
-              Text(
-                _isSocialScience
-                    ? 'Mathematics for Social Sciences'
-                    : 'Mathematics for Natural Sciences',
-                style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
-              ),
-              const SizedBox(height: 6),
-              Text(
-                _isSocialScience
-                    ? '⚖️ Haramaya University — MATH 1011-SS: Mathematics for Social Sciences (4 Chapters • Midterm: Ch 1–2 • Final Exam: Ch 3–4 • Verified HU Past Exams & Tutorials)'
-                    : '📐 Haramaya University — MATH 1011: Mathematics for Natural Sciences (4 Chapters • Midterm: Ch 1–2 • Final Exam: Ch 3–4 • Verified HU Past Exams & Tutorials)',
-                style: const TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 14),
-
-        // 🔬 / ⚖️ 2-Pill Stream Selector
-        EagleGlassCard(
-          padding: const EdgeInsets.all(4),
-          borderRadius: 14,
-          accentColor: const Color(0xFF38BDF8),
-          child: Row(
-            children: [
-              Expanded(
-                child: GestureDetector(
-                  onTap: () {
-                    if (_isSocialScience) setState(() => _isSocialScience = false);
-                  },
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 200),
-                    padding: const EdgeInsets.symmetric(vertical: 10),
-                    decoration: BoxDecoration(
-                      color: !_isSocialScience
-                          ? const Color(0xFF0284C7)
-                          : Colors.transparent,
-                      borderRadius: BorderRadius.circular(10),
-                      boxShadow: !_isSocialScience
-                          ? [
-                              BoxShadow(
-                                color: const Color(0xFF0284C7).withValues(alpha: 0.4),
-                                blurRadius: 8,
-                                offset: const Offset(0, 2),
-                              ),
-                            ]
-                          : null,
-                    ),
-                    child: Center(
-                      child: Text(
-                        '🔬 Natural Science (Math 1011)',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontSize: 12.5,
-                          fontWeight: FontWeight.bold,
-                          color: !_isSocialScience ? Colors.white : Colors.white60,
-                        ),
-                      ),
+      child: Material(
+        color: Colors.transparent,
+        child: ListView(
+          padding: const EdgeInsets.all(18),
+          children: [
+            // 📐 Header Banner
+            EagleGlassCard(
+              padding: const EdgeInsets.all(18),
+              borderRadius: 20,
+              enableBlur: true,
+              accentColor: activeAccent,
+              topColor: c.isLight
+                  ? activeAccent.withValues(alpha: 0.14)
+                  : (_isSocialScience ? const Color(0xFF4C1D95) : const Color(0xFF0C4A6E))
+                      .withValues(alpha: 0.55),
+              bottomColor: c.isLight
+                  ? Colors.white.withValues(alpha: 0.72)
+                  : EagleGlassColors.surfaceBottom.withValues(alpha: 0.65),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    _isSocialScience
+                        ? '⚖️ Haramaya University — MATH 1011-SS'
+                        : '📐 Haramaya University — MATH 1011',
+                    style: TextStyle(
+                      color: activeAccent,
+                      fontWeight: FontWeight.bold,
                     ),
                   ),
-                ),
-              ),
-              const SizedBox(width: 4),
-              Expanded(
-                child: GestureDetector(
-                  onTap: () {
-                    if (!_isSocialScience) setState(() => _isSocialScience = true);
-                  },
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 200),
-                    padding: const EdgeInsets.symmetric(vertical: 10),
-                    decoration: BoxDecoration(
-                      color: _isSocialScience
-                          ? const Color(0xFF7C3AED)
-                          : Colors.transparent,
-                      borderRadius: BorderRadius.circular(10),
-                      boxShadow: _isSocialScience
-                          ? [
-                              BoxShadow(
-                                color: const Color(0xFF7C3AED).withValues(alpha: 0.4),
-                                blurRadius: 8,
-                                offset: const Offset(0, 2),
-                              ),
-                            ]
-                          : null,
-                    ),
-                    child: Center(
-                      child: Text(
-                        '⚖️ Social Science (Math 1011)',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontSize: 12.5,
-                          fontWeight: FontWeight.bold,
-                          color: _isSocialScience ? Colors.white : Colors.white60,
-                        ),
-                      ),
-                    ),
+                  const SizedBox(height: 6),
+                  Text(
+                    _isSocialScience
+                        ? 'Mathematics for Social Sciences'
+                        : 'Mathematics for Natural Sciences',
+                    style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: c.textPrimary),
                   ),
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 14),
-
-        // 📐 Milestone & Scope Card
-        EagleGlassCard(
-          padding: const EdgeInsets.all(16),
-          borderRadius: 16,
-          borderWidth: 1.4,
-          accentColor: _isSocialScience
-              ? EagleGlassColors.purpleGlow
-              : const Color(0xFF38BDF8),
-          child: Row(
-            children: [
-              Icon(
-                _isSocialScience ? Icons.account_balance_rounded : Icons.calculate_rounded,
-                color: _isSocialScience ? const Color(0xFFC084FC) : const Color(0xFF38BDF8),
-                size: 32,
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      _isSocialScience
-                          ? (widget.lang == EagleLang.om
-                              ? '🔥 Moojulii Herrega Saayinsii Hawaasaa (MATH 1011-SS)'
-                              : (widget.lang == EagleLang.am
-                                  ? '🔥 የማህበራዊ ሳይንስ ሂሳብ ሞጁል (MATH 1011-SS)'
-                                  : '🔥 MoSHE Mathematics for Social Sciences (4 Chapters)'))
-                          : (widget.lang == EagleLang.om
-                              ? '🔥 Moojulii Herrega Saayinsii Uumamaa (MATH 1011)'
-                              : (widget.lang == EagleLang.am
-                                  ? '🔥 የተፈጥሮ ሳይንስ ሂሳብ ሞጁል (MATH 1011)'
-                                  : '🔥 MoSHE Mathematics for Natural Sciences (4 Chapters)')),
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w900,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      _isSocialScience
-                          ? (widget.lang == EagleLang.om
-                              ? 'Midterm (Boq 1–2) • Final Exam (Boq 3–4: Maatiriksii & Kaalkulasii) • Yuunivarsiitii Haramaayaa!'
-                              : (widget.lang == EagleLang.am
-                                  ? 'ሚድተርም (ምዕ 1–2) • ፋይናል ፈተና (ምዕ 3–4፡ ማትሪክስ እና ካልኩለስ) • የሐረማያ ፈተናዎች!'
-                                  : 'Midterm (Ch 1–2) • Final Exam (Ch 3–4: Matrices & Calculus) • Verified HU Exams!'))
-                          : (widget.lang == EagleLang.om
-                              ? 'Midterm (Boq 1–2: 100%) • Final Exam (Boq 3–4) • Qormaata Yuunivarsiitii Haramaayaa!'
-                              : (widget.lang == EagleLang.am
-                                  ? 'ሚድተርም (ምዕ 1–2፡ 100%) • ፋይናል ፈተና (ምዕ 3–4) • የተረጋገጡ የሐረማያ ፈተናዎች!'
-                                  : 'Midterm (Ch 1–2: 100%) • Final Exam (Ch 3–4) • Verified HU Past Exams & Tutorials!')),
-                      style: TextStyle(
-                        color: _isSocialScience ? const Color(0xFFE9D5FF) : const Color(0xFF7DD3FC),
-                        fontSize: 11.5,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 16),
-
-        // 4 Chapters List
-        ...chapters.map((ch) {
-          final chNum = ch['num'] as int;
-          final code = _isSocialScience ? 'MATH 1011 SS' : 'MATH 1011';
-          final isFree = AccessPolicy.isChapterFree(code, chNum);
-          final unlocked = AccessPolicy.canAccessChapter(code, chNum, widget.isPremium);
-          final badge = AccessPolicy.badgeLabel(code, chNum, widget.isPremium);
-          final tag = ch['tag'] as String;
-          final isMidterm = tag.contains('MIDTERM');
-
-          return EagleGlassCard(
-            margin: const EdgeInsets.only(bottom: 12),
-            padding: EdgeInsets.zero,
-            borderRadius: 16,
-            accentColor: unlocked
-                ? (_isSocialScience
-                    ? EagleGlassColors.purpleGlow
-                    : const Color(0xFF38BDF8))
-                : null,
-            child: ListTile(
-              contentPadding: const EdgeInsets.all(16),
-              leading: CircleAvatar(
-                backgroundColor: unlocked
-                    ? (_isSocialScience
-                        ? const Color(0xFF7C3AED).withValues(alpha: 0.25)
-                        : const Color(0xFF0284C7).withValues(alpha: 0.25))
-                    : Colors.white10,
-                child: Icon(
-                  unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
-                  color: unlocked
-                      ? (_isSocialScience ? const Color(0xFFC084FC) : const Color(0xFF38BDF8))
-                      : Colors.amber,
-                ),
-              ),
-              title: Text(
-                ch['title'] as String,
-                style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14.5),
-              ),
-              subtitle: Padding(
-                padding: const EdgeInsets.only(top: 6),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      margin: const EdgeInsets.only(bottom: 6),
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                      decoration: BoxDecoration(
-                        color: isMidterm
-                            ? const Color(0xFF0284C7).withValues(alpha: 0.2)
-                            : const Color(0xFFA855F7).withValues(alpha: 0.2),
-                        borderRadius: BorderRadius.circular(6),
-                        border: Border.all(
-                          color: isMidterm ? const Color(0xFF38BDF8) : const Color(0xFFA855F7),
-                          width: 1.0,
-                        ),
-                      ),
-                      child: Text(
-                        tag,
-                        style: TextStyle(
-                          color: isMidterm ? const Color(0xFF7DD3FC) : const Color(0xFFC084FC),
-                          fontSize: 10.5,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                    ),
-                    Text(
-                      ch['sub'] as String,
-                      style: const TextStyle(color: Colors.white70, fontSize: 12),
-                    ),
-                  ],
-                ),
-              ),
-              trailing: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                decoration: BoxDecoration(
-                  color: isFree
-                      ? (_isSocialScience
-                          ? const Color(0xFF7C3AED).withValues(alpha: 0.25)
-                          : const Color(0xFF0284C7).withValues(alpha: 0.25))
-                      : unlocked
-                          ? const Color(0xFF22C55E).withValues(alpha: 0.25)
-                          : const Color(0xFFF59E0B).withValues(alpha: 0.2),
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: Text(
-                  badge,
-                  style: TextStyle(
-                    fontSize: 10.5,
-                    fontWeight: FontWeight.bold,
-                    color: isFree
-                        ? (_isSocialScience ? const Color(0xFFC084FC) : const Color(0xFF38BDF8))
-                        : unlocked
-                            ? const Color(0xFF4ADE80)
-                            : const Color(0xFFFBBF24),
+                  const SizedBox(height: 6),
+                  Text(
+                    _isSocialScience
+                        ? '⚖️ Haramaya University — MATH 1011-SS: Mathematics for Social Sciences (4 Chapters • Midterm: Ch 1–2 • Final Exam: Ch 3–4 • Verified HU Past Exams & Tutorials)'
+                        : '📐 Haramaya University — MATH 1011: Mathematics for Natural Sciences (4 Chapters • Midterm: Ch 1–2 • Final Exam: Ch 3–4 • Verified HU Past Exams & Tutorials)',
+                    style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.35),
                   ),
-                ),
+                ],
               ),
-              onTap: () => _handleChapterTap(context, ch),
             ),
-          );
-        }),
-      ],
+            const SizedBox(height: 14),
+
+            // 🔬 / ⚖️ 2-Pill Stream Selector
+            EagleGlassCard(
+              padding: const EdgeInsets.all(4),
+              borderRadius: 14,
+              accentColor: c.accentCyan,
+              child: Row(
+                children: [
+                  Expanded(
+                    child: GestureDetector(
+                      onTap: () {
+                        if (_isSocialScience) setState(() => _isSocialScience = false);
+                      },
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 200),
+                        padding: const EdgeInsets.symmetric(vertical: 10),
+                        decoration: BoxDecoration(
+                          color: !_isSocialScience
+                              ? const Color(0xFF0284C7)
+                              : Colors.transparent,
+                          borderRadius: BorderRadius.circular(10),
+                          boxShadow: !_isSocialScience
+                              ? [
+                                  BoxShadow(
+                                    color: const Color(0xFF0284C7).withValues(alpha: 0.35),
+                                    blurRadius: 8,
+                                    offset: const Offset(0, 2),
+                                  ),
+                                ]
+                              : null,
+                        ),
+                        child: Center(
+                          child: Text(
+                            '🔬 Natural Science (Math 1011)',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.bold,
+                              color: !_isSocialScience ? Colors.white : c.textSecondary,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  Expanded(
+                    child: GestureDetector(
+                      onTap: () {
+                        if (!_isSocialScience) setState(() => _isSocialScience = true);
+                      },
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 200),
+                        padding: const EdgeInsets.symmetric(vertical: 10),
+                        decoration: BoxDecoration(
+                          color: _isSocialScience
+                              ? const Color(0xFF7C3AED)
+                              : Colors.transparent,
+                          borderRadius: BorderRadius.circular(10),
+                          boxShadow: _isSocialScience
+                              ? [
+                                  BoxShadow(
+                                    color: const Color(0xFF7C3AED).withValues(alpha: 0.35),
+                                    blurRadius: 8,
+                                    offset: const Offset(0, 2),
+                                  ),
+                                ]
+                              : null,
+                        ),
+                        child: Center(
+                          child: Text(
+                            '⚖️ Social Science (Math 1011)',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.bold,
+                              color: _isSocialScience ? Colors.white : c.textSecondary,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 14),
+
+            // 📐 Milestone & Scope Card
+            EagleGlassCard(
+              padding: const EdgeInsets.all(16),
+              borderRadius: 16,
+              borderWidth: 1.4,
+              accentColor: activeAccent,
+              child: Row(
+                children: [
+                  Icon(
+                    _isSocialScience ? Icons.account_balance_rounded : Icons.calculate_rounded,
+                    color: activeAccent,
+                    size: 32,
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          _isSocialScience
+                              ? (widget.lang == EagleLang.om
+                                  ? '🔥 Moojulii Herrega Saayinsii Hawaasaa (MATH 1011-SS)'
+                                  : (widget.lang == EagleLang.am
+                                      ? '🔥 የማህበራዊ ሳይንስ ሂሳብ ሞጁል (MATH 1011-SS)'
+                                      : '🔥 MoSHE Mathematics for Social Sciences (4 Chapters)'))
+                              : (widget.lang == EagleLang.om
+                                  ? '🔥 Moojulii Herrega Saayinsii Uumamaa (MATH 1011)'
+                                  : (widget.lang == EagleLang.am
+                                      ? '🔥 የተፈጥሮ ሳይንስ ሂሳብ ሞጁል (MATH 1011)'
+                                      : '🔥 MoSHE Mathematics for Natural Sciences (4 Chapters)')),
+                          style: TextStyle(
+                            color: c.textPrimary,
+                            fontSize: 13.5,
+                            fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          _isSocialScience
+                              ? (widget.lang == EagleLang.om
+                                  ? 'Midterm (Boq 1–2) • Final Exam (Boq 3–4: Maatiriksii & Kaalkulasii) • Yuunivarsiitii Haramaayaa!'
+                                  : (widget.lang == EagleLang.am
+                                      ? 'ሚድተርም (ምዕ 1–2) • ፋይናል ፈተና (ምዕ 3–4፡ ማትሪክስ እና ካልኩለስ) • የሐረማያ ፈተናዎች!'
+                                      : 'Midterm (Ch 1–2) • Final Exam (Ch 3–4: Matrices & Calculus) • Verified HU Exams!'))
+                              : (widget.lang == EagleLang.om
+                                  ? 'Midterm (Boq 1–2: 100%) • Final Exam (Boq 3–4) • Qormaata Yuunivarsiitii Haramaayaa!'
+                                  : (widget.lang == EagleLang.am
+                                      ? 'ሚድተርም (ምዕ 1–2፡ 100%) • ፋይናል ፈተና (ምዕ 3–4) • የተረጋገጡ የሐረማያ ፈተናዎች!'
+                                      : 'Midterm (Ch 1–2: 100%) • Final Exam (Ch 3–4) • Verified HU Past Exams & Tutorials!')),
+                          style: TextStyle(
+                            color: activeAccent,
+                            fontSize: 11.5,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 16),
+
+            // 4 Chapters List
+            ...chapters.map((ch) {
+              final chNum = ch['num'] as int;
+              final code = _isSocialScience ? 'MATH 1011 SS' : 'MATH 1011';
+              final isFree = AccessPolicy.isChapterFree(code, chNum);
+              final unlocked = AccessPolicy.canAccessChapter(code, chNum, widget.isPremium);
+              final badge = AccessPolicy.badgeLabel(code, chNum, widget.isPremium);
+              final tag = ch['tag'] as String;
+              final isMidterm = tag.contains('MIDTERM');
+
+              return EagleGlassCard(
+                margin: const EdgeInsets.only(bottom: 12),
+                padding: EdgeInsets.zero,
+                borderRadius: 16,
+                accentColor: unlocked ? activeAccent : null,
+                child: ListTile(
+                  contentPadding: const EdgeInsets.all(16),
+                  leading: CircleAvatar(
+                    backgroundColor: unlocked
+                        ? activeAccent.withValues(alpha: 0.18)
+                        : c.divider.withValues(alpha: 0.25),
+                    child: Icon(
+                      unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
+                      color: unlocked ? activeAccent : c.accentGold,
+                    ),
+                  ),
+                  title: Text(
+                    ch['title'] as String,
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14.5, color: c.textPrimary),
+                  ),
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Container(
+                          margin: const EdgeInsets.only(bottom: 6),
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                          decoration: BoxDecoration(
+                            color: (isMidterm ? c.accentCyan : c.accentPurple).withValues(alpha: 0.14),
+                            borderRadius: BorderRadius.circular(6),
+                            border: Border.all(
+                              color: isMidterm ? c.accentCyan : c.accentPurple,
+                              width: 1.0,
+                            ),
+                          ),
+                          child: Text(
+                            tag,
+                            style: TextStyle(
+                              color: isMidterm ? c.accentCyan : c.accentPurple,
+                              fontSize: 10.5,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                        ),
+                        Text(
+                          ch['sub'] as String,
+                          style: TextStyle(color: c.textSecondary, fontSize: 12),
+                        ),
+                      ],
+                    ),
+                  ),
+                  trailing: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                    decoration: BoxDecoration(
+                      color: isFree
+                          ? activeAccent.withValues(alpha: 0.16)
+                          : unlocked
+                              ? c.accentSuccess.withValues(alpha: 0.16)
+                              : c.accentGold.withValues(alpha: 0.16),
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: Text(
+                      badge,
+                      style: TextStyle(
+                        fontSize: 10.5,
+                        fontWeight: FontWeight.bold,
+                        color: isFree
+                            ? activeAccent
+                            : unlocked
+                                ? c.accentSuccess
+                                : c.accentGoldText,
+                      ),
+                    ),
+                  ),
+                  onTap: () => _handleChapterTap(context, ch),
+                ),
+              );
+            }),
+          ],
+        ),
       ),
     );
   }

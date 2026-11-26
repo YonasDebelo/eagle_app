@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../services/eagle_state_controller.dart';
+import '../theme/eagle_theme.dart';
 import '../widgets/beta_bug_reporter.dart';
 import '../widgets/eagle_glass.dart';
 import '../widgets/eagle_text_formatter.dart';
@@ -145,6 +146,7 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _bilingualBlock(Map<String, dynamic> map) {
+    final c = EagleColors.of(context);
     final en = (map['en']?.toString()) ?? '';
     final local = (_currentLang == EagleLang.om
         ? map['om']
@@ -152,44 +154,43 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
             ? map['am']
             : null)?.toString();
 
+    final isAo = _currentLang == EagleLang.om;
+    final localFill = isAo ? c.aoFill : c.amFill;
+    final localBorder = isAo ? c.aoBorder : c.amBorder;
+    final localText = isAo ? c.aoText : c.amText;
+    final localBold = isAo ? c.aoBold : c.amBold;
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        buildFormattedText(
-          en,
+        EagleFormattedContent(
+          rawText: en,
           style: TextStyle(
-            color: Colors.white,
+            color: c.textPrimary,
             fontSize: _englishBodyFontSize,
             height: _bodyLineHeight,
           ),
+          accentColor: c.accentCyan,
         ),
         if (local != null && local.isNotEmpty) ...[
-          const SizedBox(height: 10),
+          const SizedBox(height: 14),
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.all(12),
+            padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
-              color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(
-                color: (_currentLang == EagleLang.om
-                        ? const Color(0xFF10B981)
-                        : EagleGlassColors.gold)
-                    .withValues(alpha: 0.65),
-              ),
+              color: localFill,
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(color: localBorder),
             ),
-            child: buildFormattedText(
-              local,
+            child: EagleFormattedContent(
+              rawText: local,
               style: TextStyle(
-                color: _currentLang == EagleLang.om
-                    ? const Color(0xFF6EE7B7)
-                    : const Color(0xFFFDE68A),
+                color: localText,
                 fontSize: _localBodyFontSize,
                 height: _bodyLineHeight,
               ),
-              boldColor: _currentLang == EagleLang.om
-                  ? const Color(0xFF34D399)
-                  : const Color(0xFFFBBF24),
+              boldColor: localBold,
+              accentColor: localBold,
             ),
           ),
         ],
@@ -198,6 +199,7 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _langPill(String label, EagleLang value) {
+    final c = EagleColors.of(context);
     final active = _currentLang == value;
     return GestureDetector(
       onTap: () => _changeLang(value),
@@ -205,16 +207,16 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
         decoration: BoxDecoration(
           gradient: active
-              ? const LinearGradient(
-                  colors: [Color(0xFF00F0FF), Color(0xFF7C3AED)],
+              ? LinearGradient(
+                  colors: [c.accentCyan, c.accentPurple],
                 )
-               : null,
+              : null,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Text(
           label,
           style: TextStyle(
-            color: active ? Colors.white : Colors.white60,
+            color: active ? Colors.white : c.textSecondary,
             fontWeight: active ? FontWeight.bold : FontWeight.normal,
             fontSize: 11,
           ),
@@ -234,14 +236,163 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
     }
   }
 
+  void _openReadingSettingsSheet() {
+    showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: Colors.transparent,
+      builder: (sheetCtx) => StatefulBuilder(
+        builder: (ctx, setSheetState) {
+          final c = EagleColors.of(ctx);
+          final isLight = c.isLight;
+          return EagleGlassModal(
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
+            padding: const EdgeInsets.fromLTRB(20, 14, 20, 24),
+            accentColor: c.accentCyan,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Center(
+                  child: Container(
+                    width: 44,
+                    height: 4,
+                    decoration: BoxDecoration(
+                      color: c.divider,
+                      borderRadius: BorderRadius.circular(4),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 16),
+                Text(
+                  'Reading & Display Settings',
+                  style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w900,
+                    color: c.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 14),
+                Text(
+                  'Text Size',
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w700,
+                    color: c.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Row(
+                  children: _ReadingSize.values.map((size) {
+                    final selected = _readingSize == size;
+                    return Expanded(
+                      child: Padding(
+                        padding: EdgeInsets.only(
+                          right: size == _ReadingSize.extraLarge ? 0 : 8,
+                        ),
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(12),
+                          onTap: () {
+                            setState(() => _readingSize = size);
+                            setSheetState(() {});
+                          },
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 8),
+                            decoration: BoxDecoration(
+                              color: selected
+                                  ? c.accentCyan.withValues(alpha: c.isLight ? 0.16 : 0.24)
+                                  : c.chipBg,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: selected ? c.accentCyan : c.borderSubtle,
+                                width: selected ? 1.5 : 1.0,
+                              ),
+                            ),
+                            child: Center(
+                              child: Text(
+                                _readingSizeLabel(size),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  fontSize: 12.5,
+                                  fontWeight: selected ? FontWeight.w800 : FontWeight.w600,
+                                  color: selected ? c.accentCyan : c.textPrimary,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    );
+                  }).toList(),
+                ),
+                const SizedBox(height: 18),
+                Divider(color: c.divider, height: 1),
+                const SizedBox(height: 14),
+                InkWell(
+                  borderRadius: BorderRadius.circular(14),
+                  onTap: () {
+                    EagleStateController.instance.setLightMode(!isLight);
+                    setSheetState(() {});
+                  },
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                    decoration: BoxDecoration(
+                      color: c.chipBg,
+                      borderRadius: BorderRadius.circular(14),
+                      border: Border.all(color: c.borderSubtle),
+                    ),
+                    child: Row(
+                      children: [
+                        Icon(
+                          isLight ? Icons.light_mode_rounded : Icons.dark_mode_rounded,
+                          color: isLight ? c.accentGold : c.accentCyan,
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                isLight ? 'Light Mode (Daylight Glass)' : 'Dark Mode (Dorm Night Glass)',
+                                style: TextStyle(
+                                  fontSize: 13.5,
+                                  fontWeight: FontWeight.w800,
+                                  color: c.textPrimary,
+                                ),
+                              ),
+                              Text(
+                                'Tap to switch to ${isLight ? 'Dark' : 'Light'} Mode',
+                                style: TextStyle(fontSize: 11.5, color: c.textSecondary),
+                              ),
+                            ],
+                          ),
+                        ),
+                        Icon(
+                          isLight ? Icons.dark_mode_rounded : Icons.light_mode_rounded,
+                          color: c.accentCyan,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          );
+        },
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final chapter = (widget.data['chapter'] as Map<String, dynamic>?) ?? widget.data;
     return EagleAmbientBackground(
       child: Scaffold(
         backgroundColor: Colors.transparent,
         appBar: AppBar(
-          backgroundColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
+          backgroundColor: c.appBarBg,
+          foregroundColor: c.textPrimary,
           elevation: 0,
         title: Text(
           widget.displayChapterNumber != null && chapter['title'] is Map
@@ -249,10 +400,10 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
               : _tr(chapter, 'title'),
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 15,
             fontWeight: FontWeight.bold,
-            color: Colors.white,
+            color: c.textPrimary,
           ),
         ),
         actions: [
@@ -260,9 +411,9 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
             tooltip: 'Report a Bug (Beta QA)',
             padding: EdgeInsets.zero,
             constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
-            icon: const Icon(
+            icon: Icon(
               Icons.bug_report_rounded,
-              color: Color(0xFFF87171),
+              color: c.accentDanger,
               size: 20,
             ),
             onPressed: () {
@@ -287,27 +438,12 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
               );
             },
           ),
-          PopupMenuButton<_ReadingSize>(
-            tooltip: 'Reading size',
-            icon: const Icon(Icons.text_fields_rounded, color: Colors.white70),
-            onSelected: (size) => setState(() => _readingSize = size),
-            itemBuilder: (_) => _ReadingSize.values
-                .map(
-                  (size) => PopupMenuItem<_ReadingSize>(
-                    value: size,
-                    child: Row(
-                      children: [
-                        if (_readingSize == size)
-                          const Icon(Icons.check, size: 18)
-                        else
-                          const SizedBox(width: 18),
-                        const SizedBox(width: 8),
-                        Text(_readingSizeLabel(size)),
-                      ],
-                    ),
-                  ),
-                )
-                .toList(),
+          IconButton(
+            tooltip: 'Reading & Theme Settings',
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
+            icon: Icon(Icons.text_fields_rounded, color: c.textSecondary),
+            onPressed: _openReadingSettingsSheet,
           ),
           Center(
             child: Padding(
@@ -315,22 +451,17 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
               child: Container(
                 padding: const EdgeInsets.all(2),
                 decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    colors: [
-                      EagleGlassColors.surfaceTop.withValues(alpha: 0.78),
-                      EagleGlassColors.surfaceBottom.withValues(alpha: 0.88),
-                    ],
-                  ),
+                  color: c.chipBg,
                   borderRadius: BorderRadius.circular(20),
                   border: Border.all(
-                    color: EagleGlassColors.cyan.withValues(alpha: 0.35),
+                    color: c.accentCyan.withValues(alpha: 0.45),
                   ),
                 ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     _langPill('EN', EagleLang.en),
-                    _langPill('+OM', EagleLang.om),
+                    _langPill('+AO', EagleLang.om),
                     _langPill('+AM', EagleLang.am),
                   ],
                 ),
@@ -341,7 +472,9 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
         bottom: TabBar(
           controller: _tabController,
           isScrollable: true,
-          indicatorColor: const Color(0xFF00F0FF),
+          indicatorColor: c.accentCyan,
+          labelColor: c.accentCyan,
+          unselectedLabelColor: c.textSecondary,
           tabs: const [
             Tab(text: '🌱 1. Root & Tree'),
             Tab(text: '📚 2. 5 Lessons'),
@@ -405,80 +538,93 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
         ],
         _sectionCard(
           '🌳 Visual Knowledge Tree',
-          Column(
-            children: knowledgeTree.map((node) {
-              final n = (node as Map<String, dynamic>?) ?? {};
-              return ListTile(
-                leading: Text(
-                  (n['icon'] as String?) ?? '',
-                  style: const TextStyle(fontSize: 24),
-                ),
-                title: buildFormattedText(
-                  (n['title_en'] as String?) ?? '',
-                  style: const TextStyle(
-                    fontWeight: FontWeight.bold,
-                    fontSize: 14,
-                    color: Colors.white,
-                  ),
-                ),
-                subtitle: _currentLang != EagleLang.en
-                    ? buildFormattedText(
-                        ((_currentLang == EagleLang.om
-                                ? n['title_om']
-                                : n['title_am']) as String?) ??
-                            '',
-                        style: const TextStyle(color: Color(0xFF00F0FF)),
-                      )
-                    : null,
+          Builder(
+            builder: (ctx) {
+              final c = EagleColors.of(ctx);
+              return Column(
+                children: knowledgeTree.map((node) {
+                  final n = (node as Map<String, dynamic>?) ?? {};
+                  return ListTile(
+                    leading: Text(
+                      (n['icon'] as String?) ?? '',
+                      style: const TextStyle(fontSize: 24),
+                    ),
+                    title: buildFormattedText(
+                      (n['title_en'] as String?) ?? '',
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        fontSize: 14,
+                        color: c.textPrimary,
+                      ),
+                    ),
+                    subtitle: _currentLang != EagleLang.en
+                        ? buildFormattedText(
+                            ((_currentLang == EagleLang.om
+                                    ? n['title_om']
+                                    : n['title_am']) as String?) ??
+                                '',
+                            style: TextStyle(
+                              color: _currentLang == EagleLang.om
+                                  ? c.aoBold
+                                  : c.amBold,
+                            ),
+                          )
+                        : null,
+                  );
+                }).toList(),
               );
-            }).toList(),
+            },
           ),
         ),
         if (preTest != null) ...[
           const SizedBox(height: 16),
           _sectionCard(
             (preTest['badge'] as String?) ?? 'Pre-Test',
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                if (preTest['question'] is Map) ...[
-                  _bilingualBlock(preTest['question'] as Map<String, dynamic>),
-                  const SizedBox(height: 12),
-                ],
-                ...((preTest['options'] as List?) ?? []).asMap().entries.map((e) {
-                  final selected = _preTestSelected == e.key;
-                  return Padding(
-                    padding: const EdgeInsets.only(bottom: 8),
-                    child: OutlinedButton(
-                      style: OutlinedButton.styleFrom(
-                        backgroundColor: selected
-                            ? const Color(0xFF2563EB).withValues(alpha: 0.3)
-                            : null,
-                        side: BorderSide(
-                          color: selected
-                              ? const Color(0xFF00F0FF)
-                              : Colors.white24,
-                        ),
-                      ),
-                      onPressed: () => setState(() => _preTestSelected = e.key),
-                      child: Align(
-                        alignment: Alignment.centerLeft,
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(vertical: 10),
-                          child: buildFormattedText(
-                            e.value?.toString() ?? '',
-                            style: const TextStyle(color: Colors.white),
+            Builder(
+              builder: (ctx) {
+                final c = EagleColors.of(ctx);
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (preTest['question'] is Map) ...[
+                      _bilingualBlock(preTest['question'] as Map<String, dynamic>),
+                      const SizedBox(height: 12),
+                    ],
+                    ...((preTest['options'] as List?) ?? []).asMap().entries.map((e) {
+                      final selected = _preTestSelected == e.key;
+                      return Padding(
+                        padding: const EdgeInsets.only(bottom: 8),
+                        child: OutlinedButton(
+                          style: OutlinedButton.styleFrom(
+                            backgroundColor: selected
+                                ? c.accentCyan.withValues(alpha: c.isLight ? 0.14 : 0.22)
+                                : c.optionBg,
+                            side: BorderSide(
+                              color: selected ? c.accentCyan : c.borderSubtle,
+                              width: selected ? 1.5 : 1.0,
+                            ),
+                          ),
+                          onPressed: () => setState(() => _preTestSelected = e.key),
+                          child: Align(
+                            alignment: Alignment.centerLeft,
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 10),
+                              child: buildFormattedText(
+                                e.value?.toString() ?? '',
+                                style: TextStyle(color: c.textPrimary),
+                              ),
+                            ),
                           ),
                         ),
-                      ),
-                    ),
-                  );
-                }),
-                if (_preTestSelected != null && preTest['hook_reveal'] is Map) ...[
-                  const SizedBox(height: 10),
-                  _bilingualBlock(preTest['hook_reveal'] as Map<String, dynamic>),
-                ],
-              ],
+                      );
+                    }),
+                    if (_preTestSelected != null && preTest['hook_reveal'] is Map) ...[
+                      const SizedBox(height: 10),
+                      _bilingualBlock(preTest['hook_reveal'] as Map<String, dynamic>),
+                    ],
+                  ],
+                );
+              },
             ),
           ),
         ],
@@ -487,6 +633,7 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _buildLessonsTab(Map<String, dynamic> chapter) {
+    final c = EagleColors.of(context);
     final lessons = (chapter['lessons'] as List?) ?? [];
     final rawCourseCode = widget.displayCourseCode ??
         (chapter['course_code'] as String?) ??
@@ -508,33 +655,33 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
           margin: const EdgeInsets.only(bottom: 20),
           padding: const EdgeInsets.all(18),
           borderRadius: 20,
-          accentColor: EagleGlassColors.cyan,
+          accentColor: c.accentCyan,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               buildFormattedText(
                 _tr(lesson, 'title'),
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w900,
-                  color: Color(0xFF00F0FF),
+                  color: c.accentCyan,
                 ),
               ),
               if (lesson['real_life_hook'] is Map) ...[
-                const SizedBox(height: 12),
+                const SizedBox(height: 14),
                 Container(
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF311042),
+                    color: c.hookBg,
                     borderRadius: BorderRadius.circular(14),
-                    border: Border.all(color: const Color(0xFFEC4899)),
+                    border: Border.all(color: c.hookBorder),
                   ),
                   child: _bilingualBlock(
                     lesson['real_life_hook'] as Map<String, dynamic>,
                   ),
                 ),
               ],
-              const SizedBox(height: 14),
+              const SizedBox(height: 16),
               LessonMultimediaSection(
                 courseCode: courseCode,
                 chapterNumber: effectiveChapNum,
@@ -546,33 +693,44 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
                 videoUrl: (lesson['video_url'] as String?) ?? (chapter['video_url'] as String?),
                 audioAsset: (lesson['audio_asset'] as String?) ?? (chapter['audio_asset'] as String?),
               ),
+              const SizedBox(height: 8),
               ...points.map((pt) {
                 final p = (pt as Map<String, dynamic>?) ?? {};
                 return Padding(
-                  padding: const EdgeInsets.only(bottom: 14),
+                  padding: const EdgeInsets.only(bottom: 20),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      if (p['badge'] != null)
-                        Chip(
-                          backgroundColor: const Color(0xFF1E3A8A),
-                          label: buildFormattedText(
+                      if (p['badge'] != null) ...[
+                        Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                          decoration: BoxDecoration(
+                            color: c.badgeBg,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(color: c.badgeBorder),
+                          ),
+                          child: buildFormattedText(
                             p['badge'] as String? ?? '',
-                            style: const TextStyle(
-                              fontWeight: FontWeight.bold,
-                              fontSize: 12,
-                              color: Colors.white,
+                            maxLines: 3,
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 12.5,
+                              height: 1.35,
+                              color: c.badgeText,
                             ),
                           ),
                         ),
-                      const SizedBox(height: 6),
+                        const SizedBox(height: 12),
+                      ],
                       _bilingualBlock(p),
                     ],
                   ),
                 );
               }),
               if (lesson['eagle_tip'] is Map) ...[
-                const Divider(color: Colors.white24),
+                Divider(color: c.divider),
+                const SizedBox(height: 8),
                 _bilingualBlock(lesson['eagle_tip'] as Map<String, dynamic>),
               ],
             ],
@@ -583,6 +741,7 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _buildMisconceptionsTab(Map<String, dynamic> chapter) {
+    final c = EagleColors.of(context);
     final misconceptions = (chapter['misconception_destroyer'] as List?) ?? [];
     if (misconceptions.isEmpty) {
       return Center(
@@ -591,21 +750,21 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
           child: EagleGlassCard(
             padding: const EdgeInsets.all(22),
             borderRadius: 20,
-            accentColor: EagleGlassColors.cyan,
-            child: const Column(
+            accentColor: c.accentCyan,
+            child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.bolt_rounded, size: 44, color: Color(0xFF00F0FF)),
-                SizedBox(height: 12),
+                Icon(Icons.bolt_rounded, size: 44, color: c.accentCyan),
+                const SizedBox(height: 12),
                 Text(
                   'Misconceptions Coming Soon',
-                  style: TextStyle(color: Colors.white, fontSize: 17, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 17, fontWeight: FontWeight.bold),
                 ),
-                SizedBox(height: 8),
+                const SizedBox(height: 8),
                 Text(
                   'Focus on the Deep Dive Lessons & Haramaya Past Exam Traps for this chapter!',
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
+                  style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.35),
                 ),
               ],
             ),
@@ -676,6 +835,7 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _buildRetrievalTab(Map<String, dynamic> chapter) {
+    final c = EagleColors.of(context);
     final retrievalPrompts = (chapter['retrieval_prompts'] as List?) ?? [];
     if (retrievalPrompts.isEmpty) {
       return Center(
@@ -684,21 +844,21 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
           child: EagleGlassCard(
             padding: const EdgeInsets.all(22),
             borderRadius: 20,
-            accentColor: EagleGlassColors.purpleGlow,
-            child: const Column(
+            accentColor: c.accentPurple,
+            child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.psychology_rounded, size: 44, color: Color(0xFFA855F7)),
-                SizedBox(height: 12),
+                Icon(Icons.psychology_rounded, size: 44, color: c.accentPurple),
+                const SizedBox(height: 12),
                 Text(
                   'Active Retrieval Coming Soon',
-                  style: TextStyle(color: Colors.white, fontSize: 17, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 17, fontWeight: FontWeight.bold),
                 ),
-                SizedBox(height: 8),
+                const SizedBox(height: 8),
                 Text(
                   'Focus on the Deep Dive Lessons & Haramaya Past Exam Traps for this chapter!',
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
+                  style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.35),
                 ),
               ],
             ),
@@ -779,18 +939,19 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
   }
 
   Widget _sectionCard(String badge, Widget child) {
+    final c = EagleColors.of(context);
     return EagleGlassCard(
       margin: const EdgeInsets.only(bottom: 16),
       padding: const EdgeInsets.all(18),
       borderRadius: 20,
-      accentColor: EagleGlassColors.cyan,
+      accentColor: c.accentCyan,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           buildFormattedText(
             badge,
-            style: const TextStyle(
-              color: Color(0xFF00F0FF),
+            style: TextStyle(
+              color: c.accentCyan,
               fontWeight: FontWeight.bold,
               fontSize: 15,
             ),

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../theme/eagle_theme.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -68,177 +69,185 @@ class InclusivenessCourseScreen extends StatelessWidget {
       },
     ];
 
+    final c = EagleColors.of(context);
+    final indigoAccent = c.isLight ? const Color(0xFF4338CA) : const Color(0xFFA5B4FC);
     return EagleAmbientBackground(
-      child: ListView(
-        padding: const EdgeInsets.all(18),
-        children: [
-          // 🤝 Header Banner
-          EagleGlassCard(
-            padding: const EdgeInsets.all(18),
-            borderRadius: 20,
-            accentColor: const Color(0xFF818CF8),
-            topColor: const Color(0xFF312E81).withValues(alpha: 0.72),
-            bottomColor: const Color(0xFF4C1D95).withValues(alpha: 0.84),
-            child: const Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  '🤝 Haramaya University — SNIE 1012',
-                  style: TextStyle(
-                    color: Color(0xFFA5B4FC),
-                    fontWeight: FontWeight.bold,
-                    fontSize: 13,
+      child: Material(
+        color: Colors.transparent,
+        child: ListView(
+          padding: const EdgeInsets.all(18),
+          children: [
+            // 🤝 Header Banner
+            EagleGlassCard(
+              padding: const EdgeInsets.all(18),
+              borderRadius: 20,
+              enableBlur: true,
+              accentColor: indigoAccent,
+              topColor: c.isLight
+                  ? indigoAccent.withValues(alpha: 0.14)
+                  : const Color(0xFF312E81).withValues(alpha: 0.55),
+              bottomColor: c.isLight
+                  ? Colors.white.withValues(alpha: 0.72)
+                  : const Color(0xFF4C1D95).withValues(alpha: 0.55),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '🤝 Haramaya University — SNIE 1012',
+                    style: TextStyle(
+                      color: indigoAccent,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 13,
+                    ),
                   ),
-                ),
-                SizedBox(height: 6),
-                Text(
-                  'Inclusiveness',
-                  style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
-                ),
-                SizedBox(height: 6),
-                Text(
-                  '🤝 Haramaya University — SNIE 1012: Inclusiveness (6 Core Modules • HULMS Session 1 & 2 Mid-Exams [60 Qs] + 2 Official HU Final Exams Included)',
-                  style: TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
-                ),
-              ],
+                  const SizedBox(height: 6),
+                  Text(
+                    'Inclusiveness',
+                    style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: c.textPrimary),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    '🤝 Haramaya University — SNIE 1012: Inclusiveness (6 Core Modules • HULMS Session 1 & 2 Mid-Exams [60 Qs] + 2 Official HU Final Exams Included)',
+                    style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.35),
+                  ),
+                ],
+              ),
             ),
-          ),
-          const SizedBox(height: 14),
+            const SizedBox(height: 14),
 
-          // 🤝 Milestone & Scope Card
-          EagleGlassCard(
-            padding: const EdgeInsets.all(16),
-            borderRadius: 16,
-            borderWidth: 1.4,
-            accentColor: const Color(0xFF6366F1),
-            child: Row(
-            children: [
-              const Icon(Icons.diversity_3_rounded, color: Color(0xFFA5B4FC), size: 32),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      lang == EagleLang.om
-                          ? '🔥 Barnoota Hunda-Hammatoo (SNIE 1012)'
-                          : (lang == EagleLang.am
-                              ? '🔥 አካታችነት ትምህርት (SNIE 1012)'
-                              : '🔥 MoSHE Inclusiveness (6 Core Modules)'),
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w900,
+            // 🤝 Milestone & Scope Card
+            EagleGlassCard(
+              padding: const EdgeInsets.all(16),
+              borderRadius: 16,
+              borderWidth: 1.4,
+              accentColor: indigoAccent,
+              child: Row(
+                children: [
+                  Icon(Icons.diversity_3_rounded, color: indigoAccent, size: 32),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          lang == EagleLang.om
+                              ? '🔥 Barnoota Hunda-Hammatoo (SNIE 1012)'
+                              : (lang == EagleLang.am
+                                  ? '🔥 አካታችነት ትምህርት (SNIE 1012)'
+                                  : '🔥 MoSHE Inclusiveness (6 Core Modules)'),
+                          style: TextStyle(
+                            color: c.textPrimary,
+                            fontSize: 13.5,
+                            fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          lang == EagleLang.om
+                              ? 'HULMS Midterm (Boq 1–2) • Final Exam (Boq 3–6) • Qormaata Yuunivarsiitii Haramaayaa!'
+                              : (lang == EagleLang.am
+                                  ? 'HULMS ሚድተርም (ምዕ 1–2) • ፋይናል ፈተና (ምዕ 3–6) • የተረጋገጡ የሐረማያ ፈተናዎች!'
+                                  : 'HULMS Midterm (Ch 1–2) • Final Exam (Ch 3–6) • Verbatim HULMS & Official HU Finals!'),
+                          style: TextStyle(color: indigoAccent, fontSize: 11.5),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 16),
+
+            // 6 Chapters List
+            ...chapters.map((ch) {
+              final chNum = ch['num'] as int;
+              final isFree = AccessPolicy.isChapterFree('INCL 1012', chNum);
+              final unlocked = AccessPolicy.canAccessChapter('INCL 1012', chNum, isPremium);
+              final badge = AccessPolicy.badgeLabel('INCL 1012', chNum, isPremium);
+              final tag = ch['tag'] as String;
+              final isMidterm = tag.contains('MIDTERM');
+
+              return EagleGlassCard(
+                margin: const EdgeInsets.only(bottom: 12),
+                padding: EdgeInsets.zero,
+                borderRadius: 16,
+                accentColor: unlocked ? indigoAccent : null,
+                child: ListTile(
+                  contentPadding: const EdgeInsets.all(16),
+                  leading: CircleAvatar(
+                    backgroundColor: unlocked
+                        ? indigoAccent.withValues(alpha: 0.18)
+                        : c.divider.withValues(alpha: 0.25),
+                    child: Icon(
+                      unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
+                      color: unlocked ? indigoAccent : c.accentGold,
+                    ),
+                  ),
+                  title: Text(
+                    ch['title'] as String,
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14.5, color: c.textPrimary),
+                  ),
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Container(
+                          margin: const EdgeInsets.only(bottom: 6),
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                          decoration: BoxDecoration(
+                            color: (isMidterm ? c.accentSuccess : c.accentPurple).withValues(alpha: 0.14),
+                            borderRadius: BorderRadius.circular(6),
+                            border: Border.all(
+                              color: isMidterm ? c.accentSuccess : c.accentPurple,
+                              width: 1.0,
+                            ),
+                          ),
+                          child: Text(
+                            tag,
+                            style: TextStyle(
+                              color: isMidterm ? c.accentSuccess : c.accentPurple,
+                              fontSize: 10.5,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                        ),
+                        Text(
+                          ch['sub'] as String,
+                          style: TextStyle(color: c.textSecondary, fontSize: 12),
+                        ),
+                      ],
+                    ),
+                  ),
+                  trailing: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                    decoration: BoxDecoration(
+                      color: isFree
+                          ? indigoAccent.withValues(alpha: 0.16)
+                          : unlocked
+                              ? c.accentSuccess.withValues(alpha: 0.16)
+                              : c.accentGold.withValues(alpha: 0.16),
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: Text(
+                      badge,
+                      style: TextStyle(
+                        fontSize: 10.5,
+                        fontWeight: FontWeight.bold,
+                        color: isFree
+                            ? indigoAccent
+                            : unlocked
+                                ? c.accentSuccess
+                                : c.accentGoldText,
                       ),
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      lang == EagleLang.om
-                          ? 'HULMS Midterm (Boq 1–2) • Final Exam (Boq 3–6) • Qormaata Yuunivarsiitii Haramaayaa!'
-                          : (lang == EagleLang.am
-                              ? 'HULMS ሚድተርም (ምዕ 1–2) • ፋይናል ፈተና (ምዕ 3–6) • የተረጋገጡ የሐረማያ ፈተናዎች!'
-                              : 'HULMS Midterm (Ch 1–2) • Final Exam (Ch 3–6) • Verbatim HULMS & Official HU Finals!'),
-                      style: const TextStyle(color: Color(0xFFC7D2FE), fontSize: 11.5),
-                    ),
-                  ],
+                  ),
+                  onTap: () => _handleChapterTap(context, ch),
                 ),
-              ),
-            ],
-          ),
+              );
+            }),
+          ],
         ),
-        const SizedBox(height: 16),
-
-        // 6 Chapters List
-        ...chapters.map((ch) {
-          final chNum = ch['num'] as int;
-          final isFree = AccessPolicy.isChapterFree('INCL 1012', chNum);
-          final unlocked = AccessPolicy.canAccessChapter('INCL 1012', chNum, isPremium);
-          final badge = AccessPolicy.badgeLabel('INCL 1012', chNum, isPremium);
-          final tag = ch['tag'] as String;
-          final isMidterm = tag.contains('MIDTERM');
-
-          return EagleGlassCard(
-            margin: const EdgeInsets.only(bottom: 12),
-            padding: EdgeInsets.zero,
-            borderRadius: 16,
-            accentColor: unlocked ? const Color(0xFF6366F1) : null,
-            child: ListTile(
-              contentPadding: const EdgeInsets.all(16),
-              leading: CircleAvatar(
-                backgroundColor: unlocked
-                    ? const Color(0xFF4338CA).withValues(alpha: 0.25)
-                    : Colors.white10,
-                child: Icon(
-                  unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
-                  color: unlocked ? const Color(0xFFA5B4FC) : Colors.amber,
-                ),
-              ),
-              title: Text(
-                ch['title'] as String,
-                style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14.5),
-              ),
-              subtitle: Padding(
-                padding: const EdgeInsets.only(top: 6),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      margin: const EdgeInsets.only(bottom: 6),
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                      decoration: BoxDecoration(
-                        color: isMidterm
-                            ? const Color(0xFF059669).withValues(alpha: 0.2)
-                            : const Color(0xFFA855F7).withValues(alpha: 0.2),
-                        borderRadius: BorderRadius.circular(6),
-                        border: Border.all(
-                          color: isMidterm ? const Color(0xFF10B981) : const Color(0xFFA855F7),
-                          width: 1.0,
-                        ),
-                      ),
-                      child: Text(
-                        tag,
-                        style: TextStyle(
-                          color: isMidterm ? const Color(0xFFA7F3D0) : const Color(0xFFC084FC),
-                          fontSize: 10.5,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                    ),
-                    Text(
-                      ch['sub'] as String,
-                      style: const TextStyle(color: Colors.white70, fontSize: 12),
-                    ),
-                  ],
-                ),
-              ),
-              trailing: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                decoration: BoxDecoration(
-                  color: isFree
-                      ? const Color(0xFF4338CA).withValues(alpha: 0.25)
-                      : unlocked
-                          ? const Color(0xFF22C55E).withValues(alpha: 0.25)
-                          : const Color(0xFFD97706).withValues(alpha: 0.2),
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: Text(
-                  badge,
-                  style: TextStyle(
-                    fontSize: 10.5,
-                    fontWeight: FontWeight.bold,
-                    color: isFree
-                        ? const Color(0xFFA5B4FC)
-                        : unlocked
-                            ? const Color(0xFF4ADE80)
-                            : const Color(0xFFFBBF24),
-                  ),
-                ),
-              ),
-              onTap: () => _handleChapterTap(context, ch),
-            ),
-          );
-        }),
-      ],
       ),
     );
   }

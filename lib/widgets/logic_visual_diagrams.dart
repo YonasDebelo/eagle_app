@@ -224,9 +224,9 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                       const SizedBox(height: 4),
                       Text(
                         _tr(
-                          'Watch visual concept breakdown (${widget.lang.name.toUpperCase()})',
-                          'Ibsa viidiyoo gabaabaa daawwadhu (${widget.lang.name.toUpperCase()})',
-                          'ምስላዊ የቪዲዮ ማብራሪያውን ይመልከቱ (${widget.lang.name.toUpperCase()})',
+                          'Watch visual concept breakdown (EN)',
+                          'Ibsa viidiyoo gabaabaa daawwadhu (AO)',
+                          'ምስላዊ የቪዲዮ ማብራሪያውን ይመልከቱ (AM)',
                         ),
                         style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600),
                       ),

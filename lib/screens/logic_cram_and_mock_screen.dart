@@ -1,7 +1,9 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import '../main.dart' show EagleLang;
+import '../theme/eagle_theme.dart';
 import '../widgets/eagle_glass.dart';
+import '../widgets/eagle_text_formatter.dart';
 
 class LogicCramAndMockScreen extends StatefulWidget {
   final EagleLang lang;
@@ -130,12 +132,13 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     return EagleAmbientBackground(
       child: Scaffold(
         backgroundColor: Colors.transparent,
         appBar: AppBar(
-          backgroundColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
-          foregroundColor: Colors.white,
+          backgroundColor: c.appBarBg,
+          foregroundColor: c.textPrimary,
           elevation: 0,
         title: Text(
           _tr(
@@ -143,13 +146,13 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
             '🔥 Cuunfaa Qormaataa fi Shaakala Sa\'aatii',
             '🔥 የፈተና ማጠቃለያ እና ሰዓት ያለው ፈተና',
           ),
-          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800),
+          style: TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: c.textPrimary),
         ),
         bottom: TabBar(
           controller: _tabController,
-          indicatorColor: const Color(0xFF00F0FF),
-          labelColor: const Color(0xFF00F0FF),
-          unselectedLabelColor: Colors.white60,
+          indicatorColor: c.accentCyan,
+          labelColor: c.accentCyan,
+          unselectedLabelColor: c.textSecondary,
           tabs: [
             Tab(
               text: _tr(
@@ -174,10 +177,10 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
           Container(
             padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
             decoration: BoxDecoration(
-              color: EagleGlassColors.surfaceBottom.withValues(alpha: 0.72),
+              color: c.appBarBg,
               border: Border(
                 bottom: BorderSide(
-                  color: EagleGlassColors.cyan.withValues(alpha: 0.25),
+                  color: c.accentCyan.withValues(alpha: 0.25),
                 ),
               ),
             ),
@@ -190,8 +193,8 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                     '🎯 GOSA QORMAATA QO\'ACHAA JIRTUU FILADHU:',
                     '🎯 የሚዘጋጁበትን የፈተና ዓይነት ይምረጡ፦',
                   ),
-                  style: const TextStyle(
-                    color: Colors.white70,
+                  style: TextStyle(
+                    color: c.textSecondary,
                     fontSize: 11,
                     fontWeight: FontWeight.w800,
                     letterSpacing: 0.5,
@@ -203,19 +206,19 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                     _trackButton(
                       'MID',
                       _tr('🏛️ Mid (Ch 1–3)', '🏛️ Mid (Boq 1–3)', '🏛️ ሚድ (ምዕ 1–3)'),
-                      const Color(0xFF00F0FF),
+                      c.accentCyan,
                     ),
                     const SizedBox(width: 8),
                     _trackButton(
                       'FINAL',
                       _tr('🎓 Final (Ch 4–6)', '🎓 Final (Boq 4–6)', '🎓 ፋይናል (ምዕ 4–6)'),
-                      const Color(0xFF4ADE80),
+                      c.accentSuccess,
                     ),
                     const SizedBox(width: 8),
                     _trackButton(
                       'COC',
                       _tr('🎯 COC (Ch 1–6)', '🎯 COC (Boq 1–6)', '🎯 COC (ምዕ 1–6)'),
-                      const Color(0xFFA855F7),
+                      c.accentPurple,
                     ),
                   ],
                 ),
@@ -240,6 +243,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
   }
 
   Widget _trackButton(String key, String label, Color activeColor) {
+    final c = EagleColors.of(context);
     final isSelected = _selectedTrack == key;
     return Expanded(
       child: InkWell(
@@ -248,10 +252,10 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
         child: Container(
           padding: const EdgeInsets.symmetric(vertical: 9),
           decoration: BoxDecoration(
-            color: isSelected ? activeColor : const Color(0xFF1E293B),
+            color: isSelected ? activeColor : c.chipBg,
             borderRadius: BorderRadius.circular(10),
             border: Border.all(
-              color: isSelected ? activeColor : Colors.white24,
+              color: isSelected ? activeColor : c.borderSubtle,
               width: 1.5,
             ),
           ),
@@ -259,7 +263,9 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
             label,
             textAlign: TextAlign.center,
             style: TextStyle(
-              color: isSelected ? Colors.black : Colors.white,
+              color: isSelected
+                  ? (c.isLight ? Colors.white : Colors.black)
+                  : c.textPrimary,
               fontSize: 11.5,
               fontWeight: FontWeight.w900,
             ),
@@ -273,6 +279,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
   // TAB 1: CRAM SHEET (STRICTLY FILTERED BY MID Ch 1-3, FINAL Ch 4-6, OR COC)
   // ===========================================================================
   Widget _buildCramSheetTab() {
+    final c = EagleColors.of(context);
     final cards = _getTrackCramCards();
     return ListView.builder(
       padding: const EdgeInsets.all(16),
@@ -299,7 +306,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                 child: Text(
                   card['badge'] as String,
                   style: TextStyle(
-                    color: color,
+                    color: c.isLight ? color.withValues(alpha: 0.95) : color,
                     fontSize: 11,
                     fontWeight: FontWeight.w900,
                   ),
@@ -308,20 +315,21 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
               const SizedBox(height: 10),
               Text(
                 card['title'] as String,
-                style: const TextStyle(
-                  color: Colors.white,
+                style: TextStyle(
+                  color: c.textPrimary,
                   fontSize: 15,
                   fontWeight: FontWeight.w800,
                 ),
               ),
               const SizedBox(height: 10),
-              Text(
-                card['body'] as String,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 13,
+              EagleFormattedContent(
+                rawText: card['body'] as String,
+                style: TextStyle(
+                  color: c.textPrimary,
+                  fontSize: 13.5,
                   height: 1.5,
                 ),
+                accentColor: color,
               ),
             ],
           ),
@@ -334,6 +342,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
   // TAB 2: TIMED MOCK EXAM SIMULATOR (MID Ch 1-3, FINAL Ch 4-6, OR COC Ch 1-6)
   // ===========================================================================
   Widget _buildMockSimulatorTab() {
+    final c = EagleColors.of(context);
     final questions = _getTrackQuestions();
     final trackTitle = _selectedTrack == 'MID'
         ? _tr(
@@ -360,17 +369,18 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
           child: EagleGlassCard(
             padding: const EdgeInsets.all(24),
             borderRadius: 20,
-            accentColor: EagleGlassColors.cyan,
+            accentColor: c.accentCyan,
+            enableBlur: true,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                const Icon(Icons.timer_outlined, color: Color(0xFF00F0FF), size: 52),
+                Icon(Icons.timer_outlined, color: c.accentCyan, size: 52),
                 const SizedBox(height: 14),
                 Text(
                   trackTitle,
                   textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    color: Colors.white,
+                  style: TextStyle(
+                    color: c.textPrimary,
                     fontSize: 17,
                     fontWeight: FontWeight.w900,
                   ),
@@ -391,23 +401,23 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                             )
                           : _tr(
                               '• Full Course Chapters 1–6 for HU 30% Entrance / Exit COC.\n• ${questions.length} Official Past COC & Model Questions.\n• 15:00 Countdown Timer + Instant Grading.',
-                              '• Guutummaa Boqonnaa 1–6 قormaata COC fi Seensa Muummeetiif.\n• Gaaffilee ${questions.length} + Sa\'aatii 15:00.',
+                              '• Guutummaa Boqonnaa 1–6 qormaata COC fi Seensa Muummeetiif.\n• Gaaffilee ${questions.length} + Sa\'aatii 15:00.',
                               '• ለCOC እና ለዲፓርትመንት መግቢያ ከምዕራፍ 1–6 የተውጣጡ ${questions.length} ጥያቄዎች።',
                             )),
-                  style: const TextStyle(color: Colors.white70, fontSize: 13, height: 1.5),
+                  style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.5),
                 ),
                 const SizedBox(height: 20),
                 SizedBox(
                   width: double.infinity,
                   child: ElevatedButton.icon(
                     onPressed: _startTimedExam,
-                    icon: const Icon(Icons.play_arrow_rounded, color: Colors.black),
+                    icon: Icon(Icons.play_arrow_rounded, color: c.isLight ? Colors.white : Colors.black),
                     label: Text(
                       _tr('START TIMED EXAM NOW', 'QORMAATA JALQABI', 'ፈተናውን አሁን ጀምር'),
-                      style: const TextStyle(color: Colors.black, fontWeight: FontWeight.w900),
+                      style: TextStyle(color: c.isLight ? Colors.white : Colors.black, fontWeight: FontWeight.w900),
                     ),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF00F0FF),
+                      backgroundColor: c.accentCyan,
                       padding: const EdgeInsets.symmetric(vertical: 14),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     ),
@@ -430,7 +440,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
         // Sticky Timer & Submit Bar
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-          color: const Color(0xFF1E293B),
+          color: c.appBarBg,
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -438,7 +448,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                 children: [
                   Icon(
                     Icons.timer_rounded,
-                    color: _remainingSeconds < 120 ? const Color(0xFFF87171) : const Color(0xFF00F0FF),
+                    color: _remainingSeconds < 120 ? c.accentDanger : c.accentCyan,
                     size: 20,
                   ),
                   const SizedBox(width: 6),
@@ -447,7 +457,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                         ? _tr('🏆 Score: $score / ${questions.length}', '🏆 Qabxii: $score / ${questions.length}', '🏆 ውጤት፦ $score / ${questions.length}')
                         : '⏱️ ${_formatTime(_remainingSeconds)}',
                     style: TextStyle(
-                      color: _examSubmitted ? const Color(0xFF4ADE80) : Colors.white,
+                      color: _examSubmitted ? c.accentSuccess : c.textPrimary,
                       fontWeight: FontWeight.w900,
                       fontSize: 14,
                     ),
@@ -457,8 +467,8 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
               ElevatedButton(
                 onPressed: _examSubmitted ? _startTimedExam : _submitExam,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: _examSubmitted ? const Color(0xFF38BDF8) : const Color(0xFF4ADE80),
-                  foregroundColor: Colors.black,
+                  backgroundColor: _examSubmitted ? c.accentCyan : c.accentSuccess,
+                  foregroundColor: c.isLight ? Colors.white : Colors.black,
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                 ),
                 child: Text(
@@ -488,40 +498,38 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                 padding: const EdgeInsets.all(16),
                 borderRadius: 16,
                 accentColor: _examSubmitted
-                    ? (userPick == correctIdx
-                        ? const Color(0xFF4ADE80)
-                        : const Color(0xFFF87171))
-                    : EagleGlassColors.cyan,
+                    ? (userPick == correctIdx ? c.accentSuccess : c.accentDanger)
+                    : c.accentCyan,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
                       'Q${qIdx + 1} • ${q['tag']}',
-                      style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11, fontWeight: FontWeight.w800),
+                      style: TextStyle(color: c.accentCyan, fontSize: 11, fontWeight: FontWeight.w800),
                     ),
                     const SizedBox(height: 8),
                     Text(
                       q['q'] as String,
-                      style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold),
+                      style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 10),
                     ...List.generate(opts.length, (optIdx) {
                       final isSelected = userPick == optIdx;
                       final isCorrect = optIdx == correctIdx;
-                      Color bg = const Color(0xFF0F172A);
-                      Color border = Colors.white24;
+                      Color bg = c.optionBg;
+                      Color border = c.borderSubtle;
 
                       if (_examSubmitted) {
                         if (isCorrect) {
-                          bg = const Color(0xFF4ADE80).withValues(alpha: 0.2);
-                          border = const Color(0xFF4ADE80);
+                          bg = c.accentSuccess.withValues(alpha: 0.18);
+                          border = c.accentSuccess;
                         } else if (isSelected) {
-                          bg = const Color(0xFFF87171).withValues(alpha: 0.2);
-                          border = const Color(0xFFF87171);
+                          bg = c.accentDanger.withValues(alpha: 0.18);
+                          border = c.accentDanger;
                         }
                       } else if (isSelected) {
-                        bg = const Color(0xFF00F0FF).withValues(alpha: 0.18);
-                        border = const Color(0xFF00F0FF);
+                        bg = c.accentCyan.withValues(alpha: 0.18);
+                        border = c.accentCyan;
                       }
 
                       return Padding(
@@ -540,7 +548,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                             ),
                             child: Text(
                               opts[optIdx],
-                              style: const TextStyle(color: Colors.white, fontSize: 13),
+                              style: TextStyle(color: c.textPrimary, fontSize: 13),
                             ),
                           ),
                         ),
@@ -550,7 +558,7 @@ class _LogicCramAndMockScreenState extends State<LogicCramAndMockScreen>
                       const SizedBox(height: 6),
                       Text(
                         q['exp'] as String,
-                        style: const TextStyle(color: Color(0xFFFBBF24), fontSize: 12, height: 1.4),
+                        style: TextStyle(color: c.accentGoldText, fontSize: 12, height: 1.4),
                       ),
                     ],
                   ],

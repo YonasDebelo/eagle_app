@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
+import '../theme/eagle_theme.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -23,6 +24,7 @@ class PsychologyCourseScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final chapters = [
       {
         'num': 1,
@@ -75,187 +77,195 @@ class PsychologyCourseScreen extends StatelessWidget {
     ];
 
     return EagleAmbientBackground(
-      child: ListView(
-        padding: const EdgeInsets.all(18),
-        children: [
-          // 🏛️ Header Banner
-          EagleGlassCard(
-            padding: const EdgeInsets.all(18),
-            borderRadius: 20,
-            accentColor: EagleGlassColors.cyan,
-            topColor: const Color(0xFF3B0764).withValues(alpha: 0.72),
-            bottomColor: EagleGlassColors.surfaceBottom.withValues(alpha: 0.84),
-            child: const Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  '🏛️ Haramaya University — PSYC 1011',
-                  style: TextStyle(
-                    color: Color(0xFF00F0FF),
-                    fontWeight: FontWeight.bold,
+      child: Material(
+        color: Colors.transparent,
+        child: ListView(
+          padding: const EdgeInsets.all(18),
+          children: [
+            // 🏛️ Header Banner
+            EagleGlassCard(
+              padding: const EdgeInsets.all(18),
+              borderRadius: 20,
+              enableBlur: true,
+              accentColor: c.accentPurple,
+              topColor: c.isLight
+                  ? c.accentPurple.withValues(alpha: 0.14)
+                  : const Color(0xFF3B0764).withValues(alpha: 0.55),
+              bottomColor: c.isLight
+                  ? Colors.white.withValues(alpha: 0.72)
+                  : EagleGlassColors.surfaceBottom.withValues(alpha: 0.65),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '🏛️ Haramaya University — PSYC 1011',
+                    style: TextStyle(
+                      color: c.accentPurple,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
-                ),
-                SizedBox(height: 6),
-                Text(
-                  'General Psychology',
-                  style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
-                ),
-                SizedBox(height: 6),
-                Text(
-                  '🏛️ Haramaya University — PSYC 1011 • Midterm: Ch 1–5 • Final Exam: Ch 6–8 (Ch 9–10 are Assignment Only)',
-                  style: TextStyle(color: Colors.white70, fontSize: 13, height: 1.35),
-                ),
-              ],
+                  const SizedBox(height: 6),
+                  Text(
+                    'General Psychology',
+                    style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: c.textPrimary),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    '🏛️ Haramaya University — PSYC 1011 • Midterm: Ch 1–5 • Final Exam: Ch 6–8 (Ch 9–10 are Assignment Only)',
+                    style: TextStyle(color: c.textSecondary, fontSize: 13, height: 1.35),
+                  ),
+                ],
+              ),
             ),
-          ),
-          const SizedBox(height: 14),
+            const SizedBox(height: 14),
 
-          // 🧠 Psychology Milestone & Scope Card
-          EagleGlassCard(
-            padding: const EdgeInsets.all(16),
-            borderRadius: 16,
-            borderWidth: 1.4,
-            accentColor: EagleGlassColors.cyan,
-            child: Row(
-            children: [
-              const Icon(Icons.psychology_rounded, color: Color(0xFF00F0FF), size: 32),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      lang == EagleLang.om
-                          ? '🔥 Moojulii Saayikooloojii fi Dandeettii Jireenyaa'
-                          : (lang == EagleLang.am
-                              ? '🔥 የሥነ-ልቦና እና የሕይወት ክህሎት ሞጁል'
-                              : '🔥 MoSHE General Psychology & Life Skills (10 Chapters)'),
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w900,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      lang == EagleLang.om
-                          ? 'Mid (Boq 1–5) • Final (Boq 6–8) • Boq 9–10 Asayimantii Qofa!'
-                          : (lang == EagleLang.am
-                              ? 'ሚድ (ምዕ 1–5) • ፋይናል (ምዕ 6–8) • ምዕ 9–10 አሳይመንት ብቻ!'
-                              : 'Midterm (Ch 1–5) • Final (Ch 6–8) • Ch 9–10 Assignment Only!'),
-                      style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 16),
-
-        // 10 Chapters List
-        ...chapters.map((ch) {
-          final chNum = ch['num'] as int;
-          final isFree = AccessPolicy.isChapterFree('PSYC 1011', chNum);
-          final unlocked = AccessPolicy.canAccessChapter('PSYC 1011', chNum, isPremium);
-          final badge = AccessPolicy.badgeLabel('PSYC 1011', chNum, isPremium);
-
-          return EagleGlassCard(
-            margin: const EdgeInsets.only(bottom: 12),
-            padding: EdgeInsets.zero,
-            borderRadius: 16,
-            accentColor: unlocked ? EagleGlassColors.cyan : null,
-            child: ListTile(
-              contentPadding: const EdgeInsets.all(16),
-              leading: CircleAvatar(
-                backgroundColor: unlocked
-                    ? const Color(0xFF00F0FF).withValues(alpha: 0.2)
-                    : Colors.white10,
-                child: Icon(
-                  unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
-                  color: unlocked ? const Color(0xFF00F0FF) : Colors.amber,
-                ),
-              ),
-              title: Text(
-                ch['title'] as String,
-                style: const TextStyle(fontWeight: FontWeight.bold),
-              ),
-              subtitle: Padding(
-                padding: const EdgeInsets.only(top: 6),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    if (ch['badge'] != null) ...[
-                      Container(
-                        margin: const EdgeInsets.only(bottom: 6),
-                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                        decoration: BoxDecoration(
-                          color: const Color(0xFFF59E0B).withValues(alpha: 0.16),
-                          borderRadius: BorderRadius.circular(6),
-                          border: Border.all(color: const Color(0xFFF59E0B), width: 1.0),
-                        ),
-                        child: Text(
-                          ch['badge'] as String,
-                          style: const TextStyle(
-                            color: Color(0xFFFBBF24),
-                            fontSize: 10.5,
-                            fontWeight: FontWeight.w800,
+            // 🧠 Psychology Milestone & Scope Card
+            EagleGlassCard(
+              padding: const EdgeInsets.all(16),
+              borderRadius: 16,
+              borderWidth: 1.4,
+              accentColor: c.accentCyan,
+              child: Row(
+                children: [
+                  Icon(Icons.psychology_rounded, color: c.accentCyan, size: 32),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          lang == EagleLang.om
+                              ? '🔥 Moojulii Saayikooloojii fi Dandeettii Jireenyaa'
+                              : (lang == EagleLang.am
+                                  ? '🔥 የሥነ-ልቦና እና የሕይወት ክህሎት ሞጁል'
+                                  : '🔥 MoSHE General Psychology & Life Skills (10 Chapters)'),
+                          style: TextStyle(
+                            color: c.textPrimary,
+                            fontSize: 13.5,
+                            fontWeight: FontWeight.w900,
                           ),
                         ),
-                      ),
-                    ],
-                    Text(
-                      ch['sub'] as String,
-                      style: const TextStyle(color: Colors.white70, fontSize: 12),
+                        const SizedBox(height: 4),
+                        Text(
+                          lang == EagleLang.om
+                              ? 'Mid (Boq 1–5) • Final (Boq 6–8) • Boq 9–10 Asayimantii Qofa!'
+                              : (lang == EagleLang.am
+                                  ? 'ሚድ (ምዕ 1–5) • ፋይናል (ምዕ 6–8) • ምዕ 9–10 አሳይመንት ብቻ!'
+                                  : 'Midterm (Ch 1–5) • Final (Ch 6–8) • Ch 9–10 Assignment Only!'),
+                          style: TextStyle(color: c.accentCyan, fontSize: 11.5),
+                        ),
+                      ],
                     ),
-                  ],
-                ),
-              ),
-              trailing: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                decoration: BoxDecoration(
-                  color: isFree
-                      ? const Color(0xFF00F0FF).withValues(alpha: 0.2)
-                      : unlocked
-                          ? const Color(0xFF22C55E).withValues(alpha: 0.2)
-                          : const Color(0xFFF59E0B).withValues(alpha: 0.2),
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: Text(
-                  badge,
-                  style: TextStyle(
-                    fontSize: 10.5,
-                    fontWeight: FontWeight.bold,
-                    color: isFree
-                        ? const Color(0xFF00F0FF)
-                        : unlocked
-                            ? const Color(0xFF4ADE80)
-                            : const Color(0xFFFBBF24),
                   ),
-                ),
+                ],
               ),
-              onTap: () => _handleChapterTap(context, ch),
             ),
-          );
-        }),
-        EagleGlassCard(
-          margin: const EdgeInsets.only(top: 8, bottom: 16),
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-          borderRadius: 14,
-          child: const Row(
-            children: [
-              Icon(Icons.info_outline_rounded, color: Colors.white54, size: 18),
-              SizedBox(width: 10),
-              Expanded(
-                child: Text(
-                  'Chapters 9 & 10 are excluded from Haramaya University\'s exam track.',
-                  style: TextStyle(color: Colors.white60, fontSize: 12),
+            const SizedBox(height: 16),
+
+            // 10 Chapters List
+            ...chapters.map((ch) {
+              final chNum = ch['num'] as int;
+              final isFree = AccessPolicy.isChapterFree('PSYC 1011', chNum);
+              final unlocked = AccessPolicy.canAccessChapter('PSYC 1011', chNum, isPremium);
+              final badge = AccessPolicy.badgeLabel('PSYC 1011', chNum, isPremium);
+
+              return EagleGlassCard(
+                margin: const EdgeInsets.only(bottom: 12),
+                padding: EdgeInsets.zero,
+                borderRadius: 16,
+                accentColor: unlocked ? c.accentCyan : null,
+                child: ListTile(
+                  contentPadding: const EdgeInsets.all(16),
+                  leading: CircleAvatar(
+                    backgroundColor: unlocked
+                        ? c.accentCyan.withValues(alpha: 0.18)
+                        : c.divider.withValues(alpha: 0.25),
+                    child: Icon(
+                      unlocked ? Icons.lock_open_rounded : Icons.lock_rounded,
+                      color: unlocked ? c.accentCyan : c.accentGold,
+                    ),
+                  ),
+                  title: Text(
+                    ch['title'] as String,
+                    style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
+                  ),
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        if (ch['badge'] != null) ...[
+                          Container(
+                            margin: const EdgeInsets.only(bottom: 6),
+                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                            decoration: BoxDecoration(
+                              color: c.accentGold.withValues(alpha: 0.16),
+                              borderRadius: BorderRadius.circular(6),
+                              border: Border.all(color: c.accentGold, width: 1.0),
+                            ),
+                            child: Text(
+                              ch['badge'] as String,
+                              style: TextStyle(
+                                color: c.accentGoldText,
+                                fontSize: 10.5,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                          ),
+                        ],
+                        Text(
+                          ch['sub'] as String,
+                          style: TextStyle(color: c.textSecondary, fontSize: 12),
+                        ),
+                      ],
+                    ),
+                  ),
+                  trailing: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                    decoration: BoxDecoration(
+                      color: isFree
+                          ? c.accentCyan.withValues(alpha: 0.16)
+                          : unlocked
+                              ? c.accentSuccess.withValues(alpha: 0.16)
+                              : c.accentGold.withValues(alpha: 0.16),
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: Text(
+                      badge,
+                      style: TextStyle(
+                        fontSize: 10.5,
+                        fontWeight: FontWeight.bold,
+                        color: isFree
+                            ? c.accentCyan
+                            : unlocked
+                                ? c.accentSuccess
+                                : c.accentGoldText,
+                      ),
+                    ),
+                  ),
+                  onTap: () => _handleChapterTap(context, ch),
                 ),
+              );
+            }),
+            EagleGlassCard(
+              margin: const EdgeInsets.only(top: 8, bottom: 16),
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              borderRadius: 14,
+              child: Row(
+                children: [
+                  Icon(Icons.info_outline_rounded, color: c.textMuted, size: 18),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(
+                      'Chapters 9 & 10 are excluded from Haramaya University\'s exam track.',
+                      style: TextStyle(color: c.textSecondary, fontSize: 12),
+                    ),
+                  ),
+                ],
               ),
-            ],
-          ),
+            ),
+          ],
         ),
-      ],
       ),
     );
   }
