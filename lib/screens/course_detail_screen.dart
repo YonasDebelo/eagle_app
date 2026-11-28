@@ -3,6 +3,7 @@ import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
 import '../theme/eagle_theme.dart';
+import '../widgets/course_breadcrumb_header.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 import 'logic_cram_and_mock_screen.dart';
@@ -20,6 +21,7 @@ class CourseDetailScreen extends StatelessWidget {
   final Map<String, dynamic>? chapter6Data;
   final ValueChanged<int>? onEarnEis;
   final ValueChanged<EagleLang>? onLangChanged;
+  final VoidCallback? onBack;
 
   const CourseDetailScreen({
     super.key,
@@ -35,6 +37,7 @@ class CourseDetailScreen extends StatelessWidget {
     this.chapter6Data,
     this.onEarnEis,
     this.onLangChanged,
+    this.onBack,
   });
 
   @override
@@ -82,9 +85,18 @@ class CourseDetailScreen extends StatelessWidget {
     return EagleAmbientBackground(
       child: Material(
         color: Colors.transparent,
-        child: ListView(
-          padding: const EdgeInsets.all(18),
+        child: Column(
           children: [
+            CourseBreadcrumbHeader(
+              courseCode: 'PHIL 1011',
+              courseTitle: 'Logic & Critical Thinking',
+              accentColor: c.accentCyan,
+              onBack: onBack,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(18),
+                children: [
         EagleGlassCard(
           padding: const EdgeInsets.all(18),
           borderRadius: 20,
@@ -260,6 +272,9 @@ class CourseDetailScreen extends StatelessWidget {
         }),
       ],
     ),
+            ),
+          ],
+        ),
   ),
   );
 }

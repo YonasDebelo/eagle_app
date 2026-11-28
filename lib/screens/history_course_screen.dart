@@ -3,6 +3,8 @@ import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
 import '../theme/eagle_theme.dart';
+import '../widgets/course_breadcrumb_header.dart';
+import '../widgets/course_mock_exam_banner.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -12,6 +14,7 @@ class HistoryCourseScreen extends StatelessWidget {
   final VoidCallback onUnlockPremium;
   final ValueChanged<int>? onEarnEis;
   final ValueChanged<EagleLang>? onLangChanged;
+  final VoidCallback? onBack;
 
   const HistoryCourseScreen({
     super.key,
@@ -20,6 +23,7 @@ class HistoryCourseScreen extends StatelessWidget {
     required this.onUnlockPremium,
     this.onEarnEis,
     this.onLangChanged,
+    this.onBack,
   });
 
   @override
@@ -80,9 +84,18 @@ class HistoryCourseScreen extends StatelessWidget {
     return EagleAmbientBackground(
       child: Material(
         color: Colors.transparent,
-        child: ListView(
-          padding: const EdgeInsets.all(18),
+        child: Column(
           children: [
+            CourseBreadcrumbHeader(
+              courseCode: 'HIST 1012',
+              courseTitle: 'History of Ethiopia & the Horn',
+              accentColor: c.accentGold,
+              onBack: onBack,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(18),
+                children: [
             // 📜 Header Banner
             EagleGlassCard(
               padding: const EdgeInsets.all(18),
@@ -161,6 +174,16 @@ class HistoryCourseScreen extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+            const SizedBox(height: 14),
+            CourseMockExamBanner(
+              courseCode: 'HIST 1012',
+              courseTitle: 'History of Ethiopia & the Horn',
+              lang: lang,
+              isPremium: isPremium,
+              onUnlockPremium: onUnlockPremium,
+              onEarnEis: onEarnEis,
+              accentColor: c.accentGold,
             ),
             const SizedBox(height: 16),
 
@@ -252,6 +275,9 @@ class HistoryCourseScreen extends StatelessWidget {
                 ),
               );
             }),
+          ],
+        ),
+            ),
           ],
         ),
       ),

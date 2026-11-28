@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../main.dart' show EagleLang;
+import '../theme/eagle_theme.dart';
 import 'math_visual_diagrams.dart';
 import 'physics_visual_diagrams.dart';
 
@@ -47,22 +48,23 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
   }
 
   void _openVideoModal(BuildContext context) {
+    final c = EagleColors.of(context);
     showDialog(
       context: context,
       builder: (_) => AlertDialog(
-        backgroundColor: const Color(0xFF0F172A),
+        backgroundColor: c.diagramCardBg,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(20),
-          side: const BorderSide(color: Color(0xFF00F0FF), width: 1.5),
+          side: BorderSide(color: c.accentCyan, width: 1.5),
         ),
         title: Row(
           children: [
-            const Icon(Icons.play_circle_fill_rounded, color: Color(0xFF00F0FF), size: 26),
+            Icon(Icons.play_circle_fill_rounded, color: c.accentCyan, size: 26),
             const SizedBox(width: 8),
             Expanded(
               child: Text(
                 widget.lessonTitle,
-                style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold),
+                style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.bold),
               ),
             ),
           ],
@@ -74,13 +76,15 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
               height: 170,
               width: double.infinity,
               decoration: BoxDecoration(
-                gradient: const LinearGradient(
-                  colors: [Color(0xFF1E1B4B), Color(0xFF090D16)],
+                gradient: LinearGradient(
+                  colors: c.isLight
+                      ? [const Color(0xFFE0F2FE), const Color(0xFFEDE9FE)]
+                      : [const Color(0xFF1E1B4B), const Color(0xFF090D16)],
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),
                 borderRadius: BorderRadius.circular(14),
-                border: Border.all(color: Colors.white24),
+                border: Border.all(color: c.borderSubtle),
               ),
               child: Stack(
                 alignment: Alignment.center,
@@ -88,7 +92,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                   Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(Icons.ondemand_video_rounded, size: 48, color: Color(0xFF00F0FF)),
+                      Icon(Icons.ondemand_video_rounded, size: 48, color: c.accentCyan),
                       const SizedBox(height: 10),
                       Text(
                         _tr(
@@ -97,14 +101,14 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                           '🦅 የEAGLE አጭር የቪዲዮ ትምህርት (2:15)',
                         ),
                         textAlign: TextAlign.center,
-                        style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600),
+                        style: TextStyle(color: c.textPrimary, fontSize: 12, fontWeight: FontWeight.w600),
                       ),
                       const SizedBox(height: 6),
                       Text(
                         _isCachedOffline
                             ? _tr('✅ Ready in Offline Dorm Cache (6.4 MB)', '✅ Offline\'dhaan Kuufameera (6.4 MB)', '✅ ያለ ኢንተርኔት ለመታየት ተቀምጧል (6.4 MB)')
                             : _tr('Streams in 480p Smart-Data Mode', 'Data xiqqoon (480p) kan hojjetu', 'በአነስተኛ ዳታ (480p) የሚሰራ'),
-                        style: const TextStyle(color: Color(0xFFFDE68A), fontSize: 11),
+                        style: TextStyle(color: c.accentGoldText, fontSize: 11),
                       ),
                     ],
                   ),
@@ -114,10 +118,10 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                     right: 12,
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(4),
-                      child: const LinearProgressIndicator(
+                      child: LinearProgressIndicator(
                         value: 0.35,
-                        backgroundColor: Colors.white12,
-                        valueColor: AlwaysStoppedAnimation<Color>(Color(0xFF00F0FF)),
+                        backgroundColor: c.divider,
+                        valueColor: AlwaysStoppedAnimation<Color>(c.accentCyan),
                         minHeight: 4,
                       ),
                     ),
@@ -132,14 +136,14 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                 '💡 Hubachiisa: Liinkii viidiyoo Cloud/Telegram ykn MP4 JSON keessatti ("video_url") galchuun kallattiin asirratti taphachiisuu dandeessa.',
                 '💡 ጠቃሚ ምክር፦ የቪዲዮ ሊንኩን በJSON ("video_url") ውስጥ በማስገባት በቀጥታ እዚህ ማጫወት ይቻላል።',
               ),
-              style: const TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.35),
+              style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.35),
             ),
           ],
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(),
-            child: Text(_tr('Close', 'Cufi', 'ዝጋ'), style: const TextStyle(color: Color(0xFF00F0FF))),
+            child: Text(_tr('Close', 'Cufi', 'ዝጋ'), style: TextStyle(color: c.accentCyan)),
           ),
         ],
       ),
@@ -148,6 +152,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     final diagramWidget = _buildInteractiveDiagram();
     final hasMedia = (widget.videoUrl != null && widget.videoUrl!.trim().isNotEmpty) ||
         (widget.audioAsset != null && widget.audioAsset!.trim().isNotEmpty);
@@ -165,11 +170,13 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
           margin: const EdgeInsets.only(bottom: 14),
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
           decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF1E1B4B), Color(0xFF172554)],
+            gradient: LinearGradient(
+              colors: c.isLight
+                  ? [const Color(0xFFE0F2FE), const Color(0xFFF5F3FF)]
+                  : [const Color(0xFF1E1B4B), const Color(0xFF172554)],
             ),
             borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.35)),
+            border: Border.all(color: c.accentCyan.withValues(alpha: 0.4)),
           ),
           child: Row(
             children: [
@@ -180,10 +187,10 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                   height: 44,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.15),
-                    border: Border.all(color: const Color(0xFF00F0FF), width: 1.5),
+                    color: c.accentCyan.withValues(alpha: 0.15),
+                    border: Border.all(color: c.accentCyan, width: 1.5),
                   ),
-                  child: const Icon(Icons.play_arrow_rounded, color: Color(0xFF00F0FF), size: 28),
+                  child: Icon(Icons.play_arrow_rounded, color: c.accentCyan, size: 28),
                 ),
               ),
               const SizedBox(width: 12),
@@ -199,24 +206,24 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                             child: Container(
                               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                               decoration: BoxDecoration(
-                                color: const Color(0xFFA855F7).withValues(alpha: 0.2),
+                                color: c.accentPurple.withValues(alpha: 0.18),
                                 borderRadius: BorderRadius.circular(6),
                               ),
                               child: Text(
                                 _tr('🎬 2-MIN VIDEO SUMMARY', '🎬 VIIDIYOO DAQIIQAA 2', '🎬 የ2 ደቂቃ ቪዲዮ ማጠቃለያ'),
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(color: Color(0xFFE9D5FF), fontSize: 9.5, fontWeight: FontWeight.bold),
+                                style: TextStyle(color: c.accentPurple, fontSize: 9.5, fontWeight: FontWeight.bold),
                               ),
                             ),
                           ),
                           const SizedBox(width: 6),
-                          const Flexible(
+                          Flexible(
                             child: Text(
                               '• 6.4 MB',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
-                              style: TextStyle(color: Colors.white54, fontSize: 10),
+                              style: TextStyle(color: c.textMuted, fontSize: 10),
                             ),
                           ),
                         ],
@@ -228,7 +235,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                           'Ibsa viidiyoo gabaabaa daawwadhu (AO)',
                           'ምስላዊ የቪዲዮ ማብራሪያውን ይመልከቱ (AM)',
                         ),
-                        style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600),
+                        style: TextStyle(color: c.textPrimary, fontSize: 12, fontWeight: FontWeight.w600),
                       ),
                     ],
                   ),
@@ -250,14 +257,14 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                         }
                       },
                 icon: _isDownloading
-                    ? const SizedBox(
+                    ? SizedBox(
                         width: 18,
                         height: 18,
-                        child: CircularProgressIndicator(strokeWidth: 2, color: Color(0xFF00F0FF)),
+                        child: CircularProgressIndicator(strokeWidth: 2, color: c.accentCyan),
                       )
                     : Icon(
                         _isCachedOffline ? Icons.offline_pin_rounded : Icons.download_for_offline_outlined,
-                        color: _isCachedOffline ? const Color(0xFF4ADE80) : Colors.white70,
+                        color: _isCachedOffline ? c.accentSuccess : c.textSecondary,
                         size: 24,
                       ),
               ),
@@ -276,61 +283,72 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
 
   Widget? _buildInteractiveDiagram() {
     final code = widget.courseCode.replaceAll('_', ' ').trim().toUpperCase();
-    if (code == 'MATH 1011') {
+    if (code == 'MATH 1011' || (code.contains('MATH') && !code.contains('SS'))) {
+      if (widget.chapterNumber >= 3 && widget.lessonIndex != 0) return null;
+      if (widget.lessonIndex > 3) return null;
       return MathInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
-    } else if (code == 'PHYS 1011') {
+    } else if (code == 'PHYS 1011' || code.contains('PHYS')) {
+      if (widget.lessonIndex != 0) return null;
       return PhysicsInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'ECON 1011' || code.contains('ECON 1011') || code.startsWith('ECON')) {
+      if (widget.lessonIndex != 0) return null;
       return EconInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'FLEN 1011' || code.contains('FLEN 1011') || code.contains('ENGL')) {
+      if (widget.lessonIndex != 0) return null;
       return EnglishInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'MCED 1011' || code == 'MCIE 1012' || code.contains('MCED') || code.contains('MCIE') || code.contains('CIVI')) {
+      if (widget.lessonIndex != 0) return null;
       return CivicsInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'HIST 1012' || code.contains('HIST 1012') || code.contains('HIST')) {
+      if (widget.lessonIndex != 0) return null;
       return HistoryInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'ANTH 1012' || code == 'ANTH 101' || code.contains('ANTH 1012') || code.contains('ANTH')) {
+      if (widget.lessonIndex != 0) return null;
       return AnthropologyInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'SNIE 1012' || code == 'SNIE 101' || code.contains('SNIE') || code.contains('INCL')) {
+      if (widget.lessonIndex != 0) return null;
       return InclusivenessInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'GEES 1011' || code.contains('GEES')) {
+      if (widget.lessonIndex != 0) return null;
       return GeographyInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
         lang: widget.lang,
       );
     } else if (code == 'PSYC 1011' || code.contains('PSYC')) {
+      if (widget.lessonIndex != 0) return null;
       return PsychologyInteractiveReferenceCard(
         chapterNumber: widget.chapterNumber,
         lessonIndex: widget.lessonIndex,
@@ -338,7 +356,9 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
       );
     } else if (code == 'PHIL 1011') {
       if (widget.chapterNumber == 1) {
-        return _buildChapter1PhilosophyBranchesDiagram();
+        if (widget.lessonIndex == 0) {
+          return _buildChapter1PhilosophyBranchesDiagram();
+        }
       } else if (widget.chapterNumber == 2) {
         switch (widget.lessonIndex) {
           case 0:
@@ -348,50 +368,42 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
           case 2:
             return _buildDeductiveVsInductiveFormsDiagram();
           case 3:
-          case 4:
             return _buildHurleyMasterEvaluationTree();
         }
       } else if (widget.chapterNumber == 3) {
         switch (widget.lessonIndex) {
           case 0:
-          case 1:
             return _buildCh3LanguageDefectsAndDisputesDiagram();
-          case 2:
+          case 1:
             return _buildCh3IntensionExtensionPyramid();
-          default:
+          case 2:
             return _buildCh3DefinitionsMasterMatrix();
         }
-      }
-      else if (widget.chapterNumber == 4) {
+      } else if (widget.chapterNumber == 4) {
         switch (widget.lessonIndex) {
           case 0:
-          case 1:
             return _buildCh4PhilosophersAndStandardsDiagram();
-          case 2:
+          case 1:
             return _buildCh4ConductPrinciplesMatrix();
-          default:
+          case 2:
             return _buildCh4BarriersTreeDiagram();
         }
-      }
-      else if (widget.chapterNumber == 5) {
+      } else if (widget.chapterNumber == 5) {
         switch (widget.lessonIndex) {
           case 0:
-          case 1:
             return _buildCh5RelevanceFallaciesDiagram();
-          case 2:
+          case 1:
             return _buildCh5WeakInductionFallaciesDiagram();
-          default:
+          case 2:
             return _buildCh5PresumptionAmbiguityGrammarDiagram();
         }
-      }
-      else if (widget.chapterNumber == 6) {
+      } else if (widget.chapterNumber == 6) {
         switch (widget.lessonIndex) {
           case 0:
-          case 1:
             return _buildCh6InteractiveVennAndDistribution();
-          case 2:
+          case 1:
             return _buildCh6SquareOfOppositionDiagram();
-          default:
+          case 2:
             return _buildCh6OperationsMatrixDiagram();
         }
       }
@@ -434,19 +446,20 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
       },
     ];
 
+    final c = EagleColors.of(context);
     return _diagramContainer(
       badge: _tr('📊 INTERACTIVE CONCEPT MAP', '📊 KAARTAA YAAD-RIMEE', '📊 ምስላዊ የጽንሰ-ሐሳብ ካርታ'),
       title: _tr('The 4 Pillars of Philosophy (Exam Blueprint)', 'Utubaalee Falaasamaa 4n', '4ቱ የፍልስፍና ምሶሶዎች'),
       child: Column(
         children: branches.map((b) {
-          final color = b['color'] as Color;
+          final color = c.adaptAccent(b['color'] as Color);
           return Container(
             margin: const EdgeInsets.only(bottom: 8),
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: color.withValues(alpha: 0.15),
+              color: color.withValues(alpha: c.isLight ? 0.08 : 0.15),
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: color.withValues(alpha: 0.4)),
+              border: Border.all(color: color.withValues(alpha: 0.45)),
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -467,7 +480,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                           Flexible(
                             child: Text(
                               b['focus'] as String,
-                              style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600),
+                              style: TextStyle(color: c.textPrimary, fontSize: 11, fontWeight: FontWeight.w600),
                               overflow: TextOverflow.ellipsis,
                             ),
                           ),
@@ -476,7 +489,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                       const SizedBox(height: 4),
                       Text(
                         b['sub'] as String,
-                        style: const TextStyle(color: Colors.white70, fontSize: 11),
+                        style: TextStyle(color: c.textSecondary, fontSize: 11),
                       ),
                     ],
                   ),
@@ -493,6 +506,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
   // CHAPTER 2, LESSON 1: ARGUMENT ANATOMY FLOWCHART
   // ===========================================================================
   Widget _buildArgumentAnatomyDiagram() {
+    final c = EagleColors.of(context);
     return _diagramContainer(
       badge: _tr('🧱 VISUAL FLOWCHART', '🧱 CAASAA FALMII', '🧱 የሙግት መዋቅር ንድፍ'),
       title: _tr('How Premises Force a Conclusion', 'Ragaawwan Akkamiin Xumura Dirqisiisu?', 'መነሻዎች እንዴት መደምደሚያን ያስገኛሉ?'),
@@ -507,9 +521,9 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                   color: const Color(0xFF38BDF8),
                 ),
               ),
-              const Padding(
-                padding: EdgeInsets.symmetric(horizontal: 6),
-                child: Text('+', style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.bold)),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 6),
+                child: Text('+', style: TextStyle(color: c.textPrimary, fontSize: 20, fontWeight: FontWeight.bold)),
               ),
               Expanded(
                 child: _flowBox(
@@ -520,9 +534,9 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
               ),
             ],
           ),
-          const Padding(
-            padding: EdgeInsets.symmetric(vertical: 6),
-            child: Icon(Icons.arrow_downward_rounded, color: Color(0xFFFBBF24), size: 24),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 6),
+            child: Icon(Icons.arrow_downward_rounded, color: c.accentGoldText, size: 24),
           ),
           _flowBox(
             title: _tr('🎯 CONCLUSION (Target Claim Supported by Evidence)', '🎯 XUMURA (Conclusion - Ragaawwaniin Kan Mirkanaa\'e)', '🎯 መደምደሚያ (Conclusion - በማስረጃ የተደገፈ)'),
@@ -637,6 +651,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
       ),
     };
 
+    final c = EagleColors.of(context);
     return _diagramContainer(
       badge: _tr('🌳 INTERACTIVE DECISION TREE (TAP ANY FINAL BOX)', '🌳 MUKA MURTII (SAANDUQA ISA DHUMAA TUQI)', '🌳 ተግባራዊ የውሳኔ ሰንጠረዥ (ሳጥኖቹን ይንኩ)'),
       title: _tr('Hurley Master Evaluation Flowchart', 'Caasaa Madaallii Falmii (Validity, Soundness, Strength, Cogency)', 'የሙግት ምዘና ዋና ንድፍ'),
@@ -646,16 +661,16 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFFA855F7).withValues(alpha: 0.15),
+              color: c.accentPurple.withValues(alpha: c.isLight ? 0.08 : 0.15),
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.4)),
+              border: Border.all(color: c.accentPurple.withValues(alpha: 0.45)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   _tr('1. DEDUCTIVE BRANCH (Claims 100% Necessity)', '1. DAMEE DEDUCTIVE (Dirqama 100%)', '1. የዲዳክቲቭ ቅርንጫፍ (100% እርግጠኝነት)'),
-                  style: const TextStyle(color: Color(0xFFE9D5FF), fontWeight: FontWeight.bold, fontSize: 12),
+                  style: TextStyle(color: c.accentPurple, fontWeight: FontWeight.bold, fontSize: 12),
                 ),
                 const SizedBox(height: 8),
                 Row(
@@ -685,16 +700,16 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFF38BDF8).withValues(alpha: 0.15),
+              color: c.accentCyan.withValues(alpha: c.isLight ? 0.08 : 0.15),
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4)),
+              border: Border.all(color: c.accentCyan.withValues(alpha: 0.45)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   _tr('2. INDUCTIVE BRANCH (Claims Probability)', '2. DAMEE INDUCTIVE (Carraa Olaanaa)', '2. የኢንዳክቲቭ ቅርንጫፍ (በዕድል/ይሆናል)'),
-                  style: const TextStyle(color: Color(0xFFBAE6FD), fontWeight: FontWeight.bold, fontSize: 12),
+                  style: TextStyle(color: c.accentCyan, fontWeight: FontWeight.bold, fontSize: 12),
                 ),
                 const SizedBox(height: 8),
                 Row(
@@ -725,13 +740,13 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
               width: double.infinity,
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFF00F0FF).withValues(alpha: 0.15),
+                color: c.accentCyan.withValues(alpha: 0.14),
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: const Color(0xFF00F0FF)),
+                border: Border.all(color: c.accentCyan),
               ),
               child: Text(
                 infoMap[_selectedMatrixNode!] ?? '',
-                style: const TextStyle(color: Colors.white, fontSize: 11.5, fontWeight: FontWeight.w600),
+                style: TextStyle(color: c.textPrimary, fontSize: 11.5, fontWeight: FontWeight.w600),
               ),
             ),
           ],
@@ -741,6 +756,8 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
   }
 
   Widget _interactiveNode({required String keyName, required String label, required Color color}) {
+    final c = EagleColors.of(context);
+    final adapted = c.adaptAccent(color);
     final isSelected = _selectedMatrixNode == keyName;
     return InkWell(
       onTap: () => setState(() => _selectedMatrixNode = keyName),
@@ -748,27 +765,28 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
       child: Container(
         padding: const EdgeInsets.all(8),
         decoration: BoxDecoration(
-          color: isSelected ? color.withValues(alpha: 0.25) : Colors.black26,
+          color: isSelected ? adapted.withValues(alpha: 0.22) : c.diagramInnerBg,
           borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: color, width: isSelected ? 2.0 : 1.0),
+          border: Border.all(color: adapted, width: isSelected ? 2.0 : 1.0),
         ),
         child: Text(
           label,
           textAlign: TextAlign.center,
-          style: const TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.bold, height: 1.3),
+          style: TextStyle(color: c.textPrimary, fontSize: 10.5, fontWeight: FontWeight.bold, height: 1.3),
         ),
       ),
     );
   }
 
   Widget _diagramContainer({required String badge, required String title, required Widget child}) {
+    final c = EagleColors.of(context);
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.35)),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -776,18 +794,18 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
             decoration: BoxDecoration(
-              color: const Color(0xFF00F0FF).withValues(alpha: 0.15),
+              color: c.accentCyan.withValues(alpha: 0.15),
               borderRadius: BorderRadius.circular(6),
             ),
             child: Text(
               badge,
-              style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 10, fontWeight: FontWeight.bold),
+              style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold),
             ),
           ),
           const SizedBox(height: 6),
           Text(
             title,
-            style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w800),
+            style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.w800),
           ),
           const SizedBox(height: 12),
           child,
@@ -797,20 +815,22 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
   }
 
   Widget _flowBox({required String title, required String sub, required Color color}) {
+    final c = EagleColors.of(context);
+    final adapted = c.adaptAccent(color);
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(10),
       decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.15),
+        color: adapted.withValues(alpha: c.isLight ? 0.09 : 0.15),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: color.withValues(alpha: 0.4)),
+        border: Border.all(color: adapted.withValues(alpha: 0.45)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 11.5)),
+          Text(title, style: TextStyle(color: adapted, fontWeight: FontWeight.bold, fontSize: 11.5)),
           const SizedBox(height: 5),
-          Text(sub, style: const TextStyle(color: Colors.white, fontSize: 11, height: 1.35)),
+          Text(sub, style: TextStyle(color: c.textPrimary, fontSize: 11, height: 1.35)),
         ],
       ),
     );
@@ -1267,6 +1287,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
       },
     };
 
+    final c = EagleColors.of(context);
     final current = vennDetails[_selectedVennType]!;
 
     return _diagramContainer(
@@ -1287,10 +1308,10 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                     child: Container(
                       padding: const EdgeInsets.symmetric(vertical: 8),
                       decoration: BoxDecoration(
-                        color: isSelected ? const Color(0xFF00F0FF) : const Color(0xFF1E293B),
+                        color: isSelected ? c.accentCyan : c.diagramInnerBg,
                         borderRadius: BorderRadius.circular(10),
                         border: Border.all(
-                          color: isSelected ? const Color(0xFF00F0FF) : Colors.white24,
+                          color: isSelected ? c.accentCyan : c.borderSubtle,
                           width: 1.5,
                         ),
                       ),
@@ -1298,7 +1319,7 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
                         'Type $type',
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          color: isSelected ? Colors.black : Colors.white,
+                          color: isSelected ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
                           fontWeight: FontWeight.w900,
                           fontSize: 12,
                         ),
@@ -1316,13 +1337,16 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
             height: 150,
             width: double.infinity,
             decoration: BoxDecoration(
-              color: const Color(0xFF090D16),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: Colors.white12),
+              border: Border.all(color: c.borderSubtle),
             ),
             child: RepaintBoundary(
               child: CustomPaint(
-                painter: _VennDiagramPainter(propositionType: _selectedVennType),
+                painter: _VennDiagramPainter(
+                  propositionType: _selectedVennType,
+                  isLight: c.isLight,
+                ),
               ),
             ),
           ),
@@ -1448,8 +1472,9 @@ class _LessonMultimediaSectionState extends State<LessonMultimediaSection> {
 
 class _VennDiagramPainter extends CustomPainter {
   final String propositionType;
+  final bool isLight;
 
-  _VennDiagramPainter({required this.propositionType});
+  _VennDiagramPainter({required this.propositionType, this.isLight = false});
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -1464,8 +1489,15 @@ class _VennDiagramPainter extends CustomPainter {
     final pathS = Path()..addOval(Rect.fromCircle(center: centerS, radius: radius));
     final pathP = Path()..addOval(Rect.fromCircle(center: centerP, radius: radius));
 
+    final cyanCol = isLight ? const Color(0xFF0284C7) : const Color(0xFF00F0FF);
+    final sCol = isLight ? const Color(0xFF0284C7) : const Color(0xFF38BDF8);
+    final pCol = isLight ? const Color(0xFF7C3AED) : const Color(0xFFA855F7);
+    final pLabelCol = isLight ? const Color(0xFF7C3AED) : const Color(0xFFE9D5FF);
+    final successCol = isLight ? const Color(0xFF059669) : const Color(0xFF4ADE80);
+    final goldCol = isLight ? const Color(0xFFB45309) : const Color(0xFFFBBF24);
+
     final shadePaint = Paint()
-      ..color = const Color(0xFF00F0FF).withValues(alpha: 0.38)
+      ..color = cyanCol.withValues(alpha: isLight ? 0.25 : 0.38)
       ..style = PaintingStyle.fill;
 
     // Shade regions for Universal Propositions (A and E)
@@ -1479,11 +1511,11 @@ class _VennDiagramPainter extends CustomPainter {
 
     // Draw Circle Outlines
     final borderS = Paint()
-      ..color = const Color(0xFF38BDF8)
+      ..color = sCol
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2.4;
     final borderP = Paint()
-      ..color = const Color(0xFFA855F7)
+      ..color = pCol
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2.4;
 
@@ -1495,14 +1527,14 @@ class _VennDiagramPainter extends CustomPainter {
       canvas,
       'S (Subject)',
       Offset(centerS.dx - (radius * 0.25), centerY - radius - 14),
-      const Color(0xFF38BDF8),
+      sCol,
       11.5,
     );
     _drawCenteredLabel(
       canvas,
       'P (Predicate)',
       Offset(centerP.dx + (radius * 0.25), centerY - radius - 14),
-      const Color(0xFFE9D5FF),
+      pLabelCol,
       11.5,
     );
 
@@ -1512,13 +1544,13 @@ class _VennDiagramPainter extends CustomPainter {
     final middleLensCenter = Offset(midX, centerY);
 
     if (propositionType == 'A') {
-      _drawCenteredLabel(canvas, 'EMPTY', leftCrescentCenter, const Color(0xFF00F0FF), 9.5);
+      _drawCenteredLabel(canvas, 'EMPTY', leftCrescentCenter, cyanCol, 9.5);
     } else if (propositionType == 'E') {
-      _drawCenteredLabel(canvas, 'EMPTY', middleLensCenter, const Color(0xFF00F0FF), 9.5);
+      _drawCenteredLabel(canvas, 'EMPTY', middleLensCenter, cyanCol, 9.5);
     } else if (propositionType == 'I') {
-      _drawCenteredLabel(canvas, '✖', middleLensCenter, const Color(0xFF4ADE80), 18);
+      _drawCenteredLabel(canvas, '✖', middleLensCenter, successCol, 18);
     } else if (propositionType == 'O') {
-      _drawCenteredLabel(canvas, '✖', leftCrescentCenter, const Color(0xFFFBBF24), 18);
+      _drawCenteredLabel(canvas, '✖', leftCrescentCenter, goldCol, 18);
     }
   }
 
@@ -1535,7 +1567,8 @@ class _VennDiagramPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _VennDiagramPainter oldDelegate) =>
-      oldDelegate.propositionType != propositionType;
+      oldDelegate.propositionType != propositionType ||
+      oldDelegate.isLight != isLight;
 }
 
 /// Interactive Economics Reference Cards for Haramaya University ECON 1011: Introduction to Economics.
@@ -1592,8 +1625,11 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
     }
   }
 
+  EagleColors get _c => EagleColors.of(context);
+
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) return const SizedBox.shrink();
     if (widget.chapterNumber == 1) {
       return _buildChapter1Card();
     } else if (widget.chapterNumber == 2) {
@@ -1659,7 +1695,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
                 'Qorannoo Qabxiilee Sarara PPF:',
                 'የምርት ዕድል ወሰን (PPF) የነጥቦች መመርመሪያ፦',
               ),
-              style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.bold),
+              style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 13, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             SingleChildScrollView(
@@ -1751,9 +1787,9 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
           ],
           ),
           const SizedBox(height: 4),
-          Text(status, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 11)),
+          Text(status, style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.w700, fontSize: 11)),
           const SizedBox(height: 4),
-          Text(description, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.35)),
+          Text(description, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.35)),
         ],
       ),
     );
@@ -1800,7 +1836,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
       decoration: BoxDecoration(
         color: const Color(0xFF0F172A),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF38BDF8)).withValues(alpha: 0.4), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1836,7 +1872,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
           if (_ch2Tab == 'ELASTICITY') ...[
             Text(
               _tr('Price Elasticity of Demand (|Ed|) & Total Revenue Test:', 'Elastisiti Gatii (|Ed|) fi Qorannoo Galii (TR):', 'የዋጋ ፍላጎት መለጠጥ (|Ed|) እና የጠቅላላ ገቢ (TR) ፈተና፦'),
-              style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.bold),
+              style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 13, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             _buildElasticityTable(),
@@ -1888,7 +1924,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
       decoration: BoxDecoration(
         color: const Color(0xFF1E293B),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.white12),
+        border: Border.all(color: _c.borderSubtle),
       ),
       child: Table(
         columnWidths: const {
@@ -1912,7 +1948,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
           ),
           ...rows.map((r) => TableRow(
                 children: [
-                  _tableCell(r['val']!, isCode: true, color: const Color(0xFF38BDF8)),
+                  _tableCell(r['val']!, isCode: true, color: _c.adaptAccent(const Color(0xFF38BDF8))),
                   _tableCell(r['type']!),
                   _tableCell(r['tr_rise']!, color: r['tr_rise']!.contains('Inc') ? const Color(0xFF4ADE80) : const Color(0xFFF87171)),
                   _tableCell(r['tr_fall']!, color: r['tr_fall']!.contains('Inc') ? const Color(0xFF4ADE80) : const Color(0xFFF87171)),
@@ -1965,19 +2001,19 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
           const SizedBox(height: 6),
           Row(
             children: [
-              const Text('Price (P): ', style: TextStyle(color: Colors.white70, fontSize: 11, fontWeight: FontWeight.bold)),
-              Expanded(child: Text(pImpact, style: TextStyle(color: pImpact.contains('DEFINITELY') ? const Color(0xFF4ADE80) : const Color(0xFF38BDF8), fontSize: 11, fontWeight: FontWeight.w600))),
+              Text('Price (P): ', style: TextStyle(color: _c.textSecondary, fontSize: 11, fontWeight: FontWeight.bold)),
+              Expanded(child: Text(pImpact, style: TextStyle(color: pImpact.contains('DEFINITELY') ? const Color(0xFF4ADE80) : _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 11, fontWeight: FontWeight.w600))),
             ],
           ),
           const SizedBox(height: 4),
           Row(
             children: [
-              const Text('Quantity (Q): ', style: TextStyle(color: Colors.white70, fontSize: 11, fontWeight: FontWeight.bold)),
-              Expanded(child: Text(qImpact, style: TextStyle(color: qImpact.contains('DEFINITELY') ? const Color(0xFF4ADE80) : const Color(0xFF38BDF8), fontSize: 11, fontWeight: FontWeight.w600))),
+              Text('Quantity (Q): ', style: TextStyle(color: _c.textSecondary, fontSize: 11, fontWeight: FontWeight.bold)),
+              Expanded(child: Text(qImpact, style: TextStyle(color: qImpact.contains('DEFINITELY') ? const Color(0xFF4ADE80) : _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 11, fontWeight: FontWeight.w600))),
             ],
           ),
           const SizedBox(height: 6),
-          Text(logic, style: const TextStyle(color: Colors.white60, fontSize: 10.5, height: 1.35)),
+          Text(logic, style: TextStyle(color: _c.textMuted, fontSize: 10.5, height: 1.35)),
         ],
       ),
     );
@@ -2106,16 +2142,16 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
       decoration: BoxDecoration(
         color: const Color(0xFF1E293B),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.5)),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF38BDF8)).withValues(alpha: 0.5)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Color(0xFF38BDF8), fontWeight: FontWeight.bold, fontSize: 12)),
+          Text(title, style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontWeight: FontWeight.bold, fontSize: 12)),
           const SizedBox(height: 4),
           Text(changeType, style: const TextStyle(color: Color(0xFF4ADE80), fontWeight: FontWeight.w700, fontSize: 11)),
           const SizedBox(height: 4),
-          Text(explanation, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.35)),
+          Text(explanation, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.35)),
         ],
       ),
     );
@@ -2234,11 +2270,11 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
             ],
           ),
           const SizedBox(height: 4),
-          Text(status, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 11)),
+          Text(status, style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.w700, fontSize: 11)),
           const SizedBox(height: 4),
-          Text('Boundaries: $boundaries', style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 10.5, fontWeight: FontWeight.w600)),
+          Text('Boundaries: $boundaries', style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 10.5, fontWeight: FontWeight.w600)),
           const SizedBox(height: 4),
-          Text(economicBehavior, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.35)),
+          Text(economicBehavior, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.35)),
         ],
       ),
     );
@@ -2340,7 +2376,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
       decoration: BoxDecoration(
         color: const Color(0xFF1E293B),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.white12),
+        border: Border.all(color: _c.borderSubtle),
       ),
       child: Table(
         columnWidths: const {
@@ -2370,7 +2406,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
                   _tableCell(r['num']!),
                   _tableCell(r['prod']!),
                   _tableCell(r['entry']!),
-                  _tableCell(r['control']!, color: const Color(0xFF38BDF8)),
+                  _tableCell(r['control']!, color: _c.adaptAccent(const Color(0xFF38BDF8))),
                 ],
               )),
         ],
@@ -2539,7 +2575,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
       decoration: BoxDecoration(
         color: const Color(0xFF1E293B),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.white12),
+        border: Border.all(color: _c.borderSubtle),
       ),
       child: Column(
         children: steps.map((s) {
@@ -2548,7 +2584,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: BoxDecoration(
               color: isEven ? const Color(0xFF1E293B) : const Color(0xFF243044),
-              border: const Border(bottom: BorderSide(color: Colors.white10)),
+              border: Border(bottom: BorderSide(color: _c.diagramSubtleFill)),
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -2561,9 +2597,9 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(s['formula']!, style: const TextStyle(color: Color(0xFF38BDF8), fontWeight: FontWeight.w600, fontSize: 11)),
+                      Text(s['formula']!, style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontWeight: FontWeight.w600, fontSize: 11)),
                       const SizedBox(height: 2),
-                      Text(s['desc']!, style: const TextStyle(color: Colors.white60, fontSize: 10)),
+                      Text(s['desc']!, style: TextStyle(color: _c.textMuted, fontSize: 10)),
                     ],
                   ),
                 ),
@@ -2621,13 +2657,13 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
             ],
           ),
           const SizedBox(height: 4),
-          Text(features, style: const TextStyle(color: Colors.white, fontSize: 10.5, height: 1.35)),
+          Text(features, style: TextStyle(color: _c.textPrimary, fontSize: 10.5, height: 1.35)),
           const SizedBox(height: 6),
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const Text('Recommended Policy: ', style: TextStyle(color: Color(0xFFF59E0B), fontWeight: FontWeight.bold, fontSize: 10.5)),
-              Expanded(child: Text(policyAction, style: const TextStyle(color: Colors.white70, fontSize: 10.5))),
+              Expanded(child: Text(policyAction, style: TextStyle(color: _c.textSecondary, fontSize: 10.5))),
             ],
           ),
         ],
@@ -2657,7 +2693,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
         const SizedBox(height: 6),
         Text(
           title,
-          style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold),
+          style: TextStyle(color: _c.textPrimary, fontSize: 15, fontWeight: FontWeight.bold),
         ),
       ],
     );
@@ -2671,7 +2707,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
         decoration: BoxDecoration(
           color: isSelected ? const Color(0xFF10B981) : const Color(0xFF1E293B),
           borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: isSelected ? const Color(0xFF10B981) : Colors.white24),
+          border: Border.all(color: isSelected ? const Color(0xFF10B981) : _c.borderSubtle),
         ),
         child: Text(
           label,
@@ -2715,13 +2751,13 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
         label: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(label, style: TextStyle(color: isSelected ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
-            Text(subtitle, style: TextStyle(color: isSelected ? Colors.black87 : const Color(0xFF38BDF8), fontSize: 9.5)),
+            Text(label, style: TextStyle(color: isSelected ? Colors.black : _c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
+            Text(subtitle, style: TextStyle(color: isSelected ? Colors.black87 : _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 9.5)),
           ],
         ),
         selected: isSelected,
         selectedColor: const Color(0xFF10B981),
-        backgroundColor: const Color(0xFF1E293B),
+        backgroundColor: _c.diagramInnerBg,
         onSelected: (_) => onSelect(),
       ),
     );
@@ -2740,7 +2776,7 @@ class _EconInteractiveReferenceCardState extends State<EconInteractiveReferenceC
         children: [
           Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 11.5)),
           const SizedBox(height: 5),
-          Text(desc, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.35)),
+          Text(desc, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.35)),
         ],
       ),
     );
@@ -2813,8 +2849,11 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
     }
   }
 
+  EagleColors get _c => EagleColors.of(context);
+
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) return const SizedBox.shrink();
     switch (widget.chapterNumber) {
       case 1:
         return _buildUnit1Card();
@@ -2839,7 +2878,7 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
       decoration: BoxDecoration(
         color: const Color(0xFF0F172A),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF38BDF8)).withValues(alpha: 0.4), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -2946,7 +2985,7 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         children: [
           Text(rule, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 11.5)),
           const SizedBox(height: 6),
-          Text(example, style: const TextStyle(color: Colors.white, fontSize: 11, fontStyle: FontStyle.italic)),
+          Text(example, style: TextStyle(color: _c.textPrimary, fontSize: 11, fontStyle: FontStyle.italic)),
           const SizedBox(height: 4),
           Text(negative, style: const TextStyle(color: Color(0xFFEF4444), fontSize: 10.5, fontWeight: FontWeight.w600)),
         ],
@@ -3088,9 +3127,9 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         children: [
           Text(formula, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 12, fontFamily: 'monospace')),
           const SizedBox(height: 5),
-          Text(usage, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+          Text(usage, style: TextStyle(color: _c.textSecondary, fontSize: 11)),
           const SizedBox(height: 5),
-          Text(example, style: const TextStyle(color: Colors.white, fontSize: 11, fontStyle: FontStyle.italic)),
+          Text(example, style: TextStyle(color: _c.textPrimary, fontSize: 11, fontStyle: FontStyle.italic)),
         ],
       ),
     );
@@ -3223,7 +3262,7 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         children: [
           Text(present, style: const TextStyle(color: Color(0xFF34D399), fontSize: 11, fontWeight: FontWeight.w600)),
           const SizedBox(height: 4),
-          Text(past, style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 11, fontWeight: FontWeight.w600)),
+          Text(past, style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 11, fontWeight: FontWeight.w600)),
           const SizedBox(height: 4),
           Text(future, style: const TextStyle(color: Color(0xFFFBBF24), fontSize: 11, fontWeight: FontWeight.w600)),
         ],
@@ -3353,9 +3392,9 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         children: [
           Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 12)),
           const SizedBox(height: 4),
-          Text(rule, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
+          Text(rule, style: TextStyle(color: _c.textPrimary, fontSize: 11, fontWeight: FontWeight.w600)),
           const SizedBox(height: 8),
-          Text(catalog, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.4)),
+          Text(catalog, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.4)),
         ],
       ),
     );
@@ -3493,9 +3532,9 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         children: [
           Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 12)),
           const SizedBox(height: 4),
-          Text(purpose, style: const TextStyle(color: Colors.white, fontSize: 11)),
+          Text(purpose, style: TextStyle(color: _c.textPrimary, fontSize: 11)),
           const SizedBox(height: 6),
-          Text(examples, style: const TextStyle(color: Colors.white70, fontSize: 10.5, fontStyle: FontStyle.italic)),
+          Text(examples, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, fontStyle: FontStyle.italic)),
         ],
       ),
     );
@@ -3513,17 +3552,17 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
           decoration: BoxDecoration(
             color: const Color(0xFF38BDF8).withValues(alpha: 0.2),
             borderRadius: BorderRadius.circular(8),
-            border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.5)),
+            border: Border.all(color: _c.adaptAccent(const Color(0xFF38BDF8)).withValues(alpha: 0.5)),
           ),
           child: Text(
             badge,
-            style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 10.5, fontWeight: FontWeight.w800, letterSpacing: 0.5),
+            style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 10.5, fontWeight: FontWeight.w800, letterSpacing: 0.5),
           ),
         ),
         const SizedBox(height: 6),
         Text(
           title,
-          style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold),
+          style: TextStyle(color: _c.textPrimary, fontSize: 15, fontWeight: FontWeight.bold),
         ),
       ],
     );
@@ -3537,7 +3576,7 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         decoration: BoxDecoration(
           color: isSelected ? const Color(0xFF38BDF8) : const Color(0xFF1E293B),
           borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: isSelected ? const Color(0xFF38BDF8) : Colors.white24),
+          border: Border.all(color: isSelected ? _c.adaptAccent(const Color(0xFF38BDF8)) : _c.borderSubtle),
         ),
         child: Text(
           label,
@@ -3558,13 +3597,13 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         label: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(label, style: TextStyle(color: isSelected ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
-            Text(subtitle, style: TextStyle(color: isSelected ? Colors.black87 : const Color(0xFF38BDF8), fontSize: 9.5)),
+            Text(label, style: TextStyle(color: isSelected ? Colors.black : _c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
+            Text(subtitle, style: TextStyle(color: isSelected ? Colors.black87 : _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 9.5)),
           ],
         ),
         selected: isSelected,
-        selectedColor: const Color(0xFF38BDF8),
-        backgroundColor: const Color(0xFF1E293B),
+        selectedColor: _c.adaptAccent(const Color(0xFF38BDF8)),
+        backgroundColor: _c.diagramInnerBg,
         onSelected: (_) => onSelect(),
       ),
     );
@@ -3583,7 +3622,7 @@ class _EnglishInteractiveReferenceCardState extends State<EnglishInteractiveRefe
         children: [
           Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 11.5)),
           const SizedBox(height: 5),
-          Text(desc, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.35)),
+          Text(desc, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.35)),
         ],
       ),
     );
@@ -3640,8 +3679,11 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
     }
   }
 
+  EagleColors get _c => EagleColors.of(context);
+
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) return const SizedBox.shrink();
     if (widget.chapterNumber == 1) {
       return _buildChapter1Card();
     } else if (widget.chapterNumber == 2) {
@@ -3670,7 +3712,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
         children: [
           Row(
             children: [
-              const Icon(Icons.account_balance_rounded, color: Color(0xFFFDE047), size: 20),
+              Icon(Icons.account_balance_rounded, color: _c.accentGoldText, size: 20),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -3679,7 +3721,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                     '🏛️ Lammummaa Boq 1: Minimal vs. Maximal & Aadaa Siyaasaa Almond-Verba',
                     '🏛️ ሥነ-ዜጋ ምዕ 1፡ Minimal vs. Maximal እና የአልሞንድ-ቨርባ የፖለቲካ ባሕል',
                   ),
-                  style: const TextStyle(color: Color(0xFFFDE047), fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.accentGoldText, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -3696,7 +3738,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 const SizedBox(width: 8),
                 _buildTabPill('POLITICAL_CULTURES', _tr('Almond & Verba 3 Cultures', 'Aadaa Siyaasaa 3n', '3ቱ የፖለቲካ ባሕሎች'), _ch1Tab == 'POLITICAL_CULTURES', () {
                   setState(() => _ch1Tab = 'POLITICAL_CULTURES');
-                }, activeColor: const Color(0xFF38BDF8)),
+                }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
               ],
             ),
           ),
@@ -3734,7 +3776,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 children: [
                   _buildSubChip('PAROCHIAL', '1. Parochial Culture', _ch1Culture == 'PAROCHIAL', () {
                     setState(() => _ch1Culture = 'PAROCHIAL');
-                  }, activeColor: const Color(0xFF94A3B8)),
+                  }, activeColor: _c.textSecondary),
                   const SizedBox(width: 6),
                   _buildSubChip('SUBJECT', '2. Subject Culture', _ch1Culture == 'SUBJECT', () {
                     setState(() => _ch1Culture = 'SUBJECT');
@@ -3742,7 +3784,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                   const SizedBox(width: 6),
                   _buildSubChip('PARTICIPANT', '3. Participant Culture', _ch1Culture == 'PARTICIPANT', () {
                     setState(() => _ch1Culture = 'PARTICIPANT');
-                  }, activeColor: const Color(0xFF00F0FF)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF00F0FF))),
                 ],
               ),
             ),
@@ -3821,7 +3863,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 children: [
                   _buildSubChip('TELEOLOGY', '1. Teleology / Consequences', _ch2Theory == 'TELEOLOGY', () {
                     setState(() => _ch2Theory = 'TELEOLOGY');
-                  }, activeColor: const Color(0xFF38BDF8)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                   const SizedBox(width: 6),
                   _buildSubChip('DEONTOLOGY', '2. Deontology / Duty (Kant)', _ch2Theory == 'DEONTOLOGY', () {
                     setState(() => _ch2Theory = 'DEONTOLOGY');
@@ -3866,7 +3908,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                   const SizedBox(width: 6),
                   _buildSubChip('REPARATION', 'Reparation', _ch2Duty == 'REPARATION', () {
                     setState(() => _ch2Duty = 'REPARATION');
-                  }, activeColor: const Color(0xFF38BDF8)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                   const SizedBox(width: 6),
                   _buildSubChip('GRATITUDE', 'Gratitude', _ch2Duty == 'GRATITUDE', () {
                     setState(() => _ch2Duty = 'GRATITUDE');
@@ -3950,7 +3992,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 const SizedBox(width: 8),
                 _buildTabPill('STATE_THEORIES', _tr('4 State Theories', 'Ti\'ooriiwwan 4n', '4ቱ ንድፈ-ሐሳቦች'), _ch3Tab == 'STATE_THEORIES', () {
                   setState(() => _ch3Tab = 'STATE_THEORIES');
-                }, activeColor: const Color(0xFF38BDF8)),
+                }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                 const SizedBox(width: 8),
                 _buildTabPill('HOHFELD', _tr('Hohfeld 4 Rights', 'Mirgoota Hohfeld 4n', '4ቱ የሆህፌልድ መብቶች'), _ch3Tab == 'HOHFELD', () {
                   setState(() => _ch3Tab = 'HOHFELD');
@@ -3977,7 +4019,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 children: [
                   _buildSubChip('PLURALIST', 'Pluralist (Referee)', _ch3StateTheory == 'PLURALIST', () {
                     setState(() => _ch3StateTheory = 'PLURALIST');
-                  }, activeColor: const Color(0xFF38BDF8)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                   const SizedBox(width: 6),
                   _buildSubChip('MARXIST', 'Marxist (Class Tool)', _ch3StateTheory == 'MARXIST', () {
                     setState(() => _ch3StateTheory = 'MARXIST');
@@ -4018,7 +4060,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 children: [
                   _buildSubChip('LIBERTY', '1. Liberty (Privilege)', _ch3Hohfeld == 'LIBERTY', () {
                     setState(() => _ch3Hohfeld = 'LIBERTY');
-                  }, activeColor: const Color(0xFF38BDF8)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                   const SizedBox(width: 6),
                   _buildSubChip('CLAIM', '2. Claim (Correlative Duty)', _ch3Hohfeld == 'CLAIM', () {
                     setState(() => _ch3Hohfeld = 'CLAIM');
@@ -4067,14 +4109,14 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
       decoration: BoxDecoration(
         color: const Color(0xFF0F172A),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.5), width: 1.5),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF00F0FF)).withValues(alpha: 0.5), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
             children: [
-              const Icon(Icons.menu_book_rounded, color: Color(0xFF00F0FF), size: 20),
+              Icon(Icons.menu_book_rounded, color: _c.adaptAccent(const Color(0xFF00F0FF)), size: 20),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -4083,7 +4125,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                     '📜 Lammummaa Boq 4: Seenaa Heerota Itoophiyaa 4n & Dhaloota Mirgoota Karel Vasak',
                     '📜 ሥነ-ዜጋ ምዕ 4፡ 4ቱ የኢትዮጵያ ሕገ-መንግሥታት እና 3ቱ የካሬል ቫሳክ ሰብዓዊ መብት ትውልዶች',
                   ),
-                  style: const TextStyle(color: Color(0xFF00F0FF), fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.adaptAccent(const Color(0xFF00F0FF)), fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -4096,7 +4138,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
               children: [
                 _buildTabPill('CONSTITUTIONS', _tr('4 Ethiopian Constitutions', 'Heerota Itoophiyaa 4n', '4ቱ የኢትዮጵያ ሕገ-መንግሥታት'), _ch4Tab == 'CONSTITUTIONS', () {
                   setState(() => _ch4Tab = 'CONSTITUTIONS');
-                }, activeColor: const Color(0xFF00F0FF)),
+                }, activeColor: _c.adaptAccent(const Color(0xFF00F0FF))),
                 const SizedBox(width: 8),
                 _buildTabPill('VASAK_HR', _tr('Vasak 3 Generations of HR', 'Dhaloota Mirgootaa 3n', '3ቱ የቫሳክ መብት ትውልዶች'), _ch4Tab == 'VASAK_HR', () {
                   setState(() => _ch4Tab = 'VASAK_HR');
@@ -4121,7 +4163,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                   const SizedBox(width: 6),
                   _buildSubChip('1955', '1955 Revised', _ch4ConstYear == '1955', () {
                     setState(() => _ch4ConstYear = '1955');
-                  }, activeColor: const Color(0xFF38BDF8)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                   const SizedBox(width: 6),
                   _buildSubChip('1987', '1987 PDRE', _ch4ConstYear == '1987', () {
                     setState(() => _ch4ConstYear = '1987');
@@ -4158,7 +4200,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
                 children: [
                   _buildSubChip('GEN1', '1st Gen (Liberty)', _ch4HrGen == 'GEN1', () {
                     setState(() => _ch4HrGen = 'GEN1');
-                  }, activeColor: const Color(0xFF38BDF8)),
+                  }, activeColor: _c.adaptAccent(const Color(0xFF38BDF8))),
                   const SizedBox(width: 6),
                   _buildSubChip('GEN2', '2nd Gen (Equality)', _ch4HrGen == 'GEN2', () {
                     setState(() => _ch4HrGen = 'GEN2');
@@ -4206,7 +4248,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
         decoration: BoxDecoration(
           color: isSelected ? activeColor.withValues(alpha: 0.25) : const Color(0xFF1E293B),
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: isSelected ? activeColor : Colors.white24),
+          border: Border.all(color: isSelected ? activeColor : _c.borderSubtle),
         ),
         child: Text(
           label,
@@ -4229,7 +4271,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
         decoration: BoxDecoration(
           color: isSelected ? activeColor : const Color(0xFF1E293B),
           borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: isSelected ? activeColor : Colors.white12),
+          border: Border.all(color: isSelected ? activeColor : _c.borderSubtle),
         ),
         child: Text(
           label,
@@ -4256,7 +4298,7 @@ class _CivicsInteractiveReferenceCardState extends State<CivicsInteractiveRefere
         children: [
           Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 11.5)),
           const SizedBox(height: 6),
-          Text(desc, style: const TextStyle(color: Colors.white70, fontSize: 10.5, height: 1.4)),
+          Text(desc, style: TextStyle(color: _c.textSecondary, fontSize: 10.5, height: 1.4)),
         ],
       ),
     );
@@ -4330,8 +4372,11 @@ class _HistoryInteractiveReferenceCardState
     }
   }
 
+  EagleColors get _c => EagleColors.of(context);
+
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) return const SizedBox.shrink();
     if (widget.chapterNumber == 1) {
       return _buildUnit1Card();
     } else if (widget.chapterNumber == 2) {
@@ -4367,7 +4412,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.history_edu, color: Color(0xFFFDE047), size: 22),
+              Icon(Icons.history_edu, color: _c.accentGoldText, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -4605,13 +4650,13 @@ class _HistoryInteractiveReferenceCardState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(name, style: const TextStyle(color: Color(0xFFFDE047), fontWeight: FontWeight.bold, fontSize: 13.5)),
+          Text(name, style: TextStyle(color: _c.accentGoldText, fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 6),
-          Text('📍 Site: $site', style: const TextStyle(color: Colors.white, fontSize: 11.5)),
-          Text('⏳ Age: $age', style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 11.5, fontWeight: FontWeight.w600)),
+          Text('📍 Site: $site', style: TextStyle(color: _c.textPrimary, fontSize: 11.5)),
+          Text('⏳ Age: $age', style: TextStyle(color: _c.adaptAccent(const Color(0xFF38BDF8)), fontSize: 11.5, fontWeight: FontWeight.w600)),
           const SizedBox(height: 6),
-          Text(significance, style: const TextStyle(color: Colors.white70, fontSize: 11, height: 1.35)),
-          const Divider(color: Colors.white24, height: 16),
+          Text(significance, style: TextStyle(color: _c.textSecondary, fontSize: 11, height: 1.35)),
+          Divider(color: _c.borderSubtle, height: 16),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
@@ -4619,7 +4664,7 @@ class _HistoryInteractiveReferenceCardState
               borderRadius: BorderRadius.circular(10),
               border: Border.all(color: const Color(0xFFF59E0B)),
             ),
-            child: Text(examTrap, style: const TextStyle(color: Color(0xFFFEF08A), fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text(examTrap, style: TextStyle(color: _c.accentGoldText, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
         ],
       ),
@@ -4697,10 +4742,10 @@ class _HistoryInteractiveReferenceCardState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(familyName, style: const TextStyle(color: Color(0xFF6EE7B7), fontWeight: FontWeight.bold, fontSize: 13.5)),
+          Text(familyName, style: TextStyle(color: _c.accentSuccess, fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(subBranches, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
-          const Divider(color: Colors.white24, height: 16),
+          Text(subBranches, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
+          Divider(color: _c.borderSubtle, height: 16),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
@@ -4708,7 +4753,7 @@ class _HistoryInteractiveReferenceCardState
               borderRadius: BorderRadius.circular(10),
               border: Border.all(color: const Color(0xFF10B981)),
             ),
-            child: Text(examFocus, style: const TextStyle(color: Color(0xFFA7F3D0), fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text(examFocus, style: TextStyle(color: _c.accentSuccess, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
         ],
       ),
@@ -4724,14 +4769,14 @@ class _HistoryInteractiveReferenceCardState
       decoration: BoxDecoration(
         color: const Color(0xFF0F172A),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF00F0FF), width: 1.5),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF00F0FF)), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
             children: [
-              const Icon(Icons.account_balance_rounded, color: Color(0xFF00F0FF), size: 22),
+              Icon(Icons.account_balance_rounded, color: _c.adaptAccent(const Color(0xFF00F0FF)), size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -4740,7 +4785,7 @@ class _HistoryInteractiveReferenceCardState
                     '🏺 HIST 1012 Kutaa 2: Mootummoota Durii, Daldala Galaana Diimaa',
                     '🏺 HIST 1012 ክፍል 2፡ ጥንታዊ መንግሥታት፣ የቀይ ባሕር ንግድና ጽሑፎች',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -4754,7 +4799,7 @@ class _HistoryInteractiveReferenceCardState
                   label: _tr('🏺 Ancient Polities', '🏺 Mootummoota Durii', '🏺 ጥንታዊ መንግሥታት'),
                   isSelected: _u2Tab == 'POLITIES',
                   onTap: () => setState(() => _u2Tab = 'POLITIES'),
-                  activeColor: const Color(0xFF00F0FF),
+                  activeColor: _c.adaptAccent(const Color(0xFF00F0FF)),
                 ),
               ),
               const SizedBox(width: 8),
@@ -4913,25 +4958,25 @@ class _HistoryInteractiveReferenceCardState
       decoration: BoxDecoration(
         color: const Color(0xFF1E293B),
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.5)),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF00F0FF)).withValues(alpha: 0.5)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Color(0xFF00F0FF), fontWeight: FontWeight.bold, fontSize: 13.5)),
+          Text(title, style: TextStyle(color: _c.adaptAccent(const Color(0xFF00F0FF)), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 4),
-          Text('⏳ Chronology: $era', style: const TextStyle(color: Color(0xFFFDE047), fontSize: 11.5, fontWeight: FontWeight.w600)),
+          Text('⏳ Chronology: $era', style: TextStyle(color: _c.accentGoldText, fontSize: 11.5, fontWeight: FontWeight.w600)),
           const SizedBox(height: 8),
-          Text(description, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
-          const Divider(color: Colors.white24, height: 16),
+          Text(description, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
+          Divider(color: _c.borderSubtle, height: 16),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
               color: const Color(0xFF0F172A),
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFF00F0FF)),
+              border: Border.all(color: _c.adaptAccent(const Color(0xFF00F0FF))),
             ),
-            child: Text(huTrap, style: const TextStyle(color: Color(0xFF67E8F9), fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text(huTrap, style: TextStyle(color: _c.accentCyan, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
         ],
       ),
@@ -4990,7 +5035,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFFC084FC), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -5021,7 +5066,7 @@ class _HistoryInteractiveReferenceCardState
                     '⚔️ HIST 1012 Kutaa 3: Waraana, Waliigaltee Jaarraa 16–19 & Adwa',
                     '⚔️ HIST 1012 ክፍል 3፡ ከ16-19ኛው ክ/ዘ ጦርነቶች፣ ውሎች እና የአድዋ ድል',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -5196,8 +5241,8 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFFF472B6), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(description, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
-          const Divider(color: Colors.white24, height: 16),
+          Text(description, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
+          Divider(color: _c.borderSubtle, height: 16),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
@@ -5205,7 +5250,7 @@ class _HistoryInteractiveReferenceCardState
               borderRadius: BorderRadius.circular(10),
               border: Border.all(color: const Color(0xFFEC4899)),
             ),
-            child: Text(huTrap, style: const TextStyle(color: Color(0xFFFBCFE8), fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text(huTrap, style: TextStyle(color: _c.accentPink, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
         ],
       ),
@@ -5262,9 +5307,9 @@ class _HistoryInteractiveReferenceCardState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Color(0xFFFDE047), fontWeight: FontWeight.bold, fontSize: 13.5)),
+          Text(title, style: TextStyle(color: _c.accentGoldText, fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -5295,7 +5340,7 @@ class _HistoryInteractiveReferenceCardState
                     'ðŸ“œ HIST 1012 Kutaa 4: Solomoonikii, Sulxaanummaa fi Daldala',
                     'ðŸ“œ HIST 1012 áŠ­ááˆ 4á¡ á‹¨áˆ°áˆˆáˆžáŠ“á‹Š áˆ¥áˆ­á‹ˆ-áˆ˜áŠ•áŒáˆ¥á‰µá£ áˆ±áˆáŒ£áŠ”á‰¶á‰½áŠ“ á‹¨áŠ•áŒá‹µ áˆ˜áˆµáˆ˜áˆ®á‰½',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -5475,10 +5520,10 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFFC084FC), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 4),
-          Text('â³ Chronology: $era', style: const TextStyle(color: Color(0xFFFDE047), fontSize: 11.5, fontWeight: FontWeight.w600)),
+          Text('â³ Chronology: $era', style: TextStyle(color: _c.accentGoldText, fontSize: 11.5, fontWeight: FontWeight.w600)),
           const SizedBox(height: 8),
-          Text(description, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
-          const Divider(color: Colors.white24, height: 16),
+          Text(description, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
+          Divider(color: _c.borderSubtle, height: 16),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
@@ -5486,7 +5531,7 @@ class _HistoryInteractiveReferenceCardState
               borderRadius: BorderRadius.circular(10),
               border: Border.all(color: const Color(0xFF8B5CF6)),
             ),
-            child: Text(huTrap, style: const TextStyle(color: Color(0xFFE9D5FF), fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text(huTrap, style: TextStyle(color: _c.accentPurple, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
         ],
       ),
@@ -5545,7 +5590,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFFC084FC), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -5576,7 +5621,7 @@ class _HistoryInteractiveReferenceCardState
                     'âš”ï¸ HIST 1012 Kutaa 5: Waraana Giraany, Sirna Gadaa fi Gondar',
                     'âš”ï¸ HIST 1012 áŠ­ááˆ 5á¡ á‹¨áŒáˆ«áŠ áŒ¦áˆ­áŠá‰µá£ á‹¨áŒ‹á‹³ áˆ¥áˆ­á‹“á‰µá£ á‹¨áŒŽáŠ•á‹°áˆ­ á‹˜áˆ˜áŠ•áŠ“ á‹˜áˆ˜áŠ áˆ˜áˆ³ááŠ•á‰µ',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -5730,7 +5775,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFF34D399), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -5786,9 +5831,9 @@ class _HistoryInteractiveReferenceCardState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Color(0xFF2DD4BF), fontWeight: FontWeight.bold, fontSize: 13.5)),
+          Text(title, style: TextStyle(color: _c.accentCyan, fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -5819,7 +5864,7 @@ class _HistoryInteractiveReferenceCardState
                     'ðŸ‘‘ HIST 1012 Kutaa 6: Tokkummaa, Ammayyeessuu & Lola Adwaa',
                     'ðŸ‘‘ HIST 1012 áŠ­ááˆ 6á¡ áŠ áŠ•á‹µáŠá‰µá£ á‹˜áˆ˜áŠ“á‹ŠáŠá‰µá£ á‹¨áŠ á‹µá‹‹ á‹µáˆáŠ“ á‹¨áŒ£áˆŠá‹«áŠ• á‹ˆáˆ¨áˆ«',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -5973,7 +6018,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFFF87171), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -6031,7 +6076,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFFF87171), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -6062,7 +6107,7 @@ class _HistoryInteractiveReferenceCardState
                     'ðŸ›ï¸ HIST 1012 Kutaa 7: Booda-1941, Warraaqsa Dargii fi Ce\'umsa',
                     'ðŸ›ï¸ HIST 1012 áŠ­ááˆ 7á¡ áŠ¨1941â€“1994 á‹µáˆ…áˆ¨-áŠáƒáŠá‰µá£ áŠ á‰¥á‹®á‰µá£ á‹°áˆ­áŒáŠ“ á‹¨áˆ½áŒáŒáˆ­ á‹ˆá‰…á‰µ',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -6216,7 +6261,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFF60A5FA), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -6274,7 +6319,7 @@ class _HistoryInteractiveReferenceCardState
         children: [
           Text(title, style: const TextStyle(color: Color(0xFF60A5FA), fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
         ],
       ),
     );
@@ -6383,8 +6428,11 @@ class _AnthropologyInteractiveReferenceCardState
     }
   }
 
+  EagleColors get _c => EagleColors.of(context);
+
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) return const SizedBox.shrink();
     if (widget.chapterNumber == 1) {
       return _buildUnit1Card();
     } else if (widget.chapterNumber == 2) {
@@ -6420,7 +6468,7 @@ class _AnthropologyInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.public, color: Color(0xFF5EEAD4), size: 22),
+              Icon(Icons.public, color: _c.accentCyan, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -6665,7 +6713,7 @@ class _AnthropologyInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.diversity_3, color: Color(0xFFFDE047), size: 22),
+              Icon(Icons.diversity_3, color: _c.accentGoldText, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -7433,14 +7481,14 @@ class _AnthropologyInteractiveReferenceCardState
       decoration: BoxDecoration(
         color: const Color(0xFF0F172A),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8), width: 1.5),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF38BDF8)), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
             children: [
-              const Icon(Icons.hub, color: Color(0xFF38BDF8), size: 22),
+              Icon(Icons.hub, color: _c.adaptAccent(const Color(0xFF38BDF8)), size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -7466,7 +7514,7 @@ class _AnthropologyInteractiveReferenceCardState
                   label: _tr('📚 3 Theories of Ethnicity', '📚 Tiyooriilee Sabummaa 3', '📚 3ቱ የብሔር ንድፈ-ሐሳቦች'),
                   isSelected: _u5Tab == 'THEORIES',
                   onTap: () => setState(() => _u5Tab = 'THEORIES'),
-                  activeColor: const Color(0xFF38BDF8),
+                  activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                 ),
               ),
               const SizedBox(width: 8),
@@ -7490,21 +7538,21 @@ class _AnthropologyInteractiveReferenceCardState
                     label: 'Primordialism',
                     isSelected: _u5Theory == 'PRIMORDIALISM',
                     onTap: () => setState(() => _u5Theory = 'PRIMORDIALISM'),
-                    activeColor: const Color(0xFF38BDF8),
+                    activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                   ),
                   const SizedBox(width: 6),
                   _chip(
                     label: 'Instrumentalism',
                     isSelected: _u5Theory == 'INSTRUMENTALISM',
                     onTap: () => setState(() => _u5Theory = 'INSTRUMENTALISM'),
-                    activeColor: const Color(0xFF38BDF8),
+                    activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                   ),
                   const SizedBox(width: 6),
                   _chip(
                     label: 'Social Constructivism',
                     isSelected: _u5Theory == 'CONSTRUCTIVISM',
                     onTap: () => setState(() => _u5Theory = 'CONSTRUCTIVISM'),
-                    activeColor: const Color(0xFF38BDF8),
+                    activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                   ),
                 ],
               ),
@@ -7588,7 +7636,7 @@ class _AnthropologyInteractiveReferenceCardState
         break;
     }
 
-    return _detailCard(title, focus, trap, const Color(0xFF38BDF8));
+    return _detailCard(title, focus, trap, _c.adaptAccent(const Color(0xFF38BDF8)));
   }
 
   Widget _buildUnit5IdentityDetail() {
@@ -8035,8 +8083,8 @@ class _AnthropologyInteractiveReferenceCardState
         children: [
           Text(title, style: TextStyle(color: accentColor, fontWeight: FontWeight.bold, fontSize: 13.5)),
           const SizedBox(height: 8),
-          Text(focus, style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4)),
-          const Divider(color: Colors.white24, height: 16),
+          Text(focus, style: TextStyle(color: _c.textPrimary, fontSize: 11.5, height: 1.4)),
+          Divider(color: _c.borderSubtle, height: 16),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
@@ -8052,7 +8100,7 @@ class _AnthropologyInteractiveReferenceCardState
                 Expanded(
                   child: Text(
                     trap,
-                    style: const TextStyle(color: Color(0xFFFED7AA), fontSize: 11, height: 1.35, fontWeight: FontWeight.w600),
+                    style: TextStyle(color: _c.diagramTrapText, fontSize: 11, height: 1.35, fontWeight: FontWeight.w600),
                   ),
                 ),
               ],
@@ -8171,6 +8219,7 @@ class GeographyInteractiveReferenceCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (lessonIndex != 0) return const SizedBox.shrink();
     final steps = _steps();
     return _GeographyPsychologyVisualCard(
       color: const Color(0xFF22D3EE),
@@ -8253,6 +8302,7 @@ class PsychologyInteractiveReferenceCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (lessonIndex != 0) return const SizedBox.shrink();
     final steps = _steps();
     return _GeographyPsychologyVisualCard(
       color: const Color(0xFFA78BFA),
@@ -8278,24 +8328,26 @@ class _GeographyPsychologyVisualCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
+    final accent = c.adaptAccent(color);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: color.withValues(alpha: 0.55), width: 1.5),
+        border: Border.all(color: accent.withValues(alpha: 0.55), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             badge,
-            style: TextStyle(color: color, fontSize: 10, fontWeight: FontWeight.bold),
+            style: TextStyle(color: accent, fontSize: 10, fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 8),
           Text(
             title,
-            style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold),
+            style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 12),
           ...steps.asMap().entries.map(
@@ -8309,20 +8361,20 @@ class _GeographyPsychologyVisualCard extends StatelessWidget {
                         height: 24,
                         alignment: Alignment.center,
                         decoration: BoxDecoration(
-                          color: color.withValues(alpha: 0.18),
+                          color: accent.withValues(alpha: 0.16),
                           shape: BoxShape.circle,
-                          border: Border.all(color: color.withValues(alpha: 0.7)),
+                          border: Border.all(color: accent.withValues(alpha: 0.7)),
                         ),
                         child: Text(
                           '${entry.key + 1}',
-                          style: TextStyle(color: color, fontSize: 11, fontWeight: FontWeight.bold),
+                          style: TextStyle(color: accent, fontSize: 11, fontWeight: FontWeight.bold),
                         ),
                       ),
                       const SizedBox(width: 10),
                       Expanded(
                         child: Text(
                           entry.value,
-                          style: const TextStyle(color: Colors.white70, fontSize: 12, height: 1.35),
+                          style: TextStyle(color: c.textSecondary, fontSize: 12, height: 1.35),
                         ),
                       ),
                     ],
@@ -8400,8 +8452,11 @@ class _InclusivenessInteractiveReferenceCardState
     }
   }
 
+  EagleColors get _c => EagleColors.of(context);
+
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) return const SizedBox.shrink();
     if (widget.chapterNumber == 1) {
       return _buildCh1Card();
     } else if (widget.chapterNumber == 2) {
@@ -8435,7 +8490,7 @@ class _InclusivenessInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.psychology_rounded, color: Color(0xFFA5B4FC), size: 22),
+              Icon(Icons.psychology_rounded, color: _c.accentPurple, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -8444,7 +8499,7 @@ class _InclusivenessInteractiveReferenceCardState
                     '🤝 SNIE 1012 Boq 1: Miidhama fi Qophaayummaa Hubachuu',
                     '🤝 SNIE 1012 ምዕ 1፡ የአካል ጉዳትና ተጋላጭነትን መረዳት',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -8656,7 +8711,7 @@ class _InclusivenessInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.hub_rounded, color: Color(0xFF6EE7B7), size: 22),
+              Icon(Icons.hub_rounded, color: _c.accentSuccess, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -8665,7 +8720,7 @@ class _InclusivenessInteractiveReferenceCardState
                     '🤝 SNIE 1012 Boq 2: Qajeeltoowwan, Faayidaalee fi Sadarkaalee Hammattummaa',
                     '🤝 SNIE 1012 ምዕ 2፡ የአካታችነት መርሆዎች፣ ጥቅሞችና ደረጃዎች',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -8897,7 +8952,7 @@ class _InclusivenessInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.handshake_rounded, color: Color(0xFFD8B4FE), size: 22),
+              Icon(Icons.handshake_rounded, color: _c.accentPurple, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -8906,7 +8961,7 @@ class _InclusivenessInteractiveReferenceCardState
                     '🤝 SNIE 1012 Boq 3: Adda Baasuu, CBR, Teeknooloojii fi Hojii Uumuu',
                     '🤝 SNIE 1012 ምዕ 3፡ ለይቶ ማወቅ፣ CBR፣ አጋዥ ቴክኖሎጂ እና የሥራ ስምሪት',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -9071,7 +9126,7 @@ class _InclusivenessInteractiveReferenceCardState
       decoration: BoxDecoration(
         color: const Color(0xFF0F172A),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8), width: 1.5),
+        border: Border.all(color: _c.adaptAccent(const Color(0xFF38BDF8)), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -9087,7 +9142,7 @@ class _InclusivenessInteractiveReferenceCardState
                     '🤝 SNIE 1012 Boq 4: Aadaa Hammataa fi Iddoo Hojii Jajjabeessuu',
                     '🤝 SNIE 1012 ምዕ 4፡ አካታች ባሕልንና የሥራ ቦታን ማሳደግ',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -9100,7 +9155,7 @@ class _InclusivenessInteractiveReferenceCardState
                   label: _tr('🏛️ Values & UDL', '🏛️ Safartuu & UDL', '🏛️ እሴቶችና ሁለንተናዊ ንድፍ'),
                   isSelected: _ch4Tab == 'CULTURE_UDL',
                   onTap: () => setState(() => _ch4Tab = 'CULTURE_UDL'),
-                  activeColor: const Color(0xFF38BDF8),
+                  activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                 ),
               ),
               const SizedBox(width: 8),
@@ -9124,21 +9179,21 @@ class _InclusivenessInteractiveReferenceCardState
                     label: '3 Core Values & 3 Dimensions',
                     isSelected: _ch4Culture == 'CORE_VALUES',
                     onTap: () => setState(() => _ch4Culture = 'CORE_VALUES'),
-                    activeColor: const Color(0xFF38BDF8),
+                    activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                   ),
                   const SizedBox(width: 6),
                   _chip(
                     label: 'Universal Design (UDL)',
                     isSelected: _ch4Culture == 'UNIVERSAL_DESIGN',
                     onTap: () => setState(() => _ch4Culture = 'UNIVERSAL_DESIGN'),
-                    activeColor: const Color(0xFF38BDF8),
+                    activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                   ),
                   const SizedBox(width: 6),
                   _chip(
                     label: 'Accessible Recruitment',
                     isSelected: _ch4Culture == 'ACCESSIBLE_RECRUITMENT',
                     onTap: () => setState(() => _ch4Culture = 'ACCESSIBLE_RECRUITMENT'),
-                    activeColor: const Color(0xFF38BDF8),
+                    activeColor: _c.adaptAccent(const Color(0xFF38BDF8)),
                   ),
                 ],
               ),
@@ -9299,7 +9354,7 @@ class _InclusivenessInteractiveReferenceCardState
         children: [
           Row(
             children: [
-              const Icon(Icons.volunteer_activism_rounded, color: Color(0xFFFDE68A), size: 22),
+              Icon(Icons.volunteer_activism_rounded, color: _c.accentGoldText, size: 22),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -9308,7 +9363,7 @@ class _InclusivenessInteractiveReferenceCardState
                     '🤝 SNIE 1012 Boq 5: Hammattummaa Nagaa, Dimokraasii fi Misoomaaf',
                     '🤝 SNIE 1012 ምዕ 5፡ አካታችነት ለሰላም፣ ለዲሞክራሲ እና ለልማት',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],
@@ -9509,7 +9564,7 @@ class _InclusivenessInteractiveReferenceCardState
                     '🤝 SNIE 1012 Boq 6: Seerota Idil-Addunyaa fi Biyyaalessaa',
                     '🤝 SNIE 1012 ምዕ 6፡ ዓለም አቀፍና ሀገራዊ የሕግ ማዕቀፎች',
                   ),
-                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                  style: TextStyle(color: _c.textPrimary, fontWeight: FontWeight.bold, fontSize: 13),
                 ),
               ),
             ],

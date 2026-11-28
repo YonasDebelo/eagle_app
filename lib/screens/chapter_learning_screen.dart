@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/eagle_state_controller.dart';
 import '../theme/eagle_theme.dart';
+import '../utils/course_catalog.dart';
 import '../widgets/beta_bug_reporter.dart';
 import '../widgets/eagle_glass.dart';
 import '../widgets/eagle_text_formatter.dart';
@@ -17,6 +18,7 @@ class ChapterLearningScreen extends StatefulWidget {
   final int initialTab;
   final int? displayChapterNumber;
   final String? displayCourseCode;
+  final String? assetPath;
 
   const ChapterLearningScreen({
     super.key,
@@ -27,6 +29,7 @@ class ChapterLearningScreen extends StatefulWidget {
     this.initialTab = 0,
     this.displayChapterNumber,
     this.displayCourseCode,
+    this.assetPath,
   });
 
   @override
@@ -84,14 +87,61 @@ class _ChapterLearningScreenState extends State<ChapterLearningScreen>
       vsync: this,
       initialIndex: widget.initialTab,
     );
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        _recordChapterOpened();
+      }
+    });
     if (widget.initialTab == 4) {
       _markChapterCompleted();
     }
     _tabController.addListener(() {
+      if (!_tabController.indexIsChanging) {
+        _recordChapterOpened();
+      }
       if (_tabController.index == 4) {
         _markChapterCompleted();
       }
     });
+  }
+
+  void _recordChapterOpened() {
+    final chapter =
+        (widget.data['chapter'] as Map<String, dynamic>?) ?? widget.data;
+    final rawCourseCode = (widget.displayCourseCode ??
+            (chapter['course_code'] as String?) ??
+            (widget.data['course_code'] as String?) ??
+            '')
+        .trim();
+    if (rawCourseCode.isEmpty) return;
+    final dynamic rawChapNum = widget.displayChapterNumber ??
+        chapter['chapter_number'] ??
+        chapter['chapter_num'] ??
+        widget.data['chapter_number'];
+    final int chapterNum = (rawChapNum is num)
+        ? rawChapNum.toInt()
+        : (rawChapNum is String ? int.tryParse(rawChapNum) ?? 1 : 1);
+
+    final meta = CourseCatalog.findCourse(rawCourseCode);
+    final rawTitle = chapter['title_en'] ??
+        chapter['chapter_title'] ??
+        chapter['title'] ??
+        'Chapter $chapterNum';
+    final chapterTitle = rawTitle is Map
+        ? (rawTitle['en'] ?? 'Chapter $chapterNum').toString()
+        : rawTitle.toString();
+    final asset = widget.assetPath ??
+        CourseCatalog.resolveChapterAssetPath(rawCourseCode, chapterNum);
+    final progress = ((_tabController.index + 1) / 5.0).clamp(0.2, 1.0);
+
+    EagleStateController.instance.recordChapterOpened(
+      courseCode: meta.code,
+      courseTitle: meta.shortTitle,
+      chapterNumber: chapterNum,
+      chapterTitle: chapterTitle,
+      assetPath: asset,
+      chapterProgress: progress,
+    );
   }
 
   void _markChapterCompleted() {

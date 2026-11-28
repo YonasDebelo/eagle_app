@@ -225,6 +225,61 @@ class EagleColors {
   }
 
   static EagleColors fromIsLight(bool isLight) => isLight ? light : dark;
+
+  // Interactive diagram surface & text harmony helpers
+  Color get diagramCardBg =>
+      isLight ? Colors.white.withValues(alpha: 0.90) : const Color(0xFF0F172A);
+  Color get diagramInnerBg =>
+      isLight ? const Color(0xFFF8FAFC) : const Color(0xFF1E293B);
+  Color get diagramHeaderBg =>
+      isLight ? const Color(0xFFE2E8F0) : const Color(0xFF334155);
+  Color get diagramSubtleFill =>
+      isLight ? const Color(0xFFF1F5F9) : Colors.white10;
+  Color get diagramTrapBg =>
+      isLight ? const Color(0xFFFFF7ED) : const Color(0xFF7C2D12).withValues(alpha: 0.28);
+  Color get diagramTrapText =>
+      isLight ? const Color(0xFF9A3412) : const Color(0xFFFED7AA);
+  Color get diagramIndigoBg =>
+      isLight ? const Color(0xFFEEF2FF) : const Color(0xFF1E1B4B).withValues(alpha: 0.55);
+
+  /// Adapts bright dark-mode neon accent colors so they remain crisp and legible
+  /// on Daylight Glass surfaces in Light Mode.
+  Color adaptAccent(Color darkAccent) {
+    if (!isLight) return darkAccent;
+    final hex = darkAccent.toARGB32();
+    if (hex == 0xFF00F0FF ||
+        hex == 0xFF38BDF8 ||
+        hex == 0xFF22D3EE ||
+        hex == 0xFF60A5FA ||
+        hex == 0xFFBAE6FD ||
+        hex == 0xFF7DD3FC) {
+      return accentCyan;
+    }
+    if (hex == 0xFFFBBF24 ||
+        hex == 0xFFFDE047 ||
+        hex == 0xFFFDE68A ||
+        hex == 0xFFFACC15) {
+      return accentGoldText;
+    }
+    if (hex == 0xFF4ADE80 || hex == 0xFF34D399 || hex == 0xFF22C55E) {
+      return accentSuccess;
+    }
+    if (hex == 0xFFA855F7 ||
+        hex == 0xFFA78BFA ||
+        hex == 0xFFA5B4FC ||
+        hex == 0xFFE9D5FF ||
+        hex == 0xFF818CF8 ||
+        hex == 0xFF6366F1) {
+      return accentPurple;
+    }
+    if (hex == 0xFFF87171 || hex == 0xFFEF4444) {
+      return accentDanger;
+    }
+    if (hex == 0xFF10B981 || hex == 0xFF14B8A6) {
+      return const Color(0xFF059669);
+    }
+    return darkAccent;
+  }
 }
 
 class EagleTheme {

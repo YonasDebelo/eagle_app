@@ -3,6 +3,8 @@ import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
 import '../theme/eagle_theme.dart';
+import '../widgets/course_breadcrumb_header.dart';
+import '../widgets/course_mock_exam_banner.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -12,6 +14,7 @@ class EconomicsCourseScreen extends StatelessWidget {
   final VoidCallback onUnlockPremium;
   final ValueChanged<int>? onEarnEis;
   final ValueChanged<EagleLang>? onLangChanged;
+  final VoidCallback? onBack;
 
   const EconomicsCourseScreen({
     super.key,
@@ -20,6 +23,7 @@ class EconomicsCourseScreen extends StatelessWidget {
     required this.onUnlockPremium,
     this.onEarnEis,
     this.onLangChanged,
+    this.onBack,
   });
 
   @override
@@ -74,9 +78,18 @@ class EconomicsCourseScreen extends StatelessWidget {
     return EagleAmbientBackground(
       child: Material(
         color: Colors.transparent,
-        child: ListView(
-          padding: const EdgeInsets.all(18),
+        child: Column(
           children: [
+            CourseBreadcrumbHeader(
+              courseCode: 'ECON 1011',
+              courseTitle: 'Introduction to Economics',
+              accentColor: emerald,
+              onBack: onBack,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(18),
+                children: [
             // 📈 Header Banner
             EagleGlassCard(
               padding: const EdgeInsets.all(18),
@@ -154,6 +167,16 @@ class EconomicsCourseScreen extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+            const SizedBox(height: 14),
+            CourseMockExamBanner(
+              courseCode: 'ECON 1011',
+              courseTitle: 'Introduction to Economics',
+              lang: lang,
+              isPremium: isPremium,
+              onUnlockPremium: onUnlockPremium,
+              onEarnEis: onEarnEis,
+              accentColor: emerald,
             ),
             const SizedBox(height: 16),
 
@@ -245,6 +268,9 @@ class EconomicsCourseScreen extends StatelessWidget {
                 ),
               );
             }),
+          ],
+        ),
+            ),
           ],
         ),
       ),

@@ -1,10 +1,80 @@
 import 'package:flutter/material.dart';
 import '../theme/eagle_theme.dart';
 
+/// Strips leaked internal reference artifacts (`Source 107`, `Slide 1386`, etc.)
+/// and cleans raw math text tokens (`Delta ` -> `Δ`, `D_firm` -> `D(firm)`).
+String sanitizeEagleText(String raw) {
+  if (raw.isEmpty) return raw;
+  var s = raw;
+
+  // 1. Clean raw math text tokens globally on display
+  s = s.replaceAll('D_firm', 'D(firm)');
+  s = s.replaceAll('Delta ', 'Δ');
+
+  // 2. Strip leaked internal Source / Slide reference artifacts
+  // Parenthetical blocks containing Source/Slide references exclusively
+  s = s.replaceAll(
+    RegExp(
+      r'\(\s*(?:see\s+)?(?:(?:HU|Haramaya)\s+)?(?:Instructor\s+Slides?,?\s*)?(?:Stamped\s+)?(?:(?:HU|Haramaya)\s+(?:Midterm|Final|Exam|CBE)\s+(?:Exam\s+)?)?(?:Sources?|Slides?)\s+\d+[^()\n]*\)',
+      caseSensitive: false,
+    ),
+    '',
+  );
+
+  // Reusable Source/Slide reference chunk with optional trailing question codes
+  const refChunk =
+      r'(?:(?:HU|Haramaya)\s+(?:Instructor\s+Slides?,?\s*)?)?(?:Stamped\s+)?(?:(?:HU|Haramaya)\s+(?:Midterm|Final|Exam)\s*)?(?:Sources?|Slides?)\s+\d+'
+      r'(?:\s*(?:[–\-&,]|and|fi|እና)\s*(?:Q\d+(?:[–\-]\d+)?|T/F|MCQ|Part\s+[IVX]+|Fill-in|Matching|Workout|\d+))*'
+      r'(?:\s*(?:Q\d+(?:[–\-]\d+)?|T/F|MCQ|Part\s+[IVX]+|Fill-in|Matching|Workout|Note|Class Activity))*';
+
+  // Leading connector + refChunk: ", Source 107", "- Sources 1223, 1310 & 1332", "& HU Slide 1413"
+  s = s.replaceAll(
+    RegExp(
+      r'(?: +(?=[,;—–\-&])|\s*(?:,|;|—|–|-|&|and|fi|እና|፣|on|from|in|of)\s*)+' +
+          refChunk +
+          r'(?=\s*(?:[,;.)\]:!?\n]|$))',
+      caseSensitive: false,
+    ),
+    '',
+  );
+
+  // RefChunk followed by connector: "Source 1106 & ", "HU Midterm Source 1719 Q8 & "
+  s = s.replaceAll(
+    RegExp(
+      r'(?:Note\s+from\s+|የ)?' + refChunk + r'(?: *[,;&]| *(?:and|fi|እና|፣) )+',
+      caseSensitive: false,
+    ),
+    '',
+  );
+
+  // Remaining standalone refChunk (e.g. "Slide 1386", "Source 1731 Q15", "Sources 1316–1319")
+  s = s.replaceAll(
+    RegExp(
+      r'(?:Note\s+from\s+|የ)?' + refChunk,
+      caseSensitive: false,
+    ),
+    '',
+  );
+
+  // Clean up leftover empty parentheses/brackets and dangling punctuation
+  s = s.replaceAll(RegExp(r'\(\s*[,;&—–\-]*\s*\)'), '');
+  s = s.replaceAll(RegExp(r'\(\s*[,;&—–\-]+\s*'), '(');
+  s = s.replaceAll(RegExp(r'\s*[,;&—–\-]+\s*\)'), ')');
+  s = s.replaceAll(RegExp(r'\[\s*\]'), '');
+  s = s.replaceAll(RegExp(r'\*\*\s*:\s*\*\*'), '');
+  s = s.replaceAll(RegExp(r'\*\*\s*\*\*'), '');
+  s = s.replaceAll(RegExp(r' {2,}'), ' ');
+  s = s.replaceAll(RegExp(r' +\n'), '\n');
+  s = s.replaceAll(RegExp(r' +([.,!?;:])'), r'$1');
+  s = s.replaceAll(RegExp(r'^[,;&—–\-]+\s*'), '');
+
+  return s.trim();
+}
+
 /// Formats LaTeX mathematical notations and markup into clean, readable Unicode.
 String formatEagleText(String raw) {
   if (raw.isEmpty) return raw;
-  var s = raw;
+  var s = sanitizeEagleText(raw);
 
   // 1. Strip $$ and $ delimiters
   s = s.replaceAll(r'$$', '');
@@ -157,64 +227,167 @@ String formatEagleText(String raw) {
   return s;
 }
 
-/// Parses bold (**text**) and italic (*text*) markdown into RichText InlineSpans.
+/// Parses bold (**text**), italic (*text*), and inline backticks (`code`) into RichText InlineSpans.
 List<InlineSpan> parseFormattedSpans(
   String raw, {
   TextStyle? baseStyle,
   Color? boldColor,
+  Color? pillBgColor,
+  Color? pillBorderColor,
+  Color? pillTextColor,
 }) {
   final clean = formatEagleText(raw);
+  return _parseInlineSpans(
+    clean,
+    baseStyle: baseStyle,
+    boldColor: boldColor,
+    pillBgColor: pillBgColor,
+    pillBorderColor: pillBorderColor,
+    pillTextColor: pillTextColor,
+  );
+}
+
+List<InlineSpan> _parseInlineSpans(
+  String text, {
+  TextStyle? baseStyle,
+  Color? boldColor,
+  Color? pillBgColor,
+  Color? pillBorderColor,
+  Color? pillTextColor,
+}) {
   final spans = <InlineSpan>[];
-  final regex = RegExp(r'(\*\*\*([^*]+)\*\*\*|\*\*([^*]+)\*\*|\*([^*]+)\*)');
+  final regex = RegExp(
+    r'(\*\*\*([^*]+)\*\*\*|\*\*([^*]+)\*\*|\*([^*]+)\*|`([^`]+)`)',
+  );
   int lastIndex = 0;
 
-  for (final match in regex.allMatches(clean)) {
+  for (final match in regex.allMatches(text)) {
     if (match.start > lastIndex) {
-      spans.add(TextSpan(
-        text: clean.substring(lastIndex, match.start),
-        style: baseStyle,
-      ));
+      final plain = text.substring(lastIndex, match.start).replaceAll('`', '');
+      if (plain.isNotEmpty) {
+        spans.add(TextSpan(text: plain, style: baseStyle));
+      }
     }
     final boldItalicText = match.group(2);
     final boldText = match.group(3);
     final italicText = match.group(4);
+    final codeText = match.group(5);
 
     if (boldItalicText != null) {
-      spans.add(TextSpan(
-        text: boldItalicText,
-        style: (baseStyle ?? const TextStyle()).copyWith(
-          fontWeight: FontWeight.w900,
-          fontStyle: FontStyle.italic,
-          color: boldColor ?? _defaultBoldColor(baseStyle?.color),
-        ),
-      ));
+      final style = (baseStyle ?? const TextStyle()).copyWith(
+        fontWeight: FontWeight.w900,
+        fontStyle: FontStyle.italic,
+        color: boldColor ?? _defaultBoldColor(baseStyle?.color),
+      );
+      if (boldItalicText.contains('`')) {
+        spans.addAll(_parseInlineSpans(
+          boldItalicText,
+          baseStyle: style,
+          boldColor: boldColor,
+          pillBgColor: pillBgColor,
+          pillBorderColor: pillBorderColor,
+          pillTextColor: pillTextColor,
+        ));
+      } else {
+        spans.add(TextSpan(text: boldItalicText, style: style));
+      }
     } else if (boldText != null) {
-      spans.add(TextSpan(
-        text: boldText,
-        style: (baseStyle ?? const TextStyle()).copyWith(
-          fontWeight: FontWeight.w900,
-          color: boldColor ?? _defaultBoldColor(baseStyle?.color),
-        ),
-      ));
+      final style = (baseStyle ?? const TextStyle()).copyWith(
+        fontWeight: FontWeight.w900,
+        color: boldColor ?? _defaultBoldColor(baseStyle?.color),
+      );
+      if (boldText.contains('`')) {
+        spans.addAll(_parseInlineSpans(
+          boldText,
+          baseStyle: style,
+          boldColor: boldColor,
+          pillBgColor: pillBgColor,
+          pillBorderColor: pillBorderColor,
+          pillTextColor: pillTextColor,
+        ));
+      } else {
+        spans.add(TextSpan(text: boldText, style: style));
+      }
     } else if (italicText != null) {
-      spans.add(TextSpan(
-        text: italicText,
-        style: (baseStyle ?? const TextStyle()).copyWith(
-          fontStyle: FontStyle.italic,
-        ),
+      final style = (baseStyle ?? const TextStyle()).copyWith(
+        fontStyle: FontStyle.italic,
+      );
+      if (italicText.contains('`')) {
+        spans.addAll(_parseInlineSpans(
+          italicText,
+          baseStyle: style,
+          boldColor: boldColor,
+          pillBgColor: pillBgColor,
+          pillBorderColor: pillBorderColor,
+          pillTextColor: pillTextColor,
+        ));
+      } else {
+        spans.add(TextSpan(text: italicText, style: style));
+      }
+    } else if (codeText != null) {
+      spans.add(_buildInlinePillSpan(
+        codeText,
+        baseStyle: baseStyle,
+        pillBgColor: pillBgColor,
+        pillBorderColor: pillBorderColor,
+        pillTextColor: pillTextColor,
       ));
     }
     lastIndex = match.end;
   }
 
-  if (lastIndex < clean.length) {
-    spans.add(TextSpan(
-      text: clean.substring(lastIndex),
-      style: baseStyle,
-    ));
+  if (lastIndex < text.length) {
+    final rem = text.substring(lastIndex).replaceAll('`', '');
+    if (rem.isNotEmpty) {
+      spans.add(TextSpan(text: rem, style: baseStyle));
+    }
   }
 
   return spans;
+}
+
+InlineSpan _buildInlinePillSpan(
+  String text, {
+  TextStyle? baseStyle,
+  Color? pillBgColor,
+  Color? pillBorderColor,
+  Color? pillTextColor,
+}) {
+  final baseColor = baseStyle?.color;
+  final isLightTextContext = baseColor != null && baseColor.computeLuminance() < 0.4;
+  final bg = pillBgColor ??
+      (isLightTextContext
+          ? const Color(0xFFE0F2FE)
+          : const Color(0xFF0284C7).withValues(alpha: 0.22));
+  final border = pillBorderColor ??
+      (isLightTextContext
+          ? const Color(0xFF7DD3FC)
+          : const Color(0xFF38BDF8).withValues(alpha: 0.55));
+  final fg = pillTextColor ??
+      (isLightTextContext ? const Color(0xFF0369A1) : const Color(0xFF7DD3FC));
+  final fontSize = ((baseStyle?.fontSize ?? 14.0) - 0.5).clamp(11.0, 20.0);
+
+  return WidgetSpan(
+    alignment: PlaceholderAlignment.middle,
+    child: Container(
+      margin: const EdgeInsets.symmetric(horizontal: 2, vertical: 1),
+      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(6),
+        border: Border.all(color: border, width: 0.9),
+      ),
+      child: Text(
+        text,
+        style: TextStyle(
+          color: fg,
+          fontSize: fontSize,
+          fontWeight: FontWeight.w800,
+          height: 1.2,
+        ),
+      ),
+    ),
+  );
 }
 
 Color _defaultBoldColor(Color? baseColor) {
@@ -235,12 +408,26 @@ Widget buildFormattedText(
   int? maxLines,
   TextOverflow? overflow,
 }) {
-  return Text.rich(
-    TextSpan(children: parseFormattedSpans(raw, baseStyle: style, boldColor: boldColor)),
-    style: style,
-    textAlign: textAlign,
-    maxLines: maxLines,
-    overflow: overflow ?? TextOverflow.clip,
+  return Builder(
+    builder: (context) {
+      final c = EagleColors.of(context);
+      return Text.rich(
+        TextSpan(
+          children: parseFormattedSpans(
+            raw,
+            baseStyle: style,
+            boldColor: boldColor,
+            pillBgColor: c.badgeBg,
+            pillBorderColor: c.badgeBorder,
+            pillTextColor: c.badgeText,
+          ),
+        ),
+        style: style,
+        textAlign: textAlign,
+        maxLines: maxLines,
+        overflow: overflow ?? TextOverflow.clip,
+      );
+    },
   );
 }
 

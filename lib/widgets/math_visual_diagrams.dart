@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../main.dart' show EagleLang;
+import '../theme/eagle_theme.dart';
 import 'eagle_text_formatter.dart';
 
 /// Interactive Reference Cards for Haramaya University MATH 1011: Mathematics for Natural Sciences.
@@ -74,7 +75,6 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
         case 2:
           return _buildCh1L3InferenceRulesCard();
         case 3:
-        default:
           return _buildCh1L4SetOperationsCard();
       }
     } else if (widget.chapterNumber == 2) {
@@ -86,12 +86,11 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
         case 2:
           return _buildCh2L3RealNumbersCompletenessCard();
         case 3:
-        default:
           return _buildCh2L4ComplexNumbersCard();
       }
-    } else if (widget.chapterNumber == 3) {
+    } else if (widget.chapterNumber == 3 && widget.lessonIndex == 0) {
       return _buildCh3FunctionsMasterCard();
-    } else if (widget.chapterNumber == 4) {
+    } else if (widget.chapterNumber == 4 && widget.lessonIndex == 0) {
       return _buildCh4MasterConicComparisonCard();
     }
     return const SizedBox.shrink();
@@ -114,12 +113,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
       {'p': false, 'q': false},
     ];
 
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -130,15 +130,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.2),
+                    color: c.accentCyan.withValues(alpha: 0.16),
                     borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: const Color(0xFF00F0FF)),
+                    border: Border.all(color: c.accentCyan),
                   ),
-                  child: const Text(
+                  child: Text(
                     '📐 MATH 1011 • CH 1 LESSON 1',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: Color(0xFF00F0FF), fontSize: 10, fontWeight: FontWeight.bold),
+                    style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold),
                   ),
                 ),
               ),
@@ -146,7 +146,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Expanded(
                 child: Text(
                   _tr('Interactive Truth Table Matrix', 'Miriitii Gabatee Dhugaa Interaktivi', 'ተስተጋባሪ የእውነት ሠንጠረዥ ማትሪክስ'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -158,7 +158,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               'P fi Q jijjiiruudhaan bu\'aa walqabsiiftota 5n kallattiin daawwadhu:',
               'P እና Qን በመቀያየር የ5ቱን አመክንዮአዊ አያያዦች ውጤት በቀጥታ ይመልከቱ፦',
             ),
-            style: const TextStyle(color: Colors.white70, fontSize: 12),
+            style: TextStyle(color: c.textSecondary, fontSize: 12),
           ),
           const SizedBox(height: 14),
 
@@ -169,21 +169,21 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: Container(
                   padding: const EdgeInsets.all(10),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF1E293B),
+                    color: c.diagramInnerBg,
                     borderRadius: BorderRadius.circular(12),
-                    border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.5)),
+                    border: Border.all(color: c.accentCyan.withValues(alpha: 0.5)),
                   ),
                   child: Column(
                     children: [
-                      const Text('Proposition P', style: TextStyle(color: Color(0xFF38BDF8), fontSize: 12, fontWeight: FontWeight.bold)),
+                      Text('Proposition P', style: TextStyle(color: c.accentCyan, fontSize: 12, fontWeight: FontWeight.bold)),
                       const SizedBox(height: 6),
                       Row(
                         children: [
                           Expanded(
                             child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: _mathP ? const Color(0xFF22C55E) : const Color(0xFF334155),
-                                foregroundColor: _mathP ? Colors.black : Colors.white,
+                                backgroundColor: _mathP ? c.accentSuccess : c.diagramHeaderBg,
+                                foregroundColor: _mathP ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
                                 padding: const EdgeInsets.symmetric(vertical: 6),
                               ),
                               onPressed: () => setState(() => _mathP = true),
@@ -194,8 +194,8 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                           Expanded(
                             child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: !_mathP ? const Color(0xFFEF4444) : const Color(0xFF334155),
-                                foregroundColor: !_mathP ? Colors.white : Colors.white70,
+                                backgroundColor: !_mathP ? c.accentDanger : c.diagramHeaderBg,
+                                foregroundColor: !_mathP ? Colors.white : c.textSecondary,
                                 padding: const EdgeInsets.symmetric(vertical: 6),
                               ),
                               onPressed: () => setState(() => _mathP = false),
@@ -213,21 +213,21 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: Container(
                   padding: const EdgeInsets.all(10),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF1E293B),
+                    color: c.diagramInnerBg,
                     borderRadius: BorderRadius.circular(12),
-                    border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.5)),
+                    border: Border.all(color: c.accentPurple.withValues(alpha: 0.5)),
                   ),
                   child: Column(
                     children: [
-                      const Text('Proposition Q', style: TextStyle(color: Color(0xFFA855F7), fontSize: 12, fontWeight: FontWeight.bold)),
+                      Text('Proposition Q', style: TextStyle(color: c.accentPurple, fontSize: 12, fontWeight: FontWeight.bold)),
                       const SizedBox(height: 6),
                       Row(
                         children: [
                           Expanded(
                             child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: _mathQ ? const Color(0xFF22C55E) : const Color(0xFF334155),
-                                foregroundColor: _mathQ ? Colors.black : Colors.white,
+                                backgroundColor: _mathQ ? c.accentSuccess : c.diagramHeaderBg,
+                                foregroundColor: _mathQ ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
                                 padding: const EdgeInsets.symmetric(vertical: 6),
                               ),
                               onPressed: () => setState(() => _mathQ = true),
@@ -238,8 +238,8 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                           Expanded(
                             child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: !_mathQ ? const Color(0xFFEF4444) : const Color(0xFF334155),
-                                foregroundColor: !_mathQ ? Colors.white : Colors.white70,
+                                backgroundColor: !_mathQ ? c.accentDanger : c.diagramHeaderBg,
+                                foregroundColor: !_mathQ ? Colors.white : c.textSecondary,
                                 padding: const EdgeInsets.symmetric(vertical: 6),
                               ),
                               onPressed: () => setState(() => _mathQ = false),
@@ -273,17 +273,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           // 4-Row Truth Table with highlight
           Text(
             _tr('Full 4-Row Truth Table (Active Row Highlighted):', 'Gabatee Dhugaa Guutuu (Tariin Ammaa Calaqqisa):', 'ሙሉ ባለ 4 ረድፍ የእውነት ሠንጠረዥ (ወቅታዊው ረድፍ አብርቷል)፦'),
-            style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5, fontWeight: FontWeight.bold),
+            style: TextStyle(color: c.accentCyan, fontSize: 11.5, fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 6),
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
             child: Table(
               defaultColumnWidth: const FixedColumnWidth(55),
-              border: TableBorder.all(color: Colors.white24, width: 0.8),
+              border: TableBorder.all(color: c.borderSubtle, width: 0.8),
               children: [
                 TableRow(
-                  decoration: const BoxDecoration(color: Color(0xFF1E293B)),
+                  decoration: BoxDecoration(color: c.diagramInnerBg),
                   children: const [
                     _TableHead('p'),
                     _TableHead('q'),
@@ -306,7 +306,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
 
                   return TableRow(
                     decoration: BoxDecoration(
-                      color: isActive ? const Color(0xFF00F0FF).withValues(alpha: 0.25) : Colors.transparent,
+                      color: isActive ? c.accentCyan.withValues(alpha: 0.2) : Colors.transparent,
                     ),
                     children: [
                       _TableCell(rp ? 'T' : 'F', isHighlight: isActive, isT: rp),
@@ -328,14 +328,14 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFFFBBF24).withValues(alpha: 0.12),
+              color: c.accentGold.withValues(alpha: 0.12),
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFFFBBF24)),
+              border: Border.all(color: c.accentGold),
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Icon(Icons.warning_amber_rounded, color: Color(0xFFFBBF24), size: 18),
+                Icon(Icons.warning_amber_rounded, color: c.accentGoldText, size: 18),
                 const SizedBox(width: 8),
                 Expanded(
                   child: buildFormattedText(
@@ -344,7 +344,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       '**Kiyyoo Qormaata HU:** `p ⇒ q` **Soba kan ta\'u qofa** yoo `p = T` fi `q = F` ta\'e ("Waadaa Cabuu"). Yoo `p = F` ta\'e garuu dhugaa (Vacuously True) dha!',
                       '**የHU ፈተና ወጥመድ፦** `p ⇒ q` **ውሸት የሚሆነው** `p = T` እና `q = F` ሲሆን ብቻ ነው ("የተጣሰ ቃልኪዳን")። `p = F` ሲሆን ግን ያለምንም ቅድመ-ሁኔታ **ሁልጊዜ እውነት (Vacuously True)** ነው!',
                     ),
-                    style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4),
+                    style: TextStyle(color: c.textPrimary, fontSize: 11.5, height: 1.4),
                   ),
                 ),
               ],
@@ -356,14 +356,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildConnectiveChip(String symbol, String name, bool value, String rule) {
+    final c = EagleColors.of(context);
     return Container(
       width: 145,
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: value ? const Color(0xFF4ADE80) : const Color(0xFFF87171),
+          color: value ? c.accentSuccess : c.accentDanger,
           width: 1.2,
         ),
       ),
@@ -373,17 +374,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Text(symbol, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.w900)),
+              Text(symbol, style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.w900)),
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                 decoration: BoxDecoration(
-                  color: value ? const Color(0xFF22C55E).withValues(alpha: 0.25) : const Color(0xFFEF4444).withValues(alpha: 0.25),
+                  color: (value ? c.accentSuccess : c.accentDanger).withValues(alpha: 0.2),
                   borderRadius: BorderRadius.circular(6),
                 ),
                 child: Text(
                   value ? 'T' : 'F',
                   style: TextStyle(
-                    color: value ? const Color(0xFF4ADE80) : const Color(0xFFF87171),
+                    color: value ? c.accentSuccess : c.accentDanger,
                     fontSize: 12,
                     fontWeight: FontWeight.w900,
                   ),
@@ -392,8 +393,8 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             ],
           ),
           const SizedBox(height: 4),
-          Text(name, style: const TextStyle(color: Colors.white70, fontSize: 10.5, fontWeight: FontWeight.bold)),
-          Text(rule, style: const TextStyle(color: Colors.white54, fontSize: 9.5)),
+          Text(name, style: TextStyle(color: c.textSecondary, fontSize: 10.5, fontWeight: FontWeight.bold)),
+          Text(rule, style: TextStyle(color: c.textMuted, fontSize: 9.5)),
         ],
       ),
     );
@@ -403,12 +404,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   // CHAPTER 1 LESSON 2: CONDITIONAL VARIATIONS & DE MORGAN
   // ===========================================================================
   Widget _buildCh1L2ConditionalFormsCard() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -418,17 +420,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF38BDF8).withValues(alpha: 0.2),
+                  color: c.accentCyan.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: const Color(0xFF38BDF8)),
+                  border: Border.all(color: c.accentCyan),
                 ),
-                child: const Text('📐 MATH 1011 • CH 1 LESSON 2', style: TextStyle(color: Color(0xFF38BDF8), fontSize: 10, fontWeight: FontWeight.bold)),
+                child: Text('📐 MATH 1011 • CH 1 LESSON 2', style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   _tr('Conditional Variations & De Morgan', 'Bocawwan Qabiyyee fi Seerota De Morgan', 'የሁኔታዊ አረፍተ-ነገሮች አይነቶች እና የዴ ሞርጋን ህጎች'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -442,7 +444,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('🏛️ 4 Conditional Forms', '🏛️ Bocawwan Qabiyyee 4', '🏛️ 4ቱ የሁኔታ አረፍተ-ነገሮች'))),
                   selected: _mathSelectedLawTab == 'FORMS',
-                  selectedColor: const Color(0xFF38BDF8),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedLawTab == 'FORMS' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedLawTab = 'FORMS'),
                 ),
               ),
@@ -451,7 +459,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('⚡ De Morgan & Laws', '⚡ Seerota De Morgan', '⚡ የዴ ሞርጋን ህጎች'))),
                   selected: _mathSelectedLawTab == 'LAWS',
-                  selectedColor: const Color(0xFFA855F7),
+                  selectedColor: c.accentPurple,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedLawTab == 'LAWS' ? Colors.white : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedLawTab = 'LAWS'),
                 ),
               ),
@@ -460,21 +474,21 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           const SizedBox(height: 14),
 
           if (_mathSelectedLawTab == 'FORMS') ...[
-            _buildFormCard('1. Conditional (Given)', 'p ⇒ q', 'If it rains, then the ground is wet.', const Color(0xFF38BDF8)),
+            _buildFormCard('1. Conditional (Given)', 'p ⇒ q', 'If it rains, then the ground is wet.', c.accentCyan),
             const SizedBox(height: 8),
-            _buildFormCard('2. Converse (Swap)', 'q ⇒ p', 'If the ground is wet, then it rains. (NOT logically equivalent!)', const Color(0xFFFBBF24)),
+            _buildFormCard('2. Converse (Swap)', 'q ⇒ p', 'If the ground is wet, then it rains. (NOT logically equivalent!)', c.accentGoldText),
             const SizedBox(height: 8),
-            _buildFormCard('3. Inverse (Negate Both)', '¬p ⇒ ¬q', 'If it does not rain, the ground is not wet. (Equivalent to Converse!)', const Color(0xFFF87171)),
+            _buildFormCard('3. Inverse (Negate Both)', '¬p ⇒ ¬q', 'If it does not rain, the ground is not wet. (Equivalent to Converse!)', c.accentDanger),
             const SizedBox(height: 8),
-            _buildFormCard('4. Contrapositive (Negate & Swap)', '¬q ⇒ ¬p', 'If the ground is not wet, then it did not rain. (EQUIVALENT to Conditional!)', const Color(0xFF4ADE80)),
+            _buildFormCard('4. Contrapositive (Negate & Swap)', '¬q ⇒ ¬p', 'If the ground is not wet, then it did not rain. (EQUIVALENT to Conditional!)', c.accentSuccess),
             const SizedBox(height: 12),
 
             Container(
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFF4ADE80).withValues(alpha: 0.12),
+                color: c.accentSuccess.withValues(alpha: 0.12),
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: const Color(0xFF4ADE80)),
+                border: Border.all(color: c.accentSuccess),
               ),
               child: buildFormattedText(
                 _tr(
@@ -482,7 +496,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                   '**Qormaataaf Kan Qabamuu Qabu:**\n• `p ⇒ q ≡ ¬q ⇒ ¬p` (Conditional ≡ Contrapositive)\n• `q ⇒ p ≡ ¬p ⇒ ¬q` (Converse ≡ Inverse)\n• Contrapositive kan "(¬p ∧ ¬q) ⇒ r" = **"¬r ⇒ (p ∨ q)"** dha!',
                   '**ለፈተና መያዝ ያለባቸው አቻዎች፦**\n• `p ⇒ q ≡ ¬q ⇒ ¬p` (ኮንዲሽናል እና ኮንትራፖዚቲቭ አቻ ናቸው)\n• `q ⇒ p ≡ ¬p ⇒ ¬q` (ኮንቨርስ እና ኢንቨርስ አቻ ናቸው)\n• የ"(¬p ∧ ¬q) ⇒ r" ኮንትራፖዚቲቭ **"¬r ⇒ (p ∨ q)"** ነው (በዴ ሞርጋን ህግ)!',
                 ),
-                style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4),
+                style: TextStyle(color: c.textPrimary, fontSize: 11.5, height: 1.4),
               ),
             ),
           ] else ...[
@@ -499,10 +513,11 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildFormCard(String title, String formula, String example, Color color) {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(10),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(color: color.withValues(alpha: 0.6)),
       ),
@@ -512,7 +527,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
             decoration: BoxDecoration(
-              color: color.withValues(alpha: 0.2),
+              color: color.withValues(alpha: 0.16),
               borderRadius: BorderRadius.circular(6),
             ),
             child: Text(formula, style: TextStyle(color: color, fontSize: 13, fontWeight: FontWeight.w900)),
@@ -522,9 +537,9 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.bold)),
+                Text(title, style: TextStyle(color: c.textPrimary, fontSize: 12, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 2),
-                Text(example, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+                Text(example, style: TextStyle(color: c.textSecondary, fontSize: 11)),
               ],
             ),
           ),
@@ -534,14 +549,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildLawRow(String title, String formula, String explanation) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Container(
         padding: const EdgeInsets.all(10),
         decoration: BoxDecoration(
-          color: const Color(0xFF1E293B),
+          color: c.diagramInnerBg,
           borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: Colors.white24),
+          border: Border.all(color: c.borderSubtle),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -549,12 +565,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(title, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5, fontWeight: FontWeight.bold)),
-                Text(formula, style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 13, fontWeight: FontWeight.w900)),
+                Flexible(child: Text(title, style: TextStyle(color: c.accentCyan, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                const SizedBox(width: 8),
+                Text(formula, style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.w900)),
               ],
             ),
             const SizedBox(height: 3),
-            Text(explanation, style: const TextStyle(color: Colors.white70, fontSize: 10.5)),
+            Text(explanation, style: TextStyle(color: c.textSecondary, fontSize: 10.5)),
           ],
         ),
       ),
@@ -616,14 +633,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
       },
     };
 
+    final c = EagleColors.of(context);
     final cur = rules[_mathSelectedRule]!;
 
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentPurple.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -633,17 +651,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFA855F7).withValues(alpha: 0.2),
+                  color: c.accentPurple.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: const Color(0xFFA855F7)),
+                  border: Border.all(color: c.accentPurple),
                 ),
-                child: const Text('📐 MATH 1011 • CH 1 LESSON 3', style: TextStyle(color: Color(0xFFA855F7), fontSize: 10, fontWeight: FontWeight.bold)),
+                child: Text('📐 MATH 1011 • CH 1 LESSON 3', style: TextStyle(color: c.accentPurple, fontSize: 10, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   _tr('Inference Rules & Quantifiers', 'Seerota Murtii fi Lakkoofsistoota', 'የውሳኔ ህጎች እና መለኪያዎች (∀, ∃)'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -656,7 +674,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('🏛️ 6 Rules of Inference', '🏛️ Seerota Murtii 6', '🏛️ 6ቱ የውሳኔ ህጎች'))),
                   selected: _mathSelectedInferenceTab == 'RULES',
-                  selectedColor: const Color(0xFFA855F7),
+                  selectedColor: c.accentPurple,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedInferenceTab == 'RULES' ? Colors.white : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedInferenceTab = 'RULES'),
                 ),
               ),
@@ -665,7 +689,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('🌌 Quantifiers (∀, ∃)', '🌌 Lakkoofsistoota (∀, ∃)', '🌌 ኳንቲፋየሮች (∀, ∃)'))),
                   selected: _mathSelectedInferenceTab == 'QUANT',
-                  selectedColor: const Color(0xFF38BDF8),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedInferenceTab == 'QUANT' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedInferenceTab = 'QUANT'),
                 ),
               ),
@@ -682,10 +712,10 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                   return Padding(
                     padding: const EdgeInsets.only(right: 6),
                     child: ChoiceChip(
-                      label: Text(k, style: TextStyle(color: isSel ? Colors.black : Colors.white, fontWeight: FontWeight.bold)),
+                      label: Text(k, style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontWeight: FontWeight.bold)),
                       selected: isSel,
-                      selectedColor: const Color(0xFF00F0FF),
-                      backgroundColor: const Color(0xFF1E293B),
+                      selectedColor: c.accentCyan,
+                      backgroundColor: c.diagramInnerBg,
                       onSelected: (_) => setState(() => _mathSelectedRule = k),
                     ),
                   );
@@ -697,21 +727,21 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: const Color(0xFF1E293B),
+                color: c.diagramInnerBg,
                 borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.5)),
+                border: Border.all(color: c.accentCyan.withValues(alpha: 0.5)),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(cur['name']!, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13.5, fontWeight: FontWeight.bold)),
+                  Text(cur['name']!, style: TextStyle(color: c.accentCyan, fontSize: 13.5, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 8),
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                     decoration: BoxDecoration(
-                      color: const Color(0xFF0F172A),
+                      color: c.diagramCardBg,
                       borderRadius: BorderRadius.circular(8),
-                      border: Border.all(color: Colors.white24),
+                      border: Border.all(color: c.borderSubtle),
                     ),
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
@@ -719,27 +749,27 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                         Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(cur['p1']!, style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold)),
+                            Text(cur['p1']!, style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.bold)),
                             if (cur['p2'] != '—')
-                              Text(cur['p2']!, style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold)),
-                            Container(width: 80, height: 1.5, color: Colors.white54, margin: const EdgeInsets.symmetric(vertical: 4)),
-                            Text(cur['c']!, style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 15, fontWeight: FontWeight.w900)),
+                              Text(cur['p2']!, style: TextStyle(color: c.textPrimary, fontSize: 14, fontWeight: FontWeight.bold)),
+                            Container(width: 80, height: 1.5, color: c.textMuted, margin: const EdgeInsets.symmetric(vertical: 4)),
+                            Text(cur['c']!, style: TextStyle(color: c.accentSuccess, fontSize: 15, fontWeight: FontWeight.w900)),
                           ],
                         ),
                       ],
                     ),
                   ),
                   const SizedBox(height: 8),
-                  Text(cur['exp']!, style: const TextStyle(color: Colors.white70, fontSize: 11.5)),
+                  Text(cur['exp']!, style: TextStyle(color: c.textSecondary, fontSize: 11.5)),
                   const SizedBox(height: 6),
                   Container(
                     padding: const EdgeInsets.all(8),
                     decoration: BoxDecoration(
-                      color: const Color(0xFFEF4444).withValues(alpha: 0.15),
+                      color: c.accentDanger.withValues(alpha: 0.14),
                       borderRadius: BorderRadius.circular(8),
-                      border: Border.all(color: const Color(0xFFEF4444)),
+                      border: Border.all(color: c.accentDanger),
                     ),
-                    child: Text('⚠️ Fallacy Trap: ${cur['fallacy']}', style: const TextStyle(color: Color(0xFFFCA5A5), fontSize: 11)),
+                    child: Text('⚠️ Fallacy Trap: ${cur['fallacy']}', style: TextStyle(color: c.accentDanger, fontSize: 11, fontWeight: FontWeight.w600)),
                   ),
                 ],
               ),
@@ -760,13 +790,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Container(
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFFFBBF24).withValues(alpha: 0.15),
+                color: c.accentGold.withValues(alpha: 0.14),
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: const Color(0xFFFBBF24)),
+                border: Border.all(color: c.accentGold),
               ),
-              child: const Text(
+              child: Text(
                 '⚠️ Order Trap: ∀x ∃y P(x, y) is NOT equivalent to ∃y ∀x P(x, y)!\nExample: "Everyone loves someone" ≠ "There is someone whom everyone loves".',
-                style: TextStyle(color: Color(0xFFFDE68A), fontSize: 11.5, height: 1.4),
+                style: TextStyle(color: c.accentGoldText, fontSize: 11.5, height: 1.4, fontWeight: FontWeight.w600),
               ),
             ),
           ],
@@ -776,12 +806,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildQuantCard(String title, String formula, String example) {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(10),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.5)),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.5)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -789,12 +820,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Text(title, style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.bold)),
-              Text(formula, style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.w900)),
+              Flexible(child: Text(title, style: TextStyle(color: c.textPrimary, fontSize: 12, fontWeight: FontWeight.bold))),
+              const SizedBox(width: 8),
+              Text(formula, style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.w900)),
             ],
           ),
           const SizedBox(height: 4),
-          Text(example, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+          Text(example, style: TextStyle(color: c.textSecondary, fontSize: 11)),
         ],
       ),
     );
@@ -813,6 +845,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
       'COMPLEMENT': {'name': 'A\' (Complement in U)', 'result': '{5, 6, 7, 8}', 'desc': 'Elements in universe U that are NOT in A.'},
     };
 
+    final c = EagleColors.of(context);
     final cur = ops[_mathSelectedSetOp]!;
     final totalSubsets = 1 << _mathPowerSetN; // 2^n
     final properSubsets = totalSubsets - 1;
@@ -821,9 +854,9 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF10B981).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentSuccess.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -833,17 +866,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF10B981).withValues(alpha: 0.2),
+                  color: c.accentSuccess.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: const Color(0xFF10B981)),
+                  border: Border.all(color: c.accentSuccess),
                 ),
-                child: const Text('📐 MATH 1011 • CH 1 LESSON 4', style: TextStyle(color: Color(0xFF10B981), fontSize: 10, fontWeight: FontWeight.bold)),
+                child: Text('📐 MATH 1011 • CH 1 LESSON 4', style: TextStyle(color: c.accentSuccess, fontSize: 10, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   _tr('Set Operations & Power Set 2ⁿ', 'Hojiiwwan Tuutaa fi Tuuta Aangoo 2ⁿ', 'የሴት ስሌቶች እና ፓወር ሴት 2ⁿ'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -852,12 +885,12 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(8),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(8),
             ),
-            child: const Text(
+            child: Text(
               'Universe U = {1, 2, 3, 4, 5, 6, 7, 8}  |  A = {1, 2, 3, 4}  |  B = {3, 4, 5, 6}',
-              style: TextStyle(color: Color(0xFF00F0FF), fontSize: 11, fontWeight: FontWeight.bold),
+              style: TextStyle(color: c.accentCyan, fontSize: 11, fontWeight: FontWeight.bold),
             ),
           ),
           const SizedBox(height: 10),
@@ -871,10 +904,10 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 return Padding(
                   padding: const EdgeInsets.only(right: 6),
                   child: ChoiceChip(
-                    label: Text(ops[k]!['name']!.split(' ')[0], style: TextStyle(color: isSel ? Colors.black : Colors.white, fontWeight: FontWeight.bold)),
+                    label: Text(ops[k]!['name']!.split(' ')[0], style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontWeight: FontWeight.bold)),
                     selected: isSel,
-                    selectedColor: const Color(0xFF10B981),
-                    backgroundColor: const Color(0xFF1E293B),
+                    selectedColor: c.accentSuccess,
+                    backgroundColor: c.diagramInnerBg,
                     onSelected: (_) => setState(() => _mathSelectedSetOp = k),
                   ),
                 );
@@ -886,9 +919,9 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFF10B981).withValues(alpha: 0.5)),
+              border: Border.all(color: c.accentSuccess.withValues(alpha: 0.5)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -896,23 +929,23 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text(cur['name']!, style: const TextStyle(color: Color(0xFF10B981), fontSize: 13, fontWeight: FontWeight.bold)),
-                    Text(cur['result']!, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 14, fontWeight: FontWeight.w900)),
+                    Text(cur['name']!, style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.bold)),
+                    Text(cur['result']!, style: TextStyle(color: c.accentCyan, fontSize: 14, fontWeight: FontWeight.w900)),
                   ],
                 ),
                 const SizedBox(height: 4),
-                Text(cur['desc']!, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+                Text(cur['desc']!, style: TextStyle(color: c.textSecondary, fontSize: 11)),
               ],
             ),
           ),
           const SizedBox(height: 14),
 
           // Power Set 2^n Calculator
-          Text(_tr('Power Set Formula Calculator:', 'Herreega Tuuta Aangoo (Power Set):', 'የፓወር ሴት ቀመር አስሊ፦'), style: const TextStyle(color: Color(0xFFFBBF24), fontSize: 12, fontWeight: FontWeight.bold)),
+          Text(_tr('Power Set Formula Calculator:', 'Herreega Tuuta Aangoo (Power Set):', 'የፓወር ሴት ቀመር አስሊ፦'), style: TextStyle(color: c.accentGoldText, fontSize: 12, fontWeight: FontWeight.bold)),
           const SizedBox(height: 6),
           Row(
             children: [
-              Text('Number of elements n: $_mathPowerSetN', style: const TextStyle(color: Colors.white, fontSize: 12)),
+              Text('Number of elements n: $_mathPowerSetN', style: TextStyle(color: c.textPrimary, fontSize: 12)),
               const Spacer(),
               ...[1, 2, 3, 4, 5].map((n) {
                 final isSel = _mathPowerSetN == n;
@@ -923,10 +956,11 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                     child: Container(
                       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                       decoration: BoxDecoration(
-                        color: isSel ? const Color(0xFFFBBF24) : const Color(0xFF1E293B),
+                        color: isSel ? c.accentGold : c.diagramInnerBg,
                         borderRadius: BorderRadius.circular(6),
+                        border: Border.all(color: isSel ? c.accentGold : c.borderSubtle),
                       ),
-                      child: Text('$n', style: TextStyle(color: isSel ? Colors.black : Colors.white, fontWeight: FontWeight.bold, fontSize: 11)),
+                      child: Text('$n', style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontWeight: FontWeight.bold, fontSize: 11)),
                     ),
                   ),
                 );
@@ -937,15 +971,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(10),
             ),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _buildPowerStat('Total Subsets 2ⁿ', '$totalSubsets', const Color(0xFF00F0FF)),
-                _buildPowerStat('Proper (2ⁿ - 1)', '$properSubsets', const Color(0xFF4ADE80)),
-                _buildPowerStat('Non-Empty (2ⁿ - 2)', '$nonEmptyProper', const Color(0xFFFBBF24)),
+                _buildPowerStat('Total Subsets 2ⁿ', '$totalSubsets', c.accentCyan),
+                _buildPowerStat('Proper (2ⁿ - 1)', '$properSubsets', c.accentSuccess),
+                _buildPowerStat('Non-Empty (2ⁿ - 2)', '$nonEmptyProper', c.accentGoldText),
               ],
             ),
           ),
@@ -955,11 +989,12 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildPowerStat(String label, String value, Color color) {
+    final c = EagleColors.of(context);
     return Column(
       children: [
         Text(value, style: TextStyle(color: color, fontSize: 16, fontWeight: FontWeight.w900)),
         const SizedBox(height: 2),
-        Text(label, style: const TextStyle(color: Colors.white70, fontSize: 10)),
+        Text(label, style: TextStyle(color: c.textSecondary, fontSize: 10)),
       ],
     );
   }
@@ -978,14 +1013,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
       'COMPLEX': {'sym': 'ℂ', 'name': 'Complex Numbers', 'ex': '{a + bi : a, b ∈ ℝ, i² = -1}', 'desc': 'Algebraically closed field.'},
     };
 
+    final c = EagleColors.of(context);
     final cur = sets[_mathSelectedNumberSet]!;
 
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -996,15 +1032,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF00F0FF).withValues(alpha: 0.2),
+                    color: c.accentCyan.withValues(alpha: 0.16),
                     borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: const Color(0xFF00F0FF)),
+                    border: Border.all(color: c.accentCyan),
                   ),
-                  child: const Text(
+                  child: Text(
                     '📐 MATH 1011 • CH 2 LESSON 1',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: Color(0xFF00F0FF), fontSize: 10, fontWeight: FontWeight.bold),
+                    style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold),
                   ),
                 ),
               ),
@@ -1012,7 +1048,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Expanded(
                 child: Text(
                   _tr('Real Number Hierarchy & GCF / LCM', 'Sadarkaa Lakkoofsotaa fi GCF / LCM', 'የቁጥሮች ደረጃ እና GCF / LCM ቀመር'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -1023,13 +1059,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 12),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(10),
             ),
-            child: const Center(
+            child: Center(
               child: Text(
                 'ℕ ⊂ 𝕎 ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ',
-                style: TextStyle(color: Color(0xFF00F0FF), fontSize: 16, fontWeight: FontWeight.w900, letterSpacing: 2),
+                style: TextStyle(color: c.accentCyan, fontSize: 16, fontWeight: FontWeight.w900, letterSpacing: 2),
               ),
             ),
           ),
@@ -1044,10 +1080,10 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 return Padding(
                   padding: const EdgeInsets.only(right: 6),
                   child: ChoiceChip(
-                    label: Text(sets[k]!['sym']!, style: TextStyle(color: isSel ? Colors.black : Colors.white, fontWeight: FontWeight.w900)),
+                    label: Text(sets[k]!['sym']!, style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontWeight: FontWeight.w900)),
                     selected: isSel,
-                    selectedColor: const Color(0xFF00F0FF),
-                    backgroundColor: const Color(0xFF1E293B),
+                    selectedColor: c.accentCyan,
+                    backgroundColor: c.diagramInnerBg,
                     onSelected: (_) => setState(() => _mathSelectedNumberSet = k),
                   ),
                 );
@@ -1059,9 +1095,9 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.5)),
+              border: Border.all(color: c.accentCyan.withValues(alpha: 0.5)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -1071,7 +1107,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                     Expanded(
                       child: Text(
                         '${cur['sym']} — ${cur['name']}',
-                        style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.bold),
+                        style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold),
                       ),
                     ),
                     const SizedBox(width: 8),
@@ -1079,13 +1115,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       child: Text(
                         cur['ex']!,
                         textAlign: TextAlign.end,
-                        style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 12, fontWeight: FontWeight.bold),
+                        style: TextStyle(color: c.accentSuccess, fontSize: 12, fontWeight: FontWeight.bold),
                       ),
                     ),
                   ],
                 ),
                 const SizedBox(height: 6),
-                Text(cur['desc']!, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+                Text(cur['desc']!, style: TextStyle(color: c.textSecondary, fontSize: 11)),
               ],
             ),
           ),
@@ -1095,21 +1131,21 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFFFBBF24).withValues(alpha: 0.12),
+              color: c.accentGold.withValues(alpha: 0.12),
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFFFBBF24)),
+              border: Border.all(color: c.accentGold),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Row(
+                Row(
                   children: [
-                    Icon(Icons.stars_rounded, color: Color(0xFFFBBF24), size: 16),
-                    SizedBox(width: 6),
+                    Icon(Icons.stars_rounded, color: c.accentGoldText, size: 16),
+                    const SizedBox(width: 6),
                     Expanded(
                       child: Text(
                         'GCF & LCM Master Relationship:',
-                        style: TextStyle(color: Color(0xFFFBBF24), fontSize: 12, fontWeight: FontWeight.bold),
+                        style: TextStyle(color: c.accentGoldText, fontSize: 12, fontWeight: FontWeight.bold),
                       ),
                     ),
                   ],
@@ -1117,7 +1153,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 const SizedBox(height: 4),
                 buildFormattedText(
                   '**GCF(a, b) × LCM(a, b) = a × b**\nExample: for `a = 12` and `b = 18`:\n`GCF(12, 18) = 6` and `LCM(12, 18) = 36`\nCheck: `6 × 36 = 216 = 12 × 18`!',
-                  style: const TextStyle(color: Colors.white, fontSize: 11, height: 1.4),
+                  style: TextStyle(color: c.textPrimary, fontSize: 11, height: 1.4),
                 ),
               ],
             ),
@@ -1131,12 +1167,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   // CHAPTER 2 LESSON 2: REPEATING DECIMALS TO FRACTIONS
   // ===========================================================================
   Widget _buildCh2L2IntegersAndDecimalsCard() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1146,17 +1183,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF38BDF8).withValues(alpha: 0.2),
+                  color: c.accentCyan.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: const Color(0xFF38BDF8)),
+                  border: Border.all(color: c.accentCyan),
                 ),
-                child: const Text('📐 MATH 1011 • CH 2 LESSON 2', style: TextStyle(color: Color(0xFF38BDF8), fontSize: 10, fontWeight: FontWeight.bold)),
+                child: Text('📐 MATH 1011 • CH 2 LESSON 2', style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   _tr('Repeating Decimals to Fractions', 'Dasmoolii Irra-deddeebi\'aa gara Firaakshiniitti', 'ተደጋጋሚ አስርዮሾችን ወደ ክፍልፋይ መቀየር'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -1169,7 +1206,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: const Center(child: Text('0.7̄ (Pure)')),
                   selected: _mathSelectedDecimalExample == 'PURE',
-                  selectedColor: const Color(0xFF38BDF8),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedDecimalExample == 'PURE' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedDecimalExample = 'PURE'),
                 ),
               ),
@@ -1178,7 +1221,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: const Center(child: Text('0.23̄ (Mixed)')),
                   selected: _mathSelectedDecimalExample == 'MIXED',
-                  selectedColor: const Color(0xFF4ADE80),
+                  selectedColor: c.accentSuccess,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedDecimalExample == 'MIXED' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedDecimalExample = 'MIXED'),
                 ),
               ),
@@ -1187,7 +1236,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: const Center(child: Text('0.25̄ (Two Digits)')),
                   selected: _mathSelectedDecimalExample == 'PERIODIC',
-                  selectedColor: const Color(0xFFA855F7),
+                  selectedColor: c.accentPurple,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedDecimalExample == 'PERIODIC' ? Colors.white : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedDecimalExample = 'PERIODIC'),
                 ),
               ),
@@ -1227,13 +1282,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFF10B981).withValues(alpha: 0.15),
+              color: c.accentSuccess.withValues(alpha: 0.12),
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFF10B981)),
+              border: Border.all(color: c.accentSuccess),
             ),
-            child: const Text(
+            child: Text(
               '💡 HU Golden Rule: Every terminating decimal (0.25 = 1/4) and every repeating decimal (0.3̄ = 1/3) is ALWAYS RATIONAL (ℚ). Non-terminating, non-repeating decimals (√2, π) are IRRATIONAL (ℚ\').',
-              style: TextStyle(color: Color(0xFF6EE7B7), fontSize: 11, height: 1.4),
+              style: TextStyle(color: c.accentSuccess, fontSize: 11, height: 1.4, fontWeight: FontWeight.w600),
             ),
           ),
         ],
@@ -1242,30 +1297,31 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildDecimalDerivation(String title, String s1, String s2, String s3, String res, String tip) {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.white24),
+        border: Border.all(color: c.borderSubtle),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.bold)),
+          Text(title, style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold)),
           const SizedBox(height: 6),
-          Text('• Step 1: $s1', style: const TextStyle(color: Colors.white, fontSize: 11.5)),
-          Text('• Step 2: $s2', style: const TextStyle(color: Colors.white, fontSize: 11.5)),
-          Text('• Step 3: $s3', style: const TextStyle(color: Colors.white, fontSize: 11.5)),
+          Text('• Step 1: $s1', style: TextStyle(color: c.textPrimary, fontSize: 11.5)),
+          Text('• Step 2: $s2', style: TextStyle(color: c.textPrimary, fontSize: 11.5)),
+          Text('• Step 3: $s3', style: TextStyle(color: c.textPrimary, fontSize: 11.5)),
           const SizedBox(height: 4),
           Row(
             children: [
-              const Text('• Result: ', style: TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.bold)),
-              Text(res, style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 15, fontWeight: FontWeight.w900)),
+              Text('• Result: ', style: TextStyle(color: c.textPrimary, fontSize: 12, fontWeight: FontWeight.bold)),
+              Text(res, style: TextStyle(color: c.accentSuccess, fontSize: 15, fontWeight: FontWeight.w900)),
             ],
           ),
           const SizedBox(height: 6),
-          Text('📌 $tip', style: const TextStyle(color: Color(0xFFFDE68A), fontSize: 11)),
+          Text('📌 $tip', style: TextStyle(color: c.accentGoldText, fontSize: 11, fontWeight: FontWeight.w600)),
         ],
       ),
     );
@@ -1275,12 +1331,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   // CHAPTER 2 LESSON 3: REAL COMPLETENESS, lub & glb
   // ===========================================================================
   Widget _buildCh2L3RealNumbersCompletenessCard() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentPurple.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1290,17 +1347,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFA855F7).withValues(alpha: 0.2),
+                  color: c.accentPurple.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: const Color(0xFFA855F7)),
+                  border: Border.all(color: c.accentPurple),
                 ),
-                child: const Text('📐 MATH 1011 • CH 2 LESSON 3', style: TextStyle(color: Color(0xFFA855F7), fontSize: 10, fontWeight: FontWeight.bold)),
+                child: Text('📐 MATH 1011 • CH 2 LESSON 3', style: TextStyle(color: c.accentPurple, fontSize: 10, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   _tr('Completeness: lub (Sup) & glb (Inf)', 'Guutummaa ℝ: lub fi glb', 'የℝ ሙሉነት፦ lub እና glb'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -1310,18 +1367,18 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.5)),
+              border: Border.all(color: c.accentPurple.withValues(alpha: 0.5)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('The Completeness Axiom of ℝ:', style: TextStyle(color: Color(0xFF00F0FF), fontSize: 12.5, fontWeight: FontWeight.bold)),
+                Text('The Completeness Axiom of ℝ:', style: TextStyle(color: c.accentCyan, fontSize: 12.5, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 4),
-                const Text(
+                Text(
                   'Every non-empty subset S of ℝ that is bounded above has a LEAST UPPER BOUND (lub / Sup) in ℝ. Every non-empty subset bounded below has a GREATEST LOWER BOUND (glb / Inf) in ℝ.',
-                  style: TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.4),
+                  style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.4),
                 ),
               ],
             ),
@@ -1332,16 +1389,16 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B),
+              color: c.diagramInnerBg,
               borderRadius: BorderRadius.circular(10),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('Concrete Example: Set S = (0, 1]', style: TextStyle(color: Color(0xFF4ADE80), fontSize: 13, fontWeight: FontWeight.bold)),
+                Text('Concrete Example: Set S = (0, 1]', style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 4),
-                const Text('• Upper bounds: [1, ∞)  ⇒  lub(S) = 1 (1 ∈ S, so Maximum is 1)', style: TextStyle(color: Colors.white, fontSize: 11.5)),
-                const Text('• Lower bounds: (-∞, 0] ⇒  glb(S) = 0 (0 ∉ S, so S has NO Minimum!)', style: TextStyle(color: Colors.white, fontSize: 11.5)),
+                Text('• Upper bounds: [1, ∞)  ⇒  lub(S) = 1 (1 ∈ S, so Maximum is 1)', style: TextStyle(color: c.textPrimary, fontSize: 11.5)),
+                Text('• Lower bounds: (-∞, 0] ⇒  glb(S) = 0 (0 ∉ S, so S has NO Minimum!)', style: TextStyle(color: c.textPrimary, fontSize: 11.5)),
               ],
             ),
           ),
@@ -1350,13 +1407,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: const Color(0xFFEF4444).withValues(alpha: 0.15),
+              color: c.accentDanger.withValues(alpha: 0.14),
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xFFEF4444)),
+              border: Border.all(color: c.accentDanger),
             ),
-            child: const Text(
+            child: Text(
               '⚠️ Critical HU Midterm Trap:\n1. Does lub(S) have to be an element of S? NO! For (0, 1), lub is 1, which is NOT in S.\n2. Do rational numbers ℚ have Completeness? NO! S = {x ∈ ℚ : x² < 2} is bounded in ℚ, but has NO lub in ℚ because √2 is irrational!',
-              style: TextStyle(color: Color(0xFFFCA5A5), fontSize: 11, height: 1.4),
+              style: TextStyle(color: c.accentDanger, fontSize: 11, height: 1.4, fontWeight: FontWeight.w600),
             ),
           ),
         ],
@@ -1368,12 +1425,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   // CHAPTER 2 LESSON 4: COMPLEX NUMBERS, POLAR FORM & DE MOIVRE
   // ===========================================================================
   Widget _buildCh2L4ComplexNumbersCard() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF4ADE80).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentSuccess.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1383,17 +1441,17 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF4ADE80).withValues(alpha: 0.2),
+                  color: c.accentSuccess.withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: const Color(0xFF4ADE80)),
+                  border: Border.all(color: c.accentSuccess),
                 ),
-                child: const Text('📐 MATH 1011 • CH 2 LESSON 4', style: TextStyle(color: Color(0xFF4ADE80), fontSize: 10, fontWeight: FontWeight.bold)),
+                child: Text('📐 MATH 1011 • CH 2 LESSON 4', style: TextStyle(color: c.accentSuccess, fontSize: 10, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   _tr('Complex Numbers (ℂ) & De Moivre', 'Lakkoofsota Wal-xaxaa (ℂ) fi De Moivre', 'የኮምፕሌክስ ቁጥሮች እና የዴ ሞአቭር ቀመር'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -1406,7 +1464,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: const Center(child: Text('Algebraic Form')),
                   selected: _mathSelectedComplexTopic == 'ALGEBRA',
-                  selectedColor: const Color(0xFF00F0FF),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedComplexTopic == 'ALGEBRA' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedComplexTopic = 'ALGEBRA'),
                 ),
               ),
@@ -1415,7 +1479,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: const Center(child: Text('Polar Form (r, θ)')),
                   selected: _mathSelectedComplexTopic == 'POLAR',
-                  selectedColor: const Color(0xFF4ADE80),
+                  selectedColor: c.accentSuccess,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedComplexTopic == 'POLAR' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedComplexTopic = 'POLAR'),
                 ),
               ),
@@ -1424,7 +1494,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: const Center(child: Text('De Moivre / Roots')),
                   selected: _mathSelectedComplexTopic == 'DEMOIVRE',
-                  selectedColor: const Color(0xFFA855F7),
+                  selectedColor: c.accentPurple,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedComplexTopic == 'DEMOIVRE' ? Colors.white : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedComplexTopic = 'DEMOIVRE'),
                 ),
               ),
@@ -1445,19 +1521,19 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: const Color(0xFF1E293B),
+                color: c.diagramInnerBg,
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: const Color(0xFFA855F7)),
+                border: Border.all(color: c.accentPurple),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('De Moivre\'s Theorem for Powers:', style: TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.bold)),
+                  Text('De Moivre\'s Theorem for Powers:', style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 4),
-                  const Text('[r(cos θ + i sin θ)]ⁿ = rⁿ [cos(nθ) + i sin(nθ)]', style: TextStyle(color: Color(0xFF4ADE80), fontSize: 14, fontWeight: FontWeight.w900)),
+                  Text('[r(cos θ + i sin θ)]ⁿ = rⁿ [cos(nθ) + i sin(nθ)]', style: TextStyle(color: c.accentSuccess, fontSize: 14, fontWeight: FontWeight.w900)),
                   const SizedBox(height: 8),
-                  const Text('HU Exam Problem: Calculate (1 + i)⁸:', style: TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.bold)),
-                  const Text('• r = √(1² + 1²) = √2, θ = π/4\n• (1 + i)⁸ = (√2)⁸ [cos(8 · π/4) + i sin(8 · π/4)]\n• = 16 [cos(2π) + i sin(2π)] = 16(1 + 0) = 16!', style: TextStyle(color: Color(0xFFFDE68A), fontSize: 11.5, height: 1.4)),
+                  Text('HU Exam Problem: Calculate (1 + i)⁸:', style: TextStyle(color: c.textPrimary, fontSize: 12, fontWeight: FontWeight.bold)),
+                  Text('• r = √(1² + 1²) = √2, θ = π/4\n• (1 + i)⁸ = (√2)⁸ [cos(8 · π/4) + i sin(8 · π/4)]\n• = 16 [cos(2π) + i sin(2π)] = 16(1 + 0) = 16!', style: TextStyle(color: c.accentGoldText, fontSize: 11.5, height: 1.4, fontWeight: FontWeight.w600)),
                 ],
               ),
             ),
@@ -1465,13 +1541,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Container(
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFF0F172A),
+                color: c.diagramCardBg,
                 borderRadius: BorderRadius.circular(8),
-                border: Border.all(color: Colors.white24),
+                border: Border.all(color: c.borderSubtle),
               ),
-              child: const Text(
+              child: Text(
                 'nth Roots of z Formula:\nwₖ = r^(1/n) [cos((θ + 2kπ)/n) + i sin((θ + 2kπ)/n)]\nfor k = 0, 1, 2, ..., n-1 (yields exactly n distinct roots).',
-                style: TextStyle(color: Colors.white70, fontSize: 11, height: 1.4),
+                style: TextStyle(color: c.textSecondary, fontSize: 11, height: 1.4),
               ),
             ),
           ],
@@ -1481,14 +1557,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildComplexFact(String title, String formula, String desc) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Container(
         padding: const EdgeInsets.all(10),
         decoration: BoxDecoration(
-          color: const Color(0xFF1E293B),
+          color: c.diagramInnerBg,
           borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: Colors.white24),
+          border: Border.all(color: c.borderSubtle),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1496,20 +1573,20 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Row(
               children: [
                 Expanded(
-                  child: Text(title, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 12, fontWeight: FontWeight.bold)),
+                  child: Text(title, style: TextStyle(color: c.accentCyan, fontSize: 12, fontWeight: FontWeight.bold)),
                 ),
                 const SizedBox(width: 8),
                 Flexible(
                   child: Text(
                     formula,
                     textAlign: TextAlign.end,
-                    style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 13, fontWeight: FontWeight.w900),
+                    style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.w900),
                   ),
                 ),
               ],
             ),
             const SizedBox(height: 4),
-            Text(desc, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+            Text(desc, style: TextStyle(color: c.textSecondary, fontSize: 11)),
           ],
         ),
       ),
@@ -1520,12 +1597,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   // CHAPTER 3: FUNCTIONS — RATIONAL ASYMPTOTES & CHEAT SHEET
   // ===========================================================================
   Widget _buildCh3FunctionsMasterCard() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1536,15 +1614,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF38BDF8).withValues(alpha: 0.2),
+                    color: c.accentCyan.withValues(alpha: 0.16),
                     borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: const Color(0xFF38BDF8)),
+                    border: Border.all(color: c.accentCyan),
                   ),
-                  child: const Text(
+                  child: Text(
                     '📐 MATH 1011 • CH 3: FUNCTIONS',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: Color(0xFF38BDF8), fontSize: 10, fontWeight: FontWeight.bold),
+                    style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold),
                   ),
                 ),
               ),
@@ -1552,7 +1630,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Expanded(
                 child: Text(
                   _tr('Rational Asymptotes & Cheat Sheet', 'Asimptootota Raashinaalii fi Qabxiiwwan', 'የራሽናል አሲምፕቶቶች እና የማጠቃለያ ሠንጠረዥ'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -1566,7 +1644,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('📊 Asymptotes & Holes', '📊 Asimptootota & Boolla', '📊 አሲምፕቶቶች እና ቀዳዳዎች'))),
                   selected: _mathSelectedCh3Tab == 'ASYMPTOTES',
-                  selectedColor: const Color(0xFF38BDF8),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedCh3Tab == 'ASYMPTOTES' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedCh3Tab = 'ASYMPTOTES'),
                 ),
               ),
@@ -1575,7 +1659,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('⚡ Hyperbolic & Log Sheet', '⚡ Waraqaa Qabxii', '⚡ የሃይፐርቦሊክ እና ሎግ ማጠቃለያ'))),
                   selected: _mathSelectedCh3Tab == 'CHEATSHEET',
-                  selectedColor: const Color(0xFFA855F7),
+                  selectedColor: c.accentPurple,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedCh3Tab == 'CHEATSHEET' ? Colors.white : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedCh3Tab = 'CHEATSHEET'),
                 ),
               ),
@@ -1584,7 +1674,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           const SizedBox(height: 14),
 
           if (_mathSelectedCh3Tab == 'ASYMPTOTES') ...[
-            Text(_tr('Select a Function to Analyze:', 'Faankishinii Qoramu Filadhu:', 'የሚተነተነውን ፈንክሽን ይምረጡ፦'), style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5, fontWeight: FontWeight.bold)),
+            Text(_tr('Select a Function to Analyze:', 'Faankishinii Qoramu Filadhu:', 'የሚተነተነውን ፈንክሽን ይምረጡ፦'), style: TextStyle(color: c.accentCyan, fontSize: 11.5, fontWeight: FontWeight.bold)),
             const SizedBox(height: 8),
             SingleChildScrollView(
               scrollDirection: Axis.horizontal,
@@ -1606,14 +1696,14 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: const Color(0xFF1E293B),
+                color: c.diagramInnerBg,
                 borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: Colors.white24),
+                border: Border.all(color: c.borderSubtle),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('Master Asymptote Determination Rules for f(x) = P(x) / Q(x):', style: TextStyle(color: Color(0xFFFBBF24), fontSize: 12, fontWeight: FontWeight.bold)),
+                  Text('Master Asymptote Determination Rules for f(x) = P(x) / Q(x):', style: TextStyle(color: c.accentGoldText, fontSize: 12, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 6),
                   _buildRuleLine('Vertical Asymptotes (VA)', 'Zeros of Q(x) after cancelling common factors with P(x).'),
                   _buildRuleLine('Holes (Removable)', 'Common zeros of both P(x) and Q(x) that cancel out.'),
@@ -1632,21 +1722,39 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                   ChoiceChip(
                     label: const Text('Hyperbolic Functions'),
                     selected: _mathSelectedCheatSheetSection == 'HYPERBOLIC',
-                    selectedColor: const Color(0xFFA855F7),
+                    selectedColor: c.accentPurple,
+                    backgroundColor: c.diagramInnerBg,
+                    labelStyle: TextStyle(
+                      color: _mathSelectedCheatSheetSection == 'HYPERBOLIC' ? Colors.white : c.textPrimary,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 11.5,
+                    ),
                     onSelected: (_) => setState(() => _mathSelectedCheatSheetSection = 'HYPERBOLIC'),
                   ),
                   const SizedBox(width: 8),
                   ChoiceChip(
                     label: const Text('Logarithms & Exponentials'),
                     selected: _mathSelectedCheatSheetSection == 'LOG_EXP',
-                    selectedColor: const Color(0xFF38BDF8),
+                    selectedColor: c.accentCyan,
+                    backgroundColor: c.diagramInnerBg,
+                    labelStyle: TextStyle(
+                      color: _mathSelectedCheatSheetSection == 'LOG_EXP' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 11.5,
+                    ),
                     onSelected: (_) => setState(() => _mathSelectedCheatSheetSection = 'LOG_EXP'),
                   ),
                   const SizedBox(width: 8),
                   ChoiceChip(
                     label: const Text('Polynomial Theorems'),
                     selected: _mathSelectedCheatSheetSection == 'POLYNOMIAL',
-                    selectedColor: const Color(0xFF4ADE80),
+                    selectedColor: c.accentSuccess,
+                    backgroundColor: c.diagramInnerBg,
+                    labelStyle: TextStyle(
+                      color: _mathSelectedCheatSheetSection == 'POLYNOMIAL' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 11.5,
+                    ),
                     onSelected: (_) => setState(() => _mathSelectedCheatSheetSection = 'POLYNOMIAL'),
                   ),
                 ],
@@ -1681,20 +1789,22 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildExampleChip(String key, String label) {
+    final c = EagleColors.of(context);
     final isSel = _mathSelectedAsymptoteExample == key;
     return Padding(
       padding: const EdgeInsets.only(right: 6),
       child: ChoiceChip(
-        label: Text(label, style: TextStyle(color: isSel ? Colors.black : Colors.white, fontWeight: FontWeight.bold, fontSize: 11)),
+        label: Text(label, style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontWeight: FontWeight.bold, fontSize: 11)),
         selected: isSel,
-        selectedColor: const Color(0xFF38BDF8),
-        backgroundColor: const Color(0xFF1E293B),
+        selectedColor: c.accentCyan,
+        backgroundColor: c.diagramInnerBg,
         onSelected: (_) => setState(() => _mathSelectedAsymptoteExample = key),
       ),
     );
   }
 
   Widget _buildAsymptoteAnalysisCard() {
+    final c = EagleColors.of(context);
     String fn, dom, va, ha, hole, tip;
     if (_mathSelectedAsymptoteExample == 'HOLE') {
       fn = 'g(x) = (x² + 3x + 2) / (x² - 1) = [(x + 2)(x + 1)] / [(x - 1)(x + 1)]';
@@ -1729,27 +1839,28 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.5)),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.5)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(fn, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.bold)),
+          Text(fn, style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold)),
           const SizedBox(height: 8),
-          _buildDetailRow('Domain', dom, const Color(0xFF38BDF8)),
-          _buildDetailRow('Vertical Asymptote (VA)', va, const Color(0xFF4ADE80)),
-          _buildDetailRow('Horizontal / Slant Asymptote', ha, const Color(0xFFA855F7)),
-          _buildDetailRow('Removable Discontinuity', hole, const Color(0xFFFBBF24)),
+          _buildDetailRow('Domain', dom, c.accentCyan),
+          _buildDetailRow('Vertical Asymptote (VA)', va, c.accentSuccess),
+          _buildDetailRow('Horizontal / Slant Asymptote', ha, c.accentPurple),
+          _buildDetailRow('Removable Discontinuity', hole, c.accentGoldText),
           const SizedBox(height: 6),
-          Text(tip, style: const TextStyle(color: Color(0xFFFDE68A), fontSize: 11, fontWeight: FontWeight.w600)),
+          Text(tip, style: TextStyle(color: c.accentGoldText, fontSize: 11, fontWeight: FontWeight.w600)),
         ],
       ),
     );
   }
 
   Widget _buildDetailRow(String label, String value, Color color) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),
       child: Row(
@@ -1757,7 +1868,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
         children: [
           SizedBox(
             width: 150,
-            child: Text('$label:', style: const TextStyle(color: Colors.white70, fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text('$label:', style: TextStyle(color: c.textSecondary, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
           Expanded(
             child: Text(value, style: TextStyle(color: color, fontSize: 11.5, fontWeight: FontWeight.w700)),
@@ -1768,14 +1879,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildFactTile(String title, String formula, String desc) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Container(
         padding: const EdgeInsets.all(10),
         decoration: BoxDecoration(
-          color: const Color(0xFF1E293B),
+          color: c.diagramInnerBg,
           borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: Colors.white24),
+          border: Border.all(color: c.borderSubtle),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1783,19 +1895,19 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Expanded(child: Text(title, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 12, fontWeight: FontWeight.bold))),
+                Expanded(child: Text(title, style: TextStyle(color: c.accentCyan, fontSize: 12, fontWeight: FontWeight.bold))),
                 const SizedBox(width: 8),
                 Flexible(
                   child: Text(
                     formula,
                     textAlign: TextAlign.end,
-                    style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 12.5, fontWeight: FontWeight.w900),
+                    style: TextStyle(color: c.accentSuccess, fontSize: 12.5, fontWeight: FontWeight.w900),
                   ),
                 ),
               ],
             ),
             const SizedBox(height: 4),
-            Text(desc, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+            Text(desc, style: TextStyle(color: c.textSecondary, fontSize: 11)),
           ],
         ),
       ),
@@ -1803,6 +1915,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   }
 
   Widget _buildRuleLine(String title, String rule) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),
       child: Row(
@@ -1810,11 +1923,11 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
         children: [
           Expanded(
             flex: 2,
-            child: Text('• $title: ', style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11, fontWeight: FontWeight.bold)),
+            child: Text('• $title: ', style: TextStyle(color: c.accentCyan, fontSize: 11, fontWeight: FontWeight.bold)),
           ),
           Expanded(
             flex: 3,
-            child: Text(rule, style: const TextStyle(color: Colors.white70, fontSize: 11)),
+            child: Text(rule, style: TextStyle(color: c.textSecondary, fontSize: 11)),
           ),
         ],
       ),
@@ -1825,12 +1938,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
   // CHAPTER 4: ANALYTIC GEOMETRY — MASTER CONIC SECTIONS COMPARISON
   // ===========================================================================
   Widget _buildCh4MasterConicComparisonCard() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF10B981).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentSuccess.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1841,15 +1955,15 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF10B981).withValues(alpha: 0.2),
+                    color: c.accentSuccess.withValues(alpha: 0.16),
                     borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: const Color(0xFF10B981)),
+                    border: Border.all(color: c.accentSuccess),
                   ),
-                  child: const Text(
+                  child: Text(
                     '📐 MATH 1011 • CH 4: ANALYTIC GEOMETRY',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: Color(0xFF10B981), fontSize: 10, fontWeight: FontWeight.bold),
+                    style: TextStyle(color: c.accentSuccess, fontSize: 10, fontWeight: FontWeight.bold),
                   ),
                 ),
               ),
@@ -1857,7 +1971,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
               Expanded(
                 child: Text(
                   _tr('Master Conic Sections Comparison', 'Gabatee Wal-bira-qabaa Qabiyyee Geometrii', 'የኮኒክ ክፍሎች ዋና የማነፃፀሪያ ሠንጠረዥ'),
-                  style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
                 ),
               ),
             ],
@@ -1870,7 +1984,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('🏛️ Master Conics Table', '🏛️ Gabatee Conics', '🏛️ የኮኒክስ ሠንጠረዥ'))),
                   selected: _mathSelectedCh4Tab == 'CONICS',
-                  selectedColor: const Color(0xFF10B981),
+                  selectedColor: c.accentSuccess,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedCh4Tab == 'CONICS' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedCh4Tab = 'CONICS'),
                 ),
               ),
@@ -1879,7 +1999,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                 child: ChoiceChip(
                   label: Center(child: Text(_tr('📏 Lines & Distances', '📏 Sararoota & Fageenya', '📏 መስመሮች እና ርቀት'))),
                   selected: _mathSelectedCh4Tab == 'LINES',
-                  selectedColor: const Color(0xFF38BDF8),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
+                  labelStyle: TextStyle(
+                    color: _mathSelectedCh4Tab == 'LINES' ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 11.5,
+                  ),
                   onSelected: (_) => setState(() => _mathSelectedCh4Tab = 'LINES'),
                 ),
               ),
@@ -1888,18 +2014,18 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
           const SizedBox(height: 14),
 
           if (_mathSelectedCh4Tab == 'CONICS') ...[
-            Text(_tr('All 4 Conic Sections Comparison Table (Scroll Horizontally):', 'Gabatee Wal-bira-qabaa Conics 4n (Gara Mirgaatti Siqsi):', 'የ4ቱ ኮኒክ ሴክሽኖች ማነፃፀሪያ ሠንጠረዥ (ወደ ጎን ያንሸራትቱ)፦'), style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5, fontWeight: FontWeight.bold)),
+            Text(_tr('All 4 Conic Sections Comparison Table (Scroll Horizontally):', 'Gabatee Wal-bira-qabaa Conics 4n (Gara Mirgaatti Siqsi):', 'የ4ቱ ኮኒክ ሴክሽኖች ማነፃፀሪያ ሠንጠረዥ (ወደ ጎን ያንሸራትቱ)፦'), style: TextStyle(color: c.accentCyan, fontSize: 11.5, fontWeight: FontWeight.bold)),
             const SizedBox(height: 8),
 
             SingleChildScrollView(
               scrollDirection: Axis.horizontal,
               child: Table(
                 defaultColumnWidth: const FixedColumnWidth(110),
-                border: TableBorder.all(color: Colors.white24, width: 0.8),
-                children: const [
+                border: TableBorder.all(color: c.borderSubtle, width: 0.8),
+                children: [
                   TableRow(
-                    decoration: BoxDecoration(color: Color(0xFF1E293B)),
-                    children: [
+                    decoration: BoxDecoration(color: c.diagramInnerBg),
+                    children: const [
                       _TableHead('Conic Section'),
                       _TableHead('Standard Equation'),
                       _TableHead('Eccentricity (e)'),
@@ -1908,7 +2034,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _TableHead('Directrix / Asymptotes'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Circle', isHeader: true, col: Color(0xFF00F0FF)),
                       _ConicTableCell('(x - h)² + (y - k)² = r²'),
@@ -1918,7 +2044,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _ConicTableCell('D² + E² - 4F > 0 test'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Parabola (Vertical)', isHeader: true, col: Color(0xFF38BDF8)),
                       _ConicTableCell('(x - h)² = 4p(y - k)'),
@@ -1928,7 +2054,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _ConicTableCell('Directrix y = k - p; Latus = 4|p|'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Parabola (Horizontal)', isHeader: true, col: Color(0xFF38BDF8)),
                       _ConicTableCell('(y - k)² = 4p(x - h)'),
@@ -1938,7 +2064,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _ConicTableCell('Directrix x = h - p; Latus = 4|p|'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Ellipse (Horizontal)', isHeader: true, col: Color(0xFFFBBF24)),
                       _ConicTableCell('(x - h)²/a² + (y - k)²/b² = 1'),
@@ -1948,7 +2074,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _ConicTableCell('Major axis along y = k; a > b'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Ellipse (Vertical)', isHeader: true, col: Color(0xFFFBBF24)),
                       _ConicTableCell('(x - h)²/b² + (y - k)²/a² = 1'),
@@ -1958,7 +2084,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _ConicTableCell('Major axis along x = h; a > b'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Hyperbola (Horizontal)', isHeader: true, col: Color(0xFFA855F7)),
                       _ConicTableCell('(x - h)²/a² - (y - k)²/b² = 1'),
@@ -1968,7 +2094,7 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
                       _ConicTableCell('Asymptotes y - k = ±(b/a)(x - h)'),
                     ],
                   ),
-                  TableRow(
+                  const TableRow(
                     children: [
                       _ConicTableCell('Hyperbola (Vertical)', isHeader: true, col: Color(0xFFA855F7)),
                       _ConicTableCell('(y - k)²/a² - (x - h)²/b² = 1'),
@@ -1986,13 +2112,13 @@ class _MathInteractiveReferenceCardState extends State<MathInteractiveReferenceC
             Container(
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFFFBBF24).withValues(alpha: 0.12),
+                color: c.accentGold.withValues(alpha: 0.12),
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: const Color(0xFFFBBF24)),
+                border: Border.all(color: c.accentGold),
               ),
-              child: const Text(
+              child: Text(
                 '💡 Master Eccentricity Rule (HU Exam Favorite):\n• e = 0 ⇒ Circle\n• e = 1 ⇒ Parabola\n• 0 < e < 1 ⇒ Ellipse\n• e > 1 ⇒ Hyperbola\nIn Ellipse: c² = a² - b². In Hyperbola: c² = a² + b²!',
-                style: TextStyle(color: Color(0xFFFDE68A), fontSize: 11.5, height: 1.4),
+                style: TextStyle(color: c.accentGoldText, fontSize: 11.5, height: 1.4, fontWeight: FontWeight.w600),
               ),
             ),
           ] else ...[
@@ -2033,9 +2159,10 @@ class _TableHead extends StatelessWidget {
   const _TableHead(this.text);
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),
-      child: Text(text, textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11, fontWeight: FontWeight.bold)),
+      child: Text(text, textAlign: TextAlign.center, style: TextStyle(color: c.accentCyan, fontSize: 11, fontWeight: FontWeight.bold)),
     );
   }
 }
@@ -2047,6 +2174,7 @@ class _TableCell extends StatelessWidget {
   const _TableCell(this.text, {required this.isHighlight, required this.isT});
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),
       child: Text(
@@ -2054,8 +2182,8 @@ class _TableCell extends StatelessWidget {
         textAlign: TextAlign.center,
         style: TextStyle(
           color: isHighlight
-              ? (isT ? const Color(0xFF4ADE80) : const Color(0xFFF87171))
-              : (isT ? Colors.white : Colors.white54),
+              ? (isT ? c.accentSuccess : c.accentDanger)
+              : (isT ? c.textPrimary : c.textMuted),
           fontSize: 12,
           fontWeight: isHighlight ? FontWeight.w900 : FontWeight.w600,
         ),
@@ -2072,13 +2200,17 @@ class _ConicTableCell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = EagleColors.of(context);
+    final resolvedColor = col != null
+        ? c.adaptAccent(col!)
+        : (isHeader ? c.accentCyan : c.textPrimary);
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
       child: Text(
         text,
         textAlign: isHeader ? TextAlign.center : TextAlign.left,
         style: TextStyle(
-          color: col ?? (isHeader ? const Color(0xFF00F0FF) : Colors.white),
+          color: resolvedColor,
           fontSize: 10.5,
           fontWeight: isHeader ? FontWeight.w900 : FontWeight.w600,
         ),

@@ -146,67 +146,109 @@ class SoaringEaglePainter extends CustomPainter {
 /// CUSTOM PAINTER 4: 3D Beveled Glossy Donut Chart
 // ─────────────────────────────────────────────────────────────────────────────
 class Beveled3DDonutPainter extends CustomPainter {
-  const Beveled3DDonutPainter();
+  final double understanding;
+  final double retrieving;
+  final double application;
+  final double consistency;
+  final bool isLight;
+
+  const Beveled3DDonutPainter({
+    this.understanding = 0,
+    this.retrieving = 0,
+    this.application = 0,
+    this.consistency = 0,
+    this.isLight = false,
+  });
+
   @override
   void paint(Canvas canvas, Size size) {
     final center = Offset(size.width / 2, size.height / 2);
     final radius = math.min(size.width, size.height) / 2 - 14;
     const strokeWidth = 26.0;
 
-    // 3D Outer Drop Shadow
+    // Subtle 360° Track Ring
     canvas.drawCircle(
-      center.translate(0, 5),
+      center,
       radius,
       Paint()
-        ..color = Colors.black54
+        ..color = isLight
+            ? Colors.black.withValues(alpha: 0.08)
+            : Colors.white.withValues(alpha: 0.09)
         ..style = PaintingStyle.stroke
-        ..strokeWidth = strokeWidth
-        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 8),
+        ..strokeWidth = strokeWidth,
     );
 
+    const double quadrantStep = math.pi / 2;
+    const double quadrantGap = 0.10;
+    const double maxSweep = quadrantStep - quadrantGap;
+
     final segments = [
-      {'pct': 0.30, 'color': const Color(0xFF00D2FF)},
-      {'pct': 0.24, 'color': const Color(0xFFF59E0B)},
-      {'pct': 0.16, 'color': const Color(0xFF65A30D)},
-      {'pct': 0.30, 'color': const Color(0xFF9333EA)},
+      {'score': understanding, 'color': const Color(0xFF00D2FF)},
+      {'score': retrieving, 'color': const Color(0xFF9333EA)},
+      {'score': application, 'color': const Color(0xFFF59E0B)},
+      {'score': consistency, 'color': const Color(0xFF22C55E)},
     ];
 
-    double startAngle = -math.pi / 2;
+    double startAngle = -math.pi / 2 + quadrantGap / 2;
     for (final seg in segments) {
-      final sweep = (seg['pct'] as double) * 2 * math.pi;
+      final score = (seg['score'] as double).clamp(0.0, 100.0);
+      final sweep = maxSweep * (score / 100.0);
       final baseColor = seg['color'] as Color;
 
-      // Main 3D Segment
-      canvas.drawArc(
-        Rect.fromCircle(center: center, radius: radius),
-        startAngle,
-        sweep - 0.04,
-        false,
-        Paint()
-          ..color = baseColor
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = strokeWidth
-          ..strokeCap = StrokeCap.butt,
-      );
+      if (sweep > 0.01) {
+        // Soft 3D drop shadow under active arc
+        canvas.drawArc(
+          Rect.fromCircle(center: center.translate(0, 4), radius: radius),
+          startAngle,
+          sweep,
+          false,
+          Paint()
+            ..color = Colors.black.withValues(alpha: isLight ? 0.18 : 0.45)
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = strokeWidth
+            ..strokeCap = StrokeCap.round
+            ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 5),
+        );
 
-      // Glossy 3D Top Highlight Rim
-      canvas.drawArc(
-        Rect.fromCircle(center: center, radius: radius + strokeWidth / 2 - 3),
-        startAngle,
-        sweep - 0.04,
-        false,
-        Paint()
-          ..color = Colors.white.withValues(alpha: 0.28)
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 4,
-      );
+        // Main 3D Segment
+        canvas.drawArc(
+          Rect.fromCircle(center: center, radius: radius),
+          startAngle,
+          sweep,
+          false,
+          Paint()
+            ..color = baseColor
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = strokeWidth
+            ..strokeCap = StrokeCap.round,
+        );
 
-      startAngle += sweep;
+        // Glossy 3D Top Highlight Rim
+        canvas.drawArc(
+          Rect.fromCircle(center: center, radius: radius + strokeWidth / 2 - 4),
+          startAngle,
+          sweep,
+          false,
+          Paint()
+            ..color = Colors.white.withValues(alpha: isLight ? 0.35 : 0.28)
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 3.5
+            ..strokeCap = StrokeCap.round,
+        );
+      }
+
+      startAngle += quadrantStep;
     }
   }
 
   @override
-  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+  bool shouldRepaint(covariant Beveled3DDonutPainter oldDelegate) {
+    return oldDelegate.understanding != understanding ||
+        oldDelegate.retrieving != retrieving ||
+        oldDelegate.application != application ||
+        oldDelegate.consistency != consistency ||
+        oldDelegate.isLight != isLight;
+  }
 }
 
 // ─────────────────────────────────────────────────────────────────────────────

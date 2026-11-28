@@ -3,6 +3,8 @@ import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
 import '../theme/eagle_theme.dart';
+import '../widgets/course_breadcrumb_header.dart';
+import '../widgets/course_mock_exam_banner.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -12,6 +14,7 @@ class MathCourseScreen extends StatefulWidget {
   final VoidCallback onUnlockPremium;
   final ValueChanged<int>? onEarnEis;
   final ValueChanged<EagleLang>? onLangChanged;
+  final VoidCallback? onBack;
 
   const MathCourseScreen({
     super.key,
@@ -20,6 +23,7 @@ class MathCourseScreen extends StatefulWidget {
     required this.onUnlockPremium,
     this.onEarnEis,
     this.onLangChanged,
+    this.onBack,
   });
 
   @override
@@ -116,9 +120,20 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
     return EagleAmbientBackground(
       child: Material(
         color: Colors.transparent,
-        child: ListView(
-          padding: const EdgeInsets.all(18),
+        child: Column(
           children: [
+            CourseBreadcrumbHeader(
+              courseCode: _isSocialScience ? 'MATH 1011-SS' : 'MATH 1011',
+              courseTitle: _isSocialScience
+                  ? 'Mathematics for Social Sciences'
+                  : 'Mathematics for Natural Sciences',
+              accentColor: activeAccent,
+              onBack: widget.onBack,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(18),
+                children: [
             // 📐 Header Banner
             EagleGlassCard(
               padding: const EdgeInsets.all(18),
@@ -310,6 +325,18 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
                 ],
               ),
             ),
+            const SizedBox(height: 14),
+            CourseMockExamBanner(
+              courseCode: _isSocialScience ? 'MATH 1011-SS' : 'MATH 1011',
+              courseTitle: _isSocialScience
+                  ? 'Mathematics for Social Sciences'
+                  : 'Mathematics for Natural Sciences',
+              lang: widget.lang,
+              isPremium: widget.isPremium,
+              onUnlockPremium: widget.onUnlockPremium,
+              onEarnEis: widget.onEarnEis,
+              accentColor: activeAccent,
+            ),
             const SizedBox(height: 16),
 
             // 4 Chapters List
@@ -401,6 +428,9 @@ class _MathCourseScreenState extends State<MathCourseScreen> {
                 ),
               );
             }),
+          ],
+        ),
+            ),
           ],
         ),
       ),

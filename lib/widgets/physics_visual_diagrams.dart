@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../main.dart' show EagleLang;
+import '../theme/eagle_theme.dart';
 
 /// Interactive Physics Reference Cards for Haramaya University PHYS 1011: General Physics.
 /// Co-Authored for HU Physics Department scope (Midterm Ch 1-3 & Final Exam Ch 4-7).
@@ -60,6 +61,9 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
 
   @override
   Widget build(BuildContext context) {
+    if (widget.lessonIndex != 0) {
+      return const SizedBox.shrink();
+    }
     if (widget.chapterNumber == 1) {
       return _buildChapter1Card();
     } else if (widget.chapterNumber == 2) {
@@ -82,12 +86,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 1: SI BASE/DERIVED UNITS & SIG FIGS/UNCERTAINTY TABLE
   // ===========================================================================
   Widget _buildChapter1Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF38BDF8).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -131,7 +136,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
                 'Yuunitiiwwan Bu\'uuraa SI 7n (Gabatee 1.1):',
                 '7ቱ መሠረታዊ የSI አሃዶች (ሠንጠረዥ 1.1)፦',
               ),
-              style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.bold),
+              style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             _buildBaseUnitsTable(),
@@ -143,7 +148,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
                 'Qorannoo Yuunitiiwwan Derived (Gara Bu\'uuraatti):',
                 'የተወላጅ አሃዶች መተንተኛ (ወደ መሠረታዊ አሃዶች ሲዘረዘሩ)፦',
               ),
-              style: const TextStyle(color: Color(0xFFFBBF24), fontSize: 13, fontWeight: FontWeight.bold),
+              style: TextStyle(color: c.accentGoldText, fontSize: 13, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             SingleChildScrollView(
@@ -170,6 +175,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildBaseUnitsTable() {
+    final c = EagleColors.of(context);
     final units = [
       {'qty': 'Length (l)', 'unit': 'meter', 'sym': 'm', 'dim': '[L]'},
       {'qty': 'Mass (m)', 'unit': 'kilogram', 'sym': 'kg', 'dim': '[M]'},
@@ -182,9 +188,9 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
 
     return Container(
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.white12),
+        border: Border.all(color: c.borderSubtle),
       ),
       child: Table(
         columnWidths: const {
@@ -195,9 +201,9 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         },
         children: [
           TableRow(
-            decoration: const BoxDecoration(
-              color: Color(0xFF334155),
-              borderRadius: BorderRadius.vertical(top: Radius.circular(11)),
+            decoration: BoxDecoration(
+              color: c.diagramHeaderBg,
+              borderRadius: const BorderRadius.vertical(top: Radius.circular(11)),
             ),
             children: [
               _tableCell('Physical Quantity', isHeader: true),
@@ -211,7 +217,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
                   _tableCell(u['qty']!),
                   _tableCell(u['unit']!),
                   _tableCell(u['sym']!, isCode: true),
-                  _tableCell(u['dim']!, isCode: true, color: const Color(0xFF38BDF8)),
+                  _tableCell(u['dim']!, isCode: true, color: c.accentCyan),
                 ],
               )),
         ],
@@ -220,6 +226,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildUnitChip(String key, String label, String formula) {
+    final c = EagleColors.of(context);
     final isSelected = _selectedDerivedUnit == key;
     return Padding(
       padding: const EdgeInsets.only(right: 6),
@@ -227,19 +234,20 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         label: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(label, style: TextStyle(color: isSelected ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
-            Text(formula, style: TextStyle(color: isSelected ? Colors.black87 : const Color(0xFF38BDF8), fontSize: 9.5)),
+            Text(label, style: TextStyle(color: isSelected ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
+            Text(formula, style: TextStyle(color: isSelected ? (c.isLight ? Colors.white70 : Colors.black87) : c.accentCyan, fontSize: 9.5)),
           ],
         ),
         selected: isSelected,
-        selectedColor: const Color(0xFF00F0FF),
-        backgroundColor: const Color(0xFF1E293B),
+        selectedColor: c.accentCyan,
+        backgroundColor: c.diagramInnerBg,
         onSelected: (_) => setState(() => _selectedDerivedUnit = key),
       ),
     );
   }
 
   Widget _buildDerivedUnitDetail() {
+    final c = EagleColors.of(context);
     String name = '';
     String symbol = '';
     String formula = '';
@@ -301,9 +309,9 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.3)),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.35)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -312,46 +320,47 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Expanded(
-                child: Text(name, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.bold)),
+                child: Text(name, style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 8),
               Flexible(
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                  decoration: BoxDecoration(color: const Color(0xFF00F0FF).withValues(alpha: 0.2), borderRadius: BorderRadius.circular(6)),
-                  child: Text(symbol, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11, fontWeight: FontWeight.bold)),
+                  decoration: BoxDecoration(color: c.accentCyan.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(6)),
+                  child: Text(symbol, style: TextStyle(color: c.accentCyan, fontSize: 11, fontWeight: FontWeight.bold)),
                 ),
               ),
             ],
           ),
           const SizedBox(height: 6),
-          Text('Formula: $formula', style: const TextStyle(color: Colors.white70, fontSize: 12)),
+          Text('Formula: $formula', style: TextStyle(color: c.textSecondary, fontSize: 12)),
           const SizedBox(height: 2),
-          Text('Base Units: $baseBreakdown', style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 12, fontWeight: FontWeight.bold)),
+          Text('Base Units: $baseBreakdown', style: TextStyle(color: c.accentSuccess, fontSize: 12, fontWeight: FontWeight.bold)),
           const SizedBox(height: 2),
-          Text('Dimensional Formula: $dimensions', style: const TextStyle(color: Color(0xFFFBBF24), fontSize: 12, fontWeight: FontWeight.bold)),
+          Text('Dimensional Formula: $dimensions', style: TextStyle(color: c.accentGoldText, fontSize: 12, fontWeight: FontWeight.bold)),
           const SizedBox(height: 6),
-          Text('💡 $huTip', style: const TextStyle(color: Colors.white60, fontSize: 11, fontStyle: FontStyle.italic)),
+          Text('💡 $huTip', style: TextStyle(color: c.textMuted, fontSize: 11, fontStyle: FontStyle.italic)),
         ],
       ),
     );
   }
 
   Widget _buildSigFigsAndUncertaintySection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFFFBBF24).withValues(alpha: 0.3)),
+            border: Border.all(color: c.accentGold.withValues(alpha: 0.4)),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Text('🎯 Significant Figures Master Counting Rules:', style: TextStyle(color: Color(0xFFFBBF24), fontSize: 13, fontWeight: FontWeight.bold)),
+              Text('🎯 Significant Figures Master Counting Rules:', style: TextStyle(color: c.accentGoldText, fontSize: 13, fontWeight: FontWeight.bold)),
               const SizedBox(height: 6),
               _bulletPoint('1. Non-zero digits: ALWAYS significant (e.g. 48.7 has 3 sig figs).'),
               _bulletPoint('2. Trapped zeros: ALWAYS significant (e.g. 1.0005 has 5 sig figs).'),
@@ -364,14 +373,14 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFF4ADE80).withValues(alpha: 0.3)),
+            border: Border.all(color: c.accentSuccess.withValues(alpha: 0.4)),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Text('🔬 Measurement Reading Uncertainty (σ_x):', style: TextStyle(color: Color(0xFF4ADE80), fontSize: 13, fontWeight: FontWeight.bold)),
+              Text('🔬 Measurement Reading Uncertainty (σ_x):', style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.bold)),
               const SizedBox(height: 6),
               _bulletPoint('• Analog / Scale device (e.g. ruler, meter stick): Uncertainty σ = (Smallest division) / 2. (e.g. 1 mm markings ⇒ σ = ±0.5 mm = ±0.05 cm).'),
               _bulletPoint('• Digital device (e.g. analytical balance displaying 5.7513 kg): Uncertainty σ = Smallest increment = ±0.0001 kg.'),
@@ -388,12 +397,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 2: KINEMATICS, PROJECTILE & COLLISION MASTER EQUATIONS
   // ===========================================================================
   Widget _buildChapter2Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF4ADE80).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentSuccess.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -449,12 +459,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _build1DKinematicsSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('The Big 4 Kinematic Equations (Constant Acceleration a = const):', 'Seerota Kinematics Gurguddoo 4n (a = const):', '4ቱ ዋና የኪነማቲክስ ቀመሮች (ቋሚ አክስለሬሽን a = const)፦'),
-          style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('1. Velocity-Time:', 'v = v₀ + a·t', 'Missing: displacement Δx'),
@@ -465,21 +476,21 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFFF87171).withValues(alpha: 0.5)),
+            border: Border.all(color: c.accentDanger.withValues(alpha: 0.5)),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Row(
+              Row(
                 children: [
-                  Icon(Icons.warning_amber_rounded, color: Color(0xFFF87171), size: 18),
-                  SizedBox(width: 6),
+                  Icon(Icons.warning_amber_rounded, color: c.accentDanger, size: 18),
+                  const SizedBox(width: 6),
                   Expanded(
                     child: Text(
                       'HU Midterm #1 Trap: Average Speed vs. Velocity',
-                      style: TextStyle(color: Color(0xFFF87171), fontSize: 12.5, fontWeight: FontWeight.bold),
+                      style: TextStyle(color: c.accentDanger, fontSize: 12.5, fontWeight: FontWeight.bold),
                     ),
                   ),
                 ],
@@ -488,7 +499,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
               Text(
                 '• Round-Trip Average Velocity: Since Δx = 0 m returning to start, v_avg = Δx / Δt = 0.0 m/s ALWAYS!\n'
                 '• Round-Trip Average Speed: s_avg = Total Distance / Total Time = 2d / (d/v₁ + d/v₂) = (2·v₁·v₂) / (v₁ + v₂). (Harmonic mean, NEVER simple arithmetic mean (v₁+v₂)/2!). E.g., 5 m/s & 3 m/s ⇒ s_avg = 3.75 m/s (NOT 4.0 m/s)!',
-                style: const TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.4),
+                style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.4),
               ),
             ],
           ),
@@ -498,12 +509,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _build2DProjectileSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('2D Projectile Motion Decomposition (Level Launch):', 'Sochii Projectile 2D:', 'የ2D ፕሮጀክታይል እንቅስቃሴ መተንተኛ፦'),
-          style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('Horizontal (a_x = 0):', 'x(t) = (v₀ cosθ) · t  |  v_x = v₀ cosθ = const', 'Independent of vertical motion!'),
@@ -517,17 +529,17 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-            const Text('Test Launch Angle:', style: TextStyle(color: Colors.white70, fontSize: 11.5, fontWeight: FontWeight.bold)),
+            Text('Test Launch Angle:', style: TextStyle(color: c.textSecondary, fontSize: 11.5, fontWeight: FontWeight.bold)),
             const SizedBox(width: 8),
             ...[30.0, 45.0, 60.0].map((angle) {
               final isSel = _projectileAngle == angle;
               return Padding(
                 padding: const EdgeInsets.only(right: 6),
                 child: ChoiceChip(
-                  label: Text('${angle.toInt()}°', style: TextStyle(color: isSel ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
+                  label: Text('${angle.toInt()}°', style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
                   selected: isSel,
-                  selectedColor: const Color(0xFF00F0FF),
-                  backgroundColor: const Color(0xFF1E293B),
+                  selectedColor: c.accentCyan,
+                  backgroundColor: c.diagramInnerBg,
                   onSelected: (_) => setState(() => _projectileAngle = angle),
                 ),
               );
@@ -538,14 +550,14 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         const SizedBox(height: 6),
         Container(
           padding: const EdgeInsets.all(10),
-          decoration: BoxDecoration(color: const Color(0xFF1E293B), borderRadius: BorderRadius.circular(10)),
+          decoration: BoxDecoration(color: c.diagramInnerBg, borderRadius: BorderRadius.circular(10), border: Border.all(color: c.borderSubtle)),
           child: Text(
             _projectileAngle == 45.0
                 ? '🏆 45° Launch: Maximizes horizontal range R = v₀²/g! sin(2·45°) = sin(90°) = 1.0.'
                 : (_projectileAngle == 30.0
                     ? '📐 30° Launch: Equal range to 60° [sin(60°) = sin(120°) = 0.866 R_max], but lower peak height H!'
                     : '📐 60° Launch: Equal range to 30°, but travels much higher into the air (H is 3× higher than 30°)!'),
-            style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 11.5),
+            style: TextStyle(color: c.accentCyan, fontSize: 11.5, fontWeight: FontWeight.w600),
           ),
         ),
       ],
@@ -553,12 +565,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildCollisionsSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('Momentum, Impulse & Collision Master Equations:', 'Momentum, Impulse & Wal-itti Bu\'iinsa:', 'ሞመንተም፣ ኢምፐልስ እና የግጭት ቀመሮች፦'),
-          style: const TextStyle(color: Color(0xFFFBBF24), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentGoldText, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('Impulse-Momentum:', 'I = Δp = m·(v_f - v_i) = F_avg · Δt', 'Vector quantity! Rebound reverses sign: [v_f - (-v_i)]!'),
@@ -574,12 +587,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 3: ELASTICITY MODULI, ARCHIMEDES & BERNOULLI CARD
   // ===========================================================================
   Widget _buildChapter3Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentCyan.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -635,12 +649,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildElasticityModuliSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('The 3 Elastic Moduli (Stress / Strain = Constant):', 'Moduli Elasticity Sadanuu (Stress / Strain):', '3ቱ የኤላስቲክ ሞዱለሶች (Stress / Strain = ቋሚ)፦'),
-          style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('1. Young\'s Modulus (Y):', 'Y = (F / A) / (Δl / l₀) = (F · l₀) / (A · Δl)', 'Tensile / compressive length change in SOLIDS only!'),
@@ -650,31 +665,31 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFFFBBF24).withValues(alpha: 0.5)),
+            border: Border.all(color: c.accentGold.withValues(alpha: 0.5)),
           ),
-          child: const Column(
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
                 children: [
-                  Icon(Icons.lightbulb_outline, color: Color(0xFFFBBF24), size: 18),
-                  SizedBox(width: 6),
+                  Icon(Icons.lightbulb_outline, color: c.accentGoldText, size: 18),
+                  const SizedBox(width: 6),
                   Expanded(
                     child: Text(
                       'HU Exam Secret: Liquid Moduli Trap',
-                      style: TextStyle(color: Color(0xFFFBBF24), fontSize: 12.5, fontWeight: FontWeight.bold),
+                      style: TextStyle(color: c.accentGoldText, fontSize: 12.5, fontWeight: FontWeight.bold),
                     ),
                   ),
                 ],
               ),
-              SizedBox(height: 6),
+              const SizedBox(height: 6),
               Text(
                 '• Liquids have a Bulk Modulus (B_water ≈ 2.2 × 10⁹ Pa) because liquids resist volume compression.\n'
                 '• Liquids have NO Young\'s Modulus (Y = 0) and NO Shear Modulus (S = 0) because static liquids flow and cannot sustain tensile or shearing stress!\n'
                 '• Wire Scaling: Since Tension F ∝ d², supporting 100× the tension requires √100 = 10× the wire diameter!',
-                style: TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.4),
+                style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.4),
               ),
             ],
           ),
@@ -684,12 +699,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildFluidStaticsSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('Fluid Statics, Pascal & Archimedes Principles:', 'Seerota Dhangala\'oo Boqonnaa, Pascal & Archimedes:', 'የፈሳሽ ግፊት፣ የፓስካል እና የአርኪሜድስ ሕጎች፦'),
-          style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentSuccess, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('Hydrostatic Pressure:', 'P_gauge = ρ·g·h  |  P_abs = P_atm + ρ·g·h', 'P_atm = 1.013 × 10⁵ Pa (101.3 kPa ≈ 1 atm)'),
@@ -700,18 +716,18 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFF00F0FF).withValues(alpha: 0.4)),
+            border: Border.all(color: c.accentCyan.withValues(alpha: 0.4)),
           ),
-          child: const Column(
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('⚠️ Equal-Volume Lead vs. Iron Buoyancy Trap:', style: TextStyle(color: Color(0xFF00F0FF), fontSize: 12.5, fontWeight: FontWeight.bold)),
-              SizedBox(height: 4),
+              Text('⚠️ Equal-Volume Lead vs. Iron Buoyancy Trap:', style: TextStyle(color: c.accentCyan, fontSize: 12.5, fontWeight: FontWeight.bold)),
+              const SizedBox(height: 4),
               Text(
                 'Because F_B = ρ_fluid · V · g depends ONLY on fluid density and displaced volume, a lead block and an iron block of the SAME VOLUME submerged in water experience the EXACT SAME buoyant force, even though lead is much heavier!',
-                style: TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.35),
+                style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.35),
               ),
             ],
           ),
@@ -721,12 +737,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildFluidDynamicsSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('Fluid Dynamics (Continuity & Bernoulli Equations):', 'Sochii Dhangala\'oo (Continuity & Bernoulli):', 'የፈሳሽ እንቅስቃሴ (ኮንቲኒዩቲ እና በርኑሊ እኩልዮሾች)፦'),
-          style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('4 Ideal Fluid Assumptions:', 'Non-viscous | Steady/laminar | Incompressible (ρ=const) | Irrotational', 'Essential prerequisites for classical streamline flow!'),
@@ -741,12 +758,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 4: FIRST LAW OF THERMODYNAMICS 6-PROCESS MATRIX (ΔU = Q + W)
   // ===========================================================================
   Widget _buildChapter4Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFFF59E0B).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentGold.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -802,33 +820,34 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _build6ProcessesSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(10),
-            border: Border.all(color: const Color(0xFFF59E0B).withValues(alpha: 0.3)),
+            border: Border.all(color: c.accentGold.withValues(alpha: 0.35)),
           ),
-          child: const Row(
+          child: Row(
             children: [
               Expanded(
                 child: Text(
                   'First Law Equation: ΔU = Q + W_on = Q - W_by',
-                  style: TextStyle(color: Color(0xFFF59E0B), fontSize: 12.5, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: c.accentGoldText, fontSize: 12.5, fontWeight: FontWeight.bold),
                 ),
               ),
-              SizedBox(width: 8),
-              Flexible(child: Text('ΔU is a state function!', style: TextStyle(color: Colors.white70, fontSize: 11))),
+              const SizedBox(width: 8),
+              Flexible(child: Text('ΔU is a state function!', style: TextStyle(color: c.textSecondary, fontSize: 11))),
             ],
           ),
         ),
         const SizedBox(height: 10),
         Text(
           _tr('Select a Thermodynamic Process to Inspect:', 'Adeemsa qorachuu barbaaddu filadhu:', 'ለመመርመር የቴርሞዳይናሚክስ ሂደቱን ይምረጡ፦'),
-          style: const TextStyle(color: Colors.white70, fontSize: 12),
+          style: TextStyle(color: c.textSecondary, fontSize: 12),
         ),
         const SizedBox(height: 8),
         SingleChildScrollView(
@@ -851,14 +870,15 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildProcessChip(String key, String label) {
+    final c = EagleColors.of(context);
     final isSelected = _selectedProcess == key;
     return Padding(
       padding: const EdgeInsets.only(right: 6),
       child: ChoiceChip(
-        label: Text(label, style: TextStyle(color: isSelected ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
+        label: Text(label, style: TextStyle(color: isSelected ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
         selected: isSelected,
-        selectedColor: const Color(0xFFF59E0B),
-        backgroundColor: const Color(0xFF1E293B),
+        selectedColor: c.accentGold,
+        backgroundColor: c.diagramInnerBg,
         onSelected: (_) => setState(() => _selectedProcess = key),
       ),
     );
@@ -916,29 +936,31 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         break;
     }
 
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFFF59E0B).withValues(alpha: 0.3)),
+        border: Border.all(color: c.accentGold.withValues(alpha: 0.35)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Color(0xFFF59E0B), fontSize: 13.5, fontWeight: FontWeight.bold)),
+          Text(title, style: TextStyle(color: c.accentGoldText, fontSize: 13.5, fontWeight: FontWeight.bold)),
           const SizedBox(height: 6),
           _detailRow('Condition:', condition),
           _detailRow('Work (W):', workFormula),
           _detailRow('First Law Form:', firstLawFormula, isHighlight: true),
           const SizedBox(height: 6),
-          Text('📌 $notes', style: const TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.35)),
+          Text('📌 $notes', style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.35)),
         ],
       ),
     );
   }
 
   Widget _buildHeatAndExpansionSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -950,18 +972,18 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFFF87171).withValues(alpha: 0.5)),
+            border: Border.all(color: c.accentDanger.withValues(alpha: 0.5)),
           ),
-          child: const Column(
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('🚨 HU Master Trap: Matter NEVER Contains "Heat"!', style: TextStyle(color: Color(0xFFF87171), fontSize: 12.5, fontWeight: FontWeight.bold)),
-              SizedBox(height: 4),
+              Text('🚨 HU Master Trap: Matter NEVER Contains "Heat"!', style: TextStyle(color: c.accentDanger, fontSize: 12.5, fontWeight: FontWeight.bold)),
+              const SizedBox(height: 4),
               Text(
                 'Heat (Q) and Work (W) are strictly energy IN TRANSIT across system boundaries. Once inside, energy becomes Internal Energy (U). Lake Alemaya at 10°C contains vastly more internal energy than a boiling cup of tea at 100°C because of its enormous mass!',
-                style: TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.35),
+                style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.35),
               ),
             ],
           ),
@@ -971,12 +993,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildHeatTransferSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('3 Mechanisms of Heat Transfer (Conduction, Convection, Radiation):', 'Mala Daddarbina Ho\'aa 3n:', '3ቱ የሙቀት ማስተላለፊያ መንገዶች፦'),
-          style: const TextStyle(color: Color(0xFFF59E0B), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentGoldText, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('1. Conduction (Solids):', 'dQ / dt = -k · A · (dT / dx)', 'Direct atomic collisions without bulk motion. Mercury is the ONLY liquid metal conductor!'),
@@ -991,12 +1014,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 5: OSCILLATIONS, WAVES & OPTICS
   // ===========================================================================
   Widget _buildChapter5Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentPurple.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1052,12 +1076,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildSHMAndPendulumSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('Simple Harmonic Motion & Pendulum Master Formulas:', 'Seerota SHM fi Pendulum:', 'የSHM እና የፔንዱለም ዋና ቀመሮች፦'),
-          style: const TextStyle(color: Color(0xFFA855F7), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentPurple, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('SHM Kinematics:', 'x(t) = A cos(ωt + φ)  |  v_max = ωA (at x=0)  |  a_max = ω²A (at x=±A)', 'Crucial: a = -ω²x means x⃗ and a⃗ are ALWAYS in opposite directions!'),
@@ -1067,19 +1092,19 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B),
+            color: c.diagramInnerBg,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0xFFFBBF24).withValues(alpha: 0.4)),
+            border: Border.all(color: c.accentGold.withValues(alpha: 0.4)),
           ),
-          child: const Column(
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('⚠️ HU Exam Traps (Moon & Temperature):', style: TextStyle(color: Color(0xFFFBBF24), fontSize: 12.5, fontWeight: FontWeight.bold)),
-              SizedBox(height: 4),
+              Text('⚠️ HU Exam Traps (Moon & Temperature):', style: TextStyle(color: c.accentGoldText, fontSize: 12.5, fontWeight: FontWeight.bold)),
+              const SizedBox(height: 4),
               Text(
                 '• Pendulum on the Moon: Since g_moon = g/6, T_moon = √6 · T_earth ≈ 2.45 T_earth (swings 2.45× slower!)\n'
                 '• Temperature on Clock: Rising temperature thermally expands pendulum rod (L increases) ⇒ period T increases ⇒ clock takes more time per tick and RUNS SLOW (loses time)!',
-                style: TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.35),
+                style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.35),
               ),
             ],
           ),
@@ -1089,12 +1114,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildWavesAndDopplerSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           _tr('Wave Motion & Doppler Effect Master Equations:', 'Sochii Dambalii & Doppler Effect:', 'የሞገድ እንቅስቃሴ እና የዶፕለር ኢፌክት ቀመሮች፦'),
-          style: const TextStyle(color: Color(0xFF38BDF8), fontSize: 13, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentCyan, fontSize: 13, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         _formulaTile('Wave Speed & Relation:', 'v = f · λ = λ / T', 'Sound is mechanical longitudinal; Light is electromagnetic transverse (c = 3.0×10⁸ m/s).'),
@@ -1106,6 +1132,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildOpticsAndLensesSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1114,7 +1141,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         const SizedBox(height: 8),
         Text(
           _tr('Convex (Converging) Lens Image Table (Table 5.1):', 'Gabatee Fakkii Convex Lens (Gabatee 5.1):', 'የኮንቬክስ ሌንስ ምስል አፈጣጠር ሠንጠረዥ (ሠንጠረዥ 5.1)፦'),
-          style: const TextStyle(color: Color(0xFFA855F7), fontSize: 12.5, fontWeight: FontWeight.bold),
+          style: TextStyle(color: c.accentPurple, fontSize: 12.5, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 6),
         SingleChildScrollView(
@@ -1135,20 +1162,22 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildLensChip(String key, String label) {
+    final c = EagleColors.of(context);
     final isSel = _selectedLensPos == key;
     return Padding(
       padding: const EdgeInsets.only(right: 6),
       child: ChoiceChip(
-        label: Text(label, style: TextStyle(color: isSel ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
+        label: Text(label, style: TextStyle(color: isSel ? Colors.white : c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
         selected: isSel,
-        selectedColor: const Color(0xFFA855F7),
-        backgroundColor: const Color(0xFF1E293B),
+        selectedColor: c.accentPurple,
+        backgroundColor: c.diagramInnerBg,
         onSelected: (_) => setState(() => _selectedLensPos = key),
       ),
     );
   }
 
   Widget _buildLensDetailCard() {
+    final c = EagleColors.of(context);
     String imagePos = '';
     String nature = '';
     String size = '';
@@ -1184,9 +1213,9 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFFA855F7).withValues(alpha: 0.3)),
+        border: Border.all(color: c.accentPurple.withValues(alpha: 0.35)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1204,12 +1233,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 6: ELECTROMAGNETISM & ELECTRONICS
   // ===========================================================================
   Widget _buildChapter6Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFF22C55E).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentSuccess.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1289,6 +1319,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildSemiconductorsAndLogicSection() {
+    final c = EagleColors.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1296,7 +1327,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         _formulaTile('N-Type vs. P-Type Doping:', 'N-type: Group V donors (As, Sb) | P-type: Group III acceptors (B, In)', 'Both N-type and P-type remain 100% electrically NEUTRAL overall!'),
         _formulaTile('P-N Junction & Transistor:', 'Barrier: 0.7 V (Si), 0.3 V (Ge) | I_E = I_B + I_C | β = I_C / I_B', 'Common Emitter (CE) amplifier has 180° phase inversion!'),
         const SizedBox(height: 8),
-        Text('Digital Logic Gate Inspector:', style: const TextStyle(color: Color(0xFF22C55E), fontSize: 12.5, fontWeight: FontWeight.bold)),
+        Text('Digital Logic Gate Inspector:', style: TextStyle(color: c.accentSuccess, fontSize: 12.5, fontWeight: FontWeight.bold)),
         const SizedBox(height: 6),
         Row(
           children: ['AND', 'OR', 'NOT', 'NAND'].map((gate) {
@@ -1304,10 +1335,10 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
             return Padding(
               padding: const EdgeInsets.only(right: 6),
               child: ChoiceChip(
-                label: Text(gate, style: TextStyle(color: isSel ? Colors.black : Colors.white, fontSize: 11, fontWeight: FontWeight.bold)),
+                label: Text(gate, style: TextStyle(color: isSel ? (c.isLight ? Colors.white : Colors.black) : c.textPrimary, fontSize: 11, fontWeight: FontWeight.bold)),
                 selected: isSel,
-                selectedColor: const Color(0xFF22C55E),
-                backgroundColor: const Color(0xFF1E293B),
+                selectedColor: c.accentSuccess,
+                backgroundColor: c.diagramInnerBg,
                 onSelected: (_) => setState(() => _selectedGate = gate),
               ),
             );
@@ -1316,7 +1347,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.all(10),
-          decoration: BoxDecoration(color: const Color(0xFF1E293B), borderRadius: BorderRadius.circular(10)),
+          decoration: BoxDecoration(color: c.diagramInnerBg, borderRadius: BorderRadius.circular(10), border: Border.all(color: c.borderSubtle)),
           child: Text(
             _selectedGate == 'AND'
                 ? '🟢 AND Gate: Y = A · B. Output is 1 ONLY when both A=1 and B=1 (1·0=0, 1·1=1).'
@@ -1325,7 +1356,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
                     : (_selectedGate == 'NOT'
                         ? '🟢 NOT Gate (Inverter): Y = Ā. Inverts input (0 → 1, 1 → 0).'
                         : '🟢 NAND Gate: Y = (A · B)̄. Universal gate; output is 0 ONLY when both inputs are 1.')),
-            style: const TextStyle(color: Color(0xFF4ADE80), fontSize: 11.5),
+            style: TextStyle(color: c.accentSuccess, fontSize: 11.5, fontWeight: FontWeight.w600),
           ),
         ),
       ],
@@ -1336,12 +1367,13 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // CHAPTER 7: CROSS-CUTTING APPLICATIONS OF PHYSICS
   // ===========================================================================
   Widget _buildChapter7Card() {
+    final c = EagleColors.of(context);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFF0F172A),
+        color: c.diagramCardBg,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFFEC4899).withValues(alpha: 0.4), width: 1.5),
+        border: Border.all(color: c.accentPink.withValues(alpha: 0.45), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1436,21 +1468,22 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   // UI HELPER WIDGETS
   // ===========================================================================
   Widget _buildHeaderBadge({required String badge, required String title}) {
+    final c = EagleColors.of(context);
     return Row(
       children: [
         Flexible(
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
             decoration: BoxDecoration(
-              color: const Color(0xFF00F0FF).withValues(alpha: 0.18),
+              color: c.accentCyan.withValues(alpha: 0.16),
               borderRadius: BorderRadius.circular(8),
-              border: Border.all(color: const Color(0xFF00F0FF)),
+              border: Border.all(color: c.accentCyan),
             ),
             child: Text(
               badge,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 10, fontWeight: FontWeight.bold),
+              style: TextStyle(color: c.accentCyan, fontSize: 10, fontWeight: FontWeight.bold),
             ),
           ),
         ),
@@ -1458,7 +1491,7 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
         Expanded(
           child: Text(
             title,
-            style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.bold),
+            style: TextStyle(color: c.textPrimary, fontSize: 13.5, fontWeight: FontWeight.bold),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           ),
@@ -1468,19 +1501,20 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _buildTabPill({required String label, required bool isSelected, required VoidCallback onTap}) {
+    final c = EagleColors.of(context);
     return GestureDetector(
       onTap: onTap,
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
         decoration: BoxDecoration(
-          color: isSelected ? const Color(0xFF00F0FF) : const Color(0xFF1E293B),
+          color: isSelected ? c.accentCyan : c.diagramInnerBg,
           borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: isSelected ? const Color(0xFF00F0FF) : Colors.white24),
+          border: Border.all(color: isSelected ? c.accentCyan : c.borderSubtle),
         ),
         child: Text(
           label,
           style: TextStyle(
-            color: isSelected ? Colors.black : Colors.white70,
+            color: isSelected ? (c.isLight ? Colors.white : Colors.black) : c.textSecondary,
             fontSize: 11,
             fontWeight: FontWeight.bold,
           ),
@@ -1490,39 +1524,41 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _formulaTile(String title, String formula, String subtitle) {
+    final c = EagleColors.of(context);
     return Container(
       margin: const EdgeInsets.only(bottom: 8),
       padding: const EdgeInsets.all(10),
       decoration: BoxDecoration(
-        color: const Color(0xFF1E293B),
+        color: c.diagramInnerBg,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: Colors.white12),
+        border: Border.all(color: c.borderSubtle),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(color: Colors.white70, fontSize: 11, fontWeight: FontWeight.w600)),
+          Text(title, style: TextStyle(color: c.textSecondary, fontSize: 11, fontWeight: FontWeight.w600)),
           const SizedBox(height: 3),
-          Text(formula, style: const TextStyle(color: Color(0xFF00F0FF), fontSize: 12.5, fontWeight: FontWeight.bold, fontFamily: 'monospace')),
+          Text(formula, style: TextStyle(color: c.accentCyan, fontSize: 12.5, fontWeight: FontWeight.bold, fontFamily: 'monospace')),
           const SizedBox(height: 2),
-          Text(subtitle, style: const TextStyle(color: Colors.white54, fontSize: 10.5, fontStyle: FontStyle.italic)),
+          Text(subtitle, style: TextStyle(color: c.textMuted, fontSize: 10.5, fontStyle: FontStyle.italic)),
         ],
       ),
     );
   }
 
   Widget _detailRow(String label, String value, {bool isHighlight = false}) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 3),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('$label ', style: const TextStyle(color: Colors.white60, fontSize: 11.5, fontWeight: FontWeight.w600)),
+          Text('$label ', style: TextStyle(color: c.textMuted, fontSize: 11.5, fontWeight: FontWeight.w600)),
           Expanded(
             child: Text(
               value,
               style: TextStyle(
-                color: isHighlight ? const Color(0xFF4ADE80) : Colors.white,
+                color: isHighlight ? c.accentSuccess : c.textPrimary,
                 fontSize: 11.5,
                 fontWeight: isHighlight ? FontWeight.bold : FontWeight.normal,
               ),
@@ -1534,19 +1570,21 @@ class _PhysicsInteractiveReferenceCardState extends State<PhysicsInteractiveRefe
   }
 
   Widget _bulletPoint(String text) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 3),
-      child: Text(text, style: const TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.35)),
+      child: Text(text, style: TextStyle(color: c.textSecondary, fontSize: 11.5, height: 1.35)),
     );
   }
 
   Widget _tableCell(String text, {bool isHeader = false, bool isCode = false, Color? color}) {
+    final c = EagleColors.of(context);
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 5),
       child: Text(
         text,
         style: TextStyle(
-          color: color ?? (isHeader ? Colors.white : Colors.white70),
+          color: color ?? (isHeader ? c.textPrimary : c.textSecondary),
           fontSize: isHeader ? 11 : 10.5,
           fontWeight: isHeader ? FontWeight.bold : (isCode ? FontWeight.w600 : FontWeight.normal),
           fontFamily: isCode ? 'monospace' : null,

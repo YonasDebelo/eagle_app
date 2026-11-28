@@ -3,6 +3,8 @@ import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
 import '../theme/eagle_theme.dart';
+import '../widgets/course_breadcrumb_header.dart';
+import '../widgets/course_mock_exam_banner.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -12,6 +14,7 @@ class PsychologyCourseScreen extends StatelessWidget {
   final VoidCallback onUnlockPremium;
   final ValueChanged<int>? onEarnEis;
   final ValueChanged<EagleLang>? onLangChanged;
+  final VoidCallback? onBack;
 
   const PsychologyCourseScreen({
     super.key,
@@ -20,6 +23,7 @@ class PsychologyCourseScreen extends StatelessWidget {
     required this.onUnlockPremium,
     this.onEarnEis,
     this.onLangChanged,
+    this.onBack,
   });
 
   @override
@@ -79,9 +83,18 @@ class PsychologyCourseScreen extends StatelessWidget {
     return EagleAmbientBackground(
       child: Material(
         color: Colors.transparent,
-        child: ListView(
-          padding: const EdgeInsets.all(18),
+        child: Column(
           children: [
+            CourseBreadcrumbHeader(
+              courseCode: 'PSYC 1011',
+              courseTitle: 'General Psychology',
+              accentColor: const Color(0xFFA855F7),
+              onBack: onBack,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(18),
+                children: [
             // 🏛️ Header Banner
             EagleGlassCard(
               padding: const EdgeInsets.all(18),
@@ -159,6 +172,16 @@ class PsychologyCourseScreen extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+            const SizedBox(height: 14),
+            CourseMockExamBanner(
+              courseCode: 'PSYC 1011',
+              courseTitle: 'General Psychology',
+              lang: lang,
+              isPremium: isPremium,
+              onUnlockPremium: onUnlockPremium,
+              onEarnEis: onEarnEis,
+              accentColor: const Color(0xFFA855F7),
             ),
             const SizedBox(height: 16),
 
@@ -263,6 +286,9 @@ class PsychologyCourseScreen extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+          ],
+        ),
             ),
           ],
         ),

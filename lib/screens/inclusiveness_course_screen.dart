@@ -3,6 +3,8 @@ import '../config/access_policy.dart';
 import '../main.dart' show EagleLang;
 import '../services/chapter_repository.dart';
 import '../theme/eagle_theme.dart';
+import '../widgets/course_breadcrumb_header.dart';
+import '../widgets/course_mock_exam_banner.dart';
 import '../widgets/eagle_glass.dart';
 import 'chapter_learning_screen.dart';
 
@@ -12,6 +14,7 @@ class InclusivenessCourseScreen extends StatelessWidget {
   final VoidCallback onUnlockPremium;
   final ValueChanged<int>? onEarnEis;
   final ValueChanged<EagleLang>? onLangChanged;
+  final VoidCallback? onBack;
 
   const InclusivenessCourseScreen({
     super.key,
@@ -20,6 +23,7 @@ class InclusivenessCourseScreen extends StatelessWidget {
     required this.onUnlockPremium,
     this.onEarnEis,
     this.onLangChanged,
+    this.onBack,
   });
 
   @override
@@ -74,9 +78,18 @@ class InclusivenessCourseScreen extends StatelessWidget {
     return EagleAmbientBackground(
       child: Material(
         color: Colors.transparent,
-        child: ListView(
-          padding: const EdgeInsets.all(18),
+        child: Column(
           children: [
+            CourseBreadcrumbHeader(
+              courseCode: 'SNIE 1012',
+              courseTitle: 'Inclusiveness',
+              accentColor: indigoAccent,
+              onBack: onBack,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(18),
+                children: [
             // 🤝 Header Banner
             EagleGlassCard(
               padding: const EdgeInsets.all(18),
@@ -155,6 +168,16 @@ class InclusivenessCourseScreen extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+            const SizedBox(height: 14),
+            CourseMockExamBanner(
+              courseCode: 'SNIE 1012',
+              courseTitle: 'Inclusiveness',
+              lang: lang,
+              isPremium: isPremium,
+              onUnlockPremium: onUnlockPremium,
+              onEarnEis: onEarnEis,
+              accentColor: indigoAccent,
             ),
             const SizedBox(height: 16),
 
@@ -246,6 +269,9 @@ class InclusivenessCourseScreen extends StatelessWidget {
                 ),
               );
             }),
+          ],
+        ),
+            ),
           ],
         ),
       ),

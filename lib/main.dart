@@ -16,6 +16,8 @@ import 'screens/anthropology_course_screen.dart';
 import 'screens/inclusiveness_course_screen.dart';
 import 'screens/chapter_learning_screen.dart';
 import 'screens/onboarding_screen.dart';
+import 'screens/universal_mock_exam_screen.dart';
+import 'utils/course_catalog.dart';
 import 'widgets/telegram_community_card.dart';
 import 'widgets/beta_bug_reporter.dart';
 import 'widgets/eagle_glass.dart';
@@ -171,6 +173,9 @@ class _MainShellState extends State<MainShell>
               onLangChanged: EagleStateController.instance.setLanguage,
               onEarnEis: EagleStateController.instance.addEisPoints,
               initialTab: initialTab,
+              displayCourseCode: 'PHIL 1011',
+              displayChapterNumber: 1,
+              assetPath: 'assets/data/logic_chapter_1_trilingual.json',
             ),
           ),
         );
@@ -178,6 +183,48 @@ class _MainShellState extends State<MainShell>
     } catch (e) {
       debugPrint('Error loading Chapter 1: $e');
     }
+  }
+
+  Future<void> _openLastChapter(LastOpenedChapter last) async {
+    try {
+      final data = await ChapterRepository.instance.loadChapter(last.assetPath);
+      if (mounted) {
+        Navigator.of(context).push(
+          MaterialPageRoute(
+            builder: (_) => ChapterLearningScreen(
+              data: data,
+              lang: EagleStateController.instance.lang,
+              onLangChanged: EagleStateController.instance.setLanguage,
+              onEarnEis: EagleStateController.instance.addEisPoints,
+              initialTab: 0,
+              displayCourseCode: last.courseCode,
+              displayChapterNumber: last.chapterNumber,
+              assetPath: last.assetPath,
+            ),
+          ),
+        );
+      }
+    } catch (e) {
+      debugPrint('Error loading chapter ${last.assetPath}: $e');
+    }
+  }
+
+  void _openCoc30Simulator() {
+    final ctrl = EagleStateController.instance;
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => UniversalMockExamScreen(
+          mode: UniversalMockMode.coc30,
+          courseCode: 'HU COC 30%',
+          courseTitle: 'Haramaya Freshman Placement Exam Simulator',
+          lang: widget.lang,
+          isPremium: widget.isPremium,
+          stream: ctrl.selectedStream,
+          onUnlockPremium: widget.onUnlockPremium,
+          onEarnEis: widget.onAddEis,
+        ),
+      ),
+    );
   }
 
   void _showOfflineDownloadModal() {
@@ -427,141 +474,16 @@ class _MainShellState extends State<MainShell>
         if (didPop) return;
         setState(() => _selectedCourseIndex = null);
       },
-      child: Column(
-        children: [
-          _buildCourseBackButton(),
-          Expanded(
-            child: _buildSelectedCourseScreen(),
-          ),
-        ],
-      ),
+      child: _buildSelectedCourseScreen(),
     );
-  }
-
-  Widget _buildCourseBackButton() {
-    final c = EagleColors.of(context);
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-      decoration: BoxDecoration(
-        color: c.appBarBg,
-        border: Border(
-          bottom: BorderSide(color: c.borderSubtle, width: 1.0),
-        ),
-      ),
-      child: Row(
-        children: [
-          Material(
-            color: Colors.transparent,
-            child: InkWell(
-              onTap: () => setState(() => _selectedCourseIndex = null),
-              borderRadius: BorderRadius.circular(12),
-              child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
-                decoration: BoxDecoration(
-                  color: c.chipBg,
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(
-                    color: c.accentCyan.withValues(alpha: 0.5),
-                    width: 1.2,
-                  ),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(Icons.arrow_back_rounded, color: c.accentCyan, size: 18),
-                    const SizedBox(width: 6),
-                    Text(
-                      'All Courses (11)',
-                      style: TextStyle(
-                        color: c.accentCyan,
-                        fontWeight: FontWeight.w900,
-                        fontSize: 13,
-                        letterSpacing: 0.2,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Text(
-              _getCourseTitleForIndex(_selectedCourseIndex ?? 0),
-              style: TextStyle(
-                color: c.textSecondary,
-                fontSize: 12,
-                fontWeight: FontWeight.w600,
-                overflow: TextOverflow.ellipsis,
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  String _getCourseTitleForIndex(int idx) {
-    switch (idx) {
-      case 0:
-        return 'Logic & Critical Thinking (PHIL 1011)';
-      case 1:
-        return 'General Psychology (PSYC 1011)';
-      case 2:
-        return 'Geography of Ethiopia and the Horn (GEES 1011)';
-      case 3:
-        return 'Mathematics for Natural & Social Sciences (MATH 1011)';
-      case 4:
-        return 'General Physics (PHYS 1011)';
-      case 5:
-        return 'Introduction to Economics (ECON 1011)';
-      case 6:
-        return 'Communicative English Skills I (FLEN 1011)';
-      case 7:
-        return 'Moral & Citizenship Education (MCED 1011)';
-      case 8:
-        return 'History of Ethiopia and the Horn (HIST 1012)';
-      case 9:
-        return 'Social Anthropology (ANTH 1012)';
-      case 10:
-        return 'Inclusiveness (SNIE 1012)';
-      default:
-        return '';
-    }
   }
 
   int _courseChapterCount(String code) {
-    switch (code) {
-      case 'PHIL 1011':
-        return 6;
-      case 'PSYC 1011':
-        return 8;
-      case 'GEES 1011':
-        return 8;
-      case 'MATH 1011':
-      case 'MATH 1011-SS':
-        return 4;
-      case 'PHYS 1011':
-        return 7;
-      case 'ECON 1011':
-        return 6;
-      case 'FLEN 1011':
-        return 5;
-      case 'MCED 1011':
-        return 4;
-      case 'HIST 1012':
-        return 7;
-      case 'ANTH 1012':
-        return 7;
-      case 'SNIE 1012':
-        return 6;
-      default:
-        return 6;
-    }
+    return CourseCatalog.totalChaptersForCourse(code);
   }
 
   Widget _buildSelectedCourseScreen() {
+    void backToCourses() => setState(() => _selectedCourseIndex = null);
     switch (_selectedCourseIndex) {
       case 0:
         return CourseDetailScreen(
@@ -571,6 +493,7 @@ class _MainShellState extends State<MainShell>
           onOpenChapter1: () => _openChapter1(initialTab: 0),
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 1:
         return PsychologyCourseScreen(
@@ -579,6 +502,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 2:
         return GeographyCourseScreen(
@@ -587,6 +511,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 3:
         return MathCourseScreen(
@@ -595,6 +520,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 4:
         return PhysicsCourseScreen(
@@ -603,6 +529,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 5:
         return EconomicsCourseScreen(
@@ -611,6 +538,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 6:
         return EnglishCourseScreen(
@@ -619,6 +547,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 7:
         return CivicsCourseScreen(
@@ -627,6 +556,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 8:
         return HistoryCourseScreen(
@@ -635,6 +565,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 9:
         return AnthropologyCourseScreen(
@@ -643,6 +574,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       case 10:
         return InclusivenessCourseScreen(
@@ -651,6 +583,7 @@ class _MainShellState extends State<MainShell>
           onUnlockPremium: widget.onUnlockPremium,
           onEarnEis: widget.onAddEis,
           onLangChanged: widget.onLangChanged,
+          onBack: backToCourses,
         );
       default:
         return const SizedBox.shrink();
@@ -1103,6 +1036,61 @@ class _MainShellState extends State<MainShell>
                 label: '⚖️ Social Science Stream • Sem 1',
                 streamId: 'SOCIAL',
                 activeColor: themeColors.accentGold,
+              ),
+            ],
+          ),
+        ),
+
+        // 30% HU Placement COC Simulator Banner
+        EagleGlassCard(
+          margin: const EdgeInsets.only(bottom: 14),
+          padding: const EdgeInsets.all(14),
+          borderRadius: 18,
+          accentColor: themeColors.accentGold,
+          onTap: _openCoc30Simulator,
+          child: Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.all(10),
+                decoration: BoxDecoration(
+                  color: themeColors.accentGold.withValues(alpha: 0.16),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Icon(
+                  Icons.emoji_events_rounded,
+                  color: themeColors.accentGoldText,
+                  size: 24,
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '30% HU Placement COC Simulator',
+                      style: TextStyle(
+                        color: themeColors.textPrimary,
+                        fontWeight: FontWeight.w900,
+                        fontSize: 13.5,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      '30 Questions • 60 Min Timed Mock across your 6 ${ctrl.selectedStream} courses',
+                      style: TextStyle(
+                        color: themeColors.textSecondary,
+                        fontSize: 11.5,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 8),
+              Icon(
+                Icons.play_circle_fill_rounded,
+                color: themeColors.accentGold,
+                size: 28,
               ),
             ],
           ),
@@ -2281,7 +2269,13 @@ Widget _buildMobileHero() {
                 height: 145,
                 child: RepaintBoundary(
                   child: CustomPaint(
-                    painter: const Beveled3DDonutPainter(),
+                    painter: Beveled3DDonutPainter(
+                      understanding: metrics.understanding.toDouble(),
+                      retrieving: metrics.retrieving.toDouble(),
+                      application: metrics.application.toDouble(),
+                      consistency: metrics.consistency.toDouble(),
+                      isLight: c.isLight,
+                    ),
                     child: Center(
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
@@ -2405,10 +2399,12 @@ Widget _buildMobileHero() {
     );
   }
 
-  /// MIDDLE RIGHT: Course Progress Card with 3D Glossy Square Icons
+  /// MIDDLE RIGHT: Stream-Filtered Course Progress Card
   Widget _buildCourseProgressCard() {
     final c = EagleColors.of(context);
     final ctrl = EagleStateController.instance;
+    final streamCourses = CourseCatalog.coursesForStream(ctrl.selectedStream);
+
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 275),
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
@@ -2423,175 +2419,71 @@ Widget _buildMobileHero() {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Flexible(
-                child: Text(
-                  'Course Progress',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    fontSize: 17,
-                    fontWeight: FontWeight.bold,
-                    color: c.textPrimary,
-                  ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Course Progress',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 17,
+                        fontWeight: FontWeight.bold,
+                        color: c.textPrimary,
+                      ),
+                    ),
+                    Text(
+                      '${ctrl.selectedStream} (${streamCourses.length})',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 11,
+                        fontWeight: FontWeight.w600,
+                        color: c.textSecondary,
+                      ),
+                    ),
+                  ],
                 ),
               ),
               const SizedBox(width: 8),
               GestureDetector(
                 onTap: () {
                   setState(() {
+                    _selectedStreamFilter = 'ALL';
                     _selectedCourseIndex = null;
                     _switchTab(1);
                   });
                 },
                 child: Text(
                   'View All',
-                  style: TextStyle(color: c.accentCyan, fontSize: 12.5, fontWeight: FontWeight.w600),
+                  style: TextStyle(
+                    color: c.accentCyan,
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
               ),
             ],
           ),
           const SizedBox(height: 10),
-          _course3DTile(
-            iconText: '🧠',
-            boxColor: const Color(0xFFEC4899),
-            title: 'Logic & Critical Thinking (PHIL 1011)',
-            progress: ctrl.courseProgress('PHIL 1011', 6),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 0;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '🏛️',
-            boxColor: const Color(0xFF8B5CF6),
-            title: 'General Psychology (PSYC 1011)',
-            progress: ctrl.courseProgress('PSYC 1011', 8),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 1;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '🌍',
-            boxColor: const Color(0xFF10B981),
-            title: 'Geography of Ethiopia and the Horn (GEES 1011)',
-            progress: ctrl.courseProgress('GEES 1011', 8),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 2;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '🇬🇧',
-            boxColor: const Color(0xFF38BDF8),
-            title: 'Communicative English (FLEN 1011)',
-            progress: ctrl.courseProgress('FLEN 1011', 5),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 6;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '📐',
-            boxColor: const Color(0xFF0284C7),
-            title: 'Math (MATH 1011)',
-            progress: ctrl.courseProgress('MATH 1011', 4),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 3;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '⚡',
-            boxColor: const Color(0xFFF59E0B),
-            title: 'General Physics (PHYS 1011)',
-            progress: ctrl.courseProgress('PHYS 1011', 7),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 4;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '📈',
-            boxColor: const Color(0xFF10B981),
-            title: 'Introduction to Economics (ECON 1011)',
-            progress: ctrl.courseProgress('ECON 1011', 6),
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 5;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '⚖️',
-            boxColor: const Color(0xFFF59E0B),
-            title: 'Moral & Citizenship Education (MCED 1011)',
-            progress: 0.20,
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 7;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '📜',
-            boxColor: const Color(0xFFB45309),
-            title: 'History of Ethiopia & the Horn (HIST 1012)',
-            progress: 0.15,
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 8;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '🌍',
-            boxColor: const Color(0xFF0F766E),
-            title: 'Social Anthropology (ANTH 1012)',
-            progress: 0.15,
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 9;
-                _switchTab(1);
-              });
-            },
-          ),
-          const SizedBox(height: 8),
-          _course3DTile(
-            iconText: '🤝',
-            boxColor: const Color(0xFF4338CA),
-            title: 'Inclusiveness (SNIE 1012)',
-            progress: 0.15,
-            onTap: () {
-              setState(() {
-                _selectedCourseIndex = 10;
-                _switchTab(1);
-              });
-            },
-          ),
+          ...List.generate(streamCourses.length, (i) {
+            final meta = streamCourses[i];
+            return Padding(
+              padding: EdgeInsets.only(bottom: i == streamCourses.length - 1 ? 0 : 8),
+              child: _course3DTile(
+                iconText: meta.emoji,
+                boxColor: meta.accentColor,
+                title: meta.fullTitle,
+                progress: ctrl.courseProgress(meta.code, meta.totalChapters),
+                onTap: () {
+                  setState(() {
+                    _selectedCourseIndex = meta.index;
+                    _switchTab(1);
+                  });
+                },
+              ),
+            );
+          }),
         ],
       ),
     );
@@ -2725,6 +2617,22 @@ Widget _buildMobileHero() {
 
   Widget _buildContinueLearningCard() {
     final c = EagleColors.of(context);
+    final ctrl = EagleStateController.instance;
+    final last = ctrl.lastOpenedChapter;
+    final emoji = last != null
+        ? CourseCatalog.findCourse(last.courseCode).emoji
+        : '🧠';
+    final pillLabel =
+        last != null ? 'Chapter ${last.chapterNumber}' : 'Chapter 1';
+    final chapterTitle =
+        last != null ? last.chapterTitle : 'Introducing Philosophy';
+    final courseTitle =
+        last != null ? last.courseTitle : 'Logic and Critical Thinking';
+    final double progress = last != null
+        ? last.chapterProgress.clamp(0.0, 1.0)
+        : (ctrl.isChapterCompleted('PHIL 1011', 1) ? 1.0 : 0.0);
+    final pct = (progress * 100).round();
+
     return EagleGlassCard(
       constraints: const BoxConstraints(minHeight: 220),
       padding: const EdgeInsets.all(16),
@@ -2754,7 +2662,7 @@ Widget _buildMobileHero() {
           const SizedBox(height: 12),
           Row(
             children: [
-              // Glowing 3D Brain Card Thumbnail with Pink Chapter Pill
+              // Glowing 3D Course Card Thumbnail with Chapter Pill
               Container(
                 width: 96,
                 height: 82,
@@ -2776,9 +2684,9 @@ Widget _buildMobileHero() {
                 child: Stack(
                   alignment: Alignment.center,
                   children: [
-                    const Positioned(
+                    Positioned(
                       top: 8,
-                      child: Text('🧠', style: TextStyle(fontSize: 38)),
+                      child: Text(emoji, style: const TextStyle(fontSize: 38)),
                     ),
                     Positioned(
                       bottom: 6,
@@ -2793,9 +2701,9 @@ Widget _buildMobileHero() {
                           ),
                           borderRadius: BorderRadius.circular(10),
                         ),
-                        child: const Text(
-                          'Chapter 1',
-                          style: TextStyle(
+                        child: Text(
+                          pillLabel,
+                          style: const TextStyle(
                             fontSize: 9.5,
                             fontWeight: FontWeight.bold,
                             color: Colors.white,
@@ -2812,7 +2720,9 @@ Widget _buildMobileHero() {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Introducing Philosophy',
+                      chapterTitle,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                         fontSize: 13.5,
@@ -2821,19 +2731,21 @@ Widget _buildMobileHero() {
                     ),
                     const SizedBox(height: 3),
                     Text(
-                      'Logic and Critical Thinking',
+                      courseTitle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: c.textMuted, fontSize: 11),
                     ),
                     const SizedBox(height: 10),
                     Text(
-                      '60% Completed',
+                      '$pct% Completed',
                       style: TextStyle(color: c.textSecondary, fontSize: 10.5),
                     ),
                     const SizedBox(height: 4),
                     ClipRRect(
                       borderRadius: BorderRadius.circular(6),
                       child: LinearProgressIndicator(
-                        value: 0.60,
+                        value: progress,
                         minHeight: 6,
                         backgroundColor: c.divider.withValues(alpha: 0.45),
                         valueColor: AlwaysStoppedAnimation<Color>(c.accentCyan),
@@ -2846,7 +2758,9 @@ Widget _buildMobileHero() {
           ),
           const SizedBox(height: 14),
           GestureDetector(
-            onTap: () => _openChapter1(initialTab: 0),
+            onTap: () => last != null
+                ? _openLastChapter(last)
+                : _openChapter1(initialTab: 0),
             child: Container(
               width: double.infinity,
               padding: const EdgeInsets.symmetric(vertical: 10),
@@ -3224,8 +3138,8 @@ Widget _buildMobileHero() {
                   child: _quickActionTile(
                     icon: Icons.shield_rounded,
                     color: const Color(0xFF00F0FF),
-                    label: 'Exam Intelligence\n(Traps)',
-                    onTap: () => _openChapter1(initialTab: 4),
+                    label: 'Exam Intelligence\n/ Mock Arena',
+                    onTap: _openCoc30Simulator,
                   ),
                 ),
                 const SizedBox(width: 10),
@@ -3591,6 +3505,37 @@ Widget _buildMobileHero() {
           margin: const EdgeInsets.only(top: 2),
           padding: EdgeInsets.zero,
           borderRadius: 16,
+          accentColor: c.accentPurple,
+          onTap: _showAcademicGpsSheet,
+          child: ListTile(
+            leading: Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: c.accentPurple.withValues(alpha: 0.15),
+              ),
+              child: Icon(Icons.explore_rounded, color: c.accentPurple),
+            ),
+            title: Text(
+              'Academic GPS (Stream & Dream Department)',
+              style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
+            ),
+            subtitle: Text(
+              '${widget.stream} • Target: ${widget.dreamDept}',
+              style: TextStyle(color: c.textSecondary, fontSize: 12),
+            ),
+            trailing: Icon(
+              Icons.tune_rounded,
+              size: 18,
+              color: c.textMuted,
+            ),
+          ),
+        ),
+        const SizedBox(height: 10),
+        EagleGlassCard(
+          margin: const EdgeInsets.only(top: 2),
+          padding: EdgeInsets.zero,
+          borderRadius: 16,
           accentColor: c.accentCyan,
           onTap: widget.onReplayOrientation,
           child: ListTile(
@@ -3603,11 +3548,11 @@ Widget _buildMobileHero() {
               child: Icon(Icons.replay_rounded, color: c.accentCyan),
             ),
             title: Text(
-              'Replay Orientation & GPS Setup',
+              'Replay Welcome Orientation',
               style: TextStyle(fontWeight: FontWeight.bold, color: c.textPrimary),
             ),
             subtitle: Text(
-              'Current Goal: ${widget.dreamDept} (${widget.stream})',
+              'Test the 3-step onboarding flow anytime',
               style: TextStyle(color: c.textSecondary, fontSize: 12),
             ),
             trailing: Icon(
@@ -3656,6 +3601,172 @@ Widget _buildMobileHero() {
         const SizedBox(height: 12),
         const TelegramCommunityCard(),
       ],
+    );
+  }
+
+  void _showAcademicGpsSheet() {
+    String selectedStream = widget.stream;
+    String selectedDept = widget.dreamDept;
+
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (sheetCtx) {
+        final c = EagleColors.of(sheetCtx);
+        return StatefulBuilder(
+          builder: (ctx, setSheetState) {
+            final depts =
+                EagleStateController.departmentsForStream(selectedStream);
+            if (!depts.contains(selectedDept)) {
+              selectedDept = depts.first;
+            }
+            return SafeArea(
+              child: Padding(
+                padding: EdgeInsets.only(
+                  left: 16,
+                  right: 16,
+                  bottom: MediaQuery.of(ctx).viewInsets.bottom + 16,
+                ),
+                child: EagleGlassCard(
+                  padding: const EdgeInsets.all(18),
+                  borderRadius: 22,
+                  accentColor: c.accentPurple,
+                  child: SingleChildScrollView(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Icon(Icons.explore_rounded, color: c.accentPurple),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: Text(
+                                'Academic GPS Target',
+                                style: TextStyle(
+                                  color: c.textPrimary,
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w900,
+                                ),
+                              ),
+                            ),
+                            IconButton(
+                              onPressed: () => Navigator.of(sheetCtx).pop(),
+                              icon: Icon(Icons.close, color: c.textMuted),
+                              visualDensity: VisualDensity.compact,
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 10),
+                        Text(
+                          'Freshman Stream',
+                          style: TextStyle(
+                            color: c.textSecondary,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        Wrap(
+                          spacing: 8,
+                          runSpacing: 8,
+                          children: ['Natural Science', 'Social Science'].map((s) {
+                            final active = selectedStream == s;
+                            return ChoiceChip(
+                              label: Text(
+                                s,
+                                style: TextStyle(
+                                  color: active ? Colors.black : c.textPrimary,
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 12,
+                                ),
+                              ),
+                              selected: active,
+                              selectedColor: c.accentCyan,
+                              backgroundColor: c.chipBg,
+                              onSelected: (_) {
+                                setSheetState(() {
+                                  selectedStream = s;
+                                  final list = EagleStateController
+                                      .departmentsForStream(s);
+                                  if (!list.contains(selectedDept)) {
+                                    selectedDept = list.first;
+                                  }
+                                });
+                              },
+                            );
+                          }).toList(),
+                        ),
+                        const SizedBox(height: 14),
+                        Text(
+                          'Dream Department Target ($selectedStream)',
+                          style: TextStyle(
+                            color: c.textSecondary,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                        Wrap(
+                          spacing: 8,
+                          runSpacing: 8,
+                          children: depts.map((dept) {
+                            final active = selectedDept == dept;
+                            return ChoiceChip(
+                              label: Text(
+                                dept,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: active ? Colors.black : c.textPrimary,
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 12,
+                                ),
+                              ),
+                              selected: active,
+                              selectedColor: c.accentGold,
+                              backgroundColor: c.chipBg,
+                              onSelected: (_) {
+                                setSheetState(() => selectedDept = dept);
+                              },
+                            );
+                          }).toList(),
+                        ),
+                        const SizedBox(height: 18),
+                        SizedBox(
+                          width: double.infinity,
+                          child: ElevatedButton(
+                            onPressed: () {
+                              EagleStateController.instance.updateAcademicGps(
+                                stream: selectedStream,
+                                dreamDept: selectedDept,
+                              );
+                              Navigator.of(sheetCtx).pop();
+                            },
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: c.accentCyan,
+                              foregroundColor: Colors.black,
+                              padding: const EdgeInsets.symmetric(vertical: 13),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(14),
+                              ),
+                            ),
+                            child: const Text(
+                              'Save Academic GPS',
+                              style: TextStyle(fontWeight: FontWeight.w900),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            );
+          },
+        );
+      },
     );
   }
 }

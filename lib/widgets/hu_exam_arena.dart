@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../services/exam_repository.dart';
 import '../services/eagle_state_controller.dart';
 import '../theme/eagle_theme.dart';
+import '../utils/exam_utils.dart';
 import 'eagle_glass.dart';
 import 'eagle_text_formatter.dart';
 
@@ -70,11 +71,15 @@ class _HuExamArenaState extends State<HuExamArena> {
 
   Future<void> _loadQuestions() async {
     setState(() => _isLoading = true);
-    final qs = await ExamRepository.instance.loadQuestions(_courseCode, _chapterNum);
+    final rawQs = await ExamRepository.instance.loadQuestions(_courseCode, _chapterNum);
     if (!mounted) return;
+
+    final qs = rawQs.map(prepareExamQuestion).toList();
 
     // Restore previously saved answers & reward states from controller
     final saved = EagleStateController.instance.answeredExamIds;
+    _selectedAnswers.clear();
+    _rewardedQuestions.clear();
     for (final q in qs) {
       final qId = q['id'] as String;
       if (saved.containsKey(qId)) {
@@ -83,6 +88,11 @@ class _HuExamArenaState extends State<HuExamArena> {
           _selectedAnswers[qId] = q['ans'] as int;
         }
       }
+    }
+
+    final availableCategories = qs.map((q) => (q['filter'] as String?) ?? '').toSet();
+    if (_selectedFilter != 'ALL' && !availableCategories.contains(_selectedFilter)) {
+      _selectedFilter = 'ALL';
     }
 
     setState(() {
@@ -112,11 +122,79 @@ class _HuExamArenaState extends State<HuExamArena> {
         return c.isLight ? const Color(0xFF0369A1) : const Color(0xFF38BDF8);
       case 'COC':
         return c.accentPurple;
+      case 'COMPREHENSIVE':
+        return c.accentPink;
       case 'TF':
         return c.accentGoldText;
       default:
         return c.accentSuccess;
     }
+  }
+
+  List<Map<String, String>> _buildDynamicFilters() {
+    final counts = <String, int>{};
+    for (final q in _allQuestions) {
+      final f = (q['filter'] as String?)?.trim() ?? '';
+      if (f.isNotEmpty) {
+        counts[f] = (counts[f] ?? 0) + 1;
+      }
+    }
+
+    final filters = <Map<String, String>>[
+      {
+        'key': 'ALL',
+        'label': _tr(
+          '🔥 All (${_allQuestions.length})',
+          '🔥 Hunda (${_allQuestions.length})',
+          '🔥 ሁሉም (${_allQuestions.length})',
+        ),
+      },
+    ];
+
+    const preferredOrder = [
+      'MID_2018',
+      'MID_2016',
+      'MID_2014',
+      'COC',
+      'COMPREHENSIVE',
+      'TF',
+    ];
+
+    String labelForCategory(String key, int count) {
+      switch (key) {
+        case 'MID_2018':
+          return '🏛️ HU Mid 2018 E.C. ($count)';
+        case 'MID_2016':
+          return '🏛️ HU Mid 2016 E.C. ($count)';
+        case 'MID_2014':
+          return '🏛️ HU Mid 2014 E.C. ($count)';
+        case 'COC':
+          return '🎯 HU COC Entrance ($count)';
+        case 'COMPREHENSIVE':
+          return '🎓 Comprehensive ($count)';
+        case 'TF':
+          return '⚡ True / False ($count)';
+        default:
+          return '📘 $key ($count)';
+      }
+    }
+
+    for (final key in preferredOrder) {
+      final count = counts[key] ?? 0;
+      if (count > 0) {
+        filters.add({'key': key, 'label': labelForCategory(key, count)});
+      }
+    }
+    for (final entry in counts.entries) {
+      if (!preferredOrder.contains(entry.key) && entry.value > 0) {
+        filters.add({
+          'key': entry.key,
+          'label': labelForCategory(entry.key, entry.value),
+        });
+      }
+    }
+
+    return filters;
   }
 
   @override
@@ -155,14 +233,7 @@ class _HuExamArenaState extends State<HuExamArena> {
       }
     }
 
-    final filters = [
-      {'key': 'ALL', 'label': _tr('🔥 All (${_allQuestions.length})', '🔥 Hunda (${_allQuestions.length})', '🔥 ሁሉም (${_allQuestions.length})')},
-      {'key': 'MID_2018', 'label': '🏛️ HU Mid 2018 E.C.'},
-      {'key': 'MID_2016', 'label': '🏛️ HU Mid 2016 E.C.'},
-      {'key': 'MID_2014', 'label': '🏛️ HU Mid 2014 E.C.'},
-      {'key': 'COC', 'label': '🎯 HU COC Entrance'},
-      {'key': 'TF', 'label': '⚡ True / False'},
-    ];
+    final filters = _buildDynamicFilters();
 
     return Column(
       children: [
@@ -487,6 +558,23 @@ class _HuExamArenaState extends State<HuExamArena> {
                                   child: Column(
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
+                                      Container(
+                                        margin: const EdgeInsets.only(bottom: 8),
+                                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                                        decoration: BoxDecoration(
+                                          color: c.accentSuccess.withValues(alpha: 0.16),
+                                          borderRadius: BorderRadius.circular(20),
+                                          border: Border.all(color: c.accentSuccess),
+                                        ),
+                                        child: Text(
+                                          '✔ Correct Answer: ${String.fromCharCode(65 + correctIdx)}',
+                                          style: TextStyle(
+                                            color: c.accentSuccess,
+                                            fontWeight: FontWeight.w900,
+                                            fontSize: 11.5,
+                                          ),
+                                        ),
+                                      ),
                                       Text(
                                         selectedIdx == correctIdx
                                             ? _tr('✅ Correct! (+10 EIS) — Exam Breakdown:', '✅ Sirriidha! (+10 EIS) — Ibsa Qormaataa:', '✅ ትክክል! (+10 EIS) — የፈተና ማብራሪያ፦')
